@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.1] - 2026-12-14
+
+Internal refactoring, phase 1 (no feature changes):
+- Manifest and `info.json` parsing/writing moved to `System.Text.Json` (the old hand-rolled parser broke on escaped quotes/braces in descriptions).
+- Pack zip extraction deduplicated into a single path for install and batch update; batch update now also gets the MAX_PATH filename guard, and the risky-extension blocklist now also covers `.jar`, `.sh`, `.py`.
+- Removed the hardcoded folder→packageId table (it had drifted: a `soovereign` typo and a missing pack); RUML-known mods are now derived from the cloud catalog. Ludeon packageIds and the default manifest URL are single-sourced.
+- Update detection now compares versions numerically (`1.10.0 > 1.9.0`) instead of string equality.
+- Silent `catch { }` blocks now log warnings; a missing private game field now logs one clear error instead of silently disabling the translation filter.
+
 ## [2.0.0] - 2026-12-14
 
 ### Breaking changes
