@@ -164,116 +164,18 @@ namespace RUML
                 }
             }
 
-            // 2. Scan active external RUML translation XML files on disk as an authoritative fallback
-            try
-            {
-                string extDir = RUMLFolderManager.GetExternalTranslationsDir();
-                if (Directory.Exists(extDir))
-                {
-                    List<InstalledModItem> installed = RUMLFolderManager.GetAllInstalledMods();
-                    RUMLSettings settings = RUMLFolderManager.CurrentSettings;
-
-                    for (int i = 0; i < installed.Count; i++)
-                    {
-                        InstalledModItem item = installed[i];
-                        if (settings != null && !settings.IsModEnabled(item.ModFolder)) continue;
-
-                        string author = settings != null ? settings.GetSelectedAuthor(item.ModFolder) : null;
-                        if (string.IsNullOrEmpty(author) && item.Authors != null && item.Authors.Count > 0)
-                        {
-                            author = item.Authors[0];
-                        }
-                        if (string.IsNullOrEmpty(author)) continue;
-
-                        string targetLang = RUMLFolderManager.GetTargetLanguageFolder();
-                        string langDir = Path.Combine(Path.Combine(Path.Combine(Path.Combine(extDir, item.ModFolder), author), "Languages"), targetLang);
-                        if (!Directory.Exists(langDir)) continue;
-
-                        // 2a. Process DefInjected
-                        string defInjPath = Path.Combine(langDir, "DefInjected");
-                        if (Directory.Exists(defInjPath))
-                        {
-                            string[] typeDirs = Directory.GetDirectories(defInjPath);
-                            for (int t = 0; t < typeDirs.Length; t++)
-                            {
-                                string typeDir = typeDirs[t];
-                                string typeName = Path.GetFileName(typeDir);
-                                Type defType = ResolveDefType(typeName);
-                                if (defType == null) continue;
-
-                                string[] xmlFiles = Directory.GetFiles(typeDir, "*.xml", SearchOption.AllDirectories);
-                                for (int f = 0; f < xmlFiles.Length; f++)
-                                {
-                                    try
-                                    {
-                                        XmlDocument doc = new XmlDocument();
-                                        doc.Load(xmlFiles[f]);
-                                        if (doc.DocumentElement == null) continue;
-
-                                        foreach (XmlNode node in doc.DocumentElement.ChildNodes)
-                                        {
-                                            if (node.NodeType != XmlNodeType.Element) continue;
-                                            string key = node.Name;
-                                            string val = node.InnerText;
-                                            if (string.IsNullOrEmpty(key) || string.IsNullOrEmpty(val) || val.Trim() == "TODO") continue;
-
-                                            val = val.Trim();
-                                            if (ApplySingleInjection(defType, key, val, lang, true))
-                                            {
-                                                totalInjected++;
-                                            }
-                                        }
-                                    }
-                                    catch (Exception fex)
-                                    {
-                                        Log.Warning("[RUML] Error parsing translation XML " + xmlFiles[f] + ": " + fex.Message);
-                                    }
-                                }
-                            }
-                        }
-
-                        // 2b. Process Keyed strings
-                        string keyedDir = Path.Combine(langDir, "Keyed");
-                        if (Directory.Exists(keyedDir) && lang != null && lang.keyedReplacements != null)
-                        {
-                            string[] keyedFiles = Directory.GetFiles(keyedDir, "*.xml", SearchOption.AllDirectories);
-                            for (int f = 0; f < keyedFiles.Length; f++)
-                            {
-                                try
-                                {
-                                    XmlDocument kDoc = new XmlDocument();
-                                    kDoc.Load(keyedFiles[f]);
-                                    if (kDoc.DocumentElement == null) continue;
-
-                                    foreach (XmlNode node in kDoc.DocumentElement.ChildNodes)
-                                    {
-                                        if (node.NodeType != XmlNodeType.Element) continue;
-                                        string kKey = node.Name;
-                                        string kVal = node.InnerText;
-                                        if (string.IsNullOrEmpty(kKey) || string.IsNullOrEmpty(kVal) || kVal.Trim() == "TODO") continue;
-
-                                        LoadedLanguage.KeyedReplacement kr = new LoadedLanguage.KeyedReplacement();
-                                        kr.key = kKey;
-                                        kr.value = kVal.Trim();
-                                        kr.fileSource = Path.GetFileName(keyedFiles[f]);
-                                        kr.fileSourceFullPath = keyedFiles[f];
-                                        kr.isPlaceholder = false;
-                                        lang.keyedReplacements[kKey] = kr;
-                                    }
-                                }
-                                catch (Exception kex)
-                                {
-                                    Log.Warning("[RUML] Error parsing Keyed translation XML " + keyedFiles[f] + ": " + kex.Message);
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-            catch (Exception dex)
-            {
-                Log.Warning("[RUML] Error scanning external translation files: " + dex);
-            }
+            // Phase 7 (measured 2026-12-15): the former disk-rescan fallback that re-read
+            // external pack XML files from RUML_Translations on every startup/reload was
+            // removed. Spike evidence on the isolated test profile (sentinel ThingDef
+            // TableStonecutter in a temporary pack): with ApplyDirectInjections fully
+            // disabled, the label still became Russian via the vanilla pipeline alone
+            // (ApplyFilter in the mod ctor -> dynamic AllDirectories -> LoadData ->
+            // InjectIntoData_AfterImpliedDefs). Decompiled 1.7 Verse.LoadedLanguage
+            // confirms both LoadData paths enumerate foldersToLoadDescendingOrder live.
+            // The in-memory direct apply above remains only for stage/custom fields
+            // that vanilla SetDefFieldAtPath may not resolve (documented deviation).
+            // Hot-reload path (ReloadLanguage: reset dataIsLoaded -> LoadData ->
+            // InjectIntoData) was not click-tested; mechanism is the same dynamic scan.
 
             if (totalInjected > 0)
             {
