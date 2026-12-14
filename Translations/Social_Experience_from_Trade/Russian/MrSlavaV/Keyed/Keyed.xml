@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: When buying goods, experience should be based on... -->
+	<SocialEXPFromTrade.BuyingDeterminer>При покупке товаров опыт начислять по...</SocialEXPFromTrade.BuyingDeterminer>
+	<!-- EN: Multiply buying experience by x{0} (default is x1.0) -->
+	<SocialEXPFromTrade.BuyingMultiplier>Умножить опыт покупок на x{0} (по умолчанию x1.0)</SocialEXPFromTrade.BuyingMultiplier>
+	<!-- EN: (default) -->
+	<SocialEXPFromTrade.Default>(по умолчанию)</SocialEXPFromTrade.Default>
+	<!-- EN: Multiply all trade experience by x{0} (default is x1.0) -->
+	<SocialEXPFromTrade.GlobalMultiplier>Умножить весь торговый опыт на x{0} (по умолчанию x1.0)</SocialEXPFromTrade.GlobalMultiplier>
+	<!-- EN: Which ever of the two is higher -->
+	<SocialEXPFromTrade.HigherValue>По большему из двух</SocialEXPFromTrade.HigherValue>
+	<!-- EN: If the character has Inspired Trade, multiply experience by x{0} (default is x1.0) -->
+	<SocialEXPFromTrade.InspirationMultiplier>Если у персонажа есть Вдохновлённая торговля, умножить опыт на x{0} (по умолчанию x1.0)</SocialEXPFromTrade.InspirationMultiplier>
+	<!-- EN: Which ever of the two is lower -->
+	<SocialEXPFromTrade.LowerValue>По меньшему из двух</SocialEXPFromTrade.LowerValue>
+	<!-- EN: Standard Market Value -->
+	<SocialEXPFromTrade.MarketValue>Стандартная рыночная стоимость</SocialEXPFromTrade.MarketValue>
+	<!-- EN: The value you see in the item description -->
+	<SocialEXPFromTrade.MarketValueDescription>Значение, которое вы видите в описании предмета</SocialEXPFromTrade.MarketValueDescription>
+	<!-- EN: Social EXP from Trade -->
+	<SocialEXPFromTrade.ModSettingsCategory>Social EXP from Trade</SocialEXPFromTrade.ModSettingsCategory>
+	<!-- EN: {0} has gained {1} social experience from this trade. -->
+	<SocialEXPFromTrade.Notification>{0} получил {1} социального опыта от этой сделки.</SocialEXPFromTrade.Notification>
+	<!-- EN: Send a message at the top left about experience gain? -->
+	<SocialEXPFromTrade.NotifyPlayer>Отправлять сообщение о полученном опыте в левом верхнем углу?</SocialEXPFromTrade.NotifyPlayer>
+	<!-- EN: Negotiated Value -->
+	<SocialEXPFromTrade.RelativeValue>Договорная стоимость</SocialEXPFromTrade.RelativeValue>
+	<!-- EN: The value you see in the trade window -->
+	<SocialEXPFromTrade.RelativeValueDescription>Значение, которое вы видите в окне торговли</SocialEXPFromTrade.RelativeValueDescription>
+	<!-- EN: Should experience gain be affected by the daily 4000 learn limit? -->
+	<SocialEXPFromTrade.RespectDailyLearnLimit>Должен ли прирост опыта зависеть от дневного лимита изучения 4000?</SocialEXPFromTrade.RespectDailyLearnLimit>
+	<!-- EN: When selling goods, experience should be based on... -->
+	<SocialEXPFromTrade.SellingDeterminer>При продаже товаров опыт начислять по...</SocialEXPFromTrade.SellingDeterminer>
+	<!-- EN: Multiply selling experience by x{0} (default is x1.0) -->
+	<SocialEXPFromTrade.SellingMultiplier>Умножить опыт продаж на x{0} (по умолчанию x1.0)</SocialEXPFromTrade.SellingMultiplier>
+	<!-- EN: Social EXP from Trade -->
+	<SocialEXPFromTrade.Title>Social EXP from Trade</SocialEXPFromTrade.Title>
+</LanguageData>

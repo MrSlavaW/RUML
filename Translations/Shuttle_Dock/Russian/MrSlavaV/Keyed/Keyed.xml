@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: When enabled, infestations will never select cells roofed by MThings_ReinforcedRoof. -->
+	<MThings_ShuttleDock_BlockInfestations_Desc>Когда включено, заражения никогда не выберут клетки, накрытые MThings_ReinforcedRoof.</MThings_ShuttleDock_BlockInfestations_Desc>
+	<!-- EN: Block infestations under Reinforced Dock Roof -->
+	<MThings_ShuttleDock_BlockInfestations_Label>Блокировать заражения под усиленной крышей дока</MThings_ShuttleDock_BlockInfestations_Label>
+	<!-- EN: Connected to {0}. -->
+	<MThings_ShuttleDock_Connected>Подключено к {0}.</MThings_ShuttleDock_Connected>
+	<!-- EN: Invalid lamp. -->
+	<MThings_ShuttleDock_InvalidLamp>Недопустимая лампа.</MThings_ShuttleDock_InvalidLamp>
+	<!-- EN: This lamp can only be connected to one shuttle dock at a time. -->
+	<MThings_ShuttleDock_LampAlreadyLinked>Эта лампа может быть подключена только к одному стыковочному доку за раз.</MThings_ShuttleDock_LampAlreadyLinked>
+	<!-- EN: Lamp has no glower. -->
+	<MThings_ShuttleDock_NoGlower>У лампы нет свечения.</MThings_ShuttleDock_NoGlower>
+	<!-- EN: Choose the light color used when the dock roof is closed. -->
+	<MThings_ShuttleDock_SetClosedColorDesc>Выберите цвет лампы, используемый, когда крыша дока закрыта.</MThings_ShuttleDock_SetClosedColorDesc>
+	<!-- EN: Set dock CLOSED color -->
+	<MThings_ShuttleDock_SetClosedColorLabel>Цвет ЗАКРЫТОГО дока</MThings_ShuttleDock_SetClosedColorLabel>
+	<!-- EN: Choose the light color used when the dock roof is open. -->
+	<MThings_ShuttleDock_SetOpenColorDesc>Выберите цвет лампы, используемый, когда крыша дока открыта.</MThings_ShuttleDock_SetOpenColorDesc>
+	<!-- EN: Set dock OPEN color -->
+	<MThings_ShuttleDock_SetOpenColorLabel>Цвет ОТКРЫТОГО дока</MThings_ShuttleDock_SetOpenColorLabel>
+	<!-- EN: Show the shuttle dock graphic on the map. Disabling this only hides the graphic; the dock remains usable and selectable. -->
+	<MThings_ShuttleDock_ShowTexture_Desc>Показывать графику стыковочного дока на карте. Отключение скроет только графику; док останется пригодным для использования и выбора.</MThings_ShuttleDock_ShowTexture_Desc>
+	<!-- EN: Show shuttle dock texture -->
+	<MThings_ShuttleDock_ShowTexture_Label>Показывать текстуру стыковочного дока</MThings_ShuttleDock_ShowTexture_Label>
+	<!-- EN: When the dock is closed, build the Save Our Ship 2 ship roof instead of the reinforced dock roof. If the dock is currently closed, switching this will immediately swap the roof. -->
+	<MThings_ShuttleDock_UseShipRoofDesc>Когда док закрыт, строить крышу корабля Save Our Ship 2 вместо усиленной крыши дока. Если док сейчас закрыт, переключение мгновенно заменит крышу.</MThings_ShuttleDock_UseShipRoofDesc>
+	<!-- EN: Use ship roof -->
+	<MThings_ShuttleDock_UseShipRoofLabel>Использовать крышу корабля</MThings_ShuttleDock_UseShipRoofLabel>
+</LanguageData>

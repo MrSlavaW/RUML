@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Optimization: Meats - C# Edition -->
+	<OM_Category>Optimization: Meats - C# Edition</OM_Category>
+	<!-- EN: Automatic -->
+	<OM_column_automatic>Автоматически</OM_column_automatic>
+	<!-- EN: To human meat -->
+	<OM_column_human_meat>В человеческое мясо</OM_column_human_meat>
+	<!-- EN: To insect meat -->
+	<OM_column_insect_meat>В мясо насекомых</OM_column_insect_meat>
+	<!-- EN: To raw meat -->
+	<OM_column_raw_meat>В сырое мясо</OM_column_raw_meat>
+	<!-- EN: Vanilla -->
+	<OM_column_vanilla>Ванильный</OM_column_vanilla>
+	<!-- EN: Debug mode -->
+	<OM_debug_setting>Отладочный режим</OM_debug_setting>
+	<!-- EN: large fish -->
+	<OM_largeFishLabel>крупная рыба</OM_largeFishLabel>
+	<!-- EN: medium fish -->
+	<OM_mediumFishLabel>средняя рыба</OM_mediumFishLabel>
+	<!-- EN: This race's meat is considered special in this mod and cannot be modified. -->
+	<OM_note_specialMeat>Мясо этой расы считается особым в этом моде и не может быть изменено.</OM_note_specialMeat>
+	<!-- EN: This race's meat def is specified to be: {0} -->
+	<OM_note_specificMeatDef>Мясо этой расы задано явно: {0}</OM_note_specificMeatDef>
+	<!-- EN: This race's meat def depends on the other race's meat def: {0} -->
+	<OM_note_useMeatFrom>Мясо этой расы зависит от мяса другой расы: {0}</OM_note_useMeatFrom>
+	<!-- EN: This race's meat is automatically ignored from the merge by the whitelist added by modders. (by race) -->
+	<OM_note_whitelist>Мясо этой расы автоматически игнорируется при слиянии белым списком от моддеров. (по расе)</OM_note_whitelist>
+	<!-- EN: This race's meat is automatically ignored from the merge by the whitelist added by modders. (by meat) -->
+	<OM_note_whitelist_meat>Мясо этой расы автоматически игнорируется при слиянии белым списком от моддера. (по мясу)</OM_note_whitelist_meat>
+	<!-- EN: reset done! -->
+	<OM_reset_done>сброс выполнен!</OM_reset_done>
+	<!-- EN: Reset the meat policy -->
+	<OM_reset_policy>Сбросить политику мяса</OM_reset_policy>
+	<!-- EN: NOTE: requires a restart for the changes to take effect. -->
+	<OM_restart_required>ПРИМЕЧАНИЕ: для вступления изменений в силу требуется перезапуск.</OM_restart_required>
+	<!-- EN: Search: -->
+	<OM_search>Поиск:</OM_search>
+	<!-- EN: It is recommended to leave the meat policy in its default state. Only use it in exceptional cases where you need to set it manually. -->
+	<OM_settings_note>Рекомендуется оставить политику мяса в состоянии по умолчанию. Используйте её вручную только в исключительных случаях.</OM_settings_note>
+	<!-- EN: small fish -->
+	<OM_smallFishLabel>мелкая рыба</OM_smallFishLabel>
+	<!-- EN: Warning: Adding "Optimization: Meat - C# Edition" to an existing save may cause errors, see the workshop page for more information. -->
+	<OM_warning_load_existing_saves>Предупреждение: добавление «Optimization: Meat - C# Edition» в существующий сейв может вызвать ошибки, подробности на странице мастерской.</OM_warning_load_existing_saves>
+</LanguageData>

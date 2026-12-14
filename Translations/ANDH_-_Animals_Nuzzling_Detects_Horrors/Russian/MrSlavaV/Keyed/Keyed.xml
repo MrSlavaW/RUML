@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Bonded detection chance -->
+	<ANDH.BondedDetectionChance>Шанс обнаружения по связи</ANDH.BondedDetectionChance>
+	<!-- EN: Adjust metalhorror detection chance by bonded animals nuzzling their owners. 0.0 ~ 1.0. -->
+	<ANDH.BondedDetectionChance.Description>Настроить шанс обнаружения металлохоррора, когда связанные животные трутся носом о хозяев. 0.0 ~ 1.0.</ANDH.BondedDetectionChance.Description>
+	<!-- EN: Can emerge from nuzzling -->
+	<ANDH.CanTriggerEmergence>Может возникать от трения носом</ANDH.CanTriggerEmergence>
+	<!-- EN: Nuzzling can sometimes make metalhorrors emerge. -->
+	<ANDH.CanTriggerEmergence.Description>Трение носом иногда может заставить металлохорроров возникнуть.</ANDH.CanTriggerEmergence.Description>
+	<!-- EN: Detection chance -->
+	<ANDH.DetectionChance>Шанс обнаружения</ANDH.DetectionChance>
+	<!-- EN: Adjust metalhorror detection chance by random pets nuzzling random people. 0.0 ~ 1.0. -->
+	<ANDH.DetectionChance.Description>Настроить шанс обнаружения металлохоррора, когда случайные питомцы трутся носом о случайных людей. 0.0 ~ 1.0.</ANDH.DetectionChance.Description>
+	<!-- EN: Detection radius -->
+	<ANDH.DetectionRadius>Радиус обнаружения</ANDH.DetectionRadius>
+	<!-- EN: Adjust how far the other colonists can detect metalhorrors from nuzzling. 3.0 ~ 100.0. -->
+	<ANDH.DetectionRadius.Description>Настроить, как далеко другие колонисты могут обнаружить металлохорроров по трению носом. 3.0 ~ 100.0.</ANDH.DetectionRadius.Description>
+	<!-- EN: Emergence chance -->
+	<ANDH.EmergenceChance>Шанс возникновения</ANDH.EmergenceChance>
+	<!-- EN: Adjust metalhorror emerging chance by pets nuzzling (Requires "Can emerge from nuzzling"). 0.0 ~ 1.0. -->
+	<ANDH.EmergenceChance.Description>Настроить шанс возникновения металлохоррора от трения питомцев носом (требуется «Может возникать от трения носом»). 0.0 ~ 1.0.</ANDH.EmergenceChance.Description>
+	<!-- EN: {INFECTED_nameDef}'s metalhorror emerged because it was discovered by {NOTICED_nameDef} from an interaction with {PAWN_nameDef}. -->
+	<ANDH.MetalhorrorReasonNuzzled>Металлохоррор {INFECTED_nameDef} возник, потому что его обнаружил {NOTICED_nameDef} во взаимодействии с {PAWN_nameDef}.</ANDH.MetalhorrorReasonNuzzled>
+	<!-- EN: {NOTICED_nameDef} noticed that {PAWN_nameDef}, who should have been {INFECTED_nameDef}'s trusted friend, was acting differently around {INFECTED_pronoun} unlike {PAWN_possessive} usual self. Rather, {PAWN_nameDef} seemed to stare intently at {INFECTED_nameDef}, as if sensing something strange. In hindsight, {NOTICED_nameDef} could recall moments when {INFECTED_nameDef}'s behavior seemed slightly peculiar. {NOTICED_nameDef} suspects that {INFECTED_nameDef} might be infected with a metalhorror. -->
+	<ANDH.NuzzleBondedDetectedDesc>{NOTICED_nameDef} заметил, что {PAWN_nameDef}, который должен был быть доверенным другом {INFECTED_nameDef}, вёл себя по-другому рядом с {INFECTED_pronoun}, не так, как обычно. Вместо этого {PAWN_nameDef} пристально смотрел на {INFECTED_nameDef}, как будто почуяв что-то странное. Задним числом {NOTICED_nameDef} мог вспомнить моменты, когда поведение {INFECTED_nameDef} казалось слегка странным. {NOTICED_nameDef} подозревает, что {INFECTED_nameDef} может быть заражён металлохоррором.</ANDH.NuzzleBondedDetectedDesc>
+	<!-- EN: {NOTICED_nameDef} noticed that {PAWN_nameDef}'s behavior toward {INFECTED_nameDef} was unusually aloof, unlike {PAWN_possessive} typical warmth. Rather, {PAWN_nameDef} seemed to stare intently at {INFECTED_nameDef}, as if sensing something strange. In hindsight, {NOTICED_nameDef} could recall moments when {INFECTED_nameDef}'s behavior seemed slightly peculiar. {NOTICED_nameDef} suspects that {INFECTED_nameDef} might be infected with a metalhorror. -->
+	<ANDH.NuzzleDetectedDesc>{NOTICED_nameDef} заметил, что поведение {PAWN_nameDef} по отношению к {INFECTED_nameDef} было необычно отстранённым, в отличие от обычного тепла {PAWN_possessive}. Вместо этого {PAWN_nameDef} пристально смотрел на {INFECTED_nameDef}, как будто почуяв что-то странное. Задним числом {NOTICED_nameDef} мог вспомнить моменты, когда поведение {INFECTED_nameDef} казалось слегка странным. {NOTICED_nameDef} подозревает, что {INFECTED_nameDef} может быть заражён металлохоррором.</ANDH.NuzzleDetectedDesc>
+</LanguageData>

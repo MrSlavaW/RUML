@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Contribution of each assistant: {0} of their own work speed -->
+	<WA_Contribution>Вклад каждого помощника: {0} от его собственной скорости работы</WA_Contribution>
+	<!-- EN: Maximum assistants per workbench or construction: {0} -->
+	<WA_MaxAssistants>Максимум помощников на верстак или строительство: {0}</WA_MaxAssistants>
+	<!-- EN: Maximum assistant XP bonus (%) -->
+	<WA_MaxLearningBonus>Макс. бонус опыта помощника (%)</WA_MaxLearningBonus>
+	<!-- EN: Surgery speed bonus per Medicine level (%) -->
+	<WA_MedSpeed>Бонус скорости операций за уровень медицины (%)</WA_MedSpeed>
+	<!-- EN: Surgery success per Medicine level (points, max 20 per assistant) -->
+	<WA_MedSuccess>Успех операции за уровень медицины (очки, макс. 20 на помощника)</WA_MedSuccess>
+	<!-- EN: Tend quality bonus per Medicine level (%) -->
+	<WA_MedTend>Бонус качества лечения за уровень медицины (%)</WA_MedTend>
+	<!-- EN: Assistants' contribution to quality: {0} -->
+	<WA_QualityContribution>Вклад помощников в качество: {0}</WA_QualityContribution>
+	<!-- EN: Active assistants contribute this share of their skill to a second quality roll. The better result wins. A level 1 worker with a level 20 assistant rolls at level 11 at 50% and level 20 at 100%. Multiple assistants give diminishing returns. At worker level 20, the combined contribution determines the chance of a second roll. -->
+	<WA_QualityTooltip>Активные помощники вносят эту долю своего навыка во второй бросок качества. Побеждает лучший результат. Работник 1-го уровня с помощником 20-го уровня бросает на уровне 11 с шансом 50% и на уровне 20 с шансом 100%. Несколько помощников дают убывающую отдачу. На уровне работника 20 суммарный вклад определяет шанс второго броска.</WA_QualityTooltip>
+</LanguageData>

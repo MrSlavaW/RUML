@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: How long it takes a colonist to retrieve an item from this storage when every slot holds a different kind of item. Storage with less variety is quicker, in proportion to how many different kinds of item it holds. If zero, items are retrieved instantly.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Storage&lt;/color&gt;&lt;/i&gt; -->
+	<Ferny_RetrievalTime.description>Сколько времени колонисту нужно, чтобы достать предмет из этого хранилища, когда каждый слот занят разным предметом. Хранилище с меньшим разнообразием быстрее — пропорционально числу разных предметов в нём. Если ноль, предметы извлекаются мгновенно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Storage&lt;/color&gt;&lt;/i&gt;</Ferny_RetrievalTime.description>
+	<!-- EN: {0}s -->
+	<Ferny_RetrievalTime.formatString>{0} с</Ferny_RetrievalTime.formatString>
+	<!-- EN: retrieval time -->
+	<Ferny_RetrievalTime.label>время извлечения</Ferny_RetrievalTime.label>
+</LanguageData>

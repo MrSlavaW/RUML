@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<VFEI2_Nullipede.description>Невероятно редкое и чудовищно крупное инсектоидное существо из экзогенной линии, нуллипеда — это левиафан насекомых, идеально приспособленный к ледяному вакууму космоса. Оно обладает чрезвычайной клеточной регенерацией, позволяющей ему заживлять тяжёлые раны и повреждения почти мгновенно. Прямое воздействие огня полностью отключает его системы биологического восстановления. Его невероятная живучесть делает его ужасным, практически неуязвимым кошмаром среди звёзд, из-за чего многие искатели приключений предпочитают оставаться на планете.</VFEI2_Nullipede.description>
+	<VFEI2_Nullipede.label>нуллипеда</VFEI2_Nullipede.label>
+	<VFEI2_Nullipede.tools.mandible.label>жвалы</VFEI2_Nullipede.tools.mandible.label>
+	<VFEI2_Nullipede.tools.pincers.label>клешни</VFEI2_Nullipede.tools.pincers.label>
+	<VFEI2_Nullipede.tools.tail.label>хвост</VFEI2_Nullipede.tools.tail.label>
+	<VGE2_AstrofuelBarrel.description>Бочка с летучим астротопливом. Она взорвётся при повреждении.</VGE2_AstrofuelBarrel.description>
+	<VGE2_AstrofuelBarrel.label>бочка астротоплива</VGE2_AstrofuelBarrel.label>
+	<VGE2_AstrofuelPipeSegment.description>Длинный отрезок наземного астротопливопровода. При повреждении взрывается и протекает астротопливо.</VGE2_AstrofuelPipeSegment.description>
+	<VGE2_AstrofuelPipeSegment.label>сегмент астротопливопровода</VGE2_AstrofuelPipeSegment.label>
+	<VGE2_ExplosivesCrate.description>Контейнер с горными зарядами. Взорвётся при повреждении.</VGE2_ExplosivesCrate.description>
+	<VGE2_ExplosivesCrate.label>ящик со взрывчаткой</VGE2_ExplosivesCrate.label>
+	<VGE2_FloorOxygenVent.description>Вентиляционное отверстие для подачи кислорода в полу, ведущее к более глубокой кислородной установке, непрерывно нагнетающее кислород в помещение.</VGE2_FloorOxygenVent.description>
+	<VGE2_FloorOxygenVent.label>вентиляционное отверстие для подачи кислорода в полу</VGE2_FloorOxygenVent.label>
+	<!-- EN: {HACKER_labelShort} has overridden the magnetic clamps on {SUBJECT_labelNoParenthesisDef}. -->
+	<VGE2_LockedShuttle.comps.CompHackable.hackedMessage>{HACKER_labelShort} обошёл магнитные захваты на {SUBJECT_labelNoParenthesisDef}.</VGE2_LockedShuttle.comps.CompHackable.hackedMessage>
+	<!-- EN: Hack to override the magnetic clamps. -->
+	<VGE2_LockedShuttle.comps.CompHackable.notHackedInspectString>Взломать, чтобы обойти магнитные захваты.</VGE2_LockedShuttle.comps.CompHackable.notHackedInspectString>
+	<VGE2_LockedShuttle.description>Шаттл на химическом топливе, предназначенный для путешествий на дальние расстояния, обычно используемый торговой гильдией. Тяжёлые магнитные зажимы не позволяют управлять им без разрешения, но его всё равно можно разобрать, чтобы получить двигатель шаттла.</VGE2_LockedShuttle.description>
+	<VGE2_LockedShuttle.label>запертый шаттл</VGE2_LockedShuttle.label>
+	<VGE2_MechNavBeacon.description>Специализированный маяк, используемый механическими орбитальными платформами для трансляции точных векторов стыковки и координат строя.</VGE2_MechNavBeacon.description>
+	<VGE2_MechNavBeacon.label>механический навигационный маяк</VGE2_MechNavBeacon.label>
+	<VGE2_MechVertex.description>Таинственный автономный узел-механоид с неизвестной целью. Хотя в этих узлах много извлекаемых ресурсов, они исключительно хрупкие, и любое серьёзное повреждение приведёт к катастрофическому сбою микробатарей.</VGE2_MechVertex.description>
+	<VGE2_MechVertex.label>механовершина</VGE2_MechVertex.label>
+	<VGE2_NavBeacon.description>Навигационный маяк для корабля. Используется, чтобы помочь шаттлам и более крупным судам при стыковке.</VGE2_NavBeacon.description>
+	<VGE2_NavBeacon.label>навигационный маяк</VGE2_NavBeacon.label>
+	<VGE2_OrbitalLight.description>Это настольная лампа с внутренним источником питания, которая освещает территорию. Людям нужен свет, чтобы двигаться и работать на полной скорости. В случае потери давления свет станет красным.</VGE2_OrbitalLight.description>
+	<VGE2_OrbitalLight.label>орбитальный светильник</VGE2_OrbitalLight.label>
+	<VGE2_Oxyfarm.description>Небольшой автономный резервуар, наполненный модифицированными оксиводорослями, способный производить кислород в небольших постоянных количествах.</VGE2_Oxyfarm.description>
+	<VGE2_Oxyfarm.label>оксифарм</VGE2_Oxyfarm.label>
+	<VGE2_PosBeacon_Green.description>Позиционный маяк орбитальной станции. Используется для того, чтобы орбитальная станция не выходила из орбиты.</VGE2_PosBeacon_Green.description>
+	<VGE2_PosBeacon_Green.label>позиционный маяк</VGE2_PosBeacon_Green.label>
+	<VGE2_PosBeacon_Red.description>Позиционный маяк орбитальной станции. Используется для того, чтобы орбитальная станция не выходила из орбиты.</VGE2_PosBeacon_Red.description>
+	<VGE2_PosBeacon_Red.label>позиционный маяк</VGE2_PosBeacon_Red.label>
+	<VGE2_PowerSocket.description>Розетка электропитания среднего размера, выходящая из более глубокого блока конденсаторов под полом. Постоянно генерирует стабильное электропитание.</VGE2_PowerSocket.description>
+	<VGE2_PowerSocket.label>розетка электропитания</VGE2_PowerSocket.label>
+	<VGE2_SmallStationConsole.description>Специальная консоль, используемая для мониторинга и управления различными подсистемами орбитальной станции.</VGE2_SmallStationConsole.description>
+	<VGE2_SmallStationConsole.label>консоль малой станции</VGE2_SmallStationConsole.label>
+	<VGE2_SpacerCrate.description>Космический контейнер, футуристическая упаковка, в которой нет ничего ценного.</VGE2_SpacerCrate.description>
+	<VGE2_SpacerCrate.label>космический контейнер</VGE2_SpacerCrate.label>
+	<VGE2_StationAntenna.description>Это точная, но хрупкая антенна, используемая для передачи сигналов между орбитальными станциями.</VGE2_StationAntenna.description>
+	<VGE2_StationAntenna.label>станция антенна</VGE2_StationAntenna.label>
+	<VGE2_StationConsole.description>Специальная консоль, используемая для мониторинга и управления различными подсистемами орбитальной станции.</VGE2_StationConsole.description>
+	<VGE2_StationConsole.label>консоль станции</VGE2_StationConsole.label>
+	<VGE2_StationEquipmentBlock.description>Модульный массив блоков станционного оборудования, поддерживаемый в идеальном рабочем состоянии. Эти блоки отвечают за критически важную логистику станции и обслуживание систем.</VGE2_StationEquipmentBlock.description>
+	<VGE2_StationEquipmentBlock.label>блок станционного оборудования</VGE2_StationEquipmentBlock.label>
+	<VGE2_StationFilingCabinet.description>Шкаф для хранения документов, содержащий некоторые документы, важные и не очень, связанные с орбитальной станцией.</VGE2_StationFilingCabinet.description>
+	<VGE2_StationFilingCabinet.label>шкаф для хранения документов</VGE2_StationFilingCabinet.label>
+	<VGE2_StationLockerBank.description>Шкафчик-хранилище на станции. Используется на орбитальных станциях для хранения личных вещей членов экипажа.</VGE2_StationLockerBank.description>
+	<VGE2_StationLockerBank.label>шкафчик-хранилище на станции</VGE2_StationLockerBank.label>
+	<VGE2_StationSystemRack.description>Стойка с неразличимыми устройствами внутри. На первый взгляд, на ней нет ничего особенно ценного.</VGE2_StationSystemRack.description>
+	<VGE2_StationSystemRack.label>стойка для станционных систем</VGE2_StationSystemRack.label>
+	<VGE2_TradingContainer.description>Это большой герметичный контейнер, принадлежащий какому-то орбитальному торговцу. В нём могут быть ценные припасы, но для их получения нужно уничтожить контейнер.</VGE2_TradingContainer.description>
+	<VGE2_TradingContainer.label>торговый контейнер</VGE2_TradingContainer.label>
+	<VGE_Airlock2x1Door.description>Специализированная, усиленная дверь, которая функционирует как физическое защитное препятствие и автоматизированное уплотнение атмосферы. При подаче питания она обеспечивает быстрый и безопасный переход между зонами с разным давлением за счёт поддержания герметичности и контроля давления во время работы. Колонисты не смогут пройти через неё без необходимого уровня защиты от вакуума.</VGE_Airlock2x1Door.description>
+	<VGE_Airlock2x1Door.label>шлюзовая дверь (2х1)</VGE_Airlock2x1Door.label>
+	<VGE_Airlock3x1Door.description>Специализированная, усиленная дверь, которая функционирует как физическое средство защиты и автоматическая герметическая заглушка. При наличии питания она обеспечивает быстрый и безопасный переход между областями с разным давлением путём поддержания герметичности и управления давлением во время работы. Колонисты не смогут пройти через неё без необходимого сопротивления вакууму.</VGE_Airlock3x1Door.description>
+	<VGE_Airlock3x1Door.label>шлюзовая дверь (3х1)</VGE_Airlock3x1Door.label>
+	<VGE_Airlock5x1Door.description>Специализированная, усиленная дверь, которая функционирует как физический барьер безопасности и автоматическое уплотнение атмосферы. При подаче питания она обеспечивает быстрый и безопасный переход между областями с разным давлением за счёт поддержания герметичности уплотнения и управления давлением во время работы. Колонисты не смогут пройти через неё без необходимого уровня защиты от вакуума.</VGE_Airlock5x1Door.description>
+	<VGE_Airlock5x1Door.label>герметичная дверь (5х1)</VGE_Airlock5x1Door.label>
+	<VGE_AirlockDoor.description>Специализированная, усиленная дверь, которая функционирует как физический барьер безопасности и автоматическая герметическая заслонка. При подаче питания она обеспечивает быстрый и безопасный переход между зонами с разным давлением за счёт поддержания герметичности и управления давлением во время работы. Колонисты не смогут пройти через неё без необходимого сопротивления вакууму.</VGE_AirlockDoor.description>
+	<VGE_AirlockDoor.label>шлюзовая дверь (1х1)</VGE_AirlockDoor.label>
+	<VGE_AncientEmergencyLight_Orange.description>Древний аварийный светильник с долговечным аккумулятором.</VGE_AncientEmergencyLight_Orange.description>
+	<VGE_AncientEmergencyLight_Orange.label>древний аварийный сигнал</VGE_AncientEmergencyLight_Orange.label>
+	<VGE_AncientGravmine.description>Древнее и невероятно нестабильное взрывное устройство, предназначенное для космических боёв. Оно имеет большой радиус обнаружения, который активирует мощный взрыв при приближении.</VGE_AncientGravmine.description>
+	<VGE_AncientGravmine.label>древняя гравимина</VGE_AncientGravmine.label>
+	<VGE_AncientSignalJammer.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_AncientSignalJammer.comps.CompInspectString.inspectString>
+	<VGE_AncientSignalJammer.comps.CompLetterOnRevealed.label>Глушитель сигналов</VGE_AncientSignalJammer.comps.CompLetterOnRevealed.label>
+	<VGE_AncientSignalJammer.comps.CompLetterOnRevealed.text>Вы обнаружили древний глушитель сигналов, блокирующий взлёт любых кораблей в этом секторе. Уничтожьте его, чтобы снять блокировку и заполучить гравитационное ядро.</VGE_AncientSignalJammer.comps.CompLetterOnRevealed.text>
+	<VGE_AncientSignalJammer.description>Архаичная радиовещательная установка, излучающая высокочастотное поле помех, которое выводит из строя средства дальней связи и нарушает работу навигационных замков гравитационных кораблей. Пока она активна, запуск гравитационных кораблей или шаттлов из этой области невозможен, а использовать коммуникационные консоли нельзя. В ней содержится ценное гравиядро.</VGE_AncientSignalJammer.description>
+	<VGE_AncientSignalJammer.label>древний глушитель сигналов</VGE_AncientSignalJammer.label>
+	<VGE_AnticraftEmitter.description>Это большое энергетическое оружие, устанавливаемое на гравитационном корабле, которое испускает концентрированный режущий луч, способный прорезать броню и обшивку корпуса. Предназначено для борьбы с вражескими гравитационными кораблями на орбите, ведёт разрушительный непрерывный огонь. Для функционирования требуется подключённый терминал управления с оператором. Требует много энергии для стрельбы.</VGE_AnticraftEmitter.description>
+	<VGE_AnticraftEmitter.label>противокорабельный излучатель</VGE_AnticraftEmitter.label>
+	<VGE_Apparel_Astrorig.comps.CompApparelOxygenProvider.chargeNoun>ед.³ кислорода</VGE_Apparel_Astrorig.comps.CompApparelOxygenProvider.chargeNoun>
+	<VGE_Apparel_Astrorig.comps.CompApparelVerbOwner_Oxygen.chargeNoun>прыжок</VGE_Apparel_Astrorig.comps.CompApparelVerbOwner_Oxygen.chargeNoun>
+	<VGE_Apparel_Astrorig.description>Специализированный персональный ранцевый двигатель, разработанный для быстрого перемещения в условиях невесомости. Используя автономный запас кислорода для контролируемой тяги, он позволяет совершать прыжки на большие расстояния с высокой скоростью в космосе. Конструкция ранца устраняет штрафы за передвижение по космическому рельефу, хотя количество прыжков на большое расстояние ограничено запасом кислорода.</VGE_Apparel_Astrorig.description>
+	<VGE_Apparel_Astrorig.label>астрориг</VGE_Apparel_Astrorig.label>
+	<VGE_Apparel_Astrorig.verbs.jump.label>прыжок</VGE_Apparel_Astrorig.verbs.jump.label>
+	<VGE_Apparel_CombatVacsuit.description>Это сверхпрочный боевой скафандр, предназначенный для ведения боя в космическом вакууме. Многослойная усиленная обшивка обеспечивает превосходную защиту от баллистических атак по сравнению со стандартными вакуумными скафандрами. Хотя нейро-меметические ассистенты частично уменьшают объём и массу, этот костюм всё равно снижает скорость передвижения и манипулирования, хотя и менее значительно, чем стандартная модель.</VGE_Apparel_CombatVacsuit.description>
+	<VGE_Apparel_CombatVacsuit.label>боевой вакуумный скафандр</VGE_Apparel_CombatVacsuit.label>
+	<VGE_Apparel_CombatVacsuitHelmet.description>Это прочный усиленный шлем для боевого вакуумного скафандра. Он оснащён многослойной бронёй из пластали, встроенным компьютером состояния и превосходной защитой. Эффективно перерабатывает кислород, что позволяет работать в вакууме продолжительное время, хотя требуется периодическая повторная герметизация.</VGE_Apparel_CombatVacsuitHelmet.description>
+	<VGE_Apparel_CombatVacsuitHelmet.label>боевой вакуумный шлем</VGE_Apparel_CombatVacsuitHelmet.label>
+	<VGE_Apparel_DisposableOxygenPack.comps.CompApparelOxygenProvider.chargeNoun>ед.³ кислорода</VGE_Apparel_DisposableOxygenPack.comps.CompApparelOxygenProvider.chargeNoun>
+	<VGE_Apparel_DisposableOxygenPack.description>Одноразовый утилитарный пакет, содержащий запас сжатого кислорода. При использовании с одеждой с вакуумной герметизацией обеспечивает полную защиту от вакуума, подавая пригодный для дыхания воздух до исчерпания запасов. После использования или снятия упаковка повреждается, и баллон разрушается.</VGE_Apparel_DisposableOxygenPack.description>
+	<VGE_Apparel_DisposableOxygenPack.label>одноразовый кислородный баллон</VGE_Apparel_DisposableOxygenPack.label>
+	<VGE_AstrofireLauncher.comps.CompRefuelable.fuelGizmoLabel>Астротопливо</VGE_AstrofireLauncher.comps.CompRefuelable.fuelGizmoLabel>
+	<VGE_AstrofireLauncher.comps.CompRefuelable.fuelLabel>Астротопливо</VGE_AstrofireLauncher.comps.CompRefuelable.fuelLabel>
+	<VGE_AstrofireLauncher.comps.CompRefuelable.outOfFuelMessage>Нет ракет</VGE_AstrofireLauncher.comps.CompRefuelable.outOfFuelMessage>
+	<VGE_AstrofireLauncher.description>Компактная многоствольная ракетная платформа, которая выпускает залп из четырёх скоростных ракет, которые взрываются и несут боевую часть с астротопливом, поджигая поражённую территорию астра-огнём. Предназначена для быстрых и мощных ударов по незащищённым гравитационным кораблям и небронированным наземным силам. Для работы требуется подключённый терминал наведения с оператором. Питание осуществляется напрямую от гравидвигателя.</VGE_AstrofireLauncher.description>
+	<VGE_AstrofireLauncher.label>астрофаерная пусковая установка</VGE_AstrofireLauncher.label>
+	<VGE_AstrofuelPodLauncher.description>Компактный заправочный порт для запуска одной транспортной капсулы. Используя высокоэффективное астротопливо, эта пусковая установка значительно меньше традиционных конструкций. Пусковые установки могут запускать капсулы группами, но они должны быть расположены рядом друг с другом.</VGE_AstrofuelPodLauncher.description>
+	<VGE_AstrofuelPodLauncher.label>пусковая установка астротопливных капсул</VGE_AstrofuelPodLauncher.label>
+	<VGE_AuxiliaryAstrofuelTank.description>Это компактный астротопливный бак малого объёма, который обеспечивает подачу топлива для двигателей на гравилёте.</VGE_AuxiliaryAstrofuelTank.description>
+	<VGE_AuxiliaryAstrofuelTank.label>вспомогательный астротопливный бак</VGE_AuxiliaryAstrofuelTank.label>
+	<VGE_AuxiliaryOxygenTank.description>Компактный кислородный бак небольшого объёма, который подаёт кислород на насосы по всему гравитационному кораблю.</VGE_AuxiliaryOxygenTank.description>
+	<VGE_AuxiliaryOxygenTank.label>вспомогательный кислородный бак</VGE_AuxiliaryOxygenTank.label>
+	<VGE_DestroyedAstrofuelGenerator.description>Разрушенный астротопливный генератор, который когда-то был способен преобразовывать астротопливо в энергию.</VGE_DestroyedAstrofuelGenerator.description>
+	<VGE_DestroyedAstrofuelGenerator.label>разрушенный астротопливный генератор</VGE_DestroyedAstrofuelGenerator.label>
+	<VGE_DestroyedAstrofuelSynthesizer.description>Разрушенные остатки специализированной конструкции, которая когда-то перерабатывала химтопливо в высококачественное астротопливо. В настоящее время она не подключена к сети трубопроводов для астротоплива и ни к каким резервуарам с астротопливом и не может функционировать.</VGE_DestroyedAstrofuelSynthesizer.description>
+	<VGE_DestroyedAstrofuelSynthesizer.label>разрушенный синтезатор астротоплива</VGE_DestroyedAstrofuelSynthesizer.label>
+	<VGE_DestroyedAstropurifier.description>Это гравитехническое устройство, которое повышало точность и стабильность очистки астротоплива. Сейчас оно сломано и не подлежит ремонту.</VGE_DestroyedAstropurifier.description>
+	<VGE_DestroyedAstropurifier.label>разрушенный астроочиститель</VGE_DestroyedAstropurifier.label>
+	<VGE_DestroyedAuxiliaryAstrofuelTank.description>Этот компактный бак когда-то хранил астротопливо для двигателей, но он был разрушен. Его каркас всё ещё содержит материалы, пригодные для извлечения.</VGE_DestroyedAuxiliaryAstrofuelTank.description>
+	<VGE_DestroyedAuxiliaryAstrofuelTank.label>разрушенный вспомогательный астротопливный бак</VGE_DestroyedAuxiliaryAstrofuelTank.label>
+	<VGE_DestroyedAuxiliaryOxygenTank.description>Этот компактный бак когда-то снабжал гравилёт кислородом, но теперь он сломан и бесполезен. Из него всё ещё можно извлечь некоторую сталь.</VGE_DestroyedAuxiliaryOxygenTank.description>
+	<VGE_DestroyedAuxiliaryOxygenTank.label>разрушенный вспомогательный кислородный бак</VGE_DestroyedAuxiliaryOxygenTank.label>
+	<VGE_DestroyedCapacitorHarmonizer.description>Разрушенное устройство, которое балансировало и синхронизировало поток энергии между конденсаторами. Можно разобрать, чтобы вернуть часть ресурсов.</VGE_DestroyedCapacitorHarmonizer.description>
+	<VGE_DestroyedCapacitorHarmonizer.label>разрушенный гармонизатор конденсатора</VGE_DestroyedCapacitorHarmonizer.label>
+	<VGE_DestroyedCopilotConsole.description>Уничтоженная панель управления, которая когда-то поддерживала консоль пилота, теперь превратилась в лом.</VGE_DestroyedCopilotConsole.description>
+	<VGE_DestroyedCopilotConsole.label>уничтоженная консоль второго пилота</VGE_DestroyedCopilotConsole.label>
+	<VGE_DestroyedEngineeringConsole.description>Разрушенный интерфейс, который использовался для мониторинга состояния обслуживания всех компонентов гравитационного корабля. Можно использовать как лом.</VGE_DestroyedEngineeringConsole.description>
+	<VGE_DestroyedEngineeringConsole.label>разрушенная инженерная консоль</VGE_DestroyedEngineeringConsole.label>
+	<VGE_DestroyedFlightComputer.description>Это полностью разрушенный вычислительный блок, который использовался для оптимизации сбора гравиданных. Его можно разобрать, чтобы получить оставшиеся компоненты.</VGE_DestroyedFlightComputer.description>
+	<VGE_DestroyedFlightComputer.label>разрушенный бортовой компьютер</VGE_DestroyedFlightComputer.label>
+	<VGE_DestroyedFuelOptimizer.description>Разрушенный гравитационный модуль, который когда-то позволял более эффективно координировать подъём с помощью гравидвигателя и традиционных двигателей тяги. Теперь это просто лом.</VGE_DestroyedFuelOptimizer.description>
+	<VGE_DestroyedFuelOptimizer.label>разрушенный астротопливный оптимизатор</VGE_DestroyedFuelOptimizer.label>
+	<VGE_DestroyedGiantAstrofuelTank.description>Разрушенные остатки гигантского астротопливного бака, который когда-то использовался для снабжения топливом двигателей гравилёта. Его каркас всё ещё содержит материалы, пригодные для извлечения.</VGE_DestroyedGiantAstrofuelTank.description>
+	<VGE_DestroyedGiantAstrofuelTank.label>разрушенный гигантский астротопливный бак</VGE_DestroyedGiantAstrofuelTank.label>
+	<VGE_DestroyedGiantElectricThruster.description>Этот колоссальный двигатель когда-то приводил в движение массивные гравитационные корабли на орбите, но теперь он представляет собой груду искорёженного металла. Его внушительные размеры означают, что остаётся значительный объём пригодных для утилизации материалов.</VGE_DestroyedGiantElectricThruster.description>
+	<VGE_DestroyedGiantElectricThruster.label>разрушенный гигантский электрический двигатель</VGE_DestroyedGiantElectricThruster.label>
+	<VGE_DestroyedGiantThruster.description>Этот колоссальный двигатель когда-то приводил в движение массивные гравитационные корабли на орбите, но теперь представляет собой груду искорёженного металла. Его внушительные размеры означают наличие значительного количества пригодных для утилизации материалов.</VGE_DestroyedGiantThruster.description>
+	<VGE_DestroyedGiantThruster.label>разрушенный гигантский двигатель</VGE_DestroyedGiantThruster.label>
+	<VGE_DestroyedGiantWeaponPlatform.description>Остатки гигантской артиллерийской платформы орбитальной станции, искажённые и разрушенные после уничтожения оружия, которое она когда-то несла. Теперь используются только как лом.</VGE_DestroyedGiantWeaponPlatform.description>
+	<VGE_DestroyedGiantWeaponPlatform.label>разрушенная гигантская оружейная платформа</VGE_DestroyedGiantWeaponPlatform.label>
+	<VGE_DestroyedGravEngine.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_DestroyedGravEngine.comps.CompInspectString.inspectString>
+	<VGE_DestroyedGravEngine.description>Разрушенные остатки гравитационного двигателя корабля, которые больше не способны поднять судно. Похоже, что коллапс гравитационного поля не привёл к детонации, поэтому их всё ещё можно использовать для извлечения ценного гравиядра.</VGE_DestroyedGravEngine.description>
+	<VGE_DestroyedGravEngine.label>разрушенный гравитационный двигатель корабля</VGE_DestroyedGravEngine.label>
+	<VGE_DestroyedGravFieldAmplifier.description>Разрушенные остатки высокотехнологичного устройства ультратеха, которое когда-то значительно увеличивало размер и площадь постройки гравилёта. Основные системы полностью уничтожены, но из обломков всё ещё можно извлечь специализированный гравитационный сердечник.</VGE_DestroyedGravFieldAmplifier.description>
+	<VGE_DestroyedGravFieldAmplifier.label>разрушенный усилитель гравитационного поля</VGE_DestroyedGravFieldAmplifier.label>
+	<VGE_DestroyedGravcorePowerCell.description>Разрушенный генератор энергии, который когда-то мог пассивно собирать энергию гравитационных волн и усиливать соседние ячейки питания. Из него всё ещё можно извлечь некоторые ресурсы.</VGE_DestroyedGravcorePowerCell.description>
+	<VGE_DestroyedGravcorePowerCell.label>разрушенная ячейка питания с гравиядром</VGE_DestroyedGravcorePowerCell.label>
+	<VGE_DestroyedGravcorePowerCoil.description>Массивный гравитационный реактор, ныне полностью разрушенный, с деформированными и инертными усиленными катушками, может быть разобран на ценные компоненты.</VGE_DestroyedGravcorePowerCoil.description>
+	<VGE_DestroyedGravcorePowerCoil.label>разрушенный силовой катушку гравиядра</VGE_DestroyedGravcorePowerCoil.label>
+	<VGE_DestroyedGravheatAbsorber.description>Искажённый, обожжённый и неработоспособный специализированный теплопоглотитель, изначально использовавшийся для мгновенного охлаждения гравитационного двигателя, теперь бесполезен для своей основной функции из-за расплавленных внутренних систем и треснувшего защитного покрытия. Однако его корпус и компоненты из плотного экзотического металла всё ещё можно использовать повторно.</VGE_DestroyedGravheatAbsorber.description>
+	<VGE_DestroyedGravheatAbsorber.label>уничтоженный поглотитель гравитационного тепла</VGE_DestroyedGravheatAbsorber.label>
+	<VGE_DestroyedGravhulkEngine.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_DestroyedGravhulkEngine.comps.CompInspectString.inspectString>
+	<VGE_DestroyedGravhulkEngine.description>Огромная разрушенная туша двигателя гравхалка, больше не работает. Похоже, что коллапс гравитационного поля не привёл к детонации, поэтому его всё ещё можно использовать для извлечения ценного гравиядра.</VGE_DestroyedGravhulkEngine.description>
+	<VGE_DestroyedGravhulkEngine.label>разрушенный двигатель гравхалка</VGE_DestroyedGravhulkEngine.label>
+	<VGE_DestroyedGravjumperEngine.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_DestroyedGravjumperEngine.comps.CompInspectString.inspectString>
+	<VGE_DestroyedGravjumperEngine.description>Искалеченные останки двигателя гравипрыгающего аппарата, теперь бесполезные для коротких прыжков. Похоже, что коллапс гравитационного поля не привёл к детонации, поэтому их всё ещё можно использовать для извлечения ценного гравиядра.</VGE_DestroyedGravjumperEngine.description>
+	<VGE_DestroyedGravjumperEngine.label>разрушенный двигатель гравипрыгающего аппарата</VGE_DestroyedGravjumperEngine.label>
+	<VGE_DestroyedGravlift.description>Искалеченная развалина сложного стабилизирующего устройства. Основные двигатели расплавлены, а гравитационные демпферы разрушены, что делает его непригодным для полёта или обеспечения стабильности, однако масса экзотических металлов и компонентов может быть разобрана для получения ценных ресурсов.</VGE_DestroyedGravlift.description>
+	<VGE_DestroyedGravlift.label>разрушенный гравилифт</VGE_DestroyedGravlift.label>
+	<VGE_DestroyedGravlockTether.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_DestroyedGravlockTether.comps.CompInspectString.inspectString>
+	<VGE_DestroyedGravlockTether.description>Разрушенные остатки гравизамок-троса, который когда-то закреплял орбитальную станцию на месте. Основные системы стабилизации полностью разрушены, но его громоздкую раму всё ещё можно разобрать для получения ценных материалов для утилизации, включая гравиядро.</VGE_DestroyedGravlockTether.description>
+	<VGE_DestroyedGravlockTether.label>разрушенный гравизамок-трос</VGE_DestroyedGravlockTether.label>
+	<VGE_DestroyedGravlunchCloaker.description>Разрушенные остатки гравитационного маскировщика запуска, который когда-то скрывал энергетическую сигнатуру гравилёта. Хотя он больше не может скрывать сигнатуры запусков, его каркас и компоненты всё ещё можно использовать для извлечения ценных деталей.</VGE_DestroyedGravlunchCloaker.description>
+	<VGE_DestroyedGravlunchCloaker.label>разрушенный гравитационный маскировщик запуска</VGE_DestroyedGravlunchCloaker.label>
+	<VGE_DestroyedGravtechConsole.description>Интерфейс, используемый для анализа гравиданных, теперь разрушен и бесполезен. Экраны тёмные и треснувшие, а хрупкие компоненты для анализа гравиданных деформированы и неисправны. Сейчас это не более чем лом.</VGE_DestroyedGravtechConsole.description>
+	<VGE_DestroyedGravtechConsole.label>разрушенная гравитехническая консоль</VGE_DestroyedGravtechConsole.label>
+	<VGE_DestroyedGunnerSubpersonaCore.description>Разрушенное и инертное ядро орудийной системы гравилёта. Передовой процессорный блок, в котором когда-то размещалась специализированная боевая субперсона, треснут, а порты подключения ядра деформированы и бесполезны. Его можно использовать для извлечения некоторых сложных компонентов.</VGE_DestroyedGunnerSubpersonaCore.description>
+	<VGE_DestroyedGunnerSubpersonaCore.label>разрушенное ядро субперсоны стрелка</VGE_DestroyedGunnerSubpersonaCore.label>
+	<VGE_DestroyedIndustrialAstrofuelGenerator.description>Разрушенный промышленный астротопливный генератор промышленного размера, который когда-то был способен преобразовывать астротопливо в энергию.</VGE_DestroyedIndustrialAstrofuelGenerator.description>
+	<VGE_DestroyedIndustrialAstrofuelGenerator.label>разрушенный промышленный астротопливный генератор</VGE_DestroyedIndustrialAstrofuelGenerator.label>
+	<VGE_DestroyedLargeChemfuelTank.description>Разрушенные остатки массивного бака для астротоплива, который когда-то использовался для снабжения топливом двигателей гравилёта. Его каркас всё ещё содержит материалы, пригодные для извлечения.</VGE_DestroyedLargeChemfuelTank.description>
+	<VGE_DestroyedLargeChemfuelTank.label>разрушенный большой бак астротоплива</VGE_DestroyedLargeChemfuelTank.label>
+	<VGE_DestroyedLargeElectricThruster.description>Этот мощный двигатель когда-то продвигал гравитационные корабли в космосе, но теперь он сломан. Даже будучи разрушенным, он содержит некоторое количество полезных материалов для утилизации.</VGE_DestroyedLargeElectricThruster.description>
+	<VGE_DestroyedLargeElectricThruster.label>разрушенный большой электрический двигатель</VGE_DestroyedLargeElectricThruster.label>
+	<VGE_DestroyedLargeHeatsink.description>Этот большой радиатор охлаждения когда-то охлаждал системы гравилёта, но он сгорел. Из обломков всё ещё можно извлечь некоторую сталь.</VGE_DestroyedLargeHeatsink.description>
+	<VGE_DestroyedLargeHeatsink.label>разрушенный большой радиатор охлаждения</VGE_DestroyedLargeHeatsink.label>
+	<VGE_DestroyedLargeOxygenTank.description>Этот массивный бак когда-то поддерживал жизнеобеспечение гравилёта, но теперь он повреждён и бесполезен. Его огромная конструкция всё ещё может дать большое количество металлолома.</VGE_DestroyedLargeOxygenTank.description>
+	<VGE_DestroyedLargeOxygenTank.label>разрушенный большой кислородный бак</VGE_DestroyedLargeOxygenTank.label>
+	<VGE_DestroyedLargeWeaponPlatform.description>Остатки большой артиллерийской платформы гравилёта, искалеченные и разрушенные после уничтожения оружия, которое она когда-то несла. Теперь служит только в качестве лома.</VGE_DestroyedLargeWeaponPlatform.description>
+	<VGE_DestroyedLargeWeaponPlatform.label>разрушенная большая оружейная платформа</VGE_DestroyedLargeWeaponPlatform.label>
+	<VGE_DestroyedLifeSupportSystem.description>Разрушенное устройство, которое когда-то перерабатывало собранные водоросли в пригодный для дыхания кислород. Компоненты преобразования повреждены, и оно больше не подает газ в кислородную сеть.</VGE_DestroyedLifeSupportSystem.description>
+	<VGE_DestroyedLifeSupportSystem.label>разрушенный оксигенератор водорослей</VGE_DestroyedLifeSupportSystem.label>
+	<VGE_DestroyedMaintenanceHub.description>Полностью разрушенная система, которая использовалась для оптимизации и автоматизации рутинных процессов на гравилёте. Может быть разобрана для получения некоторых ресурсов.</VGE_DestroyedMaintenanceHub.description>
+	<VGE_DestroyedMaintenanceHub.label>разрушенный сервисный центр</VGE_DestroyedMaintenanceHub.label>
+	<VGE_DestroyedMediumWeaponPlatform.description>Остатки артиллерийской платформы среднего гравилёта, искажённые и разрушенные после уничтожения оружия, которое она когда-то несла. Теперь используются только в качестве металлолома.</VGE_DestroyedMediumWeaponPlatform.description>
+	<VGE_DestroyedMediumWeaponPlatform.label>разрушенная средняя оружейная платформа</VGE_DestroyedMediumWeaponPlatform.label>
+	<VGE_DestroyedOxygenReclaimer.description>Это сломанное устройство, которое извлекало следы кислорода из окружающих газов. Сейчас оно не подлежит ремонту, можно разобрать на металлолом.</VGE_DestroyedOxygenReclaimer.description>
+	<VGE_DestroyedOxygenReclaimer.label>уничтоженный кислородный регенератор</VGE_DestroyedOxygenReclaimer.label>
+	<VGE_DestroyedPilotBridge.description>Остатки интерфейса управления гравихалка, разбитый и бесполезный для пилотирования, но всё ещё содержащий пригодный для переработки металлолом.</VGE_DestroyedPilotBridge.description>
+	<VGE_DestroyedPilotBridge.label>разрушенный пилотский мост</VGE_DestroyedPilotBridge.label>
+	<VGE_DestroyedPilotCockpit.description>Остатки интерфейса управления гравипрыгуна, разбитый и бесполезный для пилотирования, но всё ещё содержащий пригодный для переработки металлолом.</VGE_DestroyedPilotCockpit.description>
+	<VGE_DestroyedPilotCockpit.label>разрушенная кабина пилота</VGE_DestroyedPilotCockpit.label>
+	<VGE_DestroyedPilotConsole.description>Остатки интерфейса управления гравициклом, разрушенные и бесполезные для пилотирования, но всё ещё содержащие пригодный для переработки металлолом.</VGE_DestroyedPilotConsole.description>
+	<VGE_DestroyedPilotConsole.label>разрушенная пилотская консоль</VGE_DestroyedPilotConsole.label>
+	<VGE_DestroyedSmallElectricThruster.description>Этот двигатель когда-то приводил в движение гравитационный корабль, но теперь он разрушен и непригоден к использованию. Можно всё ещё извлечь металлические обломки и компоненты.</VGE_DestroyedSmallElectricThruster.description>
+	<VGE_DestroyedSmallElectricThruster.label>разрушенный малый электрический двигатель</VGE_DestroyedSmallElectricThruster.label>
+	<VGE_DestroyedSmallWeaponPlatform.description>Остатки небольшой артиллерийской платформы гравилёта, скрученные и разрушенные после уничтожения оружия, которое она когда-то несла. Теперь служит только в качестве металлолома.</VGE_DestroyedSmallWeaponPlatform.description>
+	<VGE_DestroyedSmallWeaponPlatform.label>разрушенная малая оружейная платформа</VGE_DestroyedSmallWeaponPlatform.label>
+	<VGE_DestroyedTargetingConsole.description>Уничтоженные остатки большой консоли наведения. Её экраны треснувшие и тёмные, а чувствительные механизмы прицеливания деформированы и не функционируют. Теперь это просто лом.</VGE_DestroyedTargetingConsole.description>
+	<VGE_DestroyedTargetingConsole.label>уничтоженная консоль наведения</VGE_DestroyedTargetingConsole.label>
+	<VGE_DestroyedTargetingTerminal.description>Разрушенные остатки терминала наведения. Его экраны треснули и потемнели, а чувствительные механизмы прицеливания деформированы и не работают. Теперь это просто лом.</VGE_DestroyedTargetingTerminal.description>
+	<VGE_DestroyedTargetingTerminal.label>разрушенный терминал наведения</VGE_DestroyedTargetingTerminal.label>
+	<VGE_DestroyedWarComputer.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_DestroyedWarComputer.comps.CompInspectString.inspectString>
+	<VGE_DestroyedWarComputer.description>Разрушенные остатки военного компьютера. Его продвинутые системы тактической обработки отключены и полностью не функционируют. Хотя устройство неремонтопригодно, в корпусе ядра находится ценный неповреждённый гравитационный сердечник, который всё ещё можно извлечь.</VGE_DestroyedWarComputer.description>
+	<VGE_DestroyedWarComputer.label>разрушенный военный компьютер</VGE_DestroyedWarComputer.label>
+	<VGE_EggSac.description>Это слизистый мешок, в котором находится экзочервь. Процесс вынашивания личинки создаёт слабое биолюминесцентное свечение.</VGE_EggSac.description>
+	<VGE_EggSac.label>яйцевой мешок экзочервя</VGE_EggSac.label>
+	<VGE_EmergencyGenerator.comps.CompInteractable_EmergencyGravshipGenerator.jobString>запустить аварийный генератор гравикорабля</VGE_EmergencyGenerator.comps.CompInteractable_EmergencyGravshipGenerator.jobString>
+	<VGE_EmergencyGenerator.comps.CompInteractable_EmergencyGravshipGenerator.onCooldownString>нестабилен</VGE_EmergencyGenerator.comps.CompInteractable_EmergencyGravshipGenerator.onCooldownString>
+	<VGE_EmergencyGenerator.description>Аварийный источник питания, способный полностью обеспечить энергией гравитационный корабль путём регулировки выходной мощности в соответствии со спросом. Он предназначен для использования в чрезвычайных ситуациях, поскольку при достижении максимальной мощности всегда вызывает критическую поломку и детонацию электромагнитного импульса. Способен выдавать до 50 000 Вт/д до поломки.</VGE_EmergencyGenerator.description>
+	<VGE_EmergencyGenerator.label>аварийный гравитационный генератор корабля</VGE_EmergencyGenerator.label>
+	<VGE_EnemyAlgaeOxygenator.description>Жизненно важное устройство, которое перерабатывает собранную окси-водоросль в пригодный для дыхания кислород. Превращает биомассу в газ и закачивает его в кислородную сеть для снабжения герметичных помещений и оборудования.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Однако его можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyAlgaeOxygenator.description>
+	<VGE_EnemyAlgaeOxygenator.label>кислородный генератор для водорослей-врагов</VGE_EnemyAlgaeOxygenator.label>
+	<VGE_EnemyAnticraftBeam.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_EnemyAnticraftBeam.comps.CompInspectString.inspectString>
+	<VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.label>Лучевой излучатель</VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.label>
+	<VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.text>Вы обнаружили противокорабельный лучевой излучатель. Это сокрушительное орбитальное орудие способно распылить любой гравикорабль. Уничтожьте его, чтобы обезопасить воздушное пространство и завладеть гравитационным ядром.</VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.text>
+	<VGE_EnemyAnticraftBeam.description>Это массивное противокорабельное лучевое оружие, предназначенное для уничтожения летательных аппаратов, но также способное вести огонь по поверхности из космоса. Корабли, использующие ультратехнологичные глушилки сигналов, могут задержать наведение этих орудий.  Это конкретное устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё ещё можно уничтожить, чтобы получить ценные ресурсы, включая гравиядро.</VGE_EnemyAnticraftBeam.description>
+	<VGE_EnemyAnticraftBeam.label>вражеский противокорабельный луч</VGE_EnemyAnticraftBeam.label>
+	<VGE_EnemyAnticraftCaster.description>Это энергетическое оружие средней мощности, устанавливаемое на гравитационном корабле, которое выпускает короткие и резкие очереди режущего луча с хирургической точностью. Разработано для пробивания отверстий в критически важных системах — оно жертвует продолжительным подавлением ради быстрых и точных ударов. Получает питание напрямую от гравидвигателя и не требует подключённого терминала для работы.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Его всё ещё можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyAnticraftCaster.description>
+	<VGE_EnemyAnticraftCaster.label>вражеский противокорабельный излучатель</VGE_EnemyAnticraftCaster.label>
+	<VGE_EnemyAstrofuelSynthesizer.description>Специализированная структура, которая перерабатывает химтопливо в высококачественное астротопливо.\n\nЭто устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё ещё можно разобрать для получения ценных ресурсов.</VGE_EnemyAstrofuelSynthesizer.description>
+	<VGE_EnemyAstrofuelSynthesizer.label>вражеский синтезатор астротоплива</VGE_EnemyAstrofuelSynthesizer.label>
+	<VGE_EnemyGaussBombard.description>Тяжёлая электромагнитная пусковая установка с низкой скорострельностью, которая выпускает залпы из двух кинетических ударников. Предназначена для бомбардировки объектов, обозначенных системой орбитальной бомбардировки.\n\nЭто устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё ещё можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyGaussBombard.description>
+	<VGE_EnemyGaussBombard.label>вражеская гауссовка (гаусс-бомбарда)</VGE_EnemyGaussBombard.label>
+	<VGE_EnemyGaussCannon.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_EnemyGaussCannon.comps.CompInspectString.inspectString>
+	<VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.label>Гаусс-пушка</VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.label>
+	<VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.text>Вы обнаружили гаусс-пушку — сокрушительное орудие орбитальной артиллерии. Уничтожьте её, чтобы устранить угрозу и получить гравитационное ядро.</VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.text>
+	<VGE_EnemyGaussCannon.description>Это массивная одноствольная противокорабельная пушка, которая использует мощные электромагниты для запуска больших металлических дротиков на экстремальных скоростях. Несмотря на свою мощь, корабли, оснащённые ультрасовременными глушилками сигналов, могут временно парализовать её системы прицеливания, делая их неспособными к стрельбе во время сбоя.  Это устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё ещё можно уничтожить, чтобы получить ценные ресурсы, включая гравиядро.</VGE_EnemyGaussCannon.description>
+	<VGE_EnemyGaussCannon.label>вражеская гауссовка</VGE_EnemyGaussCannon.label>
+	<VGE_EnemyGaussGun.description>Это небольшая одноствольная электромагнитная пушка, которая запускает плотные урановые снаряды на экстремальных скоростях. Предназначена как для локальных бомбардировок, так и для сражений на средних дистанциях, также может поражать другие гравитационные корабли на орбите. Получает питание напрямую от гравидвигателя и не требует подключённого терминала для работы.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Его всё ещё можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyGaussGun.description>
+	<VGE_EnemyGaussGun.label>вражеская гауссовка</VGE_EnemyGaussGun.label>
+	<VGE_EnemyGaussHowitzer.description>Это трёхствольное электромагнитное артиллерийское орудие, стреляющее плотными урановыми снарядами на высокой скорости. Предназначено как для локальных бомбардировок, так и для ведения огня на дальние дистанции, может также поражать гравитационные корабли на орбите. Питание получает напрямую от гравидвигателя и не требует подключённого терминала для функционирования.\n\nЭто устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё ещё можно разобрать для получения ценных ресурсов.</VGE_EnemyGaussHowitzer.description>
+	<VGE_EnemyGaussHowitzer.label>гауссовка врага</VGE_EnemyGaussHowitzer.label>
+	<VGE_EnemyGiantThruster.description>Массивный усиленный астротопливный двигатель, изготовленный из продвинутых сплавов и сверхплотной обшивки из вакстоуна. Он значительно увеличивает дальность действия и максимальный размер гравилёта.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Однако его можно разобрать для получения ценных ресурсов.</VGE_EnemyGiantThruster.description>
+	<VGE_EnemyGiantThruster.label>вражеский гигантский двигатель тяги</VGE_EnemyGiantThruster.label>
+	<!-- EN: Seized. -->
+	<VGE_EnemyGravEngine.comps.CompFleetCapturableEngine.hackedInspectString>Захвачен.</VGE_EnemyGravEngine.comps.CompFleetCapturableEngine.hackedInspectString>
+	<!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+	<VGE_EnemyGravEngine.comps.CompFleetCapturableEngine.hackedMessage>{HACKER_labelShort} завершил взлом {SUBJECT_labelNoParenthesisDef}.</VGE_EnemyGravEngine.comps.CompFleetCapturableEngine.hackedMessage>
+	<!-- EN: Hack to seize the ship. -->
+	<VGE_EnemyGravEngine.comps.CompFleetCapturableEngine.notHackedInspectString>Взломать, чтобы захватить корабль.</VGE_EnemyGravEngine.comps.CompFleetCapturableEngine.notHackedInspectString>
+	<VGE_EnemyGravEngine.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_EnemyGravEngine.comps.CompInspectString.inspectString>
+	<VGE_EnemyGravEngine.comps.CompLetterOnRevealed.label>Двигатель гравикорабля</VGE_EnemyGravEngine.comps.CompLetterOnRevealed.label>
+	<VGE_EnemyGravEngine.comps.CompLetterOnRevealed.text>Вы обнаружили двигатель вражеского гравикорабля. Уничтожьте его, чтобы забрать гравитационное ядро и навсегда лишить судно подвижности.</VGE_EnemyGravEngine.comps.CompLetterOnRevealed.text>
+	<VGE_EnemyGravEngine.description>Ультратехнологичное сердце гравилёта. Гравитационный двигатель создаёт подъёмную силу, инвертируя и усиливая эффект гравитации в окружающем его поле. Этот двигатель может поднимать вверх, но не производит поступательной тяги.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Его всё ещё можно разобрать, чтобы получить ценные ресурсы, включая гравиядро.</VGE_EnemyGravEngine.description>
+	<VGE_EnemyGravEngine.label>двигатель гравилёта-врага</VGE_EnemyGravEngine.label>
+	<VGE_EnemyGravFieldAmplifier.description>Это передовое ультратехнологичное устройство, которое значительно увеличивает размер гравкорабля. Оно расширяет область, в которой можно построить подчинённую структуру, и увеличивает количество подчинённых структур, которые может поддерживать гравкорабль.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Однако его всё равно можно разобрать для получения ценных ресурсов.</VGE_EnemyGravFieldAmplifier.description>
+	<VGE_EnemyGravFieldAmplifier.label>усилитель гравитационного поля врага</VGE_EnemyGravFieldAmplifier.label>
+	<VGE_EnemyGravFieldExtender.description>Ультратехнологичное устройство, используемое для увеличения размера гравитационного корабля. Оно расширяет область, в которой можно построить вспомогательную структуру, и увеличивает количество поддерживаемой кораблём вспомогательной структуры.\n\nЭто устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё ещё можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyGravFieldExtender.description>
+	<VGE_EnemyGravFieldExtender.label>расширитель гравитационного поля врага</VGE_EnemyGravFieldExtender.label>
+	<VGE_EnemyGravhulkEngine.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_EnemyGravhulkEngine.comps.CompInspectString.inspectString>
+	<VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.label>Двигатель гравихалка</VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.label>
+	<VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.text>Вы обнаружили двигатель вражеского гравихалка. Разрушьте его, чтобы получить гравитационное ядро и навсегда обездвижить это колоссальное судно.</VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.text>
+	<VGE_EnemyGravhulkEngine.description>Гравхалк — это колоссальный класс гравилёта, созданный для перевозки целых мегаколоний, орбитальных платформ или мобильных городских ядер по небесам планеты. Гравитационный двигатель создаёт подъёмную силу, инвертируя и усиливая эффект гравитации в окружающем его поле. Этот двигатель может поднимать вверх, но не создаёт поступательной тяги. Он не может функционировать вдали от сильного гравитационного поля, такого как планета, поэтому бесполезен для межпланетных путешествий.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Однако его можно разобрать, чтобы получить ценные ресурсы, включая гравиядро.</VGE_EnemyGravhulkEngine.description>
+	<VGE_EnemyGravhulkEngine.label>двигатель гравихалка (врага)</VGE_EnemyGravhulkEngine.label>
+	<!-- EN: Seized. -->
+	<VGE_EnemyGravjumperEngine.comps.CompFleetCapturableEngine.hackedInspectString>Захвачен.</VGE_EnemyGravjumperEngine.comps.CompFleetCapturableEngine.hackedInspectString>
+	<!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+	<VGE_EnemyGravjumperEngine.comps.CompFleetCapturableEngine.hackedMessage>{HACKER_labelShort} завершил взлом {SUBJECT_labelNoParenthesisDef}.</VGE_EnemyGravjumperEngine.comps.CompFleetCapturableEngine.hackedMessage>
+	<!-- EN: Hack to seize the ship. -->
+	<VGE_EnemyGravjumperEngine.comps.CompFleetCapturableEngine.notHackedInspectString>Взломать, чтобы захватить корабль.</VGE_EnemyGravjumperEngine.comps.CompFleetCapturableEngine.notHackedInspectString>
+	<VGE_EnemyGravjumperEngine.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_EnemyGravjumperEngine.comps.CompInspectString.inspectString>
+	<VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.label>Двигатель гравипрыгуна</VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.label>
+	<VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.text>Вы обнаружили двигатель вражеского гравипрыгуна. Уничтожьте его, чтобы заполучить гравитационное ядро и навсегда лишить корабль возможности передвигаться.</VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.text>
+	<VGE_EnemyGravjumperEngine.description>Компактный гравитационный двигатель, предназначенный для коротких прыжков в атмосфере планеты. Двигатель гравиджампера создаёт кратковременное локальное искажение гравитационного потока, обеспечивая быстрый вертикальный подъём, но не создаёт поступательной тяги. Он не может работать далеко от сильного гравитационного поля, такого как планета, поэтому бесполезен для межпланетных путешествий.\n\nЭто устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё ещё можно разобрать, чтобы получить ценные ресурсы, включая гравиядро.</VGE_EnemyGravjumperEngine.description>
+	<VGE_EnemyGravjumperEngine.label>двигатель гравиджампера врага</VGE_EnemyGravjumperEngine.label>
+	<VGE_EnemyGravlockTether.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_EnemyGravlockTether.comps.CompInspectString.inspectString>
+	<VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.label>Гравизахват</VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.label>
+	<VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.text>Вы обнаружили вражеский гравизахват, удерживающий орбитальную базу на позиции. Уничтожьте его, чтобы забрать гравитационное ядро.</VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.text>
+	<VGE_EnemyGravlockTether.description>Гравилок-стяжка — это основной блок стабилизации орбитальной станции, закрепляющий её в фиксированном положении. Это специализированная модификация двигателя гравихалка, устройство генерирует стабилизированное гравитационное поле для поддержания орбитальной траектории станции.\n\nЭто устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё ещё можно разобрать, чтобы получить ценные ресурсы, включая гравиядро.</VGE_EnemyGravlockTether.description>
+	<VGE_EnemyGravlockTether.label>гравилок-стяжка врага</VGE_EnemyGravlockTether.label>
+	<VGE_EnemyGravshipAutocannonTurret.description>Компактная автоматическая турель, устанавливаемая на гравитационный корабль. Снаряды большого калибра наносят большой урон на значительные дистанции, но, несмотря на эффективность, ствол необходимо восстанавливать после интенсивного использования. Она не может стрелять по целям в непосредственной близости и может взорваться при повреждении.\n\nЭто устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё ещё можно разобрать для получения ценных ресурсов.</VGE_EnemyGravshipAutocannonTurret.description>
+	<VGE_EnemyGravshipAutocannonTurret.label>вражеская гравитационная корабельная автоматическая турель</VGE_EnemyGravshipAutocannonTurret.label>
+	<VGE_EnemyGravshipLight_red.description>Древний светильник с долговечным аккумулятором.</VGE_EnemyGravshipLight_red.description>
+	<VGE_EnemyGravshipLight_red.label>вражеский гравитационный корабль (свет)</VGE_EnemyGravshipLight_red.label>
+	<VGE_EnemyGravshipMinigunTurret.description>Это компактная тяжёлая автоматическая турель, устанавливаемая на гравитационный корабль. Её многоствольный механизм ведёт непрерывный огонь на высокой скорости, уничтожая слабо бронированные цели на средней дистанции. При повреждении может взорваться.\n\nЭто устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё равно можно разобрать для получения ценных ресурсов.</VGE_EnemyGravshipMinigunTurret.description>
+	<VGE_EnemyGravshipMinigunTurret.label>вражеская гравитационная корабельная миниган-турель</VGE_EnemyGravshipMinigunTurret.label>
+	<VGE_EnemyGravshipUraniumSlugTurret.description>Это компактная турельная установка для гравилёта, предназначенная для пробития брони. Её сверхплотные урановые снаряды способны пробить тяжёлую броню, но после использования требуется загрузка новых урановых снарядов. Более эффективна по сравнению с наземной версией, расходует меньше снарядов на выстрел. Обладает более высокой точностью на больших дистанциях и не может стрелять в упор. Может взорваться при повреждении.\n\nЭто устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё равно можно разобрать для получения ценных ресурсов.</VGE_EnemyGravshipUraniumSlugTurret.description>
+	<VGE_EnemyGravshipUraniumSlugTurret.label>вражеская гравитационная туре ль с урановыми снарядами</VGE_EnemyGravshipUraniumSlugTurret.label>
+	<VGE_EnemyJavelinLauncher.description>Это тяжёлая многоствольная ракетная платформа, которая выпускает 12 управляемых дротиков на астротопливе дальнего действия. Предназначена для нанесения массированных ударов по наземным целям и гравитационным кораблям на орбите. Получает питание непосредственно от гравидвигателя и не требует подключённого терминала для работы.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Однако его можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyJavelinLauncher.description>
+	<VGE_EnemyJavelinLauncher.label>пусковая установка «вражеских дротиков»</VGE_EnemyJavelinLauncher.label>
+	<VGE_EnemyJavelinPod.description>Это компактная многоствольная ракетная платформа, запускающая залп из шести управляемых дротиков на астротопливе. Предназначена для быстрых и мощных ударов по незащищённым гравитационным кораблям и небронированным наземным силам. Питание получает напрямую от гравидвигателя и не требует подключённого терминала для работы.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Его всё ещё можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyJavelinPod.description>
+	<VGE_EnemyJavelinPod.label>вражеский контейнер с дротиками</VGE_EnemyJavelinPod.label>
+	<VGE_EnemyLargeShieldGenerator.description>Это крупномасштабное защитное устройство, которое может защитить гравилёт. Оно модулирует гравитационное поле для создания кратковременной поверхности с импульсным отталкивателем, блокирующей снаряды. Работает против обычных выстрелов и миномётных снарядов. Те, кто находится внутри, всё ещё могут стрелять наружу. Перед использованием необходимо зарядить.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Его можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyLargeShieldGenerator.description>
+	<VGE_EnemyLargeShieldGenerator.label>большой генератор вражеского щита</VGE_EnemyLargeShieldGenerator.label>
+	<VGE_EnemyLargeThruster.description>Передовой астротопливный двигатель с термостойким вакстоуновым вкладышем. Он значительно увеличивает дальность действия и максимальный размер гравилёта.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Его всё ещё можно разобрать для получения ценных ресурсов.</VGE_EnemyLargeThruster.description>
+	<VGE_EnemyLargeThruster.label>большой вражеский двигатель тяги</VGE_EnemyLargeThruster.label>
+	<VGE_EnemyOxygenPump.description>Устройство, подключённое к сети жизнеобеспечения гравилёта. Оно поддерживает в помещениях тепло и давление.</VGE_EnemyOxygenPump.description>
+	<VGE_EnemyOxygenPump.label>вражеский кислородный насос</VGE_EnemyOxygenPump.label>
+	<VGE_EnemyPilotBridge.description>Интерфейс, который позволяет запускать и пилотировать гравхулк. Питание поступает прямо от гравитационного двигателя.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Однако его можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyPilotBridge.description>
+	<VGE_EnemyPilotBridge.label>вражеский пилотский мостик</VGE_EnemyPilotBridge.label>
+	<VGE_EnemyPilotCockpit.description>Интерфейс, который позволяет запускать гравитационный прыгун и управлять им. Питание поступает напрямую от гравидвигателя.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Однако его можно разобрать для получения ценных ресурсов.</VGE_EnemyPilotCockpit.description>
+	<VGE_EnemyPilotCockpit.label>кабина пилота врага</VGE_EnemyPilotCockpit.label>
+	<VGE_EnemyPilotConsole.description>Интерфейс, который позволяет запускать и пилотировать гравитационный корабль. Питание поступает напрямую от гравидвигателя.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Однако его можно разобрать для получения ценных ресурсов.</VGE_EnemyPilotConsole.description>
+	<VGE_EnemyPilotConsole.label>консоль пилота-врага</VGE_EnemyPilotConsole.label>
+	<VGE_EnemyPointDefenseTurret.description>Специализированная оборонительная турель, созданная исключительно для гравитационных кораблей. Она перехватывает взрывные снаряды и входящие десантные капсулы в пределах своего защитного радиуса, но не может поражать наземные цели. Вероятность перехвата зависит от скорости цели.\n\nЭто устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё ещё можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyPointDefenseTurret.description>
+	<VGE_EnemyPointDefenseTurret.label>турельная оборонительная установка для защиты точки</VGE_EnemyPointDefenseTurret.label>
+	<VGE_EnemyShieldGenerator.description>Это защитное устройство, которое может защитить гравилёт. Оно модулирует гравитационное поле для создания кратковременной отталкивающей поверхности, блокирующей снаряды. Работает против обычных выстрелов и миномётных снарядов. Те, кто находится внутри, всё ещё могут стрелять наружу. Перед использованием его необходимо зарядить.\n\nЭто конкретное устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё равно можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyShieldGenerator.description>
+	<VGE_EnemyShieldGenerator.label>генератор вражеского щита</VGE_EnemyShieldGenerator.label>
+	<VGE_EnemySignalJammer.description>Это усовершенствованный комплекс постановки помех, который нарушает работу сигналов наведения, предотвращая развёртывание гравитационных кораблей и десантных капсул в непосредственной близости. Данное устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё равно можно разобрать для получения ценных ресурсов.</VGE_EnemySignalJammer.description>
+	<VGE_EnemySignalJammer.label>глушитель вражеских сигналов</VGE_EnemySignalJammer.label>
+	<VGE_EnemySmallThruster.description>Это астротопливный двигатель, который увеличивает дальность действия и максимальный размер гравилёта.\n\nЭто устройство принадлежит врагу и не может быть расшифровано или разблокировано. Его всё ещё можно разобрать для получения ценных ресурсов.</VGE_EnemySmallThruster.description>
+	<VGE_EnemySmallThruster.label>малый двигатель врага</VGE_EnemySmallThruster.label>
+	<VGE_EnemyTargetingConsole.description>Это большая консоль наведения на врага, отвечающая за калибровку последовательности перезарядки близлежащих артиллерийских орудий гравилёта.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Однако его можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyTargetingConsole.description>
+	<VGE_EnemyTargetingConsole.label>консоль наведения на врага</VGE_EnemyTargetingConsole.label>
+	<VGE_EnemyTargetingTerminal.description>Терминал управления врагом, отвечающий за калибровку артиллерийских турелей гравилёта поблизости.\n\nЭто устройство принадлежит врагу, его нельзя расшифровать или разблокировать. Однако его можно разобрать, чтобы получить ценные ресурсы.</VGE_EnemyTargetingTerminal.description>
+	<VGE_EnemyTargetingTerminal.label>терминал наведения на врага</VGE_EnemyTargetingTerminal.label>
+	<VGE_EscapePod.description>Спасательная капсула, устанавливаемая на полу, предварительно заправленная топливом для однократного использования, предназначенная для быстрой эвакуации одного колониста вместе с тем снаряжением, которое у него оказалось при себе в тот момент. Капсула запускается немедленно после того, как член экипажа входит в неё, и спускается прямо к поверхности. Должна быть размещена на гравикорабельной конструкции. Работает только на орбите.</VGE_EscapePod.description>
+	<VGE_EscapePod.label>спасательная капсула</VGE_EscapePod.label>
+	<VGE_ExoHive_Building.description>Улей гигантских насекомых экзогенной линии. При активации со временем будет порождать дополнительных насекомых и ульи, а также ценное насекомое желе. Может иногда перемещаться и сражаться при угрозе.</VGE_ExoHive_Building.description>
+	<VGE_ExoHive_Building.label>экзоулей</VGE_ExoHive_Building.label>
+	<VGE_Exohive.description>Это массивный мобильный улей гигантских насекомых экзогенолинии, движимый согласованными усилиями многочисленных эксирмов. При достаточной угрозе вся структура оживает, чтобы активно защищаться, атакуя ближайших врагов.</VGE_Exohive.description>
+	<VGE_Exohive.label>движущийся экзоулей</VGE_Exohive.label>
+	<VGE_Exohive.tools.mouths.label>пасти</VGE_Exohive.tools.mouths.label>
+	<VGE_Exohive.tools.shell.label>панцирь</VGE_Exohive.tools.shell.label>
+	<VGE_Exoleech.description>Экзопиявка — это биоинженерное инсектоидное существо размером примерно с медведя, адаптированное к выживанию в ледяном вакууме космоса. У неё невероятно острый рот, способный наносить значительный урон в бою. Несмотря на то что она хорошо защищена толстым хитиновым панцирем и смертоносна в ближнем бою, на открытой местности она довольно медлительна.</VGE_Exoleech.description>
+	<VGE_Exoleech.label>экзопиявка</VGE_Exoleech.label>
+	<VGE_Exoleech.tools.bitejaw.label>челюсти</VGE_Exoleech.tools.bitejaw.label>
+	<VGE_Exoleech.tools.head.label>голова</VGE_Exoleech.tools.head.label>
+	<VGE_Exopede.description>Большое биоинженерное инсектоидное существо размером примерно с оленя. Экзопед имеет тяжёлую броню и приспособлен для выживания в ледяном вакууме космоса, выполняет функции рабочего средней касты в улье, выполняя большинство задач и защищая улей своими мощными конечностями. Несмотря на мощную защиту и опасность в бою, его передвижение относительно медленное на открытой местности.</VGE_Exopede.description>
+	<VGE_Exopede.label>экзопед</VGE_Exopede.label>
+	<VGE_Exopede.tools.head.label>голова</VGE_Exopede.tools.head.label>
+	<VGE_Exopede.tools.head_claw.label>головная клешня</VGE_Exopede.tools.head_claw.label>
+	<VGE_Exoworm.description>Большой генетически модифицированный червеобразный инсектоид, приспособленный к выживанию в космическом вакууме. Когда-то он был рабочей кастой искусственной экосистемы, созданной для борьбы с нашествиями механироидов, но теперь его часто можно встретить без своих более смертоносных собратьев-инсектоидов. Тем не менее, благодаря своему размеру и способности быстро регенерировать тело, он остаётся выносливым и опасным противником в бою. Это эусоциальное существо, оно не может размножаться индивидуально.</VGE_Exoworm.description>
+	<VGE_Exoworm.label>экзочервь</VGE_Exoworm.label>
+	<VGE_Exoworm.tools.head.label>голова</VGE_Exoworm.tools.head.label>
+	<VGE_Exoworm.tools.mandibles.label>жвалы</VGE_Exoworm.tools.mandibles.label>
+	<VGE_ExowormCocoon.description>Стазисный кокон, содержащий экзочервя.\n\nВ неблагоприятных условиях насекомые иногда формируют стазисные коконы и зарываются под землёй. Такие коконы защищают насекомых от огня, экстремальных температур и других угроз на протяжении многих лет.\n\nЗагрязняющие вещества могут стимулировать коконы и заставить их всплыть на поверхность, а сильные загрязнители могут привлечь коконы с больших расстояний.\n\nЕсли кокон не потревожить, он ничего не делает. Если же кокон потревожить или разрушить, насекомое внутри проснётся и нападёт, активировав при этом другие ближайшие коконы.</VGE_ExowormCocoon.description>
+	<VGE_ExowormCocoon.label>экзочервячий кокон</VGE_ExowormCocoon.label>
+	<VGE_ExowormKnot.description>Массивный клубок биоинженерных экзочервей, сплетённых вместе в единое ужасающее существо. Его внушительные размеры и сложное переплетение тел придают ему чрезвычайную прочность, но при повреждении отдельные экзочерви с силой вырываются из массы и продолжают бой. Укус несёт риск внедрения личинок паразитических экзочервей, которые медленно развиваются внутри хозяина.</VGE_ExowormKnot.description>
+	<VGE_ExowormKnot.label>экзочервячий узел</VGE_ExowormKnot.label>
+	<VGE_ExowormKnot.tools.head.label>голова</VGE_ExowormKnot.tools.head.label>
+	<VGE_ExowormKnot.tools.mouths.label>пасти</VGE_ExowormKnot.tools.mouths.label>
+	<VGE_GaussHowitzer.comps.CompRefuelable.fuelGizmoLabel>Урановые снаряды</VGE_GaussHowitzer.comps.CompRefuelable.fuelGizmoLabel>
+	<VGE_GaussHowitzer.comps.CompRefuelable.fuelLabel>Урановые снаряды</VGE_GaussHowitzer.comps.CompRefuelable.fuelLabel>
+	<VGE_GaussHowitzer.description>Это трёхствольная электромагнитная артиллерийская установка, стреляющая плотными урановыми снарядами на высокой скорости. Предназначена как для локальных бомбардировок, так и для ведения огня на дальние дистанции, также может поражать гравитационные корабли на орбите. Для работы требуется подключённый прицельный терминал с оператором. Питание получает напрямую от гравидвигателя.</VGE_GaussHowitzer.description>
+	<VGE_GaussHowitzer.label>гауссовка</VGE_GaussHowitzer.label>
+	<VGE_GiantElectricThruster.description>Массивный усиленный электрический двигатель, созданный с использованием продвинутых сплавов и покрытия из сверхплотного вакстоуна. Для использования необходимо полная зарядка. В отличие от двигателей на астротопливе, электрические двигатели не увеличивают максимальный размер подструктуры, но малое энергопотребление снижает вероятность обнаружения гравилёта во время путешествия. Двигателям требуется свободное пространство без крупных зданий и элементов подструктуры гравилёта.\n\nДля работы требуются блоки вакстоуна, которые можно получить из орбитальных астероидов.\n\nГравилёт может поддерживать до четырёх гигантских двигателей.</VGE_GiantElectricThruster.description>
+	<VGE_GiantElectricThruster.label>гигантский электрический двигатель</VGE_GiantElectricThruster.label>
+	<VGE_GiantWormspitter.description>Массивный мегачервь, частично зарытый в астероиде, с обнаженным только его метательным аппаратом. Это существо умеет запускать специальные капсулы на значительные расстояния, которые разрываются при ударе, выпуская агрессивных экзочервей. Оно служит для защиты зараженных астероидов и экзоульев на дальних дистанциях.</VGE_GiantWormspitter.description>
+	<VGE_GiantWormspitter.label>гигантский выплевыватель червей</VGE_GiantWormspitter.label>
+	<VGE_GiantWormspitter_Gun.description>Это массивный мегачервь, частично погребённый внутри астероида, с обнажённым только его выплевывающим аппаратом. Это существо умеет запускать специализированные капсулы на значительные расстояния, которые разрываются при ударе, высвобождая агрессивных экзочервей. Оно служит защитой дальнего радиуса действия для заражённых астероидов и экзоульев.</VGE_GiantWormspitter_Gun.description>
+	<VGE_GiantWormspitter_Gun.label>гигантский выплевыватель червей</VGE_GiantWormspitter_Gun.label>
+	<VGE_GiantWormspitter_Gun.verbs.Verb_Shoot.label>гигантский червемёт</VGE_GiantWormspitter_Gun.verbs.Verb_Shoot.label>
+	<VGE_GiantWormspitter_Releaser.description>На подходе экзочервь.</VGE_GiantWormspitter_Releaser.description>
+	<VGE_GiantWormspitter_Releaser.label>экзочервь</VGE_GiantWormspitter_Releaser.label>
+	<VGE_GlowstickPile_Blue.description>Беспорядочная куча светящихся палочек, всё ещё распространяющих мягкое, призрачное свечение по полу.</VGE_GlowstickPile_Blue.description>
+	<VGE_GlowstickPile_Blue.label>связка светящихся палочек</VGE_GlowstickPile_Blue.label>
+	<VGE_GlowstickPile_Green.description>Беспорядочная куча светящихся палочек, всё ещё источающих мягкое, призрачное свечение по всему полу.</VGE_GlowstickPile_Green.description>
+	<VGE_GlowstickPile_Green.label>связка светящихся палочек</VGE_GlowstickPile_Green.label>
+	<VGE_GlowstickPile_Orange.description>Беспорядочная куча светящихся палочек, всё ещё излучающих мягкое, призрачное свечение по всему полу.</VGE_GlowstickPile_Orange.description>
+	<VGE_GlowstickPile_Orange.label>связка светящихся палочек</VGE_GlowstickPile_Orange.label>
+	<VGE_GravFieldDilutor.description>Передовое ультратехнологичное устройство, которое значительно увеличивает размер гравилёта, но делает гравитационное поле немного слабее, что приводит к уменьшению количества поддерживаемой подструктуры.\nНеобходимо устанавливать рядом с гравидвигателем.\nГравлёт может поддерживать только один разбавитель гравитационного поля.</VGE_GravFieldDilutor.description>
+	<VGE_GravFieldDilutor.label>разбавитель гравитационного поля</VGE_GravFieldDilutor.label>
+	<VGE_GravJunk.description>Искривлённый кусок гравитационного двигателя. Не содержит ничего ценного.</VGE_GravJunk.description>
+	<VGE_GravJunk.label>гравитационный мусор</VGE_GravJunk.label>
+	<VGE_GravlaunchCloaker.description>Специализированное устройство, маскирующее энергетическую сигнатуру запуска гравкорабля, что снижает влияние запуска на других обитателей планеты и уменьшает вероятность обнаружения гравкорабля.\nГравкорабль может поддерживать работу двух маскировщиков гравизапуска.</VGE_GravlaunchCloaker.description>
+	<VGE_GravlaunchCloaker.label>маскировщик гравизапуска</VGE_GravlaunchCloaker.label>
+	<VGE_Gravmine.description>Противогравитационное взрывное устройство, предназначенное для ведения боя в космосе. Оно имеет большой радиус обнаружения, который запускает мощную детонацию при приближении любой цели, включая гравитационные корабли противника. Может быть построено только в космосе.</VGE_Gravmine.description>
+	<VGE_Gravmine.label>гравимина</VGE_Gravmine.label>
+	<VGE_GravshipArmor.description>Это усиленная герметичная стена, предназначенная для выдерживания экстремальных ударов и враждебного огня в космическом вакууме. Стена соединяется напрямую с основной конструкцией, что позволяет устанавливать её только на гравитационный корабль.</VGE_GravshipArmor.description>
+	<VGE_GravshipArmor.label>гравитационный корабль броня</VGE_GravshipArmor.label>
+	<VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelGizmoLabel>Сталь</VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelGizmoLabel>
+	<VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelLabel>Сталь</VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelLabel>
+	<VGE_GravshipAutocannonTurret.description>Компактная автоматическая турель для гравкора. Её снаряды большого калибра наносят большой урон на значительные дистанции, но, несмотря на эффективность, ствол необходимо восстанавливать после интенсивного использования. Она не может стрелять по целям в непосредственной близости и может взорваться при повреждении. Требуется установка на подструктуру.</VGE_GravshipAutocannonTurret.description>
+	<VGE_GravshipAutocannonTurret.label>гравипушка-турель для гравкора</VGE_GravshipAutocannonTurret.label>
+	<VGE_GravshipBombardmentTargeter.description>Компактный прицельный аппарат, настроенный для взаимодействия с артиллерийскими системами гравилёта. При активации он обозначает наземную позицию и передаёт координаты стрельбы связанной с ним башне гравилёта в пределах досягаемости. Башня автоматически производит огонь по обозначенной точке. После короткого времени охлаждения целеуказатель можно использовать снова.</VGE_GravshipBombardmentTargeter.description>
+	<VGE_GravshipBombardmentTargeter.label>целеуказатель для гравитационной бомбардировки корабля</VGE_GravshipBombardmentTargeter.label>
+	<VGE_GravshipBombardmentTargeter.verbs.Verb_BombardmentTargeter.label>наводчик корабельной бомбардировки</VGE_GravshipBombardmentTargeter.verbs.Verb_BombardmentTargeter.label>
+	<VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelGizmoLabel>Сталь</VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelGizmoLabel>
+	<VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelLabel>Сталь</VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelLabel>
+	<VGE_GravshipMinigunTurret.description>Компактная тяжёлая автоматическая турель для гравилёта. Её многоствольный механизм ведёт непрерывный огонь на высокой скорости, уничтожая цели со слабой бронёй на средней дистанции. При повреждении может взорваться.</VGE_GravshipMinigunTurret.description>
+	<VGE_GravshipMinigunTurret.label>гравипушка турельная (гравитационная турель)</VGE_GravshipMinigunTurret.label>
+	<VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelGizmoLabel>Уран</VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelGizmoLabel>
+	<VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelLabel>Уран</VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelLabel>
+	<VGE_GravshipUraniumSlugTurret.description>Компактная турельная установка для гравикорабля, предназначенная для пробития брони. Её сверхплотные урановые снаряды способны пробить тяжёлую броню, но после использования требуется загрузка новых урановых слитков. Более эффективна по сравнению с наземной версией, расходует меньше снарядов на выстрел. Обладает более высокой точностью на больших дистанциях и не может стрелять в упор. Может взорваться при повреждении. Требуется установка на подструктуре.</VGE_GravshipUraniumSlugTurret.description>
+	<VGE_GravshipUraniumSlugTurret.label>уран-слитковая турель гравикорабля</VGE_GravshipUraniumSlugTurret.label>
+	<VGE_Gun_AnticraftEmitter.description>Это большое энергетическое оружие, которое выпускает режущий луч.</VGE_Gun_AnticraftEmitter.description>
+	<VGE_Gun_AnticraftEmitter.label>противоракетный излучатель</VGE_Gun_AnticraftEmitter.label>
+	<VGE_Gun_AnticraftEmitter.verbs.Verb_ShootWithWorldTargeting.label>противокорабельный излучатель</VGE_Gun_AnticraftEmitter.verbs.Verb_ShootWithWorldTargeting.label>
+	<VGE_Gun_AstrofireLauncher.description>Это компактная многоствольная ракетная платформа, способная запускать астрофайерные ракеты.</VGE_Gun_AstrofireLauncher.description>
+	<VGE_Gun_AstrofireLauncher.label>астрофаерная пусковая установка</VGE_Gun_AstrofireLauncher.label>
+	<VGE_Gun_AstrofireLauncher.verbs.Verb_ShootWithWorldTargeting.label>огнемётная установка «Астроогонь»</VGE_Gun_AstrofireLauncher.verbs.Verb_ShootWithWorldTargeting.label>
+	<VGE_Gun_DefenderTurret.description>Простое автоматическое орудие, предназначенное для установки на турель.</VGE_Gun_DefenderTurret.description>
+	<VGE_Gun_DefenderTurret.label>оборонительная турель (оружие)</VGE_Gun_DefenderTurret.label>
+	<VGE_Gun_DefenderTurret.verbs.Verb_Shoot.label>турель «Защитник»</VGE_Gun_DefenderTurret.verbs.Verb_Shoot.label>
+	<VGE_Gun_EnemyAnticraftBeam.label>противовоздушная вражеская пушка</VGE_Gun_EnemyAnticraftBeam.label>
+	<VGE_Gun_EnemyAnticraftBeam.verbs.Verb_AnticraftBeam.label>вражеский противокорабельный луч</VGE_Gun_EnemyAnticraftBeam.verbs.Verb_AnticraftBeam.label>
+	<VGE_Gun_EnemyAnticraftCaster.label>вражеский противовоздушной установки</VGE_Gun_EnemyAnticraftCaster.label>
+	<VGE_Gun_EnemyAnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>вражеский противокорабельный излучатель</VGE_Gun_EnemyAnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>
+	<VGE_Gun_EnemyGaussBombard.description>Тяжёлая электромагнитная пусковая установка с медленным темпом стрельбы.</VGE_Gun_EnemyGaussBombard.description>
+	<VGE_Gun_EnemyGaussBombard.label>вражеская гаусс-бомбарда</VGE_Gun_EnemyGaussBombard.label>
+	<VGE_Gun_EnemyGaussBombard.verbs.Verb_ShootWithSmoke.label>вражеская гаусс-бомбарда</VGE_Gun_EnemyGaussBombard.verbs.Verb_ShootWithSmoke.label>
+	<VGE_Gun_EnemyGaussCannon.description>Это невероятно мощная гауссовка для борьбы с кораблями, установленная на орбитальной станции.</VGE_Gun_EnemyGaussCannon.description>
+	<VGE_Gun_EnemyGaussCannon.label>вражеская гауссовка</VGE_Gun_EnemyGaussCannon.label>
+	<VGE_Gun_EnemyGaussCannon.verbs.Verb_ShootWithSmoke.label>вражеская гаусс-пушка</VGE_Gun_EnemyGaussCannon.verbs.Verb_ShootWithSmoke.label>
+	<VGE_Gun_EnemyGaussGun.label>вражеская гаусс-пушка</VGE_Gun_EnemyGaussGun.label>
+	<VGE_Gun_EnemyGaussGun.verbs.Verb_ShootWithSmoke.label>вражеская гаусс-пушка</VGE_Gun_EnemyGaussGun.verbs.Verb_ShootWithSmoke.label>
+	<VGE_Gun_EnemyGaussHowitzer.label>гауссовка врага</VGE_Gun_EnemyGaussHowitzer.label>
+	<VGE_Gun_EnemyGaussHowitzer.verbs.Verb_ShootWithSmoke.label>вражеская гаусс-гаубица</VGE_Gun_EnemyGaussHowitzer.verbs.Verb_ShootWithSmoke.label>
+	<VGE_Gun_EnemyGravshipAutocannon.label>гравипушка (автопушка гравикорабля)</VGE_Gun_EnemyGravshipAutocannon.label>
+	<VGE_Gun_EnemyGravshipAutocannon.verbs.Verb_Shoot.label>корабельная автопушка</VGE_Gun_EnemyGravshipAutocannon.verbs.Verb_Shoot.label>
+	<VGE_Gun_EnemyGravshipMinigun.label>гравитационный корабль миниган</VGE_Gun_EnemyGravshipMinigun.label>
+	<VGE_Gun_EnemyGravshipMinigun.verbs.Verb_Shoot.label>корабельный миниган</VGE_Gun_EnemyGravshipMinigun.verbs.Verb_Shoot.label>
+	<VGE_Gun_EnemyGravshipUraniumSlug.label>гравитационный корабль урановый снаряд пушка</VGE_Gun_EnemyGravshipUraniumSlug.label>
+	<VGE_Gun_EnemyGravshipUraniumSlug.verbs.Verb_Shoot.label>корабельная урановая пушка</VGE_Gun_EnemyGravshipUraniumSlug.verbs.Verb_Shoot.label>
+	<VGE_Gun_EnemyJavelinLauncher.label>пусковая установка противотанковых дротиков (вражеская)</VGE_Gun_EnemyJavelinLauncher.label>
+	<VGE_Gun_EnemyJavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>вражеская ракетная установка «Дротик»</VGE_Gun_EnemyJavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>
+	<VGE_Gun_EnemyJavelinPod.label>вражеский дротик-модуль</VGE_Gun_EnemyJavelinPod.label>
+	<VGE_Gun_EnemyJavelinPod.verbs.Verb_ShootWithWorldTargeting.label>вражеская ракетная установка «Дротик»</VGE_Gun_EnemyJavelinPod.verbs.Verb_ShootWithWorldTargeting.label>
+	<VGE_Gun_EnemyPointDefense.description>Скорострельное орудие для применения в точечной обороне.</VGE_Gun_EnemyPointDefense.description>
+	<VGE_Gun_EnemyPointDefense.label>противотанковое орудие</VGE_Gun_EnemyPointDefense.label>
+	<VGE_Gun_EnemyPointDefense.verbs.Verb_Shoot.label>турель ПРО</VGE_Gun_EnemyPointDefense.verbs.Verb_Shoot.label>
+	<VGE_Gun_GaussHowitzer.description>Электромагнитная артиллерийская установка с тремя стволами.</VGE_Gun_GaussHowitzer.description>
+	<VGE_Gun_GaussHowitzer.label>гауссовка</VGE_Gun_GaussHowitzer.label>
+	<VGE_Gun_GaussHowitzer.verbs.Verb_ShootWithSmoke.label>гаусс-гаубица</VGE_Gun_GaussHowitzer.verbs.Verb_ShootWithSmoke.label>
+	<VGE_Gun_GravshipAutocannon.label>гравипушка автоган корабля</VGE_Gun_GravshipAutocannon.label>
+	<VGE_Gun_GravshipAutocannon.verbs.Verb_Shoot.label>корабельная автопушка</VGE_Gun_GravshipAutocannon.verbs.Verb_Shoot.label>
+	<VGE_Gun_GravshipMinigun.label>гравитационный корабль миниган</VGE_Gun_GravshipMinigun.label>
+	<VGE_Gun_GravshipMinigun.verbs.Verb_Shoot.label>корабельный миниган</VGE_Gun_GravshipMinigun.verbs.Verb_Shoot.label>
+	<VGE_Gun_GravshipUraniumSlug.label>гравитационный корабль, урановый снаряд для орудия</VGE_Gun_GravshipUraniumSlug.label>
+	<VGE_Gun_GravshipUraniumSlug.verbs.Verb_Shoot.label>корабельная урановая пушка</VGE_Gun_GravshipUraniumSlug.verbs.Verb_Shoot.label>
+	<VGE_Gun_JavelinLauncher.description>Пусковая установка «Джавелин» для использования на гравитационном корабле. Для работы требуется связанный пилотируемый терминал управления.</VGE_Gun_JavelinLauncher.description>
+	<VGE_Gun_JavelinLauncher.label>пусковая установка «Джавелин»</VGE_Gun_JavelinLauncher.label>
+	<VGE_Gun_JavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>установка «Дротик»</VGE_Gun_JavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>
+	<VGE_Gun_MechanoidChargeBattery.description>Массивная импульсная артиллерийская батарея.</VGE_Gun_MechanoidChargeBattery.description>
+	<VGE_Gun_MechanoidChargeBattery.label>заряд батареи</VGE_Gun_MechanoidChargeBattery.label>
+	<VGE_Gun_MechanoidChargeBattery.verbs.Verb_ShootWithSmoke.label>батарея плазменных орудий</VGE_Gun_MechanoidChargeBattery.verbs.Verb_ShootWithSmoke.label>
+	<VGE_Gun_MechanoidInfernoArtillery.description>Это массивная дальнобойная бомбардировочная пушка, построенная механоидами.</VGE_Gun_MechanoidInfernoArtillery.description>
+	<VGE_Gun_MechanoidInfernoArtillery.label>адская артиллерия</VGE_Gun_MechanoidInfernoArtillery.label>
+	<VGE_Gun_MechanoidInfernoArtillery.verbs.Verb_ShootWithSmoke.label>инферно-артиллерия</VGE_Gun_MechanoidInfernoArtillery.verbs.Verb_ShootWithSmoke.label>
+	<VGE_HostileWarcomputer.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_HostileWarcomputer.comps.CompInspectString.inspectString>
+	<VGE_HostileWarcomputer.comps.CompLetterOnRevealed.label>Боевой компьютер</VGE_HostileWarcomputer.comps.CompLetterOnRevealed.label>
+	<VGE_HostileWarcomputer.comps.CompLetterOnRevealed.text>Вы обнаружили вражеский боевой суперкомпьютер, управляющий орбитальной платформой. Уничтожьте его, чтобы обесточить все орудийные системы платформы и заполучить гравитационное ядро.</VGE_HostileWarcomputer.comps.CompLetterOnRevealed.text>
+	<VGE_HostileWarcomputer.description>Тактическое ядро орбитальной военной платформы. Этот передовой суперкомпьютер поддерживает активные целеуказания и управляет артиллерийскими системами дальнего боя платформы. К нему можно получить доступ и взломать, чтобы загрузить полезную нагрузку гравиданных, масштабируемую в зависимости от прогресса по текущему выбранному проекту исследования гравитехнологий. Уничтожение или взлом военного компьютера полностью выведет платформу из строя.</VGE_HostileWarcomputer.description>
+	<VGE_HostileWarcomputer.label>враждебный военный компьютер</VGE_HostileWarcomputer.label>
+	<VGE_InfestedGravlockTether.comps.CompInspectString.inspectString>Содержит: гравитационное ядро</VGE_InfestedGravlockTether.comps.CompInspectString.inspectString>
+	<VGE_InfestedGravlockTether.comps.CompLetterOnRevealed.label>Заражённый гравизахват</VGE_InfestedGravlockTether.comps.CompLetterOnRevealed.label>
+	<VGE_InfestedGravlockTether.comps.CompLetterOnRevealed.text>Сканеры фиксируют явные признаки мега-улья экзоинсектоидов поблизости. Заражённый гравизахват должен быть разрушен, чтобы остановить распространение роя и получить ценное гравитационное ядро.</VGE_InfestedGravlockTether.comps.CompLetterOnRevealed.text>
+	<VGE_InfestedGravlockTether.description>Заражённый гравизамок-трос, который был выпотрошен и переоборудован в гигантский улей эксоинсектоидов. Встроен непосредственно в систему вентиляции станции, эта пульсирующая структура непрерывно перекачивает личинки по вентиляционным каналам, порождая новых инсектоидов, которые распространяются по всей станции.\n\nУничтожьте заражённый гравизамок-трос, чтобы получить гравиядро.</VGE_InfestedGravlockTether.description>
+	<VGE_InfestedGravlockTether.label>заражённый гравизамок-трос</VGE_InfestedGravlockTether.label>
+	<VGE_InfestedVent.description>Заражённый вентиляционный канал, ведущий вглубь орбитальной станции. Снизу доносятся стрекот и звуки движения.</VGE_InfestedVent.description>
+	<VGE_InfestedVent.label>заражённый вентиляционный канал</VGE_InfestedVent.label>
+	<VGE_JavelinLauncher.comps.CompRefuelable.fuelGizmoLabel>Астротопливо</VGE_JavelinLauncher.comps.CompRefuelable.fuelGizmoLabel>
+	<VGE_JavelinLauncher.comps.CompRefuelable.fuelLabel>Астротопливо</VGE_JavelinLauncher.comps.CompRefuelable.fuelLabel>
+	<VGE_JavelinLauncher.comps.CompRefuelable.outOfFuelMessage>Нет ракет</VGE_JavelinLauncher.comps.CompRefuelable.outOfFuelMessage>
+	<VGE_JavelinLauncher.description>Это тяжёлая ракетная платформа с несколькими трубами, которая выпускает 12 управляемых ракет «Джавелинов» дальнего действия на астротопливе. Предназначена для нанесения ударов по наземным целям и гравитационным кораблям противника на орбите. Для функционирования требуется подключённый терминал управления с оператором. Питание осуществляется напрямую от гравидвигателя.</VGE_JavelinLauncher.description>
+	<VGE_JavelinLauncher.label>пусковая установка «Джавелинов»</VGE_JavelinLauncher.label>
+	<VGE_LargeElectricThruster.description>Передовой электрический двигатель с термостойким вакстоуновым вкладышем. Для использования необходимо полностью зарядить. В отличие от двигателей на астротопливе, электрические двигатели не увеличивают максимальный размер подструктуры, но малая энергоёмкость снижает вероятность обнаружения гравилёта во время путешествия. Двигателям требуется свободное пространство без крупных построек и элементов подструктуры гравилёта.  Для работы требуются вакстоуновые блоки, которые можно получить из орбитальных астероидов. Гравилёт может поддерживать до шести больших двигателей.</VGE_LargeElectricThruster.description>
+	<VGE_LargeElectricThruster.label>большой электрический двигатель (маршевый)</VGE_LargeElectricThruster.label>
+	<VGE_LargeGravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>активировать</VGE_LargeGravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>
+	<VGE_LargeGravshipShieldGenerator.description>Это крупномасштабное защитное устройство, которое может защитить гравилёт. Оно модулирует гравитационное поле для создания кратковременной поверхности с импульсным отталкиванием, которая блокирует снаряды. Работает против обычных выстрелов и миномётных снарядов. Те, кто находится внутри, всё ещё могут стрелять. Перед использованием его необходимо зарядить. Активные щиты генерируют тепловую нагрузку, которая, если не будет поглощена теплоотводами, будет отведена в гравилёт. Один гравилёт может поддерживать работу двух генераторов щита для гравилёта.</VGE_LargeGravshipShieldGenerator.description>
+	<VGE_LargeGravshipShieldGenerator.label>генератор щита для гравилёта</VGE_LargeGravshipShieldGenerator.label>
+	<VGE_MechanoidArtilleryLoader.description>Специализированная, усиленная конвейерная система, предназначенная для быстрой подачи снарядов в артиллерийские орудия механоидов. Она значительно сокращает время перезарядки связанной гравитационной корабельной артиллерии.</VGE_MechanoidArtilleryLoader.description>
+	<VGE_MechanoidArtilleryLoader.label>механистический артиллерийский погрузчик</VGE_MechanoidArtilleryLoader.label>
+	<VGE_MechanoidAuxiliaryProcessor.description>Вспомогательный компьютер механоида.</VGE_MechanoidAuxiliaryProcessor.description>
+	<VGE_MechanoidAuxiliaryProcessor.label>процессор механоида</VGE_MechanoidAuxiliaryProcessor.label>
+	<VGE_MechanoidChargeBattery.description>Массивная импульсная артиллерийская батарея для неизбирательной бомбардировки больших площадей. Она способна вести длительные неточные залпы быстро движущихся разрывных снарядов. Оружие полностью автономно, управляется машинным мозгом и не требует экипажа. Часто встречается на платформах орбитальной бомбардировки.</VGE_MechanoidChargeBattery.description>
+	<VGE_MechanoidChargeBattery.label>заряд батареи</VGE_MechanoidChargeBattery.label>
+	<VGE_MechanoidGravTether.description>Огромное искусственное ядро колоссальных орбитальных платформ механоидов. В отличие от гравидвигателей, созданных человеком, эти построены самим ядром механоида и оптимизированы для безжалостной эффективности и непрерывной работы. Они создают грандиозные подъёмные и стабилизирующие поля, которые позволяют целым обширным космическим станциям оставаться на орбите, формируя основу доминирования механоидов в космосе. Хотя они в значительной степени несовместимы с человеческими системами, их можно уничтожить, чтобы получить гравиядро — редкий и ценный приз для тех, кто осмелится бросить им вызов.</VGE_MechanoidGravTether.description>
+	<VGE_MechanoidGravTether.label>механиоидный гравитационный трос</VGE_MechanoidGravTether.label>
+	<VGE_MechanoidGravcapacitor.description>Это плотный и сложный резервуар энергии, используемый для хранения питания систем механоидов. Его нестабильный заряд удерживается мощными магнитными полями. При серьёзном повреждении высвобождаемая энергия взорвётся мощным электромагнитным импульсом.</VGE_MechanoidGravcapacitor.description>
+	<VGE_MechanoidGravcapacitor.label>механоидный гравикондесатор</VGE_MechanoidGravcapacitor.label>
+	<VGE_MechanoidGravfieldAmplifier.description>Комплекс гравиметрических резонаторов, предназначенный для стабилизации и усиления работы гравидвигателей механоидов. Этот усилитель позволяет орбитальным платформам достигать колоссальных размеров, сохраняя при этом структурную целостность в космосе.</VGE_MechanoidGravfieldAmplifier.description>
+	<VGE_MechanoidGravfieldAmplifier.label>усилитель гравитационного поля механоида</VGE_MechanoidGravfieldAmplifier.label>
+	<VGE_MechanoidGravfieldExtender.description>Опорная конструкция, стабилизирующая локализованное гравитационное поле механиоидной платформы. Соединяясь с основными гравидвигателями, она расширяет зону действия поля, позволяя создавать более сложные конфигурации платформ и повышая их структурную целостность.</VGE_MechanoidGravfieldExtender.description>
+	<VGE_MechanoidGravfieldExtender.label>механиод-расширитель гравитационного поля</VGE_MechanoidGravfieldExtender.label>
+	<VGE_MechanoidHeatsink.description>Длинная опора-регулятор теплового режима в виде каркаса, встроенная в конструкцию платформ механоидов для обеспечения общей термостабильности. Она поглощает отработанное тепло от активных систем механоида и преобразует часть его в рабочую энергию, предотвращая перегрев ядра и поддерживая максимальную эффективность.</VGE_MechanoidHeatsink.description>
+	<VGE_MechanoidHeatsink.label>радиатор охлаждения механоида</VGE_MechanoidHeatsink.label>
+	<VGE_MechanoidHullPlatform.description>Плотный конструкционный строительный блок, используемый для формирования орбитальных платформ механоидов. Благодаря специальным сплавам гравлита, из которых они изготовлены, они неуязвимы для повреждений. Они являются постоянной составляющей орбитальных платформ механоидов.</VGE_MechanoidHullPlatform.description>
+	<VGE_MechanoidHullPlatform.label>платформа корпуса механоида</VGE_MechanoidHullPlatform.label>
+	<VGE_MechanoidInfernoArtillery.description>Массивная дальнобойная бомбардировочная пушка, созданная механоидами. Она запускает раскалённые стержни астротоплива, которые взрываются при ударе, вызывая огненный шторм астроогня, способный гореть в вакууме космоса. Оружие полностью автономно, управляется машинным мозгом и не требует экипажа. Часто встречается на орбитальных платформах для бомбардировок.</VGE_MechanoidInfernoArtillery.description>
+	<VGE_MechanoidInfernoArtillery.label>адская артиллерия</VGE_MechanoidInfernoArtillery.label>
+	<VGE_MechanoidInformationSpire.description>Опорная конструкция, стабилизирующая локализованное гравитационное поле механистической платформы. Соединяясь с основными гравидвигателями, она расширяет зону действия поля, позволяя создавать более сложные конфигурации платформ и повышая структурную целостность.</VGE_MechanoidInformationSpire.description>
+	<VGE_MechanoidInformationSpire.label>механистический информационный шпиль</VGE_MechanoidInformationSpire.label>
+	<VGE_MechanoidOvershieldGenerator.description>Это колоссальная защитная структура, которая создаёт мощный стационарный энергетический щит с огромным радиусом действия. Этот барьер перехватывает все приближающиеся снаряды, но позволяет вести огонь изнутри. После исчерпания значительной части энергии щит разрушается, и генератору требуется 15 дней для подзарядки, прежде чем можно будет повторно активировать overshield.</VGE_MechanoidOvershieldGenerator.description>
+	<VGE_MechanoidOvershieldGenerator.label>механизированный щит</VGE_MechanoidOvershieldGenerator.label>
+	<VGE_MechanoidResourceCrate.description>Контейнер ресурсов механоида. Кажется, его невозможно открыть, и никто не знает, что может храниться внутри.</VGE_MechanoidResourceCrate.description>
+	<VGE_MechanoidResourceCrate.label>контейнер ресурсов механоида</VGE_MechanoidResourceCrate.label>
+	<VGE_MechanoidSensorNode.description>Это сложная сенсорная система, использующая передовую оптику и гравиметрические сканеры для мониторинга орбитальной активности, передачи данных в реальном времени и отслеживания перемещений фракций обратно к рою механоидов.</VGE_MechanoidSensorNode.description>
+	<VGE_MechanoidSensorNode.label>узел датчика механоида</VGE_MechanoidSensorNode.label>
+	<VGE_MechanoidSignalJammer.description>Это сложная система датчиков и излучателей, которая создаёт локализованные помехи в непосредственной близости. Насыщая территорию конфликтующими гравиметрическими сигналами, она предотвращает приближение любых гравилётов или десантных капсул, создавая непроницаемую зону отчуждения вокруг установки.</VGE_MechanoidSignalJammer.description>
+	<VGE_MechanoidSignalJammer.label>глушилка сигналов механоидов</VGE_MechanoidSignalJammer.label>
+	<VGE_MechanoidSolarPanel.description>Плотный массив шестиугольных гравилитовых солнечных панелей, расположенных в плотной сетке на платформах механоидов. Они эффективно преобразуют солнечную радиацию в энергию, поддерживая непрерывный рабочий цикл систем механоидов.</VGE_MechanoidSolarPanel.description>
+	<VGE_MechanoidSolarPanel.label>механиоидная солнечная панель</VGE_MechanoidSolarPanel.label>
+	<VGE_MechanoidStabilizer.description>Компактный астротопливный двигатель, созданный ядром механиоида для приведения в движение их орбитальных платформ. Его конструкция повторяет человеческий дизайн, но усилена с механической точностью и облицована толстым слоем вакстоуна, который выдерживает экстремальные температуры и нагрузки. Эти небольшие двигатели помогают платформам точно маневрировать и удерживать позицию на орбите. Хотя они непригодны для использования в человеческих гравилетах, после их уничтожения можно получить небольшое количество ценных блоков вакстоуна.</VGE_MechanoidStabilizer.description>
+	<VGE_MechanoidStabilizer.label>стабилизатор механоида</VGE_MechanoidStabilizer.label>
+	<VGE_MechanoidTargetingRelay.description>Специализированное реле, которое передаёт точные параметры наведения всем артиллерийским установкам механоидов поблизости. Постоянный поток данных значительно повышает их точность, обеспечивая сокрушительно точную бомбардировку.</VGE_MechanoidTargetingRelay.description>
+	<VGE_MechanoidTargetingRelay.label>ретранслятор наведения механоида</VGE_MechanoidTargetingRelay.label>
+	<VGE_OrbitalPirateFortifiedWall.description>Укреплённая стена из ультрасовременного полимера, отремонтированная с использованием найденных спасателями материалов.</VGE_OrbitalPirateFortifiedWall.description>
+	<VGE_OrbitalPirateFortifiedWall.label>укреплённая стена</VGE_OrbitalPirateFortifiedWall.label>
+	<!-- EN: {HACKER_labelShort} has bypassed the flight lockout on {SUBJECT_labelNoParenthesisDef}. -->
+	<VGE_SalvagerDropship.comps.CompHackable.hackedMessage>{HACKER_labelShort} обошёл блокировку полёта на {SUBJECT_labelNoParenthesisDef}.</VGE_SalvagerDropship.comps.CompHackable.hackedMessage>
+	<!-- EN: Hack to bypass the flight lockout. -->
+	<VGE_SalvagerDropship.comps.CompHackable.notHackedInspectString>Взломать, чтобы обойти блокировку полёта.</VGE_SalvagerDropship.comps.CompHackable.notHackedInspectString>
+	<VGE_SalvagerDropship.description>Тяжёлый бронированный десантный корабль на химическом топливе, оснащённый пусковыми установками для ракетных роев. Предназначен для ковровой бомбардировки и вторжения на территорию противника. Этот конкретный десантный корабль, похоже, принадлежит спасателям-утилизаторам.</VGE_SalvagerDropship.description>
+	<VGE_SalvagerDropship.label>спасательный десантный корабль (dropship)</VGE_SalvagerDropship.label>
+	<VGE_SmallElectricThruster.description>Электрический двигатель ориентации, который увеличивает дальность действия гравилёта. Для использования необходимо полностью зарядить. В отличие от двигателей на астротопливе, электрические двигатели не увеличивают максимальный размер подструктуры, но малая энергетическая сигнатура снижает вероятность обнаружения гравилёта во время путешествия. Двигателям требуется свободная зона без больших построек и подструктур гравилёта. Гравилёт может поддерживать до десяти малых двигателей ориентации.</VGE_SmallElectricThruster.description>
+	<VGE_SmallElectricThruster.label>малый электрический двигатель ориентации</VGE_SmallElectricThruster.label>
+	<VGE_SpacerBox_ComponentIndustrial.description>Контейнер-проставка с компонентами, заполненный ценными комплектующими. Они в сохранности и пригодны к использованию.</VGE_SpacerBox_ComponentIndustrial.description>
+	<VGE_SpacerBox_ComponentIndustrial.label>контейнер-проставка с компонентами</VGE_SpacerBox_ComponentIndustrial.label>
+	<VGE_SpacerBox_ComponentSpacer.description>Контейнер-проставка с электроникой, заполненный логистическими материалами и передовыми компонентами. Кажется, всё работает нормально.</VGE_SpacerBox_ComponentSpacer.description>
+	<VGE_SpacerBox_ComponentSpacer.label>контейнер-проставка с электроникой</VGE_SpacerBox_ComponentSpacer.label>
+	<VGE_SpacerBox_Gravlite.description>Это логистическая коробка-проставка, наполненная фрагментами гравилитовых панелей. Хотя большая часть выглядит как отходы гравилита, некоторые фрагменты кажутся неповреждёнными.</VGE_SpacerBox_Gravlite.description>
+	<VGE_SpacerBox_Gravlite.label>гравилитовая коробка-проставка</VGE_SpacerBox_Gravlite.label>
+	<VGE_SpacerBox_Steel.description>Стальная коробка-проставка, заполненная стальным ломом. Она тяжёлая, но может содержать поддающийся восстановлению металл.</VGE_SpacerBox_Steel.description>
+	<VGE_SpacerBox_Steel.label>стальная коробка-проставка</VGE_SpacerBox_Steel.label>
+	<VGE_SpacerPallet_Medicine.description>Паллет, содержащий медицинские принадлежности. Можно разграбить для получения медикаментов.</VGE_SpacerPallet_Medicine.description>
+	<VGE_SpacerPallet_Medicine.label>космический медицинский паллет</VGE_SpacerPallet_Medicine.label>
+	<VGE_SpacerPallet_SurvivalMeals.description>Это паллет, содержащий уложенные в стопки пайки. Его можно разграбить, чтобы получить еду для выживания.</VGE_SpacerPallet_SurvivalMeals.description>
+	<VGE_SpacerPallet_SurvivalMeals.label>паллет с космическими пайками</VGE_SpacerPallet_SurvivalMeals.label>
+	<VGE_StationLight.description>Это специальная световая панель, подключённая к основному источнику питания станции.</VGE_StationLight.description>
+	<VGE_StationLight.label>станция света</VGE_StationLight.label>
+	<VGE_StationLight_Blue.description>Специальная световая панель, подключённая к основному источнику питания станции.</VGE_StationLight_Blue.description>
+	<VGE_StationLight_Blue.label>станция света</VGE_StationLight_Blue.label>
+	<VGE_TargetingConsole.description>Большая целевая консоль, способная управлять до трёх гравитационных артиллерийских орудий. Требуется член экипажа для ручного наведения и стрельбы из оружия. Питание осуществляется напрямую от гравидвигателя.</VGE_TargetingConsole.description>
+	<VGE_TargetingConsole.label>целевая консоль</VGE_TargetingConsole.label>
+	<VGE_Turret_DefenderTurret.description>Бронированная защитная турель, содержащая встроенный источник питания.</VGE_Turret_DefenderTurret.description>
+	<VGE_Turret_DefenderTurret.label>турельная установка защиты (защитное орудие)</VGE_Turret_DefenderTurret.label>
+	<VGE_TwistedElectronics.description>Скрученные остатки высокотехнологичных проводов и печатных плат, деформированные и повреждённые космическим мусором и перепадами температур. Их можно использовать для получения продвинутых компонентов.</VGE_TwistedElectronics.description>
+	<VGE_TwistedElectronics.label>скрученная электроника</VGE_TwistedElectronics.label>
+	<VGE_TwistedGravlite.description>Отрезок деформированной и разбитой обшивки из гравлита, едва узнаваемой после пребывания в экстремальных условиях на орбите. Можно использовать для переработки в панели из гравлита.</VGE_TwistedGravlite.description>
+	<VGE_TwistedGravlite.label>искажённый гравлит</VGE_TwistedGravlite.label>
+	<VGE_TwistedMachinery.description>Древняя техника, сжатая и искажённая веками ударов и экстремальными температурами на орбите. Можно добывать полезные компоненты.</VGE_TwistedMachinery.description>
+	<VGE_TwistedMachinery.label>искажённая техника</VGE_TwistedMachinery.label>
+	<VGE_TwistedSteel.description>Обрушенные остатки древнего орбитального корабля, изогнутые и сплавленные бесчисленными годами в суровом вакууме. Богаты сталью.</VGE_TwistedSteel.description>
+	<VGE_TwistedSteel.label>искажённая сталь</VGE_TwistedSteel.label>
+	<VGE_VacuumWarningLight.description>Электрическая предупреждающая лампа, которая излучает мигающий оранжевый свет, если уровень вакуума в помещении достигает опасных значений. Непризванные члены экипажа покидают помещение, когда загорается предупреждающая лампа. Питается напрямую от гравидвигателя.</VGE_VacuumWarningLight.description>
+	<VGE_VacuumWarningLight.label>лампа предупреждения о вакууме</VGE_VacuumWarningLight.label>
+	<VGE_Warcomputer.description>Тактический суперкомпьютер гравилёта. Он усиливает вооружение и защиту гравилёта: делает гаусс-артиллерию более точной, ускоряет стрельбу дротиками-копьями, увеличивает продолжительность очередей лучевого противокорабельного оружия и позволяет турелям точечной обороны перехватывать снаряды на больших расстояниях. Питание поступает напрямую от гравидвигателя.</VGE_Warcomputer.description>
+	<VGE_Warcomputer.label>военный компьютер</VGE_Warcomputer.label>
+	<VGE_Warpod_Antigrain.description>Запускаемый суборбитальный ракетный модуль, предназначенный для доставки разрушительной антивещественной боевой части на экстремальной скорости. Его скорость гарантирует, что он не будет перехвачен системами точечной обороны, позволяя ему проникнуть и взорваться внутри гравитационных кораблей и орбитальных станций противника, полностью уничтожая целевую территорию. Взрывается при повреждении.</VGE_Warpod_Antigrain.description>
+	<VGE_Warpod_Antigrain.label>антивоенный модуль «antigrain warpod»</VGE_Warpod_Antigrain.label>
+	<VGE_Warpod_EMP.description>Экраноплан-ракета, предназначенная для запуска с суборбитальной траектории и доставки мощного электромагнитного импульсного устройства на экстремальной скорости. Его скорость гарантирует, что он не будет перехвачен системами точечной обороны, позволяя ему проникать в гравитационные корабли и орбитальные станции противника и взрываться внутри них, временно выводя из строя электронику. Взрывается при получении повреждений.</VGE_Warpod_EMP.description>
+	<VGE_Warpod_EMP.label>ЭМ-войпод</VGE_Warpod_EMP.label>
+	<VGE_Warpod_Hellpod.description>Запускаемый суборбитальный боевой модуль, предназначенный для перевозки людей, предметов или животных. Развивая экстремальную скорость, он избегает перехвата системами точечной обороны, но детонирует при столкновении, прежде чем немедленно выбросить свой груз. Он идеально подходит для внезапных атак, усиления сражений или транспортировки критически важных грузов и персонала в определённое место.</VGE_Warpod_Hellpod.description>
+	<VGE_Warpod_Hellpod.label>адский модуль</VGE_Warpod_Hellpod.label>
+	<VGE_Warpod_HighExplosive.description>Запускаемый суборбитальный ракетный контейнер, предназначенный для доставки боевой части с высокой взрывчаткой на экстремальной скорости. Его скорость гарантирует, что он не будет перехвачен системами точечной обороны, позволяя ему проникнуть и взорваться внутри гравитационных кораблей и орбитальных станций противника. Взрывается при повреждении.</VGE_Warpod_HighExplosive.description>
+	<VGE_Warpod_HighExplosive.label>высоко explosive варпод</VGE_Warpod_HighExplosive.label>
+	<VGE_Warpod_Incendiary.description>Запускаемый суборбитальный ракетный контейнер, предназначенный для доставки массивной астротопливной нагрузки на экстремальной скорости. Его скорость гарантирует, что он не будет перехвачен системами точечной обороны, позволяя ему проникнуть и взорваться внутри гравитационных кораблей и орбитальных станций, вызывая большой взрыв астротоплива. Взрывается при повреждении.</VGE_Warpod_Incendiary.description>
+	<VGE_Warpod_Incendiary.label>зажигательный варпод</VGE_Warpod_Incendiary.label>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Make ALL pawns ONLY use binary inheritance logic. -->
+	<BGI_AllPawnsBinaryInheritance>Сделать ВСЕХ пешек использующими ТОЛЬКО бинарное наследование.</BGI_AllPawnsBinaryInheritance>
+	<!-- EN: Directly fetch Endo+Xeno Gene Lists (compat) -->
+	<BGI_ConsiderOnlyXenoEndo>Напрямую брать списки генов Эндо+Ксено (совместимость)</BGI_ConsiderOnlyXenoEndo>
+	<!-- EN: Archite Genes are inheritable. -->
+	<BGI_InheritArchite>Архогенны наследуемы.</BGI_InheritArchite>
+	<!-- EN: Archite genes shared by both parents are always inherited. -->
+	<BGI_InheritSharedArchite>Архогенны, общие для обоих родителей, всегда наследуются.</BGI_InheritSharedArchite>
+	<!-- EN: Xenogenes can be inherited along with the endogenes. -->
+	<BGI_InheritXeno>Ксеногены могут наследоваться вместе с эндогенами.</BGI_InheritXeno>
+	<!-- EN: Lowest permitted metabolism -->
+	<BGI_MetabolismLimit>Нижний допустимый метаболизм</BGI_MetabolismLimit>
+	<!-- EN: Max % from second (random) parent -->
+	<BGI_ParentBGeneInheritanceChanceMax>Макс. % от второго (случайного) родителя</BGI_ParentBGeneInheritanceChanceMax>
+	<!-- EN: Min % from second (random) parent -->
+	<BGI_ParentBGeneInheritanceChanceMin>Мин. % от второго (случайного) родителя</BGI_ParentBGeneInheritanceChanceMin>
+	<!-- EN: Remove overridden genes -->
+	<BGI_RemoveOverridden>Удалять перекрытые гены</BGI_RemoveOverridden>
+	<!-- EN: Reset to Default -->
+	<BGI_ResetSettings>Сбросить по умолчанию</BGI_ResetSettings>
+	<!-- EN: Better Gene Inheritance -->
+	<BGInheritance>Better Gene Inheritance</BGInheritance>
+</LanguageData>

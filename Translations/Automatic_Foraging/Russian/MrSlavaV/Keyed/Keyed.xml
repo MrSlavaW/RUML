@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Copy all of this forage spot's settings to the clipboard: plants, repeat mode and counts, gather radius, and storage. -->
+	<ForageSpot_CopySettingsDesc>Скопировать все настройки этого места сбора в буфер обмена: растения, режим повтора и количества, радиус сбора и хранение.</ForageSpot_CopySettingsDesc>
+	<!-- EN: Copy settings -->
+	<ForageSpot_CopySettingsLabel>Копировать настройки</ForageSpot_CopySettingsLabel>
+	<!-- EN: None of the copied plants grow on this map, so this spot's plant selection was kept. -->
+	<ForageSpot_PastePlantsNoneAvailable>Ни одно из скопированных растений не растёт на этой карте, поэтому выбор растений для этого места сохранён.</ForageSpot_PastePlantsNoneAvailable>
+	<!-- EN: {0} copied plants don't grow on this map and were skipped. -->
+	<ForageSpot_PastePlantsSkipped>{0} скопированных растений не растут на этой карте и были пропущены.</ForageSpot_PastePlantsSkipped>
+	<!-- EN: Paste the copied settings into this forage spot. Plants that don't grow on this map are skipped, and stockpiles from another map are replaced with defaults. -->
+	<ForageSpot_PasteSettingsDesc>Вставить скопированные настройки в это место сбора. Растения, не растущие на этой карте, пропускаются, а склады с другой карты заменяются значениями по умолчанию.</ForageSpot_PasteSettingsDesc>
+	<!-- EN: Paste settings -->
+	<ForageSpot_PasteSettingsLabel>Вставить настройки</ForageSpot_PasteSettingsLabel>
+	<!-- EN: Stockpiles from the other map were replaced with defaults. -->
+	<ForageSpot_PasteStockpilesDropped>Склады с другой карты были заменены значениями по умолчанию.</ForageSpot_PasteStockpilesDropped>
+	<!-- EN: Copied forage spot settings. -->
+	<ForageSpot_SettingsCopied>Настройки места сбора скопированы.</ForageSpot_SettingsCopied>
+	<!-- EN: Pasted forage spot settings. -->
+	<ForageSpot_SettingsPasted>Настройки места сбора вставлены.</ForageSpot_SettingsPasted>
+	<!-- EN: Plants -->
+	<TabForagePlants>Растения</TabForagePlants>
+	<!-- EN: Forage -->
+	<TabForageSpot>Сбор</TabForageSpot>
+</LanguageData>

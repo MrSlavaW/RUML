@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: If both the carrier of this gene AND their partner have this gene then a full geneset will be picked from one parent or the other.  This gene is commonly found among xenotypes with castes or extreme sexual dimorphism.  This can be combined with dominant/recessive genes, which, if so, will take precedence over this gene.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Better Gene Inheritance&lt;/color&gt;&lt;/i&gt; -->
+	<BGI_BinaryInheritance.description>Если и носитель этого гена, и его партнёр обладают им, то от одного из родителей целиком выбирается полный набор генов.  Этот ген часто встречается у ксеноотипов с кастами или крайним половым диморфизмом.  Его можно сочетать с доминантными/рецессивными генами, которые в таком случае имеют приоритет над этим геном.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Better Gene Inheritance&lt;/color&gt;&lt;/i&gt;</BGI_BinaryInheritance.description>
+	<!-- EN: Binary Inheritance -->
+	<BGI_BinaryInheritance.label>Бинарное наследование</BGI_BinaryInheritance.label>
+	<!-- EN: Carriers of this gene will have all their genes passed down to their offspring, ignoring any genes from their partner unless they also possess this gene.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Better Gene Inheritance&lt;/color&gt;&lt;/i&gt; -->
+	<BGI_DominantGenes.description>Носители этого гена передадут потомству все свои гены, игнорируя гены партнёра, если у него нет этого же гена.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Better Gene Inheritance&lt;/color&gt;&lt;/i&gt;</BGI_DominantGenes.description>
+	<!-- EN: Dominant Genes -->
+	<BGI_DominantGenes.label>Доминантные гены</BGI_DominantGenes.label>
+	<!-- EN: Carriers of this gene will have their genes be more prevalent in their offspring, especially when mixed with a baseliner.  This means they will usually pass down all their genes unless they overlap or conflict with those of the other parent.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Better Gene Inheritance&lt;/color&gt;&lt;/i&gt; -->
+	<BGI_PrimaryGenes.description>Носители этого гена будут чаще передавать свои гены потомству, особенно в смеси с базисником.  Это значит, что они обычно передадут все свои гены, если те не перекрываются или не конфликтуют с генами другого родителя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Better Gene Inheritance&lt;/color&gt;&lt;/i&gt;</BGI_PrimaryGenes.description>
+	<!-- EN: Primary Genes -->
+	<BGI_PrimaryGenes.label>Первичные гены</BGI_PrimaryGenes.label>
+	<!-- EN: Carriers of this gene will have none of their genes passed down to their offspring, taking only genes from their partner unless they also possess this gene.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Better Gene Inheritance&lt;/color&gt;&lt;/i&gt; -->
+	<BGI_RecessiveGenes.description>Носители этого гена не передадут потомству ни одного своего гена, взяв только гены партнёра, если у него нет этого же гена.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Better Gene Inheritance&lt;/color&gt;&lt;/i&gt;</BGI_RecessiveGenes.description>
+	<!-- EN: Recessive Genes -->
+	<BGI_RecessiveGenes.label>Рецессивные гены</BGI_RecessiveGenes.label>
+	<!-- EN: Carriers of this gene will have their genes be less prevalent in their offspring.  his means the other parent will usually pass down all their genes unless there is overlap or conflicts.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Better Gene Inheritance&lt;/color&gt;&lt;/i&gt; -->
+	<BGI_SecondaryGenes.description>Носители этого гена будут реже передавать свои гены потомству.  Это значит, что другой родитель обычно передаст все свои гены, если нет перекрытий или конфликтов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Better Gene Inheritance&lt;/color&gt;&lt;/i&gt;</BGI_SecondaryGenes.description>
+	<!-- EN: Secondary Genes -->
+	<BGI_SecondaryGenes.label>Вторичные гены</BGI_SecondaryGenes.label>
+</LanguageData>

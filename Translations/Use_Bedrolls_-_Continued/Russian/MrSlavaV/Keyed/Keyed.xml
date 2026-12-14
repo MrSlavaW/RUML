@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Carried by {0} -->
+	<TD.CarriedBy>Несёт {0}</TD.CarriedBy>
+	<!-- EN: Use Bedrolls will remember assigned beds in the caravan's home colony. By default, the unmodded game does keep the bed assigned to a traveler, but it is cleared when they use another bed. Use Bedrolls will reclaim their bed when they return, if it is still unassigned. -->
+	<TD.ExplainHomeBeds>Use Bedrolls запоминает назначенные кровати в домашней колонии каравана. По умолчанию немодовая игра сохраняет кровать за путешественником, но очищает её, когда он использует другую кровать. Use Bedrolls вернёт пешке её кровать по возвращении, если она всё ещё свободна.</TD.ExplainHomeBeds>
+	<!-- EN: Pick back up bed -->
+	<TD.PickBackUpBed>Подобрать кровать обратно</TD.PickBackUpBed>
+	<!-- EN: Use bedrolls on colony maps -->
+	<TD.SettingAlsoColonies>Использовать спальные мешки на колонийных картах</TD.SettingAlsoColonies>
+	<!-- EN: This mod is really supposed to be used for caravans, but it works on home maps all the same, but you usually already have assigned beds, but that wasn't the intention anyway so it's off by default, but sure you can turn it on I guess -->
+	<TD.SettingAlsoColoniesDesc>Этот мод вообще-то создан для караванов, но работает и на домашних картах; обычно кровати там уже назначены, но это не было целью, поэтому по умолчанию выключено, но можно включить, если хотите</TD.SettingAlsoColoniesDesc>
+	<!-- EN: Use bedroll if too far from assigned bed -->
+	<TD.SettingFarFromBed>Использовать спальный мешок, если далеко от назначенной кровати</TD.SettingFarFromBed>
+	<!-- EN: Use inventory bedroll if assigned bed is at least this far away: -->
+	<TD.SettingFarFromBedAmount>Использовать спальный мешок из инвентаря, если назначенная кровать не ближе, чем:</TD.SettingFarFromBedAmount>
+	<!-- EN: Reclaim home beds even if they were claimed by someone else -->
+	<TD.SettingReclaimAggresively>Возвращать домашние кровати, даже если их занял кто-то другой</TD.SettingReclaimAggresively>
+	<!-- EN: Obviously you can't claim beds that were made to be for medical or prisons -->
+	<TD.SettingReclaimAggresivelyDesc>Очевидно, нельзя претендовать на кровати для медицины или тюрем</TD.SettingReclaimAggresivelyDesc>
+	<!-- EN: Unassign beds when you exit the map -->
+	<TD.SettingUnAssignOnExit>Снимать назначение кроватей при выходе с карты</TD.SettingUnAssignOnExit>
+	<!-- EN: An obvious choice when your caravan is forming a new colony - and not a problem anyway if you use the above option to reclaim -->
+	<TD.SettingUnAssignOnExitDesc>Очевидный выбор, когда ваш караван основывает новую колонию, — и вообще не проблема, если вы используете опцию выше для возврата</TD.SettingUnAssignOnExitDesc>
+	<!-- EN: {0} on caravan -->
+	<TD.TravelerOwned>{0} в караване</TD.TravelerOwned>
+	<!-- EN: Hey! Quick note. There's a new setting to use bedrolls on colony maps - it defaults off, so {0} is not looking for uninstalled beds right now. -->
+	<TD.UpdateNewsColonyMaps>Привет! Быстрая заметка. Появилась новая настройка использования спальных мешков на колонийных картах — по умолчанию она выключена, поэтому {0} сейчас не ищет неустановленные кровати.</TD.UpdateNewsColonyMaps>
+	<!-- EN: Use Bedrolls -->
+	<TD.UseBedrolls>Использовать спальные мешки</TD.UseBedrolls>
+	<!-- EN: Use Bedrolls updated -->
+	<TD.UseBedrollsUpdated>Use Bedrolls обновился</TD.UseBedrollsUpdated>
+</LanguageData>

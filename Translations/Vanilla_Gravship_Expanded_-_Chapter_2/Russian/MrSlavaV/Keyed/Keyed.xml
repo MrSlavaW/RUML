@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<VGE_AncientSignalJammerBlockedGeneric>Невозможно запустить: древний глушитель сигналов препятствует запуску. Найдите и уничтожьте его, чтобы запустить {0}.</VGE_AncientSignalJammerBlockedGeneric>
+	<VGE_AncientSignalJammerCommsBlocked>Активный глушитель сигналов препятствует связи.</VGE_AncientSignalJammerCommsBlocked>
+	<VGE_AncientSignalJammerLaunchBlocked>Невозможно запустить: запуск заблокирован из-за древнего подавителя сигнала. Найдите и уничтожьте его, чтобы начать процедуру запуска.</VGE_AncientSignalJammerLaunchBlocked>
+	<VGE_AncientSignalJammerShuttleBlocked>Не удаётся запустить: запуск шаттла блокирует древний глушитель сигналов. Найдите и уничтожьте его, чтобы запустить шаттл.</VGE_AncientSignalJammerShuttleBlocked>
+	<VGE_AncientSignalJammerWarpodBlocked>Не удаётся запустить: запуск варпода заблокирован из-за древнего глушилки сигнала. Найдите и уничтожьте её, чтобы запустить варпод.</VGE_AncientSignalJammerWarpodBlocked>
+	<VGE_CallSalvagerStation>Вызвать {0} (требование дани)</VGE_CallSalvagerStation>
+	<VGE_CallSalvagerStationDialog>{0}, капитан {1}, готов принять вашу дань в размере {2} серебра. Они обещают сохранить вам жизнь, если вы уплатите сбор.</VGE_CallSalvagerStationDialog>
+	<VGE_CommandAutoRebuild_EscapePod>Если этот параметр включён, {BUILDING_definite} будет автоматически заменён после использования.</VGE_CommandAutoRebuild_EscapePod>
+	<VGE_DestabilizesIn>Дестабилизирует в: {0}</VGE_DestabilizesIn>
+	<VGE_DestinationJammed>Невозможно приземлиться здесь: место назначения блокируется помехами от вражеского средства радиоэлектронной борьбы.</VGE_DestinationJammed>
+	<VGE_DestinationJammedDropPod>Невозможно запустить десантные капсулы, так как место назначения защищено глушителем сигналов.</VGE_DestinationJammedDropPod>
+	<VGE_DestinationJammedWarpod>Невозможно запустить боевые капсулы, так как место назначения защищено глушилкой сигналов.</VGE_DestinationJammedWarpod>
+	<VGE_EmergencyGenerator_AnotherActive>другой генератор активен</VGE_EmergencyGenerator_AnotherActive>
+	<VGE_EmergencyGenerator_Inactive>неактивен</VGE_EmergencyGenerator_Inactive>
+	<VGE_EmergencyGenerator_MustBeConnectedToGravEngine>должен быть подключён к гравидвигателю</VGE_EmergencyGenerator_MustBeConnectedToGravEngine>
+	<VGE_EmergencyGenerator_MustBeFullyMaintained>должно быть полностью обслужено</VGE_EmergencyGenerator_MustBeFullyMaintained>
+	<VGE_EmergencyGenerator_RemainingPowerOutput>оставшаяся выходная мощность: {0} Вт ({1})</VGE_EmergencyGenerator_RemainingPowerOutput>
+	<VGE_EngineLockedRemotely>Невозможно запустить: заблокировано дистанционно спасательной станцией.</VGE_EngineLockedRemotely>
+	<VGE_EngineLockedRemotelyInspect>Не работает: заблокировано удалённо</VGE_EngineLockedRemotelyInspect>
+	<VGE_EscapePod_CancelEvacuation>Отменить эвакуацию</VGE_EscapePod_CancelEvacuation>
+	<VGE_EscapePod_Enter>Введите спасательную капсулу</VGE_EscapePod_Enter>
+	<VGE_EscapePod_Evacuation>Эвакуировать гравитационный корабль</VGE_EscapePod_Evacuation>
+	<VGE_EscapePod_EvacuationConfirmation>Вы уверены, что хотите объявить эвакуацию?\n\nКаждый колонист, который сможет это сделать, немедленно прекратит то, чем он занят, и попытается найти спасательную капсулу для использования. Если они не смогут сразу найти спасательную капсулу, они будут продолжать попытки найти её, пока их не призовут или эвакуацию не остановят.\n\nЕсли вы решите отменить эвакуацию, ваши колонисты попытаются вернуться к тому, над чем они могли работать в это время (если это возможно).</VGE_EscapePod_EvacuationConfirmation>
+	<VGE_EscapePod_EvacuationDesc>Инициирует протокол эвакуации всего корабля. Все колонисты немедленно найдут ближайшую доступную спасательную капсулу и зайдут в неё. Процесс эвакуации сопровождается корабельной сиреной до тех пор, пока все капсулы не будут запущены. Если спасательных капсул недостаточно, некоторые колонисты могут не успеть эвакуироваться.</VGE_EscapePod_EvacuationDesc>
+	<VGE_EscapePod_InsertCarriedPawn>Поместите {PAWN} в спасательную капсулу.</VGE_EscapePod_InsertCarriedPawn>
+	<VGE_EscapePod_InsertPawn>Переместитесь в спасательную капсулу</VGE_EscapePod_InsertPawn>
+	<VGE_EscapePod_Occupied>Спасательная капсула уже занята</VGE_EscapePod_Occupied>
+	<VGE_FireBombardmentTargeter>Огонь {0}</VGE_FireBombardmentTargeter>
+	<VGE_FireBombardmentTargeterDesc>Произвести огонь {0} по цели. Наводка гравикорабля для бомбардировки перейдёт в режим короткого охлаждения, прежде чем её можно будет использовать снова.</VGE_FireBombardmentTargeterDesc>
+	<VGE_FuelTab_ChargedThrusters>заряженные двигатели ориентации</VGE_FuelTab_ChargedThrusters>
+	<VGE_FuelTab_ElectricThrusters>электрические двигатели (тяговые)</VGE_FuelTab_ElectricThrusters>
+	<VGE_GenerateEmptyOrbit>Сгенерировать пустую орбиту</VGE_GenerateEmptyOrbit>
+	<VGE_GenerateEmptyOrbitDesc>Откройте пустую орбитальную карту, чтобы на ней можно было построить сборные объекты для экспорта.</VGE_GenerateEmptyOrbitDesc>
+	<VGE_GravdataWillBeLostWarning>Полученные гравитационные данные будут потеряны, если вы не выберете исследовательский проект в области гравитехники.</VGE_GravdataWillBeLostWarning>
+	<VGE_GravjumperAttacks>Атака гравиджампера</VGE_GravjumperAttacks>
+	<VGE_GravjumperAttacksDesc>Несмотря на ваши попытки оторваться от преследования, вражеский гравиджампер {0} успешно отследил координаты вашей новой посадки. Он вышел на орбиту и сразу же атакует ваш гравшип. Приготовьтесь к немедленному бою.\n\nВаше судно будет подвергаться непрерывному огню из орудий гравиджампера. Чтобы выжить, вы должны уничтожить двигатель гравиджампера, а также ликвидировать все артиллерийские башни гравиджампера.\n\nВы можете дать отпор, используя артиллерию вашего гравшипа, генераторы щитов и точечную защиту, чтобы выдержать бомбардировку. В качестве альтернативы отправьте шаттл или десантные капсулы к месту нахождения врага, чтобы захватить гравиджампер и уничтожить его изнутри. Если вы не сможете защититься, немедленно попытайтесь выйти из зоны действия его орудий.</VGE_GravjumperAttacksDesc>
+	<VGE_GravjumperDefeated>Гравджампер побеждён</VGE_GravjumperDefeated>
+	<VGE_GravjumperDefeatedDesc>Угроза от вражеского гравиджампера побеждена, но в этом районе всё ещё есть ценные трофеи. Вы можете разобрать обломки гравиджампера, чтобы получить ценные ресурсы.</VGE_GravjumperDefeatedDesc>
+	<VGE_GravjumperLaunched>{0} стартовал и скоро приземлится в вашем районе.</VGE_GravjumperLaunched>
+	<VGE_GravshipAttacks>Атака гравилёта</VGE_GravshipAttacks>
+	<VGE_GravshipAttacksDesc>Несмотря на ваши попытки оторваться от преследования, вражеский гравитационный корабль {0} успешно отследил ваши новые координаты посадки. Он вышел на орбиту и немедленно атакует ваш гравитационный корабль. Приготовьтесь к немедленному бою.\n\nВаш корабль будет подвергаться непрерывному огню из орудий гравитационного корабля. Чтобы выжить, вы должны уничтожить двигатель вражеского гравитационного корабля, а также ликвидировать все артиллерийские башни гравикорабля.\n\nВы можете дать отпор, используя артиллерию вашего гравитационного корабля, генераторы щитов и точечную защиту, чтобы выдержать бомбардировку. Также можно отправить шаттл или десантные капсулы к месту нахождения врага, чтобы захватить гравитационный корабль и уничтожить его изнутри. Если вы не сможете защититься, немедленно попытайтесь выйти из зоны действия вражеского корабля.</VGE_GravshipAttacksDesc>
+	<VGE_GravshipEngineReady>Двигатель гравилёта готов!</VGE_GravshipEngineReady>
+	<VGE_GravshipEngineReadyDesc>Ваш гравитационный двигатель остыл. Теперь вы можете осуществить запуск гравитационного корабля.</VGE_GravshipEngineReadyDesc>
+	<VGE_GravshipGeneric>ваш гравитационный корабль</VGE_GravshipGeneric>
+	<VGE_GravshipGraveyardLetterLabel>Обнаружен гравкор: кладбище гравитационных кораблей</VGE_GravshipGraveyardLetterLabel>
+	<VGE_GravshipGraveyardLetterText>Вы обнаружили отчётливую энергетическую сигнатуру гравиядра, исходящую от массивного поля обломков — кладбища гравикораблей. Вы знаете, что по прибытии ваши навигационные системы будут заблокированы. В поле обломков активен древний глушитель сигналов, который не позволяет вашему гравилёту начать запуск. Вам нужно пробраться через поле нестабильных древних гравимин, найти источник помех и нейтрализовать его, чтобы выбраться.  Будьте осторожны, орбитальные локации чрезвычайно опасны. Обеспечьте своих колонистов скафандрами. Планируйте свой обратный путь, так как долго находиться на орбите очень сложно.</VGE_GravshipGraveyardLetterText>
+	<VGE_HackWarcomputer>Взломать военный компьютер врага, чтобы получить гравитационные данные</VGE_HackWarcomputer>
+	<VGE_IncomingEnemyGravship>Приближающийся гравитационный корабль</VGE_IncomingEnemyGravship>
+	<VGE_IncomingEnemyGravshipDesc>Враждебный гравитационный корабль быстро приближается.\n\nВремя до прибытия: {0}\n\nВы не сможете сбежать до его появления. Приготовьтесь к тому, что он откроет огонь по вам и постарайтесь ускользнуть как можно скорее.</VGE_IncomingEnemyGravshipDesc>
+	<VGE_InfestedInstallationLetterLabel>Обнаружен гравиядро: заражённая установка</VGE_InfestedInstallationLetterLabel>
+	<VGE_InfestedInstallationLetterText>Вы обнаружили энергетическую сигнатуру гравядра. Сигнал исходит от заброшенной орбитальной станции, кишащей эксоинсектоидами. Сканирование выявило на борту многочисленные ульи. Вам необходимо пройти через заражённые руины, победить защитников-эксоинсектоидов и уничтожить заражённый гравитационный замок, который будет порождать новых эксоинсектоидов по всей платформе. После уничтожения вы сможете получить гравядро.  Будьте осторожны, орбитальные локации чрезвычайно опасны. Обеспечьте своих колонистов скафандрами. Планируйте свой обратный путь, так как долгое пребывание на орбите очень затруднительно.</VGE_InfestedInstallationLetterText>
+	<VGE_JammerScrambledCluster>Ваш глушитель сигнала заблокировал сигнал, дав вам дополнительно {0} дней до того, как вас обнаружит боевая платформа.</VGE_JammerScrambledCluster>
+	<VGE_JammerScrambledGravjumper>Ваш глушитель сигнала нарушил их процесс сканирования, предоставив вам дополнительные 24 часа до того, как {0} вступит в действие.</VGE_JammerScrambledGravjumper>
+	<VGE_JammerScrambledGravship>Ваш глушитель сигналов нарушил их процесс сканирования, дав вам дополнительные 24 часа до того, как {0} вступит в действие.</VGE_JammerScrambledGravship>
+	<VGE_JammerScrambledSalvager>Ваш глушитель сигнала нарушил работу систем наведения станции сборщика космического мусора, дав вам дополнительные 6 часов на то, чтобы решить, платить ли дань или сражаться.</VGE_JammerScrambledSalvager>
+	<VGE_JammerScrambledSignal>Ваш глушитель сигнала заблокировал сигнал, дав вам дополнительно {0} часов до того, как вас обнаружит боевая платформа.</VGE_JammerScrambledSignal>
+	<VGE_LaunchWarpod>Запустить варпод</VGE_LaunchWarpod>
+	<VGE_LaunchWarpodDesc>Запустите этот суборбитальный варпод к точно заданной цели.</VGE_LaunchWarpodDesc>
+	<VGE_LinkWithTurretConsoleDesc>Выберите турель для подключения. Эта консоль наведения будет использоваться для управления этой турелью.</VGE_LinkWithTurretConsoleDesc>
+	<VGE_LinkWithTurretTargeterDesc>Выберите турель, с которой нужно установить связь. Этот орбитальный целеуказатель будет использоваться для управления этой турелью.</VGE_LinkWithTurretTargeterDesc>
+	<VGE_LocationDestabilizing>Дестабилизация местоположения</VGE_LocationDestabilizing>
+	<VGE_LocationDestabilizingDesc>Орбитальное местоположение, на котором вы находитесь, становится нестабильным. Скоро оно полностью разрушится, и всё, что находится на нём, включая ваших колонистов, исчезнет.\n\nОставшееся время: {0}\n\nУбедитесь, что вы эвакуировались до того, как это место сгорит в атмосфере.</VGE_LocationDestabilizingDesc>
+	<VGE_MustBePlacedInSpace>Должно быть размещено в пространстве.</VGE_MustBePlacedInSpace>
+	<VGE_NeedsHiveOrSubcreeper>Нельзя размещать субкриперов за пределами радиуса экзоульев или других субкриперов.</VGE_NeedsHiveOrSubcreeper>
+	<!-- EN: Can't fire: Needs a linked targeting terminal. -->
+	<VGE_NeedsLinkedTargetingTerminal>Нельзя открыть огонь: нужен связанный терминал наведения.</VGE_NeedsLinkedTargetingTerminal>
+	<VGE_NoArmamentsPresent>Вооружений на гравитационном корабле нет. Рассмотрите возможность установки турелей противовоздушной обороны и генераторов щитов, а также гравитационной артиллерии.</VGE_NoArmamentsPresent>
+	<VGE_NullipedeThumperNeedsSpace>Нуллипеда-тампер нельзя активировать на поверхности.</VGE_NullipedeThumperNeedsSpace>
+	<VGE_OrbitalClusterRelayed>Механический орбитальный кластер передал ваши координаты в другой кластер в радиусе действия. Он движется для вступления в бой.</VGE_OrbitalClusterRelayed>
+	<VGE_PaySilver>Заплати серебром {0}</VGE_PaySilver>
+	<VGE_PayTribute>Отдать дань уважения {0}: {1} серебра</VGE_PayTribute>
+	<VGE_PostponeReply>{0} принимает ваш запрос на дополнительное время и свяжется с вами снова через {1} дней.</VGE_PostponeReply>
+	<VGE_PostponeTribute>Перенести оплату на {0} дней</VGE_PostponeTribute>
+	<VGE_PostponedTributeDemandPopup>{0}, капитан {1}, снова готов принять вашу дань в размере {2} серебра. Они обещают сохранить вам жизнь, если вы уплатите пошлину.\n\nОтказ от уплаты дани приведёт к началу атаки.</VGE_PostponedTributeDemandPopup>
+	<VGE_RaidEnemyGravship>Налёт: вражеский гравитационный корабль</VGE_RaidEnemyGravship>
+	<VGE_RaidEnemyGravshipDesc>Враждебный гравилёт под названием {0} наконец догнал вас. Он вышел на вашу локальную орбиту и начал процедуру абордажа. Вам необходимо уничтожить двигатель их гравшипа, всю их артиллерию и экипаж, чтобы победить.\n\nПоскольку они хорошо оснащены и подготовлены, возможно, лучше всего будет защищаться, пока ваш гравитационный двигатель не сможет снова запуститься, и тогда сбежать.\n\nЕсли вам удастся одержать над ними победу, от их обломков можно получить ценные трофеи, включая гравиядро.</VGE_RaidEnemyGravshipDesc>
+	<VGE_RefuseReply>{0} более чем доволен текущим положением дел. {1} зафиксировал ваш гравилёт и начинает атаку.</VGE_RefuseReply>
+	<VGE_RefuseTribute>Отказаться платить пошлину</VGE_RefuseTribute>
+	<VGE_SalvagerDropshipRaid>Сборщик-бот Salvage (рейдовый)</VGE_SalvagerDropshipRaid>
+	<VGE_SalvagerDropshipRaidDesc>Прибыл корабль-мусорщик! Мусорщики отправили абордажную партию для принудительного сбора дани.</VGE_SalvagerDropshipRaidDesc>
+	<VGE_SalvagerStrongholdLetter>Обнаружен гравиядро: крепость мусорщика</VGE_SalvagerStrongholdLetter>
+	<VGE_SalvagerStrongholdLetterDesc>Вы обнаружили отчётливую энергетическую сигнатуру гравиядра, исходящую от большого астероида. Сканирование показало, что этот камень захватила хорошо вооружённая группировка охотников за сокровищами, которая построила на нём сильно защищённую крепость. В крепости работает активный глушитель сигналов, не позволяющий вашему гравилёту приземлиться близко, поэтому вам придётся совершить посадку в опасной зоне на окраине астероида.  Вы должны атаковать базу, преодолеть их оборону и уничтожить гравизамок, расположенный в центре комплекса, чтобы получить гравиядро.  Будьте осторожны, орбитальные локации крайне опасны. Обеспечьте своих колонистов скафандрами. Планируйте свой обратный путь, поскольку длительное пребывание на орбите очень затруднительно.</VGE_SalvagerStrongholdLetterDesc>
+	<VGE_SelectLinkedTurretConsoleDesc>Показать связанную турель.</VGE_SelectLinkedTurretConsoleDesc>
+	<VGE_SelectLinkedTurretTargeterDesc>Показать связанную турель.</VGE_SelectLinkedTurretTargeterDesc>
+	<VGE_ShieldInternalHeat>Хранимые внутри тепловые единицы: {0}/{1}</VGE_ShieldInternalHeat>
+	<VGE_ShieldOverheated>Генератор щита гравилёта перегрелся из-за отсутствия свободных теплоотводов. Рассмотрите возможность постройки дополнительных теплоотводов.</VGE_ShieldOverheated>
+	<VGE_ShieldOverheatedGizmo>Перегретый</VGE_ShieldOverheatedGizmo>
+	<VGE_SignalJammerCooldown>Подавитель сигнала находится на перезарядке: {0}</VGE_SignalJammerCooldown>
+	<VGE_SignalJammerStunnedArtillery>Подавитель сигнала активирован: артиллерия гравилёта противника оглушена на 12 часов.</VGE_SignalJammerStunnedArtillery>
+	<VGE_TargeterNoAmmo>Не может стрелять: нет боеприпасов.</VGE_TargeterNoAmmo>
+	<VGE_TargeterOnCooldown>Время восстановления: {0}</VGE_TargeterOnCooldown>
+	<VGE_TargeterOutOfRange>Не могу стрелять: вне досягаемости.</VGE_TargeterOutOfRange>
+	<VGE_TargetingConsoleOnlyGravshipArtillery>Консоль наведения может быть связана только с гравитационной артиллерией.</VGE_TargetingConsoleOnlyGravshipArtillery>
+	<VGE_ThreatDescription_Drones>управляемые автоматическими древними боевыми дронами, которые всё ещё активны и агрессивны</VGE_ThreatDescription_Drones>
+	<VGE_ThreatDescription_Exoinsectoids>заражена опасной колонией эксоинсектоидов</VGE_ThreatDescription_Exoinsectoids>
+	<VGE_ThreatDescription_Mechanoids>оккупировано несколькими враждебными механоидами</VGE_ThreatDescription_Mechanoids>
+	<VGE_ThreatDescription_Pirates>спасаемый группой враждебных пиратов</VGE_ThreatDescription_Pirates>
+	<VGE_TributeDemand>Требование дани</VGE_TributeDemand>
+	<VGE_TributeDemandHover>Станция-мародёр требует дань в размере {0} серебра, иначе откроет огонь.\n\nВремя до уплаты дани: {1}\n\nВы можете попросить их отложить платёж, но двигатель гравитационного привода будет заблокирован удалённо до тех пор, пока не будет уплачена дань или пока станция не будет побеждена. Вы также можете заплатить сбор немедленно, если у вас есть средства. Попытка сбежать, скорее всего, приведёт к тому, что мародёры отправят за вами поисковый отряд.</VGE_TributeDemandHover>
+	<VGE_TributeDemandPopup>{0}, капитан {1}, готов принять вашу дань в размере {2} серебра. Они обещают сохранить вам жизнь, если вы заплатите сбор.\n\nОни также могут удовлетворить вашу просьбу об отсрочке платежа на {3} дней, но при этом дистанционно заблокируют ваш гравитационный двигатель, лишив возможности улететь. Разблокировать гравитационный двигатель можно будет только уплатив дань или победив станцию мародёров.</VGE_TributeDemandPopup>
+	<VGE_TributePaidReply>{0} благодарит вас за ваш щедрый вклад в их дело. На вас не будут нападать.</VGE_TributePaidReply>
+	<VGE_UnlinkWithTurretConsoleDesc>Прервите текущую связь с турелью, чтобы можно было подключиться к другой турели.</VGE_UnlinkWithTurretConsoleDesc>
+	<VGE_UnlinkWithTurretTargeterDesc>Прервите текущую связь с турелью, чтобы можно было подключиться к другой турели.</VGE_UnlinkWithTurretTargeterDesc>
+	<VGE_UsedCharge>заряд</VGE_UsedCharge>
+	<VGE_VacuumEmergencyLight_EvacuatePawns>Эвакуировать территорию при достижении опасного уровня вакуума</VGE_VacuumEmergencyLight_EvacuatePawns>
+	<VGE_VacuumEmergencyLight_UnsafeVacuumLevel>Выберите опасный уровень вакуума</VGE_VacuumEmergencyLight_UnsafeVacuumLevel>
+	<VGE_VacuumEmergencyLight_UnsafeVacuumLevelDesc>Выберите уровень вакуума, который будет считаться небезопасным. Как только вакуум достигнет этого уровня, загорится индикатор, и все колонисты без средств защиты от вакуума попытаются найти безопасное место.</VGE_VacuumEmergencyLight_UnsafeVacuumLevelDesc>
+	<VGE_VacuumEmergencyLight_UnsafeVacuumSlider>Уровень вакуума небезопасен: {0_percentage}</VGE_VacuumEmergencyLight_UnsafeVacuumSlider>
+	<VGE_Visibility400k>Другие узнают о вашем гравилёте. Подумайте о том, чтобы на время затаиться или создать глушилку сигналов.</VGE_Visibility400k>
+	<VGE_Visibility600k>Видимость гравилёта</VGE_Visibility600k>
+	<VGE_Visibility600kDesc>Ваш гравитационный корабль {0} привлёк внимание других. Если вы продолжите создавать видимость, то столкнётесь с угрозой на уровне гравитационных кораблей.\n\nВидимость создаётся по мере движения вашего гравитационного корабля, а также при использовании его вооружения или выполнении орбитальных сканирований. Со временем она снижается пассивно.\n\nУгрозы уровня гравитационных кораблей могут включать платформы для орбитальной бомбардировки, пиратские установки или даже вражеские гравитационные корабли. Они будут активно атаковать вас мощной артиллерией на огромных расстояниях. Если ваш гравитационный корабль не подготовлен, он будет уничтожен.\n\nВ данный момент ваше судно оснащено:\n\n{1}</VGE_Visibility600kDesc>
+	<VGE_WarcomputerHackedBlackBox>Враждебный военный компьютер взломан. В чёрном ящике гравилёта сохранены данные {0}.</VGE_WarcomputerHackedBlackBox>
+	<VGE_WarcomputerHackedResearch>Злоумышленно взломанный военный компьютер. {0} данных гравитации добавлено в исследования {1}.</VGE_WarcomputerHackedResearch>
+	<VGE_WarpodLocationNeedRevealed>Невозможно запустить варподы здесь: местоположение должно быть раскрыто.</VGE_WarpodLocationNeedRevealed>
+	<VGE_Warpods>варподы</VGE_Warpods>
+</LanguageData>

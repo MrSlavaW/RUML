@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Allow rock filth on water -->
+	<ScatteredStones.Settings.AllowOnWater>Разрешить каменную грязь на воде</ScatteredStones.Settings.AllowOnWater>
+	<!-- EN: If disabled, rock filth will never be allowed to spawn in the water. -->
+	<ScatteredStones.Settings.AllowOnWater.Desc>Если отключено, каменная грязь никогда не будет появляться в воде.</ScatteredStones.Settings.AllowOnWater.Desc>
+	<!-- EN: Dirty mining -->
+	<ScatteredStones.Settings.MinedFilth>Грязная добыча</ScatteredStones.Settings.MinedFilth>
+	<!-- EN: If enabled, the stone chunks that come from mined stone will also have rocky debris. -->
+	<ScatteredStones.Settings.MinedFilth.Desc>Если включено, каменные обломки от добычи камня также будут оставлять каменный мусор.</ScatteredStones.Settings.MinedFilth.Desc>
+	<!-- EN: Rock filth never despawns -->
+	<ScatteredStones.Settings.NeverDespawn>Каменная грязь никогда не исчезает</ScatteredStones.Settings.NeverDespawn>
+	<!-- EN: If enabled, the rocky filth added by this mod won't ever despawn unless a pawn cleans it. -->
+	<ScatteredStones.Settings.NeverDespawn.Desc>Если включено, каменная грязь от этого мода никогда не исчезнет сама, только если пешка её не уберёт.</ScatteredStones.Settings.NeverDespawn.Desc>
+	<!-- EN: Offset modifier (Mod default: {0}, Min: {1}, Max: {2}): -->
+	<ScatteredStones.Settings.OffsetSlider>Модификатор смещения (по умолчанию мода: {0}, мин.: {1}, макс.: {2}):</ScatteredStones.Settings.OffsetSlider>
+	<!-- EN: Max scale modifier (Mod default: {0}, Min: {1}, Max: {2}): -->
+	<ScatteredStones.Settings.ScaleSliderMax>Макс. модификатор масштаба (по умолчанию мода: {0}, мин.: {1}, макс.: {2}):</ScatteredStones.Settings.ScaleSliderMax>
+	<!-- EN: Min scale modifier (Mod default: {0}, Min: {1}, Max: {2}): -->
+	<ScatteredStones.Settings.ScaleSliderMin>Мин. модификатор масштаба (по умолчанию мода: {0}, мин.: {1}, макс.: {2}):</ScatteredStones.Settings.ScaleSliderMin>
+</LanguageData>

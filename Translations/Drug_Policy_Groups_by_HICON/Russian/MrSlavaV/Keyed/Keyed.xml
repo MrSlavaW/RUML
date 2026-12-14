@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Collapse all -->
+	<DrugGroups_CollapseAll>Свернуть все</DrugGroups_CollapseAll>
+	<!-- EN: New drug group -->
+	<DrugGroups_DefaultLabel>Новая группа наркотиков</DrugGroups_DefaultLabel>
+	<!-- EN: Delete this group -->
+	<DrugGroups_DeleteGroup>Удалить эту группу</DrugGroups_DeleteGroup>
+	<!-- EN: Expand all -->
+	<DrugGroups_ExpandAll>Развернуть все</DrugGroups_ExpandAll>
+	<!-- EN: Group by chemical -->
+	<DrugGroups_GroupByChemical>Группировать по химическому веществу</DrugGroups_GroupByChemical>
+	<!-- EN: Make a group for every chemical that two or more drugs share, such as every kind of alcohol. Drugs already in a group stay where they are. -->
+	<DrugGroups_GroupByChemicalTip>Создавать группу для каждого химического вещества, общего для двух и более наркотиков, например для каждого вида алкоголя. Наркотики, уже в группе, остаются на месте.</DrugGroups_GroupByChemicalTip>
+	<!-- EN: Group-wide carry amounts -->
+	<DrugGroups_GroupCarry>Количество ношения по группе</DrugGroups_GroupCarry>
+	<!-- EN: Set "keep in inventory" once per group instead of per drug. Colonists then carry that many of any drugs in the group combined, and restock once they have none left.  Off by default: it adds a small check whenever colonists decide whether to restock drugs. Takes effect after restarting the game. -->
+	<DrugGroups_GroupCarryTip>Задавайте «держать в инвентаре» один раз на группу, а не на каждый наркотик. Колонисты тогда носят суммарно столько любых наркотиков группы и пополняют запас, когда не останется ни одного. По умолчанию выключено: добавляет небольшую проверку, когда колонисты решают, пополнять ли наркотики. Вступает в силу после перезапуска игры.</DrugGroups_GroupCarryTip>
+	<!-- EN: Drug group. These settings apply to the whole group, and doses of any member count toward its frequency:  {0} -->
+	<DrugGroups_GroupRowTip>Группа наркотиков. Эти настройки применяются ко всей группе, а дозы любого участника засчитываются в её частоту:  {0}</DrugGroups_GroupRowTip>
+	<!-- EN: Groups -->
+	<DrugGroups_Groups>Группы</DrugGroups_Groups>
+	<!-- EN: Drug groups... -->
+	<DrugGroups_ManageButton>Группы наркотиков…</DrugGroups_ManageButton>
+	<!-- EN: Create and edit drug groups. Drugs in a group share one row in every drug policy. -->
+	<DrugGroups_ManageButtonTip>Создавайте и редактируйте группы наркотиков. Наркотики в группе имеют одну строку в каждой политике наркотиков.</DrugGroups_ManageButtonTip>
+	<!-- EN: Members, most preferred first -->
+	<DrugGroups_Members>Участники, сначала предпочитаемые</DrugGroups_Members>
+	<!-- EN: When more than one of these is allowed and available, colonists take the one highest in this list. -->
+	<DrugGroups_MembersTip>Когда разрешено и доступно больше одного, колонисты принимают тот, что выше в этом списке.</DrugGroups_MembersTip>
+	<!-- EN: Move down -->
+	<DrugGroups_MoveDown>Вниз</DrugGroups_MoveDown>
+	<!-- EN: Move up -->
+	<DrugGroups_MoveUp>Вверх</DrugGroups_MoveUp>
+	<!-- EN: New group -->
+	<DrugGroups_NewGroup>Новая группа</DrugGroups_NewGroup>
+	<!-- EN: Select a group, or make a new one. -->
+	<DrugGroups_NoGroupSelected>Выберите группу или создайте новую.</DrugGroups_NoGroupSelected>
+	<!-- EN: Click drugs on the right to add them. -->
+	<DrugGroups_NoMembers>Нажмите наркотики справа, чтобы добавить их.</DrugGroups_NoMembers>
+	<!-- EN: Spread use across a group by tolerance -->
+	<DrugGroups_PreferLowestTolerance>Распределять употребление по группе по толерантности</DrugGroups_PreferLowestTolerance>
+	<!-- EN: Normally colonists take the highest-listed drug in a group that they can find. With this on, they switch to the member they have the least tolerance to, if one is allowed and within reach.  Off by default: it adds an extra search each time a colonist takes a scheduled drug from a group. Takes effect after restarting the game. -->
+	<DrugGroups_PreferLowestToleranceTip>Обычно колонисты принимают наркотик из группы с наибольшим приоритетом, который могут найти. С этой опцией они переключатся на участника с наименьшей толерантностью, если он разрешён и доступен. По умолчанию выключено: добавляет дополнительный поиск каждый раз, когда колонист принимает запланированный наркотик из группы. Вступает в силу после перезапуска игры.</DrugGroups_PreferLowestToleranceTip>
+	<!-- EN: Remove from group -->
+	<DrugGroups_RemoveFromGroup>Убрать из группы</DrugGroups_RemoveFromGroup>
+	<!-- EN: Restart the game for this change to take effect. -->
+	<DrugGroups_RestartRequired>Перезапустите игру, чтобы изменение вступило в силу.</DrugGroups_RestartRequired>
+	<!-- EN: Drugs in a group share one set of drug policy settings. A colonist taking any drug from a group counts toward that group's frequency. -->
+	<DrugGroups_Tip>Наркотики в группе имеют один набор настроек политики. Приём колонистом любого наркотика из группы засчитывается в частоту этой группы.</DrugGroups_Tip>
+	<!-- EN: Uses group settings -->
+	<DrugGroups_UsesGroupSettings>Использует настройки группы</DrugGroups_UsesGroupSettings>
+</LanguageData>

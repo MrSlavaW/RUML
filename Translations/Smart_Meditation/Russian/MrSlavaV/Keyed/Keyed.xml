@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Basic Settings -->
+	<BasicSettings>Основные настройки</BasicSettings>
+	<!-- EN: Log debug messages -->
+	<DebugLog>Журнал отладки</DebugLog>
+	<!-- EN: Turn on debug log. Do not use this on normal game play as it's very spammy. -->
+	<DebugLogTooltips>Включить отладочный журнал. Не используйте при обычной игре — очень спамный.</DebugLogTooltips>
+	<!-- EN: Stop favoring meditation at focus level -->
+	<EnoughFocusPercent>Перестать предпочитать медитацию при уровне фокуса</EnoughFocusPercent>
+	<!-- EN: When a colonist already has this much focus we no longer try to substitute other solitary joy activities with meditation. -->
+	<EnoughFocusPercentTooltips>Когда у колониста уже есть столько фокуса, мы больше не пытаемся заменять другие одиночные радостные занятия медитацией.</EnoughFocusPercentTooltips>
+	<!-- EN: Do not treat tolerance as focus when Focus Target is set at Max -->
+	<IgnoreToleranceWithMaxTargetFocus>Не считать толерантность фокусом при цели фокуса «Макс.»</IgnoreToleranceWithMaxTargetFocus>
+	<!-- EN: When Focus Target is set at max, we no longer add discounted tolerance to focus.(when deciding whether meditation for focus is needed) -->
+	<IgnoreToleranceWithMaxTargetFocusTooltips>Когда цель фокуса установлена на максимум, мы больше не добавляем сниженную толерантность к фокусу (при решении, нужна ли медитация для фокуса).</IgnoreToleranceWithMaxTargetFocusTooltips>
+	<!-- EN: Substitute other solitary joy activities with meditation : extra chance factor -->
+	<MeditationForJoyExtraChanceBoost>Замещать другие одиночные радостные занятия медитацией: доп. шанс</MeditationForJoyExtraChanceBoost>
+	<!-- EN: When deciding whether to substitute a solitary joy activity with meditation using random chance, we boost the chance of meditation by this amount.  If this is 0, we no longer substitute (vanilla behavior). -->
+	<MeditationForJoyExtraChanceBoostTooltips>При решении заменять ли одиночное радостное занятие медитацией по случайному шансу мы увеличиваем шанс медитации на эту величину. Если это 0, мы больше не замещаем (ванильное поведение).</MeditationForJoyExtraChanceBoostTooltips>
+	<!-- EN: Treat tolerance as focus when deciding focus needs -->
+	<ToleranceToFocusPercent>Считать толерантность фокусом при решении о нужде в фокусе</ToleranceToFocusPercent>
+	<!-- EN: Multiply current meditation joy tolerance with this percentage and add it to the focus for the purpose of deciding whether meditation for focus is needed.  This is used to reduce meditation activity when the colonist is bored at solitary joy type. -->
+	<ToleranceToFocusPercentTooltips>Умножить текущую толерантность к медитации на этот процент и прибавить к фокусу при решении, нужна ли медитация для фокуса. Это используется, чтобы сократить медитативную активность, когда колонисту скучно от одиночного радостного занятия.</ToleranceToFocusPercentTooltips>
+</LanguageData>

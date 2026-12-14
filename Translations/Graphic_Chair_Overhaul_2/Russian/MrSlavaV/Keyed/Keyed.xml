@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Backrest Need Pawn Sitting To Draw -->
+	<DoubleGraphicLayer_ChairsNeedPawn>Спинка рисуется только с сидящей пешкой</DoubleGraphicLayer_ChairsNeedPawn>
+	<!-- EN: Backrest layer is only drawn when the pawn is sitting it.  If off, the backrest layer will always be drawn(Only when DGL toggle on). -->
+	<DoubleGraphicLayer_ChairsNeedPawnTip>Слой спинки рисуется только когда на стуле сидит пешка. Если выключено, слой спинки будет рисоваться всегда (только при включённом DGL).</DoubleGraphicLayer_ChairsNeedPawnTip>
+	<!-- EN: ON at Initial Placement -->
+	<DoubleGraphicLayer_DefaultToggle>Вкл. при начальной установке</DoubleGraphicLayer_DefaultToggle>
+	<!-- EN: Whether to turn on DGL toggle during initial placement.  Even if off, you can enable them individually later. -->
+	<DoubleGraphicLayer_DefaultToggleTip>Включать ли переключение DGL при начальной установке. Даже если выключено, позже можно включить для отдельных стульев.</DoubleGraphicLayer_DefaultToggleTip>
+	<!-- EN: Graphic Chair Overhaul -->
+	<DoubleGraphicLayer_ModName>Graphic Chair Overhaul</DoubleGraphicLayer_ModName>
+	<!-- EN: Show Toggle Button -->
+	<DoubleGraphicLayer_ShowGizmo>Показывать кнопку переключения</DoubleGraphicLayer_ShowGizmo>
+	<!-- EN: Display a toggle button if it is possible to switch between second layers.  Even if off, the update button will still be show if needed.(when changing image, etc) -->
+	<DoubleGraphicLayer_ShowGizmoTip>Показывать кнопку переключения, если возможно переключение между вторыми слоями. Даже если выключено, кнопка обновления будет показана при необходимости (при смене изображения и т.д.).</DoubleGraphicLayer_ShowGizmoTip>
+	<!-- EN: Toggle DGL -->
+	<DoubleGraphicLayer_Toggle>Переключить DGL</DoubleGraphicLayer_Toggle>
+	<!-- EN: Toggle extra layer on backrest ON/OFF. -->
+	<DoubleGraphicLayer_ToggleDesc>Вкл./выкл. дополнительного слоя на спинке.</DoubleGraphicLayer_ToggleDesc>
+	<!-- EN: Update DGL -->
+	<DoubleGraphicLayer_Update>Обновить DGL</DoubleGraphicLayer_Update>
+	<!-- EN: Update extra layer on backrest image. -->
+	<DoubleGraphicLayer_UpdateDesc>Обновить дополнительный слой на изображении спинки.</DoubleGraphicLayer_UpdateDesc>
+</LanguageData>

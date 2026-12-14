@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: {0} is already tracked. -->
+	<HiddenSpots.AddAlready>{0} уже отслеживается.</HiddenSpots.AddAlready>
+	<!-- EN: Add -->
+	<HiddenSpots.AddButton>Добавить</HiddenSpots.AddButton>
+	<!-- EN: Type a name or def name first. -->
+	<HiddenSpots.AddNeedsText>Сначала введите имя или имя дефа.</HiddenSpots.AddNeedsText>
+	<!-- EN: No untracked thing matches "{0}". -->
+	<HiddenSpots.AddNoMatch>Нет неотслеживаемой вещи, соответствующей «{0}».</HiddenSpots.AddNoMatch>
+	<!-- EN: {0} ({1}) -->
+	<HiddenSpots.AddOption>{0} ({1})</HiddenSpots.AddOption>
+	<!-- EN: Added {0}. -->
+	<HiddenSpots.Added>Добавлено {0}.</HiddenSpots.Added>
+	<!-- EN: Allow per spot ignore -->
+	<HiddenSpots.AllowPerSpotIgnore>Разрешить игнорирование по местам</HiddenSpots.AllowPerSpotIgnore>
+	<!-- EN: Always visible -->
+	<HiddenSpots.AlwaysVisible>Всегда видимо</HiddenSpots.AlwaysVisible>
+	<!-- EN: Keep this spot visible when spots are subtle or hidden. -->
+	<HiddenSpots.AlwaysVisibleDesc>Оставлять это место видимым, когда места едва заметны или скрыты.</HiddenSpots.AlwaysVisibleDesc>
+	<!-- EN: Dotted bed -->
+	<HiddenSpots.Look_DottedBed>Пунктирная кровать</HiddenSpots.Look_DottedBed>
+	<!-- EN: Dotted square -->
+	<HiddenSpots.Look_DottedSquare>Пунктирный квадрат</HiddenSpots.Look_DottedSquare>
+	<!-- EN: Small circle -->
+	<HiddenSpots.Look_SmallCircle>Маленький кружок</HiddenSpots.Look_SmallCircle>
+	<!-- EN: No matching things found. -->
+	<HiddenSpots.NoMatches>Совпадающих вещей не найдено.</HiddenSpots.NoMatches>
+	<!-- EN: Stop tracking this spot -->
+	<HiddenSpots.RemoveTip>Перестать отслеживать это место</HiddenSpots.RemoveTip>
+	<!-- EN: {0} Def name: {1} Mod: {2} -->
+	<HiddenSpots.RowTip>{0} Имя дефа: {1} Мод: {2}</HiddenSpots.RowTip>
+	<!-- EN: Search for missing spots... -->
+	<HiddenSpots.SearchHint>Поиск отсутствующих мест…</HiddenSpots.SearchHint>
+	<!-- EN: Hidden Spots -->
+	<HiddenSpots.SettingsCategory>Hidden Spots</HiddenSpots.SettingsCategory>
+	<!-- EN: {0} (default) -->
+	<HiddenSpots.StyleDefault>{0} (по умолчанию)</HiddenSpots.StyleDefault>
+	<!-- EN: Toggle spot transparency  Swap between visible, subtle and hidden spots. -->
+	<HiddenSpots.ToggleTip>Переключить прозрачность мест. Переключение между видимыми, едва заметными и скрытыми местами.</HiddenSpots.ToggleTip>
+</LanguageData>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Smarter Deconstruction -->
+	<SmartDeconstruct>Smarter Deconstruction</SmartDeconstruct>
+	<!-- EN: Enable for animals? -->
+	<SmartDeconstruct.Animals.Label>Включить для животных?</SmartDeconstruct.Animals.Label>
+	<!-- EN: Allow animals to run these checks? If false, animals will collapse roofs on themselves as in vanilla -->
+	<SmartDeconstruct.Animals.Tooltip>Разрешить животным выполнять эти проверки? Если отключено, животные будут обрушивать на себя крыши, как в ваниле</SmartDeconstruct.Animals.Tooltip>
+	<!-- EN: Check for roofs while deconstructing buildings? -->
+	<SmartDeconstruct.Buildings.Label>Проверять крыши при разборке зданий?</SmartDeconstruct.Buildings.Label>
+	<!-- EN: The base functionality of the mod, turn this and 'Check for roofs while mining' off to disable the mod. -->
+	<SmartDeconstruct.Buildings.Tooltip>Базовая функциональность мода; отключите это и «Проверять крыши при добыче», чтобы отключить мод.</SmartDeconstruct.Buildings.Tooltip>
+	<!-- EN: Cancel orders on thick roofs? -->
+	<SmartDeconstruct.CancelThick.Label>Отменять приказы на толстых крышах?</SmartDeconstruct.CancelThick.Label>
+	<!-- EN: If true, orders that will cause a mountain roof to collapse will be cancelled, and a warning message shown. Not recommended to turn off. Ignored if 'Remove thick roofs' is true. -->
+	<SmartDeconstruct.CancelThick.Tooltip>Если включено, приказы, которые обрушат горную крышу, будут отменены с предупреждением. Не рекомендуется отключать. Игнорируется, если включено «Убирать толстые крыши».</SmartDeconstruct.CancelThick.Tooltip>
+	<!-- EN: Installed mod-version: {0} -->
+	<SmartDeconstruct.CurrentModVersion.Label>Установленная версия мода: {0}</SmartDeconstruct.CurrentModVersion.Label>
+	<!-- EN: Check for roofs while mining? -->
+	<SmartDeconstruct.Mining.Label>Проверять крыши при добыче?</SmartDeconstruct.Mining.Label>
+	<!-- EN: Whether or not to extend the functionality to mining. -->
+	<SmartDeconstruct.Mining.Tooltip>Распространять ли функциональность на добычу.</SmartDeconstruct.Mining.Tooltip>
+	<!-- EN: Enable for non-colonists? -->
+	<SmartDeconstruct.NonColonists.Label>Включить для не-колонистов?</SmartDeconstruct.NonColonists.Label>
+	<!-- EN: Allow pawns other than your colonists and animals to use run the checks? -->
+	<SmartDeconstruct.NonColonists.Tooltip>Разрешить пешкам, не являющимся вашими колонистами и животными, выполнять эти проверки?</SmartDeconstruct.NonColonists.Tooltip>
+	<!-- EN: {0} cannot {2} {1} because of a mountain roof that would collapse. -->
+	<SmartDeconstruct.StoppedByThickRoof>{0} не может {2} {1} из-за горной крыши, которая обрушится.</SmartDeconstruct.StoppedByThickRoof>
+	<!-- EN: Remove thick roofs? -->
+	<SmartDeconstruct.Thick.Label>Убирать толстые крыши?</SmartDeconstruct.Thick.Label>
+	<!-- EN: Can pawns remove thick roofs? Note: This will be true if a mod that allows this is installed, however it does not require one. -->
+	<SmartDeconstruct.Thick.Tooltip>Могут ли пешки убирать толстые крыши? Примечание: будет истиной, если установлен мод, позволяющий это, но такой мод не обязателен.</SmartDeconstruct.Thick.Tooltip>
+	<!-- EN: Research for removing thick roofs -->
+	<SmartDeconstruct.ThickResearch.Label>Исследование для уборки толстых крыш</SmartDeconstruct.ThickResearch.Label>
+	<!-- EN: Research project to act as a prereq for removing thick roofs, will be automatically set if 'Extended Roofing' or 'Raise the Roof' are installed. Requires 'Remove Thick Roofs' to be true. -->
+	<SmartDeconstruct.ThickResearch.Tooltip>Исследовательский проект как предусловие для уборки толстых крыш; автоматически установится, если установлены «Extended Roofing» или «Raise the Roof». Требует включённой опции «Убирать толстые крыши».</SmartDeconstruct.ThickResearch.Tooltip>
+</LanguageData>

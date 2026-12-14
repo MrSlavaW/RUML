@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Romance action always succeed -->
+	<NHR.AlwaysSucceed>Действие романа всегда успешно</NHR.AlwaysSucceed>
+	<!-- EN: Consensus romance always succeed -->
+	<NHR.Consensus>Роман по согласию всегда успешен</NHR.Consensus>
+	<!-- EN: No more mutual reject. -->
+	<NHR.Consensus_Tip>Больше никаких взаимных отказов.</NHR.Consensus_Tip>
+	<!-- EN: Marriage proposal, A to B -->
+	<NHR.MarriageProposal>Предложение брака: A → B</NHR.MarriageProposal>
+	<!-- EN: Romance action never happen -->
+	<NHR.NeverHappen>Действие романа никогда не происходит</NHR.NeverHappen>
+	<!-- EN: No romance in blood ties -->
+	<NHR.NoBloodTies>Нет романа между кровными родственниками</NHR.NoBloodTies>
+	<!-- EN: In rare occasion, pawns can build romance relation with their kin, this option forbid it. -->
+	<NHR.NoBloodTies_Tip>В редких случаях пешки могут построить романтические отношения с роднёй; эта опция это запрещает.</NHR.NoBloodTies_Tip>
+	<!-- EN: Mutual opinion threshold: -->
+	<NHR.Opinion>Порог взаимного мнения:</NHR.Opinion>
+	<!-- EN: Should only occurs when A&amp;B's mutual opinion all greater than given value -->
+	<NHR.Opinion_Tip>Должно происходить только когда взаимные мнения A и B оба больше заданного значения</NHR.Opinion_Tip>
+	<!-- EN: Should A has no spouse -->
+	<NHR.R_AHasNoSpouse>У A не должно быть супруга</NHR.R_AHasNoSpouse>
+	<!-- EN: Should B has no spouse -->
+	<NHR.R_BHasNoSpouse>У B не должно быть супруга</NHR.R_BHasNoSpouse>
+	<!-- EN: Compatibility threshold: -->
+	<NHR.R_Compatibility>Порог совместимости:</NHR.R_Compatibility>
+	<!-- EN: Compatibility is a hidden value that judges how pawns interact with each other. Low compatibility means more insult and slight -->
+	<NHR.R_Compatibility_Tip>Совместимость — скрытое значение, определяющее, как пешки взаимодействуют. Низкая совместимость означает больше оскорблений и пренебрежения</NHR.R_Compatibility_Tip>
+	<!-- EN: Lover's opinion threshold: -->
+	<NHR.R_LoverOpinion>Порог мнения о любовнике:</NHR.R_LoverOpinion>
+	<!-- EN: If A/B has lover, his/her opinion to lover should be lower than given value (set to 101 to disable this rule, for multi-lovers relationship) -->
+	<NHR.R_LoverOpinion_Tip>Если у A/B есть любовник, его/её мнение о любовнике должно быть ниже заданного значения (установите 101, чтобы отключить это правило, для отношений с несколькими любовниками)</NHR.R_LoverOpinion_Tip>
+	<!-- EN: Should have matched sexual orientation -->
+	<NHR.R_Orientation>Должна совпадать сексуальная ориентация</NHR.R_Orientation>
+	<!-- EN: Only support vanilla trait, namely gay, bisexual and asexual -->
+	<NHR.R_Orientation_Tip>Поддерживаются только ванильные черты: гей, бисексуал и асексуал</NHR.R_Orientation_Tip>
+	<!-- EN: Should in same faction -->
+	<NHR.R_SameFaction>Должны быть в одной фракции</NHR.R_SameFaction>
+	<!-- EN: Romance attempt, A to B -->
+	<NHR.RomanceAttempt>Попытка романа: A → B</NHR.RomanceAttempt>
+	<!-- EN: Time threshold: -->
+	<NHR.Time>Порог времени:</NHR.Time>
+	<!-- EN: Should only occurs when both A&amp;B have joined in colony for more than given days -->
+	<NHR.Time_Tip>Должно происходить только когда оба A и B в колонии больше заданного числа дней</NHR.Time_Tip>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Amount of bleeding particles (Animated bleeding based on pawn bleed rate) -->
+	<BloodAnimations_BleedRate>Количество частиц кровотечения (анимированное кровотечение по скорости кровопотери пешки)</BloodAnimations_BleedRate>
+	<!-- EN: Amount of blood particles (Flying particles from direct damage on pawns) -->
+	<BloodAnimations_BloodMultiplier>Количество частиц крови (летящие частицы от прямого урона по пешкам)</BloodAnimations_BloodMultiplier>
+	<!-- EN: Time until particles fade -->
+	<BloodAnimations_BloodTime>Время до затухания частиц</BloodAnimations_BloodTime>
+	<!-- EN: Enable filth left by bullets (Chance for gunfire to leave bullet casing filth that require colonists to clean up) -->
+	<BloodAnimations_BulletCasingFilthToggle>Включить грязь от гильз (шанс, что стрельба оставит гильзы, которые колонисты должны убирать)</BloodAnimations_BulletCasingFilthToggle>
+	<!-- EN: Enable bullet casings (Shell ejection animation from firing guns) -->
+	<BloodAnimations_BulletCasingToggle>Включить гильзы (анимация выброса гильз при стрельбе)</BloodAnimations_BulletCasingToggle>
+	<!-- EN: Amount of debris particles (Flying particles from direct damage on structures) -->
+	<BloodAnimations_DebrisMultiplier>Количество частиц обломков (летящие частицы от прямого урона по структурам)</BloodAnimations_DebrisMultiplier>
+	<!-- EN: Filth left by particles (Percentage of particles that leave blood/debris filth that require colonists to clean up) -->
+	<BloodAnimations_FilthMultiplier>Грязь от частиц (процент частиц, оставляющих грязь крови/обломков, которую колонисты должны убирать)</BloodAnimations_FilthMultiplier>
+	<!-- EN: Enable ground impact particles (Bullets hitting the ground will create flying dirt chunks) -->
+	<BloodAnimations_GroundImpactToggle>Включить частицы ударов о землю (попадания по земле создают летящие комья грязи)</BloodAnimations_GroundImpactToggle>
+	<!-- EN: Reset All -->
+	<BloodAnimations_ResetAll>Сбросить всё</BloodAnimations_ResetAll>
+	<!-- EN: Blood Animations -->
+	<BloodAnimations_Title>Blood Animations</BloodAnimations_Title>
+	<!-- EN: *High numbers may impact performance -->
+	<BloodAnimations_Warning>*Большие числа могут влиять на производительность</BloodAnimations_Warning>
+</LanguageData>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Your total outstanding balance is {0}. -->
+	<LoanMod.AlertExplanationBalance>Ваш общий непогашенный баланс: {0}.</LoanMod.AlertExplanationBalance>
+	<!-- EN: To pay the loan, send a caravan or drop pod with silver to any of {0}'s settlements. You can also gift silver to their traders. -->
+	<LoanMod.AlertExplanationHint>Чтобы выплатить кредит, отправьте караван или дроппод с серебром в любое поселение {0}. Также можно подарить серебро их торговцам.</LoanMod.AlertExplanationHint>
+	<!-- EN: Your next payment is {0}, due by {1} -->
+	<LoanMod.AlertExplanationNextPayment>Ваш следующий платёж {0} должен быть внесён к {1}</LoanMod.AlertExplanationNextPayment>
+	<!-- EN: Overdue for {0} -->
+	<LoanMod.AlertExplanationOverdue>Просрочка на {0}</LoanMod.AlertExplanationOverdue>
+	<!-- EN: You have an outstanding loan to {0}. -->
+	<LoanMod.AlertExplanationTitle>У вас невыплаченный кредит перед {0}.</LoanMod.AlertExplanationTitle>
+	<!-- EN: Loan due in {0} Amount: {1} -->
+	<LoanMod.AlertLoanDueIn>Кредит к оплате через {0}. Сумма: {1}</LoanMod.AlertLoanDueIn>
+	<!-- EN: Loan overdue Amount: {0} -->
+	<LoanMod.AlertLoanOverdue>Кредит просрочен. Сумма: {0}</LoanMod.AlertLoanOverdue>
+	<!-- EN: Annual payment -->
+	<LoanMod.AnnualPaymentAmount>Годовой платёж</LoanMod.AnnualPaymentAmount>
+	<!-- EN: Payment overdue -->
+	<LoanMod.LetterLabelLoanOverdue>Платёж просрочен</LoanMod.LetterLabelLoanOverdue>
+	<!-- EN: Your annual loan payment of {0} to {1} is overdue. Pay up or face the consequences. -->
+	<LoanMod.LetterTextLoanOverdue>Ваш годовой платёж по кредиту {0} в пользу {1} просрочен. Платите или столкнитесь с последствиями.</LoanMod.LetterTextLoanOverdue>
+	<!-- EN: Your next annual loan payment of {0} to {1} is due in {2}. -->
+	<LoanMod.MessageLoanNextPayment>Ваш следующий годовой платёж по кредиту {0} в пользу {1} должен быть внесён через {2}.</LoanMod.MessageLoanNextPayment>
+	<!-- EN: {0} has received your loan payment of {1}. -->
+	<LoanMod.MessageLoanPaymentReceived>{0} получил ваш платёж по кредиту в размере {1}.</LoanMod.MessageLoanPaymentReceived>
+	<!-- EN: Debt enforcers: {0} -->
+	<LoanMod.RaidLetterLabel>Взыскатели долга: {0}</LoanMod.RaidLetterLabel>
+	<!-- EN: They've been sent by {0} to collect on your unpaid loan. -->
+	<LoanMod.RaidLetterText>Их отправил {0} взыскать ваш невыплаченный кредит.</LoanMod.RaidLetterText>
+	<!-- EN: random faction -->
+	<LoanMod.RandomFaction>случайная фракция</LoanMod.RandomFaction>
+	<!-- EN: Start with a loan of {0} from a {1} to be paid annually ({2} / year). -->
+	<LoanMod.ScenPartSummary>Начать с кредитом {0} от {1} с ежегодной выплатой ({2} / год).</LoanMod.ScenPartSummary>
+	<!-- EN: From {0} -->
+	<LoanMod.SelectFaction>От {0}</LoanMod.SelectFaction>
+	<!-- EN: Total amount -->
+	<LoanMod.TotalLoanAmount>Общая сумма</LoanMod.TotalLoanAmount>
+</LanguageData>

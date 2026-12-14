@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Auto-Magically Destroy Unstripped Apparel (If unticked, unstripped apparel remains on the corpse like vanilla) -->
+	<AutoStripOnHaul_AutoDestroy>Авто-уничтожать нераздетую одежду (если не отмечено, нераздетая одежда остаётся на трупе, как в ваниле)</AutoStripOnHaul_AutoDestroy>
+	<!-- EN: All -->
+	<AutoStripOnHaul_DropAll>Всё</AutoStripOnHaul_DropAll>
+	<!-- EN: Auto-Forbid Equipment -->
+	<AutoStripOnHaul_ForbidEquipment>Авто-запрет снаряжения</AutoStripOnHaul_ForbidEquipment>
+	<!-- EN: Auto-Forbid Inventory (If outside home area) -->
+	<AutoStripOnHaul_ForbidInventory>Авто-запрет инвентаря (вне домашней зоны)</AutoStripOnHaul_ForbidInventory>
+	<!-- EN: Auto-Forbid Non-Smeltables -->
+	<AutoStripOnHaul_ForbidTaintedNonSmeltables>Авто-запрет неплавящегося</AutoStripOnHaul_ForbidTaintedNonSmeltables>
+	<!-- EN: Auto-Forbid Smeltables -->
+	<AutoStripOnHaul_ForbidTaintedSmeltables>Авто-запрет плавящегося</AutoStripOnHaul_ForbidTaintedSmeltables>
+	<!-- EN: Maximum Non-Smeltable Apparel to Strip -->
+	<AutoStripOnHaul_NonsmeltableApparelToDrop>Макс. неплавящейся одежды для раздевания</AutoStripOnHaul_NonsmeltableApparelToDrop>
+	<!-- EN: Reset All -->
+	<AutoStripOnHaul_ResetAll>Сбросить всё</AutoStripOnHaul_ResetAll>
+	<!-- EN: Strips everything by default. If you want less mess on the floor, you can set a maximum drop limit. -->
+	<AutoStripOnHaul_SettingsDescription>По умолчанию раздевается всё. Если хотите меньше мусора на полу, можно задать максимум сброса.</AutoStripOnHaul_SettingsDescription>
+	<!-- EN: Note: At settings lower than "All", tainted apparel over the specified amount will be auto-magically destroyed upon haul! -->
+	<AutoStripOnHaul_SettingsDescriptionThree>Примечание: при настройках ниже «Всё» запятнанная одежда сверх указанного количества будет автоматически уничтожаться при переноске!</AutoStripOnHaul_SettingsDescriptionThree>
+	<!-- EN: Apparel over the limit will remain on the corpse, or auto-magically destroyed if the setting is toggled. -->
+	<AutoStripOnHaul_SettingsDescriptionTwo>Одежда сверх лимита останется на трупе или автоматически исчезнет, если настройка включена.</AutoStripOnHaul_SettingsDescriptionTwo>
+	<!-- EN: Maximum Smeltable Apparel to Strip -->
+	<AutoStripOnHaul_SmeltableApparelToDrop>Макс. плавящейся одежды для раздевания</AutoStripOnHaul_SmeltableApparelToDrop>
+	<!-- EN: Strip After Haul (Instead of before haul) -->
+	<AutoStripOnHaul_StripAfterHaul>Раздевать после переноски (а не до)</AutoStripOnHaul_StripAfterHaul>
+	<!-- EN: Auto Strip on Haul -->
+	<AutoStripOnHaul_Title>Авто-раздевание при переноске</AutoStripOnHaul_Title>
+</LanguageData>

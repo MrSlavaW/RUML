@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Change Event Speed -->
+	<EventSpeedLabel>Изменить скорость событий</EventSpeedLabel>
+	<!-- EN: Event Speed -->
+	<SS_EventSpeed>Скорость событий</SS_EventSpeed>
+	<!-- EN: Fast (twice normal speed) -->
+	<SS_Fast>Быстро (вдвое быстрее обычной)</SS_Fast>
+	<!-- EN: Half current speed -->
+	<SS_Half>Половина текущей скорости</SS_Half>
+	<!-- EN: Ignore (no slowdown) -->
+	<SS_Ignore>Игнорировать (без замедления)</SS_Ignore>
+	<!-- EN: Normal -->
+	<SS_Normal>Обычная</SS_Normal>
+	<!-- EN: Reset -->
+	<SS_Reset>Сбросить</SS_Reset>
+	<!-- EN: Slow (half of normal speed) -->
+	<SS_Slow>Медленно (половина обычной скорости)</SS_Slow>
+	<!-- EN: Fast speed (speed 2) -->
+	<SS_fastSpeed>Быстрая скорость (скорость 2)</SS_fastSpeed>
+	<!-- EN: Multiplier for fast speed. Default is 3, which translates to 180 ticks per second. -->
+	<SS_fastSpeedTooltip>Множитель быстрой скорости. По умолчанию 3 — это 180 тиков в секунду.</SS_fastSpeedTooltip>
+	<!-- EN: Normal speed (speed 1) -->
+	<SS_normalSpeed>Обычная скорость (скорость 1)</SS_normalSpeed>
+	<!-- EN: Multiplier for normal speed. Default is 1, which translates to 60 ticks per second. -->
+	<SS_normalSpeedTooltip>Множитель обычной скорости. По умолчанию 1 — это 60 тиков в секунду.</SS_normalSpeedTooltip>
+	<!-- EN: Superfast speed (speed 3) -->
+	<SS_superfastSpeed>Сверхбыстрая скорость (скорость 3)</SS_superfastSpeed>
+	<!-- EN: Multiplier for superfast speed. Default is 6, which translates to 360 ticks per second. -->
+	<SS_superfastSpeedTooltip>Множитель сверхбыстрой скорости. По умолчанию 6 — это 360 тиков в секунду.</SS_superfastSpeedTooltip>
+	<!-- EN: Ultrafast speed  (speed 4) -->
+	<SS_ultrafastSpeed>Ультрабыстрая скорость (скорость 4)</SS_ultrafastSpeed>
+	<!-- EN: Multiplier for ultrafast speed. Default is 15, which translates to 900 ticks per second. Bear in mind this isn't magic. If your PC can handle 8000 ticks per second, it will. If not, it will be capped. -->
+	<SS_ultrafastSpeedTooltip>Множитель ультрабыстрой скорости. По умолчанию 15 — это 900 тиков в секунду. Учтите: это не магия. Если ваш ПК тянет 8000 тиков в секунду, будет 8000. Если нет — будет ограничено.</SS_ultrafastSpeedTooltip>
+</LanguageData>
