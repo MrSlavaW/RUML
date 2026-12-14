@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Always show count on small drags -->
+	<DesignationsTooltip.AlwaysShowSmall>Всегда показывать счётчик на малых обозначениях</DesignationsTooltip.AlwaysShowSmall>
+	<!-- EN: Show the center count even for small designations that the base game normally hides (drags smaller than 3x3). The count is still hidden when nothing would be designated. -->
+	<DesignationsTooltip.AlwaysShowSmall.Tooltip>Показывать счётчик в центре даже для малых обозначений, которые базовая игра обычно скрывает (перетаскивания меньше 3×3). Счётчик по-прежнему скрыт, когда обозначать нечего.</DesignationsTooltip.AlwaysShowSmall.Tooltip>
+	<!-- EN: Classic mode (show affected count only) -->
+	<DesignationsTooltip.ClassicMode>Классический режим (только затронутое количество)</DesignationsTooltip.ClassicMode>
+	<!-- EN: Show only the number of cells that will actually be designated (for example "8"), instead of the "affected / total" format (for example "8 / 100"). -->
+	<DesignationsTooltip.ClassicMode.Tooltip>Показывать только количество клеток, которые действительно будут обозначены (например, «8»), вместо формата «затронуто / всего» (например, «8 / 100»).</DesignationsTooltip.ClassicMode.Tooltip>
+	<!-- EN: Designations Tooltip -->
+	<DesignationsTooltip.SettingsCategory>Подсказка обозначений</DesignationsTooltip.SettingsCategory>
+</LanguageData>

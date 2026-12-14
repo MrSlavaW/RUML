@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: {PAWN1_labelShort} and {PAWN2_labelShort} now share a founding bond. -->
+	<FoundingBonds_MarriageProtected>{PAWN1_labelShort} и {PAWN2_labelShort} теперь связаны основополагающей связью.</FoundingBonds_MarriageProtected>
+	<!-- EN: {PAWN1_labelShort} and {PAWN2_labelShort} are married again and share a founding bond. -->
+	<FoundingBonds_MarriageRestored>{PAWN1_labelShort} и {PAWN2_labelShort} снова женаты и связаны основополагающей связью.</FoundingBonds_MarriageRestored>
+	<!-- EN: {PAWN_labelShort} has no spouse or living former spouse whose marriage needs protecting or restoring. -->
+	<FoundingBonds_NoRecoveryCandidate>У {PAWN_labelShort} нет супруга или живого бывшего супруга, чей брак нужно защитить или восстановить.</FoundingBonds_NoRecoveryCandidate>
+	<!-- EN: Protect marriage with {PAWN_labelShort} -->
+	<FoundingBonds_ProtectMarriageOption>Защитить брак с {PAWN_labelShort}</FoundingBonds_ProtectMarriageOption>
+	<!-- EN: Could not record the founding bond. -->
+	<FoundingBonds_RecoveryFailed>Не удалось зафиксировать основополагающую связь.</FoundingBonds_RecoveryFailed>
+	<!-- EN: (founding bond) -->
+	<FoundingBonds_RelationSuffix>(основополагающая связь)</FoundingBonds_RelationSuffix>
+	<!-- EN: Restore marriage with {PAWN_labelShort} -->
+	<FoundingBonds_RestoreMarriageOption>Восстановить брак с {PAWN_labelShort}</FoundingBonds_RestoreMarriageOption>
+</LanguageData>

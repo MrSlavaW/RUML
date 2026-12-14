@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Spacing Between Pawns -->
+	<DM_BandHeight>Интервал между пешками</DM_BandHeight>
+	<!-- EN: Pawn Draw Order Correction -->
+	<DM_Enabled>Коррекция порядка отрисовки пешек</DM_Enabled>
+	<!-- EN: Automatically adjusts the draw order of overlapping pawns so that pawns behind others are drawn behind them. Weapons, hands, and shields are also sorted together with their respective pawns. -->
+	<DM_EnabledTip>Автоматически корректирует порядок отрисовки перекрывающихся пешек так, чтобы пешки позади отрисовывались позади них. Оружие, руки и щиты также сортируются вместе со своими пешками.</DM_EnabledTip>
+	<!-- EN: A pawn is not a single image. It consists of multiple overlapping parts, including the body, clothing, head, hair, hat, weapon, and hands. Each part occupies a different height, with a total depth of approximately 0.04. Simply adding a small gap between rows is not enough to account for this depth, which can cause weapons and hands belonging to pawns in the back row to appear in front of the heads of pawns in the front row.  This mod assigns each pawn its own space based on the depth occupied by its graphics, then arranges these spaces according to their front-to-back order. It does not change the pawn's actual graphics or the relative positions of its clothing, weapons, and hands.  The spacing between pawns must be greater than the depth occupied by their graphics. A minimum value of 0.045 is recommended. Increase it if you use mods that allow hands to extend significantly above weapons.  The downward placement range is limited to avoid overlapping with projectile layers, while the upward range is restricted to unused layers. A very deep stack (a long line of pawns and trees) makes the bands thinner, and the order can fail once a band is under 0.04. -->
+	<DM_Hint>Пешка — не единое изображение. Она состоит из нескольких перекрывающихся частей, включая тело, одежду, голову, волосы, шляпу, оружие и руки. Каждая часть занимает свою высоту, а суммарная глубина составляет примерно 0.04. Просто добавления небольшого зазора между рядами недостаточно с учётом этой глубины, из-за чего оружие и руки пешек заднего ряда могут оказаться поверх голов пешек переднего ряда.  Этот мод выделяет каждой пешке собственное пространство на основе глубины, занимаемой её графикой, а затем располагает эти пространства по порядку спереди назад. Он не меняет саму графику пешки и относительное положение её одежды, оружия и рук.  Интервал между пешками должен быть больше глубины, занимаемой их графикой. Рекомендуется минимальное значение 0.045. Увеличьте его, если вы используете моды, позволяющие рукам значительно выступать над оружием.  Диапазон размещения вниз ограничен во избежание перекрытия со слоями снарядов, а диапазон вверх ограничен неиспользуемыми слоями. Очень глубокий стек (длинная линия пешек и деревьев) делает полосы тоньше, и порядок может нарушиться, когда полоса станет тоньше 0.04.</DM_Hint>
+	<!-- EN: Maximum Downward Placement Range -->
+	<DM_RangeDown>Макс. диапазон размещения вниз</DM_RangeDown>
+	<!-- EN: Maximum Upward Placement Range -->
+	<DM_RangeUp>Макс. диапазон размещения вверх</DM_RangeUp>
+	<!-- EN: Reset to Defaults -->
+	<DM_Reset>Сбросить к умолчанию</DM_Reset>
+	<!-- EN: Sort objects -->
+	<DM_SortThings>Сортировать объекты</DM_SortThings>
+	<!-- EN: Furniture, rocks, corpses and other large objects use the same order. Walls, fences and other linked graphics are left alone. Small items in stockpiles are left alone so they do not crush the pawn order. -->
+	<DM_SortThingsTip>Мебель, камни, трупы и другие крупные объекты используют тот же порядок. Стены, заборы и другая связанная графика не затрагиваются. Мелкие предметы на складах не затрагиваются, чтобы не нарушать порядок пешек.</DM_SortThingsTip>
+</LanguageData>

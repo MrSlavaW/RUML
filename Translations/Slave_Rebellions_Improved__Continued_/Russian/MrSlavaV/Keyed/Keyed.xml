@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Current value: {0}% -->
+	<CurrentValueForSlaves>Текущее значение: {0}%</CurrentValueForSlaves>
+	<!-- EN: Loyalty suppression. Slaves with suppression this high, won't join grand rebellions. Maximum value will force all slaves rebel during grand rebellions, minimum value will disable feature. -->
+	<LoyalSupressionLabel>Подавление лояльности. Рабы с таким подавлением не присоединятся к великим бунтам. Максимальное значение заставит всех рабов бунтовать во время великих бунтов, минимальное отключит функцию.</LoyalSupressionLabel>
+	<!-- EN: Minimum suppression to disable rebelling (excluding joining grand rebellions). 100% will disable feature. 0% will disable rebellions. -->
+	<MinSupressionLabel>Минимум подавления для отключения бунтов (без учёта участия в великих бунтах). 100% отключит функцию. 0% отключит бунты.</MinSupressionLabel>
+	<!-- EN: Suppression levels of these slaves are dangerously low, there is a good chance they will rebel:  {0}  Make sure there is a colonist assigned to warden work. Wardens will suppress slaves periodically to stop them from rebelling. -->
+	<NewSlavesUnsuppressedDesc>Уровень подавления этих рабов опасно низок, высок шанс бунта:  {0}  Убедитесь, что на работу надзирателя назначен колонист. Надзиратели будут периодически подавлять рабов, чтобы помешать им бунтовать.</NewSlavesUnsuppressedDesc>
+	<!-- EN: Installed mod-version: {0} -->
+	<SRI.CurrentModVersion>Установленная версия мода: {0}</SRI.CurrentModVersion>
+	<!-- EN: Restore default values -->
+	<SlaveDefaultValues>Восстановить значения по умолчанию</SlaveDefaultValues>
+</LanguageData>
