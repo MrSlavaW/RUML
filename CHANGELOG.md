@@ -1,0 +1,14 @@
+# Changelog
+
+## [2.0.0] - 2026-12-14
+
+### Breaking changes
+- RimWorld **1.7 only** (`1.7.5028 rev893`). Support for 1.5 and 1.6 removed — delete any old RUML copy from your `Mods` folder before installing this version.
+- All legacy translation packs removed from the repository (`Translations/`, `packs/` wiped, `manifest.json` is now empty). Packs will be recreated from scratch against RimWorld 1.7 versions of the source mods.
+
+### Changed
+- Core rebuilt for the RimWorld 1.7 runtime: **net10.0 / WaylithClr** (old .NET Framework binaries cannot load on 1.7).
+- Added a reproducible build project `Mod/Source/RUML/RUML.csproj` (references game-root `Assembly-CSharp.dll` + `UnityStubs.dll`); build output goes to `Mod/1.7/Assemblies/RUML.dll`.
+- Mod layout is now `1.7/`-only: `About/`, `LoadFolders.xml` (`v1.7 -> 1.7/`), `1.7/Assemblies/`, `1.7/Languages/{English,Russian}/Keyed/`.
+- `RUMLCloudManager`: migrated downloads from the obsolete `WebClient`/`ServicePointManager` (SYSLIB0014 on net10) to `HttpClient`; behavior (cache bypass, download progress) preserved.
+- Verified against decompiled 1.7 assemblies and smoke-tested in the real game: mod loads, translation folder filter and language sanitizer run without errors.
