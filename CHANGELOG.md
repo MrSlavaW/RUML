@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.1.1] - 2026-12-15
+
+Internal refactoring, phase 4 (auditor), with small behavior fixes:
+- Def audit now runs in a single pass over def types, routing each def to its owning mod's report (previously all def types were re-scanned for every mod — O(mods × all defs)).
+- "Translated" criterion unified: presence of a live injection in the active language. The Cyrillic-in-value heuristic is now only a fallback for the Russian target (values authored in Russian inside Defs). Audit percentages may shift slightly for non-Russian targets.
+- Def-type exclusions are now an explicit name set instead of substring matching on type names.
+- Folder-prefix matching for Keyed strings is precomputed per mod (was `Path.GetFullPath` per key).
+- The audit no longer force-applies sanitizer injections into live defs at start (measurement must not mutate the game); it still ensures English default-language data is loaded.
+- Audit now runs on a background thread with results marshaled back to the UI — clicking "Run Audit" no longer freezes the game.
+
 ## [2.1.0] - 2026-12-14
 
 Internal refactoring, phase 3 (structure), no feature changes:
