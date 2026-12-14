@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.3.0] - 2026-12-15
+
+Internal refactoring, phases 7-8 (pipeline + state):
+- Phase 7 measured and completed: the disk-rescan fallback in `ApplyDirectInjections` (re-reading external pack XML on every startup/reload) was removed. A sentinel-def spike on the isolated test profile proved the vanilla pipeline applies external-pack translations on its own (with direct injection fully disabled, the sentinel label still became Russian), consistent with the decompiled 1.7 `LoadedLanguage` (dynamic `AllDirectories`, `LoadData` rescan). The in-memory direct apply remains for stage/custom fields vanilla may not resolve (documented deviation). Hot-reload was not click-tested; it uses the same dynamic rescan mechanism.
+- Phase 8: cloud shared state (`Items`, `IsBusy`, `StatusMessage`, `DownloadPercent`, `CurrentActionItem`) is now lock-guarded properties instead of bare public fields written from ThreadPool threads; readers take list snapshots. Cloud completion callbacks are marshaled to the main thread via `LongEventHandler` (previously invoked directly on pool threads in two paths). Empty stub `LoadDefaultShowcaseItems` deleted. Defensive null-recreation removed from settings accessors (initializers + `ExposeData` recreation remain the safety net; existing settings files load unchanged).
+
 ## [2.2.0] - 2026-12-15
 
 Internal refactoring, phase 6 (stage handling), and phase 7 outcome:
