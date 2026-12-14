@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.1] - 2026-12-15
+
+### Fixed
+- Auditor tab now shows progress: while an audit runs, the status line switches to "Running translation audit..." and the Run/Repeat buttons are disabled (previously the audit tab gave no feedback at all — the status ribbon is only drawn on the Installed/Cloud tabs).
+- Audit completion and failure are now surfaced with in-game messages (a failed audit previously failed silently).
+- Keyed-string audit is now a single pass over all keyed replacements routed by longest folder-prefix match. Previously every key was scanned once per targeted mod (with `Path.GetFullPath` per pair), so audits with hundreds of selected mods ran silently in the background for minutes.
+
 ## [2.3.0] - 2026-12-15
 
 Internal refactoring, phases 7-8 (pipeline + state):
