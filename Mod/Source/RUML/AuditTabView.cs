@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Threading;
 using UnityEngine;
 using Verse;
 using RimWorld;
@@ -245,12 +246,45 @@ namespace RUML
             string btnText = (string)"RUML_RunAudit".Translate(selectedCount);
             if (Widgets.ButtonText(bottomRect, btnText))
             {
-                state.lastAuditReports = RUMLAuditor.RunAudit(state.Settings.auditSelectedPackageIds, RUMLMod.GetRumlKnownPackageIds());
-                state.auditSubTab = 1;
+                RunAuditAsync(state, true);
             }
             GUI.color = oldCol;
         }
 
+
+        // Phase 4: audit runs off the UI thread (full def scan used to freeze the game
+        // on the button click); results are marshaled back via LongEventHandler.
+        private static void RunAuditAsync(RUMLState state, bool switchToResults)
+        {
+            if (state.auditRunning) return;
+            state.auditRunning = true;
+            RUMLCloudManager.StatusMessage = (string)"RUML_StatusAuditing".Translate();
+            HashSet<string> targets = state.Settings.auditSelectedPackageIds != null
+                ? new HashSet<string>(state.Settings.auditSelectedPackageIds, StringComparer.OrdinalIgnoreCase)
+                : null;
+            HashSet<string> known = RUMLMod.GetRumlKnownPackageIds();
+            ThreadPool.QueueUserWorkItem(delegate(object unused)
+            {
+                List<ModAuditReport> reports = null;
+                try
+                {
+                    reports = RUMLAuditor.RunAudit(targets, known);
+                }
+                catch (Exception ex)
+                {
+                    Log.Error("[RUML] Audit failed: " + ex);
+                }
+                LongEventHandler.ExecuteWhenFinished(delegate()
+                {
+                    state.auditRunning = false;
+                    if (reports != null)
+                    {
+                        state.lastAuditReports = reports;
+                        if (switchToResults) state.auditSubTab = 1;
+                    }
+                });
+            });
+        }
 
         private static void DrawAuditResultsSubTab(Rect inRect, RUMLState state)
         {
@@ -321,7 +355,7 @@ namespace RUML
             string repAuditText = (string)"RUML_RepeatAudit".Translate();
             if (Widgets.ButtonText(new Rect(actRow.x + (actW + 10f) * 2, actRow.y, actW, 30f), repAuditText))
             {
-                state.lastAuditReports = RUMLAuditor.RunAudit(state.Settings.auditSelectedPackageIds, RUMLMod.GetRumlKnownPackageIds());
+                RunAuditAsync(state, false);
             }
             string backModsText = (string)"RUML_BackToMods".Translate();
             if (Widgets.ButtonText(new Rect(actRow.x + (actW + 10f) * 3, actRow.y, actW, 30f), backModsText))

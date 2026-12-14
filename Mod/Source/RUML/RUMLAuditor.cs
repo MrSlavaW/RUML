@@ -72,6 +72,17 @@ namespace RUML
 
     public static class RUMLAuditor
     {
+        // Def types skipped by the auditor: no player-facing translatable fields.
+        // (Exact type names; previously substring matching on type names, phase 4.
+        // Anything missed here is still gated by translationAllowed in the callback.)
+        private static readonly HashSet<string> ExcludedDefTypeNames = new HashSet<string>
+        {
+            "FleckDef", "EffecterDef", "SubEffecterDef", "ModDef", "TMMSettingDef",
+            "SettingsMenuDef", "ModOptionCategoryDef", "ToolCapacityDef", "WorkGiverDef",
+            "ThinkTreeDef", "DutyDef", "ShaderTypeDef", "SoundDef",
+            "PawnRenderTreeDef", "PawnRenderNode"
+        };
+
         private static readonly Regex StageNumericRegex = new Regex(@"^([^.]+)\.stages\.([0-9]+)\.(.+)$", RegexOptions.Compiled);
         private static readonly Regex StageNamedRegex = new Regex(@"^([^.]+)\.stages\.([a-zA-Z_][a-zA-Z0-9_]*)\.(.+)$", RegexOptions.Compiled);
 
@@ -225,20 +236,9 @@ namespace RUML
         {
             List<ModAuditReport> reports = new List<ModAuditReport>();
 
-            // 0. Ensure all direct injections and stage aliases are applied into live memory
-            if (LanguageDatabase.activeLanguage != null)
-            {
-                try
-                {
-                    RUMLLanguageSanitizer.SanitizeAndAlias(LanguageDatabase.activeLanguage);
-                    RUMLLanguageSanitizer.ApplyDirectInjections(LanguageDatabase.activeLanguage);
-                    GenLabel.ClearCache();
-                }
-                catch (Exception ex)
-                {
-                    Log.Warning("[RUML] Pre-audit sanitizer failed: " + ex.Message);
-                }
-            }
+            // NOTE (phase 4): the audit is read-only. It must not force sanitizer injections
+            // into live defs (that happens at startup / on language reload via RUMLStartup);
+            // measuring must not mutate the measured state.
 
             // Ensure English default language data is loaded so all mods' English keyed strings exist in memory
             if (LanguageDatabase.defaultLanguage != null)
@@ -253,44 +253,38 @@ namespace RUML
                 }
             }
 
+            string targetLang = RUMLFolderManager.GetTargetLanguageFolder();
+            bool isRussianTarget = targetLang.Equals("Russian", StringComparison.OrdinalIgnoreCase);
+
+            // Reports keyed by owning pack, created upfront for targeted mods only.
+            // Phase 4: defs are audited in ONE pass over def types (previously
+            // all def types were re-scanned for every single mod).
+            Dictionary<ModContentPack, ModAuditReport> reportsByPack = new Dictionary<ModContentPack, ModAuditReport>();
+            Dictionary<ModContentPack, List<string>> keyedFolderPrefixes = new Dictionary<ModContentPack, List<string>>();
             foreach (ModContentPack mod in LoadedModManager.RunningMods)
             {
                 string pid = mod.PackageIdPlayerFacing;
                 if (string.IsNullOrEmpty(pid)) continue;
-
-                if (targetPackageIds != null && targetPackageIds.Count > 0)
-                {
-                    if (!targetPackageIds.Contains(pid)) continue;
-                }
-
-                bool isRuml = rumlKnownPackageIds != null && rumlKnownPackageIds.Contains(pid);
+                if (targetPackageIds != null && targetPackageIds.Count > 0 && !targetPackageIds.Contains(pid)) continue;
 
                 ModAuditReport rep = new ModAuditReport();
                 rep.ModName = RUMLMod.GetModDisplayName(mod);
                 rep.PackageId = pid;
-                rep.IsRUMLMod = isRuml;
+                rep.IsRUMLMod = rumlKnownPackageIds != null && rumlKnownPackageIds.Contains(pid);
+                reportsByPack[mod] = rep;
+                reports.Add(rep);
+                keyedFolderPrefixes[mod] = BuildFolderPrefixes(mod);
+            }
 
-                ModMetaData modMeta = ModLister.GetModWithIdentifier(pid);
-
-                // -------------------------------------------------------------
-                // 1. AUDIT DEFS (Labels, Descriptions, and Nested Fields)
-                // -------------------------------------------------------------
-                foreach (Type defType in GenDefDatabase.AllDefTypesWithDatabases())
+            // -------------------------------------------------------------
+            // 1. AUDIT DEFS (Labels, Descriptions, and Nested Fields)
+            // -------------------------------------------------------------
+            foreach (Type defType in GenDefDatabase.AllDefTypesWithDatabases())
+            {
+                if (ExcludedDefTypeNames.Contains(defType.Name)) continue;
+                try
                 {
-                    try
-                    {
-                        string dtName = defType.Name;
-                        if (dtName.Contains("Fleck") || dtName.Contains("Effecter") || dtName.Contains("SubEffecter") ||
-                            dtName.Equals("ModDef") || dtName.Contains("TMMSettingDef") || dtName.Contains("SettingsMenuDef") ||
-                            dtName.Contains("ModOptionCategoryDef") ||
-                            dtName.Equals("ToolCapacityDef") || dtName.Equals("WorkGiverDef") || dtName.Contains("ThinkTree") ||
-                            dtName.Contains("Duty") || dtName.Contains("ShaderTypeDef") || dtName.Contains("SoundDef") ||
-                            dtName.Contains("PawnRenderTree") || dtName.Contains("PawnRenderNode"))
-                        {
-                            continue;
-                        }
-
-                        DefInjectionUtility.ForEachPossibleDefInjection(defType, delegate(
+                    DefInjectionUtility.ForEachPossibleDefInjection(defType, delegate(
                             string suggestedPath,
                             string normalizedPath,
                             bool isCollection,
@@ -302,7 +296,8 @@ namespace RUML
                             Def currentDef)
                         {
                             if (!translationAllowed || currentDef == null) return;
-                            if (currentDef.modContentPack != mod) return;
+                            ModAuditReport rep;
+                            if (!reportsByPack.TryGetValue(currentDef.modContentPack, out rep)) return;
                             if (fieldInfo != null && fieldInfo.Name == "debugLabel") return;
                             if (suggestedPath != null && suggestedPath.EndsWith(".debugLabel")) return;
 
@@ -329,10 +324,13 @@ namespace RUML
                                     return;
                                 }
 
-                                bool isRu = ContainsCyrillic(cleanVal);
-                                if (!isRu)
+                                // Single criterion (phase 4): a live injection in the active
+                                // language. Cyrillic in the value is only a fallback for the
+                                // Russian target (values authored in Russian inside Defs).
+                                bool isTranslated = CheckDefInjectionTranslated(defType, currentDef, suggestedPath, normalizedPath);
+                                if (!isTranslated && isRussianTarget)
                                 {
-                                    isRu = CheckDefInjectionTranslated(defType, currentDef, suggestedPath, normalizedPath);
+                                    isTranslated = ContainsCyrillic(cleanVal);
                                 }
 
                                 bool isRootLabel = (fieldInfo != null && fieldInfo.Name == "label" && suggestedPath == currentDef.defName + ".label");
@@ -341,7 +339,7 @@ namespace RUML
                                 if (isRootLabel)
                                 {
                                     rep.TotalDefLabels++;
-                                    if (isRu) rep.TranslatedDefLabels++;
+                                    if (isTranslated) rep.TranslatedDefLabels++;
                                     else
                                     {
                                         string entry = "[Def.Label] " + defType.Name + "." + currentDef.defName + ": \"" + cleanVal + "\"";
@@ -353,7 +351,7 @@ namespace RUML
                                 else if (isRootDesc)
                                 {
                                     rep.TotalDefDescriptions++;
-                                    if (isRu) rep.TranslatedDefDescriptions++;
+                                    if (isTranslated) rep.TranslatedDefDescriptions++;
                                     else
                                     {
                                         string entry = "[Def.Desc] " + defType.Name + "." + currentDef.defName + ": \"" + cleanVal + "\"";
@@ -365,7 +363,7 @@ namespace RUML
                                 else
                                 {
                                     rep.TotalDefOther++;
-                                    if (isRu) rep.TranslatedDefOther++;
+                                    if (isTranslated) rep.TranslatedDefOther++;
                                     else
                                     {
                                         string entry = "[Def.Field] " + defType.Name + "." + suggestedPath + ": \"" + cleanVal + "\"";
@@ -384,14 +382,14 @@ namespace RUML
                                     string cleanItem = itemVal != null ? itemVal.Trim() : "";
                                     if (string.IsNullOrEmpty(cleanItem) || cleanItem.Length <= 1) continue;
 
-                                    bool isRuItem = ContainsCyrillic(cleanItem);
-                                    if (!isRuItem)
+                                    bool isTranslatedItem = CheckDefInjectionTranslated(defType, currentDef, suggestedPath, normalizedPath);
+                                    if (!isTranslatedItem && isRussianTarget)
                                     {
-                                        isRuItem = CheckDefInjectionTranslated(defType, currentDef, suggestedPath, normalizedPath);
+                                        isTranslatedItem = ContainsCyrillic(cleanItem);
                                     }
 
                                     rep.TotalDefOther++;
-                                    if (isRuItem) rep.TranslatedDefOther++;
+                                    if (isTranslatedItem) rep.TranslatedDefOther++;
                                     else
                                     {
                                         string entry = "[Def.List] " + defType.Name + "." + suggestedPath + ": \"" + cleanItem + "\"";
@@ -401,7 +399,7 @@ namespace RUML
                                     }
                                 }
                             }
-                        }, modMeta);
+                        }, null);
                     }
                     catch (Exception ex)
                     {
@@ -409,17 +407,21 @@ namespace RUML
                     }
                 }
 
-                // -------------------------------------------------------------
-                // 2. AUDIT KEYED STRINGS (Mod Settings, UI, Menus, Dialogs)
-                // -------------------------------------------------------------
-                if (LanguageDatabase.defaultLanguage != null && LanguageDatabase.defaultLanguage.keyedReplacements != null)
+            // -------------------------------------------------------------
+            // 2. AUDIT KEYED STRINGS (Mod Settings, UI, Menus, Dialogs)
+            // -------------------------------------------------------------
+            if (LanguageDatabase.defaultLanguage != null && LanguageDatabase.defaultLanguage.keyedReplacements != null)
+            {
+                foreach (KeyValuePair<ModContentPack, ModAuditReport> packEntry in reportsByPack)
                 {
+                    ModAuditReport rep = packEntry.Value;
+                    List<string> folderPrefixes = keyedFolderPrefixes[packEntry.Key];
                     foreach (KeyValuePair<string, LoadedLanguage.KeyedReplacement> kv in LanguageDatabase.defaultLanguage.keyedReplacements)
                     {
                         LoadedLanguage.KeyedReplacement kr = kv.Value;
                         if (kr == null || string.IsNullOrEmpty(kr.key)) continue;
 
-                        if (!BelongsToMod(kr.fileSourceFullPath, mod)) continue;
+                        if (!BelongsToMod(kr.fileSourceFullPath, folderPrefixes)) continue;
 
                         string engVal = kr.value != null ? kr.value.Trim() : "";
                         if (string.IsNullOrEmpty(engVal) || engVal.Length <= 1) continue;
@@ -433,10 +435,8 @@ namespace RUML
                             if (LanguageDatabase.activeLanguage.TryGetTextFromKey(kr.key, out ts))
                             {
                                 string transStr = ts.RawText != null ? ts.RawText.Trim() : "";
-                                string targetLang = RUMLFolderManager.GetTargetLanguageFolder();
-                                bool isRussian = targetLang.Equals("Russian", StringComparison.OrdinalIgnoreCase);
 
-                                if (isRussian && ContainsCyrillic(transStr))
+                                if (isRussianTarget && ContainsCyrillic(transStr))
                                 {
                                     isTranslated = true;
                                 }
@@ -480,8 +480,11 @@ namespace RUML
                         }
                     }
                 }
+            }
 
-                // Calculate aggregates
+            // Calculate aggregates per report
+            foreach (ModAuditReport rep in reports)
+            {
                 rep.TotalDefs = rep.TotalDefLabels + rep.TotalDefDescriptions + rep.TotalDefOther;
                 rep.TranslatedDefs = rep.TranslatedDefLabels + rep.TranslatedDefDescriptions + rep.TranslatedDefOther;
                 rep.MissingDefs = rep.TotalDefs - rep.TranslatedDefs;
@@ -493,7 +496,6 @@ namespace RUML
                 rep.MissingItems = rep.TotalItems - rep.TranslatedItems;
 
                 rep.Percent = rep.TotalItems > 0 ? ((float)rep.TranslatedItems / rep.TotalItems * 100f) : 100f;
-                reports.Add(rep);
             }
 
             // Sort: mods with missing items first (lowest percent first), then fully translated by name
@@ -511,33 +513,43 @@ namespace RUML
             return reports;
         }
 
-        private static bool BelongsToMod(string filePath, ModContentPack mod)
+        // Normalized folder prefixes of a mod, built once per audit (phase 4) instead of
+        // Path.GetFullPath-per-key inside BelongsToMod's old per-call implementation.
+        private static List<string> BuildFolderPrefixes(ModContentPack mod)
         {
-            if (string.IsNullOrEmpty(filePath) || mod == null) return false;
+            List<string> prefixes = new List<string>();
+            if (mod == null) return prefixes;
+            Action<string> addPrefix = delegate(string folder)
+            {
+                if (string.IsNullOrEmpty(folder)) return;
+                try
+                {
+                    string p = Path.GetFullPath(folder);
+                    if (!p.EndsWith(Path.DirectorySeparatorChar.ToString()) && !p.EndsWith(Path.AltDirectorySeparatorChar.ToString()))
+                    {
+                        p += Path.DirectorySeparatorChar;
+                    }
+                    prefixes.Add(p);
+                }
+                catch { /* skip malformed folder paths */ }
+            };
+            addPrefix(mod.RootDir);
+            if (mod.foldersToLoadDescendingOrder != null)
+            {
+                foreach (string folder in mod.foldersToLoadDescendingOrder) addPrefix(folder);
+            }
+            return prefixes;
+        }
+
+        private static bool BelongsToMod(string filePath, List<string> folderPrefixes)
+        {
+            if (string.IsNullOrEmpty(filePath) || folderPrefixes == null) return false;
             try
             {
                 string normPath = Path.GetFullPath(filePath);
-                if (!string.IsNullOrEmpty(mod.RootDir))
+                foreach (string prefix in folderPrefixes)
                 {
-                    string normRoot = Path.GetFullPath(mod.RootDir);
-                    if (normPath.StartsWith(normRoot, StringComparison.OrdinalIgnoreCase))
-                    {
-                        return true;
-                    }
-                }
-                if (mod.foldersToLoadDescendingOrder != null)
-                {
-                    foreach (string folder in mod.foldersToLoadDescendingOrder)
-                    {
-                        if (!string.IsNullOrEmpty(folder))
-                        {
-                            string normFolder = Path.GetFullPath(folder);
-                            if (normPath.StartsWith(normFolder, StringComparison.OrdinalIgnoreCase))
-                            {
-                                return true;
-                            }
-                        }
-                    }
+                    if (normPath.StartsWith(prefix, StringComparison.OrdinalIgnoreCase)) return true;
                 }
             }
             catch { /* per-key guard: malformed paths simply do not belong to the mod */ }

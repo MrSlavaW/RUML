@@ -36,6 +36,7 @@ namespace RUML
         public string expandedAuditMod = "";
         public int expandedAuditCategoryFilter = 0; // 0: All, 1: Defs, 2: Keyed / Settings
         public bool autoCheckUpdatesTriggered = false;
+        public bool auditRunning = false;
 
         // Caching structures for UI optimization (invalidated via FolderManager.Changed)
         public List<AuditSelectionModRow> cachedAuditSelectionRows = null;
