@@ -128,11 +128,6 @@ namespace RUML
                 Settings.auditInitialized = true;
             }
 
-            // Populate cloud showcase entries if empty
-            if (RUMLCloudManager.Items.Count == 0)
-            {
-                RUMLCloudManager.LoadDefaultShowcaseItems();
-            }
             RUMLCloudManager.RefreshLocalState(content);
         }
 

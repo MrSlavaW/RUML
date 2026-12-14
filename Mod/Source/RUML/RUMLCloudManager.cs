@@ -42,11 +42,50 @@ namespace RUML
 
     public static class RUMLCloudManager
     {
-        public static List<CloudTranslationItem> Items = new List<CloudTranslationItem>();
-        public static bool IsBusy = false;
-        public static string StatusMessage = "";
-        public static float DownloadPercent = 0f;
-        public static string CurrentActionItem = "";
+        // Phase 8: shared cloud state is written from ThreadPool threads and read from the
+        // UI thread. All accesses go through lock-guarded properties; Items list swaps are
+        // atomic by reference, readers take a shallow snapshot via SnapshotItems().
+        private static readonly object stateLock = new object();
+        private static List<CloudTranslationItem> items = new List<CloudTranslationItem>();
+        private static bool isBusy = false;
+        private static string statusMessage = "";
+        private static float downloadPercent = 0f;
+        private static string currentActionItem = "";
+
+        public static List<CloudTranslationItem> Items
+        {
+            get { lock (stateLock) return items; }
+            set { lock (stateLock) items = value; }
+        }
+
+        public static bool IsBusy
+        {
+            get { lock (stateLock) return isBusy; }
+            set { lock (stateLock) isBusy = value; }
+        }
+
+        public static string StatusMessage
+        {
+            get { lock (stateLock) return statusMessage; }
+            set { lock (stateLock) statusMessage = value; }
+        }
+
+        public static float DownloadPercent
+        {
+            get { lock (stateLock) return downloadPercent; }
+            set { lock (stateLock) downloadPercent = value; }
+        }
+
+        public static string CurrentActionItem
+        {
+            get { lock (stateLock) return currentActionItem; }
+            set { lock (stateLock) currentActionItem = value; }
+        }
+
+        private static List<CloudTranslationItem> SnapshotItems()
+        {
+            lock (stateLock) return new List<CloudTranslationItem>(items);
+        }
 
         private static List<string> cachedAvailableLanguages = null;
         private static Dictionary<string, int> cachedAuthorCounts = null;
@@ -116,9 +155,10 @@ namespace RUML
         {
             if (cachedAvailableLanguages != null) return cachedAvailableLanguages;
             HashSet<string> set = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-            for (int i = 0; i < Items.Count; i++)
+            List<CloudTranslationItem> snapshot = SnapshotItems();
+            for (int i = 0; i < snapshot.Count; i++)
             {
-                string lang = RUMLFolderManager.NormalizeLanguageName(Items[i].Language);
+                string lang = RUMLFolderManager.NormalizeLanguageName(snapshot[i].Language);
                 if (!string.IsNullOrEmpty(lang))
                 {
                     set.Add(lang);
@@ -134,9 +174,10 @@ namespace RUML
         {
             if (cachedAuthorCounts != null) return cachedAuthorCounts;
             Dictionary<string, int> counts = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
-            for (int i = 0; i < Items.Count; i++)
+            List<CloudTranslationItem> snapshot = SnapshotItems();
+            for (int i = 0; i < snapshot.Count; i++)
             {
-                string a = Items[i].Author;
+                string a = snapshot[i].Author;
                 if (string.IsNullOrEmpty(a)) a = (string)"RUML_AuthorUnknown".Translate();
                 if (!counts.ContainsKey(a))
                 {
@@ -153,9 +194,10 @@ namespace RUML
             Dictionary<string, CloudModGroup> map = new Dictionary<string, CloudModGroup>(StringComparer.OrdinalIgnoreCase);
             List<CloudModGroup> result = new List<CloudModGroup>();
 
-            for (int i = 0; i < Items.Count; i++)
+            List<CloudTranslationItem> snapshot = SnapshotItems();
+            for (int i = 0; i < snapshot.Count; i++)
             {
-                CloudTranslationItem item = Items[i];
+                CloudTranslationItem item = snapshot[i];
 
                 if (!string.IsNullOrEmpty(languageFilter) && !string.Equals(languageFilter, "all", StringComparison.OrdinalIgnoreCase))
                 {
@@ -283,6 +325,14 @@ namespace RUML
 
         public static void RefreshLocalState(ModContentPack content)
         {
+            lock (stateLock)
+            {
+                RefreshLocalStateLocked(content);
+            }
+        }
+
+        private static void RefreshLocalStateLocked(ModContentPack content)
+        {
             string extDir = RUMLFolderManager.GetExternalTranslationsDir();
 
             for (int i = 0; i < Items.Count; i++)
@@ -389,10 +439,8 @@ namespace RUML
                     StatusMessage = (string)"RUML_StatusGitHubError".Translate(ex.Message);
                     Log.Warning("[RUML] Failed to fetch manifest from " + url + ": " + ex);
 
-                    // If empty, load default showcase items
                     if (Items.Count == 0)
                     {
-                        LoadDefaultShowcaseItems();
                         InvalidateCache();
                     }
                 }
@@ -402,7 +450,8 @@ namespace RUML
                     RefreshLocalState(content);
                     if (onComplete != null)
                     {
-                        onComplete();
+                        Action cb = onComplete;
+                        LongEventHandler.ExecuteWhenFinished(delegate() { cb(); });
                     }
                 }
             });
@@ -593,7 +642,8 @@ namespace RUML
                     RefreshLocalState(content);
                     if (onComplete != null)
                     {
-                        onComplete();
+                        Action cb = onComplete;
+                        LongEventHandler.ExecuteWhenFinished(delegate() { cb(); });
                     }
                 }
             });
@@ -811,11 +861,6 @@ namespace RUML
             item.IsInstalled = false;
             StatusMessage = (string)"RUML_StatusUninstalled".Translate(item.ModName, item.Author);
             RefreshLocalState(content);
-        }
-
-        public static void LoadDefaultShowcaseItems()
-        {
-            Items = new List<CloudTranslationItem>();
         }
 
         public static string ExportSampleManifest()

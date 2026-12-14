@@ -26,12 +26,9 @@ namespace RUML
         // Performance & Workflow: Apply translations on button click to avoid UI freezes
         public bool manualApplyMode = true;
 
+        // Accessors rely on field initializers + ExposeData recreation (phase 8).
         public string GetSelectedAuthor(string modFolder)
         {
-            if (selectedAuthors == null)
-            {
-                selectedAuthors = new Dictionary<string, string>();
-            }
             string author;
             if (selectedAuthors.TryGetValue(modFolder, out author))
             {
@@ -42,19 +39,11 @@ namespace RUML
 
         public void SetSelectedAuthor(string modFolder, string author)
         {
-            if (selectedAuthors == null)
-            {
-                selectedAuthors = new Dictionary<string, string>();
-            }
             selectedAuthors[modFolder] = author;
         }
 
         public bool IsModEnabled(string modFolder)
         {
-            if (modStates == null)
-            {
-                modStates = new Dictionary<string, bool>();
-            }
             if (!modStates.ContainsKey(modFolder))
             {
                 modStates[modFolder] = true;
@@ -64,29 +53,16 @@ namespace RUML
 
         public void SetModEnabled(string modFolder, bool enabled)
         {
-            if (modStates == null)
-            {
-                modStates = new Dictionary<string, bool>();
-            }
             modStates[modFolder] = enabled;
         }
 
         public bool IsAuditModSelected(string packageId)
         {
-            if (auditSelectedPackageIds == null)
-            {
-                auditSelectedPackageIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-            }
             return auditSelectedPackageIds.Contains(packageId);
         }
 
         public void SetAuditModSelected(string packageId, bool selected)
         {
-            if (auditSelectedPackageIds == null)
-            {
-                auditSelectedPackageIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-            }
-
             if (selected)
             {
                 auditSelectedPackageIds.Add(packageId);
@@ -99,10 +75,6 @@ namespace RUML
 
         public void SelectAllAuditMods(IEnumerable<string> packageIds)
         {
-            if (auditSelectedPackageIds == null)
-            {
-                auditSelectedPackageIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-            }
             foreach (string pid in packageIds)
             {
                 auditSelectedPackageIds.Add(pid);
@@ -111,22 +83,11 @@ namespace RUML
 
         public void DeselectAllAuditMods()
         {
-            if (auditSelectedPackageIds == null)
-            {
-                auditSelectedPackageIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-            }
-            else
-            {
-                auditSelectedPackageIds.Clear();
-            }
+            auditSelectedPackageIds.Clear();
         }
 
         public void SelectAuditMods(IEnumerable<string> packageIdsToSelect)
         {
-            if (auditSelectedPackageIds == null)
-            {
-                auditSelectedPackageIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-            }
             auditSelectedPackageIds.Clear();
             foreach (string pid in packageIdsToSelect)
             {
