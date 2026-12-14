@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.2] - 2026-12-15
+
+Internal refactoring, phase 5 (translation detector):
+- Target-mod resolution now uses documented deterministic evidence rules (declared dependency wins; otherwise two independent evidence kinds among loadAfter, packageId containment, and name-token overlap; a single candidate is taken as-is) instead of weighted scoring with magic bonuses/thresholds. Badge attribution may change for ambiguous translation mods — unresolved cases now stay unresolved instead of guessing.
+- Language-token matching: bare word tokens match whole words in mod names and whole segments in packageIds (bracketed/dotted tokens keep substring semantics), removing false positives from substrings inside unrelated names.
+- Detector cache now invalidates lazily on installed-translation/catalog changes (`FolderManager.Changed`) — badges no longer go stale until restart or a language switch.
+- Language-folder filesystem probes are cached per package/language instead of hitting disk on every query.
+
 ## [2.1.1] - 2026-12-15
 
 Internal refactoring, phase 4 (auditor), with small behavior fixes:
