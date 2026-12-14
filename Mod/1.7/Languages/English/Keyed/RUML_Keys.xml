@@ -9,7 +9,6 @@
 
   <!-- Navigation & Search -->
   <RUML_ClearSearchTooltip>Clear search query</RUML_ClearSearchTooltip>
-  <RUML_TargetLanguage>Target Language: {0}</RUML_TargetLanguage>
   <RUML_LanguageAuto>Auto ({0})</RUML_LanguageAuto>
   <RUML_LanguageAll>All Languages</RUML_LanguageAll>
   <RUML_AllAuthors>All Authors ({0})</RUML_AllAuthors>
@@ -37,7 +36,6 @@
   <RUML_StatusUpToDate>✓ Up to date</RUML_StatusUpToDate>
   <RUML_StatusUpdateAvailable>Update!</RUML_StatusUpdateAvailable>
   <RUML_Update>Update</RUML_Update>
-  <RUML_Reinstall>Reinstall</RUML_Reinstall>
   <RUML_Uninstall>Uninstall</RUML_Uninstall>
 
   <!-- Tab 1: Auditor Sub-Tabs -->
@@ -73,7 +71,6 @@
   <RUML_AllStringsTranslatedInCat>All strings in this category are fully translated.</RUML_AllStringsTranslatedInCat>
 
   <!-- Tab 2: Cloud Catalog -->
-  <RUML_CatalogUrl>GitHub Catalog:</RUML_CatalogUrl>
   <RUML_UpdateCatalog>Refresh Catalog</RUML_UpdateCatalog>
   <RUML_CatalogSettings>URL Settings »</RUML_CatalogSettings>
   <RUML_ExportManifestTemplate>Export manifest.json</RUML_ExportManifestTemplate>
@@ -92,7 +89,6 @@
   <!-- Badges -->
   <RUML_BadgeBuiltIn>[Built-in translation]</RUML_BadgeBuiltIn>
   <RUML_BadgeExternal>[Translated by external mod]</RUML_BadgeExternal>
-  <RUML_BadgeRUML>[RUML]</RUML_BadgeRUML>
   <RUML_BadgeTranslationMod>[Translation pack]</RUML_BadgeTranslationMod>
   <RUML_BadgeTranslationFor>Translation: </RUML_BadgeTranslationFor>
 
@@ -138,6 +134,67 @@
   <RUML_SettingsAbout>RUML (RimWorld Universal Mods Localization) | Standalone localization manager for RimWorld</RUML_SettingsAbout>
 
   <!-- In-game messages -->
-  <RUML_MsgTranslationDeleted>RUML: Translation for {0} ({1}) removed from disk.</RUML_MsgTranslationDeleted>
   <RUML_MsgTranslationsApplied>RUML: Translations successfully reloaded and applied!</RUML_MsgTranslationsApplied>
+
+  <!-- Phase 2: status messages, in-game messages, tooltips, report export -->
+  <RUML_StatusReady>Ready to sync</RUML_StatusReady>
+  <RUML_StatusLoadingCatalog>Loading catalog from GitHub...</RUML_StatusLoadingCatalog>
+  <RUML_StatusCatalogLoaded>Successfully loaded {0} translations from GitHub catalog.</RUML_StatusCatalogLoaded>
+  <RUML_StatusManifestEmpty>Manifest is empty or contains no translations.</RUML_StatusManifestEmpty>
+  <RUML_StatusGitHubError>GitHub connection error: {0}</RUML_StatusGitHubError>
+  <RUML_StatusDownloading>Downloading translation {0}...</RUML_StatusDownloading>
+  <RUML_StatusUnpacking>Unpacking translation into AppData...</RUML_StatusUnpacking>
+  <RUML_StatusInstallError>Installation error: {0}</RUML_StatusInstallError>
+  <RUML_StatusCheckingUpdates>Checking for translation updates...</RUML_StatusCheckingUpdates>
+  <RUML_StatusUpdatesFound>Available updates found: {0}</RUML_StatusUpdatesFound>
+  <RUML_StatusAllUpToDate>All installed translations are up to date (no updates).</RUML_StatusAllUpToDate>
+  <RUML_StatusCheckError>Update check error: {0}</RUML_StatusCheckError>
+  <RUML_StatusLoadingCatalogBeforeUpdate>Loading catalog before updating...</RUML_StatusLoadingCatalogBeforeUpdate>
+  <RUML_StatusActiveUpToDate>All active translations are up to date (no updates available).</RUML_StatusActiveUpToDate>
+  <RUML_StatusNoActiveTranslations>No active translations to update.</RUML_StatusNoActiveTranslations>
+  <RUML_StatusPreparingUpdate>Preparing update of {0} translations...</RUML_StatusPreparingUpdate>
+  <RUML_StatusUpdatingItem>Updating ({0}/{1}): {2}...</RUML_StatusUpdatingItem>
+  <RUML_StatusUpdatedCount>Successfully updated translations: {0}/{1}</RUML_StatusUpdatedCount>
+  <RUML_StatusDownloadedPending>Translation {0} downloaded. Press 'Apply Settings' below.</RUML_StatusDownloadedPending>
+  <RUML_StatusDownloadedApplied>Translation {0} by {1} saved to AppData and activated!</RUML_StatusDownloadedApplied>
+  <RUML_StatusUninstalled>Translation {0} ({1}) removed from AppData.</RUML_StatusUninstalled>
+  <RUML_AuthorUnknown>Unknown</RUML_AuthorUnknown>
+  <RUML_MsgDownloadedPending>RUML: Translation {0} downloaded and unpacked. Press 'Apply Settings' to activate it in game.</RUML_MsgDownloadedPending>
+  <RUML_MsgUpdatesFound>RUML: Found available translation updates: {0}</RUML_MsgUpdatesFound>
+  <RUML_MsgAllUpToDate>RUML: All installed translations are up to date.</RUML_MsgAllUpToDate>
+  <RUML_MsgActiveUpToDate>RUML: All active translations are already up to date! No updates required.</RUML_MsgActiveUpToDate>
+  <RUML_MsgNoActiveTranslations>RUML: No active translations to update.</RUML_MsgNoActiveTranslations>
+  <RUML_MsgUpdatedPending>RUML: Updated {0} active translations. Press 'Apply Settings' to activate them in game.</RUML_MsgUpdatedPending>
+  <RUML_MsgUpdatedApplied>RUML: Successfully updated {0} active translations!</RUML_MsgUpdatedApplied>
+  <RUML_MsgAuthorDeletedPending>RUML: Translation for {0} ({1}) deleted from disk. Press 'Apply Settings' to refresh it in game.</RUML_MsgAuthorDeletedPending>
+  <RUML_MsgAuthorDeleted>RUML: Translation for {0} ({1}) deleted successfully!</RUML_MsgAuthorDeleted>
+  <RUML_MsgModDeletedPending>RUML: All translations for {0} deleted from disk. Press 'Apply Settings' to refresh them in game.</RUML_MsgModDeletedPending>
+  <RUML_MsgModDeleted>RUML: All translations for {0} deleted successfully!</RUML_MsgModDeleted>
+  <RUML_MsgDeleteError>RUML: Delete error: {0}</RUML_MsgDeleteError>
+  <RUML_MsgReportSaved>RUML: Report saved to Desktop: {0}</RUML_MsgReportSaved>
+  <RUML_MsgTemplatesSaved>RUML: XML templates saved: {0}</RUML_MsgTemplatesSaved>
+  <RUML_MsgManifestTemplateSaved>RUML: manifest.json template saved to Desktop: {0}</RUML_MsgManifestTemplateSaved>
+  <RUML_MsgAuditSelectionReset>RUML: Auditor selection reset to active mods.</RUML_MsgAuditSelectionReset>
+  <RUML_TipUpdateOutdatedOnly>Download updates ONLY for active translations that have newer versions (no re-download of up-to-date ones).</RUML_TipUpdateOutdatedOnly>
+  <RUML_TipUpdateAllActiveForce>Force re-download and reinstall of all active translations.</RUML_TipUpdateAllActiveForce>
+  <RUML_TipTranslationEnabled>Enabled: click the checkbox to disable this translation.</RUML_TipTranslationEnabled>
+  <RUML_TipTranslationDisabled>Disabled: click the checkbox to enable this translation.</RUML_TipTranslationDisabled>
+  <RUML_TipSwitchAuthor>Click to switch the active translation author on the fly</RUML_TipSwitchAuthor>
+  <RUML_AuthorsCountSuffix> ({0} authors)</RUML_AuthorsCountSuffix>
+  <RUML_AuthorActiveMark>[Active]</RUML_AuthorActiveMark>
+  <RUML_TipRefreshCatalog>Load a fresh list of available translations from the GitHub catalog.</RUML_TipRefreshCatalog>
+  <RUML_TipUpdateActiveNewer>Automatically download and update all active translations that have newer versions available.</RUML_TipUpdateActiveNewer>
+  <RUML_TipCatalogSettings>Go to the settings tab (manifest.json source, template export, etc.)</RUML_TipCatalogSettings>
+  <RUML_TipResetManifestUrl>Restore the original official catalog address: {0}</RUML_TipResetManifestUrl>
+  <RUML_TipExportManifestTemplate>Create an example manifest.json file on the Desktop to set up your own translations repository.</RUML_TipExportManifestTemplate>
+  <RUML_SettingsCategory>[RUML] Universal Localization</RUML_SettingsCategory>
+  <RUML_ReportTitle>RUML TRANSLATION COVERAGE REPORT (AUTOMATED RIMWORLD ENGINE AUDIT)</RUML_ReportTitle>
+  <RUML_ReportTargetLang>Target Language: {0}</RUML_ReportTargetLang>
+  <RUML_ReportGenerated>Generated: {0}</RUML_ReportGenerated>
+  <RUML_ReportModsChecked>Total mods checked: {0}</RUML_ReportModsChecked>
+  <RUML_ReportCoverage>  Overall coverage: {0}% ({1} / {2})</RUML_ReportCoverage>
+  <RUML_ReportDefs>  Defs (total {0}): Labels ({1}/{2}), Descriptions ({3}/{4}), Other ({5}/{6})</RUML_ReportDefs>
+  <RUML_ReportKeyed>  Keyed / Settings: {0} / {1} (untranslated: {2})</RUML_ReportKeyed>
+  <RUML_ReportMissingTotal>  Total untranslated: {0}</RUML_ReportMissingTotal>
+  <RUML_ReportMissingList>  Missing strings list ({0}):</RUML_ReportMissingList>
 </LanguageData>

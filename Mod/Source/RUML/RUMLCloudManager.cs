@@ -44,7 +44,7 @@ namespace RUML
     {
         public static List<CloudTranslationItem> Items = new List<CloudTranslationItem>();
         public static bool IsBusy = false;
-        public static string StatusMessage = "Готов к синхронизации";
+        public static string StatusMessage = "";
         public static float DownloadPercent = 0f;
         public static string CurrentActionItem = "";
 
@@ -137,7 +137,7 @@ namespace RUML
             for (int i = 0; i < Items.Count; i++)
             {
                 string a = Items[i].Author;
-                if (string.IsNullOrEmpty(a)) a = "Неизвестный";
+                if (string.IsNullOrEmpty(a)) a = (string)"RUML_AuthorUnknown".Translate();
                 if (!counts.ContainsKey(a))
                 {
                     counts[a] = 0;
@@ -366,7 +366,7 @@ namespace RUML
         {
             if (IsBusy) return;
             IsBusy = true;
-            StatusMessage = "Загрузка каталога с GitHub...";
+            StatusMessage = (string)"RUML_StatusLoadingCatalog".Translate();
 
             ThreadPool.QueueUserWorkItem(delegate(object state)
             {
@@ -377,16 +377,16 @@ namespace RUML
                     {
                         Items = parsed;
                         InvalidateCache();
-                        StatusMessage = "Успешно загружено " + Items.Count + " переводов из каталога GitHub.";
+                        StatusMessage = (string)"RUML_StatusCatalogLoaded".Translate(Items.Count);
                     }
                     else
                     {
-                        StatusMessage = "Манифест пуст или не содержит переводов.";
+                        StatusMessage = (string)"RUML_StatusManifestEmpty".Translate();
                     }
                 }
                 catch (Exception ex)
                 {
-                    StatusMessage = "Ошибка подключения к GitHub: " + ex.Message;
+                    StatusMessage = (string)"RUML_StatusGitHubError".Translate(ex.Message);
                     Log.Warning("[RUML] Failed to fetch manifest from " + url + ": " + ex);
 
                     // If empty, load default showcase items
@@ -529,7 +529,7 @@ namespace RUML
             IsBusy = true;
             CurrentActionItem = item.Id;
             DownloadPercent = 0f;
-            StatusMessage = "Скачивание архива перевода " + item.ModName + "...";
+            StatusMessage = (string)"RUML_StatusDownloading".Translate(item.ModName);
 
             ThreadPool.QueueUserWorkItem(delegate(object state)
             {
@@ -539,7 +539,7 @@ namespace RUML
                 {
                     DownloadFileWithProgress(item.DownloadUrl, tempZip, true);
 
-                    StatusMessage = "Распаковка перевода в AppData...";
+                    StatusMessage = (string)"RUML_StatusUnpacking".Translate();
                     string extDir = RUMLFolderManager.GetExternalTranslationsDir();
                     string targetDir = Path.Combine(Path.Combine(extDir, item.ModFolder), item.AuthorFolder);
 
@@ -568,16 +568,16 @@ namespace RUML
                         bool pending = RUMLFolderManager.ApplyAndMarkPending(content, settings);
                         if (pending)
                         {
-                            Messages.Message("RUML: Перевод " + item.ModName + " скачан и распакован. Нажмите 'Применить настройки' для активации в игре.", MessageTypeDefOf.NeutralEvent, false);
+                            Messages.Message((string)"RUML_MsgDownloadedPending".Translate(item.ModName), MessageTypeDefOf.NeutralEvent, false);
                         }
                     });
                     StatusMessage = manualMode
-                        ? "Перевод " + item.ModName + " скачан. Нажмите 'Применить настройки' внизу."
-                        : "Перевод " + item.ModName + " от " + item.Author + " успешно сохранён в AppData и активирован!";
+                        ? (string)"RUML_StatusDownloadedPending".Translate(item.ModName)
+                        : (string)"RUML_StatusDownloadedApplied".Translate(item.ModName, item.Author);
                 }
                 catch (Exception ex)
                 {
-                    StatusMessage = "Ошибка установки: " + ex.Message;
+                    StatusMessage = (string)"RUML_StatusInstallError".Translate(ex.Message);
                     Log.Error("[RUML] Failed to install cloud translation: " + ex);
                 }
                 finally
@@ -603,7 +603,7 @@ namespace RUML
         {
             if (IsBusy) return;
             IsBusy = true;
-            StatusMessage = "Проверка наличия обновлений переводов...";
+            StatusMessage = (string)"RUML_StatusCheckingUpdates".Translate();
 
             ThreadPool.QueueUserWorkItem(delegate(object state)
             {
@@ -626,16 +626,16 @@ namespace RUML
 
                     if (updatesCount > 0)
                     {
-                        StatusMessage = "Найдено доступных обновлений: " + updatesCount;
+                        StatusMessage = (string)"RUML_StatusUpdatesFound".Translate(updatesCount);
                     }
                     else
                     {
-                        StatusMessage = "Все установленные переводы актуальны (обновлений нет).";
+                        StatusMessage = (string)"RUML_StatusAllUpToDate".Translate();
                     }
                 }
                 catch (Exception ex)
                 {
-                    StatusMessage = "Ошибка проверки обновлений: " + ex.Message;
+                    StatusMessage = (string)"RUML_StatusCheckError".Translate(ex.Message);
                     Log.Warning("[RUML] Failed to check updates: " + ex);
                 }
                 finally
@@ -646,11 +646,11 @@ namespace RUML
                     {
                         if (updatesCount > 0)
                         {
-                            Messages.Message("RUML: Найдено доступных обновлений переводов: " + updatesCount, MessageTypeDefOf.NeutralEvent, false);
+                            Messages.Message((string)"RUML_MsgUpdatesFound".Translate(updatesCount), MessageTypeDefOf.NeutralEvent, false);
                         }
                         else
                         {
-                            Messages.Message("RUML: Все установленные переводы актуальны.", MessageTypeDefOf.PositiveEvent, false);
+                            Messages.Message((string)"RUML_MsgAllUpToDate".Translate(), MessageTypeDefOf.PositiveEvent, false);
                         }
                         if (onComplete != null)
                         {
@@ -686,7 +686,7 @@ namespace RUML
 
             if (Items.Count == 0)
             {
-                StatusMessage = "Загрузка каталога перед обновлением...";
+                StatusMessage = (string)"RUML_StatusLoadingCatalogBeforeUpdate".Translate();
                 FetchManifestAsync(settings.cloudManifestUrl, content, delegate()
                 {
                     UpdateOutdatedOnlyAsync(content, settings, onComplete);
@@ -698,8 +698,8 @@ namespace RUML
 
             if (toUpdate.Count == 0)
             {
-                StatusMessage = "Все активные переводы актуальны (нет доступных обновлений).";
-                Messages.Message("RUML: Все активные переводы уже актуальны! Обновлений не требуется.", MessageTypeDefOf.PositiveEvent, false);
+                StatusMessage = (string)"RUML_StatusActiveUpToDate".Translate();
+                Messages.Message((string)"RUML_MsgActiveUpToDate".Translate(), MessageTypeDefOf.PositiveEvent, false);
                 return;
             }
 
@@ -712,7 +712,7 @@ namespace RUML
 
             if (Items.Count == 0)
             {
-                StatusMessage = "Загрузка каталога перед обновлением...";
+                StatusMessage = (string)"RUML_StatusLoadingCatalogBeforeUpdate".Translate();
                 FetchManifestAsync(settings.cloudManifestUrl, content, delegate()
                 {
                     UpdateAllActiveAsync(content, settings, onComplete);
@@ -724,8 +724,8 @@ namespace RUML
 
             if (toUpdate.Count == 0)
             {
-                StatusMessage = "Нет активных переводов для обновления.";
-                Messages.Message("RUML: Нет активных переводов для обновления.", MessageTypeDefOf.NeutralEvent, false);
+                StatusMessage = (string)"RUML_StatusNoActiveTranslations".Translate();
+                Messages.Message((string)"RUML_MsgNoActiveTranslations".Translate(), MessageTypeDefOf.NeutralEvent, false);
                 return;
             }
 
@@ -736,7 +736,7 @@ namespace RUML
         {
             IsBusy = true;
             DownloadPercent = 0f;
-            StatusMessage = "Подготовка к обновлению " + toUpdate.Count + " переводов...";
+            StatusMessage = (string)"RUML_StatusPreparingUpdate".Translate(toUpdate.Count);
 
             ThreadPool.QueueUserWorkItem(delegate(object state)
             {
@@ -748,7 +748,7 @@ namespace RUML
                     CloudTranslationItem item = toUpdate[i];
                     CurrentActionItem = item.Id;
                     DownloadPercent = (float)i / toUpdate.Count * 100f;
-                    StatusMessage = "Обновление (" + (i + 1) + "/" + toUpdate.Count + "): " + item.ModName + "...";
+                    StatusMessage = (string)"RUML_StatusUpdatingItem".Translate(i + 1, toUpdate.Count, item.ModName);
 
                     string safeName = (item.ModFolder + "_" + item.AuthorFolder).Replace("/", "_").Replace("\\", "_");
                     string tempZip = Path.Combine(Path.GetTempPath(), "RUML_upd_" + safeName + "_" + Guid.NewGuid().ToString("N") + ".zip");
@@ -785,7 +785,7 @@ namespace RUML
                 DownloadPercent = 100f;
                 CurrentActionItem = "";
                 IsBusy = false;
-                StatusMessage = "Успешно обновлено переводов: " + successCount + "/" + toUpdate.Count;
+                StatusMessage = (string)"RUML_StatusUpdatedCount".Translate(successCount, toUpdate.Count);
                 RUMLFolderManager.InvalidateCache();
 
                 LongEventHandler.ExecuteWhenFinished(delegate()
@@ -793,8 +793,8 @@ namespace RUML
                     bool pending = RUMLFolderManager.ApplyAndMarkPending(content, settings);
                     RefreshLocalState(content);
                     Messages.Message(pending
-                        ? "RUML: Обновлено " + successCount + " активных переводов. Нажмите 'Применить настройки' для активации в игре."
-                        : "RUML: Успешно обновлено " + successCount + " активных переводов!",
+                        ? (string)"RUML_MsgUpdatedPending".Translate(successCount)
+                        : (string)"RUML_MsgUpdatedApplied".Translate(successCount),
                         MessageTypeDefOf.PositiveEvent, false);
                     if (onComplete != null)
                     {
@@ -809,7 +809,7 @@ namespace RUML
             if (item == null || content == null) return;
             RUMLFolderManager.DeleteAuthorTranslation(item.ModFolder, item.AuthorFolder, content, settings);
             item.IsInstalled = false;
-            StatusMessage = "Перевод " + item.ModName + " (" + item.Author + ") удалён из AppData.";
+            StatusMessage = (string)"RUML_StatusUninstalled".Translate(item.ModName, item.Author);
             RefreshLocalState(content);
         }
 

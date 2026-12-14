@@ -497,14 +497,14 @@ namespace RUML
 
                 bool pendingDelete = ApplyAndMarkPending(content, settings);
                 Messages.Message(pendingDelete
-                    ? "RUML: Перевод для " + modFolder + " (" + author + ") удалён с диска. Нажмите 'Применить настройки' для обновления в игре."
-                    : "RUML: Перевод для " + modFolder + " (" + author + ") успешно удалён!",
+                    ? (string)"RUML_MsgAuthorDeletedPending".Translate(modFolder, author)
+                    : (string)"RUML_MsgAuthorDeleted".Translate(modFolder, author),
                     pendingDelete ? MessageTypeDefOf.NeutralEvent : MessageTypeDefOf.PositiveEvent, false);
             }
             catch (Exception ex)
             {
                 Log.Error("[RUML] Failed to delete author translation: " + ex);
-                Messages.Message("RUML: Ошибка удаления: " + ex.Message, MessageTypeDefOf.RejectInput, false);
+                Messages.Message((string)"RUML_MsgDeleteError".Translate(ex.Message), MessageTypeDefOf.RejectInput, false);
             }
             return deleted;
         }
@@ -525,14 +525,14 @@ namespace RUML
                 settings.SetModEnabled(modFolder, false);
                 bool pendingDeleteAll = ApplyAndMarkPending(content, settings);
                 Messages.Message(pendingDeleteAll
-                    ? "RUML: Все переводы для " + modFolder + " удалены с диска. Нажмите 'Применить настройки' для обновления в игре."
-                    : "RUML: Все переводы для " + modFolder + " успешно удалены!",
+                    ? (string)"RUML_MsgModDeletedPending".Translate(modFolder)
+                    : (string)"RUML_MsgModDeleted".Translate(modFolder),
                     pendingDeleteAll ? MessageTypeDefOf.NeutralEvent : MessageTypeDefOf.PositiveEvent, false);
             }
             catch (Exception ex)
             {
                 Log.Error("[RUML] Failed to delete translation folder: " + ex);
-                Messages.Message("RUML: Ошибка удаления: " + ex.Message, MessageTypeDefOf.RejectInput, false);
+                Messages.Message((string)"RUML_MsgDeleteError".Translate(ex.Message), MessageTypeDefOf.RejectInput, false);
             }
             return deleted;
         }
@@ -610,7 +610,7 @@ namespace RUML
                     GenLabel.ClearCache();
 
                     hasPendingChanges = false;
-                    Messages.Message("RUML: Переводы успешно применены на лету!", MessageTypeDefOf.PositiveEvent, false);
+                    Messages.Message((string)"RUML_MsgTranslationsApplied".Translate(), MessageTypeDefOf.PositiveEvent, false);
                 }
             }
             catch (Exception ex)

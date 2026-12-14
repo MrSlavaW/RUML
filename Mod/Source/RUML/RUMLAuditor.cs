@@ -563,10 +563,10 @@ namespace RUML
             StringBuilder sb = new StringBuilder();
             string targetLang = RUMLFolderManager.GetTargetLanguageFolder();
             sb.AppendLine("================================================================================");
-            sb.AppendLine("ОТЧЁТ ПОКРЫТИЯ ПЕРЕВОДОВ RUML (АВТОМАТИЧЕСКИЙ АУДИТ ДВИЖКА RIMWORLD)");
-            sb.AppendLine("Целевой язык / Target Language: " + targetLang);
-            sb.AppendLine("Дата создания: " + DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"));
-            sb.AppendLine("Всего проверено модов: " + reports.Count);
+            sb.AppendLine((string)"RUML_ReportTitle".Translate());
+            sb.AppendLine((string)"RUML_ReportTargetLang".Translate(targetLang));
+            sb.AppendLine((string)"RUML_ReportGenerated".Translate(DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")));
+            sb.AppendLine((string)"RUML_ReportModsChecked".Translate(reports.Count));
             sb.AppendLine("================================================================================");
             sb.AppendLine();
 
@@ -574,16 +574,14 @@ namespace RUML
             {
                 string tag = r.IsRUMLMod ? " [RUML]" : "";
                 sb.AppendLine("[" + r.ModName + " (" + r.PackageId + ")" + tag + "]");
-                sb.AppendLine("  Общее покрытие: " + r.Percent.ToString("F1") + "% (" + r.TranslatedItems + " / " + r.TotalItems + ")");
-                sb.AppendLine("  Дефы (всего " + r.TotalDefs + "): Названия (" + r.TranslatedDefLabels + "/" + r.TotalDefLabels + "), " +
-                              "Описания (" + r.TranslatedDefDescriptions + "/" + r.TotalDefDescriptions + "), " +
-                              "Прочее (" + r.TranslatedDefOther + "/" + r.TotalDefOther + ")");
-                sb.AppendLine("  Keyed / Настройки: " + r.TranslatedKeyed + " / " + r.TotalKeyed + " (не переведено: " + r.MissingKeyed + ")");
-                sb.AppendLine("  Всего не переведено: " + r.MissingItems);
+                sb.AppendLine((string)"RUML_ReportCoverage".Translate(r.Percent.ToString("F1"), r.TranslatedItems, r.TotalItems));
+                sb.AppendLine((string)"RUML_ReportDefs".Translate(r.TotalDefs, r.TranslatedDefLabels, r.TotalDefLabels, r.TranslatedDefDescriptions, r.TotalDefDescriptions, r.TranslatedDefOther, r.TotalDefOther));
+                sb.AppendLine((string)"RUML_ReportKeyed".Translate(r.TranslatedKeyed, r.TotalKeyed, r.MissingKeyed));
+                sb.AppendLine((string)"RUML_ReportMissingTotal".Translate(r.MissingItems));
 
                 if (r.MissingList.Count > 0)
                 {
-                    sb.AppendLine("  Список отсутствующих строк (" + r.MissingList.Count + "):");
+                    sb.AppendLine((string)"RUML_ReportMissingList".Translate(r.MissingList.Count));
                     for (int i = 0; i < r.MissingList.Count; i++)
                     {
                         sb.AppendLine("    * " + r.MissingList[i]);

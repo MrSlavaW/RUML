@@ -34,7 +34,7 @@ namespace RUML
                     query = "";
                 }
                 GUI.color = prevCol;
-                string tip = "RUML_ClearSearchTooltip".CanTranslate() ? (string)"RUML_ClearSearchTooltip".Translate() : "Очистить строку поиска";
+                string tip = (string)"RUML_ClearSearchTooltip".Translate();
                 TooltipHandler.TipRegion(clearRect, tip);
             }
         }
@@ -48,11 +48,12 @@ namespace RUML
             }
             else if (RUMLFolderManager.hasPendingChanges)
             {
-                sText = "<color=#FFD700>• " + ("RUML_ApplyPending".CanTranslate() ? (string)"RUML_ApplyPending".Translate() : "Есть неприменённые изменения! Нажмите «Применить настройки» внизу окна.") + "</color>";
+                sText = "<color=#FFD700>• " + ((string)"RUML_ApplyPending".Translate()) + "</color>";
             }
             else
             {
-                sText = "<color=#80D0FF>" + RUMLCloudManager.StatusMessage + "</color>";
+                string statusText = string.IsNullOrEmpty(RUMLCloudManager.StatusMessage) ? (string)"RUML_StatusReady".Translate() : RUMLCloudManager.StatusMessage;
+                sText = "<color=#80D0FF>" + statusText + "</color>";
             }
             Widgets.Label(rect, sText);
         }
@@ -66,8 +67,8 @@ namespace RUML
                 GUI.color = ColorAccentGreen;
             }
             string btnText = RUMLFolderManager.hasPendingChanges
-                ? ("RUML_ApplyPending".CanTranslate() ? (string)"RUML_ApplyPending".Translate() : "[!] Применить настройки и перезагрузить переводы в памяти игры (есть изменения!)")
-                : ("RUML_Apply".CanTranslate() ? (string)"RUML_Apply".Translate() : "Применить настройки и перезагрузить переводы в памяти игры");
+                ? ((string)"RUML_ApplyPending".Translate())
+                : ((string)"RUML_Apply".Translate());
             if (Widgets.ButtonText(bottomRect, btnText))
             {
                 RUMLFolderManager.ApplyFilter(content, settings);
@@ -243,7 +244,7 @@ namespace RUML
 
         public override string SettingsCategory()
         {
-            return "[RUML] Universal Localization";
+            return (string)"RUML_SettingsCategory".Translate();
         }
 
         public override void DoSettingsWindowContents(Rect inRect)
@@ -261,12 +262,12 @@ namespace RUML
             int installedCount = RUMLFolderManager.GetAllInstalledMods().Count;
             int cloudCount = RUMLCloudManager.Items != null ? RUMLCloudManager.Items.Count : 0;
 
-            string tab0Title = "RUML_TabInstalled".CanTranslate() ? (string)"RUML_TabInstalled".Translate(installedCount) : ("1. Установленные (" + installedCount + ")");
-            string tab1Title = "RUML_TabAuditor".CanTranslate() ? (string)"RUML_TabAuditor".Translate() : "2. Аудитор модов";
+            string tab0Title = (string)"RUML_TabInstalled".Translate(installedCount);
+            string tab1Title = (string)"RUML_TabAuditor".Translate();
             string tab2Title = cloudCount > 0
-                ? ("RUML_TabCatalogCount".CanTranslate() ? (string)"RUML_TabCatalogCount".Translate(cloudCount) : ("3. Каталог переводов (" + cloudCount + ")"))
-                : ("RUML_TabCatalog".CanTranslate() ? (string)"RUML_TabCatalog".Translate() : "3. Каталог переводов");
-            string tab3Title = "RUML_TabSettings".CanTranslate() ? (string)"RUML_TabSettings".Translate() : "4. Настройки";
+                ? ((string)"RUML_TabCatalogCount".Translate(cloudCount))
+                : ((string)"RUML_TabCatalog".Translate());
+            string tab3Title = (string)"RUML_TabSettings".Translate();
 
             Rect tabRect = new Rect(inRect.x, inRect.y, inRect.width, 32f);
             float tabWidth = (inRect.width - 30f) / 4f;
@@ -329,7 +330,7 @@ namespace RUML
             List<InstalledModItem> allMods = RUMLFolderManager.GetAllInstalledMods();
             RUMLFolderManager.ApplyFilter(Content, Settings);
             RUMLCloudManager.RefreshLocalState(Content);
-            string msg = "RUML_ListRefreshedCount".CanTranslate() ? (string)"RUML_ListRefreshedCount".Translate(allMods.Count) : ("Список установленных переводов обновлен (" + allMods.Count + ").");
+            string msg = (string)"RUML_ListRefreshedCount".Translate(allMods.Count);
             RUMLCloudManager.StatusMessage = msg;
             Messages.Message(msg, MessageTypeDefOf.TaskCompletion, false);
             return allMods;
@@ -341,26 +342,26 @@ namespace RUML
             if (allMods.Count == 0)
             {
                 Rect infoRect = new Rect(inRect.x + 10f, inRect.y + 20f, inRect.width - 20f, 65f);
-                string noModsText = "RUML_NoInstalledTranslations".CanTranslate() ? (string)"RUML_NoInstalledTranslations".Translate() : "Локализации ещё не установлены в RUML.\nRUML работает как автономное ядро. Вы можете скачать нужные переводы во вкладке «Каталог переводов».";
+                string noModsText = (string)"RUML_NoInstalledTranslations".Translate();
                 Widgets.Label(infoRect, noModsText);
 
                 Rect goBtn = new Rect(inRect.x + 10f, infoRect.yMax + 10f, 320f, 34f);
-                string goBtnText = "RUML_GoToCatalog".CanTranslate() ? (string)"RUML_GoToCatalog".Translate() : "Перейти в каталог переводов";
+                string goBtnText = (string)"RUML_GoToCatalog".Translate();
                 if (Widgets.ButtonText(goBtn, goBtnText))
                 {
                     currentMainTab = 2;
                 }
 
                 Rect refBtnEmpty = new Rect(inRect.x + 10f, goBtn.yMax + 14f, 200f, 32f);
-                string refTextEmpty = "RUML_RefreshList".CanTranslate() ? (string)"RUML_RefreshList".Translate() : "Обновить список";
+                string refTextEmpty = (string)"RUML_RefreshList".Translate();
                 if (Widgets.ButtonText(refBtnEmpty, refTextEmpty))
                 {
                     allMods = RefreshInstalledList();
                 }
-                TooltipHandler.TipRegion(refBtnEmpty, "RUML_RefreshListTooltip".CanTranslate() ? (string)"RUML_RefreshListTooltip".Translate() : "Пересканировать директорию RUML_Translations и обновить список установленных модификаций без перезапуска игры.");
+                TooltipHandler.TipRegion(refBtnEmpty, (string)"RUML_RefreshListTooltip".Translate());
 
                 Rect emptyDirRect = new Rect(refBtnEmpty.xMax + 10f, goBtn.yMax + 14f, 240f, 32f);
-                string openDirText = "RUML_OpenTranslationsFolder".CanTranslate() ? (string)"RUML_OpenTranslationsFolder".Translate() : "Открыть папку переводов";
+                string openDirText = (string)"RUML_OpenTranslationsFolder".Translate();
                 if (Widgets.ButtonText(emptyDirRect, openDirText))
                 {
                     RUMLCloudManager.OpenTranslationsFolderInExplorer();
@@ -377,15 +378,15 @@ namespace RUML
             Rect searchRect = new Rect(topRect.x, topRect.y, inRect.width - (refW + btnW * 2 + 30f), 30f);
             RUMLUI.DrawSearchBar(searchRect, ref modsSearchFilter);
 
-            string refreshListText = "RUML_RefreshList".CanTranslate() ? (string)"RUML_RefreshList".Translate() : "Обновить список";
+            string refreshListText = (string)"RUML_RefreshList".Translate();
             Rect refBtnRect = new Rect(searchRect.xMax + 10f, topRect.y, refW, 30f);
             if (Widgets.ButtonText(refBtnRect, refreshListText))
             {
                 allMods = RefreshInstalledList();
             }
-            TooltipHandler.TipRegion(refBtnRect, "RUML_RefreshListTooltip".CanTranslate() ? (string)"RUML_RefreshListTooltip".Translate() : "Пересканировать директорию RUML_Translations и обновить список установленных модификаций без перезапуска игры.");
+            TooltipHandler.TipRegion(refBtnRect, (string)"RUML_RefreshListTooltip".Translate());
 
-            string enableAllText = "RUML_EnableAll".CanTranslate() ? (string)"RUML_EnableAll".Translate() : "Включить все";
+            string enableAllText = (string)"RUML_EnableAll".Translate();
             Rect enableBtnRect = new Rect(refBtnRect.xMax + 10f, topRect.y, btnW, 30f);
             if (Widgets.ButtonText(enableBtnRect, enableAllText))
             {
@@ -393,7 +394,7 @@ namespace RUML
                 RUMLFolderManager.ApplyAndMarkPending(Content, Settings);
             }
 
-            string disableAllText = "RUML_DisableAll".CanTranslate() ? (string)"RUML_DisableAll".Translate() : "Отключить все";
+            string disableAllText = (string)"RUML_DisableAll".Translate();
             Rect disableBtnRect = new Rect(enableBtnRect.xMax + 10f, topRect.y, btnW, 30f);
             if (Widgets.ButtonText(disableBtnRect, disableAllText))
             {
@@ -408,7 +409,7 @@ namespace RUML
             float actW3 = 165f;
             float actW4 = 180f;
 
-            string chkUpdText = "RUML_CheckUpdates".CanTranslate() ? (string)"RUML_CheckUpdates".Translate() : "Проверить обновления";
+            string chkUpdText = (string)"RUML_CheckUpdates".Translate();
             if (Widgets.ButtonText(new Rect(actRow.x, actRow.y, actW1, 30f), chkUpdText))
             {
                 RUMLCloudManager.CheckUpdatesAsync(Settings.cloudManifestUrl, Content);
@@ -416,23 +417,23 @@ namespace RUML
 
             Color prevBtnCol = GUI.color;
             GUI.color = RUMLUI.ColorButtonGreen;
-            string updOutdatedText = "RUML_UpdateOutdated".CanTranslate() ? (string)"RUML_UpdateOutdated".Translate() : "Обновить актуальные";
+            string updOutdatedText = (string)"RUML_UpdateOutdated".Translate();
             if (Widgets.ButtonText(new Rect(actRow.x + actW1 + 10f, actRow.y, actW2, 30f), updOutdatedText))
             {
                 RUMLCloudManager.UpdateOutdatedOnlyAsync(Content, Settings);
             }
             GUI.color = prevBtnCol;
-            TooltipHandler.TipRegion(new Rect(actRow.x + actW1 + 10f, actRow.y, actW2, 30f), "Скачать обновления ТОЛЬКО для тех активных переводов, для которых вышли новые версии (без повторной загрузки уже актуальных).");
+            TooltipHandler.TipRegion(new Rect(actRow.x + actW1 + 10f, actRow.y, actW2, 30f), (string)"RUML_TipUpdateOutdatedOnly".Translate());
 
-            string updAllText = "RUML_UpdateAllActive".CanTranslate() ? (string)"RUML_UpdateAllActive".Translate() : "Переустановить все";
+            string updAllText = (string)"RUML_UpdateAllActive".Translate();
             if (Widgets.ButtonText(new Rect(actRow.x + actW1 + actW2 + 20f, actRow.y, actW3, 30f), updAllText))
             {
                 RUMLCloudManager.UpdateAllActiveAsync(Content, Settings);
             }
-            TooltipHandler.TipRegion(new Rect(actRow.x + actW1 + actW2 + 20f, actRow.y, actW3, 30f), "Принудительно заново перекачать и установить все активные переводы.");
+            TooltipHandler.TipRegion(new Rect(actRow.x + actW1 + actW2 + 20f, actRow.y, actW3, 30f), (string)"RUML_TipUpdateAllActiveForce".Translate());
 
             Rect openDirRect = new Rect(actRow.x + actW1 + actW2 + actW3 + 30f, actRow.y, actW4, 30f);
-            string openDirText2 = "RUML_OpenTranslationsFolder".CanTranslate() ? (string)"RUML_OpenTranslationsFolder".Translate() : "Открыть папку переводов";
+            string openDirText2 = (string)"RUML_OpenTranslationsFolder".Translate();
             if (Widgets.ButtonText(openDirRect, openDirText2))
             {
                 RUMLCloudManager.OpenTranslationsFolderInExplorer();
@@ -458,22 +459,22 @@ namespace RUML
             float nameW = authorX - nameX - 10f;
 
             Rect h1 = new Rect(tableHeaderRect.x + nameX, tableHeaderRect.y + 2f, nameW, 20f);
-            string colMod = "RUML_TableColMod".CanTranslate() ? (string)"RUML_TableColMod".Translate() : "Мод / Локализация";
+            string colMod = (string)"RUML_TableColMod".Translate();
             Widgets.Label(h1, "<color=#C0C0C0><b>" + colMod + "</b></color>");
 
             Rect h2 = new Rect(tableHeaderRect.x + authorX, tableHeaderRect.y + 2f, authorW, 20f);
-            string colAuthor = "RUML_TableColAuthor".CanTranslate() ? (string)"RUML_TableColAuthor".Translate() : "Автор перевода";
+            string colAuthor = (string)"RUML_TableColAuthor".Translate();
             Widgets.Label(h2, "<color=#C0C0C0><b>" + colAuthor + "</b></color>");
 
             Rect h3 = new Rect(tableHeaderRect.x + statusX, tableHeaderRect.y + 2f, statusW, 20f);
             Text.Anchor = TextAnchor.MiddleCenter;
-            string colStatus = "RUML_TableColStatus".CanTranslate() ? (string)"RUML_TableColStatus".Translate() : "Состояние";
+            string colStatus = (string)"RUML_TableColStatus".Translate();
             Widgets.Label(h3, "<color=#C0C0C0><b>" + colStatus + "</b></color>");
             Text.Anchor = TextAnchor.UpperLeft;
 
             Rect h4 = new Rect(tableHeaderRect.x + actionX, tableHeaderRect.y + 2f, actionW, 20f);
             Text.Anchor = TextAnchor.MiddleCenter;
-            string colAction = "RUML_TableColAction".CanTranslate() ? (string)"RUML_TableColAction".Translate() : "Действие";
+            string colAction = (string)"RUML_TableColAction".Translate();
             Widgets.Label(h4, "<color=#C0C0C0><b>" + colAction + "</b></color>");
             Text.Anchor = TextAnchor.UpperLeft;
 
@@ -545,20 +546,20 @@ namespace RUML
                 string modLabel = "<b>" + modFolder + "</b> <color=#80D0FF>[v" + (string.IsNullOrEmpty(ver) ? "1.0.0" : ver) + "]</color>";
                 Rect nameRect = new Rect(nameX + 32f, curY + 6f, nameW - 32f, 26f);
                 Widgets.Label(nameRect, modLabel);
-                TooltipHandler.TipRegion(new Rect(nameX, curY + 4f, nameW, 30f), (isEnabled ? "Включено: нажмите на флажок, чтобы отключить этот перевод." : "Отключено: нажмите на флажок, чтобы включить этот перевод."));
+                TooltipHandler.TipRegion(new Rect(nameX, curY + 4f, nameW, 30f), (isEnabled ? (string)"RUML_TipTranslationEnabled".Translate() : (string)"RUML_TipTranslationDisabled".Translate()));
 
                 // Col 2: Fixed Author Selector Button or Single Author Badge
                 Rect authorRect = new Rect(authorX, curY + 5f, authorW, 28f);
                 if (item.Authors.Count > 1)
                 {
-                    string authBtnLabel = "<color=#40E0D0>" + activeAuthor + "</color> (" + item.Authors.Count + " авт.) ▼";
+                    string authBtnLabel = "<color=#40E0D0>" + activeAuthor + "</color>" + (string)"RUML_AuthorsCountSuffix".Translate(item.Authors.Count) + " ▼";
                     if (Widgets.ButtonText(authorRect, authBtnLabel))
                     {
                         List<FloatMenuOption> authOpts = new List<FloatMenuOption>();
                         for (int a = 0; a < item.Authors.Count; a++)
                         {
                             string aName = item.Authors[a];
-                            string optLabel = aName + (string.Equals(aName, activeAuthor, StringComparison.OrdinalIgnoreCase) ? " [Активен]" : "");
+                            string optLabel = aName + (string.Equals(aName, activeAuthor, StringComparison.OrdinalIgnoreCase) ? (string)"RUML_AuthorActiveMark".Translate() : "");
                             authOpts.Add(new FloatMenuOption(optLabel, delegate()
                             {
                                 Settings.SetSelectedAuthor(modFolder, aName);
@@ -567,7 +568,7 @@ namespace RUML
                         }
                         Find.WindowStack.Add(new FloatMenu(authOpts));
                     }
-                    TooltipHandler.TipRegion(authorRect, "Нажмите для переключения активного автора перевода на лету");
+                    TooltipHandler.TipRegion(authorRect, (string)"RUML_TipSwitchAuthor".Translate());
                 }
                 else if (item.Authors.Count == 1)
                 {
@@ -581,7 +582,7 @@ namespace RUML
                 {
                     Color prevUCol = GUI.color;
                     GUI.color = RUMLUI.ColorAccentGold;
-                    string updLabel = "RUML_StatusUpdateAvailable".CanTranslate() ? (string)"RUML_StatusUpdateAvailable".Translate() : "Обновить!";
+                    string updLabel = (string)"RUML_StatusUpdateAvailable".Translate();
                     if (Widgets.ButtonText(statusColRect, updLabel))
                     {
                         RUMLCloudManager.DownloadAndInstallAsync(cloudItem, Content, Settings);
@@ -592,7 +593,7 @@ namespace RUML
                 else
                 {
                     Text.Anchor = TextAnchor.MiddleCenter;
-                    string upToDateText = "RUML_StatusUpToDate".CanTranslate() ? (string)"RUML_StatusUpToDate".Translate() : "✓ Актуально";
+                    string upToDateText = (string)"RUML_StatusUpToDate".Translate();
                     Widgets.Label(statusColRect, "<color=#50E050>" + upToDateText + "</color>");
                     Text.Anchor = TextAnchor.UpperLeft;
                 }
@@ -601,7 +602,7 @@ namespace RUML
                 Rect delBtnRect = new Rect(actionX, curY + 5f, actionW, 28f);
                 Color prevCol = GUI.color;
                 GUI.color = RUMLUI.ColorDestructiveRed;
-                string delLabel = "RUML_Uninstall".CanTranslate() ? (string)"RUML_Uninstall".Translate() : "Удалить";
+                string delLabel = (string)"RUML_Uninstall".Translate();
                 if (Widgets.ButtonText(delBtnRect, delLabel))
                 {
                     RUMLFolderManager.DeleteAuthorTranslation(modFolder, activeAuthor, Content, Settings);
@@ -630,12 +631,8 @@ namespace RUML
             int selCount = Settings.auditSelectedPackageIds != null ? Settings.auditSelectedPackageIds.Count : 0;
             int repCount = lastAuditReports != null ? lastAuditReports.Count : 0;
 
-            string sub0Label = "RUML_AuditSubTabSelection".CanTranslate() 
-                ? (string)"RUML_AuditSubTabSelection".Translate(selCount) 
-                : ("1. Выбор активных модов (" + selCount + " выбрано)");
-            string sub1Label = "RUML_AuditSubTabResults".CanTranslate() 
-                ? (string)"RUML_AuditSubTabResults".Translate(repCount) 
-                : ("2. Результаты анализа (" + repCount + " отчётов)");
+            string sub0Label = (string)"RUML_AuditSubTabSelection".Translate(selCount);
+            string sub1Label = (string)"RUML_AuditSubTabResults".Translate(repCount);
 
             if (DrawTabButton(new Rect(subHeaderRect.x, subHeaderRect.y, subW, 28f), sub0Label, auditSubTab == 0))
             {
@@ -732,7 +729,7 @@ namespace RUML
                     if (!string.IsNullOrEmpty(transTip)) fullTip += "\n\n" + transTip;
                     if (isRuml)
                     {
-                        string rumlTip = "RUML_TipRumlActive".CanTranslate() ? (string)"RUML_TipRumlActive".Translate() : "Для этого мода активен перевод из системы RUML.";
+                        string rumlTip = (string)"RUML_TipRumlActive".Translate();
                         fullTip += "\n\n" + rumlTip;
                     }
 
@@ -766,12 +763,12 @@ namespace RUML
             // Row 2: Category Filter Bar
             string[] catLabels = new string[]
             {
-                "RUML_FilterAll".CanTranslate() ? (string)"RUML_FilterAll".Translate(countAll) : ("Все (" + countAll + ")"),
-                "RUML_FilterUntranslated".CanTranslate() ? (string)"RUML_FilterUntranslated".Translate(countNoTrans) : ("Без перевода (" + countNoTrans + ")"),
-                "RUML_FilterBuiltIn".CanTranslate() ? (string)"RUML_FilterBuiltIn".Translate(countBuiltIn) : ("Встроенный (" + countBuiltIn + ")"),
-                "RUML_FilterExternal".CanTranslate() ? (string)"RUML_FilterExternal".Translate(countExternal) : ("Внешний мод (" + countExternal + ")"),
-                "RUML_FilterRUML".CanTranslate() ? (string)"RUML_FilterRUML".Translate(countRuml) : ("RUML (" + countRuml + ")"),
-                "RUML_FilterPacks".CanTranslate() ? (string)"RUML_FilterPacks".Translate(countTransMods) : ("Пакеты (" + countTransMods + ")")
+                (string)"RUML_FilterAll".Translate(countAll),
+                (string)"RUML_FilterUntranslated".Translate(countNoTrans),
+                (string)"RUML_FilterBuiltIn".Translate(countBuiltIn),
+                (string)"RUML_FilterExternal".Translate(countExternal),
+                (string)"RUML_FilterRUML".Translate(countRuml),
+                (string)"RUML_FilterPacks".Translate(countTransMods)
             };
             float catGap = 5f;
             float catBtnW = (inRect.width - catGap * 5f) / 6f;
@@ -821,7 +818,7 @@ namespace RUML
             float bGap = 6f;
             float bW = (inRect.width - bGap * 4f) / 5f;
 
-            string selInFilterText = "RUML_SelectInFilter".CanTranslate() ? (string)"RUML_SelectInFilter".Translate() : "Выбрать в фильтре";
+            string selInFilterText = (string)"RUML_SelectInFilter".Translate();
             if (Widgets.ButtonText(new Rect(btnRowRect.x, btnRowRect.y, bW, 26f), selInFilterText))
             {
                 for (int i = 0; i < cachedAuditFilteredRows.Count; i++)
@@ -829,7 +826,7 @@ namespace RUML
                     Settings.SetAuditModSelected(cachedAuditFilteredRows[i].pid, true);
                 }
             }
-            string deselInFilterText = "RUML_DeselectInFilter".CanTranslate() ? (string)"RUML_DeselectInFilter".Translate() : "Снять в фильтре";
+            string deselInFilterText = (string)"RUML_DeselectInFilter".Translate();
             if (Widgets.ButtonText(new Rect(btnRowRect.x + (bW + bGap), btnRowRect.y, bW, 26f), deselInFilterText))
             {
                 for (int i = 0; i < cachedAuditFilteredRows.Count; i++)
@@ -837,19 +834,19 @@ namespace RUML
                     Settings.SetAuditModSelected(cachedAuditFilteredRows[i].pid, false);
                 }
             }
-            string selAllText = "RUML_SelectAll".CanTranslate() ? (string)"RUML_SelectAll".Translate() : "Выбрать ВСЕ";
+            string selAllText = (string)"RUML_SelectAll".Translate();
             if (Widgets.ButtonText(new Rect(btnRowRect.x + (bW + bGap) * 2, btnRowRect.y, bW, 26f), selAllText))
             {
                 List<string> all = new List<string>(cachedAuditSelectionRows.Count);
                 for (int i = 0; i < cachedAuditSelectionRows.Count; i++) all.Add(cachedAuditSelectionRows[i].pid);
                 Settings.SelectAuditMods(all);
             }
-            string deselAllText = "RUML_DeselectAll".CanTranslate() ? (string)"RUML_DeselectAll".Translate() : "Снять ВСЕ";
+            string deselAllText = (string)"RUML_DeselectAll".Translate();
             if (Widgets.ButtonText(new Rect(btnRowRect.x + (bW + bGap) * 3, btnRowRect.y, bW, 26f), deselAllText))
             {
                 Settings.DeselectAllAuditMods();
             }
-            string exVanillaText = "RUML_ExcludeVanilla".CanTranslate() ? (string)"RUML_ExcludeVanilla".Translate() : "Без Core/DLC";
+            string exVanillaText = (string)"RUML_ExcludeVanilla".Translate();
             if (Widgets.ButtonText(new Rect(btnRowRect.x + (bW + bGap) * 4, btnRowRect.y, bW, 26f), exVanillaText))
             {
                 List<string> nonVanilla = new List<string>();
@@ -866,9 +863,7 @@ namespace RUML
             // Row 4: Status count
             Rect statusRect = new Rect(inRect.x, inRect.y + 90f, inRect.width, 20f);
             int selectedCount = Settings.auditSelectedPackageIds != null ? Settings.auditSelectedPackageIds.Count : 0;
-            string statusSelectedText = "RUML_AuditStatusSelected".CanTranslate()
-                ? (string)"RUML_AuditStatusSelected".Translate("<color=cyan>" + selectedCount + "</color>", "<color=white>" + running.Count + "</color>", "<color=#80D0FF>" + cachedAuditFilteredRows.Count + "</color>")
-                : ("Выбрано для аудита: <color=cyan>" + selectedCount + "</color> из <color=white>" + running.Count + "</color> | Показано в фильтре: <color=#80D0FF>" + cachedAuditFilteredRows.Count + "</color>");
+            string statusSelectedText = (string)"RUML_AuditStatusSelected".Translate("<color=cyan>" + selectedCount + "</color>", "<color=white>" + running.Count + "</color>", "<color=#80D0FF>" + cachedAuditFilteredRows.Count + "</color>");
             Widgets.Label(statusRect, statusSelectedText);
 
             // Row 5: Scrollable Active Mods Checkbox List
@@ -944,9 +939,7 @@ namespace RUML
             Rect bottomRect = new Rect(inRect.x, inRect.yMax - 44f, inRect.width, 40f);
             Color oldCol = GUI.color;
             GUI.color = RUMLUI.ColorAccentGreen;
-            string btnText = "RUML_RunAudit".CanTranslate()
-                ? (string)"RUML_RunAudit".Translate(selectedCount)
-                : ("Запустить аудит выбранных модов (" + selectedCount + ")");
+            string btnText = (string)"RUML_RunAudit".Translate(selectedCount);
             if (Widgets.ButtonText(bottomRect, btnText))
             {
                 lastAuditReports = RUMLAuditor.RunAudit(Settings.auditSelectedPackageIds, GetRumlKnownPackageIds());
@@ -960,13 +953,11 @@ namespace RUML
             if (lastAuditReports == null || lastAuditReports.Count == 0)
             {
                 Rect msgRect = new Rect(inRect.x, inRect.y + 40f, inRect.width, 60f);
-                string noRepText = "RUML_AuditNoReportsYet".CanTranslate()
-                    ? (string)"RUML_AuditNoReportsYet".Translate()
-                    : "Аудит ещё не запускался или среди выбранных модов ничего не найдено.\nПерейдите во вкладку 'Выбор активных модов', выберите нужные моды и нажмите зеленую кнопку.";
+                string noRepText = (string)"RUML_AuditNoReportsYet".Translate();
                 Widgets.Label(msgRect, noRepText);
 
                 Rect goBackRect = new Rect(inRect.x, inRect.y + 110f, 240f, 36f);
-                string goBackText = "RUML_BackToMods".CanTranslate() ? (string)"RUML_BackToMods".Translate() : "Перейти к выбору модов";
+                string goBackText = (string)"RUML_BackToMods".Translate();
                 if (Widgets.ButtonText(goBackRect, goBackText))
                 {
                     auditSubTab = 0;
@@ -995,42 +986,40 @@ namespace RUML
             float avgPercent = sumTotalItems > 0 ? ((float)(sumTotalItems - sumMissingItems) / sumTotalItems * 100f) : 100f;
 
             Rect sumRect = new Rect(inRect.x, inRect.y, inRect.width, 24f);
-            string sumText = "RUML_AuditSummary".CanTranslate()
-                ? (string)"RUML_AuditSummary".Translate(
+            string sumText = (string)"RUML_AuditSummary".Translate(
                     "<b>" + totalMods + "</b>",
                     "<b>" + sumTotalItems + "</b>",
                     sumTotalDefs,
                     sumTotalKeyed,
                     "<color=#FF6B6B><b>" + sumMissingItems + "</b></color>",
-                    "<b>" + avgPercent.ToString("F1") + "</b>")
-                : ("Проверено: <b>" + totalMods + "</b> модов | Элементов: <b>" + sumTotalItems + "</b> (Дефов: " + sumTotalDefs + ", Keyed: " + sumTotalKeyed + ") | Не переведено: <color=#FF6B6B><b>" + sumMissingItems + "</b></color> | Покрытие: <b>" + avgPercent.ToString("F1") + "%</b>");
+                    "<b>" + avgPercent.ToString("F1") + "</b>");
             Widgets.Label(sumRect, sumText);
 
             // Action Buttons Row
             Rect actRow = new Rect(inRect.x, inRect.y + 28f, inRect.width, 30f);
             float actW = (inRect.width - 30f) / 4f;
 
-            string expRepText = "RUML_ExportReport".CanTranslate() ? (string)"RUML_ExportReport".Translate() : "Экспорт отчёта";
+            string expRepText = (string)"RUML_ExportReport".Translate();
             if (Widgets.ButtonText(new Rect(actRow.x, actRow.y, actW, 30f), expRepText))
             {
                 string f = RUMLAuditor.ExportReportToFile(lastAuditReports);
-                Messages.Message("RUML: Отчёт успешно сохранён на Рабочий стол: " + f, MessageTypeDefOf.PositiveEvent, false);
+                Messages.Message((string)"RUML_MsgReportSaved".Translate(f), MessageTypeDefOf.PositiveEvent, false);
             }
-            string expTplText = "RUML_ExportTemplates".CanTranslate() ? (string)"RUML_ExportTemplates".Translate() : "Экспорт XML-шаблонов";
+            string expTplText = (string)"RUML_ExportTemplates".Translate();
             if (Widgets.ButtonText(new Rect(actRow.x + actW + 10f, actRow.y, actW, 30f), expTplText))
             {
                 string dir = RUMLAuditor.ExportMissingTemplates(lastAuditReports);
                 if (!string.IsNullOrEmpty(dir))
                 {
-                    Messages.Message("RUML: Шаблоны XML сохранены: " + dir, MessageTypeDefOf.PositiveEvent, false);
+                    Messages.Message((string)"RUML_MsgTemplatesSaved".Translate(dir), MessageTypeDefOf.PositiveEvent, false);
                 }
             }
-            string repAuditText = "RUML_RepeatAudit".CanTranslate() ? (string)"RUML_RepeatAudit".Translate() : "Повторить аудит";
+            string repAuditText = (string)"RUML_RepeatAudit".Translate();
             if (Widgets.ButtonText(new Rect(actRow.x + (actW + 10f) * 2, actRow.y, actW, 30f), repAuditText))
             {
                 lastAuditReports = RUMLAuditor.RunAudit(Settings.auditSelectedPackageIds, GetRumlKnownPackageIds());
             }
-            string backModsText = "RUML_BackToMods".CanTranslate() ? (string)"RUML_BackToMods".Translate() : "Выбор модов";
+            string backModsText = (string)"RUML_BackToMods".Translate();
             if (Widgets.ButtonText(new Rect(actRow.x + (actW + 10f) * 3, actRow.y, actW, 30f), backModsText))
             {
                 auditSubTab = 0;
@@ -1042,9 +1031,9 @@ namespace RUML
             Rect srchR = new Rect(filterRow.x, filterRow.y, inRect.width - (fBtnW * 3 + 20f), 28f);
             RUMLUI.DrawSearchBar(srchR, ref auditResultSearchFilter);
 
-            string mode0Text = "RUML_AuditResultAll".CanTranslate() ? (string)"RUML_AuditResultAll".Translate(totalMods) : ("Все (" + totalMods + ")");
-            string mode1Text = "RUML_AuditResultMissing".CanTranslate() ? (string)"RUML_AuditResultMissing".Translate(withMissing) : ("С пропусками (" + withMissing + ")");
-            string mode2Text = "RUML_AuditResultComplete".CanTranslate() ? (string)"RUML_AuditResultComplete".Translate(fullTranslated) : ("100% (" + fullTranslated + ")");
+            string mode0Text = (string)"RUML_AuditResultAll".Translate(totalMods);
+            string mode1Text = (string)"RUML_AuditResultMissing".Translate(withMissing);
+            string mode2Text = (string)"RUML_AuditResultComplete".Translate(fullTranslated);
 
             if (DrawTabButton(new Rect(srchR.xMax + 10f, filterRow.y, fBtnW, 28f), mode0Text, auditResultMode == 0))
             {
@@ -1152,7 +1141,7 @@ namespace RUML
                 if (!string.IsNullOrEmpty(transTip)) resTip += (string.IsNullOrEmpty(resTip) ? "" : "\n\n") + transTip;
                 if (rep.IsRUMLMod)
                 {
-                    string rumlTip = "RUML_TipRumlActive".CanTranslate() ? (string)"RUML_TipRumlActive".Translate() : "Для этого мода активен перевод из системы RUML.";
+                    string rumlTip = (string)"RUML_TipRumlActive".Translate();
                     resTip += (string.IsNullOrEmpty(resTip) ? "" : "\n\n") + rumlTip;
                 }
                 if (!string.IsNullOrEmpty(resTip))
@@ -1166,13 +1155,11 @@ namespace RUML
                 Widgets.Label(new Rect(row.width - 140f, row.y + 4f, 130f, 22f), pText);
 
                 // Bottom Line: Counts and Status
-                string transSub = "RUML_AuditRowTranslated".CanTranslate()
-                    ? (string)"RUML_AuditRowTranslated".Translate(rep.TranslatedItems, rep.TotalItems, rep.TranslatedDefs, rep.TotalDefs, rep.TranslatedKeyed, rep.TotalKeyed)
-                    : ("Переведено: " + rep.TranslatedItems + " / " + rep.TotalItems + " (Дефы: " + rep.TranslatedDefs + "/" + rep.TotalDefs + ", Keyed: " + rep.TranslatedKeyed + "/" + rep.TotalKeyed + ")  |  ");
+                string transSub = (string)"RUML_AuditRowTranslated".Translate(rep.TranslatedItems, rep.TotalItems, rep.TranslatedDefs, rep.TotalDefs, rep.TranslatedKeyed, rep.TotalKeyed);
 
                 string missSub = rep.MissingItems > 0
-                    ? ("<color=#FF7070>" + ("RUML_AuditRowMissing".CanTranslate() ? (string)"RUML_AuditRowMissing".Translate(rep.MissingItems) : ("Не переведено: " + rep.MissingItems + " элементов")) + "</color>")
-                    : ("<color=#50E050>" + ("RUML_AuditRowComplete".CanTranslate() ? (string)"RUML_AuditRowComplete".Translate() : "100% Переведено (полное покрытие)") + "</color>");
+                    ? ("<color=#FF7070>" + ((string)"RUML_AuditRowMissing".Translate(rep.MissingItems)) + "</color>")
+                    : ("<color=#50E050>" + ((string)"RUML_AuditRowComplete".Translate()) + "</color>");
 
                 Widgets.Label(new Rect(row.x + 8f, row.y + 26f, row.width - 160f, 20f), transSub + missSub);
 
@@ -1181,8 +1168,8 @@ namespace RUML
                 {
                     Rect expBtnRect = new Rect(row.width - 150f, row.y + 24f, 140f, 22f);
                     string expBtnLabel = isExpanded
-                        ? ("RUML_HideDetails".CanTranslate() ? (string)"RUML_HideDetails".Translate() : "Скрыть детали ▲")
-                        : ("RUML_ShowMissing".CanTranslate() ? (string)"RUML_ShowMissing".Translate(rep.MissingItems) : ("Пропуски (" + rep.MissingItems + ") ▼"));
+                        ? ((string)"RUML_HideDetails".Translate())
+                        : ((string)"RUML_ShowMissing".Translate(rep.MissingItems));
                     if (Widgets.ButtonText(expBtnRect, expBtnLabel))
                     {
                         expandedAuditMod = isExpanded ? "" : rep.PackageId;
@@ -1198,9 +1185,9 @@ namespace RUML
                     int defMissing = rep.MissingDefs;
                     int keyedMissing = rep.MissingKeyed;
 
-                    string cat0Label = "RUML_FilterAll".CanTranslate() ? (string)"RUML_FilterAll".Translate(rep.MissingItems) : ("Все (" + rep.MissingItems + ")");
-                    string cat1Label = "RUML_CategoryDefs".CanTranslate() ? (string)"RUML_CategoryDefs".Translate(defMissing) : ("Дефы (" + defMissing + ")");
-                    string cat2Label = "RUML_CategoryKeyed".CanTranslate() ? (string)"RUML_CategoryKeyed".Translate(keyedMissing) : ("Keyed / Настройки (" + keyedMissing + ")");
+                    string cat0Label = (string)"RUML_FilterAll".Translate(rep.MissingItems);
+                    string cat1Label = (string)"RUML_CategoryDefs".Translate(defMissing);
+                    string cat2Label = (string)"RUML_CategoryKeyed".Translate(keyedMissing);
 
                     if (DrawTabButton(new Rect(catRow.x, catRow.y, catBtnW, 24f), cat0Label, expandedAuditCategoryFilter == 0))
                     {
@@ -1227,17 +1214,13 @@ namespace RUML
                     if (targetMissing.Count > showCount)
                     {
                         Rect moreR = new Rect(row.x + 16f, lineY, row.width - 32f, 20f);
-                        string moreText = "RUML_AuditMoreLines".CanTranslate()
-                            ? (string)"RUML_AuditMoreLines".Translate(targetMissing.Count - showCount)
-                            : ("... и ещё " + (targetMissing.Count - showCount) + " непереведённых строк (полный список доступен в экспорте на Рабочий стол).");
+                        string moreText = (string)"RUML_AuditMoreLines".Translate(targetMissing.Count - showCount);
                         Widgets.Label(moreR, "<color=grey>" + moreText + "</color>");
                     }
                     else if (targetMissing.Count == 0)
                     {
                         Rect emptyR = new Rect(row.x + 16f, lineY, row.width - 32f, 20f);
-                        string emptyCatText = "RUML_AllStringsTranslatedInCat".CanTranslate()
-                            ? (string)"RUML_AllStringsTranslatedInCat".Translate()
-                            : "В данной категории все строки переведены.";
+                        string emptyCatText = (string)"RUML_AllStringsTranslatedInCat".Translate();
                         Widgets.Label(emptyR, "<color=#50E050>" + emptyCatText + "</color>");
                     }
                     Text.Font = GameFont.Small;
@@ -1279,26 +1262,26 @@ namespace RUML
             float b3W = 210f; // Открыть папку переводов
 
             Rect b1 = new Rect(inRect.x, inRect.y, b1W, btnH);
-            string updCatText = "RUML_UpdateCatalog".CanTranslate() ? (string)"RUML_UpdateCatalog".Translate() : "Обновить каталог";
+            string updCatText = (string)"RUML_UpdateCatalog".Translate();
             if (Widgets.ButtonText(b1, updCatText))
             {
                 RUMLCloudManager.FetchManifestAsync(Settings.cloudManifestUrl, Content);
             }
-            TooltipHandler.TipRegion(b1, "Загрузить свежий список доступных переводов из GitHub-каталога.");
+            TooltipHandler.TipRegion(b1, (string)"RUML_TipRefreshCatalog".Translate());
 
             Rect b4 = new Rect(b1.xMax + 10f, inRect.y, b2W, btnH);
             Color prevAllCol = GUI.color;
             GUI.color = RUMLUI.ColorButtonGreen;
-            string updAllText = "RUML_UpdateAllActive".CanTranslate() ? (string)"RUML_UpdateAllActive".Translate() : "Обновить все активные";
+            string updAllText = (string)"RUML_UpdateAllActive".Translate();
             if (Widgets.ButtonText(b4, updAllText))
             {
                 RUMLCloudManager.UpdateAllActiveAsync(Content, Settings);
             }
             GUI.color = prevAllCol;
-            TooltipHandler.TipRegion(b4, "Автоматически скачать и обновить все активные переводы, для которых вышли новые версии.");
+            TooltipHandler.TipRegion(b4, (string)"RUML_TipUpdateActiveNewer".Translate());
 
             Rect b2 = new Rect(b4.xMax + 10f, inRect.y, b3W, btnH);
-            string openTransDir = "RUML_OpenTranslationsFolder".CanTranslate() ? (string)"RUML_OpenTranslationsFolder".Translate() : "Открыть папку переводов";
+            string openTransDir = (string)"RUML_OpenTranslationsFolder".Translate();
             if (Widgets.ButtonText(b2, openTransDir))
             {
                 RUMLCloudManager.OpenTranslationsFolderInExplorer();
@@ -1306,12 +1289,12 @@ namespace RUML
             TooltipHandler.TipRegion(b2, RUMLFolderManager.GetExternalTranslationsDir());
 
             Rect bSettings = new Rect(inRect.xMax - 150f, inRect.y, 150f, btnH);
-            string settingsBtnText = "RUML_CatalogSettings".CanTranslate() ? (string)"RUML_CatalogSettings".Translate() : "Настройки URL »";
+            string settingsBtnText = (string)"RUML_CatalogSettings".Translate();
             if (Widgets.ButtonText(bSettings, settingsBtnText))
             {
                 currentMainTab = 3;
             }
-            TooltipHandler.TipRegion(bSettings, "Перейти во вкладку настроек (выбор источника manifest.json, экспорт шаблона и др.)");
+            TooltipHandler.TipRegion(bSettings, (string)"RUML_TipCatalogSettings".Translate());
 
             // Row 2: Status Message & Progress
             Rect statusR = new Rect(inRect.x, inRect.y + 34f, inRect.width, 24f);
@@ -1333,19 +1316,19 @@ namespace RUML
             string statusBtnLabel;
             if (cloudStatusFilter == 1)
             {
-                statusBtnLabel = "RUML_StatusFilterInstalled".CanTranslate() ? (string)"RUML_StatusFilterInstalled".Translate() : "Установленные";
+                statusBtnLabel = (string)"RUML_StatusFilterInstalled".Translate();
             }
             else if (cloudStatusFilter == 2)
             {
-                statusBtnLabel = "RUML_StatusFilterNotInstalled".CanTranslate() ? (string)"RUML_StatusFilterNotInstalled".Translate() : "Не установленные";
+                statusBtnLabel = (string)"RUML_StatusFilterNotInstalled".Translate();
             }
             else if (cloudStatusFilter == 3)
             {
-                statusBtnLabel = "RUML_StatusFilterUpdates".CanTranslate() ? (string)"RUML_StatusFilterUpdates".Translate() : "С обновлениями";
+                statusBtnLabel = (string)"RUML_StatusFilterUpdates".Translate();
             }
             else
             {
-                statusBtnLabel = "RUML_StatusFilterAll".CanTranslate() ? (string)"RUML_StatusFilterAll".Translate() : "Все переводы";
+                statusBtnLabel = (string)"RUML_StatusFilterAll".Translate();
             }
             statusBtnLabel += " ▼";
 
@@ -1355,25 +1338,25 @@ namespace RUML
                 RUMLCloudManager.GetStatusCounts(cloudAuthorFilter, cloudSearchFilter, (cloudLanguageFilter == "auto") ? effLang : cloudLanguageFilter, out cAll, out cInst, out cNotInst, out cUpd);
 
                 List<FloatMenuOption> sOpts = new List<FloatMenuOption>();
-                string optAll = "RUML_FilterAllCount".CanTranslate() ? (string)"RUML_FilterAllCount".Translate(cAll) : ("Все (" + cAll + ")");
+                string optAll = (string)"RUML_FilterAllCount".Translate(cAll);
                 sOpts.Add(new FloatMenuOption(optAll, delegate()
                 {
                     cloudStatusFilter = 0;
                 }));
 
-                string optInst = "RUML_FilterInstalledCount".CanTranslate() ? (string)"RUML_FilterInstalledCount".Translate(cInst) : ("Установленные (" + cInst + ")");
+                string optInst = (string)"RUML_FilterInstalledCount".Translate(cInst);
                 sOpts.Add(new FloatMenuOption(optInst, delegate()
                 {
                     cloudStatusFilter = 1;
                 }));
 
-                string optNotInst = "RUML_FilterNotInstalledCount".CanTranslate() ? (string)"RUML_FilterNotInstalledCount".Translate(cNotInst) : ("Не установленные (" + cNotInst + ")");
+                string optNotInst = (string)"RUML_FilterNotInstalledCount".Translate(cNotInst);
                 sOpts.Add(new FloatMenuOption(optNotInst, delegate()
                 {
                     cloudStatusFilter = 2;
                 }));
 
-                string optUpd = "RUML_FilterUpdatesCount".CanTranslate() ? (string)"RUML_FilterUpdatesCount".Translate(cUpd) : ("Есть обновления (" + cUpd + ")");
+                string optUpd = (string)"RUML_FilterUpdatesCount".Translate(cUpd);
                 sOpts.Add(new FloatMenuOption(optUpd, delegate()
                 {
                     cloudStatusFilter = 3;
@@ -1387,28 +1370,28 @@ namespace RUML
             string langBtnLabel;
             if (cloudLanguageFilter == "auto")
             {
-                langBtnLabel = "RUML_LanguageAuto".CanTranslate() ? (string)"RUML_LanguageAuto".Translate(effFriendly) : ("Авто (" + effFriendly + ")");
+                langBtnLabel = (string)"RUML_LanguageAuto".Translate(effFriendly);
             }
             else if (string.IsNullOrEmpty(cloudLanguageFilter) || cloudLanguageFilter == "all")
             {
-                langBtnLabel = "RUML_LanguageAll".CanTranslate() ? (string)"RUML_LanguageAll".Translate() : "Все языки";
+                langBtnLabel = (string)"RUML_LanguageAll".Translate();
             }
             else
             {
                 string curFriendly = RUMLFolderManager.GetLanguageFriendlyName(cloudLanguageFilter);
-                langBtnLabel = "RUML_LangFilter".CanTranslate() ? (string)"RUML_LangFilter".Translate(curFriendly) : ("Язык: " + curFriendly);
+                langBtnLabel = (string)"RUML_LangFilter".Translate(curFriendly);
             }
             langBtnLabel += " ▼";
 
             if (Widgets.ButtonText(langBtnR, langBtnLabel))
             {
                 List<FloatMenuOption> langOpts = new List<FloatMenuOption>();
-                string autoText = "RUML_LanguageAuto".CanTranslate() ? (string)"RUML_LanguageAuto".Translate(effFriendly) : ("Авто (" + effFriendly + ")");
+                string autoText = (string)"RUML_LanguageAuto".Translate(effFriendly);
                 langOpts.Add(new FloatMenuOption(autoText, delegate()
                 {
                     cloudLanguageFilter = "auto";
                 }));
-                string allText = "RUML_LanguageAll".CanTranslate() ? (string)"RUML_LanguageAll".Translate() : "Все языки";
+                string allText = (string)"RUML_LanguageAll".Translate();
                 langOpts.Add(new FloatMenuOption(allText, delegate()
                 {
                     cloudLanguageFilter = "all";
@@ -1431,14 +1414,14 @@ namespace RUML
             // Author Filter Button
             Rect authorBtnR = new Rect(langBtnR.xMax + 10f, inRect.y + 62f, authBtnW, 28f);
             string authBtnLabel = string.IsNullOrEmpty(cloudAuthorFilter)
-                ? ("RUML_AllAuthors".CanTranslate() ? (string)"RUML_AllAuthors".Translate(RUMLCloudManager.Items.Count) : "Все авторы ▼")
-                : ("RUML_AuthorFilter".CanTranslate() ? (string)"RUML_AuthorFilter".Translate(cloudAuthorFilter) : ("Автор: " + cloudAuthorFilter + " ▼"));
+                ? ((string)"RUML_AllAuthors".Translate(RUMLCloudManager.Items.Count))
+                : ((string)"RUML_AuthorFilter".Translate(cloudAuthorFilter));
             if (!authBtnLabel.EndsWith("▼")) authBtnLabel += " ▼";
 
             if (Widgets.ButtonText(authorBtnR, authBtnLabel))
             {
                 List<FloatMenuOption> opts = new List<FloatMenuOption>();
-                string allAuthText = "RUML_AllAuthors".CanTranslate() ? (string)"RUML_AllAuthors".Translate(RUMLCloudManager.Items.Count) : ("Все авторы (" + RUMLCloudManager.Items.Count + ")");
+                string allAuthText = (string)"RUML_AllAuthors".Translate(RUMLCloudManager.Items.Count);
                 opts.Add(new FloatMenuOption(allAuthText, delegate()
                 {
                     cloudAuthorFilter = "";
@@ -1510,9 +1493,9 @@ namespace RUML
 
                 // Line 1: Mod Name, Version, and Author Selector
                 string upBadge = item.HasUpdate 
-                    ? (" <color=#FFD700>" + ("RUML_UpdateAvailable".CanTranslate() ? (string)"RUML_UpdateAvailable".Translate() : "[Доступно обновление]") + "</color>") 
+                    ? (" <color=#FFD700>" + ((string)"RUML_UpdateAvailable".Translate()) + "</color>") 
                     : "";
-                string authorPrefix = "RUML_TableColAuthor".CanTranslate() ? (string)"RUML_TableColAuthor".Translate() : "Автор";
+                string authorPrefix = (string)"RUML_TableColAuthor".Translate();
 
                 if (grp.Versions.Count > 1)
                 {
@@ -1521,7 +1504,7 @@ namespace RUML
                     Rect prefixR = new Rect(card.x + 8f, card.y + 5f, prefixW + 4f, 22f);
                     Widgets.Label(prefixR, prefix);
 
-                    string selAuthText = "<color=#40E0D0>" + item.Author + "</color> (" + grp.Versions.Count + " авт.) ▼";
+                    string selAuthText = "<color=#40E0D0>" + item.Author + "</color>" + (string)"RUML_AuthorsCountSuffix".Translate(grp.Versions.Count) + " ▼";
                     float rowAuthBtnW = Math.Max(Text.CalcSize(selAuthText.StripTags()).x + 20f, 120f);
                     Rect authBtnR = new Rect(prefixR.xMax + 4f, card.y + 3f, rowAuthBtnW, 24f);
                     if (Widgets.ButtonText(authBtnR, selAuthText))
@@ -1531,7 +1514,7 @@ namespace RUML
                         {
                             int vIdx = v;
                             CloudTranslationItem vItem = grp.Versions[v];
-                            string optLabel = vItem.Author + " (v" + vItem.Version + ")" + (vItem.IsInstalled ? " [Установлен]" : "");
+                            string optLabel = vItem.Author + " (v" + vItem.Version + ")" + (vItem.IsInstalled ? " [" + (string)"RUML_Installed".Translate() + "]" : "");
                             authOpts.Add(new FloatMenuOption(optLabel, delegate()
                             {
                                 selectedAuthorIndexByMod[modKey] = vIdx;
@@ -1553,13 +1536,13 @@ namespace RUML
 
                 // Line 3: Mod active status
                 string modStatus = item.IsTargetModActive
-                    ? ("<color=#50E050>" + ("RUML_ModActiveInGame".CanTranslate() ? (string)"RUML_ModActiveInGame".Translate(item.PackageId) : ("• Целевой мод активен в игре (" + item.PackageId + ")")) + "</color>")
-                    : ("<color=#FFA040>" + ("RUML_ModInactiveInGame".CanTranslate() ? (string)"RUML_ModInactiveInGame".Translate(item.PackageId) : ("• Мод не обнаружен в списке активных модов (" + item.PackageId + ")")) + "</color>");
+                    ? ("<color=#50E050>" + ((string)"RUML_ModActiveInGame".Translate(item.PackageId)) + "</color>")
+                    : ("<color=#FFA040>" + ((string)"RUML_ModInactiveInGame".Translate(item.PackageId)) + "</color>");
 
                 List<ActiveTranslationModInfo> cloudTransList;
                 if (RUMLTranslationDetector.HasActiveTranslation(item.PackageId, out cloudTransList))
                 {
-                    string alrTrans = "RUML_ModAlreadyTranslatedInGame".CanTranslate() ? (string)"RUML_ModAlreadyTranslatedInGame".Translate() : "В игре уже есть перевод";
+                    string alrTrans = (string)"RUML_ModAlreadyTranslatedInGame".Translate();
                     modStatus += "  |<color=#E0A020>[" + alrTrans + "]</color>";
                     string cloudTransTip = RUMLTranslationDetector.GetTargetModTooltip(item.PackageId);
                     if (!string.IsNullOrEmpty(cloudTransTip))
@@ -1575,7 +1558,7 @@ namespace RUML
                     Rect uninstR = new Rect(card.width - 215f, card.y + 22f, 95f, 34f);
                     Color prevCol = GUI.color;
                     GUI.color = RUMLUI.ColorDestructiveRed;
-                    string uninstText = "RUML_Uninstall".CanTranslate() ? (string)"RUML_Uninstall".Translate() : "Удалить";
+                    string uninstText = (string)"RUML_Uninstall".Translate();
                     if (Widgets.ButtonText(uninstR, uninstText))
                     {
                         RUMLCloudManager.Uninstall(item, Content, Settings);
@@ -1589,8 +1572,8 @@ namespace RUML
                         GUI.color = RUMLUI.ColorAccentGold;
                     }
                     string upLabel = item.HasUpdate
-                        ? ("RUML_StatusUpdateAvailable".CanTranslate() ? (string)"RUML_StatusUpdateAvailable".Translate() : "Обновить!")
-                        : ("RUML_Update".CanTranslate() ? (string)"RUML_Update".Translate() : "Обновить");
+                        ? ((string)"RUML_StatusUpdateAvailable".Translate())
+                        : ((string)"RUML_Update".Translate());
                     if (Widgets.ButtonText(updateR, upLabel))
                     {
                         RUMLCloudManager.DownloadAndInstallAsync(item, Content, Settings);
@@ -1603,8 +1586,8 @@ namespace RUML
                     Color prevC = GUI.color;
                     GUI.color = RUMLUI.ColorButtonGreen;
                     string dlLabel = Settings.manualApplyMode
-                        ? ("RUML_Download".CanTranslate() ? (string)"RUML_Download".Translate() : "Скачать")
-                        : ("RUML_DownloadAndApply".CanTranslate() ? (string)"RUML_DownloadAndApply".Translate() : "Скачать и применить");
+                        ? ((string)"RUML_Download".Translate())
+                        : ((string)"RUML_DownloadAndApply".Translate());
                     if (Widgets.ButtonText(dlR, dlLabel))
                     {
                         RUMLCloudManager.DownloadAndInstallAsync(item, Content, Settings);
@@ -1644,23 +1627,23 @@ namespace RUML
             Widgets.DrawBoxSolid(cardLang, RUMLUI.ColorCardBg);
             Widgets.DrawHighlightIfMouseover(cardLang);
 
-            string h1 = "RUML_SettingsLangHeader".CanTranslate() ? (string)"RUML_SettingsLangHeader".Translate() : "Параметры целевого языка";
+            string h1 = (string)"RUML_SettingsLangHeader".Translate();
             Widgets.Label(new Rect(cardLang.x + 10f, cardLang.y + 8f, cardLang.width - 20f, 24f), "<color=#80D0FF><b>" + h1 + "</b></color>");
 
-            string d1 = "RUML_SettingsLangDesc".CanTranslate() ? (string)"RUML_SettingsLangDesc".Translate() : "Определяет, в какую языковую папку загружаются и монтируются переводы, а также какой язык анализируется Аудитором.";
+            string d1 = (string)"RUML_SettingsLangDesc".Translate();
             Text.Font = GameFont.Tiny;
             Widgets.Label(new Rect(cardLang.x + 10f, cardLang.y + 32f, cardLang.width - 20f, 22f), "<color=#A0A0A0>" + d1 + "</color>");
             Text.Font = GameFont.Small;
 
             string effLang = RUMLFolderManager.GetTargetLanguageFolder();
             string effFriendly = RUMLFolderManager.GetLanguageFriendlyName(effLang);
-            string curLangLabel = "RUML_SettingsCurrentLang".CanTranslate() ? (string)"RUML_SettingsCurrentLang".Translate() : "Текущий целевой язык:";
+            string curLangLabel = (string)"RUML_SettingsCurrentLang".Translate();
             Widgets.Label(new Rect(cardLang.x + 10f, cardLang.y + 58f, 200f, 30f), curLangLabel);
 
             string tLangDisplay;
             if (Settings.targetLanguage == "auto" || string.IsNullOrEmpty(Settings.targetLanguage))
             {
-                tLangDisplay = "RUML_LanguageAuto".CanTranslate() ? (string)"RUML_LanguageAuto".Translate(effFriendly) : ("Авто (" + effFriendly + ")");
+                tLangDisplay = (string)"RUML_LanguageAuto".Translate(effFriendly);
             }
             else
             {
@@ -1673,7 +1656,7 @@ namespace RUML
             if (Widgets.ButtonText(tLangBtnRect, tLangBtnText))
             {
                 List<FloatMenuOption> lOpts = new List<FloatMenuOption>();
-                string autoOptText = "RUML_LanguageAuto".CanTranslate() ? (string)"RUML_LanguageAuto".Translate(effFriendly) : ("Авто (" + effFriendly + ")");
+                string autoOptText = (string)"RUML_LanguageAuto".Translate(effFriendly);
                 lOpts.Add(new FloatMenuOption(autoOptText, delegate()
                 {
                     Settings.targetLanguage = "auto";
@@ -1699,7 +1682,7 @@ namespace RUML
                 Find.WindowStack.Add(new FloatMenu(lOpts));
             }
 
-            string activeDirText = "RUML_SettingsActiveGameFolder".CanTranslate() ? (string)"RUML_SettingsActiveGameFolder".Translate(effLang) : ("Активная языковая папка в игре: Languages/" + effLang);
+            string activeDirText = (string)"RUML_SettingsActiveGameFolder".Translate(effLang);
             Widgets.Label(new Rect(cardLang.x + 10f, cardLang.y + 92f, cardLang.width - 20f, 24f), "<color=#50E050>" + activeDirText + "</color>");
 
             curY += 137f;
@@ -1711,17 +1694,17 @@ namespace RUML
             Widgets.DrawBoxSolid(cardApply, RUMLUI.ColorCardBg);
             Widgets.DrawHighlightIfMouseover(cardApply);
 
-            string h2 = "RUML_SettingsApplyHeader".CanTranslate() ? (string)"RUML_SettingsApplyHeader".Translate() : "Режим применения изменений";
+            string h2 = (string)"RUML_SettingsApplyHeader".Translate();
             Widgets.Label(new Rect(cardApply.x + 10f, cardApply.y + 8f, cardApply.width - 20f, 24f), "<color=#80D0FF><b>" + h2 + "</b></color>");
 
             Rect chkBoxRect = new Rect(cardApply.x + 10f, cardApply.y + 36f, 24f, 24f);
             Widgets.Checkbox(chkBoxRect.x, chkBoxRect.y, ref Settings.manualApplyMode);
 
-            string modeLabel = "RUML_ManualApplyMode".CanTranslate() ? (string)"RUML_ManualApplyMode".Translate() : "Режим «Применить по кнопке» (мгновенные действия без задержек и зависаний)";
+            string modeLabel = (string)"RUML_ManualApplyMode".Translate();
             Rect modeLabelRect = new Rect(cardApply.x + 42f, cardApply.y + 36f, cardApply.width - 52f, 26f);
             Widgets.Label(modeLabelRect, modeLabel);
 
-            string modeTip = "RUML_ManualApplyModeTooltip".CanTranslate() ? (string)"RUML_ManualApplyModeTooltip".Translate() : "В этом режиме скачивание, включение, отключение и удаление переводов выполняются мгновенно без повторной перезагрузки всей базы данных игры. Чтобы применить изменения в игре, нажмите кнопку применения внизу вкладки установленных переводов.";
+            string modeTip = (string)"RUML_ManualApplyModeTooltip".Translate();
             Text.Font = GameFont.Tiny;
             Widgets.Label(new Rect(cardApply.x + 42f, cardApply.y + 62f, cardApply.width - 52f, 36f), "<color=#A0A0A0>" + modeTip + "</color>");
             Text.Font = GameFont.Small;
@@ -1735,10 +1718,10 @@ namespace RUML
             Widgets.DrawBoxSolid(cardCloud, RUMLUI.ColorCardBg);
             Widgets.DrawHighlightIfMouseover(cardCloud);
 
-            string h3 = "RUML_SettingsCloudHeader".CanTranslate() ? (string)"RUML_SettingsCloudHeader".Translate() : "Облачный каталог переводов";
+            string h3 = (string)"RUML_SettingsCloudHeader".Translate();
             Widgets.Label(new Rect(cardCloud.x + 10f, cardCloud.y + 8f, cardCloud.width - 20f, 24f), "<color=#80D0FF><b>" + h3 + "</b></color>");
 
-            string urlLabel = "RUML_SettingsManifestUrl".CanTranslate() ? (string)"RUML_SettingsManifestUrl".Translate() : "URL манифеста переводов (GitHub raw JSON):";
+            string urlLabel = (string)"RUML_SettingsManifestUrl".Translate();
             Widgets.Label(new Rect(cardCloud.x + 10f, cardCloud.y + 34f, cardCloud.width - 20f, 22f), urlLabel);
 
             Rect urlFieldR = new Rect(cardCloud.x + 10f, cardCloud.y + 58f, cardCloud.width - 20f, 28f);
@@ -1749,24 +1732,24 @@ namespace RUML
             float btnW = (cardCloud.width - 20f - (btnSpacing * 2f)) / 3f;
 
             Rect resetUrlR = new Rect(cardCloud.x + 10f, cardCloud.y + 94f, btnW, 28f);
-            string resetText = "RUML_SettingsResetUrl".CanTranslate() ? (string)"RUML_SettingsResetUrl".Translate() : "Сбросить URL";
+            string resetText = (string)"RUML_SettingsResetUrl".Translate();
             if (Widgets.ButtonText(resetUrlR, resetText))
             {
                 Settings.cloudManifestUrl = RUMLSettings.DefaultManifestUrl;
             }
-            TooltipHandler.TipRegion(resetUrlR, "Восстановить исходный официальный адрес каталога переводов: " + RUMLSettings.DefaultManifestUrl);
+            TooltipHandler.TipRegion(resetUrlR, (string)"RUML_TipResetManifestUrl".Translate(RUMLSettings.DefaultManifestUrl));
 
             Rect expMfR = new Rect(resetUrlR.xMax + btnSpacing, cardCloud.y + 94f, btnW, 28f);
-            string expMfText = "RUML_ExportManifestTemplate".CanTranslate() ? (string)"RUML_ExportManifestTemplate".Translate() : "Экспорт manifest.json";
+            string expMfText = (string)"RUML_ExportManifestTemplate".Translate();
             if (Widgets.ButtonText(expMfR, expMfText))
             {
                 string f = RUMLCloudManager.ExportSampleManifest();
-                Messages.Message("RUML: Шаблон manifest.json сохранён на Рабочий стол: " + f, MessageTypeDefOf.PositiveEvent, false);
+                Messages.Message((string)"RUML_MsgManifestTemplateSaved".Translate(f), MessageTypeDefOf.PositiveEvent, false);
             }
-            TooltipHandler.TipRegion(expMfR, "Создать пример файла manifest.json на рабочем столе для создания собственного репозитория переводов.");
+            TooltipHandler.TipRegion(expMfR, (string)"RUML_TipExportManifestTemplate".Translate());
 
             Rect openDirR = new Rect(expMfR.xMax + btnSpacing, cardCloud.y + 94f, btnW, 28f);
-            string openTransDir = "RUML_OpenTranslationsFolder".CanTranslate() ? (string)"RUML_OpenTranslationsFolder".Translate() : "Открыть папку переводов";
+            string openTransDir = (string)"RUML_OpenTranslationsFolder".Translate();
             if (Widgets.ButtonText(openDirR, openTransDir))
             {
                 RUMLCloudManager.OpenTranslationsFolderInExplorer();
@@ -1782,13 +1765,13 @@ namespace RUML
             Widgets.DrawBoxSolid(cardUtils, RUMLUI.ColorCardBg);
             Widgets.DrawHighlightIfMouseover(cardUtils);
 
-            string h4 = "RUML_SettingsUtilsHeader".CanTranslate() ? (string)"RUML_SettingsUtilsHeader".Translate() : "Служебные действия";
+            string h4 = (string)"RUML_SettingsUtilsHeader".Translate();
             Widgets.Label(new Rect(cardUtils.x + 10f, cardUtils.y + 8f, cardUtils.width - 20f, 24f), "<color=#80D0FF><b>" + h4 + "</b></color>");
 
             Rect reloadBtnR = new Rect(cardUtils.x + 10f, cardUtils.y + 36f, 320f, 30f);
             Color prevRelCol = GUI.color;
             GUI.color = RUMLUI.ColorAccentGreen;
-            string relText = "RUML_SettingsReloadLanguage".CanTranslate() ? (string)"RUML_SettingsReloadLanguage".Translate() : "Перезагрузить переводы в памяти игры сейчас";
+            string relText = (string)"RUML_SettingsReloadLanguage".Translate();
             if (Widgets.ButtonText(reloadBtnR, relText))
             {
                 RUMLFolderManager.ApplyFilter(Content, Settings);
@@ -1797,14 +1780,14 @@ namespace RUML
             GUI.color = prevRelCol;
 
             Rect resetAuditR = new Rect(reloadBtnR.xMax + 10f, cardUtils.y + 36f, 280f, 30f);
-            string resetAuditText = "RUML_SettingsResetAudit".CanTranslate() ? (string)"RUML_SettingsResetAudit".Translate() : "Сбросить выбор аудитора модов";
+            string resetAuditText = (string)"RUML_SettingsResetAudit".Translate();
             if (Widgets.ButtonText(resetAuditR, resetAuditText))
             {
                 InitDefaultAuditSelection();
-                Messages.Message("RUML: Выбор аудитора сброшен к активным модам.", MessageTypeDefOf.PositiveEvent, false);
+                Messages.Message((string)"RUML_MsgAuditSelectionReset".Translate(), MessageTypeDefOf.PositiveEvent, false);
             }
 
-            string aboutText = "RUML_SettingsAbout".CanTranslate() ? (string)"RUML_SettingsAbout".Translate() : "RUML (RimWorld Universal Mods Localization) | Автономный менеджер локализаций для RimWorld";
+            string aboutText = (string)"RUML_SettingsAbout".Translate();
             Text.Font = GameFont.Tiny;
             Widgets.Label(new Rect(cardUtils.x + 10f, cardUtils.y + 76f, cardUtils.width - 20f, 24f), "<color=#707070>" + aboutText + "</color>");
             Text.Font = GameFont.Small;

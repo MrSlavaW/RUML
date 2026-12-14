@@ -156,7 +156,7 @@ namespace RUML
             {
                 return "";
             }
-            string badgeText = "RUML_BadgeBuiltIn".CanTranslate() ? (string)"RUML_BadgeBuiltIn".Translate() : "[Встроенный перевод]";
+            string badgeText = (string)"RUML_BadgeBuiltIn".Translate();
             return " <color=#64B5F6>" + badgeText + "</color>";
         }
 
@@ -167,11 +167,7 @@ namespace RUML
                 return null;
             }
             string targetLang = RUMLFolderManager.GetTargetLanguageFolder();
-            if ("RUML_TipBuiltIn".CanTranslate())
-            {
-                return "RUML_TipBuiltIn".Translate(targetLang);
-            }
-            return "Этот мод содержит встроенную локализацию от автора (папка Languages/" + targetLang + ").";
+            return (string)"RUML_TipBuiltIn".Translate(targetLang);
         }
 
         // =========================================================================
@@ -197,7 +193,7 @@ namespace RUML
                 return "";
             }
 
-            string badgeText = "RUML_BadgeExternal".CanTranslate() ? (string)"RUML_BadgeExternal".Translate() : "[Переведено внешним модом]";
+            string badgeText = (string)"RUML_BadgeExternal".Translate();
             if (list.Count > 1)
             {
                 return " <color=#78D070>" + badgeText.TrimEnd(']') + " (+" + (list.Count - 1) + ")]</color>";
@@ -215,15 +211,11 @@ namespace RUML
 
             if (list.Count == 1)
             {
-                string tSingle = "RUML_TipTargetSingle".CanTranslate() 
-                    ? (string)"RUML_TipTargetSingle".Translate() 
-                    : "Для этого мода в игре включен отдельный внешний мод перевода:\n";
+                string tSingle = (string)"RUML_TipTargetSingle".Translate();
                 return tSingle + "• " + list[0].ModName + " (" + list[0].PackageIdPlayerFacing + ")";
             }
 
-            string tMulti = "RUML_TipTargetMulti".CanTranslate()
-                ? (string)"RUML_TipTargetMulti".Translate(list.Count)
-                : ("Для этого мода в игре включено несколько внешних модов перевода (" + list.Count + "):\n");
+            string tMulti = (string)"RUML_TipTargetMulti".Translate(list.Count);
             for (int i = 0; i < list.Count; i++)
             {
                 tMulti += "• " + list[i].ModName + " (" + list[i].PackageIdPlayerFacing + ")\n";
@@ -254,8 +246,8 @@ namespace RUML
                 return "";
             }
 
-            string packBadge = "RUML_BadgeTranslationMod".CanTranslate() ? (string)"RUML_BadgeTranslationMod".Translate() : "[Мод-перевод]";
-            string transPrefix = "RUML_BadgeTranslationFor".CanTranslate() ? (string)"RUML_BadgeTranslationFor".Translate() : "Перевод: ";
+            string packBadge = (string)"RUML_BadgeTranslationMod".Translate();
+            string transPrefix = (string)"RUML_BadgeTranslationFor".Translate();
 
             // If the translation mod's own name already contains the target mod's name,
             // a concise [Мод-перевод] badge is clean, readable, and prevents line overflow.
@@ -299,15 +291,11 @@ namespace RUML
 
             if (targets.Count == 1)
             {
-                string tSingle = "RUML_TipTransModSingle".CanTranslate()
-                    ? (string)"RUML_TipTransModSingle".Translate()
-                    : "Этот мод является сторонней локализацией для:\n";
+                string tSingle = (string)"RUML_TipTransModSingle".Translate();
                 return tSingle + "• " + targets[0].TargetName + " (" + targets[0].PackageId + ")";
             }
 
-            string text = "RUML_TipTransModMulti".CanTranslate()
-                ? (string)"RUML_TipTransModMulti".Translate(targets.Count)
-                : ("Этот языковой пакет переводит следующие моды (" + targets.Count + "):\n");
+            string text = (string)"RUML_TipTransModMulti".Translate(targets.Count);
             for (int i = 0; i < targets.Count; i++)
             {
                 text += "• " + targets[i].TargetName + " (" + targets[i].PackageId + ")\n";

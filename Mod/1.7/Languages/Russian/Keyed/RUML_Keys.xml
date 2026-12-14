@@ -9,7 +9,6 @@
 
   <!-- Navigation & Search -->
   <RUML_ClearSearchTooltip>Очистить строку поиска</RUML_ClearSearchTooltip>
-  <RUML_TargetLanguage>Целевой язык: {0}</RUML_TargetLanguage>
   <RUML_LanguageAuto>Авто ({0})</RUML_LanguageAuto>
   <RUML_LanguageAll>Все языки</RUML_LanguageAll>
   <RUML_AllAuthors>Все авторы ({0})</RUML_AllAuthors>
@@ -37,7 +36,6 @@
   <RUML_StatusUpToDate>✓ Актуально</RUML_StatusUpToDate>
   <RUML_StatusUpdateAvailable>Обновить!</RUML_StatusUpdateAvailable>
   <RUML_Update>Обновить</RUML_Update>
-  <RUML_Reinstall>Переустановить</RUML_Reinstall>
   <RUML_Uninstall>Удалить</RUML_Uninstall>
 
   <!-- Tab 1: Auditor Sub-Tabs -->
@@ -73,13 +71,12 @@
   <RUML_AllStringsTranslatedInCat>В данной категории все строки переведены.</RUML_AllStringsTranslatedInCat>
 
   <!-- Tab 2: Cloud Catalog -->
-  <RUML_CatalogUrl>GitHub Каталог:</RUML_CatalogUrl>
   <RUML_UpdateCatalog>Обновить каталог</RUML_UpdateCatalog>
   <RUML_CatalogSettings>Настройки URL »</RUML_CatalogSettings>
   <RUML_ExportManifestTemplate>Экспорт manifest.json</RUML_ExportManifestTemplate>
   <RUML_DownloadAndApply>Скачать и применить</RUML_DownloadAndApply>
   <RUML_UpdateAvailable>[Доступно обновление]</RUML_UpdateAvailable>
-  <RUML_Installed>Установлено</RUML_Installed>
+  <RUML_Installed>Установлен</RUML_Installed>
   <RUML_StatusFilterAll>Все переводы</RUML_StatusFilterAll>
   <RUML_StatusFilterInstalled>Установленные</RUML_StatusFilterInstalled>
   <RUML_StatusFilterNotInstalled>Не установленные</RUML_StatusFilterNotInstalled>
@@ -92,7 +89,6 @@
   <!-- Badges -->
   <RUML_BadgeBuiltIn>[Встроенный перевод]</RUML_BadgeBuiltIn>
   <RUML_BadgeExternal>[Переведено внешним модом]</RUML_BadgeExternal>
-  <RUML_BadgeRUML>[RUML]</RUML_BadgeRUML>
   <RUML_BadgeTranslationMod>[Мод-перевод]</RUML_BadgeTranslationMod>
   <RUML_BadgeTranslationFor>Перевод: </RUML_BadgeTranslationFor>
 
@@ -138,6 +134,67 @@
   <RUML_SettingsAbout>RUML (RimWorld Universal Mods Localization) | Автономный менеджер локализаций для RimWorld</RUML_SettingsAbout>
 
   <!-- In-game messages -->
-  <RUML_MsgTranslationDeleted>RUML: Перевод для {0} ({1}) удалён с диска.</RUML_MsgTranslationDeleted>
-  <RUML_MsgTranslationsApplied>RUML: Переводы успешно перезагружены и применены!</RUML_MsgTranslationsApplied>
+  <RUML_MsgTranslationsApplied>RUML: Переводы успешно применены на лету!</RUML_MsgTranslationsApplied>
+
+  <!-- Phase 2: status messages, in-game messages, tooltips, report export -->
+  <RUML_StatusReady>Готов к синхронизации</RUML_StatusReady>
+  <RUML_StatusLoadingCatalog>Загрузка каталога с GitHub...</RUML_StatusLoadingCatalog>
+  <RUML_StatusCatalogLoaded>Успешно загружено {0} переводов из каталога GitHub.</RUML_StatusCatalogLoaded>
+  <RUML_StatusManifestEmpty>Манифест пуст или не содержит переводов.</RUML_StatusManifestEmpty>
+  <RUML_StatusGitHubError>Ошибка подключения к GitHub: {0}</RUML_StatusGitHubError>
+  <RUML_StatusDownloading>Скачивание архива перевода {0}...</RUML_StatusDownloading>
+  <RUML_StatusUnpacking>Распаковка перевода в AppData...</RUML_StatusUnpacking>
+  <RUML_StatusInstallError>Ошибка установки: {0}</RUML_StatusInstallError>
+  <RUML_StatusCheckingUpdates>Проверка наличия обновлений переводов...</RUML_StatusCheckingUpdates>
+  <RUML_StatusUpdatesFound>Найдено доступных обновлений: {0}</RUML_StatusUpdatesFound>
+  <RUML_StatusAllUpToDate>Все установленные переводы актуальны (обновлений нет).</RUML_StatusAllUpToDate>
+  <RUML_StatusCheckError>Ошибка проверки обновлений: {0}</RUML_StatusCheckError>
+  <RUML_StatusLoadingCatalogBeforeUpdate>Загрузка каталога перед обновлением...</RUML_StatusLoadingCatalogBeforeUpdate>
+  <RUML_StatusActiveUpToDate>Все активные переводы актуальны (нет доступных обновлений).</RUML_StatusActiveUpToDate>
+  <RUML_StatusNoActiveTranslations>Нет активных переводов для обновления.</RUML_StatusNoActiveTranslations>
+  <RUML_StatusPreparingUpdate>Подготовка к обновлению {0} переводов...</RUML_StatusPreparingUpdate>
+  <RUML_StatusUpdatingItem>Обновление ({0}/{1}): {2}...</RUML_StatusUpdatingItem>
+  <RUML_StatusUpdatedCount>Успешно обновлено переводов: {0}/{1}</RUML_StatusUpdatedCount>
+  <RUML_StatusDownloadedPending>Перевод {0} скачан. Нажмите 'Применить настройки' внизу.</RUML_StatusDownloadedPending>
+  <RUML_StatusDownloadedApplied>Перевод {0} от {1} успешно сохранён в AppData и активирован!</RUML_StatusDownloadedApplied>
+  <RUML_StatusUninstalled>Перевод {0} ({1}) удалён из AppData.</RUML_StatusUninstalled>
+  <RUML_AuthorUnknown>Неизвестный</RUML_AuthorUnknown>
+  <RUML_MsgDownloadedPending>RUML: Перевод {0} скачан и распакован. Нажмите 'Применить настройки' для активации в игре.</RUML_MsgDownloadedPending>
+  <RUML_MsgUpdatesFound>RUML: Найдено доступных обновлений переводов: {0}</RUML_MsgUpdatesFound>
+  <RUML_MsgAllUpToDate>RUML: Все установленные переводы актуальны.</RUML_MsgAllUpToDate>
+  <RUML_MsgActiveUpToDate>RUML: Все активные переводы уже актуальны! Обновлений не требуется.</RUML_MsgActiveUpToDate>
+  <RUML_MsgNoActiveTranslations>RUML: Нет активных переводов для обновления.</RUML_MsgNoActiveTranslations>
+  <RUML_MsgUpdatedPending>RUML: Обновлено {0} активных переводов. Нажмите 'Применить настройки' для активации в игре.</RUML_MsgUpdatedPending>
+  <RUML_MsgUpdatedApplied>RUML: Успешно обновлено {0} активных переводов!</RUML_MsgUpdatedApplied>
+  <RUML_MsgAuthorDeletedPending>RUML: Перевод для {0} ({1}) удалён с диска. Нажмите 'Применить настройки' для обновления в игре.</RUML_MsgAuthorDeletedPending>
+  <RUML_MsgAuthorDeleted>RUML: Перевод для {0} ({1}) успешно удалён!</RUML_MsgAuthorDeleted>
+  <RUML_MsgModDeletedPending>RUML: Все переводы для {0} удалены с диска. Нажмите 'Применить настройки' для обновления в игре.</RUML_MsgModDeletedPending>
+  <RUML_MsgModDeleted>RUML: Все переводы для {0} успешно удалены!</RUML_MsgModDeleted>
+  <RUML_MsgDeleteError>RUML: Ошибка удаления: {0}</RUML_MsgDeleteError>
+  <RUML_MsgReportSaved>RUML: Отчёт успешно сохранён на Рабочий стол: {0}</RUML_MsgReportSaved>
+  <RUML_MsgTemplatesSaved>RUML: Шаблоны XML сохранены: {0}</RUML_MsgTemplatesSaved>
+  <RUML_MsgManifestTemplateSaved>RUML: Шаблон manifest.json сохранён на Рабочий стол: {0}</RUML_MsgManifestTemplateSaved>
+  <RUML_MsgAuditSelectionReset>RUML: Выбор аудитора сброшен к активным модам.</RUML_MsgAuditSelectionReset>
+  <RUML_TipUpdateOutdatedOnly>Скачать обновления ТОЛЬКО для тех активных переводов, для которых вышли новые версии (без повторной загрузки уже актуальных).</RUML_TipUpdateOutdatedOnly>
+  <RUML_TipUpdateAllActiveForce>Принудительно заново перекачать и установить все активные переводы.</RUML_TipUpdateAllActiveForce>
+  <RUML_TipTranslationEnabled>Включено: нажмите на флажок, чтобы отключить этот перевод.</RUML_TipTranslationEnabled>
+  <RUML_TipTranslationDisabled>Отключено: нажмите на флажок, чтобы включить этот перевод.</RUML_TipTranslationDisabled>
+  <RUML_TipSwitchAuthor>Нажмите для переключения активного автора перевода на лету</RUML_TipSwitchAuthor>
+  <RUML_AuthorsCountSuffix> ({0} авт.)</RUML_AuthorsCountSuffix>
+  <RUML_AuthorActiveMark>[Активен]</RUML_AuthorActiveMark>
+  <RUML_TipRefreshCatalog>Загрузить свежий список доступных переводов из GitHub-каталога.</RUML_TipRefreshCatalog>
+  <RUML_TipUpdateActiveNewer>Автоматически скачать и обновить все активные переводы, для которых вышли новые версии.</RUML_TipUpdateActiveNewer>
+  <RUML_TipCatalogSettings>Перейти во вкладку настроек (выбор источника manifest.json, экспорт шаблона и др.)</RUML_TipCatalogSettings>
+  <RUML_TipResetManifestUrl>Восстановить исходный официальный адрес каталога переводов: {0}</RUML_TipResetManifestUrl>
+  <RUML_TipExportManifestTemplate>Создать пример файла manifest.json на рабочем столе для создания собственного репозитория переводов.</RUML_TipExportManifestTemplate>
+  <RUML_SettingsCategory>[RUML] Универсальная локализация</RUML_SettingsCategory>
+  <RUML_ReportTitle>ОТЧЁТ ПОКРЫТИЯ ПЕРЕВОДОВ RUML (АВТОМАТИЧЕСКИЙ АУДИТ ДВИЖКА RIMWORLD)</RUML_ReportTitle>
+  <RUML_ReportTargetLang>Целевой язык / Target Language: {0}</RUML_ReportTargetLang>
+  <RUML_ReportGenerated>Дата создания: {0}</RUML_ReportGenerated>
+  <RUML_ReportModsChecked>Всего проверено модов: {0}</RUML_ReportModsChecked>
+  <RUML_ReportCoverage>  Общее покрытие: {0}% ({1} / {2})</RUML_ReportCoverage>
+  <RUML_ReportDefs>  Дефы (всего {0}): Названия ({1}/{2}), Описания ({3}/{4}), Прочее ({5}/{6})</RUML_ReportDefs>
+  <RUML_ReportKeyed>  Keyed / Настройки: {0} / {1} (не переведено: {2})</RUML_ReportKeyed>
+  <RUML_ReportMissingTotal>  Всего не переведено: {0}</RUML_ReportMissingTotal>
+  <RUML_ReportMissingList>  Список отсутствующих строк ({0}):</RUML_ReportMissingList>
 </LanguageData>
