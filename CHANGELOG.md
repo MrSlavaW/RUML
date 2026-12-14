@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.0] - 2026-12-14
+
+Internal refactoring, phase 3 (structure), no feature changes:
+- The settings window was split out of the 1,800-line `RUMLMod` god class into per-tab views (`InstalledTabView`, `AuditTabView`, `CloudTabView`, `SettingsTabView`); `RUMLMod` now only handles lifecycle and routing (~260 lines).
+- All window state (scrolls, filters, caches) lives in one explicit `RUMLState` object passed to the views, instead of instance fields plus static caches on `RUMLMod`.
+- Cache invalidation is event-driven (`FolderManager.Changed`): managers no longer call back into `RUMLMod`, breaking the cyclic dependency. Audit-selection cache building moved to `AuditSelectionService`.
+- Settings access unified through `RUMLFolderManager.CurrentSettings` (registered once at startup); per-call `LoadedModManager.GetMod` lookups removed.
+- Verified by clean build and in-game smoke test (mod loads, translation filter applies, no RUML errors in log).
+
 ## [2.0.2] - 2026-12-14
 
 Internal refactoring, phase 2 (localization):
