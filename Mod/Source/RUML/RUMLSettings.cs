@@ -161,7 +161,7 @@ namespace RUML
             {
                 targetLanguage = "auto";
             }
-            Scribe_Values.Look(ref cloudManifestUrl, "cloudManifestUrl", "https://raw.githubusercontent.com/MrSlavaW/RUML/main/manifest.json");
+            Scribe_Values.Look(ref cloudManifestUrl, "cloudManifestUrl", DefaultManifestUrl);
             Scribe_Values.Look(ref manualApplyMode, "manualApplyMode", true);
         }
     }

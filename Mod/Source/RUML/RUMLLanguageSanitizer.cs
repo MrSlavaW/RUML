@@ -315,7 +315,10 @@ namespace RUML
                     }
                 }
             }
-            catch { }
+            catch (Exception rex)
+            {
+                Log.Warning("[RUML] Failed to resolve def type '" + typeName + "': " + rex.Message);
+            }
 
             return null;
         }

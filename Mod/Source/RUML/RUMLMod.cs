@@ -152,37 +152,32 @@ namespace RUML
             lastCloudStatusFilter = -1;
         }
 
-        public static readonly Dictionary<string, string> FolderToPackageId = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        // Single source for Ludeon (core + DLC) packageIds. Detector builds its ignore-set on top of this.
+        public static readonly string[] LudeonPackageIds = new string[]
         {
-            { "AlphaAnimals", "sarg.alphaanimals" },
-            { "AlphaArmoury", "sarg.alphaarmoury" },
-            { "AlphaBiomes", "sarg.alphabiomes" },
-            { "AlphaGenes", "sarg.alphagenes" },
-            { "AlphaGenesIntegrated", "kupa.alphagenesintegrated" },
-            { "AlphaMechs", "sarg.alphamechs" },
-            { "AlphaMemes", "sarg.alphamemes" },
-            { "AlphaRandom", "sarg.alpharandom" },
-            { "ArchotechExpanded", "teok25.archotechexpanded.prosthetics" },
-            { "CatsBootsAndGloves", "catlover366.bootsandgloves" },
-            { "EPOE_ModularCompat", "asunib.epoeiicompat" },
-            { "EPOE_Royalty", "vat.epoeforkedroyalty" },
-            { "GeneExtractorTiers", "redmattis.geneextractor" },
-            { "InfoCardPlus", "kaamalauppias.infocardplus" },
-            { "KabouterXenotype", "soovereign.chipchipchip" },
-            { "MoreGroupedBuildings", "wsp.groupedbuildings" },
-            { "PlasmaShieldImplant", "virathas.plasmashieldimplant" },
-            { "Psycasts2", "astryl.psycasts" },
-            { "RebuildDoorsCorners", "rebuild.cotr.doorsandcorners" },
-            { "ReelsStorage", "reel.expanded.storage" },
-            { "RegrowthAspen", "regrowth.botr.aspenforest" },
-            { "RespliceCore", "resplice.xotr.core" },
-            { "SbzFridge", "sbz.neatstoragefridge" },
-            { "SbzGravshipStorage", "sbz.gravshipstorage" },
-            { "SimpleSidearms", "petetimessix.simplesidearms" },
-            { "TooManyMods", "wara.toomanymods" },
-            { "VOE_Factory", "scorpio.voefactory" },
-            { "VanometricGenerator", "hlx.vanometricgenerator" }
+            "ludeon.rimworld",
+            "ludeon.rimworld.royalty",
+            "ludeon.rimworld.ideology",
+            "ludeon.rimworld.biotech",
+            "ludeon.rimworld.anomaly",
+            "ludeon.rimworld.odyssey"
         };
+
+        /// <summary>PackageIds RUML has a translation for, derived from the cloud catalog
+        /// (manifest carries packageId per pack — no hardcoded folder->packageId table).</summary>
+        public static HashSet<string> GetRumlKnownPackageIds()
+        {
+            HashSet<string> set = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            if (RUMLCloudManager.Items != null)
+            {
+                for (int i = 0; i < RUMLCloudManager.Items.Count; i++)
+                {
+                    string pid = RUMLCloudManager.Items[i].PackageId;
+                    if (!string.IsNullOrEmpty(pid)) set.Add(pid);
+                }
+            }
+            return set;
+        }
 
         public RUMLMod(ModContentPack content) : base(content)
         {
@@ -224,13 +219,11 @@ namespace RUML
         public static bool IsVanillaOrDlc(string pid)
         {
             if (string.IsNullOrEmpty(pid)) return false;
-            string l = pid.ToLower();
-            return l.Equals("ludeon.rimworld") ||
-                   l.Equals("ludeon.rimworld.royalty") ||
-                   l.Equals("ludeon.rimworld.ideology") ||
-                   l.Equals("ludeon.rimworld.biotech") ||
-                   l.Equals("ludeon.rimworld.anomaly") ||
-                   l.Equals("ludeon.rimworld.odyssey");
+            for (int i = 0; i < LudeonPackageIds.Length; i++)
+            {
+                if (string.Equals(pid, LudeonPackageIds[i], StringComparison.OrdinalIgnoreCase)) return true;
+            }
+            return false;
         }
 
         public static string GetModDisplayName(ModContentPack mod)
@@ -330,6 +323,18 @@ namespace RUML
         // =========================================================================
         // TAB 0: BUILT-IN & INSTALLED TRANSLATIONS
         // =========================================================================
+        private List<InstalledModItem> RefreshInstalledList()
+        {
+            RUMLFolderManager.InvalidateCache();
+            List<InstalledModItem> allMods = RUMLFolderManager.GetAllInstalledMods();
+            RUMLFolderManager.ApplyFilter(Content, Settings);
+            RUMLCloudManager.RefreshLocalState(Content);
+            string msg = "RUML_ListRefreshedCount".CanTranslate() ? (string)"RUML_ListRefreshedCount".Translate(allMods.Count) : ("Список установленных переводов обновлен (" + allMods.Count + ").");
+            RUMLCloudManager.StatusMessage = msg;
+            Messages.Message(msg, MessageTypeDefOf.TaskCompletion, false);
+            return allMods;
+        }
+
         private void DrawModsTab(Rect inRect)
         {
             List<InstalledModItem> allMods = RUMLFolderManager.GetAllInstalledMods();
@@ -350,13 +355,7 @@ namespace RUML
                 string refTextEmpty = "RUML_RefreshList".CanTranslate() ? (string)"RUML_RefreshList".Translate() : "Обновить список";
                 if (Widgets.ButtonText(refBtnEmpty, refTextEmpty))
                 {
-                    RUMLFolderManager.InvalidateCache();
-                    allMods = RUMLFolderManager.GetAllInstalledMods();
-                    RUMLFolderManager.ApplyFilter(Content, Settings);
-                    RUMLCloudManager.RefreshLocalState(Content);
-                    string msg = "RUML_ListRefreshedCount".CanTranslate() ? (string)"RUML_ListRefreshedCount".Translate(allMods.Count) : ("Список установленных переводов обновлен (" + allMods.Count + ").");
-                    RUMLCloudManager.StatusMessage = msg;
-                    Messages.Message(msg, MessageTypeDefOf.TaskCompletion, false);
+                    allMods = RefreshInstalledList();
                 }
                 TooltipHandler.TipRegion(refBtnEmpty, "RUML_RefreshListTooltip".CanTranslate() ? (string)"RUML_RefreshListTooltip".Translate() : "Пересканировать директорию RUML_Translations и обновить список установленных модификаций без перезапуска игры.");
 
@@ -382,13 +381,7 @@ namespace RUML
             Rect refBtnRect = new Rect(searchRect.xMax + 10f, topRect.y, refW, 30f);
             if (Widgets.ButtonText(refBtnRect, refreshListText))
             {
-                RUMLFolderManager.InvalidateCache();
-                allMods = RUMLFolderManager.GetAllInstalledMods();
-                RUMLFolderManager.ApplyFilter(Content, Settings);
-                RUMLCloudManager.RefreshLocalState(Content);
-                string msg = "RUML_ListRefreshedCount".CanTranslate() ? (string)"RUML_ListRefreshedCount".Translate(allMods.Count) : ("Список установленных переводов обновлен (" + allMods.Count + ").");
-                RUMLCloudManager.StatusMessage = msg;
-                Messages.Message(msg, MessageTypeDefOf.TaskCompletion, false);
+                allMods = RefreshInstalledList();
             }
             TooltipHandler.TipRegion(refBtnRect, "RUML_RefreshListTooltip".CanTranslate() ? (string)"RUML_RefreshListTooltip".Translate() : "Пересканировать директорию RUML_Translations и обновить список установленных модификаций без перезапуска игры.");
 
@@ -397,15 +390,7 @@ namespace RUML
             if (Widgets.ButtonText(enableBtnRect, enableAllText))
             {
                 foreach (InstalledModItem m in allMods) Settings.SetModEnabled(m.ModFolder, true);
-                RUMLFolderManager.ApplyFilter(Content, Settings);
-                if (Settings.manualApplyMode)
-                {
-                    RUMLFolderManager.hasPendingChanges = true;
-                }
-                else
-                {
-                    RUMLFolderManager.ReloadLanguage();
-                }
+                RUMLFolderManager.ApplyAndMarkPending(Content, Settings);
             }
 
             string disableAllText = "RUML_DisableAll".CanTranslate() ? (string)"RUML_DisableAll".Translate() : "Отключить все";
@@ -413,15 +398,7 @@ namespace RUML
             if (Widgets.ButtonText(disableBtnRect, disableAllText))
             {
                 foreach (InstalledModItem m in allMods) Settings.SetModEnabled(m.ModFolder, false);
-                RUMLFolderManager.ApplyFilter(Content, Settings);
-                if (Settings.manualApplyMode)
-                {
-                    RUMLFolderManager.hasPendingChanges = true;
-                }
-                else
-                {
-                    RUMLFolderManager.ReloadLanguage();
-                }
+                RUMLFolderManager.ApplyAndMarkPending(Content, Settings);
             }
 
             // Row 2: Check Updates, Update Outdated Only, Reinstall All, Open AppData
@@ -558,15 +535,7 @@ namespace RUML
                 if (newCheck != isEnabled)
                 {
                     Settings.SetModEnabled(modFolder, newCheck);
-                    RUMLFolderManager.ApplyFilter(Content, Settings);
-                    if (Settings.manualApplyMode)
-                    {
-                        RUMLFolderManager.hasPendingChanges = true;
-                    }
-                    else
-                    {
-                        RUMLFolderManager.ReloadLanguage();
-                    }
+                    RUMLFolderManager.ApplyAndMarkPending(Content, Settings);
                 }
 
                 string ver = (cloudItem != null && !string.IsNullOrEmpty(cloudItem.LocalVersion))
@@ -593,15 +562,7 @@ namespace RUML
                             authOpts.Add(new FloatMenuOption(optLabel, delegate()
                             {
                                 Settings.SetSelectedAuthor(modFolder, aName);
-                                RUMLFolderManager.ApplyFilter(Content, Settings);
-                                if (Settings.manualApplyMode)
-                                {
-                                    RUMLFolderManager.hasPendingChanges = true;
-                                }
-                                else
-                                {
-                                    RUMLFolderManager.ReloadLanguage();
-                                }
+                                RUMLFolderManager.ApplyAndMarkPending(Content, Settings);
                             }));
                         }
                         Find.WindowStack.Add(new FloatMenu(authOpts));
@@ -717,22 +678,7 @@ namespace RUML
                 cachedAuditCountRuml = 0;
                 cachedAuditCountTransMods = 0;
 
-                HashSet<string> rumlPackageIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-                foreach (string p in FolderToPackageId.Values)
-                {
-                    if (!string.IsNullOrEmpty(p)) rumlPackageIds.Add(p);
-                }
-                if (RUMLCloudManager.Items != null)
-                {
-                    for (int ci = 0; ci < RUMLCloudManager.Items.Count; ci++)
-                    {
-                        var it = RUMLCloudManager.Items[ci];
-                        if (it.IsInstalled && !string.IsNullOrEmpty(it.PackageId))
-                        {
-                            rumlPackageIds.Add(it.PackageId);
-                        }
-                    }
-                }
+                HashSet<string> rumlPackageIds = GetRumlKnownPackageIds();
 
                 for (int i = 0; i < running.Count; i++)
                 {
@@ -1003,7 +949,7 @@ namespace RUML
                 : ("Запустить аудит выбранных модов (" + selectedCount + ")");
             if (Widgets.ButtonText(bottomRect, btnText))
             {
-                lastAuditReports = RUMLAuditor.RunAudit(Settings.auditSelectedPackageIds, FolderToPackageId);
+                lastAuditReports = RUMLAuditor.RunAudit(Settings.auditSelectedPackageIds, GetRumlKnownPackageIds());
                 auditSubTab = 1;
             }
             GUI.color = oldCol;
@@ -1082,7 +1028,7 @@ namespace RUML
             string repAuditText = "RUML_RepeatAudit".CanTranslate() ? (string)"RUML_RepeatAudit".Translate() : "Повторить аудит";
             if (Widgets.ButtonText(new Rect(actRow.x + (actW + 10f) * 2, actRow.y, actW, 30f), repAuditText))
             {
-                lastAuditReports = RUMLAuditor.RunAudit(Settings.auditSelectedPackageIds, FolderToPackageId);
+                lastAuditReports = RUMLAuditor.RunAudit(Settings.auditSelectedPackageIds, GetRumlKnownPackageIds());
             }
             string backModsText = "RUML_BackToMods".CanTranslate() ? (string)"RUML_BackToMods".Translate() : "Выбор модов";
             if (Widgets.ButtonText(new Rect(actRow.x + (actW + 10f) * 3, actRow.y, actW, 30f), backModsText))

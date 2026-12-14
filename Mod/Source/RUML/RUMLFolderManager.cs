@@ -28,6 +28,14 @@ namespace RUML
     public static class RUMLFolderManager
     {
         private static List<string> originalFolders = null;
+        private static bool missingFoldersFieldLogged = false;
+
+        private static void LogMissingFoldersFieldOnce()
+        {
+            if (missingFoldersFieldLogged) return;
+            missingFoldersFieldLogged = true;
+            Log.Error("[RUML] ModContentPack.foldersToLoadDescendingOrder not found - translation folder filter is DISABLED. The game may have renamed this private field.");
+        }
         public static bool hasPendingChanges = false;
         private static List<InstalledModItem> cachedInstalledMods = null;
 
@@ -85,7 +93,10 @@ namespace RUML
                     }
                 }
             }
-            catch { }
+            catch (Exception ex)
+            {
+                Log.Warning("[RUML] Failed to resolve friendly language name: " + ex.Message);
+            }
 
             return norm;
         }
@@ -103,7 +114,10 @@ namespace RUML
                     }
                 }
             }
-            catch { }
+            catch (Exception ex)
+            {
+                Log.Warning("[RUML] Failed to read RUML target language setting: " + ex.Message);
+            }
 
             if (LanguageDatabase.activeLanguage != null && !string.IsNullOrEmpty(LanguageDatabase.activeLanguage.folderName))
             {
@@ -123,7 +137,10 @@ namespace RUML
                 {
                     Directory.CreateDirectory(path);
                 }
-                catch { }
+                catch (Exception ex)
+                {
+                    Log.Warning("[RUML] Failed to create translations directory " + path + ": " + ex.Message);
+                }
             }
             return path;
         }
@@ -162,7 +179,7 @@ namespace RUML
             if (content == null) return;
 
             FieldInfo field = typeof(ModContentPack).GetField("foldersToLoadDescendingOrder", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
-            if (field == null) return;
+            if (field == null) { LogMissingFoldersFieldOnce(); return; }
 
             List<string> currentFolders = field.GetValue(content) as List<string>;
             if (currentFolders == null) return;
@@ -221,7 +238,10 @@ namespace RUML
                                     }
                                 }
                             }
-                            catch { }
+                            catch (Exception ex)
+                            {
+                                Log.Warning("[RUML] Failed to read info.json during migration scan of " + modName + ": " + ex.Message);
+                            }
                         }
                         try
                         {
@@ -295,7 +315,10 @@ namespace RUML
                                     string v = RUMLCloudManager.ExtractJsonField(text, "version");
                                     if (!string.IsNullOrEmpty(v)) ver = v;
                                 }
-                                catch { }
+                                catch (Exception ex)
+                                {
+                                    Log.Warning("[RUML] Failed to read version from " + infoFile + ": " + ex.Message);
+                                }
                             }
                             item.AuthorVersions[aName] = ver;
                         }
@@ -337,7 +360,7 @@ namespace RUML
             if (content == null) return;
 
             FieldInfo field = typeof(ModContentPack).GetField("foldersToLoadDescendingOrder", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
-            if (field == null) return;
+            if (field == null) { LogMissingFoldersFieldOnce(); return; }
 
             List<string> currentFolders = field.GetValue(content) as List<string>;
             if (currentFolders == null) return;
@@ -396,6 +419,21 @@ namespace RUML
             Log.Message("[RUML] Applied active translation filter: " + filtered.Count + " folders active.");
         }
 
+        /// <summary>Applies the folder filter, then either marks changes pending (manual-apply mode)
+        /// or hot-reloads the language. Returns true when changes were left pending, so callers
+        /// can show their own "press Apply" message.</summary>
+        public static bool ApplyAndMarkPending(ModContentPack content, RUMLSettings settings)
+        {
+            ApplyFilter(content, settings);
+            if (settings != null && settings.manualApplyMode)
+            {
+                hasPendingChanges = true;
+                return true;
+            }
+            ReloadLanguage();
+            return false;
+        }
+
         public static string GetSubfolderName(string path)
         {
             string norm = path.Replace('\\', '/');
@@ -452,22 +490,16 @@ namespace RUML
                     }
                     else
                     {
-                        try { Directory.Delete(modDir, true); } catch { }
+                        try { Directory.Delete(modDir, true); } catch { /* best-effort cleanup of empty mod folder */ }
                         settings.SetModEnabled(modFolder, false);
                     }
                 }
 
-                ApplyFilter(content, settings);
-                if (settings != null && settings.manualApplyMode)
-                {
-                    hasPendingChanges = true;
-                    Messages.Message("RUML: Перевод для " + modFolder + " (" + author + ") удалён с диска. Нажмите 'Применить настройки' для обновления в игре.", MessageTypeDefOf.NeutralEvent, false);
-                }
-                else
-                {
-                    ReloadLanguage();
-                    Messages.Message("RUML: Перевод для " + modFolder + " (" + author + ") успешно удалён!", MessageTypeDefOf.PositiveEvent, false);
-                }
+                bool pendingDelete = ApplyAndMarkPending(content, settings);
+                Messages.Message(pendingDelete
+                    ? "RUML: Перевод для " + modFolder + " (" + author + ") удалён с диска. Нажмите 'Применить настройки' для обновления в игре."
+                    : "RUML: Перевод для " + modFolder + " (" + author + ") успешно удалён!",
+                    pendingDelete ? MessageTypeDefOf.NeutralEvent : MessageTypeDefOf.PositiveEvent, false);
             }
             catch (Exception ex)
             {
@@ -491,17 +523,11 @@ namespace RUML
                 }
 
                 settings.SetModEnabled(modFolder, false);
-                ApplyFilter(content, settings);
-                if (settings != null && settings.manualApplyMode)
-                {
-                    hasPendingChanges = true;
-                    Messages.Message("RUML: Все переводы для " + modFolder + " удалены с диска. Нажмите 'Применить настройки' для обновления в игре.", MessageTypeDefOf.NeutralEvent, false);
-                }
-                else
-                {
-                    ReloadLanguage();
-                    Messages.Message("RUML: Все переводы для " + modFolder + " успешно удалены!", MessageTypeDefOf.PositiveEvent, false);
-                }
+                bool pendingDeleteAll = ApplyAndMarkPending(content, settings);
+                Messages.Message(pendingDeleteAll
+                    ? "RUML: Все переводы для " + modFolder + " удалены с диска. Нажмите 'Применить настройки' для обновления в игре."
+                    : "RUML: Все переводы для " + modFolder + " успешно удалены!",
+                    pendingDeleteAll ? MessageTypeDefOf.NeutralEvent : MessageTypeDefOf.PositiveEvent, false);
             }
             catch (Exception ex)
             {
@@ -562,7 +588,10 @@ namespace RUML
                         RUMLLanguageSanitizer.SanitizeAndAlias(lang);
                         RUMLLanguageSanitizer.ApplyDirectInjections(lang);
                     }
-                    catch { }
+                    catch (Exception sex)
+                    {
+                        Log.Warning("[RUML] Language sanitizer failed during reload: " + sex.Message);
+                    }
 
                     // 3. Inject updated translations into all Def instances in DefDatabase
                     lang.InjectIntoData_AfterImpliedDefs();
@@ -572,7 +601,10 @@ namespace RUML
                     {
                         BackstoryTranslationUtility.LoadAndInjectBackstoryData(lang.AllDirectories, new List<string>());
                     }
-                    catch { }
+                    catch (Exception bex)
+                    {
+                        Log.Warning("[RUML] Backstory translation reload failed: " + bex.Message);
+                    }
 
                     // 5. Clear label cache for UI elements, items, and pawns
                     GenLabel.ClearCache();

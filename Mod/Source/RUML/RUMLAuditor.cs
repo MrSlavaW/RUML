@@ -221,7 +221,7 @@ namespace RUML
             return false;
         }
 
-        public static List<ModAuditReport> RunAudit(HashSet<string> targetPackageIds = null, Dictionary<string, string> rumlKnownMods = null)
+        public static List<ModAuditReport> RunAudit(HashSet<string> targetPackageIds = null, HashSet<string> rumlKnownPackageIds = null)
         {
             List<ModAuditReport> reports = new List<ModAuditReport>();
 
@@ -234,7 +234,10 @@ namespace RUML
                     RUMLLanguageSanitizer.ApplyDirectInjections(LanguageDatabase.activeLanguage);
                     GenLabel.ClearCache();
                 }
-                catch { }
+                catch (Exception ex)
+                {
+                    Log.Warning("[RUML] Pre-audit sanitizer failed: " + ex.Message);
+                }
             }
 
             // Ensure English default language data is loaded so all mods' English keyed strings exist in memory
@@ -244,7 +247,10 @@ namespace RUML
                 {
                     LanguageDatabase.defaultLanguage.LoadData();
                 }
-                catch { }
+                catch (Exception ex)
+                {
+                    Log.Warning("[RUML] Failed to load default language data for audit: " + ex.Message);
+                }
             }
 
             foreach (ModContentPack mod in LoadedModManager.RunningMods)
@@ -257,18 +263,7 @@ namespace RUML
                     if (!targetPackageIds.Contains(pid)) continue;
                 }
 
-                bool isRuml = false;
-                if (rumlKnownMods != null)
-                {
-                    foreach (var kv in rumlKnownMods)
-                    {
-                        if (string.Equals(kv.Value, pid, StringComparison.OrdinalIgnoreCase))
-                        {
-                            isRuml = true;
-                            break;
-                        }
-                    }
-                }
+                bool isRuml = rumlKnownPackageIds != null && rumlKnownPackageIds.Contains(pid);
 
                 ModAuditReport rep = new ModAuditReport();
                 rep.ModName = RUMLMod.GetModDisplayName(mod);
@@ -408,7 +403,10 @@ namespace RUML
                             }
                         }, modMeta);
                     }
-                    catch { }
+                    catch (Exception ex)
+                    {
+                        Log.Warning("[RUML] Audit failed for def type " + defType.Name + ": " + ex.Message);
+                    }
                 }
 
                 // -------------------------------------------------------------
@@ -542,7 +540,7 @@ namespace RUML
                     }
                 }
             }
-            catch { }
+            catch { /* per-key guard: malformed paths simply do not belong to the mod */ }
             return false;
         }
 

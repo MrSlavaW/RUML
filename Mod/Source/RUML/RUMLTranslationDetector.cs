@@ -51,18 +51,17 @@ namespace RUML
         private static readonly HashSet<string> builtInTranslationMods =
             new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
-        private static readonly HashSet<string> IgnoredPackageIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+        private static readonly HashSet<string> IgnoredPackageIds = BuildIgnoredPackageIds();
+
+        private static HashSet<string> BuildIgnoredPackageIds()
         {
-            "ludeon.rimworld",
-            "ludeon.rimworld.royalty",
-            "ludeon.rimworld.ideology",
-            "ludeon.rimworld.biotech",
-            "ludeon.rimworld.anomaly",
-            "ludeon.rimworld.odyssey",
-            "brrainz.harmony",
-            "unlimitedhugs.hugslib",
-            "ruml.rimworlduniversalmodslocalization"
-        };
+            HashSet<string> set = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            foreach (string pid in RUMLMod.LudeonPackageIds) set.Add(pid);
+            set.Add("brrainz.harmony");
+            set.Add("unlimitedhugs.hugslib");
+            set.Add("ruml.rimworlduniversalmodslocalization");
+            return set;
+        }
 
         private static readonly Dictionary<string, string[]> LanguageTokens = new Dictionary<string, string[]>(StringComparer.OrdinalIgnoreCase)
         {
@@ -620,8 +619,9 @@ namespace RUML
                     }
                 }
             }
-            catch
+            catch (Exception ex)
             {
+                Log.Warning("[RUML] Failed to check language folder for mod " + mod.PackageId + ": " + ex.Message);
             }
             return false;
         }

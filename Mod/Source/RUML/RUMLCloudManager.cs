@@ -4,6 +4,7 @@ using System.IO;
 using System.IO.Compression;
 using System.Net.Http;
 using System.Text;
+using System.Text.Json;
 using System.Threading;
 using RimWorld;
 using UnityEngine;
@@ -93,6 +94,22 @@ namespace RUML
                     }
                 }
             }
+        }
+
+        // Shared manifest fetch for FetchManifestAsync / CheckUpdatesAsync:
+        // cache-buster query + no-cache download + parse. Returns false on empty/invalid manifest.
+        private static bool TryFetchManifest(string url, out List<CloudTranslationItem> parsed)
+        {
+            parsed = null;
+            string fetchUrl = url;
+            if (!string.IsNullOrEmpty(fetchUrl))
+            {
+                string sep = fetchUrl.Contains("?") ? "&" : "?";
+                fetchUrl += sep + "_t=" + DateTime.UtcNow.Ticks;
+            }
+            string json = DownloadStringNoCache(fetchUrl);
+            parsed = ParseManifestJson(json);
+            return parsed != null && parsed.Count > 0;
         }
 
         public static List<string> GetAvailableLanguages()
@@ -284,13 +301,19 @@ namespace RUML
                     {
                         try
                         {
-                            string text = File.ReadAllText(infoPath);
-                            item.LocalVersion = ExtractJsonField(text, "version");
-                            item.LocalHash = ExtractJsonField(text, "hash");
-                            string locLang = ExtractJsonField(text, "language");
-                            if (!string.IsNullOrEmpty(locLang)) item.Language = locLang;
+                            using (JsonDocument doc = JsonDocument.Parse(File.ReadAllText(infoPath)))
+                            {
+                                JsonElement root = doc.RootElement;
+                                item.LocalVersion = GetJsonString(root, "version");
+                                item.LocalHash = GetJsonString(root, "hash");
+                                string locLang = GetJsonString(root, "language");
+                                if (!string.IsNullOrEmpty(locLang)) item.Language = locLang;
+                            }
                         }
-                        catch { }
+                        catch (Exception jex)
+                        {
+                            Log.Warning("[RUML] Failed to parse installed pack meta " + infoPath + ": " + jex.Message);
+                        }
                     }
 
                     if (!string.IsNullOrEmpty(item.Hash) && !string.IsNullOrEmpty(item.LocalHash))
@@ -299,7 +322,7 @@ namespace RUML
                     }
                     else if (!string.IsNullOrEmpty(item.Version) && !string.IsNullOrEmpty(item.LocalVersion))
                     {
-                        item.HasUpdate = !string.Equals(item.Version, item.LocalVersion, StringComparison.OrdinalIgnoreCase);
+                        item.HasUpdate = CompareVersions(item.Version, item.LocalVersion) > 0;
                     }
                 }
 
@@ -321,16 +344,17 @@ namespace RUML
             try
             {
                 string infoPath = Path.Combine(targetDir, "info.json");
-                StringBuilder sb = new StringBuilder();
-                sb.AppendLine("{");
-                sb.AppendLine("  \"packageId\": \"" + (item.PackageId ?? "") + "\",");
-                sb.AppendLine("  \"version\": \"" + (item.Version ?? "1.0.0") + "\",");
-                sb.AppendLine("  \"hash\": \"" + (item.Hash ?? "") + "\",");
-                sb.AppendLine("  \"author\": \"" + (item.Author ?? "") + "\",");
-                sb.AppendLine("  \"language\": \"" + (item.Language ?? "Russian") + "\",");
-                sb.AppendLine("  \"description\": \"" + (item.Description ?? "").Replace("\"", "\\\"") + "\"");
-                sb.AppendLine("}");
-                File.WriteAllText(infoPath, sb.ToString(), Encoding.UTF8);
+                var meta = new Dictionary<string, string>
+                {
+                    { "packageId", item.PackageId ?? "" },
+                    { "version", item.Version ?? "1.0.0" },
+                    { "hash", item.Hash ?? "" },
+                    { "author", item.Author ?? "" },
+                    { "language", item.Language ?? "Russian" },
+                    { "description", item.Description ?? "" }
+                };
+                string json = JsonSerializer.Serialize(meta, new JsonSerializerOptions { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping });
+                File.WriteAllText(infoPath, json, Encoding.UTF8);
             }
             catch (Exception ex)
             {
@@ -348,15 +372,8 @@ namespace RUML
             {
                 try
                 {
-                    string fetchUrl = url;
-                    if (!string.IsNullOrEmpty(fetchUrl))
-                    {
-                        string sep = fetchUrl.Contains("?") ? "&" : "?";
-                        fetchUrl += sep + "_t=" + DateTime.UtcNow.Ticks;
-                    }
-                    string json = DownloadStringNoCache(fetchUrl);
-                    List<CloudTranslationItem> parsed = ParseManifestJson(json);
-                    if (parsed.Count > 0)
+                    List<CloudTranslationItem> parsed;
+                    if (TryFetchManifest(url, out parsed))
                     {
                         Items = parsed;
                         InvalidateCache();
@@ -391,6 +408,121 @@ namespace RUML
             });
         }
 
+        private static readonly string[] RiskyPackExtensions = new string[]
+        {
+            ".dll", ".exe", ".bat", ".cmd", ".ps1", ".vbs", ".so", ".dylib", ".msi", ".com", ".scr", ".jar", ".sh", ".py"
+        };
+
+        // Single extraction path for single install and batch update: Zip Slip guard,
+        // risky-extension blocklist, Windows MAX_PATH filename guard, and auto-flatten
+        // of a redundant root folder. (Phase 1 dedup: the batch copy previously lacked
+        // the MAX_PATH guard and the .jar/.sh/.py blocklist entries.)
+        private static void ExtractPackZip(string tempZip, string targetDir)
+        {
+            Directory.CreateDirectory(targetDir);
+            string canonicalTarget = Path.GetFullPath(targetDir);
+            if (!canonicalTarget.EndsWith(Path.DirectorySeparatorChar.ToString()))
+            {
+                canonicalTarget += Path.DirectorySeparatorChar;
+            }
+
+            using (ZipArchive archive = ZipFile.OpenRead(tempZip))
+            {
+                for (int e = 0; e < archive.Entries.Count; e++)
+                {
+                    ZipArchiveEntry entry = archive.Entries[e];
+                    string entryRelPath = entry.FullName.Replace('/', Path.DirectorySeparatorChar).Replace('\\', Path.DirectorySeparatorChar);
+                    string fullDestPath = Path.GetFullPath(Path.Combine(canonicalTarget, entryRelPath));
+
+                    // Security Check 1: Path Traversal (Zip Slip) Protection
+                    if (!fullDestPath.StartsWith(canonicalTarget, StringComparison.OrdinalIgnoreCase))
+                    {
+                        Log.Error("[RUML Security] Blocked Zip Slip attempt: entry '" + entry.FullName + "' targets outside of target folder!");
+                        continue;
+                    }
+
+                    // Security Check 2: Disallow executable and binary files in translation packs
+                    string ext = Path.GetExtension(fullDestPath).ToLowerInvariant();
+                    bool risky = false;
+                    for (int r = 0; r < RiskyPackExtensions.Length; r++)
+                    {
+                        if (ext == RiskyPackExtensions[r]) { risky = true; break; }
+                    }
+                    if (risky)
+                    {
+                        Log.Error("[RUML Security] Blocked dangerous file in translation pack: '" + entry.FullName + "'");
+                        continue;
+                    }
+
+                    if (string.IsNullOrEmpty(entry.Name))
+                    {
+                        if (!Directory.Exists(fullDestPath))
+                        {
+                            Directory.CreateDirectory(fullDestPath);
+                        }
+                        continue;
+                    }
+
+                    string parentDir = Path.GetDirectoryName(fullDestPath);
+                    if (!string.IsNullOrEmpty(parentDir) && !Directory.Exists(parentDir))
+                    {
+                        Directory.CreateDirectory(parentDir);
+                    }
+
+                    // Defense-in-depth: Windows MAX_PATH (260 chars) guard for non-longpath runtime
+                    if (fullDestPath.Length >= 250 && !string.IsNullOrEmpty(parentDir))
+                    {
+                        string fnameOnly = Path.GetFileNameWithoutExtension(fullDestPath);
+                        string extOnly = Path.GetExtension(fullDestPath);
+                        int maxBaseLen = Math.Max(8, 245 - parentDir.Length - 1 - extOnly.Length);
+                        if (fnameOnly.Length > maxBaseLen)
+                        {
+                            fnameOnly = fnameOnly.Substring(0, maxBaseLen);
+                            fullDestPath = Path.Combine(parentDir, fnameOnly + extOnly);
+                        }
+                    }
+
+                    entry.ExtractToFile(fullDestPath, true);
+                }
+            }
+
+            // Auto-flatten if archive was packed with a redundant root folder (e.g. CombatExtended/Languages/...)
+            try
+            {
+                string directLanguages = Path.Combine(targetDir, "Languages");
+                if (!Directory.Exists(directLanguages))
+                {
+                    string[] subDirs = Directory.GetDirectories(targetDir);
+                    if (subDirs.Length == 1)
+                    {
+                        string nestedLang = Path.Combine(subDirs[0], "Languages");
+                        if (Directory.Exists(nestedLang))
+                        {
+                            string[] nestedFiles = Directory.GetFiles(subDirs[0]);
+                            for (int f = 0; f < nestedFiles.Length; f++)
+                            {
+                                string dest = Path.Combine(targetDir, Path.GetFileName(nestedFiles[f]));
+                                if (File.Exists(dest)) File.Delete(dest);
+                                File.Move(nestedFiles[f], dest);
+                            }
+                            string[] nestedFolders = Directory.GetDirectories(subDirs[0]);
+                            for (int d = 0; d < nestedFolders.Length; d++)
+                            {
+                                string dest = Path.Combine(targetDir, Path.GetFileName(nestedFolders[d]));
+                                if (Directory.Exists(dest)) Directory.Delete(dest, true);
+                                Directory.Move(nestedFolders[d], dest);
+                            }
+                            try { Directory.Delete(subDirs[0], true); } catch { /* best-effort cleanup of empty wrapper folder */ }
+                        }
+                    }
+                }
+            }
+            catch (Exception fex)
+            {
+                Log.Warning("[RUML] Failed to auto-flatten translation pack in " + targetDir + ": " + fex.Message);
+            }
+        }
+
         public static void DownloadAndInstallAsync(CloudTranslationItem item, ModContentPack content, RUMLSettings settings, Action onComplete = null)
         {
             if (IsBusy || item == null || content == null) return;
@@ -417,101 +549,7 @@ namespace RUML
                     }
                     Directory.CreateDirectory(targetDir);
 
-                    // Robust entry-by-entry extraction with Zip Slip and binary payload protection
-                    string canonicalTarget = Path.GetFullPath(targetDir);
-                    if (!canonicalTarget.EndsWith(Path.DirectorySeparatorChar.ToString()))
-                    {
-                        canonicalTarget += Path.DirectorySeparatorChar;
-                    }
-
-                    using (ZipArchive archive = ZipFile.OpenRead(tempZip))
-                    {
-                        for (int e = 0; e < archive.Entries.Count; e++)
-                        {
-                            ZipArchiveEntry entry = archive.Entries[e];
-                            string entryRelPath = entry.FullName.Replace('/', Path.DirectorySeparatorChar).Replace('\\', Path.DirectorySeparatorChar);
-                            string fullDestPath = Path.GetFullPath(Path.Combine(canonicalTarget, entryRelPath));
-
-                            // Security Check 1: Path Traversal (Zip Slip) Protection
-                            if (!fullDestPath.StartsWith(canonicalTarget, StringComparison.OrdinalIgnoreCase))
-                            {
-                                Log.Error("[RUML Security] Blocked Zip Slip attempt: entry '" + entry.FullName + "' targets outside of target folder!");
-                                continue;
-                            }
-
-                            // Security Check 2: Disallow executable and binary files in translation packs
-                            string ext = Path.GetExtension(fullDestPath).ToLowerInvariant();
-                            if (ext == ".dll" || ext == ".exe" || ext == ".bat" || ext == ".cmd" || ext == ".ps1" ||
-                                ext == ".vbs" || ext == ".so" || ext == ".dylib" || ext == ".msi" || ext == ".com" || ext == ".scr")
-                            {
-                                Log.Error("[RUML Security] Blocked dangerous file in translation pack: '" + entry.FullName + "'");
-                                continue;
-                            }
-
-                            if (string.IsNullOrEmpty(entry.Name))
-                            {
-                                if (!Directory.Exists(fullDestPath))
-                                {
-                                    Directory.CreateDirectory(fullDestPath);
-                                }
-                                continue;
-                            }
-
-                            string parentDir = Path.GetDirectoryName(fullDestPath);
-                            if (!string.IsNullOrEmpty(parentDir) && !Directory.Exists(parentDir))
-                            {
-                                Directory.CreateDirectory(parentDir);
-                            }
-
-                            // Defense-in-depth: Windows MAX_PATH (260 chars) guard for RimWorld 32-bit/64-bit non-longpath runtime
-                            if (fullDestPath.Length >= 250 && !string.IsNullOrEmpty(parentDir))
-                            {
-                                string fnameOnly = Path.GetFileNameWithoutExtension(fullDestPath);
-                                string extOnly = Path.GetExtension(fullDestPath);
-                                int maxBaseLen = Math.Max(8, 245 - parentDir.Length - 1 - extOnly.Length);
-                                if (fnameOnly.Length > maxBaseLen)
-                                {
-                                    fnameOnly = fnameOnly.Substring(0, maxBaseLen);
-                                    fullDestPath = Path.Combine(parentDir, fnameOnly + extOnly);
-                                }
-                            }
-
-                            entry.ExtractToFile(fullDestPath, true);
-                        }
-                    }
-
-                    // Auto-flatten if archive was packed with a redundant root folder (e.g. CombatExtended/Languages/...)
-                    try
-                    {
-                        string directLanguages = Path.Combine(targetDir, "Languages");
-                        if (!Directory.Exists(directLanguages))
-                        {
-                            string[] subDirs = Directory.GetDirectories(targetDir);
-                            if (subDirs.Length == 1)
-                            {
-                                string nestedLang = Path.Combine(subDirs[0], "Languages");
-                                if (Directory.Exists(nestedLang))
-                                {
-                                    string[] nestedFiles = Directory.GetFiles(subDirs[0]);
-                                    for (int f = 0; f < nestedFiles.Length; f++)
-                                    {
-                                        string dest = Path.Combine(targetDir, Path.GetFileName(nestedFiles[f]));
-                                        if (File.Exists(dest)) File.Delete(dest);
-                                        File.Move(nestedFiles[f], dest);
-                                    }
-                                    string[] nestedFolders = Directory.GetDirectories(subDirs[0]);
-                                    for (int d = 0; d < nestedFolders.Length; d++)
-                                    {
-                                        string dest = Path.Combine(targetDir, Path.GetFileName(nestedFolders[d]));
-                                        if (Directory.Exists(dest)) Directory.Delete(dest, true);
-                                        Directory.Move(nestedFolders[d], dest);
-                                    }
-                                    try { Directory.Delete(subDirs[0], true); } catch { }
-                                }
-                            }
-                        }
-                    }
-                    catch { }
+                    ExtractPackZip(tempZip, targetDir);
 
                     SaveInstalledMeta(targetDir, item);
                     RUMLFolderManager.InvalidateCache();
@@ -524,25 +562,18 @@ namespace RUML
                     settings.SetModEnabled(item.ModFolder, true);
                     settings.SetSelectedAuthor(item.ModFolder, item.AuthorFolder);
 
-                    if (settings != null && settings.manualApplyMode)
+                    bool manualMode = settings != null && settings.manualApplyMode;
+                    LongEventHandler.ExecuteWhenFinished(delegate()
                     {
-                        LongEventHandler.ExecuteWhenFinished(delegate()
+                        bool pending = RUMLFolderManager.ApplyAndMarkPending(content, settings);
+                        if (pending)
                         {
-                            RUMLFolderManager.ApplyFilter(content, settings);
-                            RUMLFolderManager.hasPendingChanges = true;
                             Messages.Message("RUML: Перевод " + item.ModName + " скачан и распакован. Нажмите 'Применить настройки' для активации в игре.", MessageTypeDefOf.NeutralEvent, false);
-                        });
-                        StatusMessage = "Перевод " + item.ModName + " скачан. Нажмите 'Применить настройки' внизу.";
-                    }
-                    else
-                    {
-                        LongEventHandler.ExecuteWhenFinished(delegate()
-                        {
-                            RUMLFolderManager.ApplyFilter(content, settings);
-                            RUMLFolderManager.ReloadLanguage();
-                        });
-                        StatusMessage = "Перевод " + item.ModName + " от " + item.Author + " успешно сохранён в AppData и активирован!";
-                    }
+                        }
+                    });
+                    StatusMessage = manualMode
+                        ? "Перевод " + item.ModName + " скачан. Нажмите 'Применить настройки' внизу."
+                        : "Перевод " + item.ModName + " от " + item.Author + " успешно сохранён в AppData и активирован!";
                 }
                 catch (Exception ex)
                 {
@@ -555,7 +586,7 @@ namespace RUML
                     {
                         if (File.Exists(tempZip)) File.Delete(tempZip);
                     }
-                    catch { }
+                    catch { /* best-effort temp zip cleanup */ }
 
                     IsBusy = false;
                     CurrentActionItem = "";
@@ -579,15 +610,8 @@ namespace RUML
                 int updatesCount = 0;
                 try
                 {
-                    string fetchUrl = url;
-                    if (!string.IsNullOrEmpty(fetchUrl))
-                    {
-                        string sep = fetchUrl.Contains("?") ? "&" : "?";
-                        fetchUrl += sep + "_t=" + DateTime.UtcNow.Ticks;
-                    }
-                    string json = DownloadStringNoCache(fetchUrl);
-                    List<CloudTranslationItem> parsed = ParseManifestJson(json);
-                    if (parsed.Count > 0)
+                    List<CloudTranslationItem> parsed;
+                    if (TryFetchManifest(url, out parsed))
                     {
                         Items = parsed;
                     }
@@ -637,6 +661,25 @@ namespace RUML
             });
         }
 
+        // Installed + enabled (+ optionally only those with a newer manifest version),
+        // restricted to the author selected in settings for each mod.
+        private static List<CloudTranslationItem> SelectForUpdate(RUMLSettings settings, bool outdatedOnly)
+        {
+            List<CloudTranslationItem> toUpdate = new List<CloudTranslationItem>();
+            for (int i = 0; i < Items.Count; i++)
+            {
+                CloudTranslationItem it = Items[i];
+                if (!it.IsInstalled || !settings.IsModEnabled(it.ModFolder)) continue;
+                if (outdatedOnly && !it.HasUpdate) continue;
+                string selAuthor = settings.GetSelectedAuthor(it.ModFolder);
+                if (string.IsNullOrEmpty(selAuthor) || string.Equals(it.AuthorFolder, selAuthor, StringComparison.OrdinalIgnoreCase))
+                {
+                    toUpdate.Add(it);
+                }
+            }
+            return toUpdate;
+        }
+
         public static void UpdateOutdatedOnlyAsync(ModContentPack content, RUMLSettings settings, Action onComplete = null)
         {
             if (IsBusy || content == null || settings == null) return;
@@ -651,19 +694,7 @@ namespace RUML
                 return;
             }
 
-            List<CloudTranslationItem> toUpdate = new List<CloudTranslationItem>();
-            for (int i = 0; i < Items.Count; i++)
-            {
-                CloudTranslationItem it = Items[i];
-                if (it.IsInstalled && settings.IsModEnabled(it.ModFolder) && it.HasUpdate)
-                {
-                    string selAuthor = settings.GetSelectedAuthor(it.ModFolder);
-                    if (string.IsNullOrEmpty(selAuthor) || string.Equals(it.AuthorFolder, selAuthor, StringComparison.OrdinalIgnoreCase))
-                    {
-                        toUpdate.Add(it);
-                    }
-                }
-            }
+            List<CloudTranslationItem> toUpdate = SelectForUpdate(settings, true);
 
             if (toUpdate.Count == 0)
             {
@@ -689,19 +720,7 @@ namespace RUML
                 return;
             }
 
-            List<CloudTranslationItem> toUpdate = new List<CloudTranslationItem>();
-            for (int i = 0; i < Items.Count; i++)
-            {
-                CloudTranslationItem it = Items[i];
-                if (it.IsInstalled && settings.IsModEnabled(it.ModFolder))
-                {
-                    string selAuthor = settings.GetSelectedAuthor(it.ModFolder);
-                    if (string.IsNullOrEmpty(selAuthor) || string.Equals(it.AuthorFolder, selAuthor, StringComparison.OrdinalIgnoreCase))
-                    {
-                        toUpdate.Add(it);
-                    }
-                }
-            }
+            List<CloudTranslationItem> toUpdate = SelectForUpdate(settings, false);
 
             if (toUpdate.Count == 0)
             {
@@ -744,88 +763,7 @@ namespace RUML
                         }
                         Directory.CreateDirectory(targetDir);
 
-                        // Robust entry-by-entry extraction with Zip Slip and binary payload protection
-                        string canonicalTarget = Path.GetFullPath(targetDir);
-                        if (!canonicalTarget.EndsWith(Path.DirectorySeparatorChar.ToString()))
-                        {
-                            canonicalTarget += Path.DirectorySeparatorChar;
-                        }
-
-                        using (ZipArchive archive = ZipFile.OpenRead(tempZip))
-                        {
-                            for (int e = 0; e < archive.Entries.Count; e++)
-                            {
-                                ZipArchiveEntry entry = archive.Entries[e];
-                                string entryRelPath = entry.FullName.Replace('/', Path.DirectorySeparatorChar).Replace('\\', Path.DirectorySeparatorChar);
-                                string fullDestPath = Path.GetFullPath(Path.Combine(canonicalTarget, entryRelPath));
-
-                                // Security Check 1: Path Traversal (Zip Slip) Protection
-                                if (!fullDestPath.StartsWith(canonicalTarget, StringComparison.OrdinalIgnoreCase))
-                                {
-                                    Log.Error("[RUML Security] Blocked Zip Slip attempt: entry '" + entry.FullName + "' targets outside of target folder!");
-                                    continue;
-                                }
-
-                                // Security Check 2: Disallow executable and binary files in translation packs
-                                string ext = Path.GetExtension(fullDestPath).ToLowerInvariant();
-                                if (ext == ".dll" || ext == ".exe" || ext == ".bat" || ext == ".cmd" || ext == ".ps1" ||
-                                    ext == ".vbs" || ext == ".so" || ext == ".dylib" || ext == ".msi" || ext == ".com" || ext == ".scr")
-                                {
-                                    Log.Error("[RUML Security] Blocked dangerous file in translation pack: '" + entry.FullName + "'");
-                                    continue;
-                                }
-
-                                if (string.IsNullOrEmpty(entry.Name))
-                                {
-                                    if (!Directory.Exists(fullDestPath))
-                                    {
-                                        Directory.CreateDirectory(fullDestPath);
-                                    }
-                                    continue;
-                                }
-
-                                string parentDir = Path.GetDirectoryName(fullDestPath);
-                                if (!string.IsNullOrEmpty(parentDir) && !Directory.Exists(parentDir))
-                                {
-                                    Directory.CreateDirectory(parentDir);
-                                }
-
-                                entry.ExtractToFile(fullDestPath, true);
-                            }
-                        }
-
-                        // Auto-flatten if nested
-                        try
-                        {
-                            string directLanguages = Path.Combine(targetDir, "Languages");
-                            if (!Directory.Exists(directLanguages))
-                            {
-                                string[] subDirs = Directory.GetDirectories(targetDir);
-                                if (subDirs.Length == 1)
-                                {
-                                    string nestedLang = Path.Combine(subDirs[0], "Languages");
-                                    if (Directory.Exists(nestedLang))
-                                    {
-                                        string[] nestedFiles = Directory.GetFiles(subDirs[0]);
-                                        for (int f = 0; f < nestedFiles.Length; f++)
-                                        {
-                                            string dest = Path.Combine(targetDir, Path.GetFileName(nestedFiles[f]));
-                                            if (File.Exists(dest)) File.Delete(dest);
-                                            File.Move(nestedFiles[f], dest);
-                                        }
-                                        string[] nestedFolders = Directory.GetDirectories(subDirs[0]);
-                                        for (int d = 0; d < nestedFolders.Length; d++)
-                                        {
-                                            string dest = Path.Combine(targetDir, Path.GetFileName(nestedFolders[d]));
-                                            if (Directory.Exists(dest)) Directory.Delete(dest, true);
-                                            Directory.Move(nestedFolders[d], dest);
-                                        }
-                                        try { Directory.Delete(subDirs[0], true); } catch { }
-                                    }
-                                }
-                            }
-                        }
-                        catch { }
+                        ExtractPackZip(tempZip, targetDir);
 
                         SaveInstalledMeta(targetDir, item);
                         item.IsInstalled = true;
@@ -840,7 +778,7 @@ namespace RUML
                     }
                     finally
                     {
-                        try { if (File.Exists(tempZip)) File.Delete(tempZip); } catch { }
+                        try { if (File.Exists(tempZip)) File.Delete(tempZip); } catch { /* best-effort temp cleanup */ }
                     }
                 }
 
@@ -852,19 +790,12 @@ namespace RUML
 
                 LongEventHandler.ExecuteWhenFinished(delegate()
                 {
-                    RUMLFolderManager.ApplyFilter(content, settings);
-                    if (settings != null && settings.manualApplyMode)
-                    {
-                        RUMLFolderManager.hasPendingChanges = true;
-                        RefreshLocalState(content);
-                        Messages.Message("RUML: Обновлено " + successCount + " активных переводов. Нажмите 'Применить настройки' для активации в игре.", MessageTypeDefOf.PositiveEvent, false);
-                    }
-                    else
-                    {
-                        RUMLFolderManager.ReloadLanguage();
-                        RefreshLocalState(content);
-                        Messages.Message("RUML: Успешно обновлено " + successCount + " активных переводов!", MessageTypeDefOf.PositiveEvent, false);
-                    }
+                    bool pending = RUMLFolderManager.ApplyAndMarkPending(content, settings);
+                    RefreshLocalState(content);
+                    Messages.Message(pending
+                        ? "RUML: Обновлено " + successCount + " активных переводов. Нажмите 'Применить настройки' для активации в игре."
+                        : "RUML: Успешно обновлено " + successCount + " активных переводов!",
+                        MessageTypeDefOf.PositiveEvent, false);
                     if (onComplete != null)
                     {
                         onComplete();
@@ -918,56 +849,102 @@ namespace RUML
             List<CloudTranslationItem> list = new List<CloudTranslationItem>();
             if (string.IsNullOrEmpty(json)) return list;
 
-            int idx = 0;
-            while (idx < json.Length)
+            try
             {
-                int start = json.IndexOf('{', idx);
-                if (start < 0) break;
-                int end = json.IndexOf('}', start);
-                if (end < 0) break;
-
-                string block = json.Substring(start + 1, end - start - 1);
-                CloudTranslationItem item = new CloudTranslationItem();
-                item.Id = ExtractJsonField(block, "id");
-                item.ModName = ExtractJsonField(block, "modName");
-                item.PackageId = ExtractJsonField(block, "packageId");
-                item.Author = ExtractJsonField(block, "author");
-                item.Language = RUMLFolderManager.NormalizeLanguageName(ExtractJsonField(block, "language"));
-                if (string.IsNullOrEmpty(item.Language)) item.Language = "Russian";
-                item.Version = ExtractJsonField(block, "version");
-                item.Hash = ExtractJsonField(block, "hash");
-                item.DownloadUrl = ExtractJsonField(block, "downloadUrl");
-                item.Description = ExtractJsonField(block, "description");
-                item.TargetFolder = ExtractJsonField(block, "targetFolder");
-                item.ModFolder = ExtractJsonField(block, "modFolder");
-                item.AuthorFolder = ExtractJsonField(block, "authorFolder");
-
-                if (string.IsNullOrEmpty(item.ModFolder)) item.ModFolder = item.ModName;
-                if (string.IsNullOrEmpty(item.AuthorFolder)) item.AuthorFolder = item.Author;
-                if (string.IsNullOrEmpty(item.TargetFolder))
+                using (JsonDocument doc = JsonDocument.Parse(json))
                 {
-                    item.TargetFolder = item.ModFolder + "/" + item.AuthorFolder;
-                }
+                    if (doc.RootElement.ValueKind != JsonValueKind.Array) return list;
+                    foreach (JsonElement el in doc.RootElement.EnumerateArray())
+                    {
+                        if (el.ValueKind != JsonValueKind.Object) continue;
+                        CloudTranslationItem item = new CloudTranslationItem();
+                        item.Id = GetJsonString(el, "id");
+                        item.ModName = GetJsonString(el, "modName");
+                        item.PackageId = GetJsonString(el, "packageId");
+                        item.Author = GetJsonString(el, "author");
+                        item.Language = RUMLFolderManager.NormalizeLanguageName(GetJsonString(el, "language"));
+                        if (string.IsNullOrEmpty(item.Language)) item.Language = "Russian";
+                        item.Version = GetJsonString(el, "version");
+                        item.Hash = GetJsonString(el, "hash");
+                        item.DownloadUrl = GetJsonString(el, "downloadUrl");
+                        item.Description = GetJsonString(el, "description");
+                        item.TargetFolder = GetJsonString(el, "targetFolder");
+                        item.ModFolder = GetJsonString(el, "modFolder");
+                        item.AuthorFolder = GetJsonString(el, "authorFolder");
 
-                if (!string.IsNullOrEmpty(item.ModName) && !string.IsNullOrEmpty(item.DownloadUrl))
-                {
-                    list.Add(item);
-                }
+                        if (string.IsNullOrEmpty(item.ModFolder)) item.ModFolder = item.ModName;
+                        if (string.IsNullOrEmpty(item.AuthorFolder)) item.AuthorFolder = item.Author;
+                        if (string.IsNullOrEmpty(item.TargetFolder))
+                        {
+                            item.TargetFolder = item.ModFolder + "/" + item.AuthorFolder;
+                        }
 
-                idx = end + 1;
+                        if (!string.IsNullOrEmpty(item.ModName) && !string.IsNullOrEmpty(item.DownloadUrl))
+                        {
+                            list.Add(item);
+                        }
+                    }
+                }
+            }
+            catch (Exception jex)
+            {
+                Log.Warning("[RUML] Failed to parse manifest JSON: " + jex.Message);
             }
             return list;
         }
 
-        public static string ExtractJsonField(string block, string key)
+        private static string GetJsonString(JsonElement obj, string key)
         {
-            string pattern = "\"" + key + "\"\\s*:\\s*\"([^\"]*)\"";
-            System.Text.RegularExpressions.Match m = System.Text.RegularExpressions.Regex.Match(block, pattern);
-            if (m.Success && m.Groups.Count > 1)
+            JsonElement value;
+            if (obj.ValueKind == JsonValueKind.Object && obj.TryGetProperty(key, out value) && value.ValueKind == JsonValueKind.String)
             {
-                return m.Groups[1].Value.Trim();
+                return (value.GetString() ?? "").Trim();
             }
             return "";
+        }
+
+        /// <summary>Reads one string field from a whole JSON document text (used for info.json files).</summary>
+        public static string ExtractJsonField(string jsonText, string key)
+        {
+            if (string.IsNullOrEmpty(jsonText)) return "";
+            try
+            {
+                using (JsonDocument doc = JsonDocument.Parse(jsonText))
+                {
+                    return GetJsonString(doc.RootElement, key);
+                }
+            }
+            catch (Exception jex)
+            {
+                Log.Warning("[RUML] Failed to parse JSON while reading field '" + key + "': " + jex.Message);
+                return "";
+            }
+        }
+
+        /// <summary>Numeric segment compare: "1.10.0" &gt; "1.9.0", "1.1" == "1.1.0". Non-numeric segments compare as 0-prefixed digits.</summary>
+        public static int CompareVersions(string a, string b)
+        {
+            if (string.Equals(a, b, StringComparison.OrdinalIgnoreCase)) return 0;
+            string[] pa = (a ?? "").Split('.');
+            string[] pb = (b ?? "").Split('.');
+            int len = Math.Max(pa.Length, pb.Length);
+            for (int i = 0; i < len; i++)
+            {
+                long va = i < pa.Length ? ParseVersionPart(pa[i]) : 0;
+                long vb = i < pb.Length ? ParseVersionPart(pb[i]) : 0;
+                if (va != vb) return va.CompareTo(vb);
+            }
+            return 0;
+        }
+
+        private static long ParseVersionPart(string part)
+        {
+            if (string.IsNullOrEmpty(part)) return 0;
+            int digits = 0;
+            while (digits < part.Length && char.IsDigit(part[digits])) digits++;
+            if (digits == 0) return 0;
+            long value;
+            return long.TryParse(part.Substring(0, digits), out value) ? value : 0;
         }
     }
 }
