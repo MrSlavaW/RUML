@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Reflection;
 using System.Text;
 using System.Text.RegularExpressions;
 using RimWorld;
@@ -86,6 +87,23 @@ namespace RUML
         private static readonly Regex StageNumericRegex = new Regex(@"^([^.]+)\.stages\.([0-9]+)\.(.+)$", RegexOptions.Compiled);
         private static readonly Regex StageNamedRegex = new Regex(@"^([^.]+)\.stages\.([a-zA-Z_][a-zA-Z0-9_]*)\.(.+)$", RegexOptions.Compiled);
 
+        // Phase 6: shared stage helpers (see RUMLLanguageSanitizer.GetStagesList).
+        private static System.Collections.IList GetStagesList(Def def)
+        {
+            HediffDef hd = def as HediffDef;
+            if (hd != null) return hd.stages;
+            ThoughtDef td = def as ThoughtDef;
+            if (td != null) return td.stages;
+            return null;
+        }
+
+        private static string GetStageStringValue(object stage, string fieldName)
+        {
+            if (stage == null) return null;
+            FieldInfo fi = stage.GetType().GetField(fieldName, BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+            return fi != null && fi.FieldType == typeof(string) ? (string)fi.GetValue(stage) : null;
+        }
+
         private static bool CheckDefInjectionTranslated(Type defType, Def currentDef, string suggestedPath, string normalizedPath)
         {
             if (LanguageDatabase.activeLanguage == null || LanguageDatabase.activeLanguage.defInjections == null)
@@ -121,35 +139,15 @@ namespace RUML
                         if (int.TryParse(mNum.Groups[2].Value, out sIdx))
                         {
                             string fName = mNum.Groups[3].Value;
-                            HediffDef hd = currentDef as HediffDef;
-                            if (hd != null && hd.stages != null && sIdx >= 0 && sIdx < hd.stages.Count)
+                            System.Collections.IList stagesList = GetStagesList(currentDef);
+                            if (stagesList != null && sIdx >= 0 && sIdx < stagesList.Count)
                             {
-                                var st = hd.stages[sIdx];
+                                object st = stagesList[sIdx];
                                 if (st != null)
                                 {
-                                    string raw = !string.IsNullOrEmpty(st.untranslatedLabel) ? st.untranslatedLabel : st.label;
-                                    string sLabel = RUMLLanguageSanitizer.SanitizeLabel(raw);
-                                    if (!string.IsNullOrEmpty(sLabel))
-                                    {
-                                        string altKey = dName + ".stages." + sLabel + "." + fName;
-                                        if (pkg.injections.TryGetValue(altKey, out inj))
-                                        {
-                                            if (inj != null && !inj.isPlaceholder && !string.Equals(inj.injection, "TODO", StringComparison.OrdinalIgnoreCase))
-                                            {
-                                                return true;
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                            ThoughtDef td = currentDef as ThoughtDef;
-                            if (td != null && td.stages != null && sIdx >= 0 && sIdx < td.stages.Count)
-                            {
-                                var st = td.stages[sIdx];
-                                if (st != null)
-                                {
-                                    string raw = !string.IsNullOrEmpty(st.untranslatedLabel) ? st.untranslatedLabel : st.label;
-                                    string sLabel = RUMLLanguageSanitizer.SanitizeLabel(raw);
+                                    string raw = GetStageStringValue(st, "untranslatedLabel");
+                                    if (string.IsNullOrEmpty(raw)) raw = GetStageStringValue(st, "label");
+                                    string sLabel = RUMLLanguageSanitizer.SanitizeLabel(raw ?? "");
                                     if (!string.IsNullOrEmpty(sLabel))
                                     {
                                         string altKey = dName + ".stages." + sLabel + "." + fName;
@@ -174,41 +172,18 @@ namespace RUML
                             string sLabel = mNamed.Groups[2].Value;
                             string fName = mNamed.Groups[3].Value;
 
-                            HediffDef hd = currentDef as HediffDef;
-                            if (hd != null && hd.stages != null)
+                            System.Collections.IList stagesList = GetStagesList(currentDef);
+                            if (stagesList != null)
                             {
-                                for (int i = 0; i < hd.stages.Count; i++)
+                                for (int i = 0; i < stagesList.Count; i++)
                                 {
-                                    var st = hd.stages[i];
+                                    object st = stagesList[i];
                                     if (st != null)
                                     {
-                                        bool labelMatches = (!string.IsNullOrEmpty(st.untranslatedLabel) && RUMLLanguageSanitizer.SanitizeLabel(st.untranslatedLabel).Equals(sLabel, StringComparison.OrdinalIgnoreCase)) ||
-                                                            (!string.IsNullOrEmpty(st.label) && RUMLLanguageSanitizer.SanitizeLabel(st.label).Equals(sLabel, StringComparison.OrdinalIgnoreCase));
-                                        if (labelMatches)
-                                        {
-                                            string altKey = dName + ".stages." + i + "." + fName;
-                                            if (pkg.injections.TryGetValue(altKey, out inj))
-                                            {
-                                                if (inj != null && !inj.isPlaceholder && !string.Equals(inj.injection, "TODO", StringComparison.OrdinalIgnoreCase))
-                                                {
-                                                    return true;
-                                                }
-                                            }
-                                            break;
-                                        }
-                                    }
-                                }
-                            }
-                            ThoughtDef td = currentDef as ThoughtDef;
-                            if (td != null && td.stages != null)
-                            {
-                                for (int i = 0; i < td.stages.Count; i++)
-                                {
-                                    var st = td.stages[i];
-                                    if (st != null)
-                                    {
-                                        bool labelMatches = (!string.IsNullOrEmpty(st.untranslatedLabel) && RUMLLanguageSanitizer.SanitizeLabel(st.untranslatedLabel).Equals(sLabel, StringComparison.OrdinalIgnoreCase)) ||
-                                                            (!string.IsNullOrEmpty(st.label) && RUMLLanguageSanitizer.SanitizeLabel(st.label).Equals(sLabel, StringComparison.OrdinalIgnoreCase));
+                                        string stUntrans = GetStageStringValue(st, "untranslatedLabel");
+                                        string stLabel = GetStageStringValue(st, "label");
+                                        bool labelMatches = (!string.IsNullOrEmpty(stUntrans) && RUMLLanguageSanitizer.SanitizeLabel(stUntrans).Equals(sLabel, StringComparison.OrdinalIgnoreCase)) ||
+                                                            (!string.IsNullOrEmpty(stLabel) && RUMLLanguageSanitizer.SanitizeLabel(stLabel).Equals(sLabel, StringComparison.OrdinalIgnoreCase));
                                         if (labelMatches)
                                         {
                                             string altKey = dName + ".stages." + i + "." + fName;

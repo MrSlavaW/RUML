@@ -57,23 +57,14 @@ namespace RUML
                         string fieldName = match.Groups[3].Value;
 
                         string stageLabel = null;
-                        if (isHediff)
+                        Def stageDef = isHediff
+                            ? (Def)DefDatabase<HediffDef>.GetNamedSilentFail(defName)
+                            : (Def)DefDatabase<ThoughtDef>.GetNamedSilentFail(defName);
+                        System.Collections.IList stageList = stageDef != null ? GetStagesList(stageDef) : null;
+                        if (stageList != null && stageIndex >= 0 && stageIndex < stageList.Count)
                         {
-                            HediffDef hediff = DefDatabase<HediffDef>.GetNamedSilentFail(defName);
-                            if (hediff != null && hediff.stages != null && stageIndex >= 0 && stageIndex < hediff.stages.Count)
-                            {
-                                HediffStage stage = hediff.stages[stageIndex];
-                                if (stage != null) stageLabel = stage.label;
-                            }
-                        }
-                        else if (isThought)
-                        {
-                            ThoughtDef thought = DefDatabase<ThoughtDef>.GetNamedSilentFail(defName);
-                            if (thought != null && thought.stages != null && stageIndex >= 0 && stageIndex < thought.stages.Count)
-                            {
-                                ThoughtStage stage = thought.stages[stageIndex];
-                                if (stage != null) stageLabel = stage.label;
-                            }
+                            object stage = stageList[stageIndex];
+                            if (stage != null) stageLabel = GetStringFieldValue(stage, "label");
                         }
 
                         if (string.IsNullOrEmpty(stageLabel)) continue;
@@ -348,29 +339,34 @@ namespace RUML
                     string stageIdent = stageSub.Substring(0, lastDot);
                     string stageField = stageSub.Substring(lastDot + 1);
 
-                    // HediffDef stages
-                    HediffDef hd = targetDef as HediffDef;
-                    if (hd != null && hd.stages != null)
+                    // Unified stage handling for HediffDef/ThoughtDef (phase 6). Differences
+                    // vs the old duplicated blocks: ThoughtStage.description now goes through
+                    // the same reflection path (equivalent), and cachedLabelCap is reset for
+                    // both stage types (previously only ThoughtStage was reset).
+                    System.Collections.IList stagesList = GetStagesList(targetDef);
+                    if (stagesList != null)
                     {
-                        HediffStage matchedStage = null;
-                        int sIdx;
+                        object matchedStage = null;
                         int matchedIndex = -1;
-                        if (int.TryParse(stageIdent, out sIdx) && sIdx >= 0 && sIdx < hd.stages.Count)
+                        int sIdx;
+                        if (int.TryParse(stageIdent, out sIdx) && sIdx >= 0 && sIdx < stagesList.Count)
                         {
-                            matchedStage = hd.stages[sIdx];
+                            matchedStage = stagesList[sIdx];
                             matchedIndex = sIdx;
                         }
                         else
                         {
-                            for (int i = 0; i < hd.stages.Count; i++)
+                            for (int i = 0; i < stagesList.Count; i++)
                             {
-                                var st = hd.stages[i];
+                                object st = stagesList[i];
                                 if (st == null) continue;
-                                string raw = !string.IsNullOrEmpty(st.untranslatedLabel) ? st.untranslatedLabel : st.label;
+                                string stLabel = GetStringFieldValue(st, "label");
+                                string stUntrans = GetStringFieldValue(st, "untranslatedLabel");
+                                string raw = !string.IsNullOrEmpty(stUntrans) ? stUntrans : stLabel;
                                 string sLabel = SanitizeLabel(raw);
                                 if (string.Equals(sLabel, stageIdent, StringComparison.OrdinalIgnoreCase) ||
-                                    string.Equals(st.label, stageIdent, StringComparison.OrdinalIgnoreCase) ||
-                                    string.Equals(st.untranslatedLabel, stageIdent, StringComparison.OrdinalIgnoreCase))
+                                    string.Equals(stLabel, stageIdent, StringComparison.OrdinalIgnoreCase) ||
+                                    string.Equals(stUntrans, stageIdent, StringComparison.OrdinalIgnoreCase))
                                 {
                                     matchedStage = st;
                                     matchedIndex = i;
@@ -383,16 +379,17 @@ namespace RUML
                         {
                             if (stageField == "label")
                             {
-                                if (string.IsNullOrEmpty(matchedStage.untranslatedLabel))
+                                if (string.IsNullOrEmpty(GetStringFieldValue(matchedStage, "untranslatedLabel")))
                                 {
-                                    matchedStage.untranslatedLabel = matchedStage.label;
+                                    SetStringFieldValue(matchedStage, "untranslatedLabel", GetStringFieldValue(matchedStage, "label"));
                                 }
-                                matchedStage.label = val;
+                                SetStringFieldValue(matchedStage, "label", val);
+                                ResetCachedLabelCap(matchedStage);
                                 applied = true;
                             }
                             else
                             {
-                                FieldInfo fi = GetFieldRecursive(typeof(HediffStage), stageField);
+                                FieldInfo fi = GetFieldRecursive(matchedStage.GetType(), stageField);
                                 if (fi != null && fi.FieldType == typeof(string))
                                 {
                                     fi.SetValue(matchedStage, val);
@@ -402,76 +399,8 @@ namespace RUML
 
                             if (registerInPackage)
                             {
-                                EnsurePackageRegistration(lang, defType, defName, matchedIndex, matchedStage.untranslatedLabel ?? matchedStage.label, stageField, val);
-                            }
-                        }
-                    }
-
-                    // ThoughtDef stages
-                    ThoughtDef td = targetDef as ThoughtDef;
-                    if (td != null && td.stages != null)
-                    {
-                        ThoughtStage matchedStage = null;
-                        int sIdx;
-                        int matchedIndex = -1;
-                        if (int.TryParse(stageIdent, out sIdx) && sIdx >= 0 && sIdx < td.stages.Count)
-                        {
-                            matchedStage = td.stages[sIdx];
-                            matchedIndex = sIdx;
-                        }
-                        else
-                        {
-                            for (int i = 0; i < td.stages.Count; i++)
-                            {
-                                var st = td.stages[i];
-                                if (st == null) continue;
-                                string raw = !string.IsNullOrEmpty(st.untranslatedLabel) ? st.untranslatedLabel : st.label;
-                                string sLabel = SanitizeLabel(raw);
-                                if (string.Equals(sLabel, stageIdent, StringComparison.OrdinalIgnoreCase) ||
-                                    string.Equals(st.label, stageIdent, StringComparison.OrdinalIgnoreCase) ||
-                                    string.Equals(st.untranslatedLabel, stageIdent, StringComparison.OrdinalIgnoreCase))
-                                {
-                                    matchedStage = st;
-                                    matchedIndex = i;
-                                    break;
-                                }
-                            }
-                        }
-
-                        if (matchedStage != null)
-                        {
-                            if (stageField == "label")
-                            {
-                                if (string.IsNullOrEmpty(matchedStage.untranslatedLabel))
-                                {
-                                    matchedStage.untranslatedLabel = matchedStage.label;
-                                }
-                                matchedStage.label = val;
-                                FieldInfo tCap = GetFieldRecursive(typeof(ThoughtStage), "cachedLabelCap");
-                                if (tCap != null)
-                                {
-                                    tCap.SetValue(matchedStage, null);
-                                }
-                                applied = true;
-                            }
-                            else if (stageField == "description")
-                            {
-                                matchedStage.description = val;
-                                applied = true;
-                            }
-                            else
-                            {
-                                FieldInfo fi = GetFieldRecursive(typeof(ThoughtStage), stageField);
-                                if (fi != null && fi.FieldType == typeof(string))
-                                {
-                                    fi.SetValue(matchedStage, val);
-                                    applied = true;
-                                }
-                            }
-
-                            if (registerInPackage)
-                            {
-                                EnsurePackageRegistration(lang, defType, defName, matchedIndex, matchedStage.untranslatedLabel ?? matchedStage.label, stageField, val);
+                                string stageLabelForKey = GetStringFieldValue(matchedStage, "untranslatedLabel") ?? GetStringFieldValue(matchedStage, "label");
+                                EnsurePackageRegistration(lang, defType, defName, matchedIndex, stageLabelForKey, stageField, val);
                             }
                         }
                     }
@@ -486,11 +415,7 @@ namespace RUML
                     fi.SetValue(targetDef, val);
                     if (fieldPath == "label")
                     {
-                        FieldInfo capFi = GetFieldRecursive(typeof(Def), "cachedLabelCap");
-                        if (capFi != null)
-                        {
-                            capFi.SetValue(targetDef, default(TaggedString));
-                        }
+                        ResetCachedLabelCap(targetDef);
                     }
                     applied = true;
                 }
@@ -525,11 +450,7 @@ namespace RUML
                         {
                             t.untranslatedLabel = t.label;
                         }
-                        FieldInfo capFi = GetFieldRecursive(typeof(Tool), "cachedLabelCap");
-                        if (capFi != null)
-                        {
-                            capFi.SetValue(t, null);
-                        }
+                        ResetCachedLabelCap(t);
                     }
                     return true;
                 }
@@ -689,6 +610,40 @@ namespace RUML
                 inj.injected = true;
                 pkg.injections[key] = inj;
             }
+        }
+
+        // Phase 6: shared stage helpers. HediffDef/ThoughtDef stage lists both behave as
+        // IList of objects with label/untranslatedLabel string fields.
+        private static System.Collections.IList GetStagesList(Def def)
+        {
+            HediffDef hd = def as HediffDef;
+            if (hd != null) return hd.stages;
+            ThoughtDef td = def as ThoughtDef;
+            if (td != null) return td.stages;
+            return null;
+        }
+
+        private static string GetStringFieldValue(object obj, string fieldName)
+        {
+            if (obj == null) return null;
+            FieldInfo fi = GetFieldRecursive(obj.GetType(), fieldName);
+            return fi != null && fi.FieldType == typeof(string) ? (string)fi.GetValue(obj) : null;
+        }
+
+        private static void SetStringFieldValue(object obj, string fieldName, string val)
+        {
+            if (obj == null) return;
+            FieldInfo fi = GetFieldRecursive(obj.GetType(), fieldName);
+            if (fi != null && fi.FieldType == typeof(string)) fi.SetValue(obj, val);
+        }
+
+        private static void ResetCachedLabelCap(object obj)
+        {
+            if (obj == null) return;
+            FieldInfo capFi = GetFieldRecursive(obj.GetType(), "cachedLabelCap");
+            if (capFi == null) return;
+            object defaultValue = capFi.FieldType.IsValueType ? Activator.CreateInstance(capFi.FieldType) : null;
+            capFi.SetValue(obj, defaultValue);
         }
 
         public static FieldInfo GetFieldRecursive(Type t, string name)
