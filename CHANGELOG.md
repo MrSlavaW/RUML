@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.2] - 2026-12-14
+
+Internal refactoring, phase 2 (localization):
+- All hardcoded UI strings moved to Keyed localization (English/Russian, 168 keys with full parity): cloud status messages, in-game notifications, tooltips, the auditor report export, and the settings category name. English players no longer see Russian fallback text anywhere in the RUML window.
+- Removed 124 `CanTranslate()` fallback ternaries — keys are guaranteed by parity and validated; a missing key now surfaces instead of silently falling back to Russian.
+- Removed 5 dead keys; `RUML_Installed` and `RUML_MsgTranslationsApplied` are now actually used instead of hardcoded duplicates.
+- Russian texts are unchanged; English texts are translations of the same strings.
+
 ## [2.0.1] - 2026-12-14
 
 Internal refactoring, phase 1 (no feature changes):
