@@ -1,3 +1,14 @@
+# Agent & IDE configurations (never commit to mod repo)
+.agents/
+.agent/
+_agents/
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userprefs
+
 # System & OS junk
 Thumbs.db
 ehthumbs.db
@@ -14,11 +25,12 @@ __pycache__/
 *.tmp
 *.bak
 *.swp
-.vscode/
-.idea/
+
 # .NET / Build temp
 bin/
 obj/
-*.suo
-*.user
-*.userprefs
+
+# Game dumps, decompiles & secrets
+*_decomp/
+*dump*
+.env
