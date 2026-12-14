@@ -37,12 +37,26 @@ namespace RUML
             Log.Error("[RUML] ModContentPack.foldersToLoadDescendingOrder not found - translation folder filter is DISABLED. The game may have renamed this private field.");
         }
         public static bool hasPendingChanges = false;
+
+        /// <summary>Settings of the running RUML mod, registered by the RUMLMod ctor.
+        /// Replaces per-call LoadedModManager.GetMod lookups (refactoring phase 3).</summary>
+        public static RUMLSettings CurrentSettings;
+
+        /// <summary>Raised when installed-translation or catalog state changes; UI caches
+        /// subscribe instead of managers calling RUMLMod directly (cycle broken, phase 3).</summary>
+        public static event Action Changed;
+
+        public static void RaiseChanged()
+        {
+            Action handler = Changed;
+            if (handler != null) handler();
+        }
         private static List<InstalledModItem> cachedInstalledMods = null;
 
         public static void InvalidateCache()
         {
             cachedInstalledMods = null;
-            RUMLMod.InvalidateAuditCache();
+            RaiseChanged();
         }
 
         public static string NormalizeLanguageName(string lang)
@@ -105,13 +119,9 @@ namespace RUML
         {
             try
             {
-                if (LoadedModManager.GetMod<RUMLMod>() != null)
+                if (CurrentSettings != null && !string.IsNullOrEmpty(CurrentSettings.targetLanguage) && !CurrentSettings.targetLanguage.Equals("auto", StringComparison.OrdinalIgnoreCase))
                 {
-                    RUMLSettings settings = LoadedModManager.GetMod<RUMLMod>().GetSettings<RUMLSettings>();
-                    if (settings != null && !string.IsNullOrEmpty(settings.targetLanguage) && !settings.targetLanguage.Equals("auto", StringComparison.OrdinalIgnoreCase))
-                    {
-                        return NormalizeLanguageName(settings.targetLanguage);
-                    }
+                    return NormalizeLanguageName(CurrentSettings.targetLanguage);
                 }
             }
             catch (Exception ex)

@@ -55,7 +55,7 @@ namespace RUML
         {
             cachedAvailableLanguages = null;
             cachedAuthorCounts = null;
-            RUMLMod.InvalidateAuditCache();
+            RUMLFolderManager.RaiseChanged();
         }
 
         // net10: the legacy web download APIs are obsolete (SYSLIB0014). Every call site runs on a

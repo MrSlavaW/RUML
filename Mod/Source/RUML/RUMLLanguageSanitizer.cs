@@ -180,7 +180,7 @@ namespace RUML
                 if (Directory.Exists(extDir))
                 {
                     List<InstalledModItem> installed = RUMLFolderManager.GetAllInstalledMods();
-                    RUMLSettings settings = LoadedModManager.GetMod<RUMLMod>() != null ? LoadedModManager.GetMod<RUMLMod>().GetSettings<RUMLSettings>() : null;
+                    RUMLSettings settings = RUMLFolderManager.CurrentSettings;
 
                     for (int i = 0; i < installed.Count; i++)
                     {
