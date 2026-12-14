@@ -167,7 +167,9 @@ namespace RUML
             // Row 4: Status count
             Rect statusRect = new Rect(inRect.x, inRect.y + 90f, inRect.width, 20f);
             int selectedCount = state.Settings.auditSelectedPackageIds != null ? state.Settings.auditSelectedPackageIds.Count : 0;
-            string statusSelectedText = (string)"RUML_AuditStatusSelected".Translate("<color=cyan>" + selectedCount + "</color>", "<color=white>" + running.Count + "</color>", "<color=#80D0FF>" + state.cachedAuditFilteredRows.Count + "</color>");
+            string statusSelectedText = state.auditRunning
+                ? "<color=yellow>" + (string)"RUML_StatusAuditing".Translate() + "</color>"
+                : (string)"RUML_AuditStatusSelected".Translate("<color=cyan>" + selectedCount + "</color>", "<color=white>" + running.Count + "</color>", "<color=#80D0FF>" + state.cachedAuditFilteredRows.Count + "</color>");
             Widgets.Label(statusRect, statusSelectedText);
 
             // Row 5: Scrollable Active Mods Checkbox List
@@ -244,10 +246,12 @@ namespace RUML
             Color oldCol = GUI.color;
             GUI.color = RUMLUI.ColorAccentGreen;
             string btnText = (string)"RUML_RunAudit".Translate(selectedCount);
+            GUI.enabled = !state.auditRunning;
             if (Widgets.ButtonText(bottomRect, btnText))
             {
                 RunAuditAsync(state, true);
             }
+            GUI.enabled = true;
             GUI.color = oldCol;
         }
 
@@ -280,7 +284,18 @@ namespace RUML
                     if (reports != null)
                     {
                         state.lastAuditReports = reports;
-                        if (switchToResults) state.auditSubTab = 1;
+                        if (switchToResults)
+                        {
+                            state.auditSubTab = 1;
+                        }
+                        else
+                        {
+                            Messages.Message((string)"RUML_MsgAuditDone".Translate(), MessageTypeDefOf.PositiveEvent, false);
+                        }
+                    }
+                    else
+                    {
+                        Messages.Message((string)"RUML_MsgAuditFailed".Translate(), MessageTypeDefOf.RejectInput, false);
                     }
                 });
             });
@@ -353,10 +368,12 @@ namespace RUML
                 }
             }
             string repAuditText = (string)"RUML_RepeatAudit".Translate();
+            GUI.enabled = !state.auditRunning;
             if (Widgets.ButtonText(new Rect(actRow.x + (actW + 10f) * 2, actRow.y, actW, 30f), repAuditText))
             {
                 RunAuditAsync(state, false);
             }
+            GUI.enabled = true;
             string backModsText = (string)"RUML_BackToMods".Translate();
             if (Widgets.ButtonText(new Rect(actRow.x + (actW + 10f) * 3, actRow.y, actW, 30f), backModsText))
             {

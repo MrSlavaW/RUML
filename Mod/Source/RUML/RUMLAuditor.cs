@@ -387,16 +387,48 @@ namespace RUML
             // -------------------------------------------------------------
             if (LanguageDatabase.defaultLanguage != null && LanguageDatabase.defaultLanguage.keyedReplacements != null)
             {
-                foreach (KeyValuePair<ModContentPack, ModAuditReport> packEntry in reportsByPack)
+                // Single pass over all keyed replacements, routed to the owning mod by
+                // longest folder-prefix match (phase 4.1 hotfix: previously every key was
+                // scanned once per targeted mod with Path.GetFullPath each time, which made
+                // audits of hundreds of selected mods take minutes of silent background work).
+                List<KeyValuePair<string, ModAuditReport>> prefixToReport = new List<KeyValuePair<string, ModAuditReport>>();
+                foreach (KeyValuePair<ModContentPack, List<string>> packPrefixes in keyedFolderPrefixes)
                 {
-                    ModAuditReport rep = packEntry.Value;
-                    List<string> folderPrefixes = keyedFolderPrefixes[packEntry.Key];
-                    foreach (KeyValuePair<string, LoadedLanguage.KeyedReplacement> kv in LanguageDatabase.defaultLanguage.keyedReplacements)
+                    ModAuditReport ownerReport = reportsByPack[packPrefixes.Key];
+                    foreach (string prefix in packPrefixes.Value)
                     {
-                        LoadedLanguage.KeyedReplacement kr = kv.Value;
-                        if (kr == null || string.IsNullOrEmpty(kr.key)) continue;
+                        prefixToReport.Add(new KeyValuePair<string, ModAuditReport>(prefix, ownerReport));
+                    }
+                }
+                prefixToReport.Sort(delegate(KeyValuePair<string, ModAuditReport> a, KeyValuePair<string, ModAuditReport> b)
+                {
+                    return b.Key.Length.CompareTo(a.Key.Length);
+                });
 
-                        if (!BelongsToMod(kr.fileSourceFullPath, folderPrefixes)) continue;
+                foreach (KeyValuePair<string, LoadedLanguage.KeyedReplacement> kv in LanguageDatabase.defaultLanguage.keyedReplacements)
+                {
+                    LoadedLanguage.KeyedReplacement kr = kv.Value;
+                    if (kr == null || string.IsNullOrEmpty(kr.key)) continue;
+
+                    string normPath;
+                    try
+                    {
+                        normPath = Path.GetFullPath(kr.fileSourceFullPath);
+                    }
+                    catch
+                    {
+                        continue;
+                    }
+                    ModAuditReport rep = null;
+                    foreach (KeyValuePair<string, ModAuditReport> pe in prefixToReport)
+                    {
+                        if (normPath.StartsWith(pe.Key, StringComparison.OrdinalIgnoreCase))
+                        {
+                            rep = pe.Value;
+                            break;
+                        }
+                    }
+                    if (rep == null) continue;
 
                         string engVal = kr.value != null ? kr.value.Trim() : "";
                         if (string.IsNullOrEmpty(engVal) || engVal.Length <= 1) continue;
@@ -453,7 +485,6 @@ namespace RUML
                             rep.MissingList.Add(entry);
                             rep.DetailedMissingKeyed.Add(new MissingKeyedItem { Key = kr.key, EnglishValue = engVal, FileSource = fName });
                         }
-                    }
                 }
             }
 
@@ -514,21 +545,6 @@ namespace RUML
                 foreach (string folder in mod.foldersToLoadDescendingOrder) addPrefix(folder);
             }
             return prefixes;
-        }
-
-        private static bool BelongsToMod(string filePath, List<string> folderPrefixes)
-        {
-            if (string.IsNullOrEmpty(filePath) || folderPrefixes == null) return false;
-            try
-            {
-                string normPath = Path.GetFullPath(filePath);
-                foreach (string prefix in folderPrefixes)
-                {
-                    if (normPath.StartsWith(prefix, StringComparison.OrdinalIgnoreCase)) return true;
-                }
-            }
-            catch { /* per-key guard: malformed paths simply do not belong to the mod */ }
-            return false;
         }
 
         public static bool ContainsCyrillic(string text)
