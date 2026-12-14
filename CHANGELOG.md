@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.2.0] - 2026-12-15
+
+Internal refactoring, phase 6 (stage handling), and phase 7 outcome:
+- Hediff/Thought stage handling unified behind shared helpers (`GetStagesList`, string-field get/set, `ResetCachedLabelCap`) in both the sanitizer and the auditor — four duplicated stage-resolution blocks removed. Two deliberate micro-differences vs the old code: `ThoughtStage.description` now goes through the same reflection path as everything else (equivalent), and `cachedLabelCap` is now reset for Hediff stages too (previously only Thought stages).
+- Phase 7 spike (replacing direct injection + disk rescan with the vanilla language pipeline) was attempted but could not be measured: test launches stall in `ModLister` metadata validation while RimStack holds the workshop folder. Static evidence from the decompiled 1.7 `Verse.LoadedLanguage` shows `AllDirectories` is a live getter over `RunningMods × foldersToLoadDescendingOrder`, so vanilla `LoadData()` does rescan external folders on reload — but startup timing (language load vs RUML ctor) remains unproven without a sentinel run. The disk-rescan fallback is therefore **retained** until the spike can be measured with RimStack closed; no pipeline behavior changes in this release.
+
 ## [2.1.2] - 2026-12-15
 
 Internal refactoring, phase 5 (translation detector):
