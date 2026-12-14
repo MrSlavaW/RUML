@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.IO.Compression;
-using System.Net;
+using System.Net.Http;
 using System.Text;
 using System.Threading;
 using RimWorld;
@@ -55,6 +55,44 @@ namespace RUML
             cachedAvailableLanguages = null;
             cachedAuthorCounts = null;
             RUMLMod.InvalidateAuditCache();
+        }
+
+        // net10: the legacy web download APIs are obsolete (SYSLIB0014). Every call site runs on a
+        // ThreadPool thread (no SynchronizationContext), so blocking on HttpClient here is safe.
+        private static string DownloadStringNoCache(string uri)
+        {
+            using (HttpClient client = new HttpClient())
+            {
+                client.DefaultRequestHeaders.CacheControl = new System.Net.Http.Headers.CacheControlHeaderValue { NoCache = true };
+                client.DefaultRequestHeaders.Pragma.ParseAdd("no-cache");
+                return client.GetStringAsync(uri).GetAwaiter().GetResult();
+            }
+        }
+
+        private static void DownloadFileWithProgress(string uri, string destPath, bool reportProgress)
+        {
+            using (HttpClient client = new HttpClient())
+            using (HttpResponseMessage resp = client.GetAsync(uri, HttpCompletionOption.ResponseHeadersRead).GetAwaiter().GetResult())
+            {
+                resp.EnsureSuccessStatusCode();
+                long? totalLength = resp.Content.Headers.ContentLength;
+                using (Stream src = resp.Content.ReadAsStreamAsync().GetAwaiter().GetResult())
+                using (FileStream dst = new FileStream(destPath, FileMode.Create, FileAccess.Write))
+                {
+                    byte[] buffer = new byte[81920];
+                    long totalRead = 0;
+                    int read;
+                    while ((read = src.Read(buffer, 0, buffer.Length)) > 0)
+                    {
+                        dst.Write(buffer, 0, read);
+                        totalRead += read;
+                        if (reportProgress && totalLength.HasValue && totalLength.Value > 0)
+                        {
+                            DownloadPercent = (float)totalRead * 100f / totalLength.Value;
+                        }
+                    }
+                }
+            }
         }
 
         public static List<string> GetAvailableLanguages()
@@ -310,30 +348,23 @@ namespace RUML
             {
                 try
                 {
-                    ServicePointManager.SecurityProtocol = (SecurityProtocolType)3072 | (SecurityProtocolType)768 | SecurityProtocolType.Tls;
-                    using (WebClient client = new WebClient())
+                    string fetchUrl = url;
+                    if (!string.IsNullOrEmpty(fetchUrl))
                     {
-                        client.Encoding = Encoding.UTF8;
-                        string fetchUrl = url;
-                        if (!string.IsNullOrEmpty(fetchUrl))
-                        {
-                            string sep = fetchUrl.Contains("?") ? "&" : "?";
-                            fetchUrl += sep + "_t=" + DateTime.UtcNow.Ticks;
-                        }
-                        client.Headers[HttpRequestHeader.CacheControl] = "no-cache";
-                        client.Headers[HttpRequestHeader.Pragma] = "no-cache";
-                        string json = client.DownloadString(fetchUrl);
-                        List<CloudTranslationItem> parsed = ParseManifestJson(json);
-                        if (parsed.Count > 0)
-                        {
-                            Items = parsed;
-                            InvalidateCache();
-                            StatusMessage = "Успешно загружено " + Items.Count + " переводов из каталога GitHub.";
-                        }
-                        else
-                        {
-                            StatusMessage = "Манифест пуст или не содержит переводов.";
-                        }
+                        string sep = fetchUrl.Contains("?") ? "&" : "?";
+                        fetchUrl += sep + "_t=" + DateTime.UtcNow.Ticks;
+                    }
+                    string json = DownloadStringNoCache(fetchUrl);
+                    List<CloudTranslationItem> parsed = ParseManifestJson(json);
+                    if (parsed.Count > 0)
+                    {
+                        Items = parsed;
+                        InvalidateCache();
+                        StatusMessage = "Успешно загружено " + Items.Count + " переводов из каталога GitHub.";
+                    }
+                    else
+                    {
+                        StatusMessage = "Манифест пуст или не содержит переводов.";
                     }
                 }
                 catch (Exception ex)
@@ -374,15 +405,7 @@ namespace RUML
                 string tempZip = Path.Combine(Path.GetTempPath(), "RUML_" + safeName + "_" + Guid.NewGuid().ToString("N") + ".zip");
                 try
                 {
-                    ServicePointManager.SecurityProtocol = (SecurityProtocolType)3072 | (SecurityProtocolType)768 | SecurityProtocolType.Tls;
-                    using (WebClient client = new WebClient())
-                    {
-                        client.DownloadProgressChanged += delegate(object sender, DownloadProgressChangedEventArgs e)
-                        {
-                            DownloadPercent = e.ProgressPercentage;
-                        };
-                        client.DownloadFile(new Uri(item.DownloadUrl), tempZip);
-                    }
+                    DownloadFileWithProgress(item.DownloadUrl, tempZip, true);
 
                     StatusMessage = "Распаковка перевода в AppData...";
                     string extDir = RUMLFolderManager.GetExternalTranslationsDir();
@@ -556,24 +579,17 @@ namespace RUML
                 int updatesCount = 0;
                 try
                 {
-                    ServicePointManager.SecurityProtocol = (SecurityProtocolType)3072 | (SecurityProtocolType)768 | SecurityProtocolType.Tls;
-                    using (WebClient client = new WebClient())
+                    string fetchUrl = url;
+                    if (!string.IsNullOrEmpty(fetchUrl))
                     {
-                        client.Encoding = Encoding.UTF8;
-                        string fetchUrl = url;
-                        if (!string.IsNullOrEmpty(fetchUrl))
-                        {
-                            string sep = fetchUrl.Contains("?") ? "&" : "?";
-                            fetchUrl += sep + "_t=" + DateTime.UtcNow.Ticks;
-                        }
-                        client.Headers[HttpRequestHeader.CacheControl] = "no-cache";
-                        client.Headers[HttpRequestHeader.Pragma] = "no-cache";
-                        string json = client.DownloadString(fetchUrl);
-                        List<CloudTranslationItem> parsed = ParseManifestJson(json);
-                        if (parsed.Count > 0)
-                        {
-                            Items = parsed;
-                        }
+                        string sep = fetchUrl.Contains("?") ? "&" : "?";
+                        fetchUrl += sep + "_t=" + DateTime.UtcNow.Ticks;
+                    }
+                    string json = DownloadStringNoCache(fetchUrl);
+                    List<CloudTranslationItem> parsed = ParseManifestJson(json);
+                    if (parsed.Count > 0)
+                    {
+                        Items = parsed;
                     }
                     RefreshLocalState(content);
                     for (int i = 0; i < Items.Count; i++)
@@ -719,11 +735,7 @@ namespace RUML
                     string tempZip = Path.Combine(Path.GetTempPath(), "RUML_upd_" + safeName + "_" + Guid.NewGuid().ToString("N") + ".zip");
                     try
                     {
-                        ServicePointManager.SecurityProtocol = (SecurityProtocolType)3072 | (SecurityProtocolType)768 | SecurityProtocolType.Tls;
-                        using (WebClient client = new WebClient())
-                        {
-                            client.DownloadFile(new Uri(item.DownloadUrl), tempZip);
-                        }
+                        DownloadFileWithProgress(item.DownloadUrl, tempZip, false);
 
                         string targetDir = Path.Combine(Path.Combine(extDir, item.ModFolder), item.AuthorFolder);
                         if (Directory.Exists(targetDir))

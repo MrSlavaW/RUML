@@ -1,4 +1,4 @@
-// RimWorld Version: 1.6 | .NET Framework: 4.7.2/4.8
+// RimWorld Version: 1.7 | Target Framework: net10.0 (WaylithClr)
 using System;
 using System.Collections.Generic;
 using System.IO;

@@ -347,7 +347,7 @@ namespace RUML
                 originalFolders = new List<string>(currentFolders);
             }
 
-            // Always keep core mod root folder (e.g. RUML and version subfolders 1.5, 1.6)
+            // Always keep core mod root folder (e.g. RUML root and the 1.7 version subfolder)
             List<string> filtered = new List<string>();
             string rootNorm = (content.RootDir ?? "").Replace('\\', '/').TrimEnd('/');
             foreach (string folder in originalFolders)
