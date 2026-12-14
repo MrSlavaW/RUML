@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: {0}: downed -->
+	<PA.CannotOpenSeedBundleDowned>{0}: сбит с ног</PA.CannotOpenSeedBundleDowned>
+	<!-- EN: {0}: cannot reach -->
+	<PA.CannotOpenSeedBundleUnreachable>{0}: не может дойти</PA.CannotOpenSeedBundleUnreachable>
+	<!-- EN: {0} already collected -->
+	<PA.CropAlreadyUnlocked>{0} уже получено</PA.CropAlreadyUnlocked>
+	<!-- EN: {0} is not collected yet. -->
+	<PA.CropIsNotUnlocked>{0} ещё не получено.</PA.CropIsNotUnlocked>
+	<!-- EN: {0} seeds! -->
+	<PA.CropUnlocked>Семена {0}!</PA.CropUnlocked>
+	<!-- EN: The bundle contained a host of seeds, enough to sustain a {0} farm! Your faction can now grow {0}. -->
+	<PA.CropUnlockedDesc>Связка содержала множество семян, достаточно для фермы {0}! Ваша фракция теперь может выращивать {0}.</PA.CropUnlockedDesc>
+	<!-- EN: No colonists can open this seed bundle. -->
+	<PA.NoColonistsCanOpenSeedBundle>Никто из колонистов не может открыть эту связку семян.</PA.NoColonistsCanOpenSeedBundle>
+	<!-- EN: Nothing sowing. Click for menu. -->
+	<PA.NothingToSowYet>Пока ничего не посеяно. Нажмите для меню.</PA.NothingToSowYet>
+	<!-- EN: Craft a {0} seed bundle from {1} {2}. -->
+	<PA.RecipeDescriptionCraftSeedBundleFrom>Создать связку семян {0} из {1} {2}.</PA.RecipeDescriptionCraftSeedBundleFrom>
+	<!-- EN: Packing {0} seeds. -->
+	<PA.RecipeJobStringPackingSeeds>Упаковывает семена {0}.</PA.RecipeJobStringPackingSeeds>
+	<!-- EN: Package {0} seed bundle -->
+	<PA.RecipeLabelMakeSeedBundle>Упаковать связку семян {0}</PA.RecipeLabelMakeSeedBundle>
+	<!-- EN: Start with seed bundles -->
+	<PA.ScenPart_StartingSeeds>Начать со связками семян</PA.ScenPart_StartingSeeds>
+	<!-- EN: A bundle of seeds for {0}. Opening this seed bundle will allow the crop to be planted by your faction. -->
+	<PA.SeedBundleDescriptionBundleOfSeedsForCrop>Связка семян для {0}. Открытие этой связки позволит вашей фракции сажать эту культуру.</PA.SeedBundleDescriptionBundleOfSeedsForCrop>
+	<!-- EN: This bundle lets you permanently unlock a designated crop for use in your growing areas. For it to unlock, you must open the bundle. -->
+	<PA.SeedBundleFirstSelectTip>Эта связка позволяет навсегда открыть заданную культуру для использования в ваших зонах выращивания. Чтобы она открылась, вы должны открыть связку.</PA.SeedBundleFirstSelectTip>
+	<!-- EN: Seed bundle ingredient count: {0} -->
+	<PA.SeedBundleIngredientCount>Количество ингредиентов связки семян: {0}</PA.SeedBundleIngredientCount>
+	<!-- EN: {0} seed bundle -->
+	<PA.SeedBundleLabelSeedBundle>связка семян {0}</PA.SeedBundleLabelSeedBundle>
+	<!-- EN: This seed bundle must be on the map to be opened. -->
+	<PA.SeedBundleNotOnMap>Эта связка семян должна быть на карте, чтобы её открыть.</PA.SeedBundleNotOnMap>
+	<!-- EN: Open {0} seed bundle -->
+	<PA.UnlockCrop>Открыть связку семян {0}</PA.UnlockCrop>
+	<!-- EN: Open {0} seed bundle -->
+	<PA.UnlockCropGizmo>Открыть связку семян {0}</PA.UnlockCropGizmo>
+	<!-- EN: Choose a colonist to open this seed bundle. -->
+	<PA.UnlockCropGizmoDesc>Выберите колониста, чтобы открыть эту связку семян.</PA.UnlockCropGizmoDesc>
+	<!-- EN: Open seed bundles in order to be able to sow plants. These can be found trading, raiding, or through quest rewards. -->
+	<PA.UnlockNewSeeds>Открывайте связки семян, чтобы иметь возможность сеять растения. Их можно найти в торговле, рейдах или наградах за задания.</PA.UnlockNewSeeds>
+	<!-- EN: {0} (owned) -->
+	<PA.UnlockedSeedLabel>{0} (во владении)</PA.UnlockedSeedLabel>
+	<!-- EN: You have collected this bundle. -->
+	<PA.YouUnlockedSeed>Вы получили эту связку.</PA.YouUnlockedSeed>
+	<!-- EN: Number of random seed bundles of edible vegetables: {0} -->
+	<RandomSeedBundlesSliderLabel>Количество случайных связок семян съедобных овощей: {0}</RandomSeedBundlesSliderLabel>
+	<!-- EN: Random seed bundle of edible vegetables x{0} -->
+	<RandomSeedBundlesSummary>Случайная связка семян съедобных овощей x{0}</RandomSeedBundlesSummary>
+	<!-- EN: Number of random batches of edible, farm-grown vegetables: {0} -->
+	<RandomVegetablesSliderLabel>Количество случайных партий съедобных фермерских овощей: {0}</RandomVegetablesSliderLabel>
+	<!-- EN: Random batch of edible, farm-grown vegetables x{0} -->
+	<RandomVegetablesSummary>Случайная партия съедобных фермерских овощей x{0}</RandomVegetablesSummary>
+</LanguageData>

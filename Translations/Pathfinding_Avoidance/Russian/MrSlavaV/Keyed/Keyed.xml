@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Extra cost for "Path Avoid High" area cells: {0} -->
+	<PathfindingAvoidance.AreaAvoidHighCost>Доп. затраты за клетки зоны «Path Avoid High»: {0}</PathfindingAvoidance.AreaAvoidHighCost>
+	<!-- EN: Additional perceived cost for walking in areas marked "Path Avoid High". -->
+	<PathfindingAvoidance.AreaAvoidHighCostTooltip>Дополнительная воспринимаемая стоимость ходьбы по зонам «Path Avoid High».</PathfindingAvoidance.AreaAvoidHighCostTooltip>
+	<!-- EN: Extra cost for "Path Avoid Low" area cells: {0} -->
+	<PathfindingAvoidance.AreaAvoidLowCost>Доп. затраты за клетки зоны «Path Avoid Low»: {0}</PathfindingAvoidance.AreaAvoidLowCost>
+	<!-- EN: Additional perceived cost for walking in areas marked "Path Avoid Low". -->
+	<PathfindingAvoidance.AreaAvoidLowCostTooltip>Дополнительная воспринимаемая стоимость ходьбы по зонам «Path Avoid Low».</PathfindingAvoidance.AreaAvoidLowCostTooltip>
+	<!-- EN: Extra cost for "Path Avoid Medium" area cells: {0} -->
+	<PathfindingAvoidance.AreaAvoidMediumCost>Доп. затраты за клетки зоны «Path Avoid Medium»: {0}</PathfindingAvoidance.AreaAvoidMediumCost>
+	<!-- EN: Additional perceived cost for walking in areas marked "Path Avoid Medium". -->
+	<PathfindingAvoidance.AreaAvoidMediumCostTooltip>Дополнительная воспринимаемая стоимость ходьбы по зонам «Path Avoid Medium».</PathfindingAvoidance.AreaAvoidMediumCostTooltip>
+	<!-- EN: Colony pawns costs -->
+	<PathfindingAvoidance.ColonyCosts>Затраты пешек колонии</PathfindingAvoidance.ColonyCosts>
+	<!-- EN: Costs that apply to colony pawns (colonists, mechs, etc. but not animals). -->
+	<PathfindingAvoidance.ColonyCostsTooltip>Затраты, применяемые к пешкам колонии (колонисты, механоиды и т.д., но не животные).</PathfindingAvoidance.ColonyCostsTooltip>
+	<!-- EN: Extra cost for filth-producing cells: {0} -->
+	<PathfindingAvoidance.DirtyCost>Доп. затраты за грязные клетки: {0}</PathfindingAvoidance.DirtyCost>
+	<!-- EN: Additional perceived cost for using terrain that produces filth. -->
+	<PathfindingAvoidance.DirtyCostTooltip>Дополнительная воспринимаемая стоимость использования местности, производящей грязь.</PathfindingAvoidance.DirtyCostTooltip>
+	<!-- EN: Allows setting a lower priority for the door. Pawns will try to avoid using the door. -->
+	<PathfindingAvoidance.DoorPriorityDesc>Позволяет задать двери меньший приоритет. Пешки будут стараться избегать эту дверь.</PathfindingAvoidance.DoorPriorityDesc>
+	<!-- EN: Emergency Only -->
+	<PathfindingAvoidance.DoorPriorityLabelEmergency>Только экстренная</PathfindingAvoidance.DoorPriorityLabelEmergency>
+	<!-- EN: Normal Priority -->
+	<PathfindingAvoidance.DoorPriorityLabelNormal>Обычный приоритет</PathfindingAvoidance.DoorPriorityLabelNormal>
+	<!-- EN: Side Door -->
+	<PathfindingAvoidance.DoorPriorityLabelSide>Боковая дверь</PathfindingAvoidance.DoorPriorityLabelSide>
+	<!-- EN: Extra cost for emergency door: {0} -->
+	<PathfindingAvoidance.EmergencyDoorCost>Доп. затраты за экстренную дверь: {0}</PathfindingAvoidance.EmergencyDoorCost>
+	<!-- EN: Additional perceived cost for using door that has the 'Emergency Door' priority set. -->
+	<PathfindingAvoidance.EmergencyDoorCostTooltip>Дополнительная воспринимаемая стоимость использования двери с приоритетом «Экстренная дверь».</PathfindingAvoidance.EmergencyDoorCostTooltip>
+	<!-- EN: The higher the number, the more pawns will try to avoid such cells.  Default value: {0} -->
+	<PathfindingAvoidance.ExtraCostTooltip>Чем больше число, тем больше пешки будут избегать таких клеток.  Значение по умолчанию: {0}</PathfindingAvoidance.ExtraCostTooltip>
+	<!-- EN: Friendly pawns costs -->
+	<PathfindingAvoidance.FriendlyCosts>Затраты дружелюбных пешек</PathfindingAvoidance.FriendlyCosts>
+	<!-- EN: Costs that apply to friendly pawns, such as visiting trade caravans. -->
+	<PathfindingAvoidance.FriendlyCostsTooltip>Затраты, применяемые к дружелюбным пешкам, например торговым караванам.</PathfindingAvoidance.FriendlyCostsTooltip>
+	<!-- EN: General costs -->
+	<PathfindingAvoidance.GeneralCosts>Общие затраты</PathfindingAvoidance.GeneralCosts>
+	<!-- EN: Costs that apply to most cases - colony members, friendly visitors. -->
+	<PathfindingAvoidance.GeneralCostsTooltip>Затраты, применяемые в большинстве случаев — колонисты, дружелюбные посетители.</PathfindingAvoidance.GeneralCostsTooltip>
+	<!-- EN: Extra cost for growing zone cells: {0} -->
+	<PathfindingAvoidance.GrowingZoneCost>Доп. затраты за клетки зоны выращивания: {0}</PathfindingAvoidance.GrowingZoneCost>
+	<!-- EN: Additional perceived cost for walking on growing zones. -->
+	<PathfindingAvoidance.GrowingZoneCostTooltip>Дополнительная воспринимаемая стоимость ходьбы по зонам выращивания.</PathfindingAvoidance.GrowingZoneCostTooltip>
+	<!-- EN: Pathfinding Avoidance -->
+	<PathfindingAvoidance.ModName>Pathfinding Avoidance</PathfindingAvoidance.ModName>
+	<!-- EN: Extra cost for side door: {0} -->
+	<PathfindingAvoidance.SideDoorCost>Доп. затраты за боковую дверь: {0}</PathfindingAvoidance.SideDoorCost>
+	<!-- EN: Additional perceived cost for using door that has the 'Side Door' priority set. -->
+	<PathfindingAvoidance.SideDoorCostTooltip>Дополнительная воспринимаемая стоимость использования двери с приоритетом «Боковая дверь».</PathfindingAvoidance.SideDoorCostTooltip>
+	<!-- EN: Extra cost for indoor room cells: {0} -->
+	<PathfindingAvoidance.VisitingCaravanIndoorRoomCost>Доп. затраты за клетки внутренних комнат: {0}</PathfindingAvoidance.VisitingCaravanIndoorRoomCost>
+	<!-- EN: Additional perceived cost for using indoor room. -->
+	<PathfindingAvoidance.VisitingCaravanIndoorRoomCostTooltip>Дополнительная воспринимаемая стоимость использования внутренней комнаты.</PathfindingAvoidance.VisitingCaravanIndoorRoomCostTooltip>
+	<!-- EN: Extra cost for outdoor room cells: {0} -->
+	<PathfindingAvoidance.VisitingCaravanOutdoorsRoomCost>Доп. затраты за клетки уличных комнат: {0}</PathfindingAvoidance.VisitingCaravanOutdoorsRoomCost>
+	<!-- EN: Additional perceived cost for using outdoor room. -->
+	<PathfindingAvoidance.VisitingCaravanOutdoorsRoomCostTooltip>Дополнительная воспринимаемая стоимость использования уличной комнаты.</PathfindingAvoidance.VisitingCaravanOutdoorsRoomCostTooltip>
+	<!-- EN: Extra cost for cells with bad weather: {0} -->
+	<PathfindingAvoidance.WeatherCost>Доп. затраты за клетки в плохую погоду: {0}</PathfindingAvoidance.WeatherCost>
+	<!-- EN: Additional perceived cost for using unroofed cells during bad weather. -->
+	<PathfindingAvoidance.WeatherCostTooltip>Дополнительная воспринимаемая стоимость использования открытых клеток в плохую погоду.</PathfindingAvoidance.WeatherCostTooltip>
+</LanguageData>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Automatic -->
+	<NAW.ConnectionMode.Automatic>Автоматически</NAW.ConnectionMode.Automatic>
+	<!-- EN: Indent north side -->
+	<NAW.ConnectionMode.DentNorth>Вдавливание с севера</NAW.ConnectionMode.DentNorth>
+	<!-- EN: Dent roofed -->
+	<NAW.ConnectionMode.DentRoofed>Вмятина под крышей</NAW.ConnectionMode.DentRoofed>
+	<!-- EN: Indent south side -->
+	<NAW.ConnectionMode.DentSouth>Вдавливание с юга</NAW.ConnectionMode.DentSouth>
+	<!-- EN: No indentation -->
+	<NAW.ConnectionMode.NoDent>Без вдавливания</NAW.ConnectionMode.NoDent>
+	<!-- EN: None -->
+	<NAW.ConnectionMode.None>Нет</NAW.ConnectionMode.None>
+	<!-- EN: Current mode -->
+	<NAW.ConnectionModeCurrent>Текущий режим</NAW.ConnectionModeCurrent>
+	<!-- EN: Cycle the shape of this diagonal connection. -->
+	<NAW.ConnectionModeDesc>Циклически менять форму этого диагонального соединения.</NAW.ConnectionModeDesc>
+	<!-- EN: Northeast connection -->
+	<NAW.ConnectionModeEast>Северо-восточное соединение</NAW.ConnectionModeEast>
+	<!-- EN: Northwest connection -->
+	<NAW.ConnectionModeWest>Северо-западное соединение</NAW.ConnectionModeWest>
+	<!-- EN: Convert to diagonal -->
+	<NAW.ConvertToNaname>Конвертировать в диагональ</NAW.ConvertToNaname>
+	<!-- EN: Convert originals to diagonal version walls. -->
+	<NAW.ConvertToNanameDesc>Конвертировать оригиналы в диагональные варианты стен.</NAW.ConvertToNanameDesc>
+	<!-- EN: Convert to original -->
+	<NAW.ConvertToOriginal>Конвертировать в оригинал</NAW.ConvertToOriginal>
+	<!-- EN: Convert diagonal version walls to originals. -->
+	<NAW.ConvertToOriginalDesc>Конвертировать диагональные варианты стен в оригиналы.</NAW.ConvertToOriginalDesc>
+	<!-- EN: Dent roofed -->
+	<NAW.ForceDentRoofed>Вмятина под крышей</NAW.ForceDentRoofed>
+	<!-- EN: Dent the spot under the roof. -->
+	<NAW.ForceDentRoofedDesc>Вмять место под крышей.</NAW.ForceDentRoofedDesc>
+	<!-- EN: Must designate diagonal wall. -->
+	<NAW.MustDesignateNanameWall>Нужно обозначить диагональную стену.</NAW.MustDesignateNanameWall>
+	<!-- EN: Must designate wall with enabled diagonal variant. -->
+	<NAW.MustDesignateOriginalWall>Нужно обозначить стену с включённым диагональным вариантом.</NAW.MustDesignateOriginalWall>
+	<!-- EN: NANAME Settings -->
+	<NAW.NanameSettings>Настройки NANAME</NAW.NanameSettings>
+	<!-- EN: NANAME wall def is not generated. -->
+	<NAW.NotGenerated>Деф стены NANAME не сгенерирован.</NAW.NotGenerated>
+	<!-- EN: Allow V-shaped links. -->
+	<NAW.Settings.AllowVShaped>Разрешить V-образные связи.</NAW.Settings.AllowVShaped>
+	<!-- EN: Reset all to default -->
+	<NAW.Settings.DefaultAll>Сбросить всё по умолчанию</NAW.Settings.DefaultAll>
+	<!-- EN: Direction -->
+	<NAW.Settings.Direction>Направление</NAW.Settings.Direction>
+	<!-- EN: Enable NANAME Wall -->
+	<NAW.Settings.EnableNaname>Включить стену NANAME</NAW.Settings.EnableNaname>
+	<!-- EN: Force indentation in the wall's orientation. -->
+	<NAW.Settings.ForceDent>Принудительное вдавливание по ориентации стены.</NAW.Settings.ForceDent>
+	<!-- EN: Force indentation in the wall's orientation (Opposite). -->
+	<NAW.Settings.ForceDentOpposite>Принудительное вдавливание по ориентации стены (противоположно).</NAW.Settings.ForceDentOpposite>
+	<!-- EN: Group NANAME walls into drop-down menus. (Reboot required) -->
+	<NAW.Settings.GroupNanameWalls>Группировать стены NANAME в выпадающие меню. (Требуется перезапуск)</NAW.Settings.GroupNanameWalls>
+	<!-- EN: Items -->
+	<NAW.Settings.Items>Предметы</NAW.Settings.Items>
+	<!-- EN: Label -->
+	<NAW.Settings.Label>Подпись</NAW.Settings.Label>
+	<!-- EN: Link with different wall types. (Vanilla-like) -->
+	<NAW.Settings.LinkWithDifferentWall>Связывать с разными типами стен. (Как в ваниле)</NAW.Settings.LinkWithDifferentWall>
+	<!-- EN: Keep the vanilla cardinal link state. -->
+	<NAW.Settings.NoChangeLinkState>Сохранять ванильное кардиальное состояние связей.</NAW.Settings.NoChangeLinkState>
+	<!-- EN: Options -->
+	<NAW.Settings.Options>Опции</NAW.Settings.Options>
+	<!-- EN: Related Item -->
+	<NAW.Settings.Related>Связанный предмет</NAW.Settings.Related>
+	<!-- EN: Reload Default Settings -->
+	<NAW.Settings.ReloadDefaultSettings>Перезагрузить настройки по умолчанию</NAW.Settings.ReloadDefaultSettings>
+	<!-- EN: Render substructures of the gravship beneath NANAME walls. (Reboot required) -->
+	<NAW.Settings.RenderSubstructure>Рисовать подструктуры гравикорабля под стенами NANAME. (Требуется перезапуск)</NAW.Settings.RenderSubstructure>
+	<!-- EN: Skip original printing conditionally (NoLinked|HalfLinked). -->
+	<NAW.Settings.SkipOriginalPrint>Условно пропускать печать оригинала (NoLinked|HalfLinked).</NAW.Settings.SkipOriginalPrint>
+	<!-- EN: Type -->
+	<NAW.Settings.Type>Тип</NAW.Settings.Type>
+	<!-- EN: Values -->
+	<NAW.Settings.Values>Значения</NAW.Settings.Values>
+	<!-- EN: Walls -->
+	<NAW.Settings.Walls>Стены</NAW.Settings.Walls>
+	<!-- EN: Update Graphic -->
+	<NAW.UpdateGraphic>Обновить графику</NAW.UpdateGraphic>
+</LanguageData>

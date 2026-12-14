@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Amortized visibility checks -->
+	<AMO_AmortizedVisibility>Амортизированные проверки видимости</AMO_AmortizedVisibility>
+	<!-- EN: Spread visibility recalculation across multiple frames. Returns stale cached values for expired entries and refreshes a small batch each frame. Reduces per-frame spikes at the cost of slightly delayed visibility updates. -->
+	<AMO_AmortizedVisibilityDesc>Распределять пересчёт видимости по нескольким кадрам. Возвращать устаревшие закэшированные значения для истёкших записей и обновлять небольшую партию каждый кадр. Снижает всплески нагрузки за кадр ценой слегка задержанных обновлений видимости.</AMO_AmortizedVisibilityDesc>
+	<!-- EN: Cache button sorting -->
+	<AMO_CacheGizmoGrid>Кэширование сортировки кнопок</AMO_CacheGizmoGrid>
+	<!-- EN: Cache the sorted order of buttons to avoid re-sorting every frame. -->
+	<AMO_CacheGizmoGridDesc>Кэшировать отсортированный порядок кнопок, чтобы не сортировать заново каждый кадр.</AMO_CacheGizmoGridDesc>
+	<!-- EN: Cache gizmo grouping -->
+	<AMO_CacheGizmoGrouping>Кэширование группировки гизмо</AMO_CacheGizmoGrouping>
+	<!-- EN: Reuse building button groups while their grouping state is unchanged. Custom grouping behavior falls back to the original calculation. Changes take effect immediately. -->
+	<AMO_CacheGizmoGroupingDesc>Переиспользовать группы кнопок зданий, пока их состояние группировки неизменно. Пользовательская группировка откатывается к исходному расчёту. Изменения действуют сразу.</AMO_CacheGizmoGroupingDesc>
+	<!-- EN: Cache gizmo width -->
+	<AMO_CacheGizmoWidth>Кэширование ширины гизмо</AMO_CacheGizmoWidth>
+	<!-- EN: Reuse variable button widths within a frame for the same available width. Standard fixed-width buttons use their original calculation. Changes take effect immediately. -->
+	<AMO_CacheGizmoWidthDesc>Переиспользовать переменные ширины кнопок внутри кадра при той же доступной ширине. Стандартные кнопки фиксированной ширины используют исходный расчёт. Изменения действуют сразу.</AMO_CacheGizmoWidthDesc>
+	<!-- EN: Cache icon colors -->
+	<AMO_CacheIconColor>Кэширование цветов значков</AMO_CacheIconColor>
+	<!-- EN: Cache icon draw colors to avoid per-frame ideology/material color lookups. -->
+	<AMO_CacheIconColorDesc>Кэшировать цвета отрисовки значков, чтобы избежать поисков цвета идеологии/материала каждый кадр.</AMO_CacheIconColorDesc>
+	<!-- EN: Cache label text -->
+	<AMO_CacheLabels>Кэширование текста подписей</AMO_CacheLabels>
+	<!-- EN: Cache label strings to avoid per-frame memory allocation. -->
+	<AMO_CacheLabelsDesc>Кэшировать строки подписей, чтобы избежать выделений памяти каждый кадр.</AMO_CacheLabelsDesc>
+	<!-- EN: Cache material lookups -->
+	<AMO_CacheStuffDef>Кэширование поисков материалов</AMO_CacheStuffDef>
+	<!-- EN: Cache default material lookups to avoid enumerating all resources every frame. -->
+	<AMO_CacheStuffDefDesc>Кэшировать поиски материала по умолчанию, чтобы не перебирать все ресурсы каждый кадр.</AMO_CacheStuffDefDesc>
+	<!-- EN: Cache text measurements -->
+	<AMO_CacheTextMeasure>Кэширование замеров текста</AMO_CacheTextMeasure>
+	<!-- EN: Cache Text.CalcHeight/CalcSize results to avoid expensive Unity text layout calls. -->
+	<AMO_CacheTextMeasureDesc>Кэшировать результаты Text.CalcHeight/CalcSize, чтобы избежать дорогих вызовов компоновки текста Unity.</AMO_CacheTextMeasureDesc>
+	<!-- EN: Cache visibility checks -->
+	<AMO_CacheVisibility>Кэширование проверок видимости</AMO_CacheVisibility>
+	<!-- EN: Cache research/prerequisite/PlaceWorker visibility checks for building designators. Highest impact optimization. -->
+	<AMO_CacheVisibilityDesc>Кэшировать проверки видимости по исследованиям/предварительным требованиям/PlaceWorker для обозначений зданий. Самая значимая оптимизация.</AMO_CacheVisibilityDesc>
+	<!-- EN: All caches cleared. -->
+	<AMO_CachesCleared>Все кэши очищены.</AMO_CachesCleared>
+	<!-- EN: Buttons per page: {0} -->
+	<AMO_CategoriesPerPage>Кнопок на странице: {0}</AMO_CategoriesPerPage>
+	<!-- EN: Next page {0}/{1} -->
+	<AMO_CategoryPage>Следующая страница {0}/{1}</AMO_CategoryPage>
+	<!-- EN: Clear All Caches -->
+	<AMO_ClearAllCaches>Очистить все кэши</AMO_ClearAllCaches>
+	<!-- EN: Show cache statistics overlay -->
+	<AMO_DebugMode>Показывать слой статистики кэша</AMO_DebugMode>
+	<!-- EN: Display cache hit/miss rates in the architect menu for debugging. -->
+	<AMO_DebugModeDesc>Показывать в меню архитектора показатели попаданий/промахов кэша для отладки.</AMO_DebugModeDesc>
+	<!-- EN: Enable pagination for building main menu -->
+	<AMO_EnableCategoryPagination>Включить постраничность главного меню зданий</AMO_EnableCategoryPagination>
+	<!-- EN: Split the building main menu buttons into pages instead of showing all at once. -->
+	<AMO_EnableCategoryPaginationDesc>Разбивать кнопки главного меню зданий на страницы вместо показа всех сразу.</AMO_EnableCategoryPaginationDesc>
+	<!-- EN: Enable pagination for building submenu -->
+	<AMO_EnablePagination>Включить постраничность подменю зданий</AMO_EnablePagination>
+	<!-- EN: Split building submenus with many buildings into pages instead of showing all at once. -->
+	<AMO_EnablePaginationDesc>Разбивать подменю зданий со многими зданиями на страницы вместо показа всех сразу.</AMO_EnablePaginationDesc>
+	<!-- EN: Event-driven cache invalidation -->
+	<AMO_EventDrivenInvalidation>Событийная инвалидация кэша</AMO_EventDrivenInvalidation>
+	<!-- EN: Refresh visibility after difficulty changes, anomaly level changes, and hidden item discoveries. Cache expiry remains a fallback for other changes. Changes take effect immediately. -->
+	<AMO_EventDrivenInvalidationDesc>Обновлять видимость после смены сложности, изменений уровня аномалии и открытий скрытых предметов. Истечение кэша остаётся запасным вариантом для прочих изменений. Изменения действуют сразу.</AMO_EventDrivenInvalidationDesc>
+	<!-- EN: Enable developer mode to access experimental settings. -->
+	<AMO_ExperimentalDevModeOnly>Включите режим разработчика для доступа к экспериментальным настройкам.</AMO_ExperimentalDevModeOnly>
+	<!-- EN: These features have not been thoroughly tested and may produce unexpected issues. -->
+	<AMO_ExperimentalWarning>Эти функции не были тщательно протестированы и могут вызывать неожиданные проблемы.</AMO_ExperimentalWarning>
+	<!-- EN: Buildings per page: {0} -->
+	<AMO_ItemsPerPage>Зданий на странице: {0}</AMO_ItemsPerPage>
+	<!-- EN: Switch to the next page of buildings. -->
+	<AMO_PageGizmoDesc>Перейти на следующую страницу зданий.</AMO_PageGizmoDesc>
+	<!-- EN: Cache Tuning -->
+	<AMO_SectionCacheTuning>Настройка кэша</AMO_SectionCacheTuning>
+	<!-- EN: Debug -->
+	<AMO_SectionDebug>Отладка</AMO_SectionDebug>
+	<!-- EN: Experimental Optimizations -->
+	<AMO_SectionExperimental>Экспериментальные оптимизации</AMO_SectionExperimental>
+	<!-- EN: Pagination -->
+	<AMO_SectionPagination>Постраничность</AMO_SectionPagination>
+	<!-- EN: Performance Optimizations -->
+	<AMO_SectionPerformance>Оптимизации производительности</AMO_SectionPerformance>
+	<!-- EN: Architect Menu Optimizer -->
+	<AMO_SettingsCategory>Architect Menu Optimizer</AMO_SettingsCategory>
+	<!-- EN: Show experimental features -->
+	<AMO_ShowExperimentalButton>Показывать экспериментальные функции</AMO_ShowExperimentalButton>
+	<!-- EN: Material cache max age (ticks): {0} -->
+	<AMO_StuffDefCacheMaxAge>Макс. возраст кэша материалов (в тиках): {0}</AMO_StuffDefCacheMaxAge>
+	<!-- EN: Visibility batch size per frame: {0} -->
+	<AMO_VisibilityBatchSize>Размер партии видимости за кадр: {0}</AMO_VisibilityBatchSize>
+	<!-- EN: Visibility cache max age (ticks): {0} -->
+	<AMO_VisibilityCacheMaxAge>Макс. возраст кэша видимости (в тиках): {0}</AMO_VisibilityCacheMaxAge>
+</LanguageData>

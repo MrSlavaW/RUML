@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: An industrial liquid storage tank meant for storing chemfuel delivered via chemfuel pipe network. Tanks can be designated to be siphoned for usable chemfuel as needed.  If damaged even lightly the escaping fumes will very swiftly create a gaseous fireball, the size of the resulting explosion will depend on the amount stored within.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<PS_ChemfuelTank.description>Промышленный жидкий бак для хранения химтоплива, поставляемого по сети труб химтоплива. Баки можно обозначить на сифонирование пригодного химтоплива по мере нужды.  При даже лёгком повреждении выходящие пары очень быстро создадут газовый огненный шар, размер взрыва будет зависеть от сохранённого количества.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt;</PS_ChemfuelTank.description>
+	<!-- EN: chemfuel tank -->
+	<PS_ChemfuelTank.label>бак химтоплива</PS_ChemfuelTank.label>
+	<!-- EN: A complex machine capable of refining deepchem delivered via deepchem pipes into usable liquid chemfuel. If no output is detected fuel will automatically be dispensed into cans. If output is connected to a tank or tap via chemfuel pipes the finished product will be transported as such for storage or dispensing.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<PS_DeepchemRefinery.description>Сложная машина, способная перерабатывать дипхем, поставляемый по трубам дипхема, в пригодное жидкое химтопливо. Если выход не обнаружен, топливо будет автоматически раздаваться в канистры. Если выход подключён к баку или крану через трубы химтоплива, готовый продукт будет транспортироваться туда для хранения или раздачи.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt;</PS_DeepchemRefinery.description>
+	<!-- EN: deepchem refinery -->
+	<PS_DeepchemRefinery.label>нефтеперерабатывающий завод дипхема</PS_DeepchemRefinery.label>
+	<!-- EN: A heavy industrial sludge storage tank meant for storing deepchem delivered via deepchem pipe network. Tanks can be designated to be siphoned as needed.  If damaged even lightly the escaping fumes will very swiftly create a gaseous fireball, the size of the resulting explosion will depend on the amount stored within.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<PS_DeepchemTank.description>Тяжёлый промышленный бак жижи для хранения дипхема, поставляемого по сети труб дипхема. Баки можно обозначить на сифонирование по мере нужды.  При даже лёгком повреждении выходящие пары очень быстро создадут газовый огненный шар, размер взрыва будет зависеть от сохранённого количества.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt;</PS_DeepchemTank.description>
+	<!-- EN: deepchem tank -->
+	<PS_DeepchemTank.label>бак дипхема</PS_DeepchemTank.label>
+	<!-- EN: chemfuel drain -->
+	<VCHE_ChemfuelDrain.label>слив химтоплива</VCHE_ChemfuelDrain.label>
+	<!-- EN: Steel pipes designed to transport usable chemfuel from deepchem refineries to chemfuel tanks for storage or to chemfuel-consuming structures for automatic refilling.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VCHE_ChemfuelPipe.description>Стальные трубы для транспортировки пригодного химтоплива от нефтеперерабатывающих заводов дипхема к бакам химтоплива для хранения или к химтопливным структурам для автоматической заправки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt;</VCHE_ChemfuelPipe.description>
+	<!-- EN: chemfuel pipe -->
+	<VCHE_ChemfuelPipe.label>труба химтоплива</VCHE_ChemfuelPipe.label>
+	<!-- EN: chemfuel tap -->
+	<VCHE_ChemfuelTap.label>кран химтоплива</VCHE_ChemfuelTap.label>
+	<!-- EN: Switches chemfuel flow on/off.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VCHE_ChemfuelValve.description>Включает/выключает поток химтоплива.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt;</VCHE_ChemfuelValve.description>
+	<!-- EN: chemfuel valve -->
+	<VCHE_ChemfuelValve.label>клапан химтоплива</VCHE_ChemfuelValve.label>
+	<!-- EN: A volatile liquid chemical sludge, extracted from deep underground pockets. It’s too thick to be used to fuel engines and rockets, or to transmute into propellant for projectiles, but it can be refined down into standard chemfuel.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VCHE_Deepchem.description>Летучая жидкая химическая жижа, извлекаемая из глубинных подземных карманов. Она слишком густая, чтобы использовать её как топливо для двигателей и ракет или превращать в топливо для снарядов, но её можно переработать в стандартное химтопливо.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt;</VCHE_Deepchem.description>
+	<!-- EN: deepchem -->
+	<VCHE_Deepchem.label>дипхем</VCHE_Deepchem.label>
+	<!-- EN: deepchem drain -->
+	<VCHE_DeepchemDrain.label>слив дипхема</VCHE_DeepchemDrain.label>
+	<!-- EN: Heavy steel pipes for transporting the sludge known as deepchem from pumpjacks to refineries or deepchem tanks for storage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VCHE_DeepchemPipe.description>Тяжёлые стальные трубы для транспортировки жижи, известной как дипхем, от насосных установок к нефтеперерабатывающим заводам или бакам дипхема для хранения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt;</VCHE_DeepchemPipe.description>
+	<!-- EN: deepchem pipe -->
+	<VCHE_DeepchemPipe.label>труба дипхема</VCHE_DeepchemPipe.label>
+	<!-- EN: A deep-crust drilling rig for extracting deepchem from deep under the surface. Use a ground penetrating scanner to detect deposits. Deepchem can then be further refined into usable chemfuel. Can be repositioned freely.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VCHE_DeepchemPumpjack.description>Глубинная буровая установка для добычи дипхема из-под поверхности. Используйте геосканер для поиска залежей. Затем дипхем можно дополнительно переработать в пригодное химтопливо. Можно свободно перемещать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt;</VCHE_DeepchemPumpjack.description>
+	<!-- EN: deepchem pumpjack -->
+	<VCHE_DeepchemPumpjack.label>насосная установка дипхема</VCHE_DeepchemPumpjack.label>
+	<!-- EN: deepchem tap -->
+	<VCHE_DeepchemTap.label>кран дипхема</VCHE_DeepchemTap.label>
+	<!-- EN: Switches deepchem flow on/off.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VCHE_DeepchemValve.description>Включает/выключает поток дипхема.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt;</VCHE_DeepchemValve.description>
+	<!-- EN: deepchem valve -->
+	<VCHE_DeepchemValve.label>клапан дипхема</VCHE_DeepchemValve.label>
+	<!-- EN: Hidden steel pipes designed to transport usable chemfuel from deepchem refineries to chemfuel tanks for storage or to chemfuel-consuming structures for automatic refilling.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VCHE_UndergroundChemfuelPipe.description>Скрытые стальные трубы для транспортировки пригодного химтоплива от нефтеперерабатывающих заводов дипхема к бакам химтоплива для хранения или к химтопливным структурам для автоматической заправки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt;</VCHE_UndergroundChemfuelPipe.description>
+	<!-- EN: hidden chemfuel pipe -->
+	<VCHE_UndergroundChemfuelPipe.label>скрытая труба химтоплива</VCHE_UndergroundChemfuelPipe.label>
+	<!-- EN: Hidden heavy steel pipes for transporting the sludge known as deepchem from pumpjacks to refineries or deepchem tanks for storage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VCHE_UndergroundDeepchemPipe.description>Скрытые тяжёлые стальные трубы для транспортировки жижи, известной как дипхем, от насосных установок к нефтеперерабатывающим заводам или бакам дипхема для хранения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Chemfuel Expanded&lt;/color&gt;&lt;/i&gt;</VCHE_UndergroundDeepchemPipe.description>
+	<!-- EN: hidden deepchem pipe -->
+	<VCHE_UndergroundDeepchemPipe.label>скрытая труба дипхема</VCHE_UndergroundDeepchemPipe.label>
+</LanguageData>

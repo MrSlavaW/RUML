@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Auto Off Following -->
+	<AutoOffFollow>Автовыключение следования</AutoOffFollow>
+	<!-- EN: If you are not selecting your pawn, turns off Following automatically. -->
+	<AutoOffFollowTooltip>Если вы не выбираете свою пешку, следование отключается автоматически.</AutoOffFollowTooltip>
+	<!-- EN: Camera Speed (Zoom &lt; 1) -->
+	<CameraSpeed1>Скорость камеры (зум &lt; 1)</CameraSpeed1>
+	<!-- EN: Camera Speed (Zoom &lt; 10) -->
+	<CameraSpeed10>Скорость камеры (зум &lt; 10)</CameraSpeed10>
+	<!-- EN: Camera Speed (Zoom &lt; 100) -->
+	<CameraSpeed100>Скорость камеры (зум &lt; 100)</CameraSpeed100>
+	<!-- EN: Camera Speed (Zoom &lt; 20) -->
+	<CameraSpeed20>Скорость камеры (зум &lt; 20)</CameraSpeed20>
+	<!-- EN: Camera Speed (Zoom &lt; 200) -->
+	<CameraSpeed200>Скорость камеры (зум &lt; 200)</CameraSpeed200>
+	<!-- EN: Camera Speed (Zoom &lt; 3) -->
+	<CameraSpeed3>Скорость камеры (зум &lt; 3)</CameraSpeed3>
+	<!-- EN: Camera Speed (Zoom &lt; 40) -->
+	<CameraSpeed40>Скорость камеры (зум &lt; 40)</CameraSpeed40>
+	<!-- EN: Camera Speed (Zoom &lt; 5) -->
+	<CameraSpeed5>Скорость камеры (зум &lt; 5)</CameraSpeed5>
+	<!-- EN: Camera Speed (Zoom &lt; 60) -->
+	<CameraSpeed60>Скорость камеры (зум &lt; 60)</CameraSpeed60>
+	<!-- EN: Camera Speed Settings -->
+	<CameraSpeedSettingsTitle>Настройки скорости камеры</CameraSpeedSettingsTitle>
+	<!-- EN: Adjust the camera movement speed for each zoom level. This controls camera movement speed, not zoom speed. You can check the current zoom level via the "Zoom Debug Message" option. -->
+	<CameraSpeedSettingsTooltip>Настройте скорость движения камеры для каждого уровня зума. Это управляет скоростью движения камеры, а не скоростью зума. Текущий уровень зума можно посмотреть опцией «Отладочное сообщение зума».</CameraSpeedSettingsTooltip>
+	<!-- EN: Default Value -->
+	<DefaultValue>Значение по умолчанию</DefaultValue>
+	<!-- EN: Display Distance -->
+	<DisplayDistance>Дистанция отображения</DisplayDistance>
+	<!-- EN: Display distance for item quantities and progress bars -->
+	<DisplayDistanceTooltip>Дистанция отображения количеств предметов и полос прогресса</DisplayDistanceTooltip>
+	<!-- EN: Following Message -->
+	<FollowMessage>Сообщение о следовании</FollowMessage>
+	<!-- EN: Show a message when camera following is turned on or off. -->
+	<FollowMessageTooltip>Показывать сообщение, когда следование камеры включается или выключается.</FollowMessageTooltip>
+	<!-- EN: Smooth Following -->
+	<FollowSmoothTime>Плавное следование</FollowSmoothTime>
+	<!-- EN: Controls how smoothly the camera follows the selected pawn. At 0 the pawn stays locked to the center of the screen; higher values follow more smoothly but let the pawn lag slightly behind. At 0, slight screen jitter may occur. -->
+	<FollowSmoothTimeTooltip>Управляет плавностью следования камеры за выбранной пешкой. При 0 пешка остаётся зафиксированной в центре экрана; большие значения следуют плавнее, но пешка слегка отстаёт. При 0 может возникать лёгкое дрожание экрана.</FollowSmoothTimeTooltip>
+	<!-- EN: Hide Pawn Border -->
+	<HideBracket>Скрывать рамку пешки</HideBracket>
+	<!-- EN: Hide Pawn Name -->
+	<HidePawnName>Скрывать имя пешки</HidePawnName>
+	<!-- EN: Hide Pawn's name when displaying its silhouette. -->
+	<HidePawnNameTooltip>Скрывать имя пешки при показе её силуэта.</HidePawnNameTooltip>
+	<!-- EN: Always hide -->
+	<SCS_BracketHideMode_Always>Всегда скрывать</SCS_BracketHideMode_Always>
+	<!-- EN: Always show -->
+	<SCS_BracketHideMode_Never>Всегда показывать</SCS_BracketHideMode_Never>
+	<!-- EN: Selection Bracket -->
+	<SCS_BracketHideMode_Title>Рамка выбора</SCS_BracketHideMode_Title>
+	<!-- EN: Choose when to hide the selection brackets. -->
+	<SCS_BracketHideMode_Tooltip>Выберите, когда скрывать рамки выбора.</SCS_BracketHideMode_Tooltip>
+	<!-- EN: Hide when following -->
+	<SCS_BracketHideMode_WhenFollowing>Скрывать при следовании</SCS_BracketHideMode_WhenFollowing>
+	<!-- EN: Silhouette Distance -->
+	<SilhouetteDistance>Дистанция силуэта</SilhouetteDistance>
+	<!-- EN: Set to 100 to disable -->
+	<SilhouetteDistanceTooltip>Установите 100, чтобы отключить</SilhouetteDistanceTooltip>
+	<!-- EN: Simple Camera Setting -->
+	<SimpleCameraSetting>Simple Camera Setting</SimpleCameraSetting>
+	<!-- EN: Smooth Zoom -->
+	<SmoothZoom>Плавный зум</SmoothZoom>
+	<!-- EN: Zoom Debug Message -->
+	<ZoomDebugMessage>Отладочное сообщение зума</ZoomDebugMessage>
+	<!-- EN: Displays the current zoom as a message. -->
+	<ZoomDebugMessageTooltip>Показывает текущий зум сообщением.</ZoomDebugMessageTooltip>
+	<!-- EN: Zoom Speed -->
+	<ZoomSpeed>Скорость зума</ZoomSpeed>
+	<!-- EN: Zoom Speed (Zoom &lt; 1) -->
+	<ZoomSpeed1>Скорость зума (зум &lt; 1)</ZoomSpeed1>
+	<!-- EN: Zoom Speed (Zoom &lt; 10) -->
+	<ZoomSpeed10>Скорость зума (зум &lt; 10)</ZoomSpeed10>
+	<!-- EN: Zoom Speed (Zoom &lt; 100) -->
+	<ZoomSpeed100>Скорость зума (зум &lt; 100)</ZoomSpeed100>
+	<!-- EN: Zoom Speed (Zoom &lt; 20) -->
+	<ZoomSpeed20>Скорость зума (зум &lt; 20)</ZoomSpeed20>
+	<!-- EN: Zoom Speed (Zoom &lt; 200) -->
+	<ZoomSpeed200>Скорость зума (зум &lt; 200)</ZoomSpeed200>
+	<!-- EN: Zoom Speed (Zoom &lt; 3) -->
+	<ZoomSpeed3>Скорость зума (зум &lt; 3)</ZoomSpeed3>
+	<!-- EN: Zoom Speed (Zoom &lt; 40) -->
+	<ZoomSpeed40>Скорость зума (зум &lt; 40)</ZoomSpeed40>
+	<!-- EN: Zoom Speed (Zoom &lt; 5) -->
+	<ZoomSpeed5>Скорость зума (зум &lt; 5)</ZoomSpeed5>
+	<!-- EN: Zoom Speed (Zoom &lt; 60) -->
+	<ZoomSpeed60>Скорость зума (зум &lt; 60)</ZoomSpeed60>
+	<!-- EN: Follow Camera Key -->
+	<followCameraKey>Клавиша следования камеры</followCameraKey>
+</LanguageData>

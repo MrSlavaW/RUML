@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Allied -->
+	<FactionLens_Category_Allied>Союзная</FactionLens_Category_Allied>
+	<!-- EN: Abandoned -->
+	<FactionLens_Category_Factionless>Заброшенная</FactionLens_Category_Factionless>
+	<!-- EN: Hostile -->
+	<FactionLens_Category_Hostile>Враждебная</FactionLens_Category_Hostile>
+	<!-- EN: Neutral -->
+	<FactionLens_Category_Neutral>Нейтральная</FactionLens_Category_Neutral>
+	<!-- EN: Player -->
+	<FactionLens_Category_Player>Ваша</FactionLens_Category_Player>
+	<!-- EN: Unknown -->
+	<FactionLens_Category_Unknown>Неизвестная</FactionLens_Category_Unknown>
+	<!-- EN: Faction Lens -->
+	<FactionLens_Legend_Title>Faction Lens</FactionLens_Legend_Title>
+	<!-- EN: Readable dark background -->
+	<FactionLens_Settings_Background>Читаемый тёмный фон</FactionLens_Settings_Background>
+	<!-- EN: Place a compact translucent nameplate behind each label. -->
+	<FactionLens_Settings_Background_Tip>Помещать компактную полупрозрачную табличку под каждую подпись.</FactionLens_Settings_Background_Tip>
+	<!-- EN: Updates the preview immediately and applies to an open world map without reloading. -->
+	<FactionLens_Settings_Color_Tip>Сразу обновляет предпросмотр и применяется к открытой карте мира без перезагрузки.</FactionLens_Settings_Color_Tip>
+	<!-- EN: Apply colorblind preset -->
+	<FactionLens_Settings_Colorblind>Применить пресет для дальтоников</FactionLens_Settings_Colorblind>
+	<!-- EN: Use an Okabe-Ito-derived palette with distinct luminance and hue. -->
+	<FactionLens_Settings_Colorblind_Tip>Использовать палитру на основе Okabe-Ito с различимой яркостью и оттенком.</FactionLens_Settings_Colorblind_Tip>
+	<!-- EN: Relationship colors -->
+	<FactionLens_Settings_Colors>Цвета отношений</FactionLens_Settings_Colors>
+	<!-- EN: Keep labels that cannot fit under their icon -->
+	<FactionLens_Settings_Displaced>Сохранять подписи, не помещающиеся под значком</FactionLens_Settings_Displaced>
+	<!-- EN: When two names collide, Faction Lens can move one farther down and draw a connector line to its icon. This is off by default. Without displacement, the mod hides any name that cannot fit directly beneath its icon. -->
+	<FactionLens_Settings_Displaced_Tip>Когда два имени сталкиваются, Faction Lens может сдвинуть одно ниже и нарисовать соединительную линию к его значку. По умолчанию выключено. Без сдвига мод скрывает любое имя, не помещающееся прямо под своим значком.</FactionLens_Settings_Displaced_Tip>
+	<!-- EN: Enable relationship labels -->
+	<FactionLens_Settings_Enabled>Включить подписи отношений</FactionLens_Settings_Enabled>
+	<!-- EN: Turn off to restore the unmodified vanilla world map immediately. This setting adds no save data. -->
+	<FactionLens_Settings_Enabled_Tip>Выключите, чтобы сразу вернуть неизменённую ванильную карту мира. Эта настройка не добавляет данных в сейв.</FactionLens_Settings_Enabled_Tip>
+	<!-- EN: Label font size -->
+	<FactionLens_Settings_FontSize>Размер шрифта подписей</FactionLens_Settings_FontSize>
+	<!-- EN: Medium -->
+	<FactionLens_Settings_FontSize_Medium>Средний</FactionLens_Settings_FontSize_Medium>
+	<!-- EN: Small -->
+	<FactionLens_Settings_FontSize_Small>Маленький</FactionLens_Settings_FontSize_Small>
+	<!-- EN: Tiny -->
+	<FactionLens_Settings_FontSize_Tiny>Крошечный</FactionLens_Settings_FontSize_Tiny>
+	<!-- EN: Follows RimWorld's UI scale. Larger labels may hide sooner when the map is crowded. -->
+	<FactionLens_Settings_FontSize_Tip>Следует масштабу интерфейса RimWorld. Более крупные подписи могут скрываться раньше при перегруженной карте.</FactionLens_Settings_FontSize_Tip>
+	<!-- EN: Only show a name when pointed at -->
+	<FactionLens_Settings_HoverOnly>Показывать имя только при наведении</FactionLens_Settings_HoverOnly>
+	<!-- EN: Hides every added name until you point at a world object, then shows only that object's name in its relationship colour. -->
+	<FactionLens_Settings_HoverOnly_Tip>Скрывает все добавленные имена, пока вы не наведете курсор на мировой объект, затем показывает только имя этого объекта цветом его отношений.</FactionLens_Settings_HoverOnly_Tip>
+	<!-- EN: Show compact world-map legend -->
+	<FactionLens_Settings_Legend>Показывать компактную легенду карты мира</FactionLens_Settings_Legend>
+	<!-- EN: Draws a small key on the world map showing which colour corresponds to which relationship. -->
+	<FactionLens_Settings_Legend_Tip>Рисует небольшую подсказку на карте мира, показывающую, какому отношению соответствует какой цвет.</FactionLens_Settings_Legend_Tip>
+	<!-- EN: World-object types -->
+	<FactionLens_Settings_ObjectTypes>Типы мировых объектов</FactionLens_Settings_ObjectTypes>
+	<!-- EN: Label opacity -->
+	<FactionLens_Settings_Opacity>Непрозрачность подписей</FactionLens_Settings_Opacity>
+	<!-- EN: Controls the opacity of labels over the map. Lower values reveal more terrain in crowded regions. The setting applies to the nameplate and text together to preserve their contrast. -->
+	<FactionLens_Settings_Opacity_Tip>Управляет непрозрачностью подписей поверх карты. Меньшие значения показывают больше рельефа в перегруженных областях. Настройка применяется к табличке и тексту вместе, чтобы сохранить их контраст.</FactionLens_Settings_Opacity_Tip>
+	<!-- EN: Other faction-owned world objects -->
+	<FactionLens_Settings_Other>Другие принадлежащие фракциям мировые объекты</FactionLens_Settings_Other>
+	<!-- EN: Includes compatible modded world objects whose ownership is meaningful. -->
+	<FactionLens_Settings_Other_Tip>Включает совместимые модовые мировые объекты, чьё владение значимо.</FactionLens_Settings_Other_Tip>
+	<!-- EN: Dark text outline -->
+	<FactionLens_Settings_Outline>Тёмная обводка текста</FactionLens_Settings_Outline>
+	<!-- EN: Outline label text for contrast over bright terrain. -->
+	<FactionLens_Settings_Outline_Tip>Обводить текст подписей для контраста поверх яркого рельефа.</FactionLens_Settings_Outline_Tip>
+	<!-- EN: Give your own colony names first claim -->
+	<FactionLens_Settings_PlayerPriority>Давать имена вашей колонии первый приоритет</FactionLens_Settings_PlayerPriority>
+	<!-- EN: When names compete for space, place your colonies first so their names remain visible. Turn this off to give every name equal priority. -->
+	<FactionLens_Settings_PlayerPriority_Tip>Когда имена конкурируют за место, сначала размещаются ваши колонии, чтобы их имена оставались видимыми. Выключите, чтобы дать каждому имени равный приоритет.</FactionLens_Settings_PlayerPriority_Tip>
+	<!-- EN: Reset all defaults -->
+	<FactionLens_Settings_Reset>Сбросить все настройки по умолчанию</FactionLens_Settings_Reset>
+	<!-- EN: Restores every Faction Lens setting, including label font size and all six relationship colours, to its default. -->
+	<FactionLens_Settings_Reset_Tip>Восстанавливает каждую настройку Faction Lens, включая размер шрифта подписей и все шесть цветов отношений, к значениям по умолчанию.</FactionLens_Settings_Reset_Tip>
+	<!-- EN: Rounded nameplate corners -->
+	<FactionLens_Settings_Rounded>Скруглённые углы таблички</FactionLens_Settings_Rounded>
+	<!-- EN: Rounds the four corners of the dark nameplate. This only changes its appearance, not which names appear or where they are placed. -->
+	<FactionLens_Settings_Rounded_Tip>Скругляет четыре угла тёмной таблички. Это меняет только её внешний вид, а не то, какие имена появляются и где размещаются.</FactionLens_Settings_Rounded_Tip>
+	<!-- EN: Settlements -->
+	<FactionLens_Settings_Settlements>Поселения</FactionLens_Settings_Settlements>
+	<!-- EN: Label permanent faction bases that you can trade with, visit by caravan, or be raided from. -->
+	<FactionLens_Settings_Settlements_Tip>Подписывать постоянные базы фракций, с которыми можно торговать, посещать караваном или которые могут на вас напасть.</FactionLens_Settings_Settlements_Tip>
+	<!-- EN: Sites and quest locations -->
+	<FactionLens_Settings_Sites>Места и локации заданий</FactionLens_Settings_Sites>
+	<!-- EN: Label temporary world locations such as quest sites, which disappear once they are resolved or expire. -->
+	<FactionLens_Settings_Sites_Tip>Подписывать временные мировые локации, например места заданий, которые исчезают после разрешения или истечения срока.</FactionLens_Settings_Sites_Tip>
+	<!-- EN: Map labels -->
+	<FactionLens_Settings_Visuals>Подписи на карте</FactionLens_Settings_Visuals>
+</LanguageData>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: add -->
+	<IR_ActionAdd>добавить</IR_ActionAdd>
+	<!-- EN: remove -->
+	<IR_ActionRemove>убрать</IR_ActionRemove>
+	<!-- EN: This reform is locked to {0}. Reset or confirm it before changing another mechanical object. -->
+	<IR_AnotherObjectLocked>Эта реформа привязана к {0}. Сбросьте или подтвердите её, прежде чем менять другой механический объект.</IR_AnotherObjectLocked>
+	<!-- EN: Confirm reform -->
+	<IR_ConfirmReform>Подтвердить реформу</IR_ConfirmReform>
+	<!-- EN: Precepts changed -->
+	<IR_Consequences>Изменённые предписания</IR_Consequences>
+	<!-- EN: Cosmetic changes -->
+	<IR_CosmeticChanges>Косметические изменения</IR_CosmeticChanges>
+	<!-- EN: Cosmetic changes only -->
+	<IR_CosmeticOnly>Только косметические изменения</IR_CosmeticOnly>
+	<!-- EN: Description edited -->
+	<IR_DescriptionChanged>Описание отредактировано</IR_DescriptionChanged>
+	<!-- EN: Begin with one belief, then reshape your ideoligion one tradition at a time as the colony grows and discovers new ideas. -->
+	<IR_FluidModeDescription>Начните с одного убеждения, затем перестраивайте свою идеологию по одной традиции за раз, пока колония растёт и открывает новые идеи.</IR_FluidModeDescription>
+	<!-- EN: Go back -->
+	<IR_GoBack>Назад</IR_GoBack>
+	<!-- EN: Icon or color edited -->
+	<IR_IconColorChanged>Значок или цвет отредактированы</IR_IconColorChanged>
+	<!-- EN: Leader titles edited -->
+	<IR_LeaderTitlesChanged>Титулы лидера отредактированы</IR_LeaderTitlesChanged>
+	<!-- EN: {0} is ready to reform!  You may make one gameplay change: add or remove a meme, change the structure or one precept, or edit one ritual or role. Settings belonging to the same ritual or role can be changed together.  Names, descriptions, colors, icons and styles can be changed freely. Any changes required by your chosen meme won’t count against your reform.  You’ll review everything before spending your development points, and you can go back or reset your changes.  Open {0} in the Ideoligions tab to begin.{1} -->
+	<IR_LetterTextReformIdeo>{0} готов к реформе!  Вы можете внести одно игровое изменение: добавить или убрать мем, изменить структуру или одно предписание, или отредактировать один ритуал или роль. Настройки, принадлежащие одному ритуалу или роли, можно менять вместе.  Названия, описания, цвета, значки и стили можно менять свободно. Любые изменения, требуемые выбранным мемом, не будут засчитываться против вашей реформы.  Вы проверите всё, прежде чем потратить очки развития, и сможете вернуться назад или сбросить изменения.  Откройте {0} во вкладке «Идеологии», чтобы начать.{1}</IR_LetterTextReformIdeo>
+	<!-- EN: This reform is locked to {0}. This meme cannot be added or removed until the reform is reset or confirmed. -->
+	<IR_LockedMemeTip>Эта реформа привязана к {0}. Этот мем нельзя добавить или убрать, пока реформа не будет сброшена или подтверждена.</IR_LockedMemeTip>
+	<!-- EN: This reform is locked to {0}. Reset or confirm it before changing anything else. -->
+	<IR_LockedObjectTip>Эта реформа привязана к {0}. Сбросьте или подтвердите её, прежде чем менять что-то ещё.</IR_LockedObjectTip>
+	<!-- EN: Locked until researched: {0}. -->
+	<IR_MemeLockedResearch>Заблокировано до исследования: {0}.</IR_MemeLockedResearch>
+	<!-- EN: Name: {0} to {1} -->
+	<IR_NameChanged>Название: {0} → {1}</IR_NameChanged>
+	<!-- EN: Adjective or member name edited -->
+	<IR_NarrativeTermsChanged>Прилагательное или имя члена отредактировано</IR_NarrativeTermsChanged>
+	<!-- EN: New memes available: {0}. -->
+	<IR_NewlyAvailableMemes>Новые доступные мемы: {0}.</IR_NewlyAvailableMemes>
+	<!-- EN: No additional ideology objects will be added or removed. -->
+	<IR_NoConsequences>Дополнительные объекты идеологии не будут добавлены или удалены.</IR_NoConsequences>
+	<!-- EN: No mechanical reform object selected. Cosmetic edits remain free. -->
+	<IR_NoObjectSelected>Механический объект реформы не выбран. Косметические правки остаются свободными.</IR_NoObjectSelected>
+	<!-- EN: Building: {0} -->
+	<IR_ObjectBuilding>Здание: {0}</IR_ObjectBuilding>
+	<!-- EN: Meme: {0} {1} -->
+	<IR_ObjectMeme>Мем: {0} {1}</IR_ObjectMeme>
+	<!-- EN: Precept: {0} -->
+	<IR_ObjectPrecept>Предписание: {0}</IR_ObjectPrecept>
+	<!-- EN: Relic: {0} -->
+	<IR_ObjectRelic>Реликвия: {0}</IR_ObjectRelic>
+	<!-- EN: Ritual: {0} -->
+	<IR_ObjectRitual>Ритуал: {0}</IR_ObjectRitual>
+	<!-- EN: Role: {0} -->
+	<IR_ObjectRole>Роль: {0}</IR_ObjectRole>
+	<!-- EN: Structure: {0} -->
+	<IR_ObjectStructure>Структура: {0}</IR_ObjectStructure>
+	<!-- EN: Adding and removing memes are separate reforms. Choose exactly one meme change. -->
+	<IR_OneMemeAtATime>Добавление и удаление мемов — отдельные реформы. Выберите ровно одно изменение мема.</IR_OneMemeAtATime>
+	<!-- EN: Renamed {0} to {1} -->
+	<IR_PreceptNameChanged>Переименовано {0} в {1}</IR_PreceptNameChanged>
+	<!-- EN: Removed -->
+	<IR_PreceptRemoved>Удалено</IR_PreceptRemoved>
+	<!-- EN: Memes changed -->
+	<IR_PrimaryChange>Изменённые мемы</IR_PrimaryChange>
+	<!-- EN: Meme: {0} -->
+	<IR_ResearchUnlockMeme>Мем: {0}</IR_ResearchUnlockMeme>
+	<!-- EN: All reform changes were discarded. -->
+	<IR_ResetComplete>Все изменения реформы отменены.</IR_ResetComplete>
+	<!-- EN: Review ideology reform -->
+	<IR_ReviewTitle>Проверьте реформу идеологии</IR_ReviewTitle>
+	<!-- EN: Selected reform object: {0}. Other deliberate objects are locked. -->
+	<IR_SelectedObject>Выбранный объект реформы: {0}. Другие осознанные объекты заблокированы.</IR_SelectedObject>
+	<!-- EN: Ideology styles edited -->
+	<IR_StylesChanged>Стили идеологии отредактированы</IR_StylesChanged>
+</LanguageData>

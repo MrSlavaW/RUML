@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: food -->
+	<TDT.Gizmo.ShortFoodLabel>еда</TDT.Gizmo.ShortFoodLabel>
+	<!-- EN: Ingest {0} -->
+	<TDT.Gizmo.TakeCmdDrugLabel>Употребть {0}</TDT.Gizmo.TakeCmdDrugLabel>
+	<!-- EN: Consume {0} -->
+	<TDT.Gizmo.TakeCmdFoodLabel>Съесть {0}</TDT.Gizmo.TakeCmdFoodLabel>
+	<!-- EN: Choose a drug from inventories to ingest immediately. -->
+	<TDT.Gizmo.TakeCmdMultipleDesc>Выберите наркотик из инвентарей для немедленного употребления.</TDT.Gizmo.TakeCmdMultipleDesc>
+	<!-- EN: Command pawns to consume food from inventories. -->
+	<TDT.Gizmo.TakeCmdMultipleFoodDesc>Приказать пешкам съесть еду из инвентарей.</TDT.Gizmo.TakeCmdMultipleFoodDesc>
+	<!-- EN: Consume food -->
+	<TDT.Gizmo.TakeCmdMultipleFoodLabel>Съесть еду</TDT.Gizmo.TakeCmdMultipleFoodLabel>
+	<!-- EN: Take drugs... -->
+	<TDT.Gizmo.TakeCmdMultipleLabel>Принять наркотики…</TDT.Gizmo.TakeCmdMultipleLabel>
+	<!-- EN: Drug -->
+	<TDT.MainSetting.DisallowedDrugs>Наркотик</TDT.MainSetting.DisallowedDrugs>
+	<!-- EN: Ignore hard drug addiction warnings -->
+	<TDT.MainSetting.IgnoreHardAddictions>Игнорировать предупреждения о зависимости от тяжёлых наркотиков</TDT.MainSetting.IgnoreHardAddictions>
+	<!-- EN: Skip -->
+	<TDT.MainSetting.IgnoreHediffSkip>пропускать</TDT.MainSetting.IgnoreHediffSkip>
+	<!-- EN: Take -->
+	<TDT.MainSetting.IgnoreHediffTake>принимать</TDT.MainSetting.IgnoreHediffTake>
+	<!-- EN: Ignore missing drug warnings -->
+	<TDT.MainSetting.IgnoreMissingDrug>Игнорировать предупреждения об отсутствии наркотика</TDT.MainSetting.IgnoreMissingDrug>
+	<!-- EN: Ignore missing food warnings -->
+	<TDT.MainSetting.IgnoreMissingFood>Игнорировать предупреждения об отсутствии еды</TDT.MainSetting.IgnoreMissingFood>
+	<!-- EN: Ignore traits/ideology warnings -->
+	<TDT.MainSetting.IgnoreProhibited>Игнорировать предупреждения о чертах/идеологии</TDT.MainSetting.IgnoreProhibited>
+	<!-- EN: Hediff -->
+	<TDT.MainSetting.IgnoredHediffs>Хедифф</TDT.MainSetting.IgnoredHediffs>
+	<!-- EN: Ignore and -->
+	<TDT.MainSetting.IgnoredPostAction>Игнорировать и</TDT.MainSetting.IgnoredPostAction>
+	<!-- EN: Reset All -->
+	<TDT.MainSetting.ResetAll>Сбросить всё</TDT.MainSetting.ResetAll>
+	<!-- EN: This will reset all Take Drugs Together settings. You can't undo this action. -->
+	<TDT.MainSetting.ResetConfirm>Это сбросит все настройки Take Drugs Together. Это действие нельзя отменить.</TDT.MainSetting.ResetConfirm>
+	<!-- EN: Show Warning -->
+	<TDT.MainSetting.ShowWarningWindow>Показывать предупреждения</TDT.MainSetting.ShowWarningWindow>
+	<!-- EN: Excluded from group use -->
+	<TDT.MainSetting.TitleDisallowedList>Исключено из группового употребления</TDT.MainSetting.TitleDisallowedList>
+	<!-- EN: General -->
+	<TDT.MainSetting.TitleGeneral>Общее</TDT.MainSetting.TitleGeneral>
+	<!-- EN: Ignored hediff warnings -->
+	<TDT.MainSetting.TitleHediffRules>Игнорируемые предупреждения о хедиффах</TDT.MainSetting.TitleHediffRules>
+	<!-- EN: All pawns skipped taking drugs. -->
+	<TDT.Message.AllSkip>Все пешки пропущены при приёме наркотиков.</TDT.Message.AllSkip>
+	<!-- EN: Missing Drug -->
+	<TDT.Reason.MissingDrug>Нет наркотика</TDT.Reason.MissingDrug>
+	<!-- EN: Missing Food -->
+	<TDT.Reason.MissingFood>Нет еды</TDT.Reason.MissingFood>
+	<!-- EN: Refuses to use this drug (ideology or trait) -->
+	<TDT.Reason.Prohibited>Отказывается использовать этот наркотик (идеология или черта)</TDT.Reason.Prohibited>
+	<!-- EN: Go Back -->
+	<TDT.Review.Cancel>Назад</TDT.Review.Cancel>
+	<!-- EN: Force take -->
+	<TDT.Review.CheckHeader>Принудительно принять</TDT.Review.CheckHeader>
+	<!-- EN: No drug available, or pawn is not allowed to use it. -->
+	<TDT.Review.CheckboxTooltip>Нет доступного наркотика, или пешке не разрешено его использовать.</TDT.Review.CheckboxTooltip>
+	<!-- EN: Confirm -->
+	<TDT.Review.Execute>Подтвердить</TDT.Review.Execute>
+	<!-- EN: Hard drugs always carry a risk of addiction. You can ignore these warnings in settings. -->
+	<TDT.Review.HardDrugTooltip>Тяжёлые наркотики всегда несут риск зависимости. Эти предупреждения можно игнорировать в настройках.</TDT.Review.HardDrugTooltip>
+	<!-- EN: Don't show this popup again (re-enable in settings) -->
+	<TDT.Review.HidePopup>Больше не показывать это окно (включить обратно в настройках)</TDT.Review.HidePopup>
+	<!-- EN: Ignore: Skip -->
+	<TDT.Review.IgnoreButtonSkip>Игнорировать: пропустить</TDT.Review.IgnoreButtonSkip>
+	<!-- EN: Ignore: Take -->
+	<TDT.Review.IgnoreButtonTake>Игнорировать: принять</TDT.Review.IgnoreButtonTake>
+	<!-- EN: Never -->
+	<TDT.Review.IgnoreFloatNever>Никогда не игнорировать</TDT.Review.IgnoreFloatNever>
+	<!-- EN: Ignore and always skip -->
+	<TDT.Review.IgnoreFloatSkip>Игнорировать и всегда пропускать</TDT.Review.IgnoreFloatSkip>
+	<!-- EN: Ignore and always take -->
+	<TDT.Review.IgnoreFloatTake>Игнорировать и всегда принимать</TDT.Review.IgnoreFloatTake>
+	<!-- EN: Always ignore -->
+	<TDT.Review.IgnoreHeader>Всегда игнорировать</TDT.Review.IgnoreHeader>
+	<!-- EN: Ignored in future sessions -->
+	<TDT.Review.IgnoreNote>Игнорируется в будущих сессиях</TDT.Review.IgnoreNote>
+	<!-- EN: Pawn -->
+	<TDT.Review.PawnHeader>Пешка</TDT.Review.PawnHeader>
+	<!-- EN: Warning -->
+	<TDT.Review.ReasonHeader>Предупреждение</TDT.Review.ReasonHeader>
+	<!-- EN: Addiction Risk -->
+	<TDT.Review.TypeAddiction>Риск зависимости</TDT.Review.TypeAddiction>
+	<!-- EN: Already Has -->
+	<TDT.Review.TypeDuplicate>Уже имеет</TDT.Review.TypeDuplicate>
+	<!-- EN: N/A -->
+	<TDT.Review.TypeUnavailable>Н/Д</TDT.Review.TypeUnavailable>
+</LanguageData>

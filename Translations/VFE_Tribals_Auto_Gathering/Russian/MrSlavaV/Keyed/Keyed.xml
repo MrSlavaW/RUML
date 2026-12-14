@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Auto -->
+	<VFETribalsAutoGathering.BadgeOffCooldown>Авто</VFETribalsAutoGathering.BadgeOffCooldown>
+	<!-- EN: Current tribal gathering cooldown: {0} -->
+	<VFETribalsAutoGathering.DialogCooldownInfo>Текущий откат племенного собрания: {0}</VFETribalsAutoGathering.DialogCooldownInfo>
+	<!-- EN: The cooldown is longer than a day, so some days will be skipped. -->
+	<VFETribalsAutoGathering.DialogCooldownLongerThanDay>Откат длиннее дня, поэтому некоторые дни будут пропущены.</VFETribalsAutoGathering.DialogCooldownLongerThanDay>
+	<!-- EN: First gathering hour: -->
+	<VFETribalsAutoGathering.DialogFirstGathering>Час первого собрания:</VFETribalsAutoGathering.DialogFirstGathering>
+	<!-- EN: Gathering hour: -->
+	<VFETribalsAutoGathering.DialogGatheringHour>Час собрания:</VFETribalsAutoGathering.DialogGatheringHour>
+	<!-- EN: Second gathering hour: -->
+	<VFETribalsAutoGathering.DialogSecondGathering>Час второго собрания:</VFETribalsAutoGathering.DialogSecondGathering>
+	<!-- EN: Daily tribal gathering -->
+	<VFETribalsAutoGathering.DialogTitleDaily>Ежедневное племенное собрание</VFETribalsAutoGathering.DialogTitleDaily>
+	<!-- EN: Twice-daily tribal gathering -->
+	<VFETribalsAutoGathering.DialogTitleTwiceDaily>Дважды в день племенное собрание</VFETribalsAutoGathering.DialogTitleTwiceDaily>
+	<!-- EN: Hours that are closer to the first gathering than the cooldown allows are greyed out. A gathering that cannot start at its time (cooldown, too few pawns) is skipped. -->
+	<VFETribalsAutoGathering.DialogTwiceDailyHint>Часы, которые ближе к первому собранию, чем позволяет откат, выделены серым. Собрание, которое не может начаться в своё время (откат, слишком мало пешек), пропускается.</VFETribalsAutoGathering.DialogTwiceDailyHint>
+	<!-- EN: Do not auto-gather pawns needing medical rest -->
+	<VFETribalsAutoGathering.ExcludeMedicalRestPawnsLabel>Не собирать автоматически пешек, нуждающихся в медицинском покое</VFETribalsAutoGathering.ExcludeMedicalRestPawnsLabel>
+	<!-- EN: When enabled, pawns who need medical rest (untreated injuries, surgery, labour, or an unresolved disease) are excluded from the automatic daily tribal gathering. This only affects the automated gathering; it does not change manually started rituals. -->
+	<VFETribalsAutoGathering.ExcludeMedicalRestPawnsTooltip>Когда включено, пешки, нуждающиеся в медицинском покое (нелеченые травмы, операция, роды или неразрешённая болезнь), исключаются из автоматического ежедневного племенного собрания. Это влияет только на автоматизированное собрание; вручную начатые ритуалы не меняются.</VFETribalsAutoGathering.ExcludeMedicalRestPawnsTooltip>
+	<!-- EN: Do not auto-gather pawns with player orders -->
+	<VFETribalsAutoGathering.ExcludePlayerForcedPawnsLabel>Не собирать пешек с приказами игрока автоматически</VFETribalsAutoGathering.ExcludePlayerForcedPawnsLabel>
+	<!-- EN: When enabled, pawns with an active or queued direct player order are excluded from the automatic daily tribal gathering. This only affects the automated gathering; it does not change manually started rituals. -->
+	<VFETribalsAutoGathering.ExcludePlayerForcedPawnsTooltip>Когда включено, пешки с активным или запланированным прямым приказом игрока исключаются из автоматического ежедневного племенного собрания. Это влияет только на автоматизированное собрание; вручную начатые ритуалы не меняются.</VFETribalsAutoGathering.ExcludePlayerForcedPawnsTooltip>
+	<!-- EN: Do not auto-gather slaves -->
+	<VFETribalsAutoGathering.ExcludeSlavesLabel>Не собирать рабов автоматически</VFETribalsAutoGathering.ExcludeSlavesLabel>
+	<!-- EN: When enabled, colony slaves are excluded from the scheduled daily tribal gathering. -->
+	<VFETribalsAutoGathering.ExcludeSlavesTooltip>Когда включено, рабы колонии исключаются из запланированного ежедневного племенного собрания.</VFETribalsAutoGathering.ExcludeSlavesTooltip>
+	<!-- EN: VFE Tribals Auto Gathering Loading -->
+	<VFETribalsAutoGathering.LoadingLabel>Загрузка VFE Tribals Auto Gathering</VFETribalsAutoGathering.LoadingLabel>
+	<!-- EN: current -->
+	<VFETribalsAutoGathering.MenuCurrent>текущее</VFETribalsAutoGathering.MenuCurrent>
+	<!-- EN: Daily at a chosen hour... -->
+	<VFETribalsAutoGathering.MenuDaily>Ежедневно в выбранный час…</VFETribalsAutoGathering.MenuDaily>
+	<!-- EN: Disable auto gathering -->
+	<VFETribalsAutoGathering.MenuOff>Отключить авто-собрания</VFETribalsAutoGathering.MenuOff>
+	<!-- EN: As soon as the cooldown ends -->
+	<VFETribalsAutoGathering.MenuOffCooldown>Как только закончится откат</VFETribalsAutoGathering.MenuOffCooldown>
+	<!-- EN: Twice daily at chosen hours... -->
+	<VFETribalsAutoGathering.MenuTwiceDaily>Дважды в день в выбранные часы…</VFETribalsAutoGathering.MenuTwiceDaily>
+	<!-- EN: The tribal gathering cooldown is {0}, which is longer than half a day, so two gatherings cannot fit into one day. -->
+	<VFETribalsAutoGathering.MenuTwiceDailyImpossible>Откат племенного собрания равен {0}, что длиннее половины дня, поэтому два собрания не поместятся в один день.</VFETribalsAutoGathering.MenuTwiceDailyImpossible>
+	<!-- EN: unavailable -->
+	<VFETribalsAutoGathering.MenuUnavailable>недоступно</VFETribalsAutoGathering.MenuUnavailable>
+	<!-- EN: daily at {0} -->
+	<VFETribalsAutoGathering.ModeDailyDescription>ежедневно в {0}</VFETribalsAutoGathering.ModeDailyDescription>
+	<!-- EN: as soon as the cooldown ends -->
+	<VFETribalsAutoGathering.ModeOffCooldownDescription>как только закончится откат</VFETribalsAutoGathering.ModeOffCooldownDescription>
+	<!-- EN: twice daily at {0} and {1} -->
+	<VFETribalsAutoGathering.ModeTwiceDailyDescription>дважды в день в {0} и {1}</VFETribalsAutoGathering.ModeTwiceDailyDescription>
+	<!-- EN: Daily tribal gathering schedule cancelled because its gathering spot is no longer valid. -->
+	<VFETribalsAutoGathering.ScheduleCancelled>Ежедневное расписание племенных собраний отменено, потому что его место сбора больше недействительно.</VFETribalsAutoGathering.ScheduleCancelled>
+	<!-- EN: Daily tribal gathering schedule cancelled because tribal gathering is no longer available at the colony's current technology level. -->
+	<VFETribalsAutoGathering.ScheduleCancelledTechLevel>Ежедневное расписание племенных собраний отменено, потому что племенное собрание больше недоступно на текущем техноуровне колонии.</VFETribalsAutoGathering.ScheduleCancelledTechLevel>
+	<!-- EN: Daily tribal gathering schedule disabled. -->
+	<VFETribalsAutoGathering.ScheduleDisabled>Ежедневное расписание племенных собраний отключено.</VFETribalsAutoGathering.ScheduleDisabled>
+	<!-- EN: Tribal gathering is now scheduled to begin daily at this time. -->
+	<VFETribalsAutoGathering.ScheduleEnabled>Племенное собрание теперь запланировано ежедневно в это время.</VFETribalsAutoGathering.ScheduleEnabled>
+	<!-- EN: Tribal gathering is now scheduled daily at {0}. -->
+	<VFETribalsAutoGathering.ScheduledDaily>Племенное собрание теперь запланировано ежедневно в {0}.</VFETribalsAutoGathering.ScheduledDaily>
+	<!-- EN: Tribal gathering will now begin as soon as its cooldown ends. -->
+	<VFETribalsAutoGathering.ScheduledOffCooldown>Племенное собрание теперь начнётся, как только закончится его откат.</VFETribalsAutoGathering.ScheduledOffCooldown>
+	<!-- EN: Tribal gathering is now scheduled twice daily, at {0} and {1}. -->
+	<VFETribalsAutoGathering.ScheduledTwiceDaily>Племенное собрание теперь запланировано дважды в день, в {0} и {1}.</VFETribalsAutoGathering.ScheduledTwiceDaily>
+	<!-- EN: VFE Tribals Auto Gathering -->
+	<VFETribalsAutoGathering.SettingsTitle>VFE Tribals Auto Gathering</VFETribalsAutoGathering.SettingsTitle>
+	<!-- EN: Auto gathering is enabled: {0} -->
+	<VFETribalsAutoGathering.TooltipEnabled>Авто-собрание включено: {0}</VFETribalsAutoGathering.TooltipEnabled>
+	<!-- EN: Auto gathering is enabled at {0} -->
+	<VFETribalsAutoGathering.TooltipEnabledAt>Авто-собрание включено в {0}</VFETribalsAutoGathering.TooltipEnabledAt>
+	<!-- EN: Auto gathering: -->
+	<VFETribalsAutoGathering.TooltipHeader>Авто-собрание:</VFETribalsAutoGathering.TooltipHeader>
+	<!-- EN: Next attempt in {0} -->
+	<VFETribalsAutoGathering.TooltipNextAttempt>Следующая попытка через {0}</VFETribalsAutoGathering.TooltipNextAttempt>
+	<!-- EN: Right-click to change the auto gathering schedule. -->
+	<VFETribalsAutoGathering.TooltipRightClickHint>Правый клик — изменить расписание авто-собраний.</VFETribalsAutoGathering.TooltipRightClickHint>
+</LanguageData>

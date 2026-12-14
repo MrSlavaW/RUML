@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Automatically open contents tab -->
+	<ASF_AutomaticallyOpenContentsTab>Автоматически открывать вкладку содержимого</ASF_AutomaticallyOpenContentsTab>
+	<!-- EN: Selecting a storage building automatically opens its Contents tab with this enabled, or storage settings when empty. -->
+	<ASF_AutomaticallyOpenContentsTabDescription>Выбор хранилища автоматически открывает его вкладку содержимого при включении этой опции, или настройки хранилища при пустом.</ASF_AutomaticallyOpenContentsTabDescription>
+	<!-- EN: What to display for storage labels on the map. Individual buildings can override this in their config. -->
+	<ASF_DefaultLabelStyleDescription>Что показывать для подписей хранилищ на карте. Отдельные здания могут переопределить это в своей конфигурации.</ASF_DefaultLabelStyleDescription>
+	<!-- EN: Default label style -->
+	<ASF_DefaultLabelStyleSetting>Стиль подписи по умолчанию</ASF_DefaultLabelStyleSetting>
+	<!-- EN: Drop specific count -->
+	<ASF_DropSpecificCount>Сбросить определённое количество</ASF_DropSpecificCount>
+	<!-- EN: empty -->
+	<ASF_Empty>пусто</ASF_Empty>
+	<!-- EN: Affects labels shown on the map, like [ count ] or Item xY. Only show them when pointed at with the mouse when enabled. Overridden by the Toggleable Overlays mod when having that mod enabled. -->
+	<ASF_HideLabelsMouseOverDescription>Влияет на подписи на карте, например [ count ] или Item xY. При включении показывать их только при наведении мыши. Переопределяется модом Toggleable Overlays при его включении.</ASF_HideLabelsMouseOverDescription>
+	<!-- EN: Hide labels until mouseover -->
+	<ASF_HideLabelsMouseOverSetting>Скрывать подписи до наведения мыши</ASF_HideLabelsMouseOverSetting>
+	<!-- EN: Affects labels shown on the map, like [ count ] or Item xY. Only show them at a close zoom level when enabled. -->
+	<ASF_HideLabelsZoomDescription>Влияет на подписи на карте, например [ count ] или Item xY. При включении показывать их только при близком зуме.</ASF_HideLabelsZoomDescription>
+	<!-- EN: Hide labels when zoomed out -->
+	<ASF_HideLabelsZoomSetting>Скрывать подписи при отдалении</ASF_HideLabelsZoomSetting>
+	<!-- EN: You have filled the map. -->
+	<ASF_MapFilled>Вы заполнили карту.</ASF_MapFilled>
+	<!-- EN: maximum number of stacks per cell -->
+	<ASF_MaxNumStacks>максимум стаков на клетку</ASF_MaxNumStacks>
+	<!-- EN: The maximum number of stacks that can go in a single space.  Buildings two-cells large will have twice as much storage capacity.  Note that other factors may reduce storage capacity. -->
+	<ASF_MaxNumStacksDesc>Максимальное число стаков, помещающихся в одном месте.  Здания размером в две клетки будут иметь вдвое большую вместимость.  Учтите, что другие факторы могут уменьшить вместимость.</ASF_MaxNumStacksDesc>
+	<!-- EN: The maximum zoom level to show labels for. They get hidden past this point. -->
+	<ASF_MaxZoomLevelDescription>Максимальный уровень зума для показа подписей. Дальше они скрываются.</ASF_MaxZoomLevelDescription>
+	<!-- EN: Maximum zoom level -->
+	<ASF_MaxZoomLevelSetting>Максимальный уровень зума</ASF_MaxZoomLevelSetting>
+	<!-- EN: Other items -->
+	<ASF_OtherItems>Другие предметы</ASF_OtherItems>
+	<!-- EN: That's the tab saying 'Contents' on the bottom left panel with a building selected. 'None' displays contents in the vanilla way through 'Select x' gizmos on the bar to the right instead of tab. -->
+	<ASF_SettingContentsTabDescription>Это вкладка с надписью 'Contents' в нижней левой панели при выбранном здании. 'None' показывает содержимое ванильным способом через гизмо «Select x» на панели справа вместо вкладки.</ASF_SettingContentsTabDescription>
+	<!-- EN: Contents tab to display on adaptive storage buildings: -->
+	<ASF_SettingContentsTabSelection>Вкладка содержимого для адаптивных хранилищ:</ASF_SettingContentsTabSelection>
+	<!-- EN: The maximum number of stacks fitting into this storage building for all cells combined.  {sizeX} * {sizeZ} cells with individually set capacities. -->
+	<ASF_StorageCapacityDescriptionCustomized>Максимальное число стаков, помещающихся в это хранилище для всех клеток вместе.  {sizeX} * {sizeZ} клеток с индивидуально заданными вместимостями.</ASF_StorageCapacityDescriptionCustomized>
+	<!-- EN: The maximum number of stacks fitting into this storage building for all cells combined.  {sizeX} * {sizeZ} cells with a maximum capacity of {maxItemsInCell} stacks per cell. -->
+	<ASF_StorageCapacityDescriptionStacksPerCell>Максимальное число стаков, помещающихся в это хранилище для всех клеток вместе.  {sizeX} * {sizeZ} клеток с максимальной вместимостью {maxItemsInCell} стаков на клетку.</ASF_StorageCapacityDescriptionStacksPerCell>
+	<!-- EN: total storage capacity -->
+	<ASF_TotalStorageCapacity>общая вместимость хранилища</ASF_TotalStorageCapacity>
+	<!-- EN: {0} stacks -->
+	<ASF_XStacks>Стаков: {0}</ASF_XStacks>
+</LanguageData>

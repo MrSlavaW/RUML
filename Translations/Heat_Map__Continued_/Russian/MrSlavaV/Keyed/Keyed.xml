@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Custom comfort range max -->
+	<FALCHM.CustomRangeComfortMax>Макс. пользовательского диапазона комфорта</FALCHM.CustomRangeComfortMax>
+	<!-- EN: Upper comfort temperature.  Between min-max comfort temperature the colour changes four times as quickly as outside these limits, making small changes more noticeable. Uses current temperature units (default: {default}) -->
+	<FALCHM.CustomRangeComfortMaxDesc>Верхняя комфортная температура.  Между мин. и макс. комфортной температурой цвет меняется в четыре раза быстрее, чем вне этих пределов, делая мелкие изменения заметнее. Используются текущие единицы температуры (по умолчанию: {default})</FALCHM.CustomRangeComfortMaxDesc>
+	<!-- EN: Custom comfort range min -->
+	<FALCHM.CustomRangeComfortMin>Мин. пользовательского диапазона комфорта</FALCHM.CustomRangeComfortMin>
+	<!-- EN: Lower comfort temperature.  Between min-max comfort temperature the colour changes four times as quickly as outside these limits, making small changes more noticeable. Uses current temperature units (default: {default}) -->
+	<FALCHM.CustomRangeComfortMinDesc>Нижняя комфортная температура.  Между мин. и макс. комфортной температурой цвет меняется в четыре раза быстрее, чем вне этих пределов, делая мелкие изменения заметнее. Используются текущие единицы температуры (по умолчанию: {default})</FALCHM.CustomRangeComfortMinDesc>
+	<!-- EN: Custom range max -->
+	<FALCHM.CustomRangeMax>Макс. пользовательского диапазона</FALCHM.CustomRangeMax>
+	<!-- EN: Upper temperature limit of the colour gradient.  Temperatures above this will be coloured using colour gradient hue 4, default: red.  Uses current temperature units (default: {default}) -->
+	<FALCHM.CustomRangeMaxDesc>Верхний температурный предел цветового градиента.  Температуры выше него будут окрашены оттенком градиента 4, по умолчанию: красным. Используются текущие единицы температуры (по умолчанию: {default})</FALCHM.CustomRangeMaxDesc>
+	<!-- EN: Custom range min -->
+	<FALCHM.CustomRangeMin>Мин. пользовательского диапазона</FALCHM.CustomRangeMin>
+	<!-- EN: Lower temperature limit of the colour gradient.  Temperatures below this will be coloured using colour gradient hue 0, default: blue.  Uses current temperature units (default: {default}) -->
+	<FALCHM.CustomRangeMinDesc>Нижний температурный предел цветового градиента.  Температуры ниже него будут окрашены оттенком градиента 0, по умолчанию: синим. Используются текущие единицы температуры (по умолчанию: {default})</FALCHM.CustomRangeMinDesc>
+	<!-- EN: Colour gradient hues -->
+	<FALCHM.GradientHue>Оттенки цветового градиента</FALCHM.GradientHue>
+	<!-- EN: Defines which colours will be used for the overlay's colour gradient. Colours are given as hue in degree. (default: {default})  - Colours: 0°/360°	= red 60°	= yellow 120°	= green 180°	= cyan 240°	= blue 300°	= magenta    Each degree of temperature between min/max (default: {min} to {max} °C) has a relative gradient step width of 1, except for the values between min/max comfort temperature (default: {comfortMin} to {comfortMax} °C), which have a step width of 4.  I.e. each degree of the comfort temperature range takes up four times as much on the colour gradient as one outside of the comfort levels. For example when using default settings green will be applied to a smaller temperature range than red or blue. -->
+	<FALCHM.GradientHueDesc>Определяет, какие цвета будут использоваться для цветового градиента слоя. Цвета задаются оттенком в градусах. (по умолчанию: {default})  - Цвета: 0°/360° = красный 60° = жёлтый 120° = зелёный 180° = циан 240° = синий 300° = маджента    Каждый градус температуры между мин./макс. (по умолчанию: {min} — {max} °C) имеет относительную ширину шага градиента 1, кроме значений между мин./макс. температурой комфорта (по умолчанию: {comfortMin} — {comfortMax} °C), у которых ширина шага 4.  Т.е. каждый градус диапазона комфортной температуры занимает на цветовом градиенте в четыре раза больше, чем градус вне уровней комфорта. Например, при настройках по умолчанию зелёный будет применяться к меньшему диапазону температур, чем красный или синий.</FALCHM.GradientHueDesc>
+	<!-- EN: Opacity of overlay -->
+	<FALCHM.OverlayOpacity>Непрозрачность слоя</FALCHM.OverlayOpacity>
+	<!-- EN: Reduce this value to make the overlay more transparent. (default: {default}%) -->
+	<FALCHM.OverlayOpacityDesc>Уменьшите это значение, чтобы сделать слой прозрачнее. (по умолчанию: {default}%)</FALCHM.OverlayOpacityDesc>
+	<!-- EN: Override vanilla overlay -->
+	<FALCHM.OverrideVanillaOverlay>Переопределить ванильный слой</FALCHM.OverrideVanillaOverlay>
+	<!-- EN: Use Heat Map's overlay instead of the vanilla overlay.  (default: {default}) -->
+	<FALCHM.OverrideVanillaOverlayDesc>Использовать слой Heat Map вместо ванильного.  (по умолчанию: {default})</FALCHM.OverrideVanillaOverlayDesc>
+	<!-- EN: Show Heat Map -->
+	<FALCHM.ShowHeatMap>Показать тепловую карту</FALCHM.ShowHeatMap>
+	<!-- EN: Only overlay indoor areas -->
+	<FALCHM.ShowIndoorsOnly>Показывать слой только для внутренних областей</FALCHM.ShowIndoorsOnly>
+	<!-- EN: Only show the overlay for indoors areas.  (default: {default}) -->
+	<FALCHM.ShowIndoorsOnlyDesc>Показывать слой только для внутренних областей.  (по умолчанию: {default})</FALCHM.ShowIndoorsOnlyDesc>
+	<!-- EN: Show outdoor thermometer -->
+	<FALCHM.ShowOutDoorThermometer>Показывать уличный термометр</FALCHM.ShowOutDoorThermometer>
+	<!-- EN: Displays a widget in the top right hand corner of the UI showing current outdoor temperature. (default: {default}) -->
+	<FALCHM.ShowOutDoorThermometerDesc>Показывает виджет в правом верхнем углу интерфейса с текущей уличной температурой. (по умолчанию: {default})</FALCHM.ShowOutDoorThermometerDesc>
+	<!-- EN: Show temperature over rooms -->
+	<FALCHM.ShowTemperatureOverRooms>Показывать температуру над комнатами</FALCHM.ShowTemperatureOverRooms>
+	<!-- EN: When overlay is on, this will also display the room temperature over the centre of the room. (default: {default}) -->
+	<FALCHM.ShowTemperatureOverRoomsDesc>Когда слой включён, также будет показываться температура комнаты в её центре. (по умолчанию: {default})</FALCHM.ShowTemperatureOverRoomsDesc>
+	<!-- EN: Lock thermometer position -->
+	<FALCHM.ThermometerFixed>Закрепить позицию термометра</FALCHM.ThermometerFixed>
+	<!-- EN: Locks the thermometer widget in place, disabling shift-click dragging. (default: {default}) -->
+	<FALCHM.ThermometerFixedDesc>Закрепляет виджет термометра на месте, отключая перетаскивание Shift+кликом. (по умолчанию: {default})</FALCHM.ThermometerFixedDesc>
+	<!-- EN: Opacity of thermometer -->
+	<FALCHM.ThermometerOpacity>Непрозрачность термометра</FALCHM.ThermometerOpacity>
+	<!-- EN: Reduce this value to make the outdoor temperature thermometer background colour more transparent. (default: {default}%) -->
+	<FALCHM.ThermometerOpacityDesc>Уменьшите это значение, чтобы сделать фон термометра уличной температуры прозрачнее. (по умолчанию: {default}%)</FALCHM.ThermometerOpacityDesc>
+	<!-- EN: Right margin of thermometer -->
+	<FALCHM.ThermometerRight>Правый отступ термометра</FALCHM.ThermometerRight>
+	<!-- EN: Changes the margin between the thermometer widget and the right of the screen. The widget can be dragged using shift-click while ingame. (default: {default}) -->
+	<FALCHM.ThermometerRightDesc>Изменяет отступ между виджетом и правым краем экрана. Виджет можно перетаскивать Shift+кликом в игре. (по умолчанию: {default})</FALCHM.ThermometerRightDesc>
+	<!-- EN: Outdoor temperature.  Click to toggle heat map overlay.  Shift-click and drag to move the widget, the position can be locked in the mod settings. This widget can be disabled in mod settings. -->
+	<FALCHM.ThermometerTooltip>Уличная температура.  Нажмите, чтобы переключить тепловую карту.  Shift+клик и перетаскивание двигают виджет; позицию можно закрепить в настройках мода. Этот виджет можно отключить в настройках мода.</FALCHM.ThermometerTooltip>
+	<!-- EN: Top margin of thermometer -->
+	<FALCHM.ThermometerTop>Верхний отступ термометра</FALCHM.ThermometerTop>
+	<!-- EN: Changes the margin between the thermometer widget and the top of the screen. The widget can be dragged using shift-click while ingame. (default: {default}) -->
+	<FALCHM.ThermometerTopDesc>Изменяет отступ между виджетом и верхом экрана. Виджет можно перетаскивать Shift+кликом в игре. (по умолчанию: {default})</FALCHM.ThermometerTopDesc>
+	<!-- EN: Overlay update delay -->
+	<FALCHM.UpdateDelay>Задержка обновления слоя</FALCHM.UpdateDelay>
+	<!-- EN: Number of ticks delay between widget and temperature text updates while game is unpaused. Lower numbers provide smoother updates, but may affect performance on low end machines. (default: {default}) -->
+	<FALCHM.UpdateDelayDesc>Число тиков задержки между обновлениями виджета и текста температуры при идущей игре. Меньшие числа дают более плавные обновления, но могут повлиять на производительность на слабых машинах. (по умолчанию: {default})</FALCHM.UpdateDelayDesc>
+	<!-- EN: Use custom range -->
+	<FALCHM.UseCustomeRange>Использовать пользовательский диапазон</FALCHM.UseCustomeRange>
+	<!-- EN: When off, the colour gradient automatically maps to the human comfort range as defined by the game.  When on, custom temperature boundaries for the colour gradient can be set. (default: {default}) -->
+	<FALCHM.UseCustomeRangeDesc>Когда выключено, цветовой градиент автоматически отображается на диапазон человеческого комфорта, заданный игрой.  Когда включено, можно задать пользовательские температурные границы градиента. (по умолчанию: {default})</FALCHM.UseCustomeRangeDesc>
+</LanguageData>

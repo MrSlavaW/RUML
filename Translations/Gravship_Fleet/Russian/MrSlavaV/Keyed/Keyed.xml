@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Gravship Cutscene Speed -->
+	<AsuNib_Cutscene_Category>Скорость кат-сцен гравикорабля</AsuNib_Cutscene_Category>
+	<!-- EN: Gravship cutscenes match speed -->
+	<AsuNib_Cutscene_Follow>Скорость кат-сцен совпадает со скоростью игры</AsuNib_Cutscene_Follow>
+	<!-- EN: Gravships take off and land at whatever speed the game is set to. -->
+	<AsuNib_Cutscene_FollowTip>Гравикорабли взлетают и садятся со скоростью, заданной для игры.</AsuNib_Cutscene_FollowTip>
+	<!-- EN: Gravship landing speed -->
+	<AsuNib_Cutscene_Landing>Скорость посадки гравикорабля</AsuNib_Cutscene_Landing>
+	<!-- EN: Higher values make gravships land faster. -->
+	<AsuNib_Cutscene_LandingTip>Большие значения делают посадку гравикораблей быстрее.</AsuNib_Cutscene_LandingTip>
+	<!-- EN: Reset to default -->
+	<AsuNib_Cutscene_Reset>Сбросить по умолчанию</AsuNib_Cutscene_Reset>
+	<!-- EN: Gravship takeoff speed -->
+	<AsuNib_Cutscene_Takeoff>Скорость взлёта гравикорабля</AsuNib_Cutscene_Takeoff>
+	<!-- EN: Higher values make gravships take off faster. -->
+	<AsuNib_Cutscene_TakeoffTip>Большие значения делают взлёт гравикораблей быстрее.</AsuNib_Cutscene_TakeoffTip>
+	<!-- EN: Already crewing another gravship launch. -->
+	<AsuNib_Fleet_AlreadyCrewing>Экипаж уже комплектуется для запуска другого гравикорабля.</AsuNib_Fleet_AlreadyCrewing>
+	<!-- EN: {0} is transporting all colony animals. -->
+	<AsuNib_Fleet_AnimalsClaimed>{0} перевозит всех животных колонии.</AsuNib_Fleet_AnimalsClaimed>
+	<!-- EN: {0} is waiting to be given a destination. -->
+	<AsuNib_Fleet_AwaitingDestination>{0} ждёт назначения пункта прибытия.</AsuNib_Fleet_AwaitingDestination>
+	<!-- EN: {0} is away. -->
+	<AsuNib_Fleet_Departed>{0} в пути.</AsuNib_Fleet_Departed>
+	<!-- EN: Founding gravship engine: cannot be dismantled. -->
+	<AsuNib_Fleet_FoundingEngine>Основательный гравидвигатель: нельзя разобрать.</AsuNib_Fleet_FoundingEngine>
+	<!-- EN: Your other gravships. Select one to jump to it. -->
+	<AsuNib_Fleet_GizmoDesc>Ваши остальные гравикорабли. Выберите один, чтобы перейти к нему.</AsuNib_Fleet_GizmoDesc>
+	<!-- EN: Fleet -->
+	<AsuNib_Fleet_GizmoLabel>Флот</AsuNib_Fleet_GizmoLabel>
+	<!-- EN: {0} is holding until the current landing is finished. -->
+	<AsuNib_Fleet_HoldingForLanding>{0} ждёт завершения текущей посадки.</AsuNib_Fleet_HoldingForLanding>
+	<!-- EN: Choose one destination for every gravship on this map that is ready to launch. Each gravship then holds its own launch ritual. They land one at a time. -->
+	<AsuNib_Fleet_JumpDesc>Выберите одно назначение для каждого готового к запуску гравикорабля на этой карте. Каждый гравикорабль затем проведёт свой ритуал запуска. Они приземлятся по очереди.</AsuNib_Fleet_JumpDesc>
+	<!-- EN: Launch fleet -->
+	<AsuNib_Fleet_JumpLabel>Запустить флот</AsuNib_Fleet_JumpLabel>
+	<!-- EN: No gravship launch ritual is available. -->
+	<AsuNib_Fleet_JumpNoRitual>Ритуал запуска гравикорабля недоступен.</AsuNib_Fleet_JumpNoRitual>
+	<!-- EN: {0} is transporting all colony mechanoids. -->
+	<AsuNib_Fleet_MechsClaimed>{0} перевозит всех механоидов колонии.</AsuNib_Fleet_MechsClaimed>
+	<!-- EN: You must study a grav engine before you can build one. -->
+	<AsuNib_Fleet_NeedFirstEngine>Сначала изучите гравидвигатель, прежде чем строить его.</AsuNib_Fleet_NeedFirstEngine>
+	<!-- EN: Multiple gravships requires {0}. -->
+	<AsuNib_Fleet_NeedResearch>Для нескольких гравикораблей требуется {0}.</AsuNib_Fleet_NeedResearch>
+	<!-- EN: Another gravship is being given its destination. Finish that order first. -->
+	<AsuNib_Fleet_OneOrderAtATime>Другому гравикораблю уже задают назначение. Сначала завершите этот приказ.</AsuNib_Fleet_OneOrderAtATime>
+	<!-- EN: Require Advanced Gravtech for a fleet -->
+	<AsuNib_Fleet_RequireResearch>Требовать Advanced Gravtech для флота</AsuNib_Fleet_RequireResearch>
+	<!-- EN: When on, a colony must finish Advanced Gravtech before it can build or install a second grav engine. Turn it off to let a fleet be limited only by gravcores and by whatever research the engine itself needs. -->
+	<AsuNib_Fleet_RequireResearchDesc>Когда включено, колония должна завершить Advanced Gravtech, прежде чем строить или устанавливать второй гравидвигатель. Выключите, чтобы флот ограничивался только гравиядрами и исследованиями, нужными самому двигателю.</AsuNib_Fleet_RequireResearchDesc>
+	<!-- EN: Gravship Fleet -->
+	<AsuNib_Fleet_SettingsCategory>Gravship Fleet</AsuNib_Fleet_SettingsCategory>
+	<!-- EN: {0}: {1} -->
+	<AsuNib_Fleet_ShipEntry>{0}: {1}</AsuNib_Fleet_ShipEntry>
+	<!-- EN: Show claimed landing ground -->
+	<AsuNib_Fleet_ShowLandingZones>Показывать занятую посадочную землю</AsuNib_Fleet_ShowLandingZones>
+	<!-- EN: While a gravship is being placed, mark the ground already held by hulls that have landed. Those areas cannot be landed on either way. This only shows them. -->
+	<AsuNib_Fleet_ShowLandingZonesDesc>Во время размещения гравикорабля помечает землю, уже занятую севшими корпусами. Сесть туда всё равно нельзя. Это только показ.</AsuNib_Fleet_ShowLandingZonesDesc>
+	<!-- EN: cooling down ({0}) -->
+	<AsuNib_Fleet_StatusCooldown>остывает ({0})</AsuNib_Fleet_StatusCooldown>
+	<!-- EN: in transit -->
+	<AsuNib_Fleet_StatusInTransit>в пути</AsuNib_Fleet_StatusInTransit>
+	<!-- EN: ready -->
+	<AsuNib_Fleet_StatusReady>готов</AsuNib_Fleet_StatusReady>
+	<!-- EN: Notoriety: {0} -->
+	<FleetNotoriety>Известность: {0}</FleetNotoriety>
+	<!-- EN: Seized hull: {0} -->
+	<FleetSeizedHullSupport>Захваченный корпус: {0}</FleetSeizedHullSupport>
+	<!-- EN: Ship seized -->
+	<FleetShipSeized>Корабль захвачен</FleetShipSeized>
+	<!-- EN: {0} is under your control. The deck, the systems and the weapons answer to your colony now. Any crew still aboard does not.  The hull will not destabilize. It stays yours for as long as you hold it. -->
+	<FleetShipSeizedDesc>{0} под вашим контролем. Палуба, системы и оружие теперь отвечают вашей колонии. Экипаж на борту — нет.  Корпус не дестабилизируется. Он останется вашим, пока вы его удерживаете.</FleetShipSeizedDesc>
+	<!-- EN: {0} grav field extenders have been fitted to bring the whole hull inside its own grav field. -->
+	<FleetShipSeizedFitted>На {0} установлены гравирасширители поля, чтобы весь корпус оказался внутри собственного гравиполя.</FleetShipSeizedFitted>
+	<!-- EN: Part of the hull is still outside the grav field. It will need more grav field extenders before it can carry everything. -->
+	<FleetShipSeizedShort>Часть корпуса всё ещё вне гравиполя. Понадобятся дополнительные гравирасширители поля, прежде чем он сможет всё перевозить.</FleetShipSeizedShort>
+	<!-- EN: {0}: {1} -->
+	<FleetThreatEntry>{0}: {1}</FleetThreatEntry>
+	<!-- EN: It is locked on {0}. -->
+	<FleetThreatTarget>Он нацелен на {0}.</FleetThreatTarget>
+	<!-- EN: {0} threats in orbit -->
+	<FleetThreatsActive>Угроз на орбите: {0}</FleetThreatsActive>
+	<!-- EN: Several threats are engaging your fleet at once. Each will bombard the ship it came for until it is destroyed.  {0} -->
+	<FleetThreatsActiveDesc>Несколько угроз одновременно ведут бой с вашим флотом. Каждая будет бомбардировать корабль, за которым пришла, пока не будет уничтожена.  {0}</FleetThreatsActiveDesc>
+	<!-- EN: Attention is drawn by your fleet as a whole. Most of it sits on {0}. That is the hull they will come for. -->
+	<FleetVisibilityShared>Внимание привлекает ваш флот как целое. Большая часть сосредоточена на {0}. Именно за этот корпус они придут.</FleetVisibilityShared>
+</LanguageData>

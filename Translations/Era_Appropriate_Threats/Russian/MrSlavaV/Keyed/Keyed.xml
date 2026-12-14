@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: any -->
+	<EAT_Any>любой</EAT_Any>
+	<!-- EN: Your colony's tech level: {0} -->
+	<EAT_ColonyLevel>Техноуровень вашей колонии: {0}</EAT_ColonyLevel>
+	<!-- EN: Hostile factions that can raid you: {0} -->
+	<EAT_EligibleRaiders>Враждебные фракции, которые могут на вас напасть: {0}</EAT_EligibleRaiders>
+	<!-- EN: Each faction comes: -->
+	<EAT_FactionsHeader>Каждая фракция приходит:</EAT_FactionsHeader>
+	<!-- EN: Limit mech clusters, crashed ship parts and infestations -->
+	<EAT_FilterIncidents>Ограничивать механоидные кластеры, части разбившихся кораблей и заражения</EAT_FilterIncidents>
+	<!-- EN: These follow the rule for mechanoids or insects in the Factions tab. Threat events from supported mods are limited too. -->
+	<EAT_FilterIncidentsTip>Они следуют правилу для механоидов или насекомых во вкладке «Фракции». События-угрозы от поддерживаемых модов тоже ограничиваются.</EAT_FilterIncidentsTip>
+	<!-- EN: Limit hostile quest sites -->
+	<EAT_FilterQuestSites>Ограничивать враждебные места заданий</EAT_FilterQuestSites>
+	<!-- EN: Quests at enemy sites, such as siege camps, only use factions in range. A quest with no eligible faction isn't offered. -->
+	<EAT_FilterQuestSitesTip>Задания во вражеских местах, например осадные лагеря, используют только фракции в диапазоне. Задание без подходящей фракции не предлагается.</EAT_FilterQuestSitesTip>
+	<!-- EN: Limit raids -->
+	<EAT_FilterRaids>Ограничивать рейды</EAT_FilterRaids>
+	<!-- EN: Random raids come from a faction in range. This also covers caravan ambushes and demands, and raids from supported mods. -->
+	<EAT_FilterRaidsTip>Случайные рейды исходят от фракции в диапазоне. Это также касается засад на караваны и требований, а также рейдов от поддерживаемых модов.</EAT_FilterRaidsTip>
+	<!-- EN: Limit traders and visitors -->
+	<EAT_FilterVisitors>Ограничивать торговцев и посетителей</EAT_FilterVisitors>
+	<!-- EN: Random trade caravans and visitors also only come from factions in range. -->
+	<EAT_FilterVisitorsTip>Случайные торговые караваны и посетители также приходят только от фракций в диапазоне.</EAT_FilterVisitorsTip>
+	<!-- EN: Highest allowed level: {0} -->
+	<EAT_FixedMax>Самый высокий разрешённый уровень: {0}</EAT_FixedMax>
+	<!-- EN: Lowest allowed level: {0} -->
+	<EAT_FixedMin>Самый низкий разрешённый уровень: {0}</EAT_FixedMin>
+	<!-- EN: Keep raids when no faction is in range -->
+	<EAT_KeepRaids>Сохранять рейды, когда фракция не в диапазоне</EAT_KeepRaids>
+	<!-- EN: When no faction in range can raid you, the closest faction comes instead. Turn this off to skip the raid. Factions set to Never are never used. -->
+	<EAT_KeepRaidsTip>Когда фракция в диапазоне не может на вас напасть, вместо неё приходит ближайшая фракция. Выключите это, чтобы пропустить рейд. Фракции с настройкой «Never» никогда не используются.</EAT_KeepRaidsTip>
+	<!-- EN: Levels above yours allowed: {0} -->
+	<EAT_LevelsAhead>Разрешено уровней выше вашего: {0}</EAT_LevelsAhead>
+	<!-- EN: Levels below yours allowed: {0} -->
+	<EAT_LevelsBehind>Разрешено уровней ниже вашего: {0}</EAT_LevelsBehind>
+	<!-- EN: Your faction's own tech level -->
+	<EAT_MethodColony>Собственный техноуровень вашей фракции</EAT_MethodColony>
+	<!-- EN: Ignores research. Useful with mods that raise your faction's tech level themselves. -->
+	<EAT_MethodColonyTip>Игнорирует исследования. Полезно с модами, которые сами повышают техноуровень вашей фракции.</EAT_MethodColonyTip>
+	<!-- EN: Fixed range -->
+	<EAT_MethodFixed>Фиксированный диапазон</EAT_MethodFixed>
+	<!-- EN: Choose the allowed tech levels directly. They never change during the game. -->
+	<EAT_MethodFixedTip>Выберите разрешённые техноуровни напрямую. Они никогда не меняются в ходе игры.</EAT_MethodFixedTip>
+	<!-- EN: Your colony's tech level comes from: -->
+	<EAT_MethodHeader>Техноуровень вашей колонии зависит от:</EAT_MethodHeader>
+	<!-- EN: Highest research finished -->
+	<EAT_MethodHighest>Наивысшее завершённое исследование</EAT_MethodHighest>
+	<!-- EN: You reach a tech level as soon as you finish one project from it. -->
+	<EAT_MethodHighestTip>Вы достигаете техноуровня, как только завершаете один проект из него.</EAT_MethodHighestTip>
+	<!-- EN: Share of each level's research finished -->
+	<EAT_MethodPercent>Доля исследованного каждого уровня</EAT_MethodPercent>
+	<!-- EN: You reach a tech level once you have finished this share of its research. You never drop below the level you started at. -->
+	<EAT_MethodPercentTip>Вы достигаете техноуровня, когда завершаете эту долю его исследований. Вы никогда не опускаетесь ниже стартового уровня.</EAT_MethodPercentTip>
+	<!-- EN: none -->
+	<EAT_None>нет</EAT_None>
+	<!-- EN: Load a game to see your colony's tech level and the factions that can raid it. -->
+	<EAT_NotInGame>Загрузите игру, чтобы увидеть техноуровень вашей колонии и фракции, которые могут на неё напасть.</EAT_NotInGame>
+	<!-- EN: Chance a raid ignores the limit: {0} -->
+	<EAT_OutOfRangeChance>Шанс, что рейд проигнорирует лимит: {0}</EAT_OutOfRangeChance>
+	<!-- EN: Lets the occasional raid come from outside the range. Factions set to Never are never used. -->
+	<EAT_OutOfRangeChanceTip>Позволяет редкому рейду прийти извне диапазона. Фракции с настройкой «Never» никогда не используются.</EAT_OutOfRangeChanceTip>
+	<!-- EN: Research needed: {0} -->
+	<EAT_Percent>Требуется исследований: {0}</EAT_Percent>
+	<!-- EN: Replace quest raiders from outside the range -->
+	<EAT_ReplaceQuestRaiders>Заменять рейдеров заданий из-за диапазона</EAT_ReplaceQuestRaiders>
+	<!-- EN: A faction in range arrives instead. The quest's text still names the original faction. -->
+	<EAT_ReplaceQuestRaidersTip>Вместо них прибывает фракция в диапазоне. Текст задания по-прежнему называет исходную фракцию.</EAT_ReplaceQuestRaidersTip>
+	<!-- EN: Requires Limit raids. -->
+	<EAT_RequiresLimitRaids>Требуется опция «Ограничивать рейды».</EAT_RequiresLimitRaids>
+	<!-- EN: Reset faction rules -->
+	<EAT_ResetRules>Сбросить правила фракций</EAT_ResetRules>
+	<!-- EN: Always -->
+	<EAT_RuleAlways>Всегда</EAT_RuleAlways>
+	<!-- EN: By tech level -->
+	<EAT_RuleByTech>По техноуровню</EAT_RuleByTech>
+	<!-- EN: Never -->
+	<EAT_RuleNever>Никогда</EAT_RuleNever>
+	<!-- EN: Factions -->
+	<EAT_TabFactions>Фракции</EAT_TabFactions>
+	<!-- EN: General -->
+	<EAT_TabGeneral>Общее</EAT_TabGeneral>
+	<!-- EN: Factions can still stay away when the map is too hot or too cold for them. -->
+	<EAT_TemperatureNote>Фракции всё равно могут держаться подальше, когда карта для них слишком жаркая или холодная.</EAT_TemperatureNote>
+</LanguageData>
