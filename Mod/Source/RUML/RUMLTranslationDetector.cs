@@ -53,6 +53,20 @@ namespace RUML
 
         private static readonly HashSet<string> IgnoredPackageIds = BuildIgnoredPackageIds();
 
+        private static readonly Dictionary<string, bool> languageFolderCache =
+            new Dictionary<string, bool>(StringComparer.OrdinalIgnoreCase);
+
+        static RUMLTranslationDetector()
+        {
+            // Phase 5: lazy invalidation — installed-translation/catalog changes mark the
+            // scan stale; the next query rescans instead of rescanning on every change.
+            RUMLFolderManager.Changed += delegate
+            {
+                isInitialized = false;
+                languageFolderCache.Clear();
+            };
+        }
+
         private static HashSet<string> BuildIgnoredPackageIds()
         {
             HashSet<string> set = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
@@ -312,6 +326,7 @@ namespace RUML
             targetToTranslations.Clear();
             translationToTargets.Clear();
             builtInTranslationMods.Clear();
+            languageFolderCache.Clear();
 
             var running = LoadedModManager.RunningMods.ToList();
             if (running == null || running.Count == 0)
@@ -407,6 +422,31 @@ namespace RUML
             isInitialized = true;
         }
 
+        // Token matching against mod name / packageId (phase 5: deterministic rules instead
+        // of raw substring Contains, which false-positived on tokens inside unrelated words).
+        // - Bracketed/dotted/suffixed tokens ("[ru]", ".ru", "_rus") keep substring semantics.
+        // - Bare word tokens match whole words in the name and whole dot/dash/underscore
+        //   segments in the packageId. Expects lowercased text and token.
+        private static bool MatchesToken(string textLower, string token, bool isPackageId)
+        {
+            if (string.IsNullOrEmpty(textLower) || string.IsNullOrEmpty(token)) return false;
+            char first = token[0];
+            if (first == '[' || first == '(' || first == '.' || first == '_')
+            {
+                return textLower.Contains(token);
+            }
+            if (isPackageId)
+            {
+                string[] segments = textLower.Split(new char[] { '.', '-', '_' }, StringSplitOptions.RemoveEmptyEntries);
+                for (int i = 0; i < segments.Length; i++)
+                {
+                    if (segments[i] == token) return true;
+                }
+                return false;
+            }
+            return Regex.IsMatch(textLower, @"\b" + Regex.Escape(token) + @"\b");
+        }
+
         private static bool IsEligibleTranslationMod(ModContentPack mod, string targetLang)
         {
             if (mod == null) return false;
@@ -424,7 +464,7 @@ namespace RUML
             {
                 for (int i = 0; i < tokens.Length; i++)
                 {
-                    if (nameLower.Contains(tokens[i]) || pidLower.Contains(tokens[i]))
+                    if (MatchesToken(nameLower, tokens[i], false) || MatchesToken(pidLower, tokens[i], true))
                     {
                         hasLangToken = true;
                         break;
@@ -432,48 +472,72 @@ namespace RUML
                 }
             }
 
-            bool hasGenericTransName = nameLower.Contains("translation") ||
+            bool hasGenericTransName = MatchesToken(nameLower, "translation", false) ||
                                        nameLower.Contains("language pack") ||
-                                       nameLower.Contains("localization");
+                                       MatchesToken(nameLower, "localization", false);
 
-            bool hasGenericTransPid = pidLower.Contains("translation") ||
-                                      pidLower.Contains("localization");
+            bool hasGenericTransPid = MatchesToken(pidLower, "translation", true) ||
+                                      MatchesToken(pidLower, "localization", true);
 
+            // Structural signal: no code and no defs, yet a target-language folder exists
+            // (checked above) — the mod's only payload is language data.
             bool isPureTranslation = (mod.assemblies == null || mod.assemblies.loadedAssemblies.Count == 0) &&
                                      (mod.AllDefs == null || !mod.AllDefs.Any());
 
             return hasLangToken || hasGenericTransName || hasGenericTransPid || isPureTranslation;
         }
 
+        // Deterministic evidence rules (phase 5; replaces the old weighted scoring
+        // with magic bonuses/thresholds). Evidence kinds per candidate:
+        //   D = declared dependency (modDependencies)   -> strong, wins outright
+        //   L = loadAfter / forceLoadAfter names the candidate
+        //   P = packageId containment either way
+        //   N = cleaned-name token overlap (>= 1 shared content token)
+        // Selection: strong (D) candidates win; otherwise candidates with >= 2
+        // evidence kinds (L/P/N); a single candidate overall is taken as-is;
+        // otherwise the translation mod stays unresolved.
+        // Examples: pid "author.x.de" with a dependency on X -> {X};
+        // loadAfter X plus name overlap -> {X}; two unrelated loadAfter
+        // entries with no other evidence -> {} (unresolved).
         private static List<string> ResolveBestTargetMods(ModContentPack transMod, List<ModContentPack> allRunning)
         {
             var result = new List<string>();
             if (transMod == null || transMod.ModMetaData == null) return result;
 
+            const int EvDependency = 1;
+            const int EvLoadAfter = 2;
+            const int EvPidContain = 4;
+            const int EvNameOverlap = 8;
+
             string tPid = transMod.PackageId.ToLowerInvariant();
             string cleanTName = CleanModNameForMatching(transMod.Name);
-            string[] tTokens = cleanTName.Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
-            var tTokenSet = new HashSet<string>(tTokens, StringComparer.OrdinalIgnoreCase);
+            var tTokenSet = new HashSet<string>(cleanTName.Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries), StringComparer.OrdinalIgnoreCase);
 
-            // Collect all potential candidate target packageIds
-            var candidates = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            var evidence = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+            var discoveryOrder = new List<string>();
+            Action<string, int> addEvidence = delegate(string pid, int flag)
+            {
+                if (string.IsNullOrEmpty(pid)) return;
+                if (!evidence.ContainsKey(pid))
+                {
+                    evidence[pid] = 0;
+                    discoveryOrder.Add(pid);
+                }
+                evidence[pid] |= flag;
+            };
 
-            if (transMod.ModMetaData.LoadAfter != null)
+            Action<List<string>> scanLoadAfter = delegate(List<string> list)
             {
-                for (int i = 0; i < transMod.ModMetaData.LoadAfter.Count; i++)
+                if (list == null) return;
+                for (int i = 0; i < list.Count; i++)
                 {
-                    string p = transMod.ModMetaData.LoadAfter[i];
-                    if (IsValidCandidatePid(p, transMod.PackageId)) candidates.Add(p);
+                    string pid = list[i];
+                    if (IsValidCandidatePid(pid, transMod.PackageId)) addEvidence(pid, EvLoadAfter);
                 }
-            }
-            if (transMod.ModMetaData.ForceLoadAfter != null)
-            {
-                for (int i = 0; i < transMod.ModMetaData.ForceLoadAfter.Count; i++)
-                {
-                    string p = transMod.ModMetaData.ForceLoadAfter[i];
-                    if (IsValidCandidatePid(p, transMod.PackageId)) candidates.Add(p);
-                }
-            }
+            };
+            scanLoadAfter(transMod.ModMetaData.LoadAfter);
+            scanLoadAfter(transMod.ModMetaData.ForceLoadAfter);
+
             if (transMod.ModMetaData.Dependencies != null)
             {
                 for (int i = 0; i < transMod.ModMetaData.Dependencies.Count; i++)
@@ -481,75 +545,75 @@ namespace RUML
                     var dep = transMod.ModMetaData.Dependencies[i];
                     if (dep != null && IsValidCandidatePid(dep.packageId, transMod.PackageId))
                     {
-                        candidates.Add(dep.packageId);
+                        addEvidence(dep.packageId, EvDependency);
                     }
                 }
             }
 
-            // Also check running mods whose packageId is contained in transMod.PackageId
             for (int i = 0; i < allRunning.Count; i++)
             {
                 var cand = allRunning[i];
                 if (cand == null || string.IsNullOrEmpty(cand.PackageId)) continue;
                 string cPid = cand.PackageId.ToLowerInvariant();
-                if (IsValidCandidatePid(cPid, transMod.PackageId))
+                if (IsValidCandidatePid(cPid, transMod.PackageId) && (tPid.Contains(cPid) || cPid.Contains(tPid)))
                 {
-                    if (tPid.Contains(cPid) || cPid.Contains(tPid))
-                    {
-                        candidates.Add(cand.PackageId);
-                    }
+                    addEvidence(cand.PackageId, EvPidContain);
                 }
             }
 
-            if (candidates.Count == 0) return result;
+            if (evidence.Count == 0) return result;
 
-            // Score each candidate
-            var scored = new List<Tuple<int, string>>();
-            foreach (var candPid in candidates)
+            // Name-overlap evidence needs the candidate mod object for its display name.
+            foreach (string candPid in discoveryOrder)
             {
                 var candMod = allRunning.FirstOrDefault(m =>
                     string.Equals(m.PackageId, candPid, StringComparison.OrdinalIgnoreCase) ||
                     string.Equals(m.PackageIdPlayerFacing, candPid, StringComparison.OrdinalIgnoreCase));
-
                 if (candMod == null) continue;
-
-                string candName = CleanModNameForMatching(candMod.Name);
-                string[] cTokens = candName.Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
-
-                int overlap = 0;
+                string[] cTokens = CleanModNameForMatching(candMod.Name).Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
                 for (int j = 0; j < cTokens.Length; j++)
                 {
-                    if (tTokenSet.Contains(cTokens[j])) overlap++;
-                }
-
-                string cPidLower = candMod.PackageId.ToLowerInvariant();
-                int pidBonus = (tPid.Contains(cPidLower) || cPidLower.Contains(tPid)) ? 3 : 0;
-                int nameBonus = (cleanTName.Contains(candName) || candName.Contains(cleanTName)) ? 2 : 0;
-
-                int score = overlap + pidBonus + nameBonus;
-                scored.Add(new Tuple<int, string>(score, candMod.PackageIdPlayerFacing));
-            }
-
-            if (scored.Count == 0) return result;
-
-            scored.Sort((a, b) => b.Item1.CompareTo(a.Item1));
-            int maxScore = scored[0].Item1;
-
-            if (maxScore >= 2)
-            {
-                for (int i = 0; i < scored.Count; i++)
-                {
-                    if (scored[i].Item1 >= 2 && scored[i].Item1 >= maxScore - 1)
+                    if (tTokenSet.Contains(cTokens[j]))
                     {
-                        result.Add(scored[i].Item2);
+                        evidence[candPid] |= EvNameOverlap;
+                        break;
                     }
                 }
             }
-            else if (candidates.Count == 1)
+
+            var strong = new List<string>();
+            var multi = new List<string>();
+            foreach (string candPid in discoveryOrder)
             {
-                result.Add(scored[0].Item2);
+                var candMod = allRunning.FirstOrDefault(m =>
+                    string.Equals(m.PackageId, candPid, StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(m.PackageIdPlayerFacing, candPid, StringComparison.OrdinalIgnoreCase));
+                if (candMod == null) continue;
+                string resolvedPid = candMod.PackageIdPlayerFacing;
+                int flags = evidence[candPid];
+                if ((flags & EvDependency) != 0)
+                {
+                    strong.Add(resolvedPid);
+                }
+                else
+                {
+                    int kinds = 0;
+                    if ((flags & EvLoadAfter) != 0) kinds++;
+                    if ((flags & EvPidContain) != 0) kinds++;
+                    if ((flags & EvNameOverlap) != 0) kinds++;
+                    if (kinds >= 2) multi.Add(resolvedPid);
+                }
             }
 
+            if (strong.Count > 0) return strong;
+            if (multi.Count > 0) return multi;
+            if (evidence.Count == 1)
+            {
+                var onlyMod = allRunning.FirstOrDefault(m =>
+                    string.Equals(m.PackageId, discoveryOrder[0], StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(m.PackageIdPlayerFacing, discoveryOrder[0], StringComparison.OrdinalIgnoreCase));
+                if (onlyMod != null) result.Add(onlyMod.PackageIdPlayerFacing);
+            }
             return result;
         }
 
@@ -571,6 +635,19 @@ namespace RUML
         }
 
         public static bool HasLanguageFolder(ModContentPack mod, string langFolder)
+        {
+            if (mod == null || string.IsNullOrEmpty(langFolder)) return false;
+            // Phase 5: filesystem probes are cached per (packageId, language) and cleared
+            // on scan / cache invalidation, instead of hitting disk on every query.
+            string cacheKey = (mod.PackageId ?? mod.RootDir ?? "") + "|" + langFolder;
+            bool cached;
+            if (languageFolderCache.TryGetValue(cacheKey, out cached)) return cached;
+            bool result = HasLanguageFolderUncached(mod, langFolder);
+            languageFolderCache[cacheKey] = result;
+            return result;
+        }
+
+        private static bool HasLanguageFolderUncached(ModContentPack mod, string langFolder)
         {
             if (mod == null || string.IsNullOrEmpty(langFolder)) return false;
             string norm = RUMLFolderManager.NormalizeLanguageName(langFolder);
