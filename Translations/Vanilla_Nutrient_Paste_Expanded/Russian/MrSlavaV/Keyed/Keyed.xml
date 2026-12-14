@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Drain vat -->
+	<VNPE_Drain>Осушить бак</VNPE_Drain>
+	<!-- EN: Drain vat content. This will remove any unwanted ingredients from the vat. -->
+	<VNPE_DrainDesc>Осушить содержимое бака. Это удалит любые нежелательные ингредиенты из бака.</VNPE_DrainDesc>
+	<!-- EN: Extract 10 meals -->
+	<VNPE_Extract10>Извлечь 10 порций</VNPE_Extract10>
+	<!-- EN: Extract 20 meals -->
+	<VNPE_Extract20>Извлечь 20 порций</VNPE_Extract20>
+	<!-- EN: Extract 5 meals -->
+	<VNPE_Extract5>Извлечь 5 порций</VNPE_Extract5>
+	<!-- EN: Switches nutrient paste flow on/off. -->
+	<VNPE_NutValve>Включает/выключает поток питательной пасты.</VNPE_NutValve>
+	<!-- EN: Switches nutrient paste flow on/off. A pawn will come open/close the valve. -->
+	<VNPE_NutValveDesc>Включает/выключает поток питательной пасты. Пешка придёт открыть/закрыть клапан.</VNPE_NutValveDesc>
+	<!-- EN: Nutrient dripper feeding threshold -->
+	<VNPE_NutrientDripperThreshold>Порог кормления капельницы</VNPE_NutrientDripperThreshold>
+	<!-- EN: By default, nutrient drippers will feed bed occupants when their hunger goes below 26%. You can tweak that value with this slider. -->
+	<VNPE_NutrientDripperThresholdDesc>По умолчанию капельницы будут кормить лежащих, когда их голод опустится ниже 26%. Вы можете изменить это значение ползунком.</VNPE_NutrientDripperThresholdDesc>
+	<!-- EN: Reset -->
+	<VNPE_Reset>Сбросить</VNPE_Reset>
+</LanguageData>
