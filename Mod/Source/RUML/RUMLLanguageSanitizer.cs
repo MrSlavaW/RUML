@@ -2,9 +2,11 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using System.Reflection;
 using System.Text.RegularExpressions;
 using System.Xml;
+using System.Xml.Linq;
 using RimWorld;
 using Verse;
 
@@ -18,9 +20,146 @@ namespace RUML
         /// Scans active language DefInjections, locates numeric stage keys (e.g., .stages.0.label),
         /// resolves canonical stage labels from DefDatabase<HediffDef>, and injects canonical named keys.
         /// </summary>
+        private static readonly MethodInfo BackCompatibleKeyMethod =
+            typeof(DefInjectionPackage).GetMethod("BackCompatibleKey", BindingFlags.Instance | BindingFlags.NonPublic);
+
+        // Vanilla LoadedLanguage.LoadData resolves a DefInjected subfolder to a def
+        // type via GenTypes.GetTypeInAnyAssembly(folderName), which only matches FULL
+        // type names (plus Verse/RimWorld ignored namespaces). Downloaded packs name
+        // folders by short type name (ModThemeDef, CardBlockDef, ...), so vanilla
+        // skips custom-typed folders entirely ("doesn't correspond to any def type")
+        // and neither InjectIntoData nor ApplyDirectInjections ever sees them.
+        // Register those injections here, mirroring vanilla's TryAddInjection
+        // (ProcessedPath brackets, "\n" unescape, BackCompatibleKey alias).
+        private static void RegisterCustomDefInjections(LoadedLanguage lang)
+        {
+            if (lang == null || lang.defInjections == null || RUMLMod.Settings == null) return;
+            RUMLSettings settings = RUMLMod.Settings;
+            try
+            {
+                string extDir = RUMLFolderManager.GetExternalTranslationsDir();
+                List<InstalledModItem> installed = RUMLFolderManager.GetAllInstalledMods();
+                string[] langFolders = new string[] { lang.folderName, lang.LegacyFolderName };
+                int registered = 0;
+
+                for (int i = 0; i < installed.Count; i++)
+                {
+                    InstalledModItem item = installed[i];
+                    if (!settings.IsModEnabled(item.ModFolder)) continue;
+                    string author = settings.GetSelectedAuthor(item.ModFolder);
+                    if (string.IsNullOrEmpty(author) || !item.Authors.Contains(author))
+                    {
+                        if (item.Authors.Count == 0) continue;
+                        author = item.Authors[0];
+                    }
+
+                    string defInjRoot = null;
+                    for (int l = 0; l < langFolders.Length; l++)
+                    {
+                        if (string.IsNullOrEmpty(langFolders[l])) continue;
+                        string candidate = Path.Combine(extDir, item.ModFolder, author, "Languages", langFolders[l], "DefInjected");
+                        if (Directory.Exists(candidate)) { defInjRoot = candidate; break; }
+                    }
+                    if (defInjRoot == null) continue;
+
+                    string[] typeDirs = Directory.GetDirectories(defInjRoot);
+                    for (int t = 0; t < typeDirs.Length; t++)
+                    {
+                        string typeName = Path.GetFileName(typeDirs[t]);
+                        DefInjectionPackage pkg = lang.defInjections.FirstOrDefault(p =>
+                            p != null && p.defType != null && string.Equals(p.defType.Name, typeName, StringComparison.OrdinalIgnoreCase));
+                        if (pkg != null && pkg.injections != null && pkg.injections.Count > 0) continue;
+
+                        Type defType = ResolveDefType(typeName);
+                        if (defType == null) continue;
+                        if (pkg == null)
+                        {
+                            pkg = new DefInjectionPackage(defType);
+                            lang.defInjections.Add(pkg);
+                        }
+
+                        string[] files = Directory.GetFiles(typeDirs[t], "*.xml");
+                        for (int f = 0; f < files.Length; f++)
+                        {
+                            try
+                            {
+                                XDocument doc = XDocument.Load(files[f]);
+                                if (doc.Root == null) continue;
+                                foreach (XElement el in doc.Root.Elements())
+                                {
+                                    string key = el.Name.LocalName;
+                                    if (key == "rep") continue;
+                                    if (key.IndexOf('[') >= 0 || key.IndexOf(']') >= 0)
+                                    {
+                                        key = key.Replace('[', '.').Replace("]", "");
+                                    }
+                                    if (!key.Contains('.')) continue;
+
+                                    DefInjectionPackage.DefInjection inj = new DefInjectionPackage.DefInjection();
+                                    inj.path = key;
+                                    inj.nonBackCompatiblePath = key;
+                                    inj.fileSource = Path.GetFileName(files[f]);
+                                    if (el.HasElements)
+                                    {
+                                        List<string> list = new List<string>();
+                                        bool allLi = true;
+                                        foreach (XElement child in el.Elements())
+                                        {
+                                            if (child.Name.LocalName != "li") { allLi = false; break; }
+                                            list.Add(child.Value.Replace("\\n", "\n"));
+                                        }
+                                        if (allLi)
+                                        {
+                                            inj.fullListInjection = list;
+                                            inj.injection = null;
+                                        }
+                                        else
+                                        {
+                                            inj.injection = el.Value.Replace("\\n", "\n");
+                                        }
+                                    }
+                                    else
+                                    {
+                                        string trans = el.Value.Replace("\\n", "\n");
+                                        if (trans == "TODO") continue;
+                                        inj.injection = trans;
+                                    }
+
+                                    string bcKey = key;
+                                    if (BackCompatibleKeyMethod != null)
+                                    {
+                                        try { bcKey = (string)BackCompatibleKeyMethod.Invoke(pkg, new object[] { key }) ?? key; }
+                                        catch { bcKey = key; }
+                                    }
+                                    inj.path = bcKey;
+                                    pkg.injections[key] = inj;
+                                    pkg.injections[bcKey] = inj;
+                                    registered++;
+                                }
+                            }
+                            catch (Exception fex)
+                            {
+                                Log.Warning("[RUML] Failed to register custom def injections from " + files[f] + ": " + fex.Message);
+                            }
+                        }
+                    }
+                }
+
+                if (registered > 0)
+                {
+                    Log.Message("[RUML] Registered " + registered + " custom-def-type injections skipped by vanilla (short type name folders).");
+                }
+            }
+            catch (Exception ex)
+            {
+                Log.Warning("[RUML] Custom def injection registration failed: " + ex.Message);
+            }
+        }
+
         public static int SanitizeAndAlias(LoadedLanguage lang)
         {
             if (lang == null || lang.defInjections == null) return 0;
+            RegisterCustomDefInjections(lang);
 
             int totalAliased = 0;
 

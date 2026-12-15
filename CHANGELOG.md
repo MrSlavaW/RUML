@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.4.2] - 2026-12-15
+
+### Fixed
+- DefInjected folders for custom def types (folder named by short type name, e.g. `ModThemeDef`, `CardBlockDef`) were skipped by vanilla entirely: `LoadedLanguage` resolves the folder to a type via `GenTypes.GetTypeInAnyAssembly`, which only matches full type names (plus Verse/RimWorld ignored namespaces). RUML now registers those packs' injections itself (short-name type resolution over Def subclasses, mirroring vanilla path/translation processing) at language load/reload, so custom-typed defs get translated and the auditor no longer reports them as missing. Standard-typed packs already loaded by vanilla are untouched.
+
 ## [2.4.1] - 2026-12-15
 
 ### Fixed
