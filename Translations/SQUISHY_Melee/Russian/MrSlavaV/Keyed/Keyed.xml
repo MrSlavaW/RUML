@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Size of the weapon swings (1 = as written in the routines file; higher swings wider) -->
+	<SM_ArcScale>Размер взмахов оружия (1 — значение из файла приёмов; выше — шире взмах)</SM_ArcScale>
+	<!-- EN: Blocked! -->
+	<SM_Blocked>Заблокировано!</SM_Blocked>
+	<!-- EN: Pre-Attack Body Coil -->
+	<SM_BodyCoilManual>Напряжение корпуса перед атакой</SM_BodyCoilManual>
+	<!-- EN: Pre-Attack Body Coil -->
+	<SM_BodyCoilStrength>Напряжение корпуса перед атакой</SM_BodyCoilStrength>
+	<!-- EN: Body Follow-Through -->
+	<SM_BodyRecoilManual>Доведение корпуса</SM_BodyRecoilManual>
+	<!-- EN: Body Follow-Through -->
+	<SM_BodyRecoilStrength>Доведение корпуса</SM_BodyRecoilStrength>
+	<!-- EN: Idle Breathing -->
+	<SM_BreathMotion>Дыхание в покое</SM_BreathMotion>
+	<!-- EN: While waiting for the next move, the weapon and body sway gently as if breathing. -->
+	<SM_BreathMotionTip>Пока ожидается следующее движение, оружие и корпус мягко покачиваются, словно дышат.</SM_BreathMotionTip>
+	<!-- EN: Vary Attack Patterns (Randomly selects routines based on weapon cooldown) -->
+	<SM_ChainMotion>Разнообразить приёмы атаки (случайно выбирает приёмы по перезарядке оружия)</SM_ChainMotion>
+	<!-- EN: Randomly selects from several attack routines, regardless of attack type. Each cooldown becomes one continuous sequence: the next move flows straight from the previous strike, such as a standing swing into a leap slash, a retreat, or a crouching leap. Hits always land at the correct moment. Disable to use basic swings only. -->
+	<SM_ChainMotionTip>Случайно выбирает один из нескольких приёмов атаки независимо от её типа. Каждая перезарядка становится единой непрерывной последовательностью: следующее движение плавно вытекает из предыдущего удара, например взмах с места переходит в режущий удар в прыжке, отступление или прыжок с приседанием. Попадания всегда происходят в нужный момент. Отключите, чтобы использовать только базовые взмахи.</SM_ChainMotionTip>
+	<!-- EN: Multi-Hit (Multiple Swings per Attack) -->
+	<SM_ComboMotion>Несколько попаданий (несколько взмахов за атаку)</SM_ComboMotion>
+	<!-- EN: Gameplay damage is applied once per attack, but the animation can perform two quick thrusts, two chops, or a swing followed by a return slash. The second hit continues with a dash in the same attack cycle. The target also staggers slightly with each hit. Disable to always perform a single hit. -->
+	<SM_ComboMotionTip>Игровой урон наносится один раз за атаку, но анимация может выполнять два быстрых укола, два рубящих удара или взмах с обратным режущим ударом. Второе попадание продолжается рывком в том же цикле атаки. Цель также слегка покачивается при каждом попадании. Отключите, чтобы всегда выполнять одно попадание.</SM_ComboMotionTip>
+	<!-- EN: Short Cooldown Compression Limit (Lower = Faster) -->
+	<SM_CompressLimit>Предел сжатия при короткой перезарядке (ниже — быстрее)</SM_CompressLimit>
+	<!-- EN: Squishy Follow-Through -->
+	<SM_CooldownMotion>Доведение Squishy</SM_CooldownMotion>
+	<!-- EN: Body and head recoil control the full reaction to a hit, including the initial bend and follow-up wobble. 0 disables movement. Turn this off for a smooth return with no wobble. If time remains before the next attack, the weapon moves into its ready pose and the body coils before a quick pullback just before the attack. Attack speed and hit timing are unchanged. -->
+	<SM_CooldownMotionTip>Отдача корпуса и головы управляет полной реакцией на попадание, включая начальный наклон и последующее покачивание. 0 отключает движение. Отключите для плавного возвращения без покачивания. Если до следующей атаки остаётся время, оружие занимает боевую стойку, а корпус напрягается перед быстрым рывком непосредственно перед атакой. Скорость атаки и момент попадания не меняются.</SM_CooldownMotionTip>
+	<!-- EN: Attack Dash Distance -->
+	<SM_DashDistance>Дистанция рывка атаки</SM_DashDistance>
+	<!-- EN: Attack Dash Distance (Adjust for 2-tile weapons) -->
+	<SM_DashDistanceManual>Дистанция рывка атаки (для двухклеточного оружия)</SM_DashDistanceManual>
+	<!-- EN: Write attacks to the log (for finding what looks wrong) -->
+	<SM_DebugLog>Записывать атаки в журнал (чтобы найти ошибки)</SM_DebugLog>
+	<!-- EN: At every attack, the routine played, the routine it leads into, how long the game really took from the attack before, and the time scale of the lead-in are written to the log. When a motion looks wrong, these lines show why. Keep it off otherwise. -->
+	<SM_DebugLogTip>При каждой атаке в журнал записываются использованный приём, следующий приём, фактическая длительность с предыдущей атаки и масштаб времени вводной фазы. Эти строки показывают причину странного движения. В остальное время держите параметр выключенным.</SM_DebugLogTip>
+	<!-- EN: Opponent Dodge (Side Leap) -->
+	<SM_DodgeMotion>Уклонение противника (прыжок в сторону)</SM_DodgeMotion>
+	<!-- EN: When an attack misses or is dodged, the target leaps sideways and lands. -->
+	<SM_DodgeMotionTip>Когда атака промахивается или от неё уклоняются, цель прыгает в сторону и приземляется.</SM_DodgeMotionTip>
+	<!-- EN: Retreat Distance (Tiles, Max 0.45) -->
+	<SM_DuelSpacing>Дистанция отступления (клетки, макс. 0,45)</SM_DuelSpacing>
+	<!-- EN: Enable All Melee Animations -->
+	<SM_Enabled>Включить все анимации ближнего боя</SM_Enabled>
+	<!-- EN: All -->
+	<SM_FilterAll>Всё</SM_FilterAll>
+	<!-- EN: Melee -->
+	<SM_FilterMelee>Ближний бой</SM_FilterMelee>
+	<!-- EN: Ranged -->
+	<SM_FilterRanged>Дальний бой</SM_FilterRanged>
+	<!-- EN: Global Settings -->
+	<SM_GlobalTitle>Общие настройки</SM_GlobalTitle>
+	<!-- EN: Head Follow-Through -->
+	<SM_HeadRecoilManual>Доведение головы</SM_HeadRecoilManual>
+	<!-- EN: Head Follow-Through -->
+	<SM_HeadRecoilStrength>Доведение головы</SM_HeadRecoilStrength>
+	<!-- EN: Motion Height (Weapon Lift and Jump Height) -->
+	<SM_HeightStrength>Высота движения (подъём оружия и высота прыжка)</SM_HeightStrength>
+	<!-- EN: Squishy Hit Reaction (Compress → Stretch → Bounce) -->
+	<SM_HitMotion>Реакция Squishy на попадание (сжатие → растяжение → отскок)</SM_HitMotion>
+	<!-- EN: On taking damage, the body is pushed away from the attacker, compresses sharply, then stretches out before bouncing and returning to shape. Stronger hits cause bigger reactions. Melee reactions sync with the attacker's strike. Also reacts to gunfire. -->
+	<SM_HitMotionTip>При получении урона тело отталкивается от атакующего, резко сжимается, затем растягивается, отскакивает и возвращается к исходной форме. Более сильные попадания вызывают более сильную реакцию. Реакции в ближнем бою синхронизированы с ударом атакующего. Также реагирует на огнестрельные попадания.</SM_HitMotionTip>
+	<!-- EN: Hit Stop Duration -->
+	<SM_HitStop>Длительность остановки при попадании</SM_HitStop>
+	<!-- EN: Hit Reaction Strength -->
+	<SM_HitStrength>Сила реакции на попадание</SM_HitStrength>
+	<!-- EN: Combine Rapid Hits into One Tremble -->
+	<SM_HitTremble>Объединять быстрые попадания в одну дрожь</SM_HitTremble>
+	<!-- EN: Rapid hits combine into a capped tremble instead of stacking recoil. Impacts from opposite directions partially cancel each other. Disable to let each hit reaction stack as usual. -->
+	<SM_HitTrembleTip>Быстрые попадания объединяются в ограниченную дрожь вместо накопления отдачи. Удары с противоположных направлений частично гасят друг друга. Отключите, чтобы реакции на каждое попадание накапливались как обычно.</SM_HitTrembleTip>
+	<!-- EN: Strength -->
+	<SM_MeleeBodyLabel>Сила</SM_MeleeBodyLabel>
+	<!-- EN: Motion Strength (Off: 1.00) -->
+	<SM_MeleeBodyManual>Сила движения (выкл.: 1,00)</SM_MeleeBodyManual>
+	<!-- EN: Squishy Melee does not affect combat balance. It only adds visual effects. -->
+	<SM_MeleeDescription>Squishy Melee не влияет на баланс боя. Только добавляет визуальные эффекты.</SM_MeleeDescription>
+	<!-- EN: These settings apply only to this weapon. Disabled options use the global setting. -->
+	<SM_MeleeHint>Эти настройки применимы только к этому оружию. Отключённые параметры используют общие настройки.</SM_MeleeHint>
+	<!-- EN: Slash -->
+	<SM_MeleeKind0>Режущий</SM_MeleeKind0>
+	<!-- EN: Stab -->
+	<SM_MeleeKind1>Колющий</SM_MeleeKind1>
+	<!-- EN: Chop -->
+	<SM_MeleeKind2>Рубящий</SM_MeleeKind2>
+	<!-- EN: Bite -->
+	<SM_MeleeKind3>Укус</SM_MeleeKind3>
+	<!-- EN: Set Swing Type (Off: Auto by attack tool's damage type) -->
+	<SM_MeleeKindManual>Задать тип взмаха (выкл.: автоматически по типу урона инструмента атаки)</SM_MeleeKindManual>
+	<!-- EN: Squishy-Style Attacks -->
+	<SM_MeleeMotion>Атаки Squishy</SM_MeleeMotion>
+	<!-- EN: Controls the attack itself. The pawn dashes forward and strikes at impact, then wobbles as the body springs back. The weapon follows an arc around the body. Slash, stab, chop, or bite is chosen automatically based on the weapon's damage type. -->
+	<SM_MeleeMotionTip>Управляет самой атакой. Пешка рывком устремляется вперёд и бьёт в момент удара, затем покачивается, когда тело пружинит назад. Оружие движется по дуге вокруг тела. Режущий, колющий, рубящий удар или укус выбирается автоматически по типу урона оружия.</SM_MeleeMotionTip>
+	<!-- EN: Attack Motion Strength -->
+	<SM_MeleeStrength>Сила движения атаки</SM_MeleeStrength>
+	<!-- EN: [ SQUISHY MELEE ] -->
+	<SM_MeleeTitle>[ SQUISHY MELEE ]</SM_MeleeTitle>
+	<!-- EN: Miss Stumble -->
+	<SM_MissMotion>Спотыкание при промахе</SM_MissMotion>
+	<!-- EN: On a miss, the pawn overextends and stumbles to regain balance, without a hit stop. Disable to use the normal attack motion even when missing. -->
+	<SM_MissMotionTip>При промахе пешка слишком далеко вытягивается и спотыкается, восстанавливая равновесие, без остановки при попадании. Отключите, чтобы при промахе использовать обычное движение атаки.</SM_MissMotionTip>
+	<!-- EN: Single Slash -->
+	<SM_Pat0_0>Одиночный режущий удар</SM_Pat0_0>
+	<!-- EN: Double Slash (Down, Then Up) -->
+	<SM_Pat0_1>Двойной режущий удар (вниз, затем вверх)</SM_Pat0_1>
+	<!-- EN: Swing and Return Slash -->
+	<SM_Pat0_2>Взмах и обратный режущий удар</SM_Pat0_2>
+	<!-- EN: Quick Double Slash (Same Direction) -->
+	<SM_Pat0_3>Быстрый двойной режущий удар (в одну сторону)</SM_Pat0_3>
+	<!-- EN: Rising Slash (Low to High) -->
+	<SM_Pat0_4>Восходящий режущий удар (снизу вверх)</SM_Pat0_4>
+	<!-- EN: Leaping Slash -->
+	<SM_Pat0_5>Режущий удар в прыжке</SM_Pat0_5>
+	<!-- EN: Single Thrust -->
+	<SM_Pat1_0>Одиночный укол</SM_Pat1_0>
+	<!-- EN: Double Thrust -->
+	<SM_Pat1_1>Двойной укол</SM_Pat1_1>
+	<!-- EN: Quick Double Thrust -->
+	<SM_Pat1_2>Быстрый двойной укол</SM_Pat1_2>
+	<!-- EN: Thrust and Lunge (Deeper Second Hit) -->
+	<SM_Pat1_3>Укол и выпад (второе попадание глубже)</SM_Pat1_3>
+	<!-- EN: Low Lunge Thrust -->
+	<SM_Pat1_4>Низкий укол с выпадом</SM_Pat1_4>
+	<!-- EN: Leaping Thrust -->
+	<SM_Pat1_5>Укол в прыжке</SM_Pat1_5>
+	<!-- EN: Single Chop -->
+	<SM_Pat2_0>Одиночный рубящий удар</SM_Pat2_0>
+	<!-- EN: Double Chop -->
+	<SM_Pat2_1>Двойной рубящий удар</SM_Pat2_1>
+	<!-- EN: Chop and Sweep -->
+	<SM_Pat2_2>Рубящий удар и широкий взмах</SM_Pat2_2>
+	<!-- EN: Leaping Chop -->
+	<SM_Pat2_3>Рубящий удар в прыжке</SM_Pat2_3>
+	<!-- EN: Single Bite -->
+	<SM_Pat3_0>Одиночный укус</SM_Pat3_0>
+	<!-- EN: Double Bite -->
+	<SM_Pat3_1>Двойной укус</SM_Pat3_1>
+	<!-- EN: Bite and Shake -->
+	<SM_Pat3_2>Укус и тряска</SM_Pat3_2>
+	<!-- EN: Leaping Pounce -->
+	<SM_Pat3_3>Прыжок-укус</SM_Pat3_3>
+	<!-- EN: If the cooldown is too short to finish the move, it switches to a single hit. Requires Multi-Hit to be enabled. -->
+	<SM_PatternHint>Если перезарядка слишком коротка, чтобы завершить движение, используется одиночное попадание. Требуется включённое несколько попаданий.</SM_PatternHint>
+	<!-- EN: Lock Attack Pattern (Off: Randomly choose single or multi-hit) -->
+	<SM_PatternManual>Закрепить приём атаки (выкл.: случайный выбор одиночного или множественного попадания)</SM_PatternManual>
+	<!-- EN: Adjust Thrust Tip Direction (Aims the weapon tip at the target) -->
+	<SM_PointAuto>Корректировать направление острия при уколе (нацеливает остриё оружия на цель)</SM_PointAuto>
+	<!-- EN: Fine-Tune Thrust Tip Angle (Adjust per weapon) -->
+	<SM_PointTrim>Точная настройка угла острия при уколе (для каждого оружия отдельно)</SM_PointTrim>
+	<!-- EN: Fine-Tune Thrust Tip Angle (Adjust angled thrust weapons manually) -->
+	<SM_PointTrimManual>Точная настройка угла острия при уколе (ручная настройка наклонного колющего оружия)</SM_PointTrimManual>
+	<!-- EN: Dodge -->
+	<SM_PreviewDodge>Уклонение</SM_PreviewDodge>
+	<!-- EN: Preview: Select a colonist on the map, then click a button. Animations won't play while the game is paused in the large window; use Docked mode instead. Press Attack repeatedly to chain moves. -->
+	<SM_PreviewHint>Предпросмотр: выберите колониста на карте и нажмите кнопку. Анимации не будут воспроизводиться на паузе в большом окне; вместо этого используйте закреплённый режим. Нажимайте «Атака» повторно, чтобы связывать движения.</SM_PreviewHint>
+	<!-- EN: Hit -->
+	<SM_PreviewHit>Попадание</SM_PreviewHit>
+	<!-- EN: Miss -->
+	<SM_PreviewMiss>Промах</SM_PreviewMiss>
+	<!-- EN: Select a colonist on the map first. -->
+	<SM_PreviewNoPawn>Сначала выберите колониста на карте.</SM_PreviewNoPawn>
+	<!-- EN: Preview -->
+	<SM_PreviewSection>Предпросмотр</SM_PreviewSection>
+	<!-- EN: Attack -->
+	<SM_PreviewSwing>Атака</SM_PreviewSwing>
+	<!-- EN: Attack Strength -->
+	<SM_RaceAttack>Сила атаки</SM_RaceAttack>
+	<!-- EN: Attack motion strength for this race. 100% uses the global value; 0% disables the motion. -->
+	<SM_RaceAttackTip>Сила движения атаки для этой расы. 100% — общее значение; 0% отключает движение.</SM_RaceAttackTip>
+	<!-- EN: Attack strength multiplier for this body type, applied to race settings. 100% = unchanged. -->
+	<SM_RaceBodyTypeAttackTip>Множитель силы атаки для этого типа тела, применяемый к настройкам расы. 100% — без изменений.</SM_RaceBodyTypeAttackTip>
+	<!-- EN: Body Type Settings -->
+	<SM_RaceBodyTypeButton>Настройки типа тела</SM_RaceBodyTypeButton>
+	<!-- EN: Adjust human attack and hit reaction strength by body type. -->
+	<SM_RaceBodyTypeButtonTip>Настройте силу атаки и реакции на попадание людей по типу тела.</SM_RaceBodyTypeButtonTip>
+	<!-- EN: Hit reaction multiplier for this body type, applied to race settings. 100% = unchanged. -->
+	<SM_RaceBodyTypeHitTip>Множитель реакции на попадание для этого типа тела, применяемый к настройкам расы. 100% — без изменений.</SM_RaceBodyTypeHitTip>
+	<!-- EN: Click to expand or collapse this category. During a search, matching races are shown automatically. -->
+	<SM_RaceCategoryTip>Нажмите, чтобы раскрыть или свернуть эту категорию. Во время поиска подходящие расы показываются автоматически.</SM_RaceCategoryTip>
+	<!-- EN: Animals -->
+	<SM_RaceCategory_Animals>Животные</SM_RaceCategory_Animals>
+	<!-- EN: Humanoids -->
+	<SM_RaceCategory_Humanoids>Гуманоиды</SM_RaceCategory_Humanoids>
+	<!-- EN: Mechanoids -->
+	<SM_RaceCategory_Mechanoids>Механоиды</SM_RaceCategory_Mechanoids>
+	<!-- EN: Other -->
+	<SM_RaceCategory_Other>Прочие</SM_RaceCategory_Other>
+	<!-- EN: Enable Motion -->
+	<SM_RaceEnabled>Включить движение</SM_RaceEnabled>
+	<!-- EN: Disable to turn off melee animations for this race. -->
+	<SM_RaceEnabledTip>Отключите, чтобы выключить анимации ближнего боя для этой расы.</SM_RaceEnabledTip>
+	<!-- EN: Click a category to expand its race list. Search automatically expands matching categories. Race strength is a multiplier of global settings; 100% is the default and maximum. Human body types use an additional 70–130% multiplier. -->
+	<SM_RaceHint>Нажмите категорию, чтобы раскрыть список её рас. Поиск автоматически раскрывает подходящие категории. Сила расы — это множитель общих настроек; 100% — значение по умолчанию и максимум. Для типов тела людей дополнительно используется множитель 70–130%.</SM_RaceHint>
+	<!-- EN: Hit Reaction Strength -->
+	<SM_RaceHit>Сила реакции на попадание</SM_RaceHit>
+	<!-- EN: Hit reaction strength for this race. 100% uses the global value; 0% disables the motion. -->
+	<SM_RaceHitTip>Сила реакции на попадание для этой расы. 100% — общее значение; 0% отключает движение.</SM_RaceHitTip>
+	<!-- EN: Race -->
+	<SM_RaceName>Раса</SM_RaceName>
+	<!-- EN: Race to configure. Search by race name or Def name. -->
+	<SM_RaceNameTip>Раса для настройки. Поиск по названию расы или имени определения.</SM_RaceNameTip>
+	<!-- EN: Search Races -->
+	<SM_RaceSearch>Поиск рас</SM_RaceSearch>
+	<!-- EN: Walking -->
+	<SM_RaceWalk>Ходьба</SM_RaceWalk>
+	<!-- EN: Enable walking motion for this race. -->
+	<SM_RaceWalkTip>Включить движение ходьбы для этой расы.</SM_RaceWalkTip>
+	<!-- EN: Ranged Weapon Melee Settings -->
+	<SM_RangedGlobalTitle>Настройки ближнего боя для дальнего оружия</SM_RangedGlobalTitle>
+	<!-- EN: These global melee settings apply only to ranged weapons' melee attacks. -->
+	<SM_RangedGlobalTooltip>Эти общие настройки ближнего боя применимы только к атакам ближнего боя дальнего оружия.</SM_RangedGlobalTooltip>
+	<!-- EN: Ranged Weapon Melee Motion -->
+	<SM_RangedMeleeSettings>Движения ближнего боя для дальнего оружия</SM_RangedMeleeSettings>
+	<!-- EN: {0} Melee Settings -->
+	<SM_RangedWeaponTitle>Настройки ближнего боя: {0}</SM_RangedWeaponTitle>
+	<!-- EN: Next Attack Prep Speed -->
+	<SM_ReadyPoseSpeed>Скорость подготовки к следующей атаке</SM_ReadyPoseSpeed>
+	<!-- EN: Next Attack Prep Speed -->
+	<SM_ReadyPoseSpeedManual>Скорость подготовки к следующей атаке</SM_ReadyPoseSpeedManual>
+	<!-- EN: 0.00 is the slowest, 1.00 is normal, and 2.00 is twice as fast. Arrival time is limited when little time remains before the next attack. -->
+	<SM_ReadyPoseSpeedTip>0,00 — самая низкая скорость, 1,00 — обычная, 2,00 — вдвое быстрее. Время прибытия ограничено, когда до следующей атаки остаётся мало времени.</SM_ReadyPoseSpeedTip>
+	<!-- EN: 0 = no follow-through, 1.00 = XML default strength, 2.00 = twice that strength. Does not affect the attack's main hit motion. -->
+	<SM_RecoilStrengthTip>0 — без доведения, 1,00 — сила по умолчанию из файла данных, 2,00 — вдвое больше. Не влияет на основное движение попадания атаки.</SM_RecoilStrengthTip>
+	<!-- EN: Reset to Auto -->
+	<SM_ResetAuto>Сбросить в автоматический режим</SM_ResetAuto>
+	<!-- EN: Reset All Global Settings -->
+	<SM_ResetGlobalDefaults>Сбросить все общие настройки</SM_ResetGlobalDefaults>
+	<!-- EN: Reset -->
+	<SM_ResetShort>Сбросить</SM_ResetShort>
+	<!-- EN: Chance for each routine. 0 disables it, 1 is normal, and 2 makes it twice as common. The left 0 button disables a routine; the right button restores its default. -->
+	<SM_RoutineWeightsHint>Шанс каждого приёма. 0 отключает его, 1 — обычное значение, 2 — вдвое чаще. Левая кнопка 0 отключает приём; правая восстанавливает значение по умолчанию.</SM_RoutineWeightsHint>
+	<!-- EN: Retreating Thrust -->
+	<SM_Routine_back_thrust>Колющий удар с отступлением</SM_Routine_back_thrust>
+	<!-- EN: Basic Swing -->
+	<SM_Routine_classic>Базовый взмах</SM_Routine_classic>
+	<!-- EN: Forward Slash -->
+	<SM_Routine_crouch_dash>Режущий удар вперёд</SM_Routine_crouch_dash>
+	<!-- EN: Body Slam -->
+	<SM_Routine_head_butt>Удар корпусом</SM_Routine_head_butt>
+	<!-- EN: Aim and Lunge -->
+	<SM_Routine_jab_lunge>Прицеливание и выпад</SM_Routine_jab_lunge>
+	<!-- EN: Leaping Chop -->
+	<SM_Routine_leap_slam>Рубящий удар в прыжке</SM_Routine_leap_slam>
+	<!-- EN: Leaping Slash -->
+	<SM_Routine_leap_slash>Режущий удар в прыжке</SM_Routine_leap_slash>
+	<!-- EN: Overhead Chop -->
+	<SM_Routine_overhead>Рубящий удар сверху</SM_Routine_overhead>
+	<!-- EN: Leaping Body Slam -->
+	<SM_Routine_pounce>Удар корпусом в прыжке</SM_Routine_pounce>
+	<!-- EN: Quick Thrust -->
+	<SM_Routine_quick_thrust>Быстрый укол</SM_Routine_quick_thrust>
+	<!-- EN: Retreat and Slash -->
+	<SM_Routine_retreat_swing>Отступление и режущий удар</SM_Routine_retreat_swing>
+	<!-- EN: Delayed Chop -->
+	<SM_Routine_rise_chop>Рубящий удар с задержкой</SM_Routine_rise_chop>
+	<!-- EN: Rising Slash -->
+	<SM_Routine_rising_cut>Восходящий режущий удар</SM_Routine_rising_cut>
+	<!-- EN: Short swing (for short cooldowns) -->
+	<SM_Routine_snap>Короткий взмах (для короткой перезарядки)</SM_Routine_snap>
+	<!-- EN: Wide Swing -->
+	<SM_Routine_sweep>Широкий взмах</SM_Routine_sweep>
+	<!-- EN: Feint and Forward Slash -->
+	<SM_Routine_swing_dash>Финт и режущий удар вперёд</SM_Routine_swing_dash>
+	<!-- EN: [ Attack Motion ] -->
+	<SM_SecAttack>[ Движение атаки ]</SM_SecAttack>
+	<!-- EN: [ General ] -->
+	<SM_SecCommon>[ Общие ]</SM_SecCommon>
+	<!-- EN: [ Cooldown · Idle Motion ] -->
+	<SM_SecCooldown>[ Перезарядка · Покой ]</SM_SecCooldown>
+	<!-- EN: [ Hit Reaction ] -->
+	<SM_SecHit>[ Реакция на попадание ]</SM_SecHit>
+	<!-- EN: [ Misses · Dodging ] -->
+	<SM_SecMiss>[ Промах · Уклонение ]</SM_SecMiss>
+	<!-- EN: [ Recoil Strength ] -->
+	<SM_SecRecoil>[ Сила отдачи ]</SM_SecRecoil>
+	<!-- EN: [ Attack Patterns ] -->
+	<SM_SecRoutines>[ Приёмы атаки ]</SM_SecRoutines>
+	<!-- EN: [ Shields ] -->
+	<SM_SecShield>[ Щиты ]</SM_SecShield>
+	<!-- EN: [ Duel Spacing ] -->
+	<SM_SecSpacing>[ Дистанция дуэли ]</SM_SecSpacing>
+	<!-- EN: [ Style ] -->
+	<SM_SecStyle>[ Стиль ]</SM_SecStyle>
+	<!-- EN: Per-weapon settings (swing style, strength, and attack patterns) are in the SQUISHY window's Melee Motion tab when a melee weapon is selected. The options below can be toggled individually; only enabled motions will play. -->
+	<SM_SettingsHint>Настройки для каждого оружия (стиль взмаха, сила и приёмы атаки) находятся на вкладке движений ближнего боя окна SQUISHY, когда выбрано оружие ближнего боя. Параметры ниже можно включать по отдельности; будут воспроизводиться только включённые движения.</SM_SettingsHint>
+	<!-- EN: Add world X/Z offsets for individual directions only if needed. Existing saved direction-specific values are also applied here. -->
+	<SM_ShieldAdvancedHint>Добавляйте мировые смещения по X/Z для отдельных направлений только при необходимости. Сохранённые значения для конкретных направлений также применяются здесь.</SM_ShieldAdvancedHint>
+	<!-- EN: Damage Taken While Blocking (0% = None) -->
+	<SM_ShieldBlockMul>Урон, получаемый при блоке (0% — нет урона)</SM_ShieldBlockMul>
+	<!-- EN: Fat -->
+	<SM_ShieldBodyFat>Толстый</SM_ShieldBodyFat>
+	<!-- EN: Female -->
+	<SM_ShieldBodyFemale>Женский</SM_ShieldBodyFemale>
+	<!-- EN: Hulk -->
+	<SM_ShieldBodyHulk>Громила</SM_ShieldBodyHulk>
+	<!-- EN: Male -->
+	<SM_ShieldBodyMale>Мужской</SM_ShieldBodyMale>
+	<!-- EN: Thin -->
+	<SM_ShieldBodyThin>Худой</SM_ShieldBodyThin>
+	<!-- EN: Shield Move Chance (Per Attack) -->
+	<SM_ShieldChance>Шанс движения щитом (за атаку)</SM_ShieldChance>
+	<!-- EN: East (adjust while the pawn is facing east) -->
+	<SM_ShieldEast>Восток (настраивайте, когда пешка смотрит на восток)</SM_ShieldEast>
+	<!-- EN: Shield Follow (Follow Body) -->
+	<SM_ShieldFollow>Следование щита (за корпусом)</SM_ShieldFollow>
+	<!-- EN: When enabled, VEF shields follow the pawn's duel position and combat movements. When disabled, shields stay at their default VEF position. -->
+	<SM_ShieldFollowTip>Если включено, щиты VEF следуют за позицией пешки в дуэли и её боевыми движениями. Если выключено, щиты остаются на исходной позиции VEF.</SM_ShieldFollowTip>
+	<!-- EN: Vertical offset relative to shield -->
+	<SM_ShieldForward>Вертикальное смещение относительно щита</SM_ShieldForward>
+	<!-- EN: Actual Blocking (Block Melee Attacks During Shield Moves) -->
+	<SM_ShieldGuard>Реальный блок (блокировать атаки ближнего боя во время движений щитом)</SM_ShieldGuard>
+	<!-- EN: While a shield move plays, melee attacks from the current opponent are blocked by the amount below. Disable for animation only, with no gameplay effect. Does not block ranged attacks. -->
+	<SM_ShieldGuardTip>Пока идёт движение щитом, атаки ближнего боя текущего противника блокируются на указанную ниже величину. Отключите, чтобы это была только анимация без влияния на игру. Не блокирует дальние атаки.</SM_ShieldGuardTip>
+	<!-- EN: Body-Type &amp; Direction Fine Adjustment -->
+	<SM_ShieldHideAdvanced>Точная настройка по типу тела и направлению</SM_ShieldHideAdvanced>
+	<!-- EN: Horizontal -->
+	<SM_ShieldHorizontal>По горизонтали</SM_ShieldHorizontal>
+	<!-- EN: Block -->
+	<SM_ShieldKind1>Блок</SM_ShieldKind1>
+	<!-- EN: Shove -->
+	<SM_ShieldKind2>Толчок</SM_ShieldKind2>
+	<!-- EN: Block and Shove -->
+	<SM_ShieldKind3>Блок и толчок</SM_ShieldKind3>
+	<!-- EN: Shield Moves (Use Shield Instead of Weapon) -->
+	<SM_ShieldMotion>Движения щитом (использовать щит вместо оружия)</SM_ShieldMotion>
+	<!-- EN: Shield Move Types -->
+	<SM_ShieldMotionKind>Типы движений щитом</SM_ShieldMotionKind>
+	<!-- EN: One selected move is chosen at random. Selecting all three works like Auto and randomly uses any of them. -->
+	<SM_ShieldMotionKindTip>Случайно выбирается одно из выбранных движений. Выбор всех трёх работает как автоматический режим и случайно использует любое из них.</SM_ShieldMotionKindTip>
+	<!-- EN: When attacking, shield users may raise their shield to block, shove with it, or block and shove instead of using the main weapon. The attack still deals its normal damage. -->
+	<SM_ShieldMotionTip>При атаке владелец щита может поднять щит для блока, толкнуть им или заблокировать и толкнуть вместо основного оружия. Атака по-прежнему наносит обычный урон.</SM_ShieldMotionTip>
+	<!-- EN: North (adjust while the pawn is facing north) -->
+	<SM_ShieldNorth>Север (настраивайте, когда пешка смотрит на север)</SM_ShieldNorth>
+	<!-- EN: Adjust the shield's side and forward/back position. The same reference is used in every facing direction. Each offset can be adjusted ±0.50 tiles from its XML default. -->
+	<SM_ShieldOffsetsHint>Настройте боковое положение щита и смещение вперёд и назад. Одна и та же точка отсчёта используется во всех направлениях. Каждое смещение можно изменить на ±0,50 клетки от значения по умолчанию в файле данных.</SM_ShieldOffsetsHint>
+	<!-- EN: Adjust {0} Position -->
+	<SM_ShieldPositionTitle>Настроить положение: {0}</SM_ShieldPositionTitle>
+	<!-- EN: Damage Reflected to Attacker -->
+	<SM_ShieldReflect>Урон, отражаемый атакующему</SM_ShieldReflect>
+	<!-- EN: Body-Type &amp; Direction Fine Adjustment -->
+	<SM_ShieldShowAdvanced>Точная настройка по типу тела и направлению</SM_ShieldShowAdvanced>
+	<!-- EN: Horizontal offset relative to shield -->
+	<SM_ShieldSide>Горизонтальное смещение относительно щита</SM_ShieldSide>
+	<!-- EN: South (adjust while the pawn is facing south) -->
+	<SM_ShieldSouth>Юг (настраивайте, когда пешка смотрит на юг)</SM_ShieldSouth>
+	<!-- EN: Shield Move Strength -->
+	<SM_ShieldStrength>Сила движения щитом</SM_ShieldStrength>
+	<!-- EN: Vertical -->
+	<SM_ShieldVertical>По вертикали</SM_ShieldVertical>
+	<!-- EN: West (adjust while the pawn is facing west) -->
+	<SM_ShieldWest>Запад (настраивайте, когда пешка смотрит на запад)</SM_ShieldWest>
+	<!-- EN: Idle Weapon Tremble -->
+	<SM_ShiverMotion>Дрожь оружия в покое</SM_ShiverMotion>
+	<!-- EN: While waiting for the next move, the weapon and body tremble. Can only be enabled with either this or Breathing, not both. -->
+	<SM_ShiverMotionTip>Пока ожидается следующее движение, оружие и корпус дрожат. Можно включить либо этот параметр, либо дыхание, но не оба.</SM_ShiverMotionTip>
+	<!-- EN: Fast Swing Trail -->
+	<SM_SmearTrail>След быстрого взмаха</SM_SmearTrail>
+	<!-- EN: A brief, blurred trail appears along the weapon's path during fast swings. Not shown during slow moves. -->
+	<SM_SmearTrailTip>Во время быстрых взмахов вдоль траектории оружия появляется короткий размытый след. При медленных движениях он не показывается.</SM_SmearTrailTip>
+	<!-- EN: Duel Spacing (Keep Fighters Apart) -->
+	<SM_SpacingMotion>Дистанция дуэли (держать бойцов на расстоянии)</SM_SpacingMotion>
+	<!-- EN: With one-tile melee weapons, fighters can appear to overlap. During melee, each pawn is drawn slightly toward the opposite edge of its tile. Actual positions and weapon range are unchanged; only the draw position moves. -->
+	<SM_SpacingMotionTip>С оружием ближнего боя на одну клетку бойцы могут казаться накладывающимися друг на друга. Во время ближнего боя каждая пешка слегка смещается к противоположному краю своей клетки. Фактические позиции и дальность оружия не меняются; смещается только позиция отрисовки.</SM_SpacingMotionTip>
+	<!-- EN: Classic Animation (30 FPS) -->
+	<SM_StepMotion>Классическая анимация (30 кадров в секунду)</SM_StepMotion>
+	<!-- EN: Changes melee and hit poses every 2 ticks. Disable for smooth, per-tick motion. Does not affect gun recoil. -->
+	<SM_StepMotionTip>Меняет позы атаки и попадания каждые 2 тика. Отключите для плавного движения по тикам. Не влияет на отдачу оружия.</SM_StepMotionTip>
+	<!-- EN: Switch UI · Docked -->
+	<SM_SwitchDocked>Переключить интерфейс · Закреплённый</SM_SwitchDocked>
+	<!-- EN: Docked mode: the list stays on the left and details on the right, leaving the center of the map clear for gameplay. Click again to return to the single large window. -->
+	<SM_SwitchTip>Закреплённый режим: список остаётся слева, а подробности справа, оставляя центр карты свободным для игры. Нажмите ещё раз, чтобы вернуться к одному большому окну.</SM_SwitchTip>
+	<!-- EN: Switch UI · Unified -->
+	<SM_SwitchUnified>Переключить интерфейс · Объединённый</SM_SwitchUnified>
+	<!-- EN: Hands (SMYH) -->
+	<SM_TabHands>Руки (SMYH)</SM_TabHands>
+	<!-- EN: Hands (SMYH) -->
+	<SM_TabHandsShort>Руки (SMYH)</SM_TabHandsShort>
+	<!-- EN: Melee Motion -->
+	<SM_TabMelee>Движения ближнего боя</SM_TabMelee>
+	<!-- EN: Race Settings -->
+	<SM_TabRaces>Настройки рас</SM_TabRaces>
+	<!-- EN: Global -->
+	<SM_UseGlobalSettings>Общие</SM_UseGlobalSettings>
+	<!-- EN: Weapon Position (Left: Closer / Right: Farther) -->
+	<SM_WeaponReach>Положение оружия (влево — ближе / вправо — дальше)</SM_WeaponReach>
+	<!-- EN: Weapon Position (Adjust Body-to-Weapon Gap) -->
+	<SM_WeaponReachManual>Положение оружия (настройка зазора между корпусом и оружием)</SM_WeaponReachManual>
+	<!-- EN: Weapon Follow-Through -->
+	<SM_WeaponRecoilManual>Доведение оружия</SM_WeaponRecoilManual>
+	<!-- EN: Weapon Follow-Through -->
+	<SM_WeaponRecoilStrength>Доведение оружия</SM_WeaponRecoilStrength>
+	<!-- EN: Attack routine chances. Dimmed options use global settings; custom values appear in blue. The 0 button disables a routine for this weapon only. Use Global to follow global settings. -->
+	<SM_WeaponRoutinesHint>Шанс приёма атаки. Приглушённые параметры используют общие настройки; пользовательские значения показаны синим. Кнопка 0 отключает приём только для этого оружия. Используйте «Общие», чтобы следовать общим настройкам.</SM_WeaponRoutinesHint>
+	<!-- EN: {0} Settings -->
+	<SM_WeaponSettingsHeader>Настройки: {0}</SM_WeaponSettingsHeader>
+	<!-- EN: {0} · {1} Settings -->
+	<SM_WeaponSettingsWithShieldsHeader>{0} · {1}: настройки</SM_WeaponSettingsWithShieldsHeader>
+	<!-- EN: This Weapon -->
+	<SM_WeaponTitle>Это оружие</SM_WeaponTitle>
+</LanguageData>

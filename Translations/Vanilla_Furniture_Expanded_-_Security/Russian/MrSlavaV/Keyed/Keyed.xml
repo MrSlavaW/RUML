@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Armed -->
+	<VFES_Armed>Взведена</VFES_Armed>
+	<!-- EN: Artillery cannot fire in this direction. -->
+	<VFES_ArtilleryInvalidFiringMode>Артиллерия не может стрелять в этом направлении.</VFES_ArtilleryInvalidFiringMode>
+	<!-- EN: Artillery cannot fire from ground to ground -->
+	<VFES_ArtilleryInvalidGroundToGround>Артиллерия не может стрелять с земли по земле</VFES_ArtilleryInvalidGroundToGround>
+	<!-- EN: Artillery cannot fire from planet to space. -->
+	<VFES_ArtilleryInvalidGroundToSpace>Артиллерия не может стрелять с поверхности планеты в космос.</VFES_ArtilleryInvalidGroundToSpace>
+	<!-- EN: Artillery cannot fire from space to ground. -->
+	<VFES_ArtilleryInvalidSpaceToGround>Артиллерия не может стрелять из космоса на землю.</VFES_ArtilleryInvalidSpaceToGround>
+	<!-- EN: Artillery cannot fire from space to space. -->
+	<VFES_ArtilleryInvalidSpaceToSpace>Артиллерия не может стрелять из космоса в космос.</VFES_ArtilleryInvalidSpaceToSpace>
+	<!-- EN: Artillery needs to target a visible, explored map. -->
+	<VFES_ArtilleryNeedsVisibleMap>Артиллерии нужна видимая разведанная карта для выбора цели.</VFES_ArtilleryNeedsVisibleMap>
+	<!-- EN: Target is out of range. -->
+	<VFES_ArtilleryOutOfRange>Цель вне зоны досягаемости.</VFES_ArtilleryOutOfRange>
+	<!-- EN: Toggle auto-refuel ammunition -->
+	<VFES_CommandToggleAllowAutoRefuelSecondary>Переключить автопополнение боеприпасов</VFES_CommandToggleAllowAutoRefuelSecondary>
+	<!-- EN: Deploy -->
+	<VFES_Deploy>Развернуть</VFES_Deploy>
+	<!-- EN: Deploy the structure from the submerged state. -->
+	<VFES_DeployDesc>Развернуть сооружение из погружённого состояния.</VFES_DeployDesc>
+	<!-- EN: Rearm Traps -->
+	<VFES_DesignatorRearmTraps>Взвести ловушки заново</VFES_DesignatorRearmTraps>
+	<!-- EN: Designate traps to be rearmed by colonists. -->
+	<VFES_DesignatorRearmTraps_Description>Обозначить ловушки для повторного взведения колонистами.</VFES_DesignatorRearmTraps_Description>
+	<!-- EN: (secondary) -->
+	<VFES_ManSecondary>(вторично)</VFES_ManSecondary>
+	<!-- EN: Must designate rearmable traps. -->
+	<VFES_MessageMustDesignateRearmables>Нужно обозначить ловушки, доступные для повторного взведения.</VFES_MessageMustDesignateRearmables>
+	<!-- EN: Needs to be manned. -->
+	<VFES_NeedsManned>Нужно ручное управление.</VFES_NeedsManned>
+	<!-- EN: Needs rearming -->
+	<VFES_NeedsRearming>Нужно взвести заново</VFES_NeedsRearming>
+	<!-- EN: On cooldown: {0} -->
+	<VFES_OnCooldown>Перезарядка: {0}</VFES_OnCooldown>
+	<!-- EN: Secondary fuel -->
+	<VFES_SecondaryFuel>Второстепенное топливо</VFES_SecondaryFuel>
+	<!-- EN: Set world target -->
+	<VFES_SetWorldTarget>Задать мировую цель</VFES_SetWorldTarget>
+	<!-- EN: Set the target on the world map for the artillery to fire at. Shots fired over the world map are less accurate. Can only fire at revealed locations. -->
+	<VFES_SetWorldTargetDesc>Задать цель на мировой карте для огня артиллерии. Выстрелы через мировую карту менее точны. Стрельба возможна только по раскрытым местам.</VFES_SetWorldTargetDesc>
+	<!-- EN: Submerge -->
+	<VFES_Submerge>Погрузить</VFES_Submerge>
+	<!-- EN: Submerge the structure into the ground, making it much harder for it to take damage. -->
+	<VFES_SubmergeDesc>Погрузить сооружение в землю, что значительно затруднит нанесение ему урона.</VFES_SubmergeDesc>
+	<!-- EN: Transitioning -->
+	<VFES_Transitioning>Переход</VFES_Transitioning>
+</LanguageData>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: You have received information of a caravan from {0} that has set up camp nearby. Now would be a good time to raid it, but be aware that caravans are usually guarded. -->
+	<CaravanRaidDialogue>Вы получили сведения о караване из {0}, который остановился неподалёку. Сейчас подходящее время для налёта, но учтите: караваны обычно охраняются.</CaravanRaidDialogue>
+	<!-- EN: Raid caravan from {0} -->
+	<CaravanRaidLabel>Налёт на караван из {0}</CaravanRaidLabel>
+	<!-- EN: Should muffalo go for your chemshine: {0} -->
+	<Chemsined>Должны ли муффало идти за вашим химсамогоном: {0}</Chemsined>
+	<!-- EN: Contains {0} / {1} chemfuel. -->
+	<ContainsChemfuel>Содержит {0} / {1} химтоплива.</ContainsChemfuel>
+	<!-- EN: Contains {0} / {1} chemshine. -->
+	<ContainsChemshine>Содержит {0} / {1} химсамогона.</ContainsChemshine>
+	<!-- EN: Default Settings -->
+	<DefaultSettings>Настройки по умолчанию</DefaultSettings>
+	<!-- EN: A small herd of muffalos have arrived in the area. It would seem they have found a secret stash of chemshine earlier, making them crave it even more. Watch out for their drunken shenanigans. -->
+	<DrunkMuffaloMessage>В район пришло небольшое стадо муффало. Похоже, раньше они нашли тайный запас химсамогона и теперь жаждут его ещё сильнее. Осторожно: они пьяны и ведут себя буйно.</DrunkMuffaloMessage>
+	<!-- EN: Chemshined Muffalos -->
+	<DrunkMuffaloTitle>Опьянённые химсамогоном муффало</DrunkMuffaloTitle>
+	<!-- EN: Maximum reward for bounties: {0} -->
+	<MaxReward>Максимальная награда за розыск: {0}</MaxReward>
+	<!-- EN: Minimum reward for bounties: {0} -->
+	<MinReward>Минимальная награда за розыск: {0}</MinReward>
+	<!-- EN: need chemfuel -->
+	<NoChemfuel>нужно химтопливо</NoChemfuel>
+	<!-- EN: Accept the offer and pay -->
+	<ProtectionFeeAgree>Принять предложение и заплатить</ProtectionFeeAgree>
+	<!-- EN: The thugs from {0} seem happy with the deal and cut the communication. -->
+	<ProtectionFeeAgreeDialogue>Бандиты из {0} кажутся довольны сделкой и обрывают связь.</ProtectionFeeAgreeDialogue>
+	<!-- EN: A band of thugs sent by {0} call you from nearby.    They offer to keep your colony safe from any threats, even the ones potentially caused by them, as long as you pay a fee of {1} silver.    Be warned - refusal can anger the thugs. -->
+	<ProtectionFeeDialogue>Бандиты, посланные {0}, звонят вам из ближайшего поселения. Они предлагают защищать вашу колонию от любых угроз, даже от тех, что могут исходить от них самих, если вы заплатите {1} серебра. Предупреждаем: отказ может разозлить бандитов.</ProtectionFeeDialogue>
+	<!-- EN: Refuse the offer -->
+	<ProtectionFeeDisagree>Отклонить предложение</ProtectionFeeDisagree>
+	<!-- EN: The thugs from {0} seem happy about you refusing their offer and cut the communication right after assuring you that they cannot guarantee your safety. -->
+	<ProtectionFeeDisagreeDialogue>Бандиты из {0} кажутся довольными вашим отказом и сразу обрывают связь, заверив вас, что не могут гарантировать вашу безопасность.</ProtectionFeeDisagreeDialogue>
+	<!-- EN: Protection fee -->
+	<ProtectionFeeLabel>Плата за защиту</ProtectionFeeLabel>
+	<!-- EN: Not enough silver -->
+	<ProtectionFeeNotEnoughSilver>Недостаточно серебра</ProtectionFeeNotEnoughSilver>
+	<!-- EN: Chemfuel -->
+	<VFES_InsertFirstItemDesc>Химтопливо</VFES_InsertFirstItemDesc>
+	<!-- EN: Bounty target -->
+	<VFES_Target>Цель розыска</VFES_Target>
+	<!-- EN: The bounty target {0} has been located at this outpost. -->
+	<VFES_TargetDesc>Цель розыска {0} обнаружена на этом аванпосте.</VFES_TargetDesc>
+	<!-- EN: Bring chemfuel to the chemsine barrel to start fermentation -->
+	<VFES_bringIngredientsDesc>Принести химтопливо к бочке химсамогона, чтобы начать брожение</VFES_bringIngredientsDesc>
+	<!-- EN: Bring chemfuel -->
+	<VFES_bringIngredientsText>Принести химтопливо</VFES_bringIngredientsText>
+	<!-- EN: Cancel bringing chemfuel to the chemsine barrel. -->
+	<VFES_cancelIngredientsDesc>Отменить доставку химтоплива к бочке химсамогона.</VFES_cancelIngredientsDesc>
+	<!-- EN: Cancel bringing chemfuel -->
+	<VFES_cancelIngredientsText>Отменить доставку химтоплива</VFES_cancelIngredientsText>
+	<!-- EN: Remove chemsine from the chemsine barrel. -->
+	<VFES_removeProductDesc>Забрать химсамогон из бочки химсамогона.</VFES_removeProductDesc>
+	<!-- EN: Remove chemsine -->
+	<VFES_removeProductText>Забрать химсамогон</VFES_removeProductText>
+	<!-- EN: {0} has put up a bounty for {PAWN_nameDef}, a most vile criminal with many atrocities under {PAWN_possessive} name. {PAWN_nameDef} from {1} is wanted for {2} silver if delivered dead, double if delivered alive to one of {0}'s settlements. -->
+	<WantedDialogue>{0} объявил награду за {PAWN_nameDef}, одного из самых гнусных преступников, совершившего множество злодеяний под именем {PAWN_possessive}. За {PAWN_nameDef} из {1} дают {2} серебра, если его привезут мёртвым, и вдвое больше, если живым, в одно из поселений {0}.</WantedDialogue>
+	<!-- EN: Wanted by {0} for {1} silver -->
+	<WantedHediff>В розыске у {0} за {1} серебра</WantedHediff>
+	<!-- EN: Wanted by {0} -->
+	<WantedLabel>В розыске: {0}</WantedLabel>
+	<!-- EN: Turn in {PAWN_nameDef} -->
+	<WantedTurnIn>Выдать {PAWN_nameDef}</WantedTurnIn>
+	<!-- EN: Turn in the criminal {PAWN_nameDef} for a reward. -->
+	<WantedTurnInDescAlive>Выдать преступника {PAWN_nameDef} и получить награду.</WantedTurnInDescAlive>
+	<!-- EN: Turn in the corpse of {PAWN_nameDef} for a reward. -->
+	<WantedTurnInDescDead>Выдать труп {PAWN_nameDef} и получить награду.</WantedTurnInDescDead>
+	<!-- EN: Turned in {PAWN_nameDef}. -->
+	<WantedTurnInLabel>Выдан: {PAWN_nameDef}.</WantedTurnInLabel>
+	<!-- EN: You've turned in criminal {PAWN_nameDef} alive for {0} silver. -->
+	<WantedTurnInMessageAlive>Вы выдали преступника {PAWN_nameDef} живым и получили {0} серебра.</WantedTurnInMessageAlive>
+	<!-- EN: You've turned in the corpse of {PAWN_nameDef} for {0} silver. -->
+	<WantedTurnInMessageDead>Вы выдали труп {PAWN_nameDef} и получили {0} серебра.</WantedTurnInMessageDead>
+</LanguageData>

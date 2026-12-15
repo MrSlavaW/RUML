@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: automated mortar -->
+	<Gun_AutomatedMortar.label>автоматический миномёт</Gun_AutomatedMortar.label>
+	<!-- EN: automated mortar -->
+	<Gun_AutomatedMortar.verbs.Verb_Shoot.label>автоматический миномёт</Gun_AutomatedMortar.verbs.Verb_Shoot.label>
+	<!-- EN: A specialized electrical weapon designed to be mounted on a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<Gun_TeslaBlaster.description>Специализированное электрическое оружие, предназначенное для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</Gun_TeslaBlaster.description>
+	<!-- EN: tesla blaster -->
+	<Gun_TeslaBlaster.label>тесла-бластер</Gun_TeslaBlaster.label>
+	<!-- EN: tesla blaster -->
+	<Gun_TeslaBlaster.verbs.Verb_Shoot.label>тесла-бластер</Gun_TeslaBlaster.verbs.Verb_Shoot.label>
+	<!-- EN: A sophisticated explosive charge connected to a pressure plate trigger which detonates immediately on touch. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VEFS_TrapLandmine.description>Сложный взрывной заряд, связанный с нажимной плитой, который взрывается сразу при касании. Поскольку он скрыт в окружающей местности, его нельзя ставить рядом с другими ловушками. Животные чуют эти мины, когда спокойны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VEFS_TrapLandmine.description>
+	<!-- EN: landmine -->
+	<VEFS_TrapLandmine.label>наземная мина</VEFS_TrapLandmine.label>
+	<!-- EN: A concealed high-tech trap that releases a localized EMP pulse when triggered. It resets automatically after a short cooldown. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VEFS_TrapShockmine.description>Скрытая высокотехнологичная ловушка, выпускающая локальный ЭМИ-импульс при срабатывании. Автоматически сбрасывается после короткой перезарядки. Поскольку она скрыта в окружающей местности, её нельзя ставить рядом с другими ловушками. Животные чуют эти мины, когда спокойны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VEFS_TrapShockmine.description>
+	<!-- EN: shockmine -->
+	<VEFS_TrapShockmine.label>шоковая мина</VEFS_TrapShockmine.label>
+	<!-- EN: A small ammunition box that improves the reload speed of everyone nearby. Will explode if damaged.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_AmmoCrate.description>Небольшой ящик с боеприпасами, ускоряющий перезарядку всех рядом. Взрывается при повреждении.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_AmmoCrate.description>
+	<!-- EN: ammo box -->
+	<VFES_AmmoCrate.label>ящик с боеприпасами</VFES_AmmoCrate.label>
+	<!-- EN: artillery gun -->
+	<VFES_Artillery_ArtilleryGun.label>артиллерийское орудие</VFES_Artillery_ArtilleryGun.label>
+	<!-- EN: artillery gun -->
+	<VFES_Artillery_ArtilleryGun.verbs.Verb_ShootWithWorldTargeting.label>артиллерийское орудие</VFES_Artillery_ArtilleryGun.verbs.Verb_ShootWithWorldTargeting.label>
+	<!-- EN: catapult -->
+	<VFES_Artillery_Catapult.label>катапульта</VFES_Artillery_Catapult.label>
+	<!-- EN: catapult -->
+	<VFES_Artillery_Catapult.verbs.Verb_Shoot.label>катапульта</VFES_Artillery_Catapult.verbs.Verb_Shoot.label>
+	<!-- EN: A razor wire fence consisting of sharp edges and points arranged at intervals. Not only does it slow down movement of enemies, it also inflicts cuts and puncture wounds. Razor wire will block certain kinds of animals the same way that fences do.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_BarbedWire.description>Забор из колючей проволоки с острыми кромками и шипами через равные промежутки. Он не только замедляет движение врагов, но и наносит порезы и колотые раны. Колючая проволока блокирует некоторых животных так же, как заборы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_BarbedWire.description>
+	<!-- EN: razor wire -->
+	<VFES_BarbedWire.label>колючая проволока</VFES_BarbedWire.label>
+	<!-- EN: Two heavy metal jaws held open under tension, connected to a pressure-sensitive trigger. When stepped on, the jaws snap shut with high force, inflicting severe damage. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. When triggered, it can be re-armed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_BearTrap.description>Две тяжёлые металлические челюсти, удерживаемые в открытом состоянии под натяжением и связанные с чувствительным спусковым механизмом. Наступив на него, челюсти с силой захлопываются, нанося тяжёлый урон. Поскольку он скрыт в окружающей местности, его нельзя ставить рядом с другими ловушками. После срабатывания его можно взвести заново.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_BearTrap.description>
+	<!-- EN: bear trap -->
+	<VFES_BearTrap.label>капкан</VFES_BearTrap.label>
+	<!-- EN: A row of sharpened spikes laid low across the ground. Designed to maim or cripple those who attempt to charge through, especially fast-moving animals or mounted units. Can be placed next to other cavalry spikes. Upon being triggered, cavalry spikes will need to be rebuilt.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_CavalrySpikes.description>Ряд заострённых шипов, низко лежащих на земле. Созданы для того, чтобы изувечить или искалечить тех, кто попытается пронестись через них, особенно быстрых животных или всадников. Можно ставить рядом с другими такими шипами. После срабатывания шипы против кавалерии нужно отстроить заново.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_CavalrySpikes.description>
+	<!-- EN: cavalry spikes -->
+	<VFES_CavalrySpikes.label>шипы против кавалерии</VFES_CavalrySpikes.label>
+	<!-- EN: A self-loading minigun designed to be attached to a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_ComplexCharge_Top.description>Самозарядный миниган, предназначенный для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_ComplexCharge_Top.description>
+	<!-- EN: minigun -->
+	<VFES_ComplexCharge_Top.label>миниган</VFES_ComplexCharge_Top.label>
+	<!-- EN: minigun -->
+	<VFES_ComplexCharge_Top.verbs.Verb_Shoot.label>миниган</VFES_ComplexCharge_Top.verbs.Verb_Shoot.label>
+	<!-- EN: A graser cannon designed to be attached to a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_ComplexGraserCannon_Top.description>Грассер-пушка, предназначенная для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_ComplexGraserCannon_Top.description>
+	<!-- EN: graser cannon -->
+	<VFES_ComplexGraserCannon_Top.label>грассер-пушка</VFES_ComplexGraserCannon_Top.label>
+	<!-- EN: graser cannon -->
+	<VFES_ComplexGraserCannon_Top.verbs.Verb_ShootBeam.label>грассер-пушка</VFES_ComplexGraserCannon_Top.verbs.Verb_ShootBeam.label>
+	<!-- EN: A heavy incinerator designed to be attached to a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_ComplexHeavyIncinerator_Top.description>Тяжёлый инсинератор, предназначенный для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_ComplexHeavyIncinerator_Top.description>
+	<!-- EN: heavy incinerator -->
+	<VFES_ComplexHeavyIncinerator_Top.label>тяжёлый инсинератор</VFES_ComplexHeavyIncinerator_Top.label>
+	<!-- EN: heavy incinerator -->
+	<VFES_ComplexHeavyIncinerator_Top.verbs.Verb_BurnerFireSpew.label>тяжёлый инсинератор</VFES_ComplexHeavyIncinerator_Top.verbs.Verb_BurnerFireSpew.label>
+	<!-- EN: A self-loading HMG designed to be attached to a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_ComplexHmg_Top.description>Самозарядный крупнокалиберный пулемёт, предназначенный для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_ComplexHmg_Top.description>
+	<!-- EN: HMG -->
+	<VFES_ComplexHmg_Top.label>крупнокалиберный пулемёт</VFES_ComplexHmg_Top.label>
+	<!-- EN: HMG -->
+	<VFES_ComplexHmg_Top.verbs.Verb_Shoot.label>крупнокалиберный пулемёт</VFES_ComplexHmg_Top.verbs.Verb_Shoot.label>
+	<!-- EN: A self-loading minigun designed to be attached to a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_ComplexMinigun_Top.description>Самозарядный миниган, предназначенный для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_ComplexMinigun_Top.description>
+	<!-- EN: minigun -->
+	<VFES_ComplexMinigun_Top.label>миниган</VFES_ComplexMinigun_Top.label>
+	<!-- EN: minigun -->
+	<VFES_ComplexMinigun_Top.verbs.Verb_Shoot.label>миниган</VFES_ComplexMinigun_Top.verbs.Verb_Shoot.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Complex_Charge.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Complex_Charge.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Complex_Charge.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Complex_Charge.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Complex_Charge.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Complex_Charge.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A heavy, pulse-charged rapid-fire blaster mounted on a barricade to grant cover. Needs to be manned in order to fire. Requires plasteel to refurbish its barrel after heavy use.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Complex_Charge.description>Тяжёлый скорострельный импульсно-зарядный бластер, установленный на баррикаде для укрытия. Чтобы стрелять, им нужно управлять. После интенсивного использования для восстановления ствола требуется пласталь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Complex_Charge.description>
+	<!-- EN: charge complex -->
+	<VFES_Complex_Charge.label>комплекс зарядного бластера</VFES_Complex_Charge.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Complex_GraserCannon.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Complex_GraserCannon.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Complex_GraserCannon.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Complex_GraserCannon.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Complex_GraserCannon.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Complex_GraserCannon.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A devastating gamma ray laser mounted on a barricade to grant cover. It fires a sweeping beam capable of piercing armor and igniting targets. Needs to be manned in order to fire. Requires plasteel to refurbish its emitter array after heavy use.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Complex_GraserCannon.description>Разрушительный гамма-лазер, установленный на баррикаде, дающей укрытие. Он стреляет веерным лучом, пробивающим броню и поджигающим цели. Чтобы стрелять, им нужно управлять. После интенсивного использования для восстановления излучающей решётки требуется пласталь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Complex_GraserCannon.description>
+	<!-- EN: graser cannon complex -->
+	<VFES_Complex_GraserCannon.label>комплекс грассер-пушки</VFES_Complex_GraserCannon.label>
+	<!-- EN: Remaining bioferrite -->
+	<VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.fuelGizmoLabel>Осталось биоферрита</VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Remaining bioferrite -->
+	<VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.fuelLabel>Осталось биоферрита</VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs bioferrite -->
+	<VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.outOfFuelMessage>Нужен биоферрит</VFES_Complex_HeavyIncineratorComplex.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A heavy incinerator mounted on a barricade to grant cover. Needs to be manned in order to fire. It is equipped with a powerful mega-burner that requires bioferrite to reload.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Complex_HeavyIncineratorComplex.description>Тяжёлый инсинератор, установленный на баррикаде, дающей укрытие. Чтобы стрелять, им нужно управлять. Он оснащён мощной мега-горелкой, для перезарядки которой требуется биоферрит.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Complex_HeavyIncineratorComplex.description>
+	<!-- EN: heavy incinerator complex -->
+	<VFES_Complex_HeavyIncineratorComplex.label>комплекс тяжёлого инсинератора</VFES_Complex_HeavyIncineratorComplex.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Complex_Hmg.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Complex_Hmg.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Complex_Hmg.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Complex_Hmg.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Complex_Hmg.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Complex_Hmg.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A heavy machine gun mounted on sandbags to grant cover. Needs to be manned in order to fire. Requires steel to refurbish its barrel after heavy use.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Complex_Hmg.description>Крупнокалиберный пулемёт, установленный на мешках с песком для укрытия. Чтобы стрелять, им нужно управлять. После интенсивного использования для восстановления ствола требуется сталь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Complex_Hmg.description>
+	<!-- EN: HMG complex -->
+	<VFES_Complex_Hmg.label>комплекс крупнокалиберного пулемёта</VFES_Complex_Hmg.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Complex_Minigun.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Complex_Minigun.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Complex_Minigun.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Complex_Minigun.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Complex_Minigun.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Complex_Minigun.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A multi-barrel machine gun mounted on sandbags to grant cover and provide stability. Where most self-loading guns are powered by the energy from the gunpowder, the minigun uses an electric motor to rapidly cycle cartridges through the weapon. Needs to be manned in order to fire. Requires steel to refurbish its barrels after heavy use.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Complex_Minigun.description>Многоствольный пулемёт, установленный на мешках с песком для укрытия и устойчивости. Если большинство самозарядных орудий используют энергию пороха, миниган использует электродвигатель для быстрой подачи патронов через оружие. Чтобы стрелять, им нужно управлять. После интенсивного использования для восстановления стволов требуется сталь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Complex_Minigun.description>
+	<!-- EN: minigun complex -->
+	<VFES_Complex_Minigun.label>комплекс минигана</VFES_Complex_Minigun.label>
+	<!-- EN: A retractable, waist-high barrier for use as cover from incoming shots. It provides strong cover while deployed and is almost invisible when submerged. Barricades will block certain kinds of animals the same way that fences do. Requires power.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_ConcealedBarrier.description>Выдвижной барьер по пояс для укрытия от входящего огня. В развёрнутом состоянии даёт надёжное укрытие, а в погружённом почти невидим. Баррикады блокируют некоторых животных так же, как заборы. Требуется электричество.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_ConcealedBarrier.description>
+	<!-- EN: concealed barrier -->
+	<VFES_ConcealedBarrier.label>скрытый барьер</VFES_ConcealedBarrier.label>
+	<!-- EN: A long, narrow ditch dug into the ground. Crossing it requires climbing up and down, therefore it significantly slows down movement speed. People inside the dugout suffer weapon range penalty, but gain significant cover and protection from explosive damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Dugout.description>Длинная узкая канава, выкопанная в земле. Чтобы пересечь её, нужно спуститься и подняться, поэтому скорость движения заметно замедляется. Люди внутри окопа получают штраф к дальности оружия, но значительную защиту укрытия и от взрывного урона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Dugout.description>
+	<!-- EN: dugout -->
+	<VFES_Dugout.label>окоп</VFES_Dugout.label>
+	<!-- EN: A refined automatic gun made to be mounted on a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Gun_ArmoredTurret.description>Усовершенствованное автоматическое орудие, предназначенное для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Gun_ArmoredTurret.description>
+	<!-- EN: military turret gun -->
+	<VFES_Gun_ArmoredTurret.label>пушка военной турели</VFES_Gun_ArmoredTurret.label>
+	<!-- EN: military turret gun -->
+	<VFES_Gun_ArmoredTurret.verbs.Verb_Shoot.label>пушка военной турели</VFES_Gun_ArmoredTurret.verbs.Verb_Shoot.label>
+	<!-- EN: An ancient military siege engine in a form of a crossbow mounted on a wooden construct.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Gun_BallistaTurret.description>Древняя осадная машина в виде арбалета, установленного на деревянной конструкции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Gun_BallistaTurret.description>
+	<!-- EN: ballista -->
+	<VFES_Gun_BallistaTurret.label>баллиста</VFES_Gun_BallistaTurret.label>
+	<!-- EN: ballista -->
+	<VFES_Gun_BallistaTurret.verbs.Verb_Shoot.label>баллиста</VFES_Gun_BallistaTurret.verbs.Verb_Shoot.label>
+	<!-- EN: A charge rifle made to be mounted on a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Gun_ChargeTurret.description>Зарядная винтовка, предназначенная для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Gun_ChargeTurret.description>
+	<!-- EN: charged turret gun -->
+	<VFES_Gun_ChargeTurret.label>зарядная пушка турели</VFES_Gun_ChargeTurret.label>
+	<!-- EN: charged turret gun -->
+	<VFES_Gun_ChargeTurret.verbs.Verb_Shoot.label>зарядная пушка турели</VFES_Gun_ChargeTurret.verbs.Verb_Shoot.label>
+	<!-- EN: A simple automatic gun made to be mounted on a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Gun_ConcealedTurret.description>Простое автоматическое орудие, предназначенное для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Gun_ConcealedTurret.description>
+	<!-- EN: concealed turret gun -->
+	<VFES_Gun_ConcealedTurret.label>пушка скрытой турели</VFES_Gun_ConcealedTurret.label>
+	<!-- EN: concealed turret gun -->
+	<VFES_Gun_ConcealedTurret.verbs.Verb_Shoot.label>пушка скрытой турели</VFES_Gun_ConcealedTurret.verbs.Verb_Shoot.label>
+	<!-- EN: A flamethrower made to be mounted on a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Gun_FlameTurret.description>Огнемёт, предназначенный для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Gun_FlameTurret.description>
+	<!-- EN: flame turret gun -->
+	<VFES_Gun_FlameTurret.label>пушка огнемётной турели</VFES_Gun_FlameTurret.label>
+	<!-- EN: flame turret gun -->
+	<VFES_Gun_FlameTurret.verbs.Verb_Shoot.label>пушка огнемётной турели</VFES_Gun_FlameTurret.verbs.Verb_Shoot.label>
+	<!-- EN: A refined automatic gun made to be mounted on a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Gun_MilitaryTurret.description>Усовершенствованное автоматическое орудие, предназначенное для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Gun_MilitaryTurret.description>
+	<!-- EN: military turret gun -->
+	<VFES_Gun_MilitaryTurret.label>пушка военной турели</VFES_Gun_MilitaryTurret.label>
+	<!-- EN: military turret gun -->
+	<VFES_Gun_MilitaryTurret.verbs.Verb_Shoot.label>пушка военной турели</VFES_Gun_MilitaryTurret.verbs.Verb_Shoot.label>
+	<!-- EN: A rapid-fire gun for point-defense applications.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Gun_PointDefense.description>Скорострельное орудие для точечной обороны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Gun_PointDefense.description>
+	<!-- EN: point defense gun -->
+	<VFES_Gun_PointDefense.label>пушка точечной защиты</VFES_Gun_PointDefense.label>
+	<!-- EN: point defense gun -->
+	<VFES_Gun_PointDefense.verbs.Verb_Shoot.label>пушка точечной защиты</VFES_Gun_PointDefense.verbs.Verb_Shoot.label>
+	<!-- EN: An advanced railgun designed to launch electromagnetically accelerated projectiles.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Gun_RailgunTurret.description>Передовой рельсотрон, запускающий снаряды с электромагнитным ускорением.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Gun_RailgunTurret.description>
+	<!-- EN: charged turret gun -->
+	<VFES_Gun_RailgunTurret.label>зарядная пушка турели</VFES_Gun_RailgunTurret.label>
+	<!-- EN: charged turret gun -->
+	<VFES_Gun_RailgunTurret.verbs.Verb_Shoot.label>зарядная пушка турели</VFES_Gun_RailgunTurret.verbs.Verb_Shoot.label>
+	<!-- EN: A searchlight for a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Gun_Searchlight.description>Прожектор для турели.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Gun_Searchlight.description>
+	<!-- EN: searchlight -->
+	<VFES_Gun_Searchlight.label>прожектор</VFES_Gun_Searchlight.label>
+	<!-- EN: searchlight -->
+	<VFES_Gun_Searchlight.verbs.Verb_Dazzle.label>прожектор</VFES_Gun_Searchlight.verbs.Verb_Dazzle.label>
+	<!-- EN: An automatic shotgun made to be mounted on a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Gun_ShotgunTurret.description>Автоматический дробовик, предназначенный для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Gun_ShotgunTurret.description>
+	<!-- EN: shotgun turret gun -->
+	<VFES_Gun_ShotgunTurret.label>пушка дробовиковой турели</VFES_Gun_ShotgunTurret.label>
+	<!-- EN: shotgun turret gun -->
+	<VFES_Gun_ShotgunTurret.verbs.Verb_Shoot.label>пушка дробовиковой турели</VFES_Gun_ShotgunTurret.verbs.Verb_Shoot.label>
+	<!-- EN: A large, ultratech device that projects an extremely vast energy field around itself to protect everything inside, but consumes a huge amount of power when active. Works through walls.  Repulsors only activate when there's an active threat present such as a raid or an artillery bombardment. Otherwise, they stay in an inactive state and consume much less power.  Can set surrounding area on fire if enough damage is absorbed in a short period of time.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_LargeRepulsor.description>Крупное ультратехнологичное устройство, создающее чрезвычайно обширное энергетическое поле вокруг себя для защиты всего внутри, но потребляющее огромное количество энергии в активном состоянии. Работает сквозь стены. Репульсоры активируются только при активной угрозе, например налёте или артиллерийском обстреле. В противном случае они остаются неактивными и потребляют гораздо меньше энергии. Может поджечь окружающую местность, если за короткое время поглотит достаточно урона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_LargeRepulsor.description>
+	<!-- EN: large repulsor -->
+	<VFES_LargeRepulsor.label>большой репульсор</VFES_LargeRepulsor.label>
+	<!-- EN: A long, narrow platform. Crossing it requires climbing up and down, therefore it significantly slows down movement speed. People on the platform receive a bonus to weapon range, but suffer from lower cover.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Platform.description>Длинная узкая платформа. Чтобы пересечь её, нужно подняться и спуститься, поэтому скорость движения заметно замедляется. Люди на платформе получают бонус к дальности оружия, но укрытие у них хуже.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Platform.description>
+	<!-- EN: platform -->
+	<VFES_Platform.label>платформа</VFES_Platform.label>
+	<!-- EN: An ultratech device that projects a potent energy field around itself to protect everything inside, but consumes a huge amount of power when active. Works through walls.  Repulsors only activate when there's an active threat present such as a raid or an artillery bombardment. Otherwise, they stay in an inactive state and consume much less power.  Can set surrounding area on fire if enough damage is absorbed in a short period of time.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_SmallRepulsor.description>Ультратехнологичное устройство, создающее мощное энергетическое поле вокруг себя для защиты всего внутри, но потребляющее огромное количество энергии в активном состоянии. Работает сквозь стены. Репульсоры активируются только при активной угрозе, например налёте или артиллерийском обстреле. В противном случае они остаются неактивными и потребляют гораздо меньше энергии. Может поджечь окружающую местность, если за короткое время поглотит достаточно урона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_SmallRepulsor.description>
+	<!-- EN: small repulsor -->
+	<VFES_SmallRepulsor.label>малый репульсор</VFES_SmallRepulsor.label>
+	<!-- EN: A long, damage-resistant reinforced trench. Crossing it requires climbing up and down, therefore it significantly slows down movement speed. People inside the trench suffer a weapon range penalty, but gain significant cover and protection from explosive damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Trench.description>Длинная усиленная траншея, устойчивая к повреждениям. Чтобы пересечь её, нужно спуститься и подняться, поэтому скорость движения заметно замедляется. Люди внутри траншеи получают штраф к дальности оружия, но значительную защиту укрытия и от взрывного урона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Trench.description>
+	<!-- EN: trench -->
+	<VFES_Trench.label>траншея</VFES_Trench.label>
+	<!-- EN: A self-loading large-bore double cannon designed to be attached to a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_TurretDoubleAutocannon_Top.description>Самозарядная крупнокалиберная двойная пушка, предназначенная для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_TurretDoubleAutocannon_Top.description>
+	<!-- EN: double autocannon -->
+	<VFES_TurretDoubleAutocannon_Top.label>двойная автопушка</VFES_TurretDoubleAutocannon_Top.label>
+	<!-- EN: double autocannon -->
+	<VFES_TurretDoubleAutocannon_Top.verbs.Verb_Shoot.label>двойная автопушка</VFES_TurretDoubleAutocannon_Top.verbs.Verb_Shoot.label>
+	<!-- EN: A self-loading minigun designed to be attached to a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_TurretMinigun_Top.description>Самозарядный миниган, предназначенный для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_TurretMinigun_Top.description>
+	<!-- EN: minigun -->
+	<VFES_TurretMinigun_Top.label>миниган</VFES_TurretMinigun_Top.label>
+	<!-- EN: minigun -->
+	<VFES_TurretMinigun_Top.verbs.Verb_Shoot.label>миниган</VFES_TurretMinigun_Top.verbs.Verb_Shoot.label>
+	<!-- EN: Ammunition -->
+	<VFES_Turret_AntiAir.comps.CompRefuelable.fuelGizmoLabel>Боеприпасы</VFES_Turret_AntiAir.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Ammunition -->
+	<VFES_Turret_AntiAir.comps.CompRefuelable.fuelLabel>Боеприпасы</VFES_Turret_AntiAir.comps.CompRefuelable.fuelLabel>
+	<!-- EN: A specialized defensive turret that intercepts explosive projectiles and incoming drop pods within its protective radius, but cannot engage ground targets. Interception chance scales with the target's velocity. Requires steel to refurbish its barrels after heavy use.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_AntiAir.description>Специализированная оборонительная турель, перехватывающая взрывные снаряды и падающие десантные капсулы в пределах защитного радиуса, но неспособная поражать наземные цели. Шанс перехвата зависит от скорости цели. После интенсивного использования для восстановления стволов требуется сталь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_AntiAir.description>
+	<!-- EN: anti-air turret -->
+	<VFES_Turret_AntiAir.label>зенитная турель</VFES_Turret_AntiAir.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Turret_ArmoredTurret.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Turret_ArmoredTurret.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: An armored, portable automatic turret. Requires steel to refurbish its barrel after heavy use. Extra armor plating allows the turret to provide some cover, makes it more resistant to enemy fire and prevents explosion in case of severe damage. Its dumb AI brain can't be directly controlled, so beware of friendly fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_ArmoredTurret.description>Бронированная портативная автоматическая турель. После интенсивного использования для восстановления ствола требуется сталь. Дополнительные броневые пластины дают турели некоторое укрытие, повышают её устойчивость к вражескому огню и предотвращают взрыв при тяжёлых повреждениях. При повреждении может взорваться. Её глупый ИИ-мозг нельзя напрямую контролировать, поэтому остерегайтесь огня по своим.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_ArmoredTurret.description>
+	<!-- EN: armored turret -->
+	<VFES_Turret_ArmoredTurret.label>бронированная турель</VFES_Turret_ArmoredTurret.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Turret_Artillery.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Turret_Artillery.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Turret_Artillery.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Turret_Artillery.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new reinforced barrel -->
+	<VFES_Turret_Artillery.comps.CompRefuelable.outOfFuelMessage>Нужен новый усиленный ствол</VFES_Turret_Artillery.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A powerful, manned artillery cannon designed for long-range bombardment. Though it fires slower than a mortar, its improved targeting systems allow for far greater accuracy, making it ideal for precise strikes against enemy structures or high-value targets. Can be crewed by two people to double its firing speed. Capable of providing fire support across the world map, but only on revealed locations.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_Artillery.description>Мощная артиллерийская пушка с ручным управлением для обстрела на дальних дистанциях. Хотя она стреляет медленнее миномёта, улучшенные системы наведения обеспечивают ей гораздо большую точность, что делает её идеальной для точных ударов по вражеским сооружениям или ценным целям. Ею могут управлять два человека, что вдвое увеличивает скорострельность. Способна вести огневую поддержку через мировую карту, но только по раскрытым местам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_Artillery.description>
+	<!-- EN: artillery -->
+	<VFES_Turret_Artillery.label>артиллерия</VFES_Turret_Artillery.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Turret_AutocannonDouble.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Turret_AutocannonDouble.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A twin-barreled variant of the autocannon turret. While less accurate and slightly shorter-ranged than its single-barreled cousin, it compensates with a high volume of fire. It cannot fire at close-up targets, and may explode when damaged.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_AutocannonDouble.description>Двуствольный вариант автопушечной турели. Хотя она менее точна и имеет немного меньшую дальность, чем её одноствольный собрат, она компенсирует это высокой плотностью огня. Она не может стрелять по целям вплотную и может взорваться при повреждении.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_AutocannonDouble.description>
+	<!-- EN: double autocannon turret -->
+	<VFES_Turret_AutocannonDouble.label>турель с двойной автопушкой</VFES_Turret_AutocannonDouble.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelGizmoLabel>Прочность ствола</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelLabel>Выстрелов до замены ствола</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelLabel>
+	<!-- EN: Needs new reinforced barrel -->
+	<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfFuelMessage>Нужен новый усиленный ствол</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfFuelMessage>
+	<!-- EN: No shells -->
+	<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfSecondaryFuelMessage>Нет снарядов</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfSecondaryFuelMessage>
+	<!-- EN: Shells loaded -->
+	<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelGizmoLabel>Загруженные снаряды</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelGizmoLabel>
+	<!-- EN: Ammunition -->
+	<VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelLabel>Боеприпасы</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelLabel>
+	<!-- EN: An automated mortar that launches high-explosive shells. While it can inflict devastating damage, the mortar's inherent inaccuracy makes it more useful for attacking large fortifications than groups of enemies in the field. Due to a delicate firing mechanism, it's only calibrated to fire high-explosive shells.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_AutomatedMortar.description>Автоматический миномёт, запускающий фугасные снаряды. Хотя он наносит разрушительный урон, присущая миномёту неточность делает его полезнее при атаках на крупные укрепления, чем на группы врагов в поле. Из-за хрупкого ударного механизма он откалиброван только для стрельбы фугасными снарядами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_AutomatedMortar.description>
+	<!-- EN: automated mortar -->
+	<VFES_Turret_AutomatedMortar.label>автоматический миномёт</VFES_Turret_AutomatedMortar.label>
+	<!-- EN: Ballista bolts -->
+	<VFES_Turret_Ballista.comps.CompRefuelable.fuelGizmoLabel>Болты баллисты</VFES_Turret_Ballista.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Ballista bolts -->
+	<VFES_Turret_Ballista.comps.CompRefuelable.fuelLabel>Болты баллисты</VFES_Turret_Ballista.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs ballista bolts -->
+	<VFES_Turret_Ballista.comps.CompRefuelable.outOfFuelMessage>Нужны болты для баллисты</VFES_Turret_Ballista.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: An ancient military siege engine in the form of a crossbow mounted on a wooden construct. Bolts fired from this machine explode into splinters on impact. Needs to be manned in order to fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_Ballista.description>Древняя осадная машина в виде арбалета, установленного на деревянной конструкции. Болты, выпущенные из этой машины, разлетаются на щепки при ударе. Чтобы стрелять, ею нужно управлять.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_Ballista.description>
+	<!-- EN: ballista -->
+	<VFES_Turret_Ballista.label>баллиста</VFES_Turret_Ballista.label>
+	<!-- EN: A ballistic device used to launch a projectile a great distance without the aid of gunpowder or other propellants. In use since ancient times, the catapult has proven to be one of the most persistently effective mechanisms in warfare.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_Catapult.description>Баллистическое устройство для запуска снаряда на большое расстояние без помощи пороха или других метательных зарядов. Катапульты используются с древних времён и остаются одним из самых неизменно эффективных механизмов в войне.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_Catapult.description>
+	<!-- EN: catapult -->
+	<VFES_Turret_Catapult.label>катапульта</VFES_Turret_Catapult.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Turret_ChargeRailgun.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Turret_ChargeRailgun.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A cutting-edge, pulse-charged, rail-assisted weapon system that fires a short burst of high-velocity projectiles, energized with unstable plasma as they leave the rail. The resulting shots pierce armor and bodies alike, but the turret requires new plasteel barrel after use. It cannot fire at close range, and may explode when damaged.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_ChargeRailgun.description>Передовая импульсно-зарядная рельсовая система вооружения, стреляющая короткой очередью высокоскоростных снарядов, заряженных нестабильной плазмой при вылете из направляющей. В результате выстрелы пробивают броню и тела, но турели после использования требуется новый пласталевый ствол. Она не может стрелять на близкой дистанции и может взорваться при повреждении.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_ChargeRailgun.description>
+	<!-- EN: charge railgun -->
+	<VFES_Turret_ChargeRailgun.label>зарядный рельсотрон</VFES_Turret_ChargeRailgun.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Turret_ChargeTurret.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Turret_ChargeTurret.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A portable automatic charged-shot turret. Pulse-charge technology charges each shot with unstable energy as it leaves the barrel. Requires plasteel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_ChargeTurret.description>Портативная автоматическая турель с заряженными выстрелами. Импульсно-зарядная технология заряжает каждый выстрел нестабильной энергией при вылете из ствола. После интенсивного использования для восстановления ствола требуется пласталь. При повреждении может взорваться. Её глупый ИИ-мозг нельзя напрямую контролировать, поэтому остерегайтесь огня по своим.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_ChargeTurret.description>
+	<!-- EN: charge turret -->
+	<VFES_Turret_ChargeTurret.label>зарядная турель</VFES_Turret_ChargeTurret.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Turret_Concealed.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Turret_Concealed.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Turret_Concealed.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Turret_Concealed.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Turret_Concealed.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Turret_Concealed.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A compact automatic turret equipped with retractable armor plating and a submersion mechanism. It is capable of submerging into the ground, becoming impossible to target. Requires steel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_Concealed.description>Компактная автоматическая турель с выдвижными броневыми пластинами и механизмом погружения. Она может погружаться в землю, становясь недосягаемой для прицеливания. После интенсивного использования для восстановления ствола требуется сталь. При повреждении может взорваться. Её глупый ИИ-мозг нельзя напрямую контролировать, поэтому остерегайтесь огня по своим.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_Concealed.description>
+	<!-- EN: concealed turret -->
+	<VFES_Turret_Concealed.label>скрытая турель</VFES_Turret_Concealed.label>
+	<!-- EN: Remaining fuel -->
+	<VFES_Turret_Flame.comps.CompRefuelable.fuelGizmoLabel>Осталось топлива</VFES_Turret_Flame.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Remaining fuel -->
+	<VFES_Turret_Flame.comps.CompRefuelable.fuelLabel>Осталось топлива</VFES_Turret_Flame.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs chemfuel -->
+	<VFES_Turret_Flame.comps.CompRefuelable.outOfFuelMessage>Нужно химтопливо</VFES_Turret_Flame.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A portable flamethrower turret, capable of spewing a cone of flame that engulfs enemies and terrain. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_Flame.description>Портативная огнемётная турель, способная испускать конус пламени, охватывающий врагов и местность. При повреждении может взорваться. Её глупый ИИ-мозг нельзя напрямую контролировать, поэтому остерегайтесь огня по своим.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_Flame.description>
+	<!-- EN: flamer turret -->
+	<VFES_Turret_Flame.label>огнемётная турель</VFES_Turret_Flame.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Turret_MilitaryTurret.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Turret_MilitaryTurret.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A refined turret with military-grade stabilization, targeting routines, and hardened casing. Requires steel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_MilitaryTurret.description>Усовершенствованная турель с военной стабилизацией, процедурами наведения и усиленным корпусом. После интенсивного использования для восстановления ствола требуется сталь. При повреждении может взорваться. Её глупый ИИ-мозг нельзя напрямую контролировать, поэтому остерегайтесь огня по своим.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_MilitaryTurret.description>
+	<!-- EN: military turret -->
+	<VFES_Turret_MilitaryTurret.label>военная турель</VFES_Turret_MilitaryTurret.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Turret_Minigun.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Turret_Minigun.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Turret_Minigun.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Turret_Minigun.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Turret_Minigun.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Turret_Minigun.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A heavy automatic turret. Its multi-barrel mechanism unleashes sustained fire at high speed, shredding lightly armored targets at mid-range. It may explode when damaged. Requires steel to refurbish its barrels after heavy use.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_Minigun.description>Тяжёлая автоматическая турель. Её многоствольный механизм ведёт продолжительный огонь на высокой скорости, разрывая легкобронированные цели на средней дистанции. При повреждении может взорваться. После интенсивного использования для восстановления стволов требуется сталь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_Minigun.description>
+	<!-- EN: minigun turret -->
+	<VFES_Turret_Minigun.label>турель с миниганом</VFES_Turret_Minigun.label>
+	<!-- EN: An apparatus combining an extremely luminous lamp and a mirrored parabolic reflector, useful for lighting up and dazzling targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_Searchlight.description>Устройство, сочетающее чрезвычайно яркую лампу и параболический зеркальный отражатель, полезное для освещения и ослепления целей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_Searchlight.description>
+	<!-- EN: searchlight -->
+	<VFES_Turret_Searchlight.label>прожектор</VFES_Turret_Searchlight.label>
+	<!-- EN: Barrel durability -->
+	<VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelGizmoLabel>Прочность ствола</VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until barrel change -->
+	<VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>Выстрелов до замены ствола</VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Needs new barrel -->
+	<VFES_Turret_ShotgunTurret.comps.CompRefuelable.outOfFuelMessage>Нужен новый ствол</VFES_Turret_ShotgunTurret.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A compact automatic turret fitted with a semi-automatic shotgun. Requires steel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_ShotgunTurret.description>Компактная автоматическая турель с полуавтоматическим дробовиком. После интенсивного использования для восстановления ствола требуется сталь. При повреждении может взорваться. Её глупый ИИ-мозг нельзя напрямую контролировать, поэтому остерегайтесь огня по своим.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_ShotgunTurret.description>
+	<!-- EN: shotgun turret -->
+	<VFES_Turret_ShotgunTurret.label>дробовиковая турель</VFES_Turret_ShotgunTurret.label>
+	<!-- EN: A cutting-edge utility turret designed to counter the mechanoid advances. Four capacitors are charged to release a bolt of electricity. Upon impact, the power surge stuns affected mechanoid, before seeking to jump to another. Will only target mechanoids.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt; -->
+	<VFES_Turret_TeslaBlaster.description>Передовая вспомогательная турель, созданная для противодействия механоидам. Четыре конденсатора заряжаются для выпуска электрического разряда. При попадании скачок мощности оглушает поражённого механоида, прежде чем перескочить на другого. Целится только в механоидов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Furniture Expanded - Security&lt;/color&gt;&lt;/i&gt;</VFES_Turret_TeslaBlaster.description>
+	<!-- EN: tesla blaster -->
+	<VFES_Turret_TeslaBlaster.label>тесла-бластер</VFES_Turret_TeslaBlaster.label>
+</LanguageData>

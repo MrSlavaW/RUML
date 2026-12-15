@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: A particularly bitter tea softened with creamy milk. A proper morning brew that wakes one up and helps cure minor ailments.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - This was called "black tea" until the British tea police under the command of Samuel Streamer intervened.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_BlackTea.description>Особенно горький чай, смягчённый сливочным молоком. Правильный утренний напиток, который будит и помогает вылечить мелкие недуги.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Это называли «чёрным чаем», пока не вмешалась британская чайная полиция под командованием Самуэля Стримера.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_BlackTea.description>
+	<!-- EN: Drink {0} -->
+	<VBE_BlackTea.ingestible.ingestCommandString>Выпить {0}</VBE_BlackTea.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_BlackTea.ingestible.ingestReportString>Пьёт {0}.</VBE_BlackTea.ingestible.ingestReportString>
+	<!-- EN: breakfast tea -->
+	<VBE_BlackTea.label>чай для завтрака</VBE_BlackTea.label>
+	<!-- EN: For a very particular… refined coffee drinker.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_CannibalCoffee.description>Для очень особенного… утончённого любителя кофе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_CannibalCoffee.description>
+	<!-- EN: Drink {0} -->
+	<VBE_CannibalCoffee.ingestible.ingestCommandString>Выпить {0}</VBE_CannibalCoffee.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_CannibalCoffee.ingestible.ingestReportString>Пьёт {0}.</VBE_CannibalCoffee.ingestible.ingestReportString>
+	<!-- EN: cannibal coffee -->
+	<VBE_CannibalCoffee.label>каннибальский кофе</VBE_CannibalCoffee.label>
+	<!-- EN: A trendy, newer drink in the world of coffee rumored to originate from far off steamworlds. Coffee granules are rapidly mixed with sugar to form a thick, luxuriously sweet foam. Afterwards the foam is dispersed over deeply chilled milk before drinking. Arguably the perfect drink to sip on while studying or reading.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_DalgonaCoffee.description>Модный новый напиток из мира кофе, который, по слухам, родом с далёких паровых миров. Кофейные гранулы быстро смешивают с сахаром до густой роскошно сладкой пены. Затем пену распределяют по глубоко охлаждённому молоку перед питьём. Пожалуй, идеальный напиток, чтобы потягивать во время учёбы или чтения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_DalgonaCoffee.description>
+	<!-- EN: Drink {0} -->
+	<VBE_DalgonaCoffee.ingestible.ingestCommandString>Выпить {0}</VBE_DalgonaCoffee.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_DalgonaCoffee.ingestible.ingestReportString>Пьёт {0}.</VBE_DalgonaCoffee.ingestible.ingestReportString>
+	<!-- EN: dalgona coffee -->
+	<VBE_DalgonaCoffee.label>кофе дальгона</VBE_DalgonaCoffee.label>
+	<!-- EN: A very strong and semi-sweet fruity tea. Floral notes dance around one's pallet at even the most dull scent. People who finish the drink feel strangely urged to colonize.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_EarlGreyTea.description>Очень крепкий и полусладкий фруктовый чай. Цветочные ноты играют на нёбе даже при самом приглушённом аромате. Люди, допившие напиток, чувствуют странное стремление к колонизации.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_EarlGreyTea.description>
+	<!-- EN: Drink {0} -->
+	<VBE_EarlGreyTea.ingestible.ingestCommandString>Выпить {0}</VBE_EarlGreyTea.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_EarlGreyTea.ingestible.ingestReportString>Пьёт {0}.</VBE_EarlGreyTea.ingestible.ingestReportString>
+	<!-- EN: earl grey tea -->
+	<VBE_EarlGreyTea.label>чай эрл грей</VBE_EarlGreyTea.label>
+	<!-- EN: An espresso machine that brews coffee by forcing pressurized water near boiling point through a "puck" of ground coffee and a filter in order to produce a thick, concentrated coffee called espresso.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_EspressoMachineBuilding.description>Эспрессо-машина, которая готовит кофе, пропуская воду под давлением, почти доведённую до кипения, через «таблетку» молотого кофе и фильтр, чтобы получить густой концентрированный кофе — эспрессо.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_EspressoMachineBuilding.description>
+	<!-- EN: espresso machine -->
+	<VBE_EspressoMachineBuilding.label>эспрессо-машина</VBE_EspressoMachineBuilding.label>
+	<!-- EN: A light, citrusy green tea spiked with sugar to create a buttery, almost nutty flavor.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_GreenTea.description>Лёгкий цитрусовый зелёный чай с сахаром для сливочного, почти орехового вкуса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_GreenTea.description>
+	<!-- EN: Drink {0} -->
+	<VBE_GreenTea.ingestible.ingestCommandString>Выпить {0}</VBE_GreenTea.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_GreenTea.ingestible.ingestReportString>Пьёт {0}.</VBE_GreenTea.ingestible.ingestReportString>
+	<!-- EN: green tea -->
+	<VBE_GreenTea.label>зелёный чай</VBE_GreenTea.label>
+	<!-- EN: Whiskey and coffee blended thoroughly before forming a head and being topped with a spoonful of whipped cream. Perfect for those who just got out of bed and are already wanting to go back to it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_IrishCoffee.description>Виски и кофе, тщательно смешанные до образования шапки пены, сверху — ложка взбитых сливок. Идеально для тех, кто только встал с кровати и уже хочет вернуться обратно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_IrishCoffee.description>
+	<!-- EN: Drink {0} -->
+	<VBE_IrishCoffee.ingestible.ingestCommandString>Выпить {0}</VBE_IrishCoffee.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_IrishCoffee.ingestible.ingestReportString>Пьёт {0}.</VBE_IrishCoffee.ingestible.ingestReportString>
+	<!-- EN: irish coffee -->
+	<VBE_IrishCoffee.label>ирландский кофе</VBE_IrishCoffee.label>
+	<!-- EN: A sugary tea left out to ferment, after fermenting the end product is a sweet and sour, sometimes even naturally fizzy drink known as kombucha. Praised for health benefits, though some remain skeptical. Kombucha acts as a home remedy against the flu, reducing its severity by 5%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_Kombucha.description>Сладкий чай, оставленный для брожения; после брожения конечный продукт — сладко-кислый, иногда даже естественно газированный напиток, известный как комбуча. Хвалят за пользу для здоровья, хотя некоторые остаются скептиками. Комбуча действует как домашнее средство против гриппа, снижая его тяжесть на 5%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_Kombucha.description>
+	<!-- EN: Drink {0} -->
+	<VBE_Kombucha.ingestible.ingestCommandString>Выпить {0}</VBE_Kombucha.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_Kombucha.ingestible.ingestReportString>Пьёт {0}.</VBE_Kombucha.ingestible.ingestReportString>
+	<!-- EN: kombucha tea -->
+	<VBE_Kombucha.label>чай комбуча</VBE_Kombucha.label>
+	<!-- EN: Potent espresso mixed with fresh milk to help ease bitterness before pouring and serving. Lattes have a reputation of being particularly meant for “sophisticated” individuals.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_LatteCoffee.description>Крепкий эспрессо, смешанный со свежим молоком, чтобы смягчить горечь перед наливанием и подачей. Латте известен тем, что особенно предназначен для «утончённых» личностей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_LatteCoffee.description>
+	<!-- EN: Drink {0} -->
+	<VBE_LatteCoffee.ingestible.ingestCommandString>Выпить {0}</VBE_LatteCoffee.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_LatteCoffee.ingestible.ingestReportString>Пьёт {0}.</VBE_LatteCoffee.ingestible.ingestReportString>
+	<!-- EN: latte coffee -->
+	<VBE_LatteCoffee.label>латте</VBE_LatteCoffee.label>
+	<!-- EN: A particularly strange combination. Already acidic coffee garnished with a wedge of more acidic lemon, meant to be juiced into the coffee before quickly consumed while hot. An acquired taste to be sure but lauded by those who do prefer it. Specially indicated to combat intestinal parasites.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_LemonCoffee.description>Особенно странное сочетание. Уже кислый кофе, украшенный долькой ещё более кислого лимона: сок нужно выжать в кофе и быстро выпить горячим. Вкус, безусловно, на любителя, но те, кто его предпочитает, им восхищаются. Особо рекомендуется для борьбы с кишечными паразитами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_LemonCoffee.description>
+	<!-- EN: Drink {0} -->
+	<VBE_LemonCoffee.ingestible.ingestCommandString>Выпить {0}</VBE_LemonCoffee.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_LemonCoffee.ingestible.ingestReportString>Пьёт {0}.</VBE_LemonCoffee.ingestible.ingestReportString>
+	<!-- EN: espresso romano -->
+	<VBE_LemonCoffee.label>эспрессо романо</VBE_LemonCoffee.label>
+	<!-- EN: A dark tea cut with water, chilled and garnished with a wedge of bright lemon.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_LemonTea.description>Тёмный чай, разбавленный водой, охлаждённый и украшенный долькой яркого лимона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_LemonTea.description>
+	<!-- EN: Drink {0} -->
+	<VBE_LemonTea.ingestible.ingestCommandString>Выпить {0}</VBE_LemonTea.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_LemonTea.ingestible.ingestReportString>Пьёт {0}.</VBE_LemonTea.ingestible.ingestReportString>
+	<!-- EN: lemon tea -->
+	<VBE_LemonTea.label>лимонный чай</VBE_LemonTea.label>
+	<!-- EN: A sweet beverage mixed together with lemon juice, sugar, and water.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_Lemonade.description>Сладкий напиток из лимонного сока, сахара и воды.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_Lemonade.description>
+	<!-- EN: Drink {0} -->
+	<VBE_Lemonade.ingestible.ingestCommandString>Выпить {0}</VBE_Lemonade.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_Lemonade.ingestible.ingestReportString>Пьёт {0}.</VBE_Lemonade.ingestible.ingestReportString>
+	<!-- EN: lemonade -->
+	<VBE_Lemonade.label>лимонад</VBE_Lemonade.label>
+	<!-- EN: bottle -->
+	<VBE_Lemonade.tools.bottle.label>бутылка</VBE_Lemonade.tools.bottle.label>
+	<!-- EN: neck -->
+	<VBE_Lemonade.tools.neck.label>горлышко</VBE_Lemonade.tools.neck.label>
+	<!-- EN: A musty, warm, almost woody tea crafted by simple leaves and complex spices. Masala chai acts as a home remedy against wound infections, reducing the severity of a random infection by 5%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_MasalaChai.description>Затхлый, тёплый, почти древесный чай из простых листьев и сложных специй. Масала-чай действует как домашнее средство против инфекций ран, снижая тяжесть случайной инфекции на 5%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_MasalaChai.description>
+	<!-- EN: Drink {0} -->
+	<VBE_MasalaChai.ingestible.ingestCommandString>Выпить {0}</VBE_MasalaChai.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_MasalaChai.ingestible.ingestReportString>Пьёт {0}.</VBE_MasalaChai.ingestible.ingestReportString>
+	<!-- EN: masala chai -->
+	<VBE_MasalaChai.label>масала-чай</VBE_MasalaChai.label>
+	<!-- EN: Bitter espresso mixed with cream or milk, then further mixed with mint oil and garnished. Cool and velvety coffee gives way to an even cooler, soothing aftertaste, not to mention great smelling breath.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_MintCoffee.description>Горький эспрессо, смешанный со сливками или молоком, затем с мятным маслом и украшением. Прохладный бархатистый кофе сменяется ещё более прохладным успокаивающим послевкусием, не говоря уже о приятном запахе дыхания.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_MintCoffee.description>
+	<!-- EN: Drink {0} -->
+	<VBE_MintCoffee.ingestible.ingestCommandString>Выпить {0}</VBE_MintCoffee.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_MintCoffee.ingestible.ingestReportString>Пьёт {0}.</VBE_MintCoffee.ingestible.ingestReportString>
+	<!-- EN: mint coffee -->
+	<VBE_MintCoffee.label>мятный кофе</VBE_MintCoffee.label>
+	<!-- EN: Mint leaves are infamous for their cooling effect on one's mouth, as well as ease of seeping into an array of teas or delicately garnishing a dish. Mint leaves rot quite fast.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_MintLeaves.description>Листья мяты известны своим охлаждающим действием во рту, а также лёгкостью настаивания в самых разных чаях или изящного украшения блюда. Листья мяты довольно быстро гниют.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_MintLeaves.description>
+	<!-- EN: mint leaves -->
+	<VBE_MintLeaves.label>листья мяты</VBE_MintLeaves.label>
+	<!-- EN: A plant sprouting into an array of mint leaves. Mint leaves are infamous for their cooling effect on one's mouth, as well as ease of seeping into an array of teas or delicately garnishing a dish. Flourishes indoors and in plant pots, while being pleasant to look at.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_MintPlant.description>Растение, выпускающее множество листьев мяты. Листья мяты известны своим охлаждающим действием во рту, а также лёгкостью настаивания в самых разных чаях или изящного украшения блюда. Растение хорошо растёт в помещении и в горшках, при этом приятно на вид.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_MintPlant.description>
+	<!-- EN: mint plant -->
+	<VBE_MintPlant.label>растение мяты</VBE_MintPlant.label>
+	<!-- EN: Black tea leaves mixed with mint leaves and deeply steeped, then garnished with additional mint leaves. Leaves your breath surprisingly fresh.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_MintTea.description>Листья чёрного чая, смешанные с листьями мяты и хорошо настоянные, затем украшенные дополнительной мятой. Оставляет удивительно свежее дыхание.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_MintTea.description>
+	<!-- EN: Drink {0} -->
+	<VBE_MintTea.ingestible.ingestCommandString>Выпить {0}</VBE_MintTea.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_MintTea.ingestible.ingestReportString>Пьёт {0}.</VBE_MintTea.ingestible.ingestReportString>
+	<!-- EN: mint tea -->
+	<VBE_MintTea.label>мятный чай</VBE_MintTea.label>
+	<!-- EN: Coffee mixed with sweet and luxurious chocolate, very fun to drink. Those of snobbish persuasion would argue mocha is more of a dessert than an actual coffee drink.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_MochaCoffee.description>Кофе, смешанный со сладким и роскошным шоколадом, пить его очень весело. Снобы будут утверждать, что мокка — это скорее десерт, чем настоящий кофейный напиток.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_MochaCoffee.description>
+	<!-- EN: Drink {0} -->
+	<VBE_MochaCoffee.ingestible.ingestCommandString>Выпить {0}</VBE_MochaCoffee.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_MochaCoffee.ingestible.ingestReportString>Пьёт {0}.</VBE_MochaCoffee.ingestible.ingestReportString>
+	<!-- EN: mocha coffee -->
+	<VBE_MochaCoffee.label>кофе мокка</VBE_MochaCoffee.label>
+	<!-- EN: An ancient Kashmiri tea mixing tea leaves, a pinch of salt and baking soda, which results in an striking pink beverage that is famous for being not only delicious but also healthy for the body. Used for treating muscle parasites.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_NoonChai.description>Древний кашмирский чай из чайных листьев, щепотки соли и пищевой соды, в результате чего получается ярко-розовый напиток, известный не только своим вкусом, но и пользой для организма. Используется для лечения мышечных паразитов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_NoonChai.description>
+	<!-- EN: Drink {0} -->
+	<VBE_NoonChai.ingestible.ingestCommandString>Выпить {0}</VBE_NoonChai.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_NoonChai.ingestible.ingestReportString>Пьёт {0}.</VBE_NoonChai.ingestible.ingestReportString>
+	<!-- EN: noon chai -->
+	<VBE_NoonChai.label>нун-чай</VBE_NoonChai.label>
+	<!-- EN: Cheap, mass produced generic coffee seeped in an array of spices, oddly excluding any actual pumpkin. Thousands of years ago, this type of coffee was stereotypically consumed by red-haired hipsters with man buns.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_PumpkinCoffee.description>Дешёвый, массово производимый обычный кофе, настоянный на множестве специй и, как ни странно, без настоящей тыквы. Тысячи лет назад этот вид кофе стереотипно пили рыжеволосые хипстеры с пучками на голове.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_PumpkinCoffee.description>
+	<!-- EN: Drink {0} -->
+	<VBE_PumpkinCoffee.ingestible.ingestCommandString>Выпить {0}</VBE_PumpkinCoffee.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_PumpkinCoffee.ingestible.ingestReportString>Пьёт {0}.</VBE_PumpkinCoffee.ingestible.ingestReportString>
+	<!-- EN: pumpkin spice coffee -->
+	<VBE_PumpkinCoffee.label>кофе с тыквенными специями</VBE_PumpkinCoffee.label>
+	<!-- EN: A mixture of coffee and tea. Tea and coffee drinkers respectively set their differences aside while concocting this unholy amalgamation. It is usually served cold, but whether it’s served hot or cold it’s equally confusing to the imbiber.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt; -->
+	<VBE_Yuenyeung.description>Смесь кофе и чая. Любители чая и кофе соответственно откладывают разногласия, создавая эту нечестивую смесь. Обычно его подают холодным, но горячий он или холодный — пьющему одинаково непонятно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Brewing Expanded - Coffees and Teas&lt;/color&gt;&lt;/i&gt;</VBE_Yuenyeung.description>
+	<!-- EN: Drink {0} -->
+	<VBE_Yuenyeung.ingestible.ingestCommandString>Выпить {0}</VBE_Yuenyeung.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VBE_Yuenyeung.ingestible.ingestReportString>Пьёт {0}.</VBE_Yuenyeung.ingestible.ingestReportString>
+	<!-- EN: yuenyeung -->
+	<VBE_Yuenyeung.label>юаньян</VBE_Yuenyeung.label>
+</LanguageData>

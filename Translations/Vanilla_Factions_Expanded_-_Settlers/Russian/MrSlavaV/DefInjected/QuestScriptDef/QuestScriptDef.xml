@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. Apparently, [siteFaction_pawnsPlural] are resting with their beasts before continuing their journey.              [asker_nameDef] gave us their location, if we want to, we can go attack them. -->
+	<VFES_CaravanRaid.questDescriptionRules.rulesStrings>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. Apparently, [siteFaction_pawnsPlural] are resting with their beasts before continuing their journey.              [asker_nameDef] gave us their location, if we want to, we can go attack them.</VFES_CaravanRaid.questDescriptionRules.rulesStrings>
+	<!-- EN: questName-&gt;Caravan [raid] -->
+	<VFES_CaravanRaid.questNameRules.rulesStrings>questName-&gt;Caravan [raid]</VFES_CaravanRaid.questNameRules.rulesStrings>
+	<!-- EN: Quest expired: [resolvedQuestName] -->
+	<VFES_CaravanRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Срок задания истёк: [resolvedQuestName]</VFES_CaravanRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+	<!-- EN: The [siteFaction_pawnsPlural] packed up their stuff and moved on. The quest [resolvedQuestName] has expired. -->
+	<VFES_CaravanRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>[siteFaction_pawnsPlural] собрали свои вещи и ушли. Срок задания [resolvedQuestName] истёк.</VFES_CaravanRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+	<!-- EN: Quest failed: [resolvedQuestName] -->
+	<VFES_CaravanRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Задание провалено: [resolvedQuestName]</VFES_CaravanRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+	<!-- EN: After being discovered, the [siteFaction_pawnsPlural] left. The quest [resolvedQuestName] has ended. -->
+	<VFES_CaravanRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>После того как их обнаружили, [siteFaction_pawnsPlural] ушли. Задание [resolvedQuestName] завершено.</VFES_CaravanRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+	<!-- EN: questName-&gt;Bounty: [nameFull] [nickname] -->
+	<VFES_Wanted.questDescriptionAndNameRules.rulesStrings>questName-&gt;Bounty: [nameFull] [nickname]</VFES_Wanted.questDescriptionAndNameRules.rulesStrings>
+	<!-- EN: Quest expired: [resolvedQuestName] -->
+	<VFES_Wanted.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Срок задания истёк: [resolvedQuestName]</VFES_Wanted.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+	<!-- EN: [criminal_nameFull] heard about their compromised position thus have decided to leave the area. The quest [resolvedQuestName] has expired. -->
+	<VFES_Wanted.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>[criminal_nameFull] узнал, что его положение раскрыто, и решил покинуть этот район. Срок задания [resolvedQuestName] истёк.</VFES_Wanted.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+	<!-- EN: Payment arrived -->
+	<VFES_Wanted.root.nodes.siteAllEnemiesDefeated.node.customLetterLabel.slateRef>Платёж поступил</VFES_Wanted.root.nodes.siteAllEnemiesDefeated.node.customLetterLabel.slateRef>
+	<!-- EN: You have defeated [criminal_nameFull] and eliminated the camp!  The bonus reward from [asker_faction_name] has arrived. -->
+	<VFES_Wanted.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>Вы победили [criminal_nameFull] и уничтожили лагерь! Премия от фракции [asker_faction_name] поступила.</VFES_Wanted.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>
+	<!-- EN: Quest failed: [resolvedQuestName] -->
+	<VFES_Wanted.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Задание провалено: [resolvedQuestName]</VFES_Wanted.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+	<!-- EN: The brigands has packed up and moved on. -->
+	<VFES_Wanted.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Разбойники собрали вещи и ушли.</VFES_Wanted.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+</LanguageData>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: airspace -->
+	<UIRethemedFactions_AirTerritories.label>воздушное пространство</UIRethemedFactions_AirTerritories.label>
+	<!-- EN: You may fly through this faction's airspace. -->
+	<UIRethemedFactions_AirTerritories.rows.0.description>Вы можете летать через воздушное пространство этой фракции.</UIRethemedFactions_AirTerritories.rows.0.description>
+	<!-- EN: Active -->
+	<UIRethemedFactions_AirTerritories.rows.0.format>Активно</UIRethemedFactions_AirTerritories.rows.0.format>
+	<!-- EN: transit permit -->
+	<UIRethemedFactions_AirTerritories.rows.0.label>разрешение на пролёт</UIRethemedFactions_AirTerritories.rows.0.label>
+	<!-- EN: How many more flights your permit covers. -->
+	<UIRethemedFactions_AirTerritories.rows.1.description>Сколько ещё полётов покрывает ваше разрешение.</UIRethemedFactions_AirTerritories.rows.1.description>
+	<!-- EN: passes left -->
+	<UIRethemedFactions_AirTerritories.rows.1.label>осталось пролётов</UIRethemedFactions_AirTerritories.rows.1.label>
+	<!-- EN: stability -->
+	<UIRethemedFactions_FactionStability.label>стабильность</UIRethemedFactions_FactionStability.label>
+	<!-- EN: How firmly this faction holds together. Killing, kidnapping, recruiting or converting those who hold its power shakes it. -->
+	<UIRethemedFactions_FactionStability.rows.0.description>Насколько прочно эта фракция держится как единое целое. Убийство, похищение, вербовка или обращение тех, кто держит в ней власть, расшатывает её.</UIRethemedFactions_FactionStability.rows.0.description>
+	<!-- EN: {0}, stable -->
+	<UIRethemedFactions_FactionStability.rows.0.format>{0}, стабильно</UIRethemedFactions_FactionStability.rows.0.format>
+	<!-- EN: stability -->
+	<UIRethemedFactions_FactionStability.rows.0.label>стабильность</UIRethemedFactions_FactionStability.rows.0.label>
+	<!-- EN: How firmly this faction holds together. Killing, kidnapping, recruiting or converting those who hold its power shakes it. -->
+	<UIRethemedFactions_FactionStability.rows.1.description>Насколько прочно эта фракция держится как единое целое. Убийство, похищение, вербовка или обращение тех, кто держит в ней власть, расшатывает её.</UIRethemedFactions_FactionStability.rows.1.description>
+	<!-- EN: {0}, uneasy -->
+	<UIRethemedFactions_FactionStability.rows.1.format>{0}, тревожно</UIRethemedFactions_FactionStability.rows.1.format>
+	<!-- EN: stability -->
+	<UIRethemedFactions_FactionStability.rows.1.label>стабильность</UIRethemedFactions_FactionStability.rows.1.label>
+	<!-- EN: How firmly this faction holds together. Killing, kidnapping, recruiting or converting those who hold its power shakes it. -->
+	<UIRethemedFactions_FactionStability.rows.2.description>Насколько прочно эта фракция держится как единое целое. Убийство, похищение, вербовка или обращение тех, кто держит в ней власть, расшатывает её.</UIRethemedFactions_FactionStability.rows.2.description>
+	<!-- EN: {0}, unrest -->
+	<UIRethemedFactions_FactionStability.rows.2.format>{0}, беспорядки</UIRethemedFactions_FactionStability.rows.2.format>
+	<!-- EN: stability -->
+	<UIRethemedFactions_FactionStability.rows.2.label>стабильность</UIRethemedFactions_FactionStability.rows.2.label>
+	<!-- EN: How firmly this faction holds together. Killing, kidnapping, recruiting or converting those who hold its power shakes it. -->
+	<UIRethemedFactions_FactionStability.rows.3.description>Насколько прочно эта фракция держится как единое целое. Убийство, похищение, вербовка или обращение тех, кто держит в ней власть, расшатывает её.</UIRethemedFactions_FactionStability.rows.3.description>
+	<!-- EN: {0}, collapsing -->
+	<UIRethemedFactions_FactionStability.rows.3.format>{0}, рушится</UIRethemedFactions_FactionStability.rows.3.format>
+	<!-- EN: stability -->
+	<UIRethemedFactions_FactionStability.rows.3.label>стабильность</UIRethemedFactions_FactionStability.rows.3.label>
+	<!-- EN: Where its stability settles if nothing shakes it. -->
+	<UIRethemedFactions_FactionStability.rows.4.description>К какому уровню возвращается её стабильность, если ничто её не расшатает.</UIRethemedFactions_FactionStability.rows.4.description>
+	<!-- EN: baseline -->
+	<UIRethemedFactions_FactionStability.rows.4.label>базовый уровень</UIRethemedFactions_FactionStability.rows.4.label>
+	<!-- EN: LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetData(faction, false).baseline -->
+	<UIRethemedFactions_FactionStability.rows.4.value>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetData(faction, false).baseline</UIRethemedFactions_FactionStability.rows.4.value>
+	<!-- EN: The faction this one broke away from. -->
+	<UIRethemedFactions_FactionStability.rows.5.description>Фракция, от которой она отделилась.</UIRethemedFactions_FactionStability.rows.5.description>
+	<!-- EN: split from -->
+	<UIRethemedFactions_FactionStability.rows.5.label>откололась от</UIRethemedFactions_FactionStability.rows.5.label>
+	<!-- EN: LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetData(faction, false).fluidSplinter -->
+	<UIRethemedFactions_FactionStability.rows.5.showWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetData(faction, false).fluidSplinter</UIRethemedFactions_FactionStability.rows.5.showWhen>
+	<!-- EN: LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetData(faction, false).splinterParentName -->
+	<UIRethemedFactions_FactionStability.rows.5.value>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetData(faction, false).splinterParentName</UIRethemedFactions_FactionStability.rows.5.value>
+	<!-- EN: statecraft -->
+	<UIRethemedFactions_IdeologyLeadership.label>государственное управление</UIRethemedFactions_IdeologyLeadership.label>
+	<!-- EN: Pacts in force with this faction. -->
+	<UIRethemedFactions_IdeologyLeadership.rows.0.description>Пакты, действующие с этой фракцией.</UIRethemedFactions_IdeologyLeadership.rows.0.description>
+	<!-- EN: pacts -->
+	<UIRethemedFactions_IdeologyLeadership.rows.0.label>пакты</UIRethemedFactions_IdeologyLeadership.rows.0.label>
+	<!-- EN: PactType:Values.where(LeadershipManager:Component.HasPact(faction, each)).join() -->
+	<UIRethemedFactions_IdeologyLeadership.rows.0.value>PactType:Values.where(LeadershipManager:Component.HasPact(faction, each)).join()</UIRethemedFactions_IdeologyLeadership.rows.0.value>
+	<!-- EN: Your agents placed with this faction. -->
+	<UIRethemedFactions_IdeologyLeadership.rows.1.description>Ваши агенты, размещённые в этой фракции.</UIRethemedFactions_IdeologyLeadership.rows.1.description>
+	<!-- EN: agents placed -->
+	<UIRethemedFactions_IdeologyLeadership.rows.1.label>размещённые агенты</UIRethemedFactions_IdeologyLeadership.rows.1.label>
+	<!-- EN: AgentKind:Values.where(LeadershipManager:Component.HasAgent(faction, each)).join() -->
+	<UIRethemedFactions_IdeologyLeadership.rows.1.value>AgentKind:Values.where(LeadershipManager:Component.HasAgent(faction, each)).join()</UIRethemedFactions_IdeologyLeadership.rows.1.value>
+	<!-- EN: road construction -->
+	<UIRethemedFactions_RoadsOfTheRim.label>строительство дорог</UIRethemedFactions_RoadsOfTheRim.label>
+	<!-- EN: This faction is helping to build one of your roads. Their help costs goodwill when the work finishes. -->
+	<UIRethemedFactions_RoadsOfTheRim.rows.0.description>Эта фракция помогает строить одну из ваших дорог. Их помощь стоит доброй воли, когда работа завершится.</UIRethemedFactions_RoadsOfTheRim.rows.0.description>
+	<!-- EN: Helping now -->
+	<UIRethemedFactions_RoadsOfTheRim.rows.0.format>Сейчас помогает</UIRethemedFactions_RoadsOfTheRim.rows.0.format>
+	<!-- EN: road crews -->
+	<UIRethemedFactions_RoadsOfTheRim.rows.0.label>дорожные бригады</UIRethemedFactions_RoadsOfTheRim.rows.0.label>
+	<!-- EN: This faction helped with a road recently, and can't again for a while. -->
+	<UIRethemedFactions_RoadsOfTheRim.rows.1.description>Эта фракция недавно помогала со строительством дороги и некоторое время не сможет снова.</UIRethemedFactions_RoadsOfTheRim.rows.1.description>
+	<!-- EN: In {0} days -->
+	<UIRethemedFactions_RoadsOfTheRim.rows.1.format>Через {0} дн.</UIRethemedFactions_RoadsOfTheRim.rows.1.format>
+	<!-- EN: road crews -->
+	<UIRethemedFactions_RoadsOfTheRim.rows.1.label>дорожные бригады</UIRethemedFactions_RoadsOfTheRim.rows.1.label>
+</LanguageData>
