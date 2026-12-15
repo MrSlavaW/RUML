@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.6.1] - 2026-12-15
+
+### Fixed
+- Removed a leftover diagnostic startup log line (AffinityVariantDef DawnCloud label dump) added during troubleshooting; it fired on every launch.
+
 ## [2.6.0] - 2026-12-15
 
 ### Added

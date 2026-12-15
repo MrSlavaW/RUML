@@ -729,18 +729,6 @@ namespace RUML
                 {
                     RUMLLanguageSanitizer.SanitizeAndAlias(LanguageDatabase.activeLanguage);
                     RUMLLanguageSanitizer.ApplyDirectInjections(LanguageDatabase.activeLanguage);
-                    try
-                    {
-                        Type avt = RUMLLanguageSanitizer.ResolveDefType("AffinityVariantDef");
-                        Def dawn = avt != null ? GenDefDatabase.GetDefSilentFail(avt, "DawnCloud", false) : null;
-                        if (dawn != null)
-                        {
-                            Log.Message("[RUML] Diagnostic DawnCloud label='" + dawn.label + "' LabelCap='" + dawn.LabelCap + "'.");
-                        }
-                    }
-                    catch (Exception)
-                    {
-                    }
                     LanguageDatabase.activeLanguage.InjectIntoData_AfterImpliedDefs();
                     GenLabel.ClearCache();
                 }
