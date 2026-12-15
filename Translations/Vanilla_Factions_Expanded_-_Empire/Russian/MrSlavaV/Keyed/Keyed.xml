@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: VFE - Empire -->
+	<VFEE>VFE — Empire</VFEE>
+	<!-- EN: Host art exhibit -->
+	<VFEE.ArtExhibit.Begin>Устроить художественную выставку</VFEE.ArtExhibit.Begin>
+	<!-- EN: There will be no opportunity to restart this ritual. Your guests will go home unhappy and the quest will be failed. -->
+	<VFEE.ArtExhibit.Cancel.Confirm>Не будет возможности перезапустить этот ритуал. Ваши гости уйдут недовольными, и задание будет провалено.</VFEE.ArtExhibit.Cancel.Confirm>
+	<!-- EN: Cancel the art exhibit, sending everyone home and failing the quest. -->
+	<VFEE.ArtExhibit.Cancel.Desc>Отменить художественную выставку, отправив всех домой и провалив задание.</VFEE.ArtExhibit.Cancel.Desc>
+	<!-- EN: Cancel exhibit -->
+	<VFEE.ArtExhibit.Cancel.Label>Отменить выставку</VFEE.ArtExhibit.Cancel.Label>
+	<!-- EN: Participants -->
+	<VFEE.ArtExhibit.ChooseParticipants>Участники</VFEE.ArtExhibit.ChooseParticipants>
+	<!-- EN: An art expedition to only be attended by those with a royal title, to view your galley and gossip with eachother. -->
+	<VFEE.ArtExhibit.Description>Художественная экспедиция, на которой могут присутствовать только обладатели королевского титула, чтобы осмотреть вашу галерею и посплетничать друг с другом.</VFEE.ArtExhibit.Description>
+	<!-- EN: art exhibit -->
+	<VFEE.ArtExhibit.Label>художественная выставка</VFEE.ArtExhibit.Label>
+	<!-- EN: This pawn will leave the exhibit and will not be able to rejoin the festivities later. -->
+	<VFEE.ArtExhibit.Leave.Desc>Эта пешка покинет выставку и не сможет позже присоединиться к празднеству.</VFEE.ArtExhibit.Leave.Desc>
+	<!-- EN: The host cannot leave the exhibit. -->
+	<VFEE.ArtExhibit.Leave.Disabled>Хозяин не может покинуть выставку.</VFEE.ArtExhibit.Leave.Disabled>
+	<!-- EN: Leave exhibit -->
+	<VFEE.ArtExhibit.Leave.label>Покинуть выставку</VFEE.ArtExhibit.Leave.label>
+	<!-- EN: Your guests are waiting for you to start the art exhibit. They won't wait long, however. -->
+	<VFEE.ArtExhibit.Waiting>Ваши гости ждут, когда вы начнёте художественную выставку. Однако они не будут ждать долго.</VFEE.ArtExhibit.Waiting>
+	<!-- EN: Deserters are leaving as they have eliminated their target. -->
+	<VFEE.AssassinationSuccess>Дезертиры уходят, устранив свою цель.</VFEE.AssassinationSuccess>
+	<!-- EN: Ballroom requirements -->
+	<VFEE.BallroomRequirements>Требования к бальному залу</VFEE.BallroomRequirements>
+	<!-- EN: a ballroom with an open dance floor of at least {0} tiles in front of an instrument -->
+	<VFEE.BallroomRequirements.DanceFloorToSmall>бальный зал с открытым танцполом площадью не менее {0} клеток перед инструментом</VFEE.BallroomRequirements.DanceFloorToSmall>
+	<!-- EN: a ballroom that meets these requirements:  {0} -->
+	<VFEE.BallroomRequirements.Unmet>бальный зал, отвечающий этим требованиям:  {0}</VFEE.BallroomRequirements.Unmet>
+	<!-- EN: Change character -->
+	<VFEE.ChangeCharacter>Сменить персонажа</VFEE.ChangeCharacter>
+	<!-- EN: Noble court requirements -->
+	<VFEE.CourtRequirements>Требования к дворянскому двору</VFEE.CourtRequirements>
+	<!-- EN: {0} {1} created every day. -->
+	<VFEE.Created>{0} {1} создаётся каждый день.</VFEE.Created>
+	<!-- EN: {0} {1} created every {2} days. -->
+	<VFEE.CreatedSpecial>{0} {1} создаётся каждые {2} дн.</VFEE.CreatedSpecial>
+	<!-- EN: Honor: {0} -->
+	<VFEE.CurrentHonor>Честь: {0}</VFEE.CurrentHonor>
+	<!-- EN: Current title: {0} -->
+	<VFEE.CurrentTitle>Текущий титул: {0}</VFEE.CurrentTitle>
+	<!-- EN: Defuse bomb -->
+	<VFEE.DefuseBomb>Обезвредить бомбу</VFEE.DefuseBomb>
+	<!-- EN: Deliver -->
+	<VFEE.Deliver>Доставлять</VFEE.Deliver>
+	<!-- EN: Every {0} days -->
+	<VFEE.Deliver.DaysSpecific>Каждые {0} дн.</VFEE.Deliver.DaysSpecific>
+	<!-- EN: Every 15 days -->
+	<VFEE.Deliver.EveryQuadrum>Каждые 15 дней</VFEE.Deliver.EveryQuadrum>
+	<!-- EN: Every 7 days -->
+	<VFEE.Deliver.EveryWeek>Каждые 7 дней</VFEE.Deliver.EveryWeek>
+	<!-- EN: Once a year -->
+	<VFEE.Deliver.EveryYear>Раз в год</VFEE.Deliver.EveryYear>
+	<!-- EN: Never (pause) -->
+	<VFEE.Deliver.Never>Никогда (пауза)</VFEE.Deliver.Never>
+	<!-- EN: Terrorism Chance Multiplier -->
+	<VFEE.DeserterChance>Множитель шанса терроризма</VFEE.DeserterChance>
+	<!-- EN: Developer mode -->
+	<VFEE.DevMode>Режим разработчика</VFEE.DevMode>
+	<!-- EN: Discard -->
+	<VFEE.Discard>Выбросить</VFEE.Discard>
+	<!-- EN: {FACTION} cannot be disabled as it's required by Vanilla Factions Expanded - Deserters. -->
+	<VFEE.ForcedFaction.Deserters.CannotDisable>{FACTION} нельзя отключить, поскольку это требуется для Vanilla Factions Expanded - Deserters.</VFEE.ForcedFaction.Deserters.CannotDisable>
+	<!-- EN: {FACTION} cannot be disabled as it's required by Vanilla Factions Expanded - Empire. -->
+	<VFEE.ForcedFaction.Empire.CannotDisable>{FACTION} нельзя отключить, поскольку это требуется для Vanilla Factions Expanded - Empire.</VFEE.ForcedFaction.Empire.CannotDisable>
+	<!-- EN: {FACTION} must be added to the game as it's required by Vanilla Factions Expanded - Empire. -->
+	<VFEE.ForcedFaction.Empire.FactionDiscoveryMessage>{FACTION} должна быть добавлена в игру, поскольку это требуется для Vanilla Factions Expanded - Empire.</VFEE.ForcedFaction.Empire.FactionDiscoveryMessage>
+	<!-- EN: Gallery requirements -->
+	<VFEE.GalleryRequirements>Требования к галерее</VFEE.GalleryRequirements>
+	<!-- EN: a gallery that meets these requirements:  {0} -->
+	<VFEE.GalleryRequirements.Unmet>галерея, отвечающая этим требованиям:  {0}</VFEE.GalleryRequirements.Unmet>
+	<!-- EN: {0} has sent you a celebration package of aperitif! -->
+	<VFEE.GotDrug>{0} отправил вам праздничный набор аперитива!</VFEE.GotDrug>
+	<!-- EN: Host grand ball -->
+	<VFEE.GrandBall.Begin>Устроить грандиозный бал</VFEE.GrandBall.Begin>
+	<!-- EN: There will be no opportunity to restart this ritual. Your guests will go home unhappy and the quest will be failed. -->
+	<VFEE.GrandBall.Cancel.Confirm>Не будет возможности перезапустить этот ритуал. Ваши гости уйдут недовольными, и задание будет провалено.</VFEE.GrandBall.Cancel.Confirm>
+	<!-- EN: Cancel the grand ball, sending everyone home and failing the quest. -->
+	<VFEE.GrandBall.Cancel.Desc>Отменить грандиозный бал, отправив всех домой и провалив задание.</VFEE.GrandBall.Cancel.Desc>
+	<!-- EN: Cancel grand ball -->
+	<VFEE.GrandBall.Cancel.Label>Отменить грандиозный бал</VFEE.GrandBall.Cancel.Label>
+	<!-- EN: Participants -->
+	<VFEE.GrandBall.ChooseParticipants>Участники</VFEE.GrandBall.ChooseParticipants>
+	<!-- EN: An exclusive ball to only be attended by those with a royal title, and a few who can play instruments -->
+	<VFEE.GrandBall.Description>Эксклюзивный бал, на котором могут присутствовать только обладатели королевского титула и те, кто может играть на инструментах</VFEE.GrandBall.Description>
+	<!-- EN: grand ball -->
+	<VFEE.GrandBall.Label>грандиозный бал</VFEE.GrandBall.Label>
+	<!-- EN: This pawn will leave the grand ball and will not be able to rejoin the festivities later. -->
+	<VFEE.GrandBall.Leave.Desc>Эта пешка покинет грандиозный бал и не сможет позже присоединиться к празднеству.</VFEE.GrandBall.Leave.Desc>
+	<!-- EN: Leave grand ball -->
+	<VFEE.GrandBall.Leave.label>Покинуть грандиозный бал</VFEE.GrandBall.Leave.label>
+	<!-- EN: Your guests are waiting for you to start the grand ball. They won't wait long, however. -->
+	<VFEE.GrandBall.Waiting>Ваши гости ждут, когда вы начнёте грандиозный бал. Однако они не будут ждать долго.</VFEE.GrandBall.Waiting>
+	<!-- EN: Bestow Honor -->
+	<VFEE.Honor.Bestow>Пожаловать честь</VFEE.Honor.Bestow>
+	<!-- EN: Bestow pending honors for this noble. Will give the following honors: {0} -->
+	<VFEE.Honor.Bestow.Desc>Пожаловать ожидающие почести этому дворянину. Будут пожалованы следующие почести: {0}</VFEE.Honor.Bestow.Desc>
+	<!-- EN: {0} has been bestowed with their pending honors. They have gained: {0} -->
+	<VFEE.Honor.Bestow.Success>{0} были пожалованы ожидающие почести. Получено: {0}</VFEE.Honor.Bestow.Success>
+	<!-- EN: Bestow Honors -->
+	<VFEE.Honor.BestowPlural>Пожаловать почести</VFEE.Honor.BestowPlural>
+	<!-- EN: Must have pending honors to bestow. -->
+	<VFEE.Honor.NoHonors>Для пожалования нужны ожидающие почести.</VFEE.Honor.NoHonors>
+	<!-- EN: This must be bestowed in a ceremony before it will become active. -->
+	<VFEE.Honor.Pending>Это должно быть пожаловано на церемонии, прежде чем станет активным.</VFEE.Honor.Pending>
+	<!-- EN: 1 Honor gained by {0} due to {1} -->
+	<VFEE.HonorGainedTitle>1 честь получена пешкой {0} из-за {1}</VFEE.HonorGainedTitle>
+	<!-- EN: {0} has lost the honor "{1}" because {2}. -->
+	<VFEE.HonorLost>{0} потерял честь «{1}», поскольку {2}.</VFEE.HonorLost>
+	<!-- EN: the faction was destroyed -->
+	<VFEE.HonorLostReason.FactionDestroyed>фракция была уничтожена</VFEE.HonorLostReason.FactionDestroyed>
+	<!-- EN: their parent is no longer present -->
+	<VFEE.HonorLostReason.NoParent>родитель больше не присутствует</VFEE.HonorLostReason.NoParent>
+	<!-- EN: the settlement was destroyed -->
+	<VFEE.HonorLostReason.SettlementDestroyed>поселение было уничтожено</VFEE.HonorLostReason.SettlementDestroyed>
+	<!-- EN: the weapon was destroyed -->
+	<VFEE.HonorLostReason.WeaponDestroyed>оружие было уничтожено</VFEE.HonorLostReason.WeaponDestroyed>
+	<!-- EN: {0} has lost the honor "{1}" because {2}. The honor has been returned to the pool of available honors. -->
+	<VFEE.HonorReturned>{0} потерял честь «{1}», поскольку {2}. Честь возвращена в пул доступных почестей.</VFEE.HonorReturned>
+	<!-- EN: Honors -->
+	<VFEE.Honors>Почести</VFEE.Honors>
+	<!-- EN: These honors are active on your noble. Drag them to the right to remove them from this character. -->
+	<VFEE.Honors.Active>Эти почести активны у вашего дворянина. Перетащите их вправо, чтобы снять их с этого персонажа.</VFEE.Honors.Active>
+	<!-- EN: These honors are available to be equipped on your nobles. Drag them to the left to activate them on the chosen noble. -->
+	<VFEE.Honors.Available>Эти почести доступны для назначения вашим дворянам. Перетащите их влево, чтобы активировать их у выбранного дворянина.</VFEE.Honors.Available>
+	<!-- EN: Remove all honors -->
+	<VFEE.Honors.RemoveAll>Снять все почести</VFEE.Honors.RemoveAll>
+	<!-- EN: you will gain the honor {0} to assign to a colonist -->
+	<VFEE.Honors.Reward>вы получите честь {0} для назначения колонисту</VFEE.Honors.Reward>
+	<!-- EN: Honors of {0}, {1} -->
+	<VFEE.HonorsOf>Почести {0}, {1}</VFEE.HonorsOf>
+	<!-- EN: {0} in stockpile: {1} -->
+	<VFEE.InStockpile>{0} на складе: {1}</VFEE.InStockpile>
+	<!-- EN: Invite as visitor -->
+	<VFEE.Invite>Пригласить как посетителя</VFEE.Invite>
+	<!-- EN: Invite as {0} (Cost: {1} honor) -->
+	<VFEE.InviteAs>Пригласить как {0} (стоимость: {1} чести)</VFEE.InviteAs>
+	<!-- EN: Must be lord of {0} -->
+	<VFEE.MustBeLordOf>Должен быть лордом {0}</VFEE.MustBeLordOf>
+	<!-- EN: Must have a parent -->
+	<VFEE.MustHaveParent>Должен иметь родителя</VFEE.MustHaveParent>
+	<!-- EN: Must wield {0} -->
+	<VFEE.MustWield>Должен владеть {0}</VFEE.MustWield>
+	<!-- EN: Can't vassalize: Too far away -->
+	<VFEE.NoVassalize>Нельзя сделать вассалом: слишком далеко</VFEE.NoVassalize>
+	<!-- EN: Nobles per title: {0} -->
+	<VFEE.NoblesPerTitle>Дворян на титул: {0}</VFEE.NoblesPerTitle>
+	<!-- EN: Responsible for the number of nobles in the hierarchy. By default, one noble for each title (16), not counting the very first one. The fewer nobles, the higher the performance, but the more boring the empire.  Does not affect the already generated hierarchy. -->
+	<VFEE.NoblesPerTitleDesc>Отвечает за число дворян в иерархии. По умолчанию — один дворянин на каждый титул (16), не считая самого первого. Чем меньше дворян, тем выше производительность, но тем скучнее империя. Не влияет на уже сгенерированную иерархию.</VFEE.NoblesPerTitleDesc>
+	<!-- EN: OR -->
+	<VFEE.OR>ИЛИ</VFEE.OR>
+	<!-- EN: {0} of the {1} -->
+	<VFEE.OfThe>{0} из {1}</VFEE.OfThe>
+	<!-- EN: Host parade -->
+	<VFEE.Parade.Begin>Устроить парад</VFEE.Parade.Begin>
+	<!-- EN: Called off in {0} -->
+	<VFEE.Parade.CalledOffIn>Будет отменён через {0}</VFEE.Parade.CalledOffIn>
+	<!-- EN: Unless the nobles can land first, the parade is called off on {0}. -->
+	<VFEE.Parade.CalledOffOn>Если дворяне не смогут приземлиться раньше, парад будет отменён {0}.</VFEE.Parade.CalledOffOn>
+	<!-- EN: There will be no opportunity to restart this ritual. Your guests will go home unhappy and the quest will be failed. -->
+	<VFEE.Parade.Cancel.Confirm>Не будет возможности перезапустить этот ритуал. Ваши гости уйдут недовольными, и задание будет провалено.</VFEE.Parade.Cancel.Confirm>
+	<!-- EN: Cancel the parade, sending everyone home and failing the quest. -->
+	<VFEE.Parade.Cancel.Desc>Отменить парад, отправив всех домой и провалив задание.</VFEE.Parade.Cancel.Desc>
+	<!-- EN: Cancel parade -->
+	<VFEE.Parade.Cancel.Label>Отменить парад</VFEE.Parade.Cancel.Label>
+	<!-- EN: Participants -->
+	<VFEE.Parade.ChooseParticipants>Участники</VFEE.Parade.ChooseParticipants>
+	<!-- EN: A traditional ascension parade to send off the stellarch! -->
+	<VFEE.Parade.Description>Традиционный парад по случаю вознесения стелларха!</VFEE.Parade.Description>
+	<!-- EN: The Imperial shuttle has carried {STELLARCH_nameDef} and everyone who ascended with {STELLARCH_objective} off this rimworld. From now on, {STELLARCH_pronoun} serves at the right hand of Emperor {EMPEROR_nameFull}.  The colony remains, and its story goes on. -->
+	<VFEE.Parade.EndGame.Ending>Имперский челнок увёз {STELLARCH_nameDef} и всех, кто вознёсся с {STELLARCH_objective}, с этого окраинного мира. Отныне {STELLARCH_pronoun} служит по правую руку императора {EMPEROR_nameFull}. Колония остаётся, и её история продолжается.</VFEE.Parade.EndGame.Ending>
+	<!-- EN: {STELLARCH_nameDef} has ascended! -->
+	<VFEE.Parade.EndGame.Intro>{STELLARCH_nameDef} вознёсся!</VFEE.Parade.EndGame.Intro>
+	<!-- EN: The stellarch does not trust {0} enough. -->
+	<VFEE.Parade.InvalidGuard>Стелларх недостаточно доверяет {0}.</VFEE.Parade.InvalidGuard>
+	<!-- EN: parade -->
+	<VFEE.Parade.Label>парад</VFEE.Parade.Label>
+	<!-- EN: a landing pad for the guests' shuttle, marked out by four powered ship landing beacons -->
+	<VFEE.Parade.LandingAreaUnmet>посадочная площадка для челнока гостей, отмеченная четырьмя включёнными посадочными маяками корабля</VFEE.Parade.LandingAreaUnmet>
+	<!-- EN: This pawn will leave the parade and will not be able to rejoin the festivities later. -->
+	<VFEE.Parade.Leave.Desc>Эта пешка покинет парад и не сможет позже присоединиться к празднеству.</VFEE.Parade.Leave.Desc>
+	<!-- EN: The stellarch cannot leave the parade. -->
+	<VFEE.Parade.Leave.Disabled>Стелларх не может покинуть парад.</VFEE.Parade.Leave.Disabled>
+	<!-- EN: Leave parade -->
+	<VFEE.Parade.Leave.label>Покинуть парад</VFEE.Parade.Leave.label>
+	<!-- EN: Driven by jealousy, {0} is attempting to murder the stellarch! -->
+	<VFEE.Parade.Murder>Одержимый ревностью {0} пытается убить стелларха!</VFEE.Parade.Murder>
+	<!-- EN: a colonist other than the stellarch who holds an Empire title, to join the parade as a noble -->
+	<VFEE.Parade.NobleUnmet>колонист, кроме стелларха, обладающий титулом Империи, чтобы присоединиться к параду в качестве дворянина</VFEE.Parade.NobleUnmet>
+	<!-- EN: Nobles arrive in {0} -->
+	<VFEE.Parade.NoblesArriveIn>Дворяне прибывают через {0}</VFEE.Parade.NoblesArriveIn>
+	<!-- EN: The shuttle carrying the nobility for the ascension parade lands in {0}. Until then, the colony has time to prepare. The nobles will not land while the stellarch is away, the colony is under threat or a landing pad the colony has built cannot be used, and if that lasts a day, the parade is called off. -->
+	<VFEE.Parade.NoblesArriveInDesc>Челнок с знатью для парада по случаю вознесения приземляется в {0}. До тех пор у колонии есть время подготовиться. Дворяне не приземлятся, пока стелларх отсутствует, колонии угрожает опасность или построенную колонией посадочную площадку нельзя использовать, и если это продлится день, парад будет отменён.</VFEE.Parade.NoblesArriveInDesc>
+	<!-- EN: The nobles land on {0}. -->
+	<VFEE.Parade.NoblesArriveOn>Дворяне приземляются на {0}.</VFEE.Parade.NoblesArriveOn>
+	<!-- EN: Parade nobles waiting -->
+	<VFEE.Parade.NoblesWaiting>Ожидание дворян для парада</VFEE.Parade.NoblesWaiting>
+	<!-- EN: The nobles for the ascension parade will not land until {STELLARCH_nameDef} is at the colony to receive them. If {STELLARCH_pronoun} is not back within {TIME}, the parade is called off. -->
+	<VFEE.Parade.NoblesWaitingAwayDesc>Дворяне для парада по случаю вознесения не приземлятся, пока {STELLARCH_nameDef} не вернётся в колонию, чтобы их принять. Если {STELLARCH_pronoun} не вернётся в течение {TIME}, парад будет отменён.</VFEE.Parade.NoblesWaitingAwayDesc>
+	<!-- EN: The nobles for the ascension parade will not land until their shuttle can use your landing pad:  {PROBLEMS}  Fix the pad, or deconstruct its beacons to have the nobles land near the colony instead. If the pad still cannot be used within {TIME}, the parade is called off. -->
+	<VFEE.Parade.NoblesWaitingPadDesc>Дворяне для парада по случаю вознесения не приземлятся, пока их челнок не сможет использовать вашу посадочную площадку:  {PROBLEMS}  Исправьте площадку или демонтируйте её маяки, чтобы дворяне приземлились возле колонии вместо этого. Если площадку всё ещё нельзя будет использовать в течение {TIME}, парад будет отменён.</VFEE.Parade.NoblesWaitingPadDesc>
+	<!-- EN: Their shuttle cannot use your landing pad either:  {PROBLEMS} -->
+	<VFEE.Parade.NoblesWaitingPadToo>Их челнок также не может использовать вашу посадочную площадку:  {PROBLEMS}</VFEE.Parade.NoblesWaitingPadToo>
+	<!-- EN: The nobles for the ascension parade will not land while the colony is under threat. If the danger has not passed within {TIME}, the parade is called off. -->
+	<VFEE.Parade.NoblesWaitingThreatDesc>Дворяне для парада по случаю вознесения не приземлятся, пока колонии угрожает опасность. Если опасность не минует в течение {TIME}, парад будет отменён.</VFEE.Parade.NoblesWaitingThreatDesc>
+	<!-- EN: a beacon is unpowered -->
+	<VFEE.Parade.PadBeaconUnpowered>маяк не включён</VFEE.Parade.PadBeaconUnpowered>
+	<!-- EN: {0} beacons are unpowered -->
+	<VFEE.Parade.PadBeaconsUnpowered>маяки не включены: {0}</VFEE.Parade.PadBeaconsUnpowered>
+	<!-- EN: blocked by {0} -->
+	<VFEE.Parade.PadBlockedBy>заблокировано объектом {0}</VFEE.Parade.PadBlockedBy>
+	<!-- EN: cell -->
+	<VFEE.Parade.PadCell>клетка</VFEE.Parade.PadCell>
+	<!-- EN: {0} of {1} -->
+	<VFEE.Parade.PadCellsOf>{0} из {1}</VFEE.Parade.PadCellsOf>
+	<!-- EN: {0} cannot support a landing -->
+	<VFEE.Parade.PadGround>{0} не может поддержать посадку</VFEE.Parade.PadGround>
+	<!-- EN: a roof covers {0} -->
+	<VFEE.Parade.PadRoofed>крыша накрывает {0}</VFEE.Parade.PadRoofed>
+	<!-- EN: your ship landing beacons do not mark out a landing pad, which takes four of them at the corners of a rectangle with sides of {0} to {1} cells -->
+	<VFEE.Parade.PadUnformed>ваши посадочные маяки не обозначают посадочную площадку, для которой нужно четыре по углам прямоугольника со сторонами от {0} до {1} клеток</VFEE.Parade.PadUnformed>
+	<!-- EN: it cannot be used -->
+	<VFEE.Parade.PadUnusable>её нельзя использовать</VFEE.Parade.PadUnusable>
+	<!-- EN: The nobles' shuttle will not land until your landing pad can be used: {0}. -->
+	<VFEE.Parade.PadUnusableMessage>Челнок дворян не приземлится, пока вашу посадочную площадку нельзя будет использовать: {0}.</VFEE.Parade.PadUnusableMessage>
+	<!-- EN: Your stellarch will achieve ascension with passage off-world to progress further in the grand hierarchy, serving directly with the Emperor -->
+	<VFEE.Parade.Reward.Description>Ваш стелларх достигнет вознесения с отправкой за пределы мира, чтобы продолжить путь по великой иерархии, служа напрямую с императором</VFEE.Parade.Reward.Description>
+	<!-- EN: Stellarch Ascension -->
+	<VFEE.Parade.Reward.Label>Вознесение стелларха</VFEE.Parade.Reward.Label>
+	<!-- EN: Your guests are waiting for you to start the parade. They won't wait long, however. -->
+	<VFEE.Parade.Waiting>Ваши гости ждут, когда вы начнёте парад. Однако они не будут ждать долго.</VFEE.Parade.Waiting>
+	<!-- EN: Unused permit points: {0} -->
+	<VFEE.PermitPoints>Неиспользованные очки разрешений: {0}</VFEE.PermitPoints>
+	<!-- EN: Release all vassals -->
+	<VFEE.ReleaseAllVassals>Освободить всех вассалов</VFEE.ReleaseAllVassals>
+	<!-- EN: Releasing vassals will causes resources stored to be lost. Are you sure? -->
+	<VFEE.ReleaseAllVassals.Confirm>Освобождение вассалов приведёт к потере накопленных ресурсов. Вы уверены?</VFEE.ReleaseAllVassals.Confirm>
+	<!-- EN: dance space for all instruments -->
+	<VFEE.RoomRequirementInstrumentSpace>танцевальное пространство для всех инструментов</VFEE.RoomRequirementInstrumentSpace>
+	<!-- EN: Deserters are leaving as they have eliminated every imperial title holder in the area. -->
+	<VFEE.RoyaltyDead>Дезертиры уходят, устранив каждого обладателя имперского титула в районе.</VFEE.RoyaltyDead>
+	<!-- EN: See also: -->
+	<VFEE.SeeAlso>Смотрите также:</VFEE.SeeAlso>
+	<!-- EN: Skip to next Colonist -->
+	<VFEE.Skip.Colonist.Next>Перейти к следующему колонисту</VFEE.Skip.Colonist.Next>
+	<!-- EN: Skip to previous Colonist -->
+	<VFEE.Skip.Colonist.Previous>Перейти к предыдущему колонисту</VFEE.Skip.Colonist.Previous>
+	<!-- EN: Skip to next title -->
+	<VFEE.Skip.Title.Next>Перейти к следующему титулу</VFEE.Skip.Title.Next>
+	<!-- EN: Skip to previous title -->
+	<VFEE.Skip.Title.Previous>Перейти к предыдущему титулу</VFEE.Skip.Title.Previous>
+	<!-- EN: Unable to start while an existing ritual is ongoing. -->
+	<VFEE.StartBestower.DisabledExistingRitual>Невозможно начать, пока идёт существующий ритуал.</VFEE.StartBestower.DisabledExistingRitual>
+	<!-- EN: Unable to start due to target already possesing a higher title -->
+	<VFEE.StartBestower.HigherTitle>Невозможно начать, поскольку цель уже обладает более высоким титулом</VFEE.StartBestower.HigherTitle>
+	<!-- EN: Unable to start due to no valid throne rooms for the bestowing of the title. -->
+	<VFEE.StartBestower.NoTarget>Невозможно начать, поскольку нет подходящих тронных залов для пожалования титула.</VFEE.StartBestower.NoTarget>
+	<!-- EN: Unable to start due to {0} not having a dignified throne. -->
+	<VFEE.StartBestower.NoThrone>Невозможно начать, поскольку у {0} нет достойного трона.</VFEE.StartBestower.NoThrone>
+	<!-- EN: Successful -->
+	<VFEE.Successful>Успешно</VFEE.Successful>
+	<!-- EN: The tithe of {0} has arrived from {1}. -->
+	<VFEE.TitheArrived>Десятина от {0} прибыла из {1}.</VFEE.TitheArrived>
+	<!-- EN: Tithes will be delivered via drop-pods after designated time has elapsed. -->
+	<VFEE.TitheDesc>Десятины будут доставляться дроп-капсулами после истечения назначенного времени.</VFEE.TitheDesc>
+	<!-- EN: You can only vassalize bases that are less than 100 tiles away from you or your vassals Vassalize more towns to increase the reach and unlock more potential vassal subjects -->
+	<VFEE.VassalDesc>Вы можете делать вассалами только базы, находящиеся менее чем в 100 клетках от вас или ваших вассалов. Делайте вассалами больше городов, чтобы увеличить радиус досягаемости и открыть больше потенциальных вассальных подданных</VFEE.VassalDesc>
+	<!-- EN: Unused vassalage points: {0} -->
+	<VFEE.VassalPoints>Неиспользованные очки вассальности: {0}</VFEE.VassalPoints>
+	<!-- EN: Vassalize -->
+	<VFEE.Vassalize>Сделать вассалом</VFEE.Vassalize>
+	<!-- EN: Vassals of {0}, {1} -->
+	<VFEE.VassalsOf>Вассалы {0}, {1}</VFEE.VassalsOf>
+	<!-- EN: Bestowing ceremony organized by {ORGANIZER} ended. -->
+	<VFEEmpire.BestowTitle.Finished>Церемония пожалования, организованная {ORGANIZER}, завершена.</VFEEmpire.BestowTitle.Finished>
+	<!-- EN: Must be colonist. -->
+	<VFEEmpire.RitualRoleTitled.NotColonist>Должен быть колонистом.</VFEEmpire.RitualRoleTitled.NotColonist>
+	<!-- EN: Must be title holder. -->
+	<VFEEmpire.RitualRoleTitled.NotTitled>Должен быть обладателем титула.</VFEEmpire.RitualRoleTitled.NotTitled>
+	<!-- EN: Royal address organized by {ORGANIZER} ended. -->
+	<VFEEmpire.RoyalAddress.Finished>Королевская речь, организованная {ORGANIZER}, завершена.</VFEEmpire.RoyalAddress.Finished>
+	<!-- EN: {PAWN} gained {COUNT} honor. -->
+	<VFEEmpire.RoyalAddress.OrganizerGained>{PAWN} получил {COUNT} чести.</VFEEmpire.RoyalAddress.OrganizerGained>
+	<!-- EN: {PAWN} lost {COUNT} honor. -->
+	<VFEEmpire.RoyalAddress.OrganizerLost>{PAWN} потерял {COUNT} чести.</VFEEmpire.RoyalAddress.OrganizerLost>
+	<!-- EN: {PAWN} can now receive the title of {TITLE} from {FACTION}. -->
+	<VFEEmpire.RoyalAddress.TitledGained>{PAWN} теперь может получить титул {TITLE} от {FACTION}.</VFEEmpire.RoyalAddress.TitledGained>
+</LanguageData>

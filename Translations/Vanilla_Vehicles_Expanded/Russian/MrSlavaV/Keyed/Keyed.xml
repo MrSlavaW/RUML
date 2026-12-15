@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Acceleration: high precept -->
+	<VVE_AccelerationHigh>Ускорение: высокая заповедь</VVE_AccelerationHigh>
+	<!-- EN: Acceleration: sunday driver precept -->
+	<VVE_AccelerationSundayDriver>Ускорение: воскресное правило водителя</VVE_AccelerationSundayDriver>
+	<!-- EN: {0} cannot be researched until you find and restore a wreck of that vehicle. -->
+	<VVE_CannotBeResearched>{0} нельзя исследовать, пока вы не найдете и не восстановите обломки этого транспортного средства.</VVE_CannotBeResearched>
+	<!-- EN: Can't reload {0} with {1} (full ammo) -->
+	<VVE_CannotReloadFullAmmo>Невозможно перезарядить {0} с помощью {1} (полный боезапас)</VVE_CannotReloadFullAmmo>
+	<!-- EN: Can't reload {0} with {1} (not enough {1}) -->
+	<VVE_CannotReloadNotEnoughAmmo>Не могу перезагрузить {0} с помощью {1} (недостаточно {1})</VVE_CannotReloadNotEnoughAmmo>
+	<!-- EN: Close -->
+	<VVE_Close>Закрыть</VVE_Close>
+	<!-- EN: Designate the garage door to be closed. -->
+	<VVE_CloseDescription>Укажите дверь гаража, которую нужно закрыть.</VVE_CloseDescription>
+	<!-- EN: Close the auto garage door. -->
+	<VVE_CloseDescription_AutoDoor>Закройте дверь гаража.</VVE_CloseDescription_AutoDoor>
+	<!-- EN: Handbrake deals damage -->
+	<VVE_HandbrakeDealsDamage>Ручной тормоз наносит урон</VVE_HandbrakeDealsDamage>
+	<!-- EN: {VEHICLE_nameDef} will not have enough room to decelerate and will need to use the handbrake. This will cause damage to the tires. -->
+	<VVE_HandbrakeWarning>У {VEHICLE_nameDef} не будет достаточно места для замедления, и ему придется использовать ручной тормоз. Это приведет к повреждению шин.</VVE_HandbrakeWarning>
+	<!-- EN: Max speed: increased precept -->
+	<VVE_MaxSpeed_Increased>Максимальная скорость: увеличена заповедь</VVE_MaxSpeed_Increased>
+	<!-- EN: Open -->
+	<VVE_Open>Открыть</VVE_Open>
+	<!-- EN: Designate the garage door to be opened. -->
+	<VVE_OpenDescription>Укажите дверь гаража, которую нужно открыть.</VVE_OpenDescription>
+	<!-- EN: Open the auto garage door. -->
+	<VVE_OpenDescription_AutoDoor>Откройте дверь гаража.</VVE_OpenDescription_AutoDoor>
+	<!-- EN: Reload {0} with {AMMO_label} -->
+	<VVE_Reload>Перезагрузите {0} с помощью {AMMO_label}.</VVE_Reload>
+	<!-- EN: Restore wreck -->
+	<VVE_RestoreWreck>Восстановить обломки</VVE_RestoreWreck>
+	<!-- EN: Deliver necessary vehicle components to restore this wreck completely, turning it into a working vehicle. -->
+	<VVE_RestoreWreckDesc>Доставьте необходимые компоненты автомобиля, чтобы полностью восстановить эту аварию и превратить ее в работающую машину.</VVE_RestoreWreckDesc>
+	<!-- EN: Acceleration rate: {0} Current speed: {1} c/s -->
+	<VVE_StatsReport_AccelerationRate>Скорость ускорения: {0} Текущая скорость: {1} c/s</VVE_StatsReport_AccelerationRate>
+	<!-- EN: Tier 0 -->
+	<VVE_Tier0>Уровень 0</VVE_Tier0>
+	<!-- EN: Tier 0 vehicles are the most basic and easiest to access. They don't require resources to be constructed, or research project to be researched, or neither. -->
+	<VVE_Tier0Desc>Машины уровня 0 являются самыми простыми и доступными. Они не требуют ресурсов для строительства или исследования исследовательского проекта, или ничего подобного.</VVE_Tier0Desc>
+	<!-- EN: Tier 1 -->
+	<VVE_Tier1>Уровень 1</VVE_Tier1>
+	<!-- EN: Tier 1 vehicles require a basic research project and a low resource cost in order to be constructed. They are inefficient, not ideal, have a lot of drawbacks, but they are cheap and available early in the game. -->
+	<VVE_Tier1Desc>Для создания техники уровня 1 требуется базовый исследовательский проект и низкая стоимость ресурсов. Они неэффективны, не идеальны, имеют массу недостатков, но дешевы и доступны на ранних этапах игры.</VVE_Tier1Desc>
+	<!-- EN: Tier 2 -->
+	<VVE_Tier2>Уровень 2</VVE_Tier2>
+	<!-- EN: Tier 2 vehicles are locked behind more specialised research projects and require resources that are only available later in the game. Tier 2 is considered to be the 'baseline' of all vehicles. -->
+	<VVE_Tier2Desc>Машины 2-го уровня привязаны к более специализированным исследовательским проектам и требуют ресурсов, которые доступны только позже в игре. Уровень 2 считается «базовым» для всех машин.</VVE_Tier2Desc>
+	<!-- EN: Tier 3 -->
+	<VVE_Tier3>Уровень 3</VVE_Tier3>
+	<!-- EN: Tier 3 vehicles are only obtainable if a specific condition is met - for example, they are first found in their wrecked form and restored. They require late game resources and generally serve a very specific purpose. -->
+	<VVE_Tier3Desc>Машины 3 уровня можно получить только при выполнении определенного условия — например, сначала их найти в разбитом виде и восстановить. Они требуют ресурсов для поздней игры и обычно служат очень конкретной цели.</VVE_Tier3Desc>
+	<!-- EN: Tier 3 -->
+	<VVE_Tier4>Уровень 3</VVE_Tier4>
+	<!-- EN: Tier 4 vehicles are not able to be constructed by the player, but they can still be found, purchased or otherwise spawned. They generally represent technology beyond of what's achievable in the Rimworld setting. -->
+	<VVE_Tier4Desc>Транспортные средства 4-го уровня не могут быть построены игроком, но их все равно можно найти, купить или создать иным образом. Обычно они представляют собой технологии, выходящие за рамки того, что достижимо в сеттинге RimWorld.</VVE_Tier4Desc>
+	<!-- EN: Vehicle is blocking garage. -->
+	<VVE_VehicleObstructingClosingGarage>Автомобиль блокирует гараж.</VVE_VehicleObstructingClosingGarage>
+	<!-- EN: Tier -->
+	<VVE_VehicleTier>Уровень</VVE_VehicleTier>
+	<!-- EN: {0} not yet found and restored -->
+	<VVE_WreckNotRestored>{0} пока не найден и не восстановлен</VVE_WreckNotRestored>
+</LanguageData>

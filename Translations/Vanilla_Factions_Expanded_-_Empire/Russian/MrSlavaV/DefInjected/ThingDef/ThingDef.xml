@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: An ultra-long range sniper rifle which fires fin-stabilized flechettes with acidifier injectors. Due to their lethality and danger of falling into enemy hands, they are always biocoded and will self-destruct if their owner either dies or is disarmed. Lethal to organics and almost useless against non-organics, such as mechanoids.  Targets hit by these flechettes will be inflicted with an unstable variant of acidifier fluids, designed to dissolve the target from the inside rather than destroy their equipment. The acid will rampage through the target’s body and usually results in vital organs being dissolved, however lethality isn’t guaranteed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VEE_Gun_Fletcher.description>Снайперская винтовка сверхдальнего боя, стреляющая оперёнными дротиками с инжекторами окислителя. Из-за их смертоносности и опасности попадания в руки врага они всегда биокодированы и самодетонируют, если их владелец погибнет или будет обезоружен. Смертоносны против органики и почти бесполезны против неорганики, такой как механоиды. Цели, поражённые этими дротиками, получают нестабильный вариант жидкостей окислителя, предназначенный растворить цель изнутри, а не уничтожить её снаряжение. Кислота бушует по телу цели и обычно приводит к растворению жизненно важных органов, однако смертоносность не гарантирована.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VEE_Gun_Fletcher.description>
+	<!-- EN: fletcher -->
+	<VEE_Gun_Fletcher.label>флетчер</VEE_Gun_Fletcher.label>
+	<!-- EN: barrel -->
+	<VEE_Gun_Fletcher.tools.barrel.label>ствол</VEE_Gun_Fletcher.tools.barrel.label>
+	<!-- EN: fletcher -->
+	<VEE_Gun_Fletcher.verbs.Verb_Shoot.label>флетчер</VEE_Gun_Fletcher.verbs.Verb_Shoot.label>
+	<!-- EN: A non-alcoholic, pleasantly light, citrusy and slightly bitter aperitif that owes its flavors and aromas to sweet and bitter oranges, rhubarb, and imperial craftsmanship. Drinking it induces heavy but painless vomiting, completely clearing the stomach and taste buds. Aperitif recipe is kept secret by the Hospitality guilds of the Empire, and noone was quite able to recreate this fine delicacy on the rimworld surface.  Imperial nobility loves aperitif for its ability to clear out food from the digestive system, allowing them to consume even more of the finest imperial food.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Aperitif.description>Безалкогольный, приятно лёгкий, цитрусовый и слегка горьковатый аперитив, который обязан своими вкусами и ароматами сладким и горьким апельсинам, ревеню и имперскому мастерству. Его употребление вызывает сильную, но безболезненную рвоту, полностью очищающую желудок и вкусовые рецепторы. Рецепт аперитива хранится в секрете гильдиями Гостеприимства Империи, и никто не смог в точности воссоздать это изысканное лакомство на поверхности окраинного мира. Имперская знать любит аперитив за его способность очищать пищеварительную систему от пищи, позволяя им съедать ещё больше изысканной имперской еды.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Aperitif.description>
+	<!-- EN: Drink {0} -->
+	<VFEE_Aperitif.ingestible.ingestCommandString>Выпить {0}</VFEE_Aperitif.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<VFEE_Aperitif.ingestible.ingestReportString>Пьёт {0}.</VFEE_Aperitif.ingestible.ingestReportString>
+	<!-- EN: aperitif -->
+	<VFEE_Aperitif.label>аперитив</VFEE_Aperitif.label>
+	<!-- EN: A high-tech helmet with a solid plasteel-weave shell and multi-spectrum sensors, which both feed telemetry data to the user and exterior shell. While it provides excellent protection, its primary purpose is to hide the user by using an intricate optical camouflage system while feeding firing solutions using real-time strategic information. Armor like this is only available to the Sophian Empire’s elite assassins due to limited production.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Apparel_AbsolverHelmet.description>Высокотехнологичный шлем с цельной оболочкой из пласталиевого переплетения и мультиспектральными сенсорами, которые передают телеметрические данные пользователю и внешней оболочке. Хотя он обеспечивает отличную защиту, его главная цель — скрывать пользователя с помощью сложной системы оптического камуфляжа, одновременно выдавая решения для стрельбы на основе информации в реальном времени. Такая броня доступна только элитным убийцам Софийской империи из-за ограниченного производства.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Apparel_AbsolverHelmet.description>
+	<!-- EN: absolver helmet -->
+	<VFEE_Apparel_AbsolverHelmet.label>шлем абсолвера</VFEE_Apparel_AbsolverHelmet.label>
+	<!-- EN: A high-tech suit of powered armor with layered plasteel-weave plates and multi-spectrum sensors, which both feed telemetry data to the user and exterior shell. While it provides excellent protection, its primary purpose is to hide the user by using an intricate optical camouflage system while adjusting and assisting their movement. Armor like this is only available to the Sophian Empire’s elite assassins due to limited production.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Apparel_ArmorAbsolver.description>Высокотехнологичный костюм силовой брони со слоистыми пластинами из пласталиевого переплетения и мультиспектральными сенсорами, которые передают телеметрические данные пользователю и внешней оболочке. Хотя он обеспечивает отличную защиту, его главная цель — скрывать пользователя с помощью сложной системы оптического камуфляжа, одновременно корректируя и помогая его движениям. Такая броня доступна только элитным убийцам Софийской империи из-за ограниченного производства.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Apparel_ArmorAbsolver.description>
+	<!-- EN: absolver armor -->
+	<VFEE_Apparel_ArmorAbsolver.label>броня абсолвера</VFEE_Apparel_ArmorAbsolver.label>
+	<!-- EN: A suit of heavy powered armor, built for maximum protection at the cost of mobility. Heavy layered plasteel-weave plates with solid ablative coatings stop all but the most well-aimed or powerful attacks. Neuro-memetic assistors prevent the suit's massive weight from immobilizing the wearer entirely, but the suit is still quite cumbersome.  Originally an elaborate suit of prestige armor, this has been modified to make greater use of eltex weave in order to improve the performance of psycasters. This comes at a cost of removing interfering armor plating, but enhances psychic sensitivity and neural heat dissipation.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Apparel_ArmorDeserter.description>Костюм тяжёлой силовой брони, построенный для максимальной защиты ценой мобильности. Тяжёлые слоистые пластины из пласталиевого переплетения с цельным абляционным покрытием останавливают все, кроме самых хорошо прицеленных или мощных атак. Нейро-меметические ассисторы не дают огромному весу костюма полностью обездвижить носителя, но костюм всё равно довольно неуклюж. Первоначально изысканный костюм престижной брони, он был модифицирован для большего использования элтексового переплетения, чтобы улучшить работу пси-кастеров. Это обошлось снятием мешающих броневых пластин, но усиливает психическую чувствительность и рассеивание нервного тепла.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Apparel_ArmorDeserter.description>
+	<!-- EN: deserter armor -->
+	<VFEE_Apparel_ArmorDeserter.label>броня дезертира</VFEE_Apparel_ArmorDeserter.label>
+	<!-- EN: A heavily-armored high-tech helmet, with a solid plasteel-weave shell and indirect visual system for non-frontal view angles. It protects against all but the most powerful or luckily-aimed shots.  Originally a standard cataphract helmet, this has been modified to include a gunlink at the cost of removing the faceplate, sacrificing defense to improve offensive capabilities.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Apparel_DeserterHelmet.description>Тяжело бронированный высокотехнологичный шлем с цельной оболочкой из пласталиевого переплетения и системой непрямого обзора для нефронтальных углов обзора. Защищает от всех, кроме самых мощных или удачно прицельных выстрелов. Первоначально стандартный катафрактный шлем, он был модифицирован для включения оружейной связи ценой снятия лицевого щитка: защита принесена в жертву ради улучшения наступательных возможностей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Apparel_DeserterHelmet.description>
+	<!-- EN: deserter helmet -->
+	<VFEE_Apparel_DeserterHelmet.label>шлем дезертира</VFEE_Apparel_DeserterHelmet.label>
+	<!-- EN: A set of pauldrons and neck guard that extends down the wearer’s chest made from layered plasteel-weave plates. While it offers high protection for those areas, it is more of a status symbol and is intended to be worn over clothing and under armor without affecting mobility.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Apparel_JanissaryCuirass.description>Комплект наплечников и защитной пластины для шеи, спускающейся по груди носителя, сделан из слоистых пластин пласталиевого переплетения. Хотя он обеспечивает высокую защиту этих областей, это скорее символ статуса и предназначен для ношения поверх одежды и под бронёй без влияния на мобильность.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Apparel_JanissaryCuirass.description>
+	<!-- EN: janissary cuirass -->
+	<VFEE_Apparel_JanissaryCuirass.label>кираса янычара</VFEE_Apparel_JanissaryCuirass.label>
+	<!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.  Includes a plasteel-plated gas mask that offers full protection against gas-related attacks, such as toxic environments.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Apparel_JanissaryHelmet.description>Высокотехнологичный бронированный шлем со встроенным статус-компьютером и защитной пластиной из пласталиевого переплетения. Включает противогаз с пласталиевым покрытием, обеспечивающий полную защиту от газовых атак, таких как токсичная среда.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Apparel_JanissaryHelmet.description>
+	<!-- EN: janissary helmet -->
+	<VFEE_Apparel_JanissaryHelmet.label>шлем янычара</VFEE_Apparel_JanissaryHelmet.label>
+	<!-- EN: An exceedingly complex facemask fitted with advanced technology that is only known to high-ranking Sophian techpriests. Designed to be worn by designated researchers so that they can advance the empire’s needs without rest.  The inlaid techprint will synchronize and stimulate the wearer’s brain when they are performing research, effectively doubling research speed as well as restoring their needs for rest and recreation.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Apparel_TechfriarCrown.description>Невероятно сложная лицевая маска с передовыми технологиями, известными только старшим софийским техносвященникам. Предназначена для назначенных исследователей, чтобы они могли продвигать нужды империи без отдыха. Встроенный технопринт синхронизирует и стимулирует мозг носителя во время исследований, эффективно удваивая скорость исследований, а также восстанавливая потребности в отдыхе и развлечениях.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Apparel_TechfriarCrown.description>
+	<!-- EN: techfriar crown -->
+	<VFEE_Apparel_TechfriarCrown.label>корона технобрата</VFEE_Apparel_TechfriarCrown.label>
+	<!-- EN: A small, makeshift bomb. Can be easily defused if found on time.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Bomb.description>Маленькая самодельная бомба. Если её вовремя найти, легко обезвредить.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Bomb.description>
+	<!-- EN: bomb -->
+	<VFEE_Bomb.label>бомба</VFEE_Bomb.label>
+	<!-- EN: An elaborate, artistic electrical standing lamp that lights an area. People need light to move and work at full speed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Candelabra.description>Изысканная художественная электрическая стоячая лампа, освещающая территорию. Людям нужен свет, чтобы двигаться и работать на полной скорости.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Candelabra.description>
+	<!-- EN: electric candelabra -->
+	<VFEE_Candelabra.label>электрический канделябр</VFEE_Candelabra.label>
+	<!-- EN: A comfortable and elegant chair, it is a work of art in itself. Can be used at tables, work stations, and elsewhere.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_GrandChair.description>Удобное и элегантное кресло, само по себе произведение искусства. Можно использовать за столами, у рабочих мест и в других местах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_GrandChair.description>
+	<!-- EN: grand chair -->
+	<VFEE_GrandChair.label>величественное кресло</VFEE_GrandChair.label>
+	<!-- EN: A majestic rug with an imperial-style pattern, for decorating a floor.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_GrandRoyalRug.description>Величественный ковёр с имперским узором для украшения пола.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_GrandRoyalRug.description>
+	<!-- EN: grand royal rug -->
+	<VFEE_GrandRoyalRug.label>величественный королевский ковёр</VFEE_GrandRoyalRug.label>
+	<!-- EN: A luxurious, beautiful gold-inlaid table fit for the highborn, it is a work of art in itself. People eat off tables when chairs are placed facing them.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_GrandTable.description>Роскошный, прекрасный стол с золотой инкрустацией, достойный высших сословий, сам по себе произведение искусства. Люди едят за столами, когда стулья обращены к ним.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_GrandTable.description>
+	<!-- EN: grand table -->
+	<VFEE_GrandTable.label>величественный стол</VFEE_GrandTable.label>
+	<!-- EN: A modified charged-shot assault shotgun that incorporates mechanoid technology. Recovered thump cannons have been reversed engineered to produce a portable ranged weapon capable of firing blunt projectiles. Quite powerful but short ranged, with high performance against structures and heavily armored targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Gun_ChargeThumper.description>Модифицированный дробовик с заряженными выстрелами, использующий механоидные технологии. Восстановленные трамбовочные пушки были подвергнуты обратной инженерии, чтобы создать портативное дальнобойное оружие, способное стрелять тупыми снарядами. Довольно мощное, но короткого радиуса, с высокой эффективностью против построек и сильно бронированных целей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Gun_ChargeThumper.description>
+	<!-- EN: charge thumper -->
+	<VFEE_Gun_ChargeThumper.label>зарядный трамбовщик</VFEE_Gun_ChargeThumper.label>
+	<!-- EN: barrel -->
+	<VFEE_Gun_ChargeThumper.tools.barrel.label>ствол</VFEE_Gun_ChargeThumper.tools.barrel.label>
+	<!-- EN: stock -->
+	<VFEE_Gun_ChargeThumper.tools.stock.label>приклад</VFEE_Gun_ChargeThumper.tools.stock.label>
+	<!-- EN: charge thumper -->
+	<VFEE_Gun_ChargeThumper.verbs.Verb_Shoot.label>зарядный трамбовщик</VFEE_Gun_ChargeThumper.verbs.Verb_Shoot.label>
+	<!-- EN: A powerful turret mounted on the striker drop pod.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Gun_StrikerTurret.description>Мощная турель, установленная на сбрасываемой капсуле «страйкер».  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Gun_StrikerTurret.description>
+	<!-- EN: striker gun -->
+	<VFEE_Gun_StrikerTurret.label>орудие «страйкер»</VFEE_Gun_StrikerTurret.label>
+	<!-- EN: striker gun -->
+	<VFEE_Gun_StrikerTurret.verbs.Verb_Shoot.label>орудие «страйкер»</VFEE_Gun_StrikerTurret.verbs.Verb_Shoot.label>
+	<!-- EN: A decorative strip of cloth hanging from a vertical wooden frame. Appropriate for royal rooms.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_ImperialBanner.description>Декоративная полоса ткани, свисающая с вертикальной деревянной рамы. Подходит для королевских помещений.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_ImperialBanner.description>
+	<!-- EN: imperial banner -->
+	<VFEE_ImperialBanner.label>имперский стяг</VFEE_ImperialBanner.label>
+	<!-- EN: A stoney bas relief of imperial imagery for decorating a floor.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_ImperialSlab.description>Каменный барельеф с имперскими образами для украшения пола.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_ImperialSlab.description>
+	<!-- EN: imperial slab -->
+	<VFEE_ImperialSlab.label>имперская плита</VFEE_ImperialSlab.label>
+	<!-- EN: An intricate rug with an imperial-style pattern, for decorating a floor.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_LargeRoyalRug.description>Сложный ковёр с имперским узором для украшения пола.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_LargeRoyalRug.description>
+	<!-- EN: large royal rug -->
+	<VFEE_LargeRoyalRug.label>большой королевский ковёр</VFEE_LargeRoyalRug.label>
+	<!-- EN: A defensive melee persona weapon usually assigned to every Imperial noble of rank Yeoman or above. While armor penetration is comparable to plasteel blades, the primary function is to dispense acidifer fluids and toxic vapors upon inflicted cuts. The effect only lasts a few seconds and is inflicted roughly half of the time due to the limited size of the weapon.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_MeleeWeapon_Toxblade.description>Защитное персона-оружие ближнего боя, обычно выдаваемое каждому имперскому дворянину ранга йомен или выше. Хотя бронепробитие сравнимо с пласталевыми клинками, главная функция — распылять жидкости окислителя и токсичные пары на нанесённые разрезы. Эффект длится всего несколько секунд и накладывается примерно в половине случаев из-за ограниченного размера оружия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_MeleeWeapon_Toxblade.description>
+	<!-- EN: toxblade -->
+	<VFEE_MeleeWeapon_Toxblade.label>токс-клинок</VFEE_MeleeWeapon_Toxblade.label>
+	<!-- EN: edge -->
+	<VFEE_MeleeWeapon_Toxblade.tools.edge.label>лезвие</VFEE_MeleeWeapon_Toxblade.tools.edge.label>
+	<!-- EN: handle -->
+	<VFEE_MeleeWeapon_Toxblade.tools.handle.label>рукоять</VFEE_MeleeWeapon_Toxblade.tools.handle.label>
+	<!-- EN: point -->
+	<VFEE_MeleeWeapon_Toxblade.tools.point.label>остриё</VFEE_MeleeWeapon_Toxblade.tools.point.label>
+	<!-- EN: A defensive melee persona weapon usually assigned to every Imperial noble of rank Yeoman or above. While armor penetration is comparable to plasteel blades, the primary function is to dispense acidifer fluids and toxic vapors upon inflicted cuts. The effect only lasts a few seconds and is inflicted roughly half of the time due to the limited size of the weapon.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_MeleeWeapon_ToxbladeBladelink.description>Защитное персона-оружие ближнего боя, обычно выдаваемое каждому имперскому дворянину ранга йомен или выше. Хотя бронепробитие сравнимо с пласталевыми клинками, главная функция — распылять жидкости окислителя и токсичные пары на нанесённые разрезы. Эффект длится всего несколько секунд и накладывается примерно в половине случаев из-за ограниченного размера оружия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_MeleeWeapon_ToxbladeBladelink.description>
+	<!-- EN: persona toxblade -->
+	<VFEE_MeleeWeapon_ToxbladeBladelink.label>персона-токс-клинок</VFEE_MeleeWeapon_ToxbladeBladelink.label>
+	<!-- EN: edge -->
+	<VFEE_MeleeWeapon_ToxbladeBladelink.tools.edge.label>лезвие</VFEE_MeleeWeapon_ToxbladeBladelink.tools.edge.label>
+	<!-- EN: handle -->
+	<VFEE_MeleeWeapon_ToxbladeBladelink.tools.handle.label>рукоять</VFEE_MeleeWeapon_ToxbladeBladelink.tools.handle.label>
+	<!-- EN: point -->
+	<VFEE_MeleeWeapon_ToxbladeBladelink.tools.point.label>остриё</VFEE_MeleeWeapon_ToxbladeBladelink.tools.point.label>
+	<!-- EN: An exceedingly complex stationary musical instrument crafted at a smithy. A series of tuned pipes are played from the keyboard which releases pressurized air to produce the desired pitch, which lasts as long as the key is pressed. The complex and intricate design, along with the unique sound it produces, make it an ideal apparatus for instigating concerts of the nobility as its music reaches far and wide.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_PipeOrgan.description>Невероятно сложный стационарный музыкальный инструмент, созданный в кузнице. Набор настроенных труб играет с клавиатуры, которая выпускает сжатый воздух для получения нужной высоты, звучащей, пока нажата клавиша. Сложная и замысловатая конструкция вместе с уникальным звуком делают его идеальным аппаратом для организации концертов знати, поскольку его музыка разносится далеко и широко.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_PipeOrgan.description>
+	<!-- EN: organ -->
+	<VFEE_PipeOrgan.label>орган</VFEE_PipeOrgan.label>
+	<!-- EN: text_todo  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Poison.description>яд  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Poison.description>
+	<!-- EN: poison -->
+	<VFEE_Poison.label>яд</VFEE_Poison.label>
+	<!-- EN: A beautiful and elegant mirror. Gives a small comfort bonus to all nearby beds. Placing more than one mirror near the same bed has no effect.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_RoyalMirror.description>Красивое и элегантное зеркало. Даёт небольшой бонус к комфорту всем близлежащим кроватям. Размещение более одного зеркала возле одной кровати не даёт эффекта.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_RoyalMirror.description>
+	<!-- EN: royal mirror -->
+	<VFEE_RoyalMirror.label>королевское зеркало</VFEE_RoyalMirror.label>
+	<!-- EN: A huge sculpture sized to dominate a room.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_RoyalSculptureGrand.description>Огромная скульптура, созданная, чтобы доминировать в помещении.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_RoyalSculptureGrand.description>
+	<!-- EN: grand imperial sculpture -->
+	<VFEE_RoyalSculptureGrand.label>величественная имперская скульптура</VFEE_RoyalSculptureGrand.label>
+	<!-- EN: A person-sized piece of material sculpted into an artistic form.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_RoyalSculptureLarge.description>Кусок материала размером с человека, высеченный в художественную форму.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_RoyalSculptureLarge.description>
+	<!-- EN: large imperial sculpture -->
+	<VFEE_RoyalSculptureLarge.label>большая имперская скульптура</VFEE_RoyalSculptureLarge.label>
+	<!-- EN: A torso-sized piece of material sculpted into an artistic form.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_RoyalSculptureSmall.description>Кусок материала размером с торс, высеченный в художественную форму.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_RoyalSculptureSmall.description>
+	<!-- EN: small imperial sculpture -->
+	<VFEE_RoyalSculptureSmall.label>малая имперская скульптура</VFEE_RoyalSculptureSmall.label>
+	<!-- EN: A luxurious gold-inlaid stool fit for the nobility. Can be used at tables, work stations, and elsewhere.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_RoyalStool.description>Роскошный табурет с золотой инкрустацией, достойный знати. Можно использовать за столами, у рабочих мест и в других местах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_RoyalStool.description>
+	<!-- EN: royal stool -->
+	<VFEE_RoyalStool.label>королевский табурет</VFEE_RoyalStool.label>
+	<!-- EN: A slender, modest slab with limited engravings on the sides. Steles have been used since ancient times to memorialize individuals, battles, and other important events.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_SteleSmall.description>Стройная, скромная плита с ограниченными гравировками по бокам. Стелы использовались с древности для увековечивания людей, битв и других важных событий.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_SteleSmall.description>
+	<!-- EN: small stele -->
+	<VFEE_SteleSmall.label>малая стела</VFEE_SteleSmall.label>
+	<!-- EN: A titanic, ornate chair, designed for a dignity-focused psycaster to sit and meditate. Reigning on a throne is a form of meditation that builds up psyfocus. For dignity psycasters, more impressive meditation thrones and thronerooms increase the rate of psyfocus gain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_StellicThrone.description>Титаническое, богато украшенное кресло, предназначенное для пси-кастера с достоинством, чтобы сидеть и медитировать. Восседание на троне — это форма медитации, которая накапливает психофокус. Для пси-кастеров с достоинством более впечатляющие медитационные троны и тронные залы увеличивают скорость набора психофокуса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_StellicThrone.description>
+	<!-- EN: stellic meditation throne -->
+	<VFEE_StellicThrone.label>стеллический медитационный трон</VFEE_StellicThrone.label>
+	<!-- EN: deactivates after: -->
+	<VFEE_Turret_StrikerTurret.comps.CompDestroyAfterDelay.countdownLabel>деактивируется через:</VFEE_Turret_StrikerTurret.comps.CompDestroyAfterDelay.countdownLabel>
+	<!-- EN: Ammo -->
+	<VFEE_Turret_StrikerTurret.comps.CompRefuelable.fuelGizmoLabel>Боеприпасы</VFEE_Turret_StrikerTurret.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots left -->
+	<VFEE_Turret_StrikerTurret.comps.CompRefuelable.fuelLabel>Осталось выстрелов</VFEE_Turret_StrikerTurret.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Cannot shoot: Out of shots -->
+	<VFEE_Turret_StrikerTurret.comps.CompRefuelable.outOfFuelMessage>Не может стрелять: закончились выстрелы</VFEE_Turret_StrikerTurret.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A redesigned cargo pod designed to bury stabilizing legs upon impact and deploy a powerful turret. Has a limited battery and ammunition pool, and will self-destruct if either run out or it is sufficiently damaged.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_Turret_StrikerTurret.description>Переработанная грузовая капсула, предназначенная при ударе закапывать стабилизирующие опоры и разворачивать мощную турель. Имеет ограниченный запас батареи и боеприпасов и самодетонирует, если то или другое закончится или она будет достаточно повреждена.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_Turret_StrikerTurret.description>
+	<!-- EN: striker turret -->
+	<VFEE_Turret_StrikerTurret.label>турель «страйкер»</VFEE_Turret_StrikerTurret.label>
+	<!-- EN: An unfinished organ.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEE_UnfinishedOrgan.description>Незаконченный орган.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEE_UnfinishedOrgan.description>
+	<!-- EN: unfinished organ -->
+	<VFEE_UnfinishedOrgan.label>незаконченный орган</VFEE_UnfinishedOrgan.label>
+	<!-- EN: A spacer-tech imperial gunship designed for transit between surface and orbit, or between moons of a planetary system. Equipped with a twin-linked autocannon for ground support, these armored shuttles often land in the middle of the battlefield to extract stranded troops.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEI_ArmoredShuttle.description>Имперский военный корабль с космическими технологиями, предназначенный для перелётов между поверхностью и орбитой или между лунами планетной системы. Оснащённый спаренной автопушкой для поддержки с земли, эти бронированные челноки часто садятся прямо посреди поля боя, чтобы эвакуировать застрявшие войска.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEI_ArmoredShuttle.description>
+	<!-- EN: armored shuttle -->
+	<VFEI_ArmoredShuttle.label>бронированный челнок</VFEI_ArmoredShuttle.label>
+	<!-- EN: A powerful, twin-linked autocannon.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFEI_TurretArmoredShuttle.description>Мощная спаренная автопушка.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFEI_TurretArmoredShuttle.description>
+	<!-- EN: double autocannon -->
+	<VFEI_TurretArmoredShuttle.label>спаренная автопушка</VFEI_TurretArmoredShuttle.label>
+	<!-- EN: double autocannon -->
+	<VFEI_TurretArmoredShuttle.verbs.Verb_Shoot.label>спаренная автопушка</VFEI_TurretArmoredShuttle.verbs.Verb_Shoot.label>
+	<!-- EN: A glorious, long and flowing robe embroidered with intricately complex decorative designs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt; -->
+	<VFE_Apparel_StellicRobe.description>Великолепное длинное развевающееся одеяние, вышитое сложными декоративными узорами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Empire&lt;/color&gt;&lt;/i&gt;</VFE_Apparel_StellicRobe.description>
+	<!-- EN: stellic robe -->
+	<VFE_Apparel_StellicRobe.label>стеллическое одеяние</VFE_Apparel_StellicRobe.label>
+</LanguageData>

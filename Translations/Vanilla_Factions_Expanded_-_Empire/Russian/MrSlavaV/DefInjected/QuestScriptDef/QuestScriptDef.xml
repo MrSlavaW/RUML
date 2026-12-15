@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: decidedToLeave-&gt;Your guests are leaving immediately, and will not remember this event fondly! -->
+	<VFEE_ArtExhibit.questContentRules.rulesStrings>decidedToLeave-&gt;Your guests are leaving immediately, and will not remember this event fondly!</VFEE_ArtExhibit.questContentRules.rulesStrings>
+	<!-- EN: lodgersLabel-&gt;noble -->
+	<VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings>lodgersLabel-&gt;noble</VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings>
+	<!-- EN: questName-&gt;[lodgerIndef] desires an Art Exhibit -->
+	<VFEE_ArtExhibit.questNameRules.rulesStrings>questName-&gt;[lodgerIndef] desires an Art Exhibit</VFEE_ArtExhibit.questNameRules.rulesStrings>
+	<!-- EN: rewardLetterLabel-&gt;Noble's gift -->
+	<VFEE_DelayedArtExhibitOutcome.questContentRules.rulesStrings>rewardLetterLabel-&gt;Noble's gift</VFEE_DelayedArtExhibitOutcome.questContentRules.rulesStrings>
+	<!-- EN: questDescription-&gt;A delayed reward for hosting the art exhibit. -->
+	<VFEE_DelayedArtExhibitOutcome.questDescriptionAndNameRules.rulesStrings>questDescription-&gt;A delayed reward for hosting the art exhibit.</VFEE_DelayedArtExhibitOutcome.questDescriptionAndNameRules.rulesStrings>
+	<!-- EN: questName-&gt;Art Exhibit delayed reward -->
+	<VFEE_DelayedArtExhibitOutcome.questNameRules.rulesStrings>questName-&gt;Art Exhibit delayed reward</VFEE_DelayedArtExhibitOutcome.questNameRules.rulesStrings>
+	<!-- EN: rewardLetterLabel-&gt;Noble's gift -->
+	<VFEE_DelayedGrandBallOutcome.questContentRules.rulesStrings>rewardLetterLabel-&gt;Noble's gift</VFEE_DelayedGrandBallOutcome.questContentRules.rulesStrings>
+	<!-- EN: questDescription-&gt;A delayed reward for hosting the grand ball. -->
+	<VFEE_DelayedGrandBallOutcome.questDescriptionAndNameRules.rulesStrings>questDescription-&gt;A delayed reward for hosting the grand ball.</VFEE_DelayedGrandBallOutcome.questDescriptionAndNameRules.rulesStrings>
+	<!-- EN: questName-&gt;Grand ball delayed reward -->
+	<VFEE_DelayedGrandBallOutcome.questNameRules.rulesStrings>questName-&gt;Grand ball delayed reward</VFEE_DelayedGrandBallOutcome.questNameRules.rulesStrings>
+	<!-- EN: questDescription-&gt; [asker_nameFull], a [asker_royalTitleInCurrentFaction] of the [asker_faction_name] has informed us about a deserter hideout near [colonyName].  Deserters are a group of ex-imperial soldiers and nobility who have decided to split away from the Great Hierarchy and adapt to the new, post-shattering life. They are considered public enemy number one.  Apparently, [siteFaction_pawnsPlural] have been raiding imperial convoys.  [asker_nameDef] is planning an aerial assault on the hideout, which is guarded by [enemiesCount] [enemiesLabel]. [asker_pronoun] wants you to provide [requiredPawnCount] soldiers to carry out the attack.  [asker_pronoun] will send a shuttle to pick up your fighters, bring them to the attack site, and take them home afterward. They will be fed and medically tended en-route.  Once the attack begins, you must defeat all enemies and turrets within [timeoutTime_duration].  [asker_nameDef] will send [alliesCount] of their personal guards and place them under your command. [asker_pronoun] will not be unhappy if they are killed. -->
+	<VFEE_DeserterHideout.questDescriptionRules.rulesStrings>questDescription-&gt; [asker_nameFull], a [asker_royalTitleInCurrentFaction] of the [asker_faction_name] has informed us about a deserter hideout near [colonyName].  Deserters are a group of ex-imperial soldiers and nobility who have decided to split away from the Great Hierarchy and adapt to the new, post-shattering life. They are considered public enemy number one.  Apparently, [siteFaction_pawnsPlural] have been raiding imperial convoys.  [asker_nameDef] is planning an aerial assault on the hideout, which is guarded by [enemiesCount] [enemiesLabel]. [asker_pronoun] wants you to provide [requiredPawnCount] soldiers to carry out the attack.  [asker_pronoun] will send a shuttle to pick up your fighters, bring them to the attack site, and take them home afterward. They will be fed and medically tended en-route.  Once the attack begins, you must defeat all enemies and turrets within [timeoutTime_duration].  [asker_nameDef] will send [alliesCount] of their personal guards and place them under your command. [asker_pronoun] will not be unhappy if they are killed.</VFEE_DeserterHideout.questDescriptionRules.rulesStrings>
+	<!-- EN: questName-&gt;The [bandit] [camp] -->
+	<VFEE_DeserterHideout.questNameRules.rulesStrings>questName-&gt;The [bandit] [camp]</VFEE_DeserterHideout.questNameRules.rulesStrings>
+	<!-- EN: lastOrNot(nobleCount==1)-&gt; -->
+	<VFEE_GrandBall.questContentRules.rulesStrings>lastOrNot(nobleCount==1)-&gt;</VFEE_GrandBall.questContentRules.rulesStrings>
+	<!-- EN: lodgersLabel-&gt;noble -->
+	<VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings>lodgersLabel-&gt;noble</VFEE_GrandBall.questDescriptionAndNameRules.rulesStrings>
+	<!-- EN: questName-&gt;[lodgerIndef] desires a grand ball -->
+	<VFEE_GrandBall.questNameRules.rulesStrings>questName-&gt;[lodgerIndef] desires a grand ball</VFEE_GrandBall.questNameRules.rulesStrings>
+	<!-- EN: lastOrNot(nobleCount==1)-&gt; -->
+	<VFEE_NobleVisit.questContentRules.rulesStrings>lastOrNot(nobleCount==1)-&gt;</VFEE_NobleVisit.questContentRules.rulesStrings>
+	<!-- EN: lodgersLabel-&gt;noble -->
+	<VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings>lodgersLabel-&gt;noble</VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings>
+	<!-- EN: questName(sameQuestsCount==0)-&gt;[asker_nameDef]’s visit -->
+	<VFEE_NobleVisit.questNameRules.rulesStrings>questName(sameQuestsCount==0)-&gt;[asker_nameDef]’s visit</VFEE_NobleVisit.questNameRules.rulesStrings>
+	<!-- EN: lastOrNot(nobleCount==1)-&gt; -->
+	<VFEE_Parade.questContentRules.rulesStrings>lastOrNot(nobleCount==1)-&gt;</VFEE_Parade.questContentRules.rulesStrings>
+	<!-- EN: lodgersLabel-&gt;noble -->
+	<VFEE_Parade.questDescriptionAndNameRules.rulesStrings>lodgersLabel-&gt;noble</VFEE_Parade.questDescriptionAndNameRules.rulesStrings>
+	<!-- EN: questName-&gt;High Stellarch Ascension -->
+	<VFEE_Parade.questNameRules.rulesStrings>questName-&gt;High Stellarch Ascension</VFEE_Parade.questNameRules.rulesStrings>
+	<!-- EN: questName-&gt;Absolver -->
+	<VFEE_Permit_CallAbsolver.questDescriptionAndNameRules.rulesStrings>questName-&gt;Absolver</VFEE_Permit_CallAbsolver.questDescriptionAndNameRules.rulesStrings>
+	<!-- EN: Absolver arrived -->
+	<VFEE_Permit_CallAbsolver.root.nodes.Letter.label.slateRef>Абсолвер прибыл</VFEE_Permit_CallAbsolver.root.nodes.Letter.label.slateRef>
+	<!-- EN: The absolver from [permitFaction_name] have arrived. A shuttle will come to collect them in [absolverDurationDays] days. -->
+	<VFEE_Permit_CallAbsolver.root.nodes.Letter.text.slateRef>Абсолверы из [permitFaction_name] прибыли. За ними прилетит челнок через [absolverDurationDays] дн.</VFEE_Permit_CallAbsolver.root.nodes.Letter.text.slateRef>
+	<!-- EN: Should depart on shuttle -->
+	<VFEE_Permit_CallAbsolver.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>Должен улететь на челноке</VFEE_Permit_CallAbsolver.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>
+	<!-- EN: Shuttle arrived -->
+	<VFEE_Permit_CallAbsolver.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>Челнок прибыл</VFEE_Permit_CallAbsolver.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>
+	<!-- EN: A shuttle has arrived to collect the absolver from [permitFaction_name]. -->
+	<VFEE_Permit_CallAbsolver.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>Прибыл челнок, чтобы забрать абсолвера из [permitFaction_name].</VFEE_Permit_CallAbsolver.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>
+	<!-- EN: Absolver died: {SUBJECT_definite} -->
+	<VFEE_Permit_CallAbsolver.root.nodes.absolverDestroyed.node.nodes.Letter.label.slateRef>Абсолвер погиб: {SUBJECT_definite}</VFEE_Permit_CallAbsolver.root.nodes.absolverDestroyed.node.nodes.Letter.label.slateRef>
+	<!-- EN: An absolver sent to you by [permitFaction_name] has died. A replacement has been issued -->
+	<VFEE_Permit_CallAbsolver.root.nodes.absolverDestroyed.node.nodes.Letter.text.slateRef>Абсолвер, отправленный вам от [permitFaction_name], погиб. Выдана замена</VFEE_Permit_CallAbsolver.root.nodes.absolverDestroyed.node.nodes.Letter.text.slateRef>
+	<!-- EN: questName-&gt;Techfriar -->
+	<VFEE_Permit_CallTechfriar.questDescriptionAndNameRules.rulesStrings>questName-&gt;Techfriar</VFEE_Permit_CallTechfriar.questDescriptionAndNameRules.rulesStrings>
+	<!-- EN: Techfriar arrived -->
+	<VFEE_Permit_CallTechfriar.root.nodes.Letter.label.slateRef>Технобрат прибыл</VFEE_Permit_CallTechfriar.root.nodes.Letter.label.slateRef>
+	<!-- EN: The techfriar from [permitFaction_name] have arrived. A shuttle will come to collect them in [techfriarDurationDays] days. -->
+	<VFEE_Permit_CallTechfriar.root.nodes.Letter.text.slateRef>Технобратья из [permitFaction_name] прибыли. За ними прилетит челнок через [techfriarDurationDays] дн.</VFEE_Permit_CallTechfriar.root.nodes.Letter.text.slateRef>
+	<!-- EN: Should depart on shuttle -->
+	<VFEE_Permit_CallTechfriar.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>Должен улететь на челноке</VFEE_Permit_CallTechfriar.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>
+	<!-- EN: Shuttle arrived -->
+	<VFEE_Permit_CallTechfriar.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>Челнок прибыл</VFEE_Permit_CallTechfriar.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>
+	<!-- EN: A shuttle has arrived to collect the techfriar from [permitFaction_name]. -->
+	<VFEE_Permit_CallTechfriar.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>Прибыл челнок, чтобы забрать технобрата из [permitFaction_name].</VFEE_Permit_CallTechfriar.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>
+	<!-- EN: Laborer died: {SUBJECT_definite} -->
+	<VFEE_Permit_CallTechfriar.root.nodes.techfriarDestroyed.node.nodes.Letter.label.slateRef>Работник погиб: {SUBJECT_definite}</VFEE_Permit_CallTechfriar.root.nodes.techfriarDestroyed.node.nodes.Letter.label.slateRef>
+	<!-- EN: A laborer sent to you by [permitFaction_name] has died. Your goodwill with [permitFaction_name] has fallen by [goodwillPenaltyPawn]. -->
+	<VFEE_Permit_CallTechfriar.root.nodes.techfriarDestroyed.node.nodes.Letter.text.slateRef>Работник, отправленный вам от [permitFaction_name], погиб. Ваше расположение к [permitFaction_name] снизилось на [goodwillPenaltyPawn].</VFEE_Permit_CallTechfriar.root.nodes.techfriarDestroyed.node.nodes.Letter.text.slateRef>
+</LanguageData>

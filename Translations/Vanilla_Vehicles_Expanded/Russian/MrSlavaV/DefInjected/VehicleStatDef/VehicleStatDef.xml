@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: The rate at which the car accelerate, in cells per second. Higher rate means the vehicle will accelerate to its maximum speed faster. This also affects deceleration rate, which is double the acceleration rate.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<AccelerationRate.description>Скорость, с которой автомобиль ускоряется, в ячейках в секунду. Более высокая скорость означает, что автомобиль будет быстрее разгоняться до максимальной скорости. Это также влияет на скорость замедления, которая вдвое превышает скорость ускорения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded&lt;/color&gt;&lt;/i&gt;</AccelerationRate.description>
+	<!-- EN: {0} c/s² -->
+	<AccelerationRate.formatString>{0} c/s²</AccelerationRate.formatString>
+	<!-- EN: Acceleration rate -->
+	<AccelerationRate.label>Скорость ускорения</AccelerationRate.label>
+</LanguageData>
