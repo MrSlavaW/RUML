@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: A large, sharp spike under tension, connected to a touch-activated trigger. If an animal touches the trigger, the spike springs forth and strikes it. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals do not sense these when calm, but they are quite obvious to humans and will be avoided by them.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt; -->
+	<VFET_AnimalTrap.description>Большой острый шип под натяжением, соединённый с чувствительным триггером. Если животное коснётся триггера, шип выскочит и ударит его. Поскольку он скрыт в окружающей местности, его нельзя размещать вплотную к другим ловушкам. Животные не замечают их, когда спокойны, но людям они довольно очевидны, и те будут их избегать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt;</VFET_AnimalTrap.description>
+	<!-- EN: animal trap -->
+	<VFET_AnimalTrap.label>животная ловушка</VFET_AnimalTrap.label>
+	<!-- EN: A full-body garment crafted using neolithic tools. While it may look primitive, it is very effective at insulating against cold temperatures. Provides slightly more protection than the standard tribalwear.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt; -->
+	<VFET_Apparel_TribalHeavy.description>Одежда на всё тело, изготовленная неолитическими инструментами. Хотя она может выглядеть примитивно, она очень эффективно защищает от холода. Даёт чуть больше защиты, чем стандартная племенная одежда.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt;</VFET_Apparel_TribalHeavy.description>
+	<!-- EN: heavy tribalwear -->
+	<VFET_Apparel_TribalHeavy.label>тяжёлая племенная одежда</VFET_Apparel_TribalHeavy.label>
+	<!-- EN: A torso-only garment crafted using neolithic tools. While it may look primitive, it is very effective at insulating against heat temperatures.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt; -->
+	<VFET_Apparel_TribalLight.description>Одежда только для торса, изготовленная неолитическими инструментами. Хотя она может выглядеть примитивно, она очень эффективно защищает от жары.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt;</VFET_Apparel_TribalLight.description>
+	<!-- EN: light tribalwear -->
+	<VFET_Apparel_TribalLight.label>лёгкая племенная одежда</VFET_Apparel_TribalLight.label>
+	<!-- EN: An upper-body garment crafted using neolithic tools. While it may look primitive, it is very effective at protecting against sharp and blunt damage. Provides little insulation.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt; -->
+	<VFET_Apparel_TribalWar.description>Одежда для верхней части тела, изготовленная неолитическими инструментами. Хотя она может выглядеть примитивно, она очень эффективно защищает от колющего и тупого урона. Даёт мало теплоизоляции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt;</VFET_Apparel_TribalWar.description>
+	<!-- EN: war tribalwear -->
+	<VFET_Apparel_TribalWar.label>военная племенная одежда</VFET_Apparel_TribalWar.label>
+	<!-- EN: A chunk of rock, carefully picked to have the highest smashing potential.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt; -->
+	<VFET_Chunk.description>Глыба камня, тщательно подобранная ради наибольшего потенциала дробления.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt;</VFET_Chunk.description>
+	<!-- EN: chunk -->
+	<VFET_Chunk.label>глыба</VFET_Chunk.label>
+	<!-- EN: rock -->
+	<VFET_Chunk.tools.rock.label>камень</VFET_Chunk.tools.rock.label>
+	<!-- EN: A neolithic-style floor painting depicting an artistic form. Increases in beauty as the colony tech level changes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt; -->
+	<VFET_FloorPainting.description>Напольная роспись в неолитическом стиле, изображающая художественную форму. Красота растёт по мере изменения технологического уровня колонии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt;</VFET_FloorPainting.description>
+	<!-- EN: floor painting -->
+	<VFET_FloorPainting.label>напольная роспись</VFET_FloorPainting.label>
+	<!-- EN: painting floor. -->
+	<VFET_FloorPainting.modExtensions.0.constructionSkillRequirement.reportStringOverride>расписывает пол.</VFET_FloorPainting.modExtensions.0.constructionSkillRequirement.reportStringOverride>
+	<!-- EN: Produces large amounts of heat and smoke, and burns out after a quadrum. The light from a large fire is visible from afar. As long as it’s burning outdoors, there is a higher chance of wild men wandering in, as well as raids. As with all heat sources, it must be placed indoors so it has a closed space to heat. Refuelable. Due to the size and instability of it, it may eject sparks around itself that may start a fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt; -->
+	<VFET_LargeFire.description>Выделяет большое количество тепла и дыма и сгорает через квадрум. Свет большого костра виден издалека. Пока он горит на улице, выше шанс, что забредут дикари, а также больше рейдов. Как и все источники тепла, его нужно размещать в помещении, чтобы у него было закрытое пространство для обогрева. Требуется топливо. Из-за размера и нестабильности он может выбрасывать вокруг себя искры, способные поджечь что-нибудь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt;</VFET_LargeFire.description>
+	<!-- EN: large fire -->
+	<VFET_LargeFire.label>большой костёр</VFET_LargeFire.label>
+	<!-- EN: A spot to think on, before a simple research bench can be constructed. Researchers work here to discover new things.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt; -->
+	<VFET_ResearchSpot.description>Место, чтобы подумать, прежде чем можно будет построить простую исследовательскую скамью. Здесь работают исследователи, открывая новое.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt;</VFET_ResearchSpot.description>
+	<!-- EN: research spot -->
+	<VFET_ResearchSpot.label>место для исследований</VFET_ResearchSpot.label>
+	<!-- EN: A spot on which to sit. Not very comfortable, and only marginally better than nothing. Can be used at tables, work stations, and elsewhere.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt; -->
+	<VFET_SittingSpot.description>Место, чтобы сесть. Не очень удобно и лишь немного лучше, чем ничего. Можно использовать у столов, рабочих мест и в других местах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt;</VFET_SittingSpot.description>
+	<!-- EN: sitting spot -->
+	<VFET_SittingSpot.label>место для сидения</VFET_SittingSpot.label>
+	<!-- EN: A sharpened wooden log. Can deal substantial damage, but is prone to breaking and deteriorates fast. Good at killing sanguophages.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt; -->
+	<VFET_Stake.description>Заточенное деревянное бревно. Может наносить существенный урон, но склонно ломаться и быстро портится. Хорошо подходит для убийства сангвофагов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt;</VFET_Stake.description>
+	<!-- EN: stake -->
+	<VFET_Stake.label>кол</VFET_Stake.label>
+	<!-- EN: point -->
+	<VFET_Stake.tools.point.label>остриё</VFET_Stake.tools.point.label>
+	<!-- EN: shaft -->
+	<VFET_Stake.tools.shaft.label>древко</VFET_Stake.tools.shaft.label>
+	<!-- EN: Throwspikes are short sticks sharpened on both sides. They take a while to throw, but can do reasonable damage when they hit. This weapon represents a bundle of throwspikes and can be thrown over and over.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt; -->
+	<VFET_Throwspikes.description>Метательные колья — короткие палки, заострённые с обеих сторон. Их бросать довольно долго, но при попадании они наносят разумный урон. Это оружие представляет собой связку метательных кольев, и его можно бросать снова и снова.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Tribals&lt;/color&gt;&lt;/i&gt;</VFET_Throwspikes.description>
+	<!-- EN: throwspikes -->
+	<VFET_Throwspikes.label>метательные колья</VFET_Throwspikes.label>
+	<!-- EN: limb -->
+	<VFET_Throwspikes.tools.limb.label>конечность</VFET_Throwspikes.tools.limb.label>
+	<!-- EN: throwspikes -->
+	<VFET_Throwspikes.verbs.Verb_Shoot.label>метательные колья</VFET_Throwspikes.verbs.Verb_Shoot.label>
+</LanguageData>

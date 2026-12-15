@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Default -->
+	<AM.AMSettings.Presets.Default>По умолчанию</AM.AMSettings.Presets.Default>
+	<!-- EN: Enables all features the mod has to offer -->
+	<AM.AMSettings.Presets.Default.Desc>Включает все функции, которые может предложить мод</AM.AMSettings.Presets.Default.Desc>
+	<!-- EN: No Lassos -->
+	<AM.AMSettings.Presets.NoLassos>Без арканов</AM.AMSettings.Presets.NoLassos>
+	<!-- EN: Everything is enabled except lassos. You can still craft and use lassos manually if you want but enemies will not spawn with or use lassos.  * Adds melee attack animations. * Adds melee weapon idle animations * Adds duels * Adds execution animations * Adds Unique Skills -->
+	<AM.AMSettings.Presets.NoLassos.Desc>Всё включено, кроме арканов. Вы всё равно можете крафтить и использовать арканы вручную, если хотите, но враги не будут появляться с арканами и не будут их использовать.  * Добавляет анимации атак ближнего боя. * Добавляет анимации простоя оружия ближнего боя * Добавляет дуэли * Добавляет анимации казней * Добавляет уникальные навыки</AM.AMSettings.Presets.NoLassos.Desc>
+	<!-- EN: Vanilla+ -->
+	<AM.AMSettings.Presets.VanillaPlus>Vanilla+</AM.AMSettings.Presets.VanillaPlus>
+	<!-- EN: Keeps things very close to vanilla combat. Your pawns will not use lassos unless you manually instruct them to. Your pawns can not do executions, ever. Enemies will never do executions or use lassos.  * Adds melee attack animations. * Adds melee weapon idle animations * Lassos can be used by friendly pawns, but must be equipped and triggered manually. -->
+	<AM.AMSettings.Presets.VanillaPlus.Desc>Сохраняет всё очень близким к ванильному бою. Ваши пешки не будут использовать арканы, если вы вручную не укажете им это. Ваши пешки никогда не смогут казнить. Враги никогда не будут казнить и не будут использовать арканы.  * Добавляет анимации атак ближнего боя. * Добавляет анимации простоя оружия ближнего боя * Арканы могут использовать дружественные пешки, но их нужно экипировать и запускать вручную.</AM.AMSettings.Presets.VanillaPlus.Desc>
+	<!-- EN: Animated Pawns Considered Invisible -->
+	<AM.AMSettings.Settings.AllowInvisiblePawns>Анимированные пешки считаются невидимыми</AM.AMSettings.Settings.AllowInvisiblePawns>
+	<!-- EN: When in an animation, such as an execution, pawns are considered invisible by all other pawns and turrets: they will not be actively targeted or shot at. This makes executions less risky. Note that pawns in animations can still take damage, such as from stray gunfire or explosions. -->
+	<AM.AMSettings.Settings.AllowInvisiblePawns.Desc>Когда пешка находится в анимации, например казни, все остальные пешки и турели считают её невидимой: её не будут активно обстреливать. Это делает казни менее рискованными. Обратите внимание, что пешки в анимациях всё равно могут получать урон, например от случайного огня или взрывов.</AM.AMSettings.Settings.AllowInvisiblePawns.Desc>
+	<!-- EN: Animals Can Be Executed -->
+	<AM.AMSettings.Settings.AnimalsCanBeExecuted>Животных можно казнить</AM.AMSettings.Settings.AnimalsCanBeExecuted>
+	<!-- EN: Allows animals to be executed. You are a bad person if you enable this. -->
+	<AM.AMSettings.Settings.AnimalsCanBeExecuted.Desc>Позволяет казнить животных. Вы плохой человек, если включите это.</AM.AMSettings.Settings.AnimalsCanBeExecuted.Desc>
+	<!-- EN: Always Animate Weapons -->
+	<AM.AMSettings.Settings.AnimateAtIdle>Всегда анимировать оружие</AM.AMSettings.Settings.AnimateAtIdle>
+	<!-- EN: If enabled, melee weapons are animated whenever they are held, such as when standing drafted or while moving in combat. If disabled, animations are limited to duels, special skills and executions.  &lt;b&gt;Leaving this enabled can have a large performance impact on densely populated maps. Please reload your save after changing this setting.&lt;/b&gt; -->
+	<AM.AMSettings.Settings.AnimateAtIdle.Desc>Если включено, оружие ближнего боя анимируется всякий раз, когда его держат, например, когда пешка стоит в боевой готовности или движется в бою. Если отключено, анимации ограничены дуэлями, особыми навыками и казнями.  &lt;b&gt;Оставление этой опции включённой может сильно повлиять на производительность на густонаселённых картах. Пожалуйста, перезагрузите сохранение после изменения этой настройки.&lt;/b&gt;</AM.AMSettings.Settings.AnimateAtIdle.Desc>
+	<!-- EN: Attack Pause Duration -->
+	<AM.AMSettings.Settings.AttackPauseDuration>Длительность паузы атаки</AM.AMSettings.Settings.AttackPauseDuration>
+	<!-- EN: When doing a regular melee attack, the animation will very briefly pause at the point when the weapon intersects the target. This lets you know whether an attack connected, as well as giving the hit a bit more visual &lt;i&gt;oomph&lt;/i&gt;. This setting changes the duration of that pause, or disables it entirely. This is a purely visual change and does not affect combat. -->
+	<AM.AMSettings.Settings.AttackPauseDuration.Desc>При обычной атаке ближнего боя анимация очень ненадолго приостанавливается в момент соприкосновения оружия с целью. Это позволяет понять, попало ли попадание, а также придаёт удару чуть больше визуальной &lt;i&gt;сочности&lt;/i&gt;. Эта настройка меняет длительность паузы или полностью отключает её. Это чисто визуальное изменение, на бой не влияет.</AM.AMSettings.Settings.AttackPauseDuration.Desc>
+	<!-- EN: Auto Execute -->
+	<AM.AMSettings.Settings.AutoExecute>Авто-казнь</AM.AMSettings.Settings.AutoExecute>
+	<!-- EN: If true, your pawns will automatically execute enemy pawns in combat, without your input. This may include opportunistically using their grappling hooks if the Auto Grapple setting is enabled.  This only changes the &lt;b&gt;default&lt;/b&gt; setting. It can also be configured on a per-pawn basis. -->
+	<AM.AMSettings.Settings.AutoExecute.Desc>Если истинно, ваши пешки будут автоматически казнить вражеских пешек в бою без вашего участия. Это может включать использование крюков-арканов при возможности, если включена настройка автоаркана.  Это меняет только настройку &lt;b&gt;по умолчанию&lt;/b&gt;. Её также можно настроить для каждой пешки отдельно.</AM.AMSettings.Settings.AutoExecute.Desc>
+	<!-- EN: Auto Lasso -->
+	<AM.AMSettings.Settings.AutoGrapple>Автоаркан</AM.AMSettings.Settings.AutoGrapple>
+	<!-- EN: If true, your colonists will automatically use their lassos against enemies.  This only changes the &lt;b&gt;default&lt;/b&gt; setting. It can also be configured on a per-pawn basis. -->
+	<AM.AMSettings.Settings.AutoGrapple.Desc>Если истинно, ваши колонисты будут автоматически использовать арканы против врагов.  Это меняет только настройку &lt;b&gt;по умолчанию&lt;/b&gt;. Её также можно настроить для каждой пешки отдельно.</AM.AMSettings.Settings.AutoGrapple.Desc>
+	<!-- EN: Execution Failure Chance (High Skill) -->
+	<AM.AMSettings.Settings.ChanceToFailMaxSkill>Шанс провала казни (высокий навык)</AM.AMSettings.Settings.ChanceToFailMaxSkill>
+	<!-- EN: The chance that an execution attempt will result in failure, stunning the attacking pawn and leaving them vulnerable for a short time. This is the chance when a pawn has 20 melee skill. Affects all pawns. -->
+	<AM.AMSettings.Settings.ChanceToFailMaxSkill.Desc>Шанс, что попытка казни закончится провалом, оглушив атакующую пешку и оставив её уязвимой на короткое время. Это шанс, когда у пешки 20 навыка ближнего боя. Влияет на всех пешек.</AM.AMSettings.Settings.ChanceToFailMaxSkill.Desc>
+	<!-- EN: Execution Failure Chance (Low Skill) -->
+	<AM.AMSettings.Settings.ChanceToFailMinSkill>Шанс провала казни (низкий навык)</AM.AMSettings.Settings.ChanceToFailMinSkill>
+	<!-- EN: The chance that an execution attempt will result in failure, stunning the attacking pawn and leaving them vulnerable for a short time. This is the chance when a pawn has 0 melee skill. Affects all pawns. -->
+	<AM.AMSettings.Settings.ChanceToFailMinSkill.Desc>Шанс, что попытка казни закончится провалом, оглушив атакующую пешку и оставив её уязвимой на короткое время. Это шанс, когда у пешки 0 навыка ближнего боя. Влияет на всех пешек.</AM.AMSettings.Settings.ChanceToFailMinSkill.Desc>
+	<!-- EN: Corpse Offset Mode -->
+	<AM.AMSettings.Settings.CorpseOffsetMode>Режим смещения трупов</AM.AMSettings.Settings.CorpseOffsetMode>
+	<!-- EN: In order for the animation to transition seamlessly to regular gameplay, execution animations leave the corpse of the victim in non-vanilla positions and rotations. This offset can be confusing however, because the corpse no longer occupies the center of the tile. &lt;b&gt;Note:&lt;/b&gt; The offset corpses are reset after a save-reload. -->
+	<AM.AMSettings.Settings.CorpseOffsetMode.Desc>Чтобы анимация бесшовно переходила в обычный геймплей, анимации казни оставляют труп жертвы в неванильных позициях и поворотах. Однако это смещение может сбивать с толку, потому что труп больше не занимает центр клетки. &lt;b&gt;Примечание:&lt;/b&gt; Смещённые трупы сбрасываются после сохранения и перезагрузки.</AM.AMSettings.Settings.CorpseOffsetMode.Desc>
+	<!-- EN: Draw Names In Animation -->
+	<AM.AMSettings.Settings.DrawNamesInAnimation>Рисовать имена в анимации</AM.AMSettings.Settings.DrawNamesInAnimation>
+	<!-- EN: If true, the name of pawns is drawn below them, just like in the base game. If false, the name is not drawn, for a more cinematic animation. -->
+	<AM.AMSettings.Settings.DrawNamesInAnimation.Desc>Если истинно, имя пешек рисуется под ними, как в базовой игре. Если ложно, имя не рисуется — для более кинематографичной анимации.</AM.AMSettings.Settings.DrawNamesInAnimation.Desc>
+	<!-- EN: Enable Executions -->
+	<AM.AMSettings.Settings.EnableExecutions>Включить казни</AM.AMSettings.Settings.EnableExecutions>
+	<!-- EN: Entirely enables or disables the execution system. Disabling this means that no pawns will ever be able to do executions, and the option is removed from the UI. -->
+	<AM.AMSettings.Settings.EnableExecutions.Desc>Полностью включает или отключает систему казней. Отключение означает, что никакие пешки никогда не смогут выполнять казни, и опция будет удалена из интерфейса.</AM.AMSettings.Settings.EnableExecutions.Desc>
+	<!-- EN: Enable Unique Skills -->
+	<AM.AMSettings.Settings.EnableUniqueSkills>Включить уникальные навыки</AM.AMSettings.Settings.EnableUniqueSkills>
+	<!-- EN: Enables or disables the Unique Skill system. Unique Skills are powerful attacks or abilities that are unlocked under certain conditions. Only your colonists can use these skills and they must be activated manually. See the Steam workshop page for more info. -->
+	<AM.AMSettings.Settings.EnableUniqueSkills.Desc>Включает или отключает систему уникальных навыков. Уникальные навыки — это мощные атаки или способности, открываемые при определённых условиях. Только ваши колонисты могут использовать эти навыки, и их нужно активировать вручную. Дополнительную информацию см. на странице Steam Workshop.</AM.AMSettings.Settings.EnableUniqueSkills.Desc>
+	<!-- EN: Enemies Can Perform Executions -->
+	<AM.AMSettings.Settings.EnemiesCanExecute>Враги могут выполнять казни</AM.AMSettings.Settings.EnemiesCanExecute>
+	<!-- EN: Can enemies perform execution animations? -->
+	<AM.AMSettings.Settings.EnemiesCanExecute.Desc>Могут ли враги выполнять анимации казни?</AM.AMSettings.Settings.EnemiesCanExecute.Desc>
+	<!-- EN: Enemies Can Lasso -->
+	<AM.AMSettings.Settings.EnemiesCanGrapple>Враги могут использовать аркан</AM.AMSettings.Settings.EnemiesCanGrapple>
+	<!-- EN: Can enemies use lassos (if they have any) to pull your colonists into melee range? -->
+	<AM.AMSettings.Settings.EnemiesCanGrapple.Desc>Могут ли враги использовать арканы (если они у них есть), чтобы притянуть ваших колонистов в зону ближнего боя?</AM.AMSettings.Settings.EnemiesCanGrapple.Desc>
+	<!-- EN: Execution Cooldown Factor (Enemy) -->
+	<AM.AMSettings.Settings.EnemyExecCooldownFactor>Фактор перезарядки казни (вражеский)</AM.AMSettings.Settings.EnemyExecCooldownFactor>
+	<!-- EN: This adjust the execution cooldown time for hostile pawns. Lower values decrease the cooldown. You can see the final cooldown time in the pawn's stats. -->
+	<AM.AMSettings.Settings.EnemyExecCooldownFactor.Desc>Настраивает время перезарядки казни для враждебных пешек. Более низкие значения уменьшают перезарядку. Итоговое время перезарядки можно увидеть в характеристиках пешки.</AM.AMSettings.Settings.EnemyExecCooldownFactor.Desc>
+	<!-- EN: Automatic Execution Average Interval (Friendly) -->
+	<AM.AMSettings.Settings.ExecuteAttemptMTBSeconds>Средний интервал авто-казни (дружественный)</AM.AMSettings.Settings.ExecuteAttemptMTBSeconds>
+	<!-- EN: This is the average time, in seconds, at which friendly pawns will attempt to start an execution animation on the enemy they are currently fighting. For example, if this is set to 5 and your pawn is fighting in melee, an execution animation will be triggered on average after 5 seconds. This does not affect execution cooldown, which is a pawn-specific stat.  Lower values can greatly impact performance on populated maps. -->
+	<AM.AMSettings.Settings.ExecuteAttemptMTBSeconds.Desc>Среднее время в секундах, через которое дружественные пешки будут пытаться начать анимацию казни на враге, с которым они сейчас сражаются. Например, если установлено 5 и ваша пешка сражается в ближнем бою, анимация казни будет запускаться в среднем через 5 секунд. Это не влияет на перезарядку казни — это стат конкретной пешки.  Более низкие значения могут сильно повлиять на производительность на населённых картах.</AM.AMSettings.Settings.ExecuteAttemptMTBSeconds.Desc>
+	<!-- EN: Automatic Execution Average Interval (Enemy) -->
+	<AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy>Средний интервал авто-казни (вражеский)</AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy>
+	<!-- EN: This is the average time, in seconds, at which enemy pawns will attempt to start an execution animation on the target they are currently fighting. For example, if this is set to 5 and an enemy is fighting in melee, an execution animation will be triggered on average after 5 seconds. This does not affect execution cooldown, which is a pawn-specific stat.  Lower values can greatly impact performance on populated maps. -->
+	<AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy.Desc>Среднее время в секундах, через которое вражеские пешки будут пытаться начать анимацию казни на цели, с которой они сейчас сражаются. Например, если установлено 5 и враг сражается в ближнем бою, анимация казни будет запускаться в среднем через 5 секунд. Это не влияет на перезарядку казни — это стат конкретной пешки.  Более низкие значения могут сильно повлиять на производительность на населённых картах.</AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy.Desc>
+	<!-- EN: Execution Armor Strength -->
+	<AM.AMSettings.Settings.ExecutionArmorCoefficient>Сила брони при казнях</AM.AMSettings.Settings.ExecutionArmorCoefficient>
+	<!-- EN: A multiplier on the effectiveness of armor when calculating execution animation outcome. Lower values decrease the effect of armor on the outcome, higher values increase the strength of armor. Set to 0% to make armor be ignored. -->
+	<AM.AMSettings.Settings.ExecutionArmorCoefficient.Desc>Множитель эффективности брони при расчёте исхода анимации казни. Более низкие значения уменьшают влияние брони на исход, более высокие увеличивают силу брони. Установите 0%, чтобы броня игнорировалась.</AM.AMSettings.Settings.ExecutionArmorCoefficient.Desc>
+	<!-- EN: Execution Lethality Modifier -->
+	<AM.AMSettings.Settings.ExecutionLethalityModifier>Модификатор смертельности казней</AM.AMSettings.Settings.ExecutionLethalityModifier>
+	<!-- EN: A general modifier on the lethality of execution animations. Higher values make executions more lethal. Affects all pawns. -->
+	<AM.AMSettings.Settings.ExecutionLethalityModifier.Desc>Общий модификатор смертельности анимаций казни. Более высокие значения делают казни более смертоносными. Влияет на всех пешек.</AM.AMSettings.Settings.ExecutionLethalityModifier.Desc>
+	<!-- EN: Executions Can Destroy Body Parts -->
+	<AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts>Казни могут уничтожать части тела</AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts>
+	<!-- EN: If true, executions can destroy specific vital body parts, such as the heart or head. If false, the pawn is simply killed by 'magic' (no specific part takes damage) Note: if disabled, combat log generation does not work properly for the execution, and will give a default message: "&lt;i&gt;name was killed.&lt;/i&gt;" -->
+	<AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts.Desc>Если истинно, казни могут уничтожать конкретные жизненно важные части тела, такие как сердце или голова. Если ложно, пешка просто погибает от «магии» (конкретная часть не получает урона) Примечание: если отключено, журнал боя корректно не работает для казни и выдаст стандартное сообщение: "&lt;i&gt;имя было убито.&lt;/i&gt;"</AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts.Desc>
+	<!-- EN: Executions Are Non Lethal On Friendlies -->
+	<AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal>Казни союзников не смертельны</AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal>
+	<!-- EN: If enabled, execution animations on friendly pawns are always non-lethal regardless of other settings. Prisoners and slaves are considered friendly.  Useful when trying to stop a mental break or prisoner uprising without causing a bloodbath. -->
+	<AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal.Desc>Если включено, анимации казни на дружественных пешках всегда несмертельны независимо от других настроек. Заключённые и рабы считаются дружественными.  Полезно, когда нужно остановить психический срыв или восстание заключённых, не устраивая кровопролития.</AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal.Desc>
+	<!-- EN: Idle Animation Average Interval -->
+	<AM.AMSettings.Settings.FlavourMTB>Средний интервал анимаций простоя</AM.AMSettings.Settings.FlavourMTB>
+	<!-- EN: Pawns standing with their weapon out (such as when drafted) will sometimes play an animation where they swing their weapon about, flourish it etc. This option controls the average time, in seconds, between the occurrence of this animation. Set to 0 to disable the animations entirely. -->
+	<AM.AMSettings.Settings.FlavourMTB.Desc>Пешки, стоящие с оружием наготове (например, в боевой готовности), иногда играют анимацию, где они машут оружием, выделывают фигуры и т. п. Эта опция управляет средним временем в секундах между появлениями такой анимации. Установите 0, чтобы полностью отключить анимации.</AM.AMSettings.Settings.FlavourMTB.Desc>
+	<!-- EN: Friendly Duel Cooldown -->
+	<AM.AMSettings.Settings.FriendlyDuelCooldown>Перезарядка дружеской дуэли</AM.AMSettings.Settings.FriendlyDuelCooldown>
+	<!-- EN: The cooldown time, in seconds, after a friendly duel where a friendly duel cannot be started again. -->
+	<AM.AMSettings.Settings.FriendlyDuelCooldown.Desc>Время перезарядки в секундах после дружеской дуэли, в течение которого дружескую дуэль нельзя начать снова.</AM.AMSettings.Settings.FriendlyDuelCooldown.Desc>
+	<!-- EN: Execution Cooldown Factor (Friendly) -->
+	<AM.AMSettings.Settings.FriendlyExecCooldownFactor>Фактор перезарядки казни (дружественный)</AM.AMSettings.Settings.FriendlyExecCooldownFactor>
+	<!-- EN: This adjust the execution cooldown time for friendly pawns. Lower values decrease the cooldown. You can see the final cooldown time in the pawn's stats. -->
+	<AM.AMSettings.Settings.FriendlyExecCooldownFactor.Desc>Настраивает время перезарядки казни для дружественных пешек. Более низкие значения уменьшают перезарядку. Итоговое время перезарядки можно увидеть в характеристиках пешки.</AM.AMSettings.Settings.FriendlyExecCooldownFactor.Desc>
+	<!-- EN: Friendly Pawn Duel Ability Bonus -->
+	<AM.AMSettings.Settings.FriendlyPawnDuelBonus>Бонус способности к дуэлям дружественной пешки</AM.AMSettings.Settings.FriendlyPawnDuelBonus>
+	<!-- EN: Positive values act as a duel ability bonus for friendly pawns (including slaves), meaning that they will win duels more often. -->
+	<AM.AMSettings.Settings.FriendlyPawnDuelBonus.Desc>Положительные значения действуют как бонус способности к дуэлям дружественных пешек (включая рабов), то есть они будут выигрывать дуэли чаще.</AM.AMSettings.Settings.FriendlyPawnDuelBonus.Desc>
+	<!-- EN: Friendly Pawn Lethality Bonus -->
+	<AM.AMSettings.Settings.FriendlyPawnLethalityBonus>Бонус смертельности дружественной пешки</AM.AMSettings.Settings.FriendlyPawnLethalityBonus>
+	<!-- EN: Positive values act as a lethality bonus for friendly pawns (including slaves) in execution &amp; duel outcomes, meaning that they will be lethal more often. -->
+	<AM.AMSettings.Settings.FriendlyPawnLethalityBonus.Desc>Положительные значения действуют как бонус смертельности дружественных пешек (включая рабов) в исходах казней и дуэлей, то есть они будут смертоносны чаще.</AM.AMSettings.Settings.FriendlyPawnLethalityBonus.Desc>
+	<!-- EN: Global Animation Speed -->
+	<AM.AMSettings.Settings.GlobalAnimationSpeed>Общая скорость анимации</AM.AMSettings.Settings.GlobalAnimationSpeed>
+	<!-- EN: A modifier on the speed of all animations. Higher is faster. -->
+	<AM.AMSettings.Settings.GlobalAnimationSpeed.Desc>Модификатор скорости всех анимаций. Выше — быстрее.</AM.AMSettings.Settings.GlobalAnimationSpeed.Desc>
+	<!-- EN: Damage Effect -->
+	<AM.AMSettings.Settings.Gore_DamageEffect>Эффект урона</AM.AMSettings.Settings.Gore_DamageEffect>
+	<!-- EN: Enable or disable the damage affect in animations. The damage effect is normally a small, temporary puff of blood. -->
+	<AM.AMSettings.Settings.Gore_DamageEffect.Desc>Включить или отключить эффект урона в анимациях. Эффект урона — обычно небольшое временное облачко крови.</AM.AMSettings.Settings.Gore_DamageEffect.Desc>
+	<!-- EN: Blood (filth) -->
+	<AM.AMSettings.Settings.Gore_FloorBlood>Кровь (грязь)</AM.AMSettings.Settings.Gore_FloorBlood>
+	<!-- EN: Enable or disable the spawning of blood in animations. The blood is filth that must be cleaned up. Includes modded blood and mechanoid blood (oil). -->
+	<AM.AMSettings.Settings.Gore_FloorBlood.Desc>Включить или отключить появление крови в анимациях. Кровь — это грязь, которую нужно убирать. Включает модифицированную кровь и кровь механоидов (масло).</AM.AMSettings.Settings.Gore_FloorBlood.Desc>
+	<!-- EN: Automatic Lasso Average Interval (Friendly) -->
+	<AM.AMSettings.Settings.GrappleAttemptMTBSeconds>Средний интервал автоаркана (дружественный)</AM.AMSettings.Settings.GrappleAttemptMTBSeconds>
+	<!-- EN: This is the average time, in seconds, at which friendly pawns will attempt to use their lasso to pull an enemy into melee range. If their execution is off cooldown and Auto Execute is enabled, they will immediately execute the lassoed target too. -->
+	<AM.AMSettings.Settings.GrappleAttemptMTBSeconds.Desc>Среднее время в секундах, через которое дружественные пешки будут пытаться использовать аркан, чтобы притянуть врага в зону ближнего боя. Если их казнь не на перезарядке и авто-казнь включена, они тут же казнят заарканенную цель.</AM.AMSettings.Settings.GrappleAttemptMTBSeconds.Desc>
+	<!-- EN: Automatic Lasso Average Interval (Enemy) -->
+	<AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy>Средний интервал автоаркана (вражеский)</AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy>
+	<!-- EN: This is the average time, in seconds, at which enemy pawns will attempt to use their lasso to pull a target into melee range. If their execution is off cooldown and 'Enemies Can Perform Executions' is enabled, they will immediately execute the lassoed target too. -->
+	<AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy.Desc>Среднее время в секундах, через которое вражеские пешки будут пытаться использовать аркан, чтобы притянуть цель в зону ближнего боя. Если их казнь не на перезарядке и включена опция «Враги могут выполнять казни», они тут же казнят заарканенную цель.</AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy.Desc>
+	<!-- EN: Lasso Travel Speed -->
+	<AM.AMSettings.Settings.GrappleSpeed>Скорость перемещения аркана</AM.AMSettings.Settings.GrappleSpeed>
+	<!-- EN: Adjusts the speed &lt;b&gt;(not cooldown)&lt;/b&gt; of lassos, making it faster or slower to ensnare and pull in an enemy. Higher values make the lasso faster. Affects all pawns. -->
+	<AM.AMSettings.Settings.GrappleSpeed.Desc>Настраивает скорость &lt;b&gt;(не перезарядку)&lt;/b&gt; арканов, делая захват и подтягивание врага быстрее или медленнее. Более высокие значения делают аркан быстрее. Влияет на всех пешек.</AM.AMSettings.Settings.GrappleSpeed.Desc>
+	<!-- EN: Executions &amp; Duels -->
+	<AM.AMSettings.Settings.Header.Executions___Duels>Казни и дуэли</AM.AMSettings.Settings.Header.Executions___Duels>
+	<!-- EN: General -->
+	<AM.AMSettings.Settings.Header.General>Общее</AM.AMSettings.Settings.Header.General>
+	<!-- EN: Lasso -->
+	<AM.AMSettings.Settings.Header.Lasso>Аркан</AM.AMSettings.Settings.Header.Lasso>
+	<!-- EN: Other -->
+	<AM.AMSettings.Settings.Header.Other>Прочее</AM.AMSettings.Settings.Header.Other>
+	<!-- EN: Performance -->
+	<AM.AMSettings.Settings.Header.Performance>Производительность</AM.AMSettings.Settings.Header.Performance>
+	<!-- EN: Visuals -->
+	<AM.AMSettings.Settings.Header.Visuals>Визуал</AM.AMSettings.Settings.Header.Visuals>
+	<!-- EN: Lasso Commonality -->
+	<AM.AMSettings.Settings.LassoSpawnChance>Частота арканов</AM.AMSettings.Settings.LassoSpawnChance>
+	<!-- EN: This is the % chance for any &lt;b&gt;melee fighter&lt;/b&gt; pawn to spawn with a lasso equipped. Set this to 0% to disable natural lasso generation on pawns. -->
+	<AM.AMSettings.Settings.LassoSpawnChance.Desc>Шанс в %, что любая пешка с оружием &lt;b&gt;ближнего боя&lt;/b&gt; появится с экипированным арканом. Установите 0%, чтобы отключить естественную генерацию арканов у пешек.</AM.AMSettings.Settings.LassoSpawnChance.Desc>
+	<!-- EN: Max Duel Duration -->
+	<AM.AMSettings.Settings.MaxDuelDuration>Макс. длительность дуэли</AM.AMSettings.Settings.MaxDuelDuration>
+	<!-- EN: The maximum number of attacks in a duel. Just affects the duration of the animation, has no impact on the outcome of the duel. -->
+	<AM.AMSettings.Settings.MaxDuelDuration.Desc>Максимальное число атак в дуэли. Влияет только на длительность анимации, на исход дуэли не влияет.</AM.AMSettings.Settings.MaxDuelDuration.Desc>
+	<!-- EN: Max Building Fill For Lasso Drag -->
+	<AM.AMSettings.Settings.MaxFillPctForLasso>Макс. заполнение здания для перетаскивания арканом</AM.AMSettings.Settings.MaxFillPctForLasso>
+	<!-- EN: The maximum 'fill' percentage of a building that a pawn can be dragged through by a lasso. Lower values mean that pawns can &lt;b&gt;not&lt;/b&gt; be dragged through/over partial cover such as sand bags or embrasures. A value of 100% means that the lasso can pull pawns though/over anything except completely solid walls and buildings. -->
+	<AM.AMSettings.Settings.MaxFillPctForLasso.Desc>Максимальный процент «заполнения» здания, сквозь которое пешку можно протащить арканом. Более низкие значения означают, что пешек &lt;b&gt;нельзя&lt;/b&gt; будет тащить сквозь/поверх частичных укрытий, таких как мешки с песком или амбразуры. Значение 100% означает, что аркан может тянуть пешек сквозь/поверх всего, кроме полностью сплошных стен и зданий.</AM.AMSettings.Settings.MaxFillPctForLasso.Desc>
+	<!-- EN: Max Pawn Size -->
+	<AM.AMSettings.Settings.MaxLassoBodySize>Максимальный размер пешки</AM.AMSettings.Settings.MaxLassoBodySize>
+	<!-- EN: The maximum 'body size' that a pawn can have in order for it to be lassoed. For reference, here are some example body sizes: • Chicken: 0.3 • Human: 1 • Boomalope: 2 • Warg: 3 • Thrumbo: 4   Set to zero to disable the body size limit. -->
+	<AM.AMSettings.Settings.MaxLassoBodySize.Desc>Максимальный «размер тела», который пешка может иметь, чтобы её можно было заарканить. Для справки, вот примеры размеров тела: • Курица: 0.3 • Человек: 1 • Бумалоп: 2 • Варг: 3 • Тумбо: 4   Установите ноль, чтобы отключить ограничение размера тела.</AM.AMSettings.Settings.MaxLassoBodySize.Desc>
+	<!-- EN: Max Pawn Mass -->
+	<AM.AMSettings.Settings.MaxLassoMass>Максимальная масса пешки</AM.AMSettings.Settings.MaxLassoMass>
+	<!-- EN: The maximum mass that a pawn can have in order for it to be lassoed. The mass is measured in kilograms. You can check the mass of pawns in their Stat sheet. Set to zero to disable the mass limit. -->
+	<AM.AMSettings.Settings.MaxLassoMass.Desc>Максимальная масса, которую пешка может иметь, чтобы её можно было заарканить. Масса измеряется в килограммах. Массу пешек можно посмотреть в листе их характеристик. Установите ноль, чтобы отключить ограничение по массе.</AM.AMSettings.Settings.MaxLassoMass.Desc>
+	<!-- EN: Max Processing Threads -->
+	<AM.AMSettings.Settings.MaxProcessingThreads>Макс. потоков обработки</AM.AMSettings.Settings.MaxProcessingThreads>
+	<!-- EN: The maximum number of CPU threads to use when processing pawns for automatic executions &amp; lasso usage. If set to 0, the thread count is automatically determined based on your CPU, and if set to 1 then multi-threaded processing is disabled. Set to 1 if you experience error spam caused by a mod conflict, although it will decrease performance considerably. -->
+	<AM.AMSettings.Settings.MaxProcessingThreads.Desc>Максимальное число потоков CPU для обработки пешек при авто-казнях и использовании аркана. Если установлено 0, число потоков определяется автоматически по вашему CPU, а если установлено 1, многопоточная обработка отключена. Установите 1, если вы испытываете спам ошибок из-за конфликта модов, хотя это значительно снизит производительность.</AM.AMSettings.Settings.MaxProcessingThreads.Desc>
+	<!-- EN: Amount Skill Affects Execution Cooldown -->
+	<AM.AMSettings.Settings.MeleeSkillExecCooldownFactor>Влияние навыка на перезарядку казни</AM.AMSettings.Settings.MeleeSkillExecCooldownFactor>
+	<!-- EN: The amount that melee skill affects execution cooldown time. Higher melee skill means lower cooldown, changing this value increases or decreases the effect of melee skill. Set to 0% to disable melee skill as a factor.  Note: only affects friendly pawns. -->
+	<AM.AMSettings.Settings.MeleeSkillExecCooldownFactor.Desc>Насколько навык ближнего боя влияет на время перезарядки казни. Более высокий навык ближнего боя означает меньшую перезарядку; изменение этого значения усиливает или ослабляет влияние навыка ближнего боя. Установите 0%, чтобы отключить навык ближнего боя как фактор.  Примечание: влияет только на дружественных пешек.</AM.AMSettings.Settings.MeleeSkillExecCooldownFactor.Desc>
+	<!-- EN: Min Duel Duration -->
+	<AM.AMSettings.Settings.MinDuelDuration>Мин. длительность дуэли</AM.AMSettings.Settings.MinDuelDuration>
+	<!-- EN: The minimum number of attacks in a duel. Just affects the duration of the animation, has no impact on the outcome of the duel. -->
+	<AM.AMSettings.Settings.MinDuelDuration.Desc>Минимальное число атак в дуэли. Влияет только на длительность анимации, на исход дуэли не влияет.</AM.AMSettings.Settings.MinDuelDuration.Desc>
+	<!-- EN: Minimum Manipulation -->
+	<AM.AMSettings.Settings.MinManipulationToLasso>Минимальная манипуляция</AM.AMSettings.Settings.MinManipulationToLasso>
+	<!-- EN: The minimum Manipulation stat required to use a lasso. Affects all pawns. -->
+	<AM.AMSettings.Settings.MinManipulationToLasso.Desc>Минимальный стат манипуляции, требуемый для использования аркана. Влияет на всех пешек.</AM.AMSettings.Settings.MinManipulationToLasso.Desc>
+	<!-- EN: Minimum Melee Skill -->
+	<AM.AMSettings.Settings.MinMeleeSkillToLasso>Минимальный навык ближнего боя</AM.AMSettings.Settings.MinMeleeSkillToLasso>
+	<!-- EN: The minumum melee skill required to use a lasso. Affects all pawns. -->
+	<AM.AMSettings.Settings.MinMeleeSkillToLasso.Desc>Минимальный навык ближнего боя, требуемый для использования аркана. Влияет на всех пешек.</AM.AMSettings.Settings.MinMeleeSkillToLasso.Desc>
+	<!-- EN: Move Animation Speed -->
+	<AM.AMSettings.Settings.MoveAnimSpeedCoef>Скорость анимаций движения</AM.AMSettings.Settings.MoveAnimSpeedCoef>
+	<!-- EN: Changes the speed of the movement animations. Higher values increase the speed. This is just a visual change, it obviously doesn't change the pawn's movement speed. -->
+	<AM.AMSettings.Settings.MoveAnimSpeedCoef.Desc>Изменяет скорость анимаций движения. Более высокие значения увеличивают скорость. Это чисто визуальное изменение и, очевидно, не меняет скорость движения пешки.</AM.AMSettings.Settings.MoveAnimSpeedCoef.Desc>
+	<!-- EN: Multithreaded Matrix Calculations -->
+	<AM.AMSettings.Settings.MultithreadedMatrixCalculations>Многопоточные матричные вычисления</AM.AMSettings.Settings.MultithreadedMatrixCalculations>
+	<!-- EN: When enabled, multiple CPU threads are used to calculate complex matrix transformation needed for animations. The number of threads is given by the Max Processing Threads setting. -->
+	<AM.AMSettings.Settings.MultithreadedMatrixCalculations.Desc>Когда включено, несколько потоков CPU используются для расчёта сложных матричных преобразований, нужных для анимаций. Число потоков задаётся настройкой «Макс. потоков обработки».</AM.AMSettings.Settings.MultithreadedMatrixCalculations.Desc>
+	<!-- EN: Duel Normal Distribution -->
+	<AM.AMSettings.Settings.NormalDist>Нормальное распределение дуэли</AM.AMSettings.Settings.NormalDist>
+	<!-- EN: Higher values make duel outcomes less dependent on duel ability and more on randomness, lower values make the outcome more dependent on duel ability and less on randomness.  Technical: This is the standard deviation used in the duel outcome normal distribution curve. -->
+	<AM.AMSettings.Settings.NormalDist.Desc>Более высокие значения делают исход дуэли менее зависимым от способности к дуэлям и более зависимым от случайности, более низкие делают исход более зависимым от способности к дуэлям и менее от случайности.  Технически: это стандартное отклонение, используемое в кривой нормального распределения исхода дуэли.</AM.AMSettings.Settings.NormalDist.Desc>
+	<!-- EN: Offscreen Culling -->
+	<AM.AMSettings.Settings.OffscreenCulling>Отсечение вне экрана</AM.AMSettings.Settings.OffscreenCulling>
+	<!-- EN: When enabled, offscreen animations are not drawn to save time and increase FPS. This option is only here in case there are unexpected bugs related to this culling. -->
+	<AM.AMSettings.Settings.OffscreenCulling.Desc>Когда включено, анимации вне экрана не рисуются, чтобы экономить время и увеличивать FPS. Эта опция существует только на случай неожиданных багов, связанных с этим отсечением.</AM.AMSettings.Settings.OffscreenCulling.Desc>
+	<!-- EN: Scan Tick Interval -->
+	<AM.AMSettings.Settings.ScanTickInterval>Интервал сканирования (тики)</AM.AMSettings.Settings.ScanTickInterval>
+	<!-- EN: The number of ticks between scanning all pawns on the map for automatic execution/duel/lasso opportunities. Higher values can increase FPS at the cost of less responsiveness. -->
+	<AM.AMSettings.Settings.ScanTickInterval.Desc>Число тиков между сканированием всех пешек на карте на предмет возможностей авто-казни/дуэли/аркана. Более высокие значения могут увеличить FPS ценой меньшей отзывчивости.</AM.AMSettings.Settings.ScanTickInterval.Desc>
+	<!-- EN: Send Anonymous Patch Statistics -->
+	<AM.AMSettings.Settings.SendStatistics>Отправлять анонимную статистику патчей</AM.AMSettings.Settings.SendStatistics>
+	<!-- EN: When a mod is missing a patch (that allows the melee weapons to do animations), the ID of said mod is anonymously logged to let this mod's author know that a patch is needed. The &lt;b&gt;only&lt;/b&gt; information logged is: mod ID, mod name, weapon count. You can opt out of this functionality by disabling this option. Note: logging does not occur the first time you run the game with this mod. -->
+	<AM.AMSettings.Settings.SendStatistics.Desc>Когда у мода отсутствует патч (позволяющий оружию ближнего боя делать анимации), ID этого мода анонимно логируется, чтобы сообщить автору этого мода о необходимости патча. Логируется &lt;b&gt;только&lt;/b&gt; следующее: ID мода, название мода, число оружий. Вы можете отказаться от этой функции, отключив эту опцию. Примечание: логирование не происходит при первом запуске игры с этим модом.</AM.AMSettings.Settings.SendStatistics.Desc>
+	<!-- EN: Show Execution Outcome Text -->
+	<AM.AMSettings.Settings.ShowExecutionMotes>Показывать текст исхода казни</AM.AMSettings.Settings.ShowExecutionMotes>
+	<!-- EN: Enables or disables the text popup that shows the outcome of an execution (i.e. injure, down or kill) when an execution animation plays. -->
+	<AM.AMSettings.Settings.ShowExecutionMotes.Desc>Включает или отключает всплывающий текст, показывающий исход казни (то есть ранение, выведение из строя или убийство), когда играет анимация казни.</AM.AMSettings.Settings.ShowExecutionMotes.Desc>
+	<!-- EN: Show Hands -->
+	<AM.AMSettings.Settings.ShowHands>Показывать руки</AM.AMSettings.Settings.ShowHands>
+	<!-- EN: Should pawn hands be displayed holding melee weapons? -->
+	<AM.AMSettings.Settings.ShowHands.Desc>Показывать ли руки пешек, держащие оружие ближнего боя?</AM.AMSettings.Settings.ShowHands.Desc>
+	<!-- EN: Increase Animation Speed When Attacks Are Fast -->
+	<AM.AMSettings.Settings.SpeedUpAttackAnims>Ускорять анимации при быстрых атаках</AM.AMSettings.Settings.SpeedUpAttackAnims>
+	<!-- EN: If enabled, the speed of melee attack animations will be automatically increased to match the pawn's melee speed. If false, the attack animation speed will never change however the animation may be interrupted by the next attack animation starting before the last one ended. This is a purely visual change and does not affect combat. -->
+	<AM.AMSettings.Settings.SpeedUpAttackAnims.Desc>Если включено, скорость анимаций атак ближнего боя будет автоматически увеличена, чтобы соответствовать скорости ближнего боя пешки. Если отключено, скорость анимации атаки никогда не изменится, но анимация может быть прервана началом следующей анимации атаки до окончания предыдущей. Это чисто визуальное изменение, на бой не влияет.</AM.AMSettings.Settings.SpeedUpAttackAnims.Desc>
+	<!-- EN: Weapon Trail Color -->
+	<AM.AMSettings.Settings.TrailColor>Цвет следа оружия</AM.AMSettings.Settings.TrailColor>
+	<!-- EN: The base color of weapon trails. If you set the alpha to 0, trails will be disabled. -->
+	<AM.AMSettings.Settings.TrailColor.Desc>Базовый цвет следов оружия. Если установить альфу в 0, следы будут отключены.</AM.AMSettings.Settings.TrailColor.Desc>
+	<!-- EN: Weapon Trail Length -->
+	<AM.AMSettings.Settings.TrailLengthScale>Длина следа оружия</AM.AMSettings.Settings.TrailLengthScale>
+	<!-- EN: A multiplier on the length of weapon trails. If 0%, trails are disabled. -->
+	<AM.AMSettings.Settings.TrailLengthScale.Desc>Множитель длины следов оружия. При 0% следы отключены.</AM.AMSettings.Settings.TrailLengthScale.Desc>
+	<!-- EN: Show Warning Before Executing Friendly -->
+	<AM.AMSettings.Settings.WarnOfFriendlyExecution>Предупреждать перед казнью союзника</AM.AMSettings.Settings.WarnOfFriendlyExecution>
+	<!-- EN: Prevents you from accidentally executing a friendly pawn by requiring you to hold the [Shift] key when selecting a friendly pawn for execution. -->
+	<AM.AMSettings.Settings.WarnOfFriendlyExecution.Desc>Не даёт случайно казнить дружественную пешку, требуя удерживать клавишу [Shift] при выборе дружественной пешки для казни.</AM.AMSettings.Settings.WarnOfFriendlyExecution.Desc>
+	<!-- EN: Individual Animation Settings -->
+	<AM.AMSettings.Settings.animSettings>Индивидуальные настройки анимаций</AM.AMSettings.Settings.animSettings>
+	<!-- EN: Animation -->
+	<AM.Animation>Анимация</AM.Animation>
+	<!-- EN: {Pawn} is dead -->
+	<AM.Error.Duel.Dead>{Pawn} мёртв</AM.Error.Duel.Dead>
+	<!-- EN: {Pawn} is downed -->
+	<AM.Error.Duel.Down>{Pawn} выведен из строя</AM.Error.Duel.Down>
+	<!-- EN: Int.Error: {Error} -->
+	<AM.Error.Duel.Internal>Внутр. ошибка: {Error}</AM.Error.Duel.Internal>
+	<!-- EN: {Pawn} does not have a valid melee weapon -->
+	<AM.Error.Duel.MissingWeapon>У {Pawn} нет годного оружия ближнего боя</AM.Error.Duel.MissingWeapon>
+	<!-- EN: The weapon(s) these pawns are carrying cannot be used to duel with. -->
+	<AM.Error.Duel.NoAnim>Оружие, которое несут эти пешки, нельзя использовать для дуэли.</AM.Error.Duel.NoAnim>
+	<!-- EN: These melee weapons cannot be used to duel -->
+	<AM.Error.Duel.NoAnim.Short>Это оружие ближнего боя нельзя использовать для дуэли</AM.Error.Duel.NoAnim.Short>
+	<!-- EN: {0} cannot reach {1} to start a duel -->
+	<AM.Error.Duel.NoPath>{0} не может добраться до {1}, чтобы начать дуэль</AM.Error.Duel.NoPath>
+	<!-- EN: {Pawn} cannot be dueled right now -->
+	<AM.Error.Duel.NotSpawned>{Pawn} сейчас нельзя вызвать на дуэль</AM.Error.Duel.NotSpawned>
+	<!-- EN: {Pawn} is not available -->
+	<AM.Error.Duel.NotSpawned.Short>{Pawn} недоступен</AM.Error.Duel.NotSpawned.Short>
+	<!-- EN: {0}'s duel is on cooldown -->
+	<AM.Error.Duel.OnCooldown>Дуэль {0} на перезарядке</AM.Error.Duel.OnCooldown>
+	<!-- EN: {0} got tired of waiting for {1} to arrive to their duel, and called it off. -->
+	<AM.Error.Duel.WaitedTooLong>{0} устал(а) ждать, пока {1} придёт на дуэль, и отменил(а) её.</AM.Error.Duel.WaitedTooLong>
+	<!-- EN: {Exec} use their fists for execution: {Additional}. -->
+	<AM.Error.Exec.BadFists>{Exec} будет использовать кулаки для казни: {Additional}.</AM.Error.Exec.BadFists>
+	<!-- EN: Cannot use their fists for execution -->
+	<AM.Error.Exec.BadFists.Short>Нельзя использовать кулаки для казни</AM.Error.Exec.BadFists.Short>
+	<!-- EN: {Target} is not a valid target. -->
+	<AM.Error.Exec.BadRace>{Target} не является допустимой целью.</AM.Error.Exec.BadRace>
+	<!-- EN: {Target} is not a valid target -->
+	<AM.Error.Exec.BadRace.Short>{Target} не является допустимой целью</AM.Error.Exec.BadRace.Short>
+	<!-- EN: {Exec} has no weapon and cannot use their fists: {Additional} -->
+	<AM.Error.Exec.CannotFist>У {Exec} нет оружия, и он не может использовать кулаки: {Additional}</AM.Error.Exec.CannotFist>
+	<!-- EN: {Exec} cannot use their fists -->
+	<AM.Error.Exec.CannotFist.Short>{Exec} не может использовать кулаки</AM.Error.Exec.CannotFist.Short>
+	<!-- EN: {Exec}'s execution is on cooldown -->
+	<AM.Error.Exec.Cooldown>Казнь {Exec} на перезарядке</AM.Error.Exec.Cooldown>
+	<!-- EN: Execution on cooldown -->
+	<AM.Error.Exec.Cooldown.Short>Казнь на перезарядке</AM.Error.Exec.Cooldown.Short>
+	<!-- EN: {Exec} is dead -->
+	<AM.Error.Exec.Dead>{Exec} мёртв</AM.Error.Exec.Dead>
+	<!-- EN: {Target} is dead -->
+	<AM.Error.Exec.DeadTarget>{Target} мёртв</AM.Error.Exec.DeadTarget>
+	<!-- EN: {Exec} is downed -->
+	<AM.Error.Exec.Downed>{Exec} выведен из строя</AM.Error.Exec.Downed>
+	<!-- EN: {Target} is downed. Downed pawns cannot be executed. -->
+	<AM.Error.Exec.DownedTarget>{Target} выведен из строя. Выведенных из строя пешек нельзя казнить.</AM.Error.Exec.DownedTarget>
+	<!-- EN: {Target} is downed -->
+	<AM.Error.Exec.DownedTarget.Short>{Target} выведен из строя</AM.Error.Exec.DownedTarget.Short>
+	<!-- EN: Cannot execute: {0} -->
+	<AM.Error.Exec.FloatMenu>Нельзя казнить: {0}</AM.Error.Exec.FloatMenu>
+	<!-- EN: {Target} cannot be executed right now -->
+	<AM.Error.Exec.InAnimation>{Target} сейчас нельзя казнить</AM.Error.Exec.InAnimation>
+	<!-- EN: Int.Error: {Error} -->
+	<AM.Error.Exec.Internal>Внутр. ошибка: {Error}</AM.Error.Exec.Internal>
+	<!-- EN: {Exec} cannot perform any execution animations using their {Weapon}. This is probably due to a lack of melee skill or because all animations are disabled in the mod settings. -->
+	<AM.Error.Exec.NoAnims>{Exec} не может выполнить ни одну анимацию казни своим {Weapon}. Вероятно, это из-за недостатка навыка ближнего боя или потому, что все анимации отключены в настройках мода.</AM.Error.Exec.NoAnims>
+	<!-- EN: No animations available -->
+	<AM.Error.Exec.NoAnims.Short>Нет доступных анимаций</AM.Error.Exec.NoAnims.Short>
+	<!-- EN: {Exec} cannot reach {Target} by walking, and their lasso is unavailable or unusable. -->
+	<AM.Error.Exec.NoPath>{Exec} не может добраться до {Target} пешком, а его аркан недоступен или непригоден.</AM.Error.Exec.NoPath>
+	<!-- EN: No path to target -->
+	<AM.Error.Exec.NoPath.Short>Нет пути к цели</AM.Error.Exec.NoPath.Short>
+	<!-- EN: There is not enough space to perform any execution animation here -->
+	<AM.Error.Exec.NoSpace>Здесь недостаточно места, чтобы выполнить какую-либо анимацию казни</AM.Error.Exec.NoSpace>
+	<!-- EN: Not enough space -->
+	<AM.Error.Exec.NoSpace.Short>Недостаточно места</AM.Error.Exec.NoSpace.Short>
+	<!-- EN: {Target} is not adjacent to {Exec}, and cannot be lassoed or walked to. -->
+	<AM.Error.Exec.NoWalk>{Target} не находится рядом с {Exec}, и его нельзя ни заарканить, ни подойти к нему.</AM.Error.Exec.NoWalk>
+	<!-- EN: {Target} cannot be reached -->
+	<AM.Error.Exec.NoWalk.Short>До {Target} нельзя добраться</AM.Error.Exec.NoWalk.Short>
+	<!-- EN: {Exec} is not wielding a valid melee weapon -->
+	<AM.Error.Exec.NoWeapon>{Exec} не держит годного оружия ближнего боя</AM.Error.Exec.NoWeapon>
+	<!-- EN: No melee weapon -->
+	<AM.Error.Exec.NoWeapon.Short>Нет оружия ближнего боя</AM.Error.Exec.NoWeapon.Short>
+	<!-- EN: {Exec} cannot execute anyone right now -->
+	<AM.Error.Exec.SelfInAnimation>{Exec} сейчас не может никого казнить</AM.Error.Exec.SelfInAnimation>
+	<!-- EN: {Exec} is stunned -->
+	<AM.Error.Exec.Stunned>{Exec} оглушён</AM.Error.Exec.Stunned>
+	<!-- EN: {Target} is already in melee range -->
+	<AM.Error.Grapple.AlreadyAtTarget>{Target} уже в зоне ближнего боя</AM.Error.Grapple.AlreadyAtTarget>
+	<!-- EN: {Target} is already being lassoed -->
+	<AM.Error.Grapple.AlreadyTarget>{Target} уже заарканен</AM.Error.Grapple.AlreadyTarget>
+	<!-- EN: Already being lassoed -->
+	<AM.Error.Grapple.AlreadyTarget.Short>Уже заарканен</AM.Error.Grapple.AlreadyTarget.Short>
+	<!-- EN: {Target} is not a valid lasso target. -->
+	<AM.Error.Grapple.BadRace>{Target} не является допустимой целью для аркана.</AM.Error.Grapple.BadRace>
+	<!-- EN: {Target} is not a valid lasso target -->
+	<AM.Error.Grapple.BadRace.Short>{Target} не является допустимой целью для аркана</AM.Error.Grapple.BadRace.Short>
+	<!-- EN: {Grappler}'s lasso is on cooldown -->
+	<AM.Error.Grapple.Cooldown>Аркан {Grappler} на перезарядке</AM.Error.Grapple.Cooldown>
+	<!-- EN: Lasso on cooldown -->
+	<AM.Error.Grapple.Cooldown.Short>Аркан на перезарядке</AM.Error.Grapple.Cooldown.Short>
+	<!-- EN: {Grappler} is dead -->
+	<AM.Error.Grapple.Dead>{Grappler} мёртв</AM.Error.Grapple.Dead>
+	<!-- EN: {Target} is dead -->
+	<AM.Error.Grapple.DeadTarget>{Target} мёртв</AM.Error.Grapple.DeadTarget>
+	<!-- EN: {Grappler} is downed -->
+	<AM.Error.Grapple.Downed>{Grappler} выведен из строя</AM.Error.Grapple.Downed>
+	<!-- EN: Cannot lasso: {0} -->
+	<AM.Error.Grapple.FloatMenu>Нельзя заарканить: {0}</AM.Error.Grapple.FloatMenu>
+	<!-- EN: {Target} cannot be lassoed right now -->
+	<AM.Error.Grapple.InAnimation>{Target} сейчас нельзя заарканить</AM.Error.Grapple.InAnimation>
+	<!-- EN: Int.Error: {Error} -->
+	<AM.Error.Grapple.Internal>Внутр. ошибка: {Error}</AM.Error.Grapple.Internal>
+	<!-- EN: {Grappler} does not have the required manipulation to use their lasso -->
+	<AM.Error.Grapple.Manipulation>У {Grappler} недостаточно манипуляции, чтобы использовать аркан</AM.Error.Grapple.Manipulation>
+	<!-- EN: Not enough manipulation -->
+	<AM.Error.Grapple.Manipulation.Short>Недостаточно манипуляции</AM.Error.Grapple.Manipulation.Short>
+	<!-- EN: {Target} is too heavy for {Grappler} to lasso -->
+	<AM.Error.Grapple.Mass>{Target} слишком тяжёл для {Grappler}, чтобы его заарканить</AM.Error.Grapple.Mass>
+	<!-- EN: {Target} is too heavy -->
+	<AM.Error.Grapple.Mass.Short>{Target} слишком тяжёл</AM.Error.Grapple.Mass.Short>
+	<!-- EN: No line of sight -->
+	<AM.Error.Grapple.MissingLOS>Нет прямой видимости</AM.Error.Grapple.MissingLOS>
+	<!-- EN: There is no free spot around {Grappler} to drag {Target} to -->
+	<AM.Error.Grapple.NoDest>Вокруг {Grappler} нет свободного места, куда можно притащить {Target}</AM.Error.Grapple.NoDest>
+	<!-- EN: No free spot around {Grappler} -->
+	<AM.Error.Grapple.NoDest.Short>Нет свободного места вокруг {Grappler}</AM.Error.Grapple.NoDest.Short>
+	<!-- EN: {Grappler} cannot lasso right now -->
+	<AM.Error.Grapple.SelfInAnimation>{Grappler} сейчас не может использовать аркан</AM.Error.Grapple.SelfInAnimation>
+	<!-- EN: {Target} is too large for {Grappler} to lasso -->
+	<AM.Error.Grapple.Size>{Target} слишком велик для {Grappler}, чтобы его заарканить</AM.Error.Grapple.Size>
+	<!-- EN: {Target} is too large -->
+	<AM.Error.Grapple.Size.Short>{Target} слишком велик</AM.Error.Grapple.Size.Short>
+	<!-- EN: {Grappler} does not have the required melee skill ({MeleeSkill}) to use their lasso -->
+	<AM.Error.Grapple.SkillIssue>У {Grappler} недостаточно навыка ближнего боя ({MeleeSkill}), чтобы использовать аркан</AM.Error.Grapple.SkillIssue>
+	<!-- EN: Not enough melee skill -->
+	<AM.Error.Grapple.SkillIssue.Short>Недостаточно навыка ближнего боя</AM.Error.Grapple.SkillIssue.Short>
+	<!-- EN: {Grappler} is stunned -->
+	<AM.Error.Grapple.Stunned>{Grappler} оглушён</AM.Error.Grapple.Stunned>
+	<!-- EN: {Target} is out of reach of {Grappler}'s lasso -->
+	<AM.Error.Grapple.TooFar>{Target} вне досягаемости аркана {Grappler}</AM.Error.Grapple.TooFar>
+	<!-- EN: Too far away -->
+	<AM.Error.Grapple.TooFar.Short>Слишком далеко</AM.Error.Grapple.TooFar.Short>
+	<!-- EN: Execute {0} -->
+	<AM.Exec.FloatMenu>Казнить {0}</AM.Exec.FloatMenu>
+	<!-- EN: (lasso) -->
+	<AM.Exec.FloatMenu.Lasso>(аркан)</AM.Exec.FloatMenu.Lasso>
+	<!-- EN: Perform an execution animation on {1}. Possible outcomes based on weapon, melee skill, armor, mod settings etc: {2} -->
+	<AM.Exec.FloatMenu.Tip>Выполнить анимацию казни на {1}. Возможные исходы в зависимости от оружия, навыка ближнего боя, брони, настроек мода и т. д.: {2}</AM.Exec.FloatMenu.Tip>
+	<!-- EN: (walk to target) -->
+	<AM.Exec.FloatMenu.Walk>(подойти к цели)</AM.Exec.FloatMenu.Walk>
+	<!-- EN: Downed -->
+	<AM.ExecutionOutcome.Downed>Выведен из строя</AM.ExecutionOutcome.Downed>
+	<!-- EN: Failed! -->
+	<AM.ExecutionOutcome.Failed>Провал!</AM.ExecutionOutcome.Failed>
+	<!-- EN: Injured -->
+	<AM.ExecutionOutcome.Injured>Ранен</AM.ExecutionOutcome.Injured>
+	<!-- EN: Killed -->
+	<AM.ExecutionOutcome.Killed>Убит</AM.ExecutionOutcome.Killed>
+	<!-- EN: {0}'s current job cannot be interrupted -->
+	<AM.Gizmos.DuelSpot.StartDuel.CannotInterrupt>Текущую работу {0} нельзя прервать</AM.Gizmos.DuelSpot.StartDuel.CannotInterrupt>
+	<!-- EN: Manually start a duel between two friendly pawns with valid weapons. Prisoners cannot participate.  This is a friendly duel, nobody will be hurt. -->
+	<AM.Gizmos.DuelSpot.StartDuel.Desc>Вручную начать дуэль между двумя дружественными пешками с годным оружием. Заключённые участвовать не могут.  Это дружеская дуэль, никто не пострадает.</AM.Gizmos.DuelSpot.StartDuel.Desc>
+	<!-- EN: An unexpected error caused the duel to not be able to be started. Please send logs to the mod author. -->
+	<AM.Gizmos.DuelSpot.StartDuel.FailedToStart>Неожиданная ошибка не позволила начать дуэль. Пожалуйста, отправьте логи автору мода.</AM.Gizmos.DuelSpot.StartDuel.FailedToStart>
+	<!-- EN: Select a pawn to duel -->
+	<AM.Gizmos.DuelSpot.StartDuel.FloatMenuTitle>Выберите пешку для дуэли</AM.Gizmos.DuelSpot.StartDuel.FloatMenuTitle>
+	<!-- EN: The duel spot is forbidden -->
+	<AM.Gizmos.DuelSpot.StartDuel.Forbidden>Место дуэли запрещено</AM.Gizmos.DuelSpot.StartDuel.Forbidden>
+	<!-- EN: The duel spot is currently in use -->
+	<AM.Gizmos.DuelSpot.StartDuel.InUse>Место дуэли сейчас занято</AM.Gizmos.DuelSpot.StartDuel.InUse>
+	<!-- EN: {0}'s weapon cannot be used to duel {1}, their weapons are incompatible (must be long weapons, not short) -->
+	<AM.Gizmos.DuelSpot.StartDuel.IncompatWeapon>Оружие {0} нельзя использовать для дуэли с {1}, их оружие несовместимо (нужно длинное оружие, не короткое)</AM.Gizmos.DuelSpot.StartDuel.IncompatWeapon>
+	<!-- EN: Start duel -->
+	<AM.Gizmos.DuelSpot.StartDuel.Label>Начать дуэль</AM.Gizmos.DuelSpot.StartDuel.Label>
+	<!-- EN: {0} does not have a valid melee weapon (must be long weapon, not short) -->
+	<AM.Gizmos.DuelSpot.StartDuel.MissingWeapon>У {0} нет годного оружия ближнего боя (нужно длинное оружие, не короткое)</AM.Gizmos.DuelSpot.StartDuel.MissingWeapon>
+	<!-- EN: {0} cannot reach the duel spot -->
+	<AM.Gizmos.DuelSpot.StartDuel.NoPath>{0} не может добраться до места дуэли</AM.Gizmos.DuelSpot.StartDuel.NoPath>
+	<!-- EN: {0} cannot do a friendly duel for another {2} seconds -->
+	<AM.Gizmos.DuelSpot.StartDuel.OnCooldown>{0} не сможет участвовать в дружеской дуэли ещё {2} секунд</AM.Gizmos.DuelSpot.StartDuel.OnCooldown>
+	<!-- EN: Toggle visibility -->
+	<AM.Gizmos.DuelSpot.ToggleVisibility>Переключить видимость</AM.Gizmos.DuelSpot.ToggleVisibility>
+	<!-- EN: Makes this duel spot invisible, or shows it again. Warning: it really is invisible! Don't forget where you put it down or you may struggle to find it again... -->
+	<AM.Gizmos.DuelSpot.ToggleVisibility.Desc>Делает это место дуэли невидимым или показывает его снова. Предупреждение: оно действительно невидимо! Не забудьте, куда вы его поставили, иначе найти его будет трудно...</AM.Gizmos.DuelSpot.ToggleVisibility.Desc>
+	<!-- EN: Lasso {0} -->
+	<AM.Grapple.FloatMenu>Заарканить {0}</AM.Grapple.FloatMenu>
+	<!-- EN: Use a lasso to pull {1} towards {0}. This does not harm {1}. -->
+	<AM.Grapple.FloatMenu.Tip>Использовать аркан, чтобы притянуть {1} к {0}. Вреда {1} это не причинит.</AM.Grapple.FloatMenu.Tip>
+	<!-- EN: Use a lasso to pull {1} towards {0}. This does not harm {1}, but it does put them into melee/execution range. -->
+	<AM.Grapple.FloatMenu.TipEnemy>Использовать аркан, чтобы притянуть {1} к {0}. Вреда {1} это не причинит, но введёт его в зону ближнего боя/казни.</AM.Grapple.FloatMenu.TipEnemy>
+	<!-- EN: Loading Melee Animation -->
+	<AM.LoadingText>Загрузка Melee Animation</AM.LoadingText>
+	<!-- EN: Epicguru's Melee Animation -->
+	<AM.ModTitle>Melee Animation от Epicguru</AM.ModTitle>
+	<!-- EN: The invisibilty optimization has been disabled by the Melee Animation mod due to visual bugs. -->
+	<AM.Patch.OptDisabled>Оптимизация невидимости была отключена модом Melee Animation из-за визуальных ошибок.</AM.Patch.OptDisabled>
+	<!-- EN: Down -->
+	<AM.ProbReport.Down>Вывести из строя</AM.ProbReport.Down>
+	<!-- EN: Fail -->
+	<AM.ProbReport.Fail>Провал</AM.ProbReport.Fail>
+	<!-- EN: Injure -->
+	<AM.ProbReport.Injure>Ранение</AM.ProbReport.Injure>
+	<!-- EN: Kill -->
+	<AM.ProbReport.Kill>Убить</AM.ProbReport.Kill>
+	<!-- EN: The skill is already active. -->
+	<AM.Skill.AlreadyActive>Навык уже активен.</AM.Skill.AlreadyActive>
+	<!-- EN: Target invalid state. -->
+	<AM.Skill.BadTargetState>Недопустимое состояние цели.</AM.Skill.BadTargetState>
+	<!-- EN: Missing required weapon. -->
+	<AM.Skill.BadWeapon>Отсутствует требуемое оружие.</AM.Skill.BadWeapon>
+	<!-- EN: Can't cast {0}: {1} -->
+	<AM.Skill.CantCast>Нельзя применить {0}: {1}</AM.Skill.CantCast>
+	<!-- EN: Can't cast {0} on {1} right now. -->
+	<AM.Skill.CantCastGeneric>Нельзя применить {0} на {1} сейчас.</AM.Skill.CantCastGeneric>
+	<!-- EN: Cast unique skill '{0}' on {1} -->
+	<AM.Skill.Cast>Применить уникальный навык «{0}» на {1}</AM.Skill.Cast>
+	<!-- EN: Melee level {0} is below required level {1}. -->
+	<AM.Skill.Gilgamesh.LowMelee>Навык ближнего боя {0} ниже требуемого уровня {1}.</AM.Skill.Gilgamesh.LowMelee>
+	<!-- EN: Psylink level {0} is below required level {1}. -->
+	<AM.Skill.Gilgamesh.LowPsy>Уровень псилинка {0} ниже требуемого уровня {1}.</AM.Skill.Gilgamesh.LowPsy>
+	<!-- EN: On cooldown for {0} seconds. -->
+	<AM.Skill.OnCooldown>На перезарядке ещё {0} секунд.</AM.Skill.OnCooldown>
+	<!-- EN: On cooldown for {0} seconds (because of recent execution). -->
+	<AM.Skill.OnCooldownExec>На перезарядке ещё {0} секунд (из-за недавней казни).</AM.Skill.OnCooldownExec>
+	<!-- EN: Base Value: {0} -->
+	<AM.Stats.BaseValue>Базовое значение: {0}</AM.Stats.BaseValue>
+	<!-- EN: Consciousness ({0}) Effect: {1} -->
+	<AM.Stats.ConsciousnessOffset>Эффект сознания ({0}): {1}</AM.Stats.ConsciousnessOffset>
+	<!-- EN: duel ability -->
+	<AM.Stats.DuelAbility>способность к дуэлям</AM.Stats.DuelAbility>
+	<!-- EN: Hostile Pawn Multiplier (from mod settings): x{0} -->
+	<AM.Stats.EnemyCoef>Множитель враждебной пешки (из настроек мода): x{0}</AM.Stats.EnemyCoef>
+	<!-- EN: Friendly Pawn Multiplier (from mod settings): x{0} -->
+	<AM.Stats.FriendlyCoef>Множитель дружественной пешки (из настроек мода): x{0}</AM.Stats.FriendlyCoef>
+	<!-- EN: Friendly Pawn Bonus (from mod settings): {0} -->
+	<AM.Stats.FriendlyPawnBonus>Бонус дружественной пешки (из настроек мода): {0}</AM.Stats.FriendlyPawnBonus>
+	<!-- EN: Global {0} Multiplier (from mod settings): {1} -->
+	<AM.Stats.GlobalCoef>Общий множитель {0} (из настроек мода): {1}</AM.Stats.GlobalCoef>
+	<!-- EN: lethality -->
+	<AM.Stats.Lethality>смертельность</AM.Stats.Lethality>
+	<!-- EN: Manipulation ({0}) Effect: {1} -->
+	<AM.Stats.ManipulationOffset>Эффект манипуляции ({0}): {1}</AM.Stats.ManipulationOffset>
+	<!-- EN: Melee Skill ({0}) Effect: {1} -->
+	<AM.Stats.MeleeSkillOffset>Эффект навыка ближнего боя ({0}): {1}</AM.Stats.MeleeSkillOffset>
+	<!-- EN: No Melee Weapon Equipped: {0} -->
+	<AM.Stats.NoWeapon>Оружие ближнего боя не экипировано: {0}</AM.Stats.NoWeapon>
+	<!-- EN: Melee Skill Multiplier: x{0} -->
+	<AM.Stats.SkillCoef>Множитель навыка ближнего боя: x{0}</AM.Stats.SkillCoef>
+	<!-- EN: Weapon DPS ({0}) Effect: {1} -->
+	<AM.Stats.WeaponDPSCoef>Эффект DPS оружия ({0}): {1}</AM.Stats.WeaponDPSCoef>
+	<!-- EN: Weapon Damage Type ({0}) Effect: {1} -->
+	<AM.Stats.WeaponDamageTypeOffset>Эффект типа урона оружия ({0}): {1}</AM.Stats.WeaponDamageTypeOffset>
+	<!-- EN: Right-click to set an option back to its default value. -->
+	<SimpleSettings.ClickToReset>Щёлкните правой кнопкой, чтобы вернуть параметр к значению по умолчанию.</SimpleSettings.ClickToReset>
+	<!-- EN: Preset: -->
+	<SimpleSettings.Preset>Пресет:</SimpleSettings.Preset>
+	<!-- EN: Custom -->
+	<SimpleSettings.Preset.Custom>Особый</SimpleSettings.Preset.Custom>
+</LanguageData>

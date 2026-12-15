@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Running now, but the save was made without them. Most mods can join a game already going, but not all. -->
+	<UIRethemedSaves_AddedColumnTip>Запущены сейчас, но сохранение было сделано без них. Большинство модов можно добавить в уже идущую игру, но не все.</UIRethemedSaves_AddedColumnTip>
+	<!-- EN: {0} autosaves -->
+	<UIRethemedSaves_Autosaves>Автосохранений: {0}</UIRethemedSaves_Autosaves>
+	<!-- EN: The game's autosaves of this colony. Click to collapse. -->
+	<UIRethemedSaves_AutosavesCloseTip>Автосохранения игры этой колонии. Щёлкните, чтобы свернуть.</UIRethemedSaves_AutosavesCloseTip>
+	<!-- EN: The game's autosaves of this colony. Click to open. -->
+	<UIRethemedSaves_AutosavesOpenTip>Автосохранения игры этой колонии. Щёлкните, чтобы открыть.</UIRethemedSaves_AutosavesOpenTip>
+	<!-- EN: {0} backup {1} -->
+	<UIRethemedSaves_BackupName>{0}, резервная копия {1}</UIRethemedSaves_BackupName>
+	<!-- EN: Backups -->
+	<UIRethemedSaves_Backups>Резервные копии</UIRethemedSaves_Backups>
+	<!-- EN: Bring back this save as it was before it was saved over. It comes back as a new save beside this one. -->
+	<UIRethemedSaves_BackupsTip>Вернуть это сохранение в том виде, в каком оно было до перезаписи. Оно возвращается как новое сохранение рядом с этим.</UIRethemedSaves_BackupsTip>
+	<!-- EN: The game can't be saved right now. -->
+	<UIRethemedSaves_CantSaveNow>Игру сейчас нельзя сохранить.</UIRethemedSaves_CantSaveNow>
+	<!-- EN: Clear -->
+	<UIRethemedSaves_ClearPicks>Очистить</UIRethemedSaves_ClearPicks>
+	<!-- EN: Unpick every save. -->
+	<UIRethemedSaves_ClearPicksTip>Снять выбор со всех сохранений.</UIRethemedSaves_ClearPicksTip>
+	<!-- EN: Colonies -->
+	<UIRethemedSaves_Colonies>Колонии</UIRethemedSaves_Colonies>
+	<!-- EN: Colonists -->
+	<UIRethemedSaves_Colonists>Колонисты</UIRethemedSaves_Colonists>
+	<!-- EN: Colony -->
+	<UIRethemedSaves_ColonyCard>Колония</UIRethemedSaves_ColonyCard>
+	<!-- EN: Delete the category {0} and the {1} saves in it? This can't be undone. -->
+	<UIRethemedSaves_ConfirmDeleteFolder>Удалить категорию {0} и {1} сохранений в ней? Действие нельзя отменить.</UIRethemedSaves_ConfirmDeleteFolder>
+	<!-- EN: Delete the {0} picked saves? This can't be undone. -->
+	<UIRethemedSaves_ConfirmDeletePicked>Удалить выбранные сохранения ({0})? Действие нельзя отменить.</UIRethemedSaves_ConfirmDeletePicked>
+	<!-- EN: Copied the pictures and notes of {0} saves from RimSaves. -->
+	<UIRethemedSaves_Copied>Скопированы изображения и заметки {0} сохранений из RimSaves.</UIRethemedSaves_Copied>
+	<!-- EN: Copied the pictures and notes of {0} saves from RimSaves. {1} files couldn't be copied. The log says why. -->
+	<UIRethemedSaves_CopiedSome>Скопированы изображения и заметки {0} сохранений из RimSaves. Файлов, которые не удалось скопировать: {1}. Причина указана в журнале.</UIRethemedSaves_CopiedSome>
+	<!-- EN: Don't copy -->
+	<UIRethemedSaves_CopyNo>Не копировать</UIRethemedSaves_CopyNo>
+	<!-- EN: Copy save -->
+	<UIRethemedSaves_CopySave>Копировать сохранение</UIRethemedSaves_CopySave>
+	<!-- EN: RimSaves' folder holds pictures and notes for {0} saves. Copy them to this mod's own folder so those saves keep them?  This mod keeps its own from now on, and RimSaves' folder is left as it is. This is asked once here. The mod's settings can ask again. -->
+	<UIRethemedSaves_CopyText>Папка RimSaves содержит изображения и заметки для сохранений {0}. Копировать их в собственную папку этого мода, чтобы эти сохранения их сохранили? С этого момента мод хранит свои собственные, а папка RimSaves остаётся как есть. Здесь об этом спрашивают один раз. В настройках мода можно спросить снова.</UIRethemedSaves_CopyText>
+	<!-- EN: From RimSaves -->
+	<UIRethemedSaves_CopyTitle>Из RimSaves</UIRethemedSaves_CopyTitle>
+	<!-- EN: Copy them -->
+	<UIRethemedSaves_CopyYes>Копировать их</UIRethemedSaves_CopyYes>
+	<!-- EN: Copying RimSaves' pictures and notes -->
+	<UIRethemedSaves_Copying>Копирование изображений и заметок RimSaves</UIRethemedSaves_Copying>
+	<!-- EN: {0} saves, {1} -->
+	<UIRethemedSaves_CountNote>Сохранений: {0}, {1}</UIRethemedSaves_CountNote>
+	<!-- EN: Default -->
+	<UIRethemedSaves_DefaultFolder>По умолчанию</UIRethemedSaves_DefaultFolder>
+	<!-- EN: The Default category is always there. It can't be renamed or deleted. -->
+	<UIRethemedSaves_DefaultStays>Категория «По умолчанию» есть всегда. Её нельзя переименовать или удалить.</UIRethemedSaves_DefaultStays>
+	<!-- EN: Delete category -->
+	<UIRethemedSaves_DeleteFolder>Удалить категорию</UIRethemedSaves_DeleteFolder>
+	<!-- EN: Delete this category and every save in it. It asks first. -->
+	<UIRethemedSaves_DeleteFolderTip>Удалить эту категорию и каждое сохранение в ней. Сначала будет задан вопрос.</UIRethemedSaves_DeleteFolderTip>
+	<!-- EN: Delete -->
+	<UIRethemedSaves_DeletePicked>Удалить</UIRethemedSaves_DeletePicked>
+	<!-- EN: Delete every picked save. It asks first. -->
+	<UIRethemedSaves_DeletePickedTip>Удалить каждое выбранное сохранение. Сначала будет задан вопрос.</UIRethemedSaves_DeletePickedTip>
+	<!-- EN: Delete save -->
+	<UIRethemedSaves_DeleteSave>Удалить сохранение</UIRethemedSaves_DeleteSave>
+	<!-- EN: Details -->
+	<UIRethemedSaves_Details>Сведения</UIRethemedSaves_Details>
+	<!-- EN: Difficulty -->
+	<UIRethemedSaves_Difficulty>Сложность</UIRethemedSaves_Difficulty>
+	<!-- EN: Last events -->
+	<UIRethemedSaves_EventsCard>Последние события</UIRethemedSaves_EventsCard>
+	<!-- EN: Faction -->
+	<UIRethemedSaves_Faction>Фракция</UIRethemedSaves_Faction>
+	<!-- EN: Category -->
+	<UIRethemedSaves_Folder>Категория</UIRethemedSaves_Folder>
+	<!-- EN: The category that's open. New saves go in it. Click to open another, or to make, rename or delete one. -->
+	<UIRethemedSaves_FolderButtonTip>Открытая категория. Новые сохранения помещаются в неё. Щёлкните, чтобы открыть другую категорию или создать, переименовать либо удалить категорию.</UIRethemedSaves_FolderButtonTip>
+	<!-- EN: There's already a category called {0}. -->
+	<UIRethemedSaves_FolderExists>Категория с именем {0} уже существует.</UIRethemedSaves_FolderExists>
+	<!-- EN: A category's name can be {0} letters long at most. -->
+	<UIRethemedSaves_FolderNameLong>Длина имени категории — не более {0} букв.</UIRethemedSaves_FolderNameLong>
+	<!-- EN: Categories -->
+	<UIRethemedSaves_Folders>Категории</UIRethemedSaves_Folders>
+	<!-- EN: {0} found -->
+	<UIRethemedSaves_Found>{0} найдено</UIRethemedSaves_Found>
+	<!-- EN: Game -->
+	<UIRethemedSaves_GameCard>Игра</UIRethemedSaves_GameCard>
+	<!-- EN: Date -->
+	<UIRethemedSaves_GameDate>Дата</UIRethemedSaves_GameDate>
+	<!-- EN: Close this and don't load the save. Escape does the same. -->
+	<UIRethemedSaves_GoBackTip>Закрыть это и не загружать сохранение. Escape делает то же.</UIRethemedSaves_GoBackTip>
+	<!-- EN: {0} saves -->
+	<UIRethemedSaves_HistoryCount>Сохранений: {0}</UIRethemedSaves_HistoryCount>
+	<!-- EN: Click to pick this save. -->
+	<UIRethemedSaves_HistoryPickTip>Щёлкните, чтобы выбрать это сохранение.</UIRethemedSaves_HistoryPickTip>
+	<!-- EN: {0} of {1} -->
+	<UIRethemedSaves_HistoryPlace>{0} из {1}</UIRethemedSaves_HistoryPlace>
+	<!-- EN: Ideoligion -->
+	<UIRethemedSaves_Ideo>Идеология</UIRethemedSaves_Ideo>
+	<!-- EN: Up and down pick the save above or below. Loading, Enter loads the picked save. Delete deletes it, and asks first. -->
+	<UIRethemedSaves_ListKeysTip>Стрелки вверх и вниз выбирают сохранение выше или ниже. При загрузке Enter загружает выбранное сохранение. Delete удаляет его, сначала спросив.</UIRethemedSaves_ListKeysTip>
+	<!-- EN: Load the save with the mods running now. Enter does the same. -->
+	<UIRethemedSaves_LoadAnywayTip>Загрузить сохранение с модами, запущенными сейчас. Enter делает то же.</UIRethemedSaves_LoadAnywayTip>
+	<!-- EN: Turn on the save's mods in the save's order and restart the game with them. It asks first. -->
+	<UIRethemedSaves_LoadSaveModsTip>Включить моды сохранения в порядке сохранения и перезапустить с ними игру. Сначала будет задан вопрос.</UIRethemedSaves_LoadSaveModsTip>
+	<!-- EN: Load game -->
+	<UIRethemedSaves_LoadTitle>Загрузить игру</UIRethemedSaves_LoadTitle>
+	<!-- EN: The message boxes its windows open -->
+	<UIRethemedSaves_MessagesPart>Всплывающие сообщения его окон</UIRethemedSaves_MessagesPart>
+	<!-- EN: The mods mismatch window -->
+	<UIRethemedSaves_MismatchPart>Окно несоответствия модов</UIRethemedSaves_MismatchPart>
+	<!-- EN: The save was made with them, but they aren't running now. What they added to the game may be lost when the save loads. -->
+	<UIRethemedSaves_MissingColumnTip>Сохранение было сделано с ними, но сейчас они не запущены. То, что они добавили в игру, может потеряться при загрузке сохранения.</UIRethemedSaves_MissingColumnTip>
+	<!-- EN: This mod is loaded now, but the save was made without it. Most mods can join a game already going, but not all. -->
+	<UIRethemedSaves_ModAddedTip>Этот мод запущен сейчас, но сохранение было сделано без него. Большинство модов можно добавить в уже идущую игру, но не все.</UIRethemedSaves_ModAddedTip>
+	<!-- EN: It's installed but turned off. {0} turns it back on. -->
+	<UIRethemedSaves_ModInstalled>Он установлен, но отключён. {0} включает его обратно.</UIRethemedSaves_ModInstalled>
+	<!-- EN: This save was made with this mod, but it isn't loaded now. What it added to the game may be lost when the save loads. -->
+	<UIRethemedSaves_ModMissingTip>Это сохранение было сделано с этим модом, но сейчас он не загружен. То, что он добавил в игру, может потеряться при загрузке сохранения.</UIRethemedSaves_ModMissingTip>
+	<!-- EN: This mod is in another place in the order than when the save was made. -->
+	<UIRethemedSaves_ModMovedTip>Этот мод находится в другом месте порядка, чем при создании сохранения.</UIRethemedSaves_ModMovedTip>
+	<!-- EN: UI Rethemed - Saves -->
+	<UIRethemedSaves_ModName>UI Rethemed - Saves</UIRethemedSaves_ModName>
+	<!-- EN: It isn't installed, so it can't be turned back on until it is. -->
+	<UIRethemedSaves_ModNotInstalled>Он не установлен, поэтому его нельзя включить обратно, пока он не будет установлен.</UIRethemedSaves_ModNotInstalled>
+	<!-- EN: Mods -->
+	<UIRethemedSaves_Mods>Моды</UIRethemedSaves_Mods>
+	<!-- EN: Same as now -->
+	<UIRethemedSaves_ModsSame>Как сейчас</UIRethemedSaves_ModsSame>
+	<!-- EN: Same mods as now -->
+	<UIRethemedSaves_ModsSameRow>Те же моды, что и сейчас</UIRethemedSaves_ModsSameRow>
+	<!-- EN: This save was made with the mods running now, in the same order, so it loads without a word about mods. -->
+	<UIRethemedSaves_ModsSameTip>Это сохранение было сделано с модами, запущенными сейчас, в том же порядке, поэтому загружается без замечаний о модах.</UIRethemedSaves_ModsSameTip>
+	<!-- EN: +{0} more -->
+	<UIRethemedSaves_MoreColonists>+{0} ещё</UIRethemedSaves_MoreColonists>
+	<!-- EN: +{0} more -->
+	<UIRethemedSaves_MoreMods>+{0} ещё</UIRethemedSaves_MoreMods>
+	<!-- EN: Move every picked save to another category. -->
+	<UIRethemedSaves_MovePickedTip>Переместить каждое выбранное сохранение в другую категорию.</UIRethemedSaves_MovePickedTip>
+	<!-- EN: Move to -->
+	<UIRethemedSaves_MoveTo>Переместить в</UIRethemedSaves_MoveTo>
+	<!-- EN: Moved {0} saves to {1}. -->
+	<UIRethemedSaves_Moved>Перемещено сохранений: {0} в {1}.</UIRethemedSaves_Moved>
+	<!-- EN: In the save and running now, but in another place in the order. Most mods don't mind the order, but some must load before or after others. -->
+	<UIRethemedSaves_MovedChipTip>Есть в сохранении и запущен сейчас, но в другом месте порядка. Большинство модов не чувствительны к порядку, но некоторые должны загружаться раньше или позже других.</UIRethemedSaves_MovedChipTip>
+	<!-- EN: In the save and running now, but in another place in the order. Each one's tip says where it was. Most mods don't mind the order, but some must load before or after others. -->
+	<UIRethemedSaves_MovedColumnTip>Есть в сохранении и запущены сейчас, но в другом месте порядка. Подсказка каждого указывает, где он был. Большинство модов не чувствительны к порядку, но некоторые должны загружаться раньше или позже других.</UIRethemedSaves_MovedColumnTip>
+	<!-- EN: Moved mods -->
+	<UIRethemedSaves_MovedMods>Перемещённые моды</UIRethemedSaves_MovedMods>
+	<!-- EN: It's {0} now, after {1}. -->
+	<UIRethemedSaves_MovedNow>Сейчас он {0}, после {1}.</UIRethemedSaves_MovedNow>
+	<!-- EN: It's first now. -->
+	<UIRethemedSaves_MovedNowFirst>Сейчас он первый.</UIRethemedSaves_MovedNowFirst>
+	<!-- EN: {0} had a name a save there already had, so a number was added to it. -->
+	<UIRethemedSaves_MovedRenamed>У {0} было имя, которое в этой категории уже имеет сохранение, поэтому к нему было добавлено число.</UIRethemedSaves_MovedRenamed>
+	<!-- EN: It was {0} in the save, after {1}. -->
+	<UIRethemedSaves_MovedWas>В сохранении он был {0}, после {1}.</UIRethemedSaves_MovedWas>
+	<!-- EN: It was first in the save. -->
+	<UIRethemedSaves_MovedWasFirst>В сохранении он был первым.</UIRethemedSaves_MovedWasFirst>
+	<!-- EN: That name has letters a file name can't have. -->
+	<UIRethemedSaves_NameBadLetters>В этом имени есть буквы, недопустимые в имени файла.</UIRethemedSaves_NameBadLetters>
+	<!-- EN: Name -->
+	<UIRethemedSaves_NameHint>Имя</UIRethemedSaves_NameHint>
+	<!-- EN: The category needs a name. -->
+	<UIRethemedSaves_NeedFolderName>Категории нужно имя.</UIRethemedSaves_NeedFolderName>
+	<!-- EN: New category -->
+	<UIRethemedSaves_NewFolder>Новая категория</UIRethemedSaves_NewFolder>
+	<!-- EN: Make a category to keep a colony's saves apart from the rest. New saves go in the category that's open. -->
+	<UIRethemedSaves_NewFolderTip>Создайте категорию, чтобы отделить сохранения колонии от остальных. Новые сохранения помещаются в открытую категорию.</UIRethemedSaves_NewFolderTip>
+	<!-- EN: No backups yet. One is kept each time this save is saved over from the save window. -->
+	<UIRethemedSaves_NoBackups>Резервных копий пока нет. Одна сохраняется каждый раз, когда это сохранение перезаписывают из окна сохранения.</UIRethemedSaves_NoBackups>
+	<!-- EN: No colonists noted for this save yet. They show here once it has been loaded or saved again. -->
+	<UIRethemedSaves_NoColonists>Для этого сохранения ещё не отмечены колонисты. Они появятся здесь после его загрузки или повторного сохранения.</UIRethemedSaves_NoColonists>
+	<!-- EN: Nothing more is known about this save yet. Its colony, storyteller and last events are noted the next time it's saved or loaded. -->
+	<UIRethemedSaves_NoNotes>Об этом сохранении пока ничего больше не известно. Его колония, рассказчик и последние события будут отмечены при следующем сохранении или загрузке.</UIRethemedSaves_NoNotes>
+	<!-- EN: There's no other category yet. Make one with New category. -->
+	<UIRethemedSaves_NoOtherFolder>Других категорий ещё нет. Создайте одну кнопкой «Новая категория».</UIRethemedSaves_NoOtherFolder>
+	<!-- EN: No preview -->
+	<UIRethemedSaves_NoPicture>Нет предпросмотра</UIRethemedSaves_NoPicture>
+	<!-- EN: A small picture of the screen is taken when a game is saved or loaded. Load this save once and it will have one. -->
+	<UIRethemedSaves_NoPictureTip>При сохранении или загрузке игры делается небольшое изображение экрана. Загрузите это сохранение один раз, и оно у него появится.</UIRethemedSaves_NoPictureTip>
+	<!-- EN: Quickload is off in commitment mode. -->
+	<UIRethemedSaves_NoQuickloadCommitment>Быстрая загрузка отключена в режиме обязательства.</UIRethemedSaves_NoQuickloadCommitment>
+	<!-- EN: There's no quicksave in this category to load. -->
+	<UIRethemedSaves_NoQuicksave>В этой категории нет быстрого сохранения для загрузки.</UIRethemedSaves_NoQuicksave>
+	<!-- EN: No saves in this category yet. -->
+	<UIRethemedSaves_NoSaves>В этой категории пока нет сохранений.</UIRethemedSaves_NoSaves>
+	<!-- EN: No preview of this save yet. It gets one once it has been loaded or saved again. -->
+	<UIRethemedSaves_NoStagePicture>Предпросмотра этого сохранения пока нет. Она появится после его загрузки или повторного сохранения.</UIRethemedSaves_NoStagePicture>
+	<!-- EN: No saves match the search. -->
+	<UIRethemedSaves_NoneFound>Ни одно сохранение не соответствует поиску.</UIRethemedSaves_NoneFound>
+	<!-- EN: 1 autosave -->
+	<UIRethemedSaves_OneAutosave>1 автосохранение</UIRethemedSaves_OneAutosave>
+	<!-- EN: Pick a save to see its colony. -->
+	<UIRethemedSaves_PickASave>Выберите сохранение, чтобы увидеть его колонию.</UIRethemedSaves_PickASave>
+	<!-- EN: Pick every save shown -->
+	<UIRethemedSaves_PickAll>Выбрать каждое показанное сохранение</UIRethemedSaves_PickAll>
+	<!-- EN: Pick a save to see its details. -->
+	<UIRethemedSaves_PickForDetails>Выберите сохранение, чтобы увидеть его сведения.</UIRethemedSaves_PickForDetails>
+	<!-- EN: Unpick them all -->
+	<UIRethemedSaves_PickNone>Снять выбор со всех</UIRethemedSaves_PickNone>
+	<!-- EN: Pick this save to move or delete it with others -->
+	<UIRethemedSaves_PickTip>Выбрать это сохранение, чтобы переместить или удалить его вместе с другими</UIRethemedSaves_PickTip>
+	<!-- EN: Pick a save to load. -->
+	<UIRethemedSaves_PickToLoad>Выберите сохранение для загрузки.</UIRethemedSaves_PickToLoad>
+	<!-- EN: {0} picked -->
+	<UIRethemedSaves_PickedCount>Выбрано: {0}</UIRethemedSaves_PickedCount>
+	<!-- EN: {0} picked, {1} -->
+	<UIRethemedSaves_PickedNote>Выбрано: {0}, {1}</UIRethemedSaves_PickedNote>
+	<!-- EN: Time played -->
+	<UIRethemedSaves_PlayTime>Время игры</UIRethemedSaves_PlayTime>
+	<!-- EN: That couldn't be done on the disk. The log says why. -->
+	<UIRethemedSaves_Problem>Не удалось выполнить это действие на диске. Причина указана в журнале.</UIRethemedSaves_Problem>
+	<!-- EN: Rename category -->
+	<UIRethemedSaves_RenameFolder>Переименовать категорию</UIRethemedSaves_RenameFolder>
+	<!-- EN: Rename save -->
+	<UIRethemedSaves_RenameSave>Переименовать сохранение</UIRethemedSaves_RenameSave>
+	<!-- EN: Bring this back as a new save in the same category. -->
+	<UIRethemedSaves_RestoreTip>Вернуть это как новое сохранение в той же категории.</UIRethemedSaves_RestoreTip>
+	<!-- EN: Brought back as {0}. -->
+	<UIRethemedSaves_Restored>Восстановлено как {0}.</UIRethemedSaves_Restored>
+	<!-- EN: The game couldn't be saved, so it wasn't quit. The log says why. -->
+	<UIRethemedSaves_SaveAndQuitFailed>Игру не удалось сохранить, поэтому выход не выполнен. Причина указана в журнале.</UIRethemedSaves_SaveAndQuitFailed>
+	<!-- EN: Saves under the name typed, then quits. -->
+	<UIRethemedSaves_SaveAndQuitTip>Сохраняет под введённым именем, затем выходит.</UIRethemedSaves_SaveAndQuitTip>
+	<!-- EN: Save -->
+	<UIRethemedSaves_SaveCard>Сохранение</UIRethemedSaves_SaveCard>
+	<!-- EN: {0} saves -->
+	<UIRethemedSaves_SaveCount>Сохранений: {0}</UIRethemedSaves_SaveCount>
+	<!-- EN: There's already a save called {0} in this category. -->
+	<UIRethemedSaves_SaveExists>В этой категории уже есть сохранение с именем {0}.</UIRethemedSaves_SaveExists>
+	<!-- EN: More -->
+	<UIRethemedSaves_SaveMenu>Ещё</UIRethemedSaves_SaveMenu>
+	<!-- EN: Rename, copy or move this save, or bring back a backup. Right click the row for the same. Loading, a double click on the row loads it. -->
+	<UIRethemedSaves_SaveMenuTip>Переименовать, скопировать или переместить это сохранение либо вернуть резервную копию. Щёлкните строку правой кнопкой, чтобы сделать то же. При загрузке двойной щелчок по строке загружает его.</UIRethemedSaves_SaveMenuTip>
+	<!-- EN: Save the mods running now as a mod list, to load again from the game's mod manager. -->
+	<UIRethemedSaves_SaveModListTip>Сохранить запущенные сейчас моды как список модов, чтобы снова загрузить их из диспетчера модов игры.</UIRethemedSaves_SaveModListTip>
+	<!-- EN: A save's name can be {0} letters long at most. -->
+	<UIRethemedSaves_SaveNameLong>Длина имени сохранения — не более {0} букв.</UIRethemedSaves_SaveNameLong>
+	<!-- EN: Save game -->
+	<UIRethemedSaves_SaveTitle>Сохранить игру</UIRethemedSaves_SaveTitle>
+	<!-- EN: Saved -->
+	<UIRethemedSaves_Saved>Сохранено</UIRethemedSaves_Saved>
+	<!-- EN: Saves -->
+	<UIRethemedSaves_Saves>Сохранения</UIRethemedSaves_Saves>
+	<!-- EN: Scenario -->
+	<UIRethemedSaves_Scenario>Сценарий</UIRethemedSaves_Scenario>
+	<!-- EN: Search saves -->
+	<UIRethemedSaves_SearchHint>Поиск сохранений</UIRethemedSaves_SearchHint>
+	<!-- EN: See preview -->
+	<UIRethemedSaves_SeePicture>Посмотреть предпросмотр</UIRethemedSaves_SeePicture>
+	<!-- EN: Click to see it bigger. -->
+	<UIRethemedSaves_SeePictureTip>Щёлкните, чтобы увеличить.</UIRethemedSaves_SeePictureTip>
+	<!-- EN: Seed -->
+	<UIRethemedSaves_Seed>Сид</UIRethemedSaves_Seed>
+	<!-- EN: Autosaves -->
+	<UIRethemedSaves_Settings_AutosavesCard>Автосохранения</UIRethemedSaves_Settings_AutosavesCard>
+	<!-- EN: How often the game autosaves and how many it keeps are in the game's own options. Autosaves go in the category that's open. -->
+	<UIRethemedSaves_Settings_AutosavesHint>Как часто игра делает автосохранения и сколько хранит, указано в собственных параметрах игры. Автосохранения помещаются в открытую категорию.</UIRethemedSaves_Settings_AutosavesHint>
+	<!-- EN: Keep backups -->
+	<UIRethemedSaves_Settings_Backups>Хранить резервные копии</UIRethemedSaves_Settings_Backups>
+	<!-- EN: Backups -->
+	<UIRethemedSaves_Settings_BackupsCard>Резервные копии</UIRethemedSaves_Settings_BackupsCard>
+	<!-- EN: Saving over a save from the save window keeps the old one, to bring back from the save's menu. Quicksaves, autosaves and event saves take turns on purpose, so they aren't kept. -->
+	<UIRethemedSaves_Settings_BackupsHint>При сохранении поверх сохранения из окна сохранения старое сохраняется, чтобы вернуть его из меню сохранения. Быстрые сохранения, автосохранения и сохранения по событиям намеренно чередуются, поэтому они не хранятся.</UIRethemedSaves_Settings_BackupsHint>
+	<!-- EN: Backups kept -->
+	<UIRethemedSaves_Settings_BackupsKept>Хранимых резервных копий</UIRethemedSaves_Settings_BackupsKept>
+	<!-- EN: How many backups of each save are kept. Past that, the oldest is deleted. Deleting a save deletes its backups too. -->
+	<UIRethemedSaves_Settings_BackupsKeptTip>Сколько резервных копий каждого сохранения хранится. Сверх этого самая старая удаляется. Удаление сохранения удаляет и его резервные копии.</UIRethemedSaves_Settings_BackupsKeptTip>
+	<!-- EN: Before a save is saved over, keep a copy of it with its preview and notes. Its menu brings the copy back as a new save. -->
+	<UIRethemedSaves_Settings_BackupsTip>Перед перезаписью сохранения хранить его копию с предпросмотром и заметками. Его меню возвращает копию как новое сохранение.</UIRethemedSaves_Settings_BackupsTip>
+	<!-- EN: Bad events -->
+	<UIRethemedSaves_Settings_BadEvents>Плохие события</UIRethemedSaves_Settings_BadEvents>
+	<!-- EN: Save as a bad event's letter comes, for each event ticked in Bad events saved. These saves are called BadEvent. -->
+	<UIRethemedSaves_Settings_BadEventsTip>Сохранять при появлении письма о плохом событии для каждого события, отмеченного в списке «Сохранение плохих событий». Эти сохранения называются BadEvent.</UIRethemedSaves_Settings_BadEventsTip>
+	<!-- EN: Bad kept -->
+	<UIRethemedSaves_Settings_BadKept>Хранить плохих</UIRethemedSaves_Settings_BadKept>
+	<!-- EN: Bad events saved -->
+	<UIRethemedSaves_Settings_BadListCard>Сохраняемые плохие события</UIRethemedSaves_Settings_BadListCard>
+	<!-- EN: Tick the bad events that make a save, or a whole group at once. Other mods' events are here too, some once they've first happened. -->
+	<UIRethemedSaves_Settings_BadListHint>Отметьте плохие события, создающие сохранение, или целую группу сразу. События других модов тоже здесь, некоторые — после того, как впервые произошли.</UIRethemedSaves_Settings_BadListHint>
+	<!-- EN: bad events -->
+	<UIRethemedSaves_Settings_BadListName>плохие события</UIRethemedSaves_Settings_BadListName>
+	<!-- EN: Copy from RimSaves -->
+	<UIRethemedSaves_Settings_CopyRimSaves>Копировать из RimSaves</UIRethemedSaves_Settings_CopyRimSaves>
+	<!-- EN: Asks again whether to copy RimSaves' previews and notes to this mod's folder. -->
+	<UIRethemedSaves_Settings_CopyRimSavesTip>Снова спросить, копировать ли предпросмотры и заметки RimSaves в папку этого мода.</UIRethemedSaves_Settings_CopyRimSavesTip>
+	<!-- EN: Save details -->
+	<UIRethemedSaves_Settings_Details>Сведения о сохранении</UIRethemedSaves_Settings_Details>
+	<!-- EN: Show the picked save's details on the right, with its preview over them while its colonists are on the stage. Off, the stage takes the room. -->
+	<UIRethemedSaves_Settings_DetailsTip>Показывать сведения выбранного сохранения справа, с его предпросмотром поверх них, пока его колонисты находятся на сцене. Если отключено, сцена занимает место.</UIRethemedSaves_Settings_DetailsTip>
+	<!-- EN: Least gap -->
+	<UIRethemedSaves_Settings_EventGap>Минимальный интервал</UIRethemedSaves_Settings_EventGap>
+	<!-- EN: The fewest seconds between two event saves of a kind, so a burst of letters makes one save. -->
+	<UIRethemedSaves_Settings_EventGapTip>Наименьшее число секунд между двумя сохранениями по событиям одного вида, чтобы всплеск писем создавал одно сохранение.</UIRethemedSaves_Settings_EventGapTip>
+	<!-- EN: Name after letter -->
+	<UIRethemedSaves_Settings_EventNames>Имя по письму</UIRethemedSaves_Settings_EventNames>
+	<!-- EN: Add the letter's title to the save's name, so you can tell which event it was from. -->
+	<UIRethemedSaves_Settings_EventNamesTip>Добавлять заголовок письма к имени сохранения, чтобы было понятно, какое это было событие.</UIRethemedSaves_Settings_EventNamesTip>
+	<!-- EN: Event saves -->
+	<UIRethemedSaves_Settings_EventsCard>Сохранения по событиям</UIRethemedSaves_Settings_EventsCard>
+	<!-- EN: A quicksave made as a big event's letter comes, so there's a save from just before it. -->
+	<UIRethemedSaves_Settings_EventsHint>Быстрое сохранение, сделанное при появлении письма о крупном событии, чтобы было сохранение непосредственно перед ним.</UIRethemedSaves_Settings_EventsHint>
+	<!-- EN: Type to search -->
+	<UIRethemedSaves_Settings_FocusSearch>Печатать для поиска</UIRethemedSaves_Settings_FocusSearch>
+	<!-- EN: The load window opens with the search ready to type in. -->
+	<UIRethemedSaves_Settings_FocusSearchTip>Окно загрузки открывается с готовым к вводу полем поиска.</UIRethemedSaves_Settings_FocusSearchTip>
+	<!-- EN: Fold autosaves -->
+	<UIRethemedSaves_Settings_FoldAutosaves>Сворачивать автосохранения</UIRethemedSaves_Settings_FoldAutosaves>
+	<!-- EN: Lists each autosave under the save of its colony. They stay folded until opened. -->
+	<UIRethemedSaves_Settings_FoldAutosavesTip>Перечислять каждое автосохранение под сохранением его колонии. До открытия они остаются свёрнуты.</UIRethemedSaves_Settings_FoldAutosavesTip>
+	<!-- EN: Good events -->
+	<UIRethemedSaves_Settings_GoodEvents>Хорошие события</UIRethemedSaves_Settings_GoodEvents>
+	<!-- EN: Save as a good event's letter comes, for each event ticked in Good events saved. These saves are called GoodEvent. -->
+	<UIRethemedSaves_Settings_GoodEventsTip>Сохранять при появлении письма о хорошем событии для каждого события, отмеченного в списке «Сохранение хороших событий». Эти сохранения называются GoodEvent.</UIRethemedSaves_Settings_GoodEventsTip>
+	<!-- EN: Good kept -->
+	<UIRethemedSaves_Settings_GoodKept>Хранить хороших</UIRethemedSaves_Settings_GoodKept>
+	<!-- EN: Good events saved -->
+	<UIRethemedSaves_Settings_GoodListCard>Сохраняемые хорошие события</UIRethemedSaves_Settings_GoodListCard>
+	<!-- EN: Tick the good events that make a save, or a whole group at once. Other mods' events are here too, some once they've first happened. -->
+	<UIRethemedSaves_Settings_GoodListHint>Отметьте хорошие события, создающие сохранение, или целую группу сразу. События других модов тоже здесь, некоторые — после того, как впервые произошли.</UIRethemedSaves_Settings_GoodListHint>
+	<!-- EN: good events -->
+	<UIRethemedSaves_Settings_GoodListName>хорошие события</UIRethemedSaves_Settings_GoodListName>
+	<!-- EN: Idle colonists -->
+	<UIRethemedSaves_Settings_Idle>Колонисты в простое</UIRethemedSaves_Settings_Idle>
+	<!-- EN: The colonists in the middle of the window breathe and look around now and then. They stand still while animations are off in UI Rethemed - Core. -->
+	<UIRethemedSaves_Settings_IdleTip>Колонисты в середине окна дышат и иногда оглядываются. Они стоят неподвижно, пока в UI Rethemed - Core отключены анимации.</UIRethemedSaves_Settings_IdleTip>
+	<!-- EN: An incident, from {0}. -->
+	<UIRethemedSaves_Settings_IncidentFrom>Инцидент из {0}.</UIRethemedSaves_Settings_IncidentFrom>
+	<!-- EN: An interaction, from {0}. -->
+	<UIRethemedSaves_Settings_InteractionFrom>Взаимодействие из {0}.</UIRethemedSaves_Settings_InteractionFrom>
+	<!-- EN: All -->
+	<UIRethemedSaves_Settings_KeepAll>Все</UIRethemedSaves_Settings_KeepAll>
+	<!-- EN: How many of these saves are kept in each category. Past that, the oldest is deleted. -->
+	<UIRethemedSaves_Settings_KeptTip>Сколько таких сохранений хранится в каждой категории. Сверх этого самое старое удаляется.</UIRethemedSaves_Settings_KeptTip>
+	<!-- EN: Quicksave keys -->
+	<UIRethemedSaves_Settings_Keys>Клавиши быстрого сохранения</UIRethemedSaves_Settings_Keys>
+	<!-- EN: F5 and F9 -->
+	<UIRethemedSaves_Settings_KeysF5F9>F5 и F9</UIRethemedSaves_Settings_KeysF5F9>
+	<!-- EN: Ctrl+Home and Ctrl+End -->
+	<UIRethemedSaves_Settings_KeysHomeEnd>Ctrl+Home и Ctrl+End</UIRethemedSaves_Settings_KeysHomeEnd>
+	<!-- EN: Off -->
+	<UIRethemedSaves_Settings_KeysOff>Выкл.</UIRethemedSaves_Settings_KeysOff>
+	<!-- EN: The first key quicksaves and the second quickloads. -->
+	<UIRethemedSaves_Settings_KeysTip>Первая клавиша делает быстрое сохранение, вторая — быструю загрузку.</UIRethemedSaves_Settings_KeysTip>
+	<!-- EN: Saved message -->
+	<UIRethemedSaves_Settings_Messages>Сообщение о сохранении</UIRethemedSaves_Settings_Messages>
+	<!-- EN: Say so at the top of the screen when a quicksave is made, as a save from the window does. -->
+	<UIRethemedSaves_Settings_MessagesTip>Сообщать вверху экрана, когда делается быстрое сохранение, как при сохранении из окна.</UIRethemedSaves_Settings_MessagesTip>
+	<!-- EN: Themed mods mismatch -->
+	<UIRethemedSaves_Settings_Mismatch>Тематическое несоответствие модов</UIRethemedSaves_Settings_Mismatch>
+	<!-- EN: These mods also patch the mods mismatch window, so what they add there may not show in the themed window. {0} -->
+	<UIRethemedSaves_Settings_MismatchOtherMods>Эти моды также изменяют окно несоответствия модов, поэтому то, что они там добавляют, может не отображаться в тематическом окне. {0}</UIRethemedSaves_Settings_MismatchOtherMods>
+	<!-- EN: Draw the window the game shows before loading a save made with other mods in the theme, with the mods that moved in a column of their own. Off, it's the game's own. -->
+	<UIRethemedSaves_Settings_MismatchTip>Рисовать в теме окно, которое игра показывает перед загрузкой сохранения, сделанного с другими модами, с перемещёнными модами в отдельном столбце. Если отключено, это собственное окно игры.</UIRethemedSaves_Settings_MismatchTip>
+	<!-- EN: Events from {0} that no other group takes. -->
+	<UIRethemedSaves_Settings_ModGroup>События из {0}, которые не берёт ни одна другая группа.</UIRethemedSaves_Settings_ModGroup>
+	<!-- EN: No autosaves -->
+	<UIRethemedSaves_Settings_NoAutosaves>Без автосохранений</UIRethemedSaves_Settings_NoAutosaves>
+	<!-- EN: Turn the game's autosaves off. Quicksaves and saves made on events still happen. -->
+	<UIRethemedSaves_Settings_NoAutosavesTip>Отключить автосохранения игры. Быстрые сохранения и сохранения по событиям по-прежнему происходят.</UIRethemedSaves_Settings_NoAutosavesTip>
+	<!-- EN: Off -->
+	<UIRethemedSaves_Settings_Off>Выкл.</UIRethemedSaves_Settings_Off>
+	<!-- EN: On -->
+	<UIRethemedSaves_Settings_On>Вкл.</UIRethemedSaves_Settings_On>
+	<!-- EN: These mods also patch the save and load windows, so what they add there may not show in the themed windows. {0} -->
+	<UIRethemedSaves_Settings_OtherMods>Эти моды также изменяют окна сохранения и загрузки, поэтому то, что они там добавляют, может не отображаться в тематических окнах. {0}</UIRethemedSaves_Settings_OtherMods>
+	<!-- EN: Save previews -->
+	<UIRethemedSaves_Settings_Pictures>Предпросмотры сохранений</UIRethemedSaves_Settings_Pictures>
+	<!-- EN: Take a small square picture of the screen each time a game is saved or loaded, about 35 KB, to show with the save. Windows are left out of it. -->
+	<UIRethemedSaves_Settings_PicturesTip>Каждый раз при сохранении или загрузке игры делать небольшое квадратное изображение экрана, около 35 КБ, чтобы показывать с сохранением. Окна в него не попадают.</UIRethemedSaves_Settings_PicturesTip>
+	<!-- EN: Quicksaves -->
+	<UIRethemedSaves_Settings_QuicksavesCard>Быстрые сохранения</UIRethemedSaves_Settings_QuicksavesCard>
+	<!-- EN: A key to save at once and another to load the newest quicksave in the open category. -->
+	<UIRethemedSaves_Settings_QuicksavesHint>Клавиша для немедленного сохранения и вторая для загрузки новейшего быстрого сохранения в открытой категории.</UIRethemedSaves_Settings_QuicksavesHint>
+	<!-- EN: To the desktop -->
+	<UIRethemedSaves_Settings_QuitToDesktop>На рабочий стол</UIRethemedSaves_Settings_QuitToDesktop>
+	<!-- EN: To the main menu -->
+	<UIRethemedSaves_Settings_QuitToMainMenu>В главное меню</UIRethemedSaves_Settings_QuitToMainMenu>
+	<!-- EN: RimSaves -->
+	<UIRethemedSaves_Settings_RimSavesCard>RimSaves</UIRethemedSaves_Settings_RimSavesCard>
+	<!-- EN: {0} saves to copy -->
+	<UIRethemedSaves_Settings_RimSavesCount>Сохранений для копирования: {0}</UIRethemedSaves_Settings_RimSavesCount>
+	<!-- EN: RimSaves' folder still holds previews and notes this mod hasn't copied. They show only once copied over. -->
+	<UIRethemedSaves_Settings_RimSavesHint>В папке RimSaves по-прежнему лежат предпросмотры и заметки, которые этот мод ещё не скопировал. Они отображаются только после копирования.</UIRethemedSaves_Settings_RimSavesHint>
+	<!-- EN: Save and quit -->
+	<UIRethemedSaves_Settings_SaveAndQuit>Сохранить и выйти</UIRethemedSaves_Settings_SaveAndQuit>
+	<!-- EN: A button beside Save that saves, then quits. UI Rethemed - Main Bar can add them to the game's menu too. -->
+	<UIRethemedSaves_Settings_SaveAndQuitTip>Кнопка рядом с «Сохранить», которая сохраняет, а затем выходит. UI Rethemed - Main Bar также может добавить их в меню игры.</UIRethemedSaves_Settings_SaveAndQuitTip>
+	<!-- EN: {0} seconds -->
+	<UIRethemedSaves_Settings_Seconds>Секунд: {0}</UIRethemedSaves_Settings_Seconds>
+	<!-- EN: Slots -->
+	<UIRethemedSaves_Settings_SlotCount>Слоты</UIRethemedSaves_Settings_SlotCount>
+	<!-- EN: How many quicksaves are kept before the oldest is replaced. -->
+	<UIRethemedSaves_Settings_SlotCountTip>Сколько быстрых сохранений хранится, пока самое старое не будет заменено.</UIRethemedSaves_Settings_SlotCountTip>
+	<!-- EN: Quicksave slots -->
+	<UIRethemedSaves_Settings_Slots>Слоты быстрых сохранений</UIRethemedSaves_Settings_Slots>
+	<!-- EN: Quicksaves take turns in a few slots, Quicksave1, Quicksave2 and on, so the last few are kept. Off, each quicksave replaces the last. -->
+	<UIRethemedSaves_Settings_SlotsTip>Быстрые сохранения чередуются в нескольких слотах, Quicksave1, Quicksave2 и далее, поэтому последние несколько сохраняются. Если отключено, каждое быстрое сохранение заменяет предыдущее.</UIRethemedSaves_Settings_SlotsTip>
+	<!-- EN: Colonists on the stage -->
+	<UIRethemedSaves_Settings_StageColonists>Колонисты на сцене</UIRethemedSaves_Settings_StageColonists>
+	<!-- EN: Show the save's colonists in the middle of the window, as the game drew them when it was saved, so faces, bodies and clothes from your mods show too. Their pictures, a few hundred KB a save, are kept beside your saves, never in them. Off, the middle shows the save's preview instead. -->
+	<UIRethemedSaves_Settings_StageColonistsTip>Показывать колонистов сохранения в середине окна, как их нарисовала игра при сохранении, чтобы отображались лица, тела и одежда ваших модов. Их изображения, несколько сотен КБ на сохранение, хранятся рядом с вашими сохранениями, никогда не внутри них. Если отключено, в середине вместо этого показывается предпросмотр сохранения.</UIRethemedSaves_Settings_StageColonistsTip>
+	<!-- EN: Keep every quicksave -->
+	<UIRethemedSaves_Settings_UniqueQuicksaves>Хранить каждое быстрое сохранение</UIRethemedSaves_Settings_UniqueQuicksaves>
+	<!-- EN: Each quicksave gets a name of its own and none is replaced. Saves made on events are kept the same way. -->
+	<UIRethemedSaves_Settings_UniqueQuicksavesTip>Каждое быстрое сохранение получает собственное имя, и ни одно не заменяется. Сохранения по событиям хранятся так же.</UIRethemedSaves_Settings_UniqueQuicksavesTip>
+	<!-- EN: New save names -->
+	<UIRethemedSaves_Settings_UniqueSaves>Новые имена сохранений</UIRethemedSaves_Settings_UniqueSaves>
+	<!-- EN: The save window suggests a name no save has yet, so saving never replaces an old save. Off, as in the game, it suggests the colony's own save and saving replaces it. -->
+	<UIRethemedSaves_Settings_UniqueSavesTip>Окно сохранения предлагает имя, которого ещё нет ни у одного сохранения, чтобы сохранение никогда не заменяло старое. Если отключено, как в игре, оно предлагает собственное сохранение колонии, и сохранение заменяет его.</UIRethemedSaves_Settings_UniqueSavesTip>
+	<!-- EN: Window -->
+	<UIRethemedSaves_Settings_WindowCard>Окно</UIRethemedSaves_Settings_WindowCard>
+	<!-- EN: What the save and load windows show. -->
+	<UIRethemedSaves_Settings_WindowHint>Что показывают окна сохранения и загрузки.</UIRethemedSaves_Settings_WindowHint>
+	<!-- EN: Themed save windows -->
+	<UIRethemedSaves_Settings_Windows>Тематические окна сохранения</UIRethemedSaves_Settings_Windows>
+	<!-- EN: Draw the game's save and load windows in the theme, with categories, search and details. Off, they're the game's own, and categories, quicksaves and pictures still work. -->
+	<UIRethemedSaves_Settings_WindowsTip>Рисовать окна сохранения и загрузки игры в теме, с категориями, поиском и сведениями. Если отключено, это собственные окна игры, а категории, быстрые сохранения и изображения по-прежнему работают.</UIRethemedSaves_Settings_WindowsTip>
+	<!-- EN: Show files -->
+	<UIRethemedSaves_ShowFiles>Показать файлы</UIRethemedSaves_ShowFiles>
+	<!-- EN: Open the game's saves folder on your computer. There, a save in a category is named after its category, then #§#, then its own name. -->
+	<UIRethemedSaves_ShowFilesTip>Откройте папку сохранений игры на вашем компьютере. Там сохранение в категории называется по имени категории, затем #§#, затем его собственному имени.</UIRethemedSaves_ShowFilesTip>
+	<!-- EN: Size -->
+	<UIRethemedSaves_Size>Размер</UIRethemedSaves_Size>
+	<!-- EN: Sort by -->
+	<UIRethemedSaves_SortBy>Сортировать по</UIRethemedSaves_SortBy>
+	<!-- EN: Date -->
+	<UIRethemedSaves_SortDate>Дата</UIRethemedSaves_SortDate>
+	<!-- EN: Name -->
+	<UIRethemedSaves_SortName>Имя</UIRethemedSaves_SortName>
+	<!-- EN: Size -->
+	<UIRethemedSaves_SortSize>Размер</UIRethemedSaves_SortSize>
+	<!-- EN: How the saves are listed. Click a heading over the list to sort by it too. -->
+	<UIRethemedSaves_SortTip>Как перечислены сохранения. Щёлкните заголовок над списком, чтобы также сортировать по нему.</UIRethemedSaves_SortTip>
+	<!-- EN: Storyteller -->
+	<UIRethemedSaves_Storyteller>Рассказчик</UIRethemedSaves_Storyteller>
+	<!-- EN: In the save and running now, in the same order as the save had them. -->
+	<UIRethemedSaves_UnchangedColumnTip>Есть в сохранении и запущены сейчас, в том же порядке, что и в сохранении.</UIRethemedSaves_UnchangedColumnTip>
+	<!-- EN: Unchanged mods -->
+	<UIRethemedSaves_UnchangedMods>Неизменённые моды</UIRethemedSaves_UnchangedMods>
+	<!-- EN: Version -->
+	<UIRethemedSaves_Version>Версия</UIRethemedSaves_Version>
+	<!-- EN: Wealth -->
+	<UIRethemedSaves_Wealth>Богатство</UIRethemedSaves_Wealth>
+	<!-- EN: The save and load windows -->
+	<UIRethemedSaves_WindowPart>Окна сохранения и загрузки</UIRethemedSaves_WindowPart>
+</LanguageData>

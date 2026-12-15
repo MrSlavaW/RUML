@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: An ancient, wrecked self-propelled gun. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into an SPG.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_ArtilleryWreck.description>Древняя разбитая самоходная артиллерийская установка. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах её можно восстановить в САУ.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_ArtilleryWreck.description>
+	<!-- EN: SPG wreck -->
+	<VVE_ArtilleryWreck.label>остов САУ</VVE_ArtilleryWreck.label>
+	<!-- EN: Main turret -&gt;   &lt;VVE_Badger.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;TODO&lt;/VVE_Badger.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;    &lt;!- EN: Left track -->
+	<VVE_Badger.components.1.label>левая гусеница</VVE_Badger.components.1.label>
+	<!-- EN: Front armor plating -->
+	<VVE_Badger.components.10.label>передний броневой лист</VVE_Badger.components.10.label>
+	<!-- EN: Rear armor plating -->
+	<VVE_Badger.components.11.label>задний броневой лист</VVE_Badger.components.11.label>
+	<!-- EN: Steering apparatus -->
+	<VVE_Badger.components.14.label>рулевой механизм</VVE_Badger.components.14.label>
+	<!-- EN: Right track -->
+	<VVE_Badger.components.2.label>правая гусеница</VVE_Badger.components.2.label>
+	<!-- EN: Front left drive sprocket -->
+	<VVE_Badger.components.3.label>переднее левое ведущее колесо</VVE_Badger.components.3.label>
+	<!-- EN: Front right drive sprocket -->
+	<VVE_Badger.components.4.label>переднее правое ведущее колесо</VVE_Badger.components.4.label>
+	<!-- EN: Back left drive sprocket -->
+	<VVE_Badger.components.5.label>заднее левое ведущее колесо</VVE_Badger.components.5.label>
+	<!-- EN: Back right drive sprocket -->
+	<VVE_Badger.components.6.label>заднее правое ведущее колесо</VVE_Badger.components.6.label>
+	<!-- EN: Left armor plating -->
+	<VVE_Badger.components.8.label>левый броневой лист</VVE_Badger.components.8.label>
+	<!-- EN: Right armor plating -->
+	<VVE_Badger.components.9.label>правый броневой лист</VVE_Badger.components.9.label>
+	<!-- EN: smokepop -->
+	<VVE_Badger.comps.CompReloadableWithVerbs.chargeNoun>дымовой заряд</VVE_Badger.comps.CompReloadableWithVerbs.chargeNoun>
+	<!-- EN: A defensive smokescreen. When activated, it will release a cloud of smoke, obscuring incoming shots and preventing turrets from locking on. Has three charges and will require a chemfuel reload after they are spent. Right click to reload. -->
+	<VVE_Badger.comps.CompReloadableWithVerbs.commandDescriptions>Защитная дымовая завеса. При активации выпускает облако дыма, скрывающее от входящего огня и мешающее башням захватывать цель. Имеет три заряда, после расхода которых потребуется перезарядка химтопливом. Щёлкните правой кнопкой, чтобы перезарядить.</VVE_Badger.comps.CompReloadableWithVerbs.commandDescriptions>
+	<!-- EN: on cooldown -->
+	<VVE_Badger.comps.CompReloadableWithVerbs.cooldownGerund>в перезарядке</VVE_Badger.comps.CompReloadableWithVerbs.cooldownGerund>
+	<!-- EN: pop smoke -->
+	<VVE_Badger.comps.CompReloadableWithVerbs.verbs.pop_smoke.label>пустить дым</VVE_Badger.comps.CompReloadableWithVerbs.verbs.pop_smoke.label>
+	<!-- EN: An infantry fighting vehicle, providing protection and firepower to the many soldiers it can carry. It's also capable of launching smoke screen. The rear armor is thinner and more vulnerable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Badger.description>Боевая машина пехоты, обеспечивающая защиту и огневую мощь многим солдатам, которых она может перевозить. Она также способна запускать дымовую завесу. Задняя броня тоньше и уязвимее.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Badger.description>
+	<!-- EN: assault carrier -->
+	<VVE_Badger.label>десантный носитель</VVE_Badger.label>
+	<!-- EN: An infantry fighting vehicle, providing protection and firepower to the many soldiers it can carry. It's also capable of launching smoke screen. The rear armor is thinner and more vulnerable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Badger_Blueprint.description>Боевая машина пехоты, обеспечивающая защиту и огневую мощь многим солдатам, которых она может перевозить. Она также способна запускать дымовую завесу. Задняя броня тоньше и уязвимее.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Badger_Blueprint.description>
+	<!-- EN: assault carrier -->
+	<VVE_Badger_Blueprint.label>десантный носитель</VVE_Badger_Blueprint.label>
+	<!-- EN: An ancient, wrecked heavy tank. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a heavy tank.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_BattleTankWreck.description>Древний разбитый тяжёлый танк. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах его можно восстановить в тяжёлый танк.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_BattleTankWreck.description>
+	<!-- EN: heavy tank wreck -->
+	<VVE_BattleTankWreck.label>остов тяжёлого танка</VVE_BattleTankWreck.label>
+	<!-- EN: Front left wheel -->
+	<VVE_BigRig.components.1.label>переднее левое колесо</VVE_BigRig.components.1.label>
+	<!-- EN: Right middle suspension -->
+	<VVE_BigRig.components.10.label>средняя правая подвеска</VVE_BigRig.components.10.label>
+	<!-- EN: Back left suspension -->
+	<VVE_BigRig.components.11.label>задняя левая подвеска</VVE_BigRig.components.11.label>
+	<!-- EN: Back right suspension -->
+	<VVE_BigRig.components.12.label>задняя правая подвеска</VVE_BigRig.components.12.label>
+	<!-- EN: Left side panel -->
+	<VVE_BigRig.components.14.label>левая боковая панель</VVE_BigRig.components.14.label>
+	<!-- EN: Right side panel -->
+	<VVE_BigRig.components.15.label>правая боковая панель</VVE_BigRig.components.15.label>
+	<!-- EN: Left chemtank -->
+	<VVE_BigRig.components.16.label>левый химбак</VVE_BigRig.components.16.label>
+	<!-- EN: Right chemtank -->
+	<VVE_BigRig.components.17.label>правый химбак</VVE_BigRig.components.17.label>
+	<!-- EN: Front bumper -->
+	<VVE_BigRig.components.18.label>передний бампер</VVE_BigRig.components.18.label>
+	<!-- EN: Rear bumper -->
+	<VVE_BigRig.components.19.label>задний бампер</VVE_BigRig.components.19.label>
+	<!-- EN: Front right wheel -->
+	<VVE_BigRig.components.2.label>переднее правое колесо</VVE_BigRig.components.2.label>
+	<!-- EN: Steering wheel -->
+	<VVE_BigRig.components.22.label>руль</VVE_BigRig.components.22.label>
+	<!-- EN: Left middle wheel -->
+	<VVE_BigRig.components.3.label>среднее левое колесо</VVE_BigRig.components.3.label>
+	<!-- EN: Right middle wheel -->
+	<VVE_BigRig.components.4.label>среднее правое колесо</VVE_BigRig.components.4.label>
+	<!-- EN: Back left wheel -->
+	<VVE_BigRig.components.5.label>заднее левое колесо</VVE_BigRig.components.5.label>
+	<!-- EN: Back right wheel -->
+	<VVE_BigRig.components.6.label>заднее правое колесо</VVE_BigRig.components.6.label>
+	<!-- EN: Front left suspension -->
+	<VVE_BigRig.components.7.label>передняя левая подвеска</VVE_BigRig.components.7.label>
+	<!-- EN: Front right suspension -->
+	<VVE_BigRig.components.8.label>передняя правая подвеска</VVE_BigRig.components.8.label>
+	<!-- EN: Left middle suspension -->
+	<VVE_BigRig.components.9.label>средняя левая подвеска</VVE_BigRig.components.9.label>
+	<!-- EN: A big all-purpose truck that can carry both people and cargo through long distances. It can move well even in rough terrain, with minor issues in the cold.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_BigRig.description>Большая универсальная машина, способная перевозить людей и грузы на большие расстояния. Хорошо движется даже по пересечённой местности, с небольшими затруднениями на холоде.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_BigRig.description>
+	<!-- EN: freight truck -->
+	<VVE_BigRig.label>грузовая машина</VVE_BigRig.label>
+	<!-- EN: A big all-purpose truck that can carry both people and cargo through long distances. It can move well even in rough terrain, with minor issues in the cold.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_BigRig_Blueprint.description>Большая универсальная машина, способная перевозить людей и грузы на большие расстояния. Хорошо движется даже по пересечённой местности, с небольшими затруднениями на холоде.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_BigRig_Blueprint.description>
+	<!-- EN: freight truck -->
+	<VVE_BigRig_Blueprint.label>грузовая машина</VVE_BigRig_Blueprint.label>
+	<!-- EN: Rocket salvo -&gt;   &lt;VVE_Burya.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;TODO&lt;/VVE_Burya.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;    &lt;!- EN: Front left wheel -->
+	<VVE_Burya.components.1.label>переднее левое колесо</VVE_Burya.components.1.label>
+	<!-- EN: Middle right suspension -->
+	<VVE_Burya.components.10.label>средняя правая подвеска</VVE_Burya.components.10.label>
+	<!-- EN: Back left suspension -->
+	<VVE_Burya.components.11.label>задняя левая подвеска</VVE_Burya.components.11.label>
+	<!-- EN: Back right suspension -->
+	<VVE_Burya.components.12.label>задняя правая подвеска</VVE_Burya.components.12.label>
+	<!-- EN: Left armor plating -->
+	<VVE_Burya.components.14.label>левый броневой лист</VVE_Burya.components.14.label>
+	<!-- EN: Right armor plating -->
+	<VVE_Burya.components.15.label>правый броневой лист</VVE_Burya.components.15.label>
+	<!-- EN: Front armor plating -->
+	<VVE_Burya.components.16.label>передний броневой лист</VVE_Burya.components.16.label>
+	<!-- EN: Left chemtank -->
+	<VVE_Burya.components.17.label>левый химбак</VVE_Burya.components.17.label>
+	<!-- EN: Right chemtank -->
+	<VVE_Burya.components.18.label>правый химбак</VVE_Burya.components.18.label>
+	<!-- EN: Front right wheel -->
+	<VVE_Burya.components.2.label>переднее правое колесо</VVE_Burya.components.2.label>
+	<!-- EN: Steering wheel -->
+	<VVE_Burya.components.20.label>руль</VVE_Burya.components.20.label>
+	<!-- EN: Middle left wheel -->
+	<VVE_Burya.components.3.label>среднее левое колесо</VVE_Burya.components.3.label>
+	<!-- EN: Middle right wheel -->
+	<VVE_Burya.components.4.label>среднее правое колесо</VVE_Burya.components.4.label>
+	<!-- EN: Back left wheel -->
+	<VVE_Burya.components.5.label>заднее левое колесо</VVE_Burya.components.5.label>
+	<!-- EN: Back right wheel -->
+	<VVE_Burya.components.6.label>заднее правое колесо</VVE_Burya.components.6.label>
+	<!-- EN: Front left suspension -->
+	<VVE_Burya.components.7.label>передняя левая подвеска</VVE_Burya.components.7.label>
+	<!-- EN: Front right suspension -->
+	<VVE_Burya.components.8.label>передняя правая подвеска</VVE_Burya.components.8.label>
+	<!-- EN: Middle left suspension -->
+	<VVE_Burya.components.9.label>средняя левая подвеска</VVE_Burya.components.9.label>
+	<!-- EN: A siege vehicle that needs to be deployed before combat, but is capable of launching heavy missile attacks in the area. It's vulnerable to enemy fire, and must be operated by a two-man crew to keep up its fast firing speed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Burya.description>Осадная машина, которую нужно развернуть перед боем, но способная наносить мощные ракетные удары по району. Она уязвима для вражеского огня и требует экипажа из двух человек, чтобы поддерживать высокую скорострельность.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Burya.description>
+	<!-- EN: missile artillery truck -->
+	<VVE_Burya.label>ракетно-артиллерийская машина</VVE_Burya.label>
+	<!-- EN: A siege vehicle that needs to be deployed before combat, but is capable of launching heavy missile attacks in the area. It's vulnerable to enemy fire, and must be operated by a two-man crew to keep up its fast firing speed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Burya_Blueprint.description>Осадная машина, которую нужно развернуть перед боем, но способная наносить мощные ракетные удары по району. Она уязвима для вражеского огня и требует экипажа из двух человек, чтобы поддерживать высокую скорострельность.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Burya_Blueprint.description>
+	<!-- EN: missile artillery truck -->
+	<VVE_Burya_Blueprint.label>ракетно-артиллерийская машина</VVE_Burya_Blueprint.label>
+	<!-- EN: An ancient, wrecked cargo helicopter. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a cargo helicopter.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_CargoHelicopterWreck.description>Древний разбитый грузовой вертолёт. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах его можно восстановить в грузовой вертолёт.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_CargoHelicopterWreck.description>
+	<!-- EN: cargo helicopter wreck -->
+	<VVE_CargoHelicopterWreck.label>остов грузового вертолёта</VVE_CargoHelicopterWreck.label>
+	<!-- EN: Front engine -->
+	<VVE_Cherokee.components.0.label>передний двигатель</VVE_Cherokee.components.0.label>
+	<!-- EN: Rear engine -->
+	<VVE_Cherokee.components.1.label>задний двигатель</VVE_Cherokee.components.1.label>
+	<!-- EN: Right fuel intake -->
+	<VVE_Cherokee.components.10.label>правый топливозаборник</VVE_Cherokee.components.10.label>
+	<!-- EN: Front transmission -->
+	<VVE_Cherokee.components.11.label>передняя трансмиссия</VVE_Cherokee.components.11.label>
+	<!-- EN: Rear transmission -->
+	<VVE_Cherokee.components.12.label>задняя трансмиссия</VVE_Cherokee.components.12.label>
+	<!-- EN: Left turbo shaft -->
+	<VVE_Cherokee.components.13.label>левый турбовал</VVE_Cherokee.components.13.label>
+	<!-- EN: Right turbo shaft -->
+	<VVE_Cherokee.components.14.label>правый турбовал</VVE_Cherokee.components.14.label>
+	<!-- EN: Left frontal panel -->
+	<VVE_Cherokee.components.15.label>левая передняя панель</VVE_Cherokee.components.15.label>
+	<!-- EN: Right frontal panel -->
+	<VVE_Cherokee.components.16.label>правая передняя панель</VVE_Cherokee.components.16.label>
+	<!-- EN: Left rear panel -->
+	<VVE_Cherokee.components.17.label>левая задняя панель</VVE_Cherokee.components.17.label>
+	<!-- EN: Right rear panel -->
+	<VVE_Cherokee.components.18.label>правая задняя панель</VVE_Cherokee.components.18.label>
+	<!-- EN: Front left landing wheel -->
+	<VVE_Cherokee.components.2.label>переднее левое посадочное колесо</VVE_Cherokee.components.2.label>
+	<!-- EN: Front rotor mast -->
+	<VVE_Cherokee.components.20.label>мачта переднего ротора</VVE_Cherokee.components.20.label>
+	<!-- EN: Rear rotor mast -->
+	<VVE_Cherokee.components.21.label>мачта заднего ротора</VVE_Cherokee.components.21.label>
+	<!-- EN: Front servos -->
+	<VVE_Cherokee.components.25.label>передние сервоприводы</VVE_Cherokee.components.25.label>
+	<!-- EN: Rear servos -->
+	<VVE_Cherokee.components.26.label>задние сервоприводы</VVE_Cherokee.components.26.label>
+	<!-- EN: Front right landing wheel -->
+	<VVE_Cherokee.components.3.label>переднее правое посадочное колесо</VVE_Cherokee.components.3.label>
+	<!-- EN: Rear left landing wheel -->
+	<VVE_Cherokee.components.4.label>заднее левое посадочное колесо</VVE_Cherokee.components.4.label>
+	<!-- EN: Rear right landing wheel -->
+	<VVE_Cherokee.components.5.label>заднее правое посадочное колесо</VVE_Cherokee.components.5.label>
+	<!-- EN: Front left suspension -->
+	<VVE_Cherokee.components.6.label>передняя левая подвеска</VVE_Cherokee.components.6.label>
+	<!-- EN: Front engine cover -->
+	<VVE_Cherokee.components.7.label>кожух переднего двигателя</VVE_Cherokee.components.7.label>
+	<!-- EN: Rear engine cover -->
+	<VVE_Cherokee.components.8.label>кожух заднего двигателя</VVE_Cherokee.components.8.label>
+	<!-- EN: Left fuel intake -->
+	<VVE_Cherokee.components.9.label>левый топливозаборник</VVE_Cherokee.components.9.label>
+	<!-- EN: A huge tandem-rotor aircraft. It's slow and consumes a lot of fuel, but can carry tons of cargo.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Cherokee.description>Огромный аппарат с тандемными роторами. Он медленный и потребляет много топлива, но может перевозить тонны груза.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Cherokee.description>
+	<!-- EN: cargo helicopter -->
+	<VVE_Cherokee.label>грузовой вертолёт</VVE_Cherokee.label>
+	<!-- EN: A huge tandem-rotor aircraft. It's slow and consumes a lot of fuel, but can carry tons of cargo.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Cherokee_Blueprint.description>Огромный аппарат с тандемными роторами. Он медленный и потребляет много топлива, но может перевозить тонны груза.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Cherokee_Blueprint.description>
+	<!-- EN: cargo helicopter -->
+	<VVE_Cherokee_Blueprint.label>грузовой вертолёт</VVE_Cherokee_Blueprint.label>
+	<!-- EN: An ancient, wrecked vintage car. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a vintage car.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_ClassicCarWreck.description>Древний разбитый винтажный автомобиль. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах его можно восстановить в винтажный автомобиль.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_ClassicCarWreck.description>
+	<!-- EN: vintage car wreck -->
+	<VVE_ClassicCarWreck.label>остов винтажного автомобиля</VVE_ClassicCarWreck.label>
+	<!-- EN: Swarm turret -&gt;   &lt;VVE_Goliath.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;TODO&lt;/VVE_Goliath.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;    &lt;!- EN: Military turret -&gt;   &lt;VVE_Goliath.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.1.gizmoLabel&gt;TODO&lt;/VVE_Goliath.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.1.gizmoLabel&gt;    &lt;!- EN: Military turret -&gt;   &lt;VVE_Goliath.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.2.gizmoLabel&gt;TODO&lt;/VVE_Goliath.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.2.gizmoLabel&gt;    &lt;!- EN: Military turret -&gt;   &lt;VVE_Goliath.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.3.gizmoLabel&gt;TODO&lt;/VVE_Goliath.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.3.gizmoLabel&gt;    &lt;!- EN: Military turret -&gt;   &lt;VVE_Goliath.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.4.gizmoLabel&gt;TODO&lt;/VVE_Goliath.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.4.gizmoLabel&gt;    &lt;!- EN: First thruster -->
+	<VVE_Goliath.components.1.label>первый ускоритель</VVE_Goliath.components.1.label>
+	<!-- EN: Blast shield -->
+	<VVE_Goliath.components.11.label>взрывозащитный щит</VVE_Goliath.components.11.label>
+	<!-- EN: Second thruster -->
+	<VVE_Goliath.components.2.label>второй ускоритель</VVE_Goliath.components.2.label>
+	<!-- EN: Third thruster -->
+	<VVE_Goliath.components.3.label>третий ускоритель</VVE_Goliath.components.3.label>
+	<!-- EN: Fourth thruster -->
+	<VVE_Goliath.components.4.label>четвёртый ускоритель</VVE_Goliath.components.4.label>
+	<!-- EN: First booster -->
+	<VVE_Goliath.components.5.label>первый бустер</VVE_Goliath.components.5.label>
+	<!-- EN: Second booster -->
+	<VVE_Goliath.components.6.label>второй бустер</VVE_Goliath.components.6.label>
+	<!-- EN: Third booster -->
+	<VVE_Goliath.components.7.label>третий бустер</VVE_Goliath.components.7.label>
+	<!-- EN: Fourth booster -->
+	<VVE_Goliath.components.8.label>четвёртый бустер</VVE_Goliath.components.8.label>
+	<!-- EN: An extremely well-armored version of the siege pod, able to withstand a lot of attacks and equipped with four machineguns and a rocket launcher. Can drop on enemy territory to serve as an instant bunker or even a mobile base. It's very visible when traveling, and requires several rockets to lift it up, which must be rebuilt in order to leave the area again.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Goliath.description>Исключительно хорошо бронированная версия осадной капсулы, способная выдерживать множество атак и оснащённая четырьмя пулемётами и ракетной установкой. Может высаживаться на вражеской территории и служить мгновенным бункером или даже мобильной базой. Она очень заметна в пути и требует нескольких ракет для взлёта, которые нужно пересобрать, чтобы снова покинуть район.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Goliath.description>
+	<!-- EN: heavy siege pod -->
+	<VVE_Goliath.label>тяжёлая осадная капсула</VVE_Goliath.label>
+	<!-- EN: swarm gunner -->
+	<VVE_Goliath.properties.roles.1.label>наводчик роевой установки</VVE_Goliath.properties.roles.1.label>
+	<!-- EN: gunner 1 -->
+	<VVE_Goliath.properties.roles.2.label>наводчик 1</VVE_Goliath.properties.roles.2.label>
+	<!-- EN: gunner 2 -->
+	<VVE_Goliath.properties.roles.3.label>наводчик 2</VVE_Goliath.properties.roles.3.label>
+	<!-- EN: gunner 3 -->
+	<VVE_Goliath.properties.roles.4.label>наводчик 3</VVE_Goliath.properties.roles.4.label>
+	<!-- EN: gunner 4 -->
+	<VVE_Goliath.properties.roles.5.label>наводчик 4</VVE_Goliath.properties.roles.5.label>
+	<!-- EN: An extremely well-armored version of the siege pod, able to withstand a lot of attacks and equipped with four machineguns and a rocket launcher. Can drop on enemy territory to serve as an instant bunker or even a mobile base. It's very visible when traveling, and requires several rockets to lift it up, which must be rebuilt in order to leave the area again.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Goliath_Blueprint.description>Исключительно хорошо бронированная версия осадной капсулы, способная выдерживать множество атак и оснащённая четырьмя пулемётами и ракетной установкой. Может высаживаться на вражеской территории и служить мгновенным бункером или даже мобильной базой. Она очень заметна в пути и требует нескольких ракет для взлёта, которые нужно пересобрать, чтобы снова покинуть район.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Goliath_Blueprint.description>
+	<!-- EN: heavy siege pod -->
+	<VVE_Goliath_Blueprint.label>тяжёлая осадная капсула</VVE_Goliath_Blueprint.label>
+	<!-- EN: An ancient, wrecked military helicopter. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a military helicopter.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_HelicopterWreck.description>Древний разбитый военный вертолёт. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах его можно восстановить в военный вертолёт.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_HelicopterWreck.description>
+	<!-- EN: military helicopter wreck -->
+	<VVE_HelicopterWreck.label>остов военного вертолёта</VVE_HelicopterWreck.label>
+	<!-- EN: Front left wheel -->
+	<VVE_Hermano.components.1.label>переднее левое колесо</VVE_Hermano.components.1.label>
+	<!-- EN: Left side panel -->
+	<VVE_Hermano.components.10.label>левая боковая панель</VVE_Hermano.components.10.label>
+	<!-- EN: Right side panel -->
+	<VVE_Hermano.components.11.label>правая боковая панель</VVE_Hermano.components.11.label>
+	<!-- EN: Left chemtank -->
+	<VVE_Hermano.components.12.label>левый химбак</VVE_Hermano.components.12.label>
+	<!-- EN: Front bumper -->
+	<VVE_Hermano.components.13.label>передний бампер</VVE_Hermano.components.13.label>
+	<!-- EN: Rear bumper -->
+	<VVE_Hermano.components.14.label>задний бампер</VVE_Hermano.components.14.label>
+	<!-- EN: Steering wheel -->
+	<VVE_Hermano.components.17.label>руль</VVE_Hermano.components.17.label>
+	<!-- EN: Front right wheel -->
+	<VVE_Hermano.components.2.label>переднее правое колесо</VVE_Hermano.components.2.label>
+	<!-- EN: Back left wheel -->
+	<VVE_Hermano.components.3.label>заднее левое колесо</VVE_Hermano.components.3.label>
+	<!-- EN: Back right wheel -->
+	<VVE_Hermano.components.4.label>заднее правое колесо</VVE_Hermano.components.4.label>
+	<!-- EN: Front left suspension -->
+	<VVE_Hermano.components.5.label>передняя левая подвеска</VVE_Hermano.components.5.label>
+	<!-- EN: Front right suspension -->
+	<VVE_Hermano.components.6.label>передняя правая подвеска</VVE_Hermano.components.6.label>
+	<!-- EN: Back left suspension -->
+	<VVE_Hermano.components.7.label>задняя левая подвеска</VVE_Hermano.components.7.label>
+	<!-- EN: Back right suspension -->
+	<VVE_Hermano.components.8.label>задняя правая подвеска</VVE_Hermano.components.8.label>
+	<!-- EN: Enable or disable cargo refrigeration on this refrigerated truck. Refrigeration will stop items from spoiling, but will continuously use up fuel. -->
+	<VVE_Hermano.comps.CompRefrigerator.description>Включить или выключить охлаждение груза на этой машине-рефрижераторе. Охлаждение предотвращает порчу предметов, но постоянно расходует топливо.</VVE_Hermano.comps.CompRefrigerator.description>
+	<!-- EN: Cargo refrigeration -->
+	<VVE_Hermano.comps.CompRefrigerator.label>охлаждение груза</VVE_Hermano.comps.CompRefrigerator.label>
+	<!-- EN: A small truck with a refrigerated chamber that prevents perishable goods from spoiling. It suffers a lot in offroad or winter conditions.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Hermano.description>Небольшая машина с холодильной камерой, предотвращающей порчу скоропортящихся товаров. Ей приходится тяжело в условиях бездорожья и зимой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Hermano.description>
+	<!-- EN: refrigerated truck -->
+	<VVE_Hermano.label>машина-рефрижератор</VVE_Hermano.label>
+	<!-- EN: A small truck with a refrigerated chamber that prevents perishable goods from spoiling. It suffers a lot in offroad or winter conditions.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Hermano_Blueprint.description>Небольшая машина с холодильной камерой, предотвращающей порчу скоропортящихся товаров. Ей приходится тяжело в условиях бездорожья и зимой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Hermano_Blueprint.description>
+	<!-- EN: refrigerated truck -->
+	<VVE_Hermano_Blueprint.label>машина-рефрижератор</VVE_Hermano_Blueprint.label>
+	<!-- EN: An ancient, wrecked assault carrier. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into an assault carrier.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_InfantryFightingVehicleWreck.description>Древний разбитый десантный носитель. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах его можно восстановить в десантный носитель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_InfantryFightingVehicleWreck.description>
+	<!-- EN: assault carrier wreck -->
+	<VVE_InfantryFightingVehicleWreck.label>остов десантного носителя</VVE_InfantryFightingVehicleWreck.label>
+	<!-- EN: An ancient, wrecked armored scout. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into an armored scout.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_LightArmoredVehicleWreck.description>Древний разбитый бронированный разведчик. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах его можно восстановить в бронированный разведчик.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_LightArmoredVehicleWreck.description>
+	<!-- EN: armored scout wreck -->
+	<VVE_LightArmoredVehicleWreck.label>остов бронированного разведчика</VVE_LightArmoredVehicleWreck.label>
+	<!-- EN: Front left wheel -->
+	<VVE_Lightning.components.1.label>переднее левое колесо</VVE_Lightning.components.1.label>
+	<!-- EN: Left side panel -->
+	<VVE_Lightning.components.10.label>левая боковая панель</VVE_Lightning.components.10.label>
+	<!-- EN: Right side panel -->
+	<VVE_Lightning.components.11.label>правая боковая панель</VVE_Lightning.components.11.label>
+	<!-- EN: Front bumper -->
+	<VVE_Lightning.components.13.label>передний бампер</VVE_Lightning.components.13.label>
+	<!-- EN: Rear bumper -->
+	<VVE_Lightning.components.14.label>задний бампер</VVE_Lightning.components.14.label>
+	<!-- EN: Steering wheel -->
+	<VVE_Lightning.components.17.label>руль</VVE_Lightning.components.17.label>
+	<!-- EN: Front right wheel -->
+	<VVE_Lightning.components.2.label>переднее правое колесо</VVE_Lightning.components.2.label>
+	<!-- EN: Back left wheel -->
+	<VVE_Lightning.components.3.label>заднее левое колесо</VVE_Lightning.components.3.label>
+	<!-- EN: Back right wheel -->
+	<VVE_Lightning.components.4.label>заднее правое колесо</VVE_Lightning.components.4.label>
+	<!-- EN: Front left suspension -->
+	<VVE_Lightning.components.5.label>передняя левая подвеска</VVE_Lightning.components.5.label>
+	<!-- EN: Front right suspension -->
+	<VVE_Lightning.components.6.label>передняя правая подвеска</VVE_Lightning.components.6.label>
+	<!-- EN: Back left suspension -->
+	<VVE_Lightning.components.7.label>задняя левая подвеска</VVE_Lightning.components.7.label>
+	<!-- EN: Back right suspension -->
+	<VVE_Lightning.components.8.label>задняя правая подвеска</VVE_Lightning.components.8.label>
+	<!-- EN: A modern car with respectable cargo capacity, and moves incredibly fast on flat roads. Struggles on hills and cold, and it's not very fuel-efficient.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Lightning.description>Современный автомобиль с приличной грузовместимостью, невероятно быстро движущийся по ровным дорогам. Плохо справляется с холмами и холодом и не очень экономно расходует топливо.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Lightning.description>
+	<!-- EN: supercar -->
+	<VVE_Lightning.label>суперкар</VVE_Lightning.label>
+	<!-- EN: A modern car with respectable cargo capacity, and moves incredibly fast on flat roads. Struggles on hills and cold, and it's not very fuel-efficient.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Lightning_Blueprint.description>Современный автомобиль с приличной грузовместимостью, невероятно быстро движущийся по ровным дорогам. Плохо справляется с холмами и холодом и не очень экономно расходует топливо.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Lightning_Blueprint.description>
+	<!-- EN: supercar -->
+	<VVE_Lightning_Blueprint.label>суперкар</VVE_Lightning_Blueprint.label>
+	<!-- EN: Left landing skid -->
+	<VVE_Louie.components.0.label>левая посадочная лыжа</VVE_Louie.components.0.label>
+	<!-- EN: Right landing skid -->
+	<VVE_Louie.components.1.label>правая посадочная лыжа</VVE_Louie.components.1.label>
+	<!-- EN: Rotor mast -->
+	<VVE_Louie.components.11.label>мачта ротора</VVE_Louie.components.11.label>
+	<!-- EN: Left horizontal stabilizer -->
+	<VVE_Louie.components.2.label>левый горизонтальный стабилизатор</VVE_Louie.components.2.label>
+	<!-- EN: Right horizontal stabilizer -->
+	<VVE_Louie.components.3.label>правый горизонтальный стабилизатор</VVE_Louie.components.3.label>
+	<!-- EN: Fuel intake -->
+	<VVE_Louie.components.5.label>топливозаборник</VVE_Louie.components.5.label>
+	<!-- EN: Left side panel -->
+	<VVE_Louie.components.8.label>левая боковая панель</VVE_Louie.components.8.label>
+	<!-- EN: Right side panel -->
+	<VVE_Louie.components.9.label>правая боковая панель</VVE_Louie.components.9.label>
+	<!-- EN: An all-purpose helicopter, with some armor to protect its passengers, useful for missions in remote areas.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Louie.description>Универсальный вертолёт с некоторой бронёй для защиты пассажиров, полезен для заданий в отдалённых районах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Louie.description>
+	<!-- EN: military helicopter -->
+	<VVE_Louie.label>военный вертолёт</VVE_Louie.label>
+	<!-- EN: An all-purpose helicopter, with some armor to protect its passengers, useful for missions in remote areas.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Louie_Blueprint.description>Универсальный вертолёт с некоторой бронёй для защиты пассажиров, полезен для заданий в отдалённых районах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Louie_Blueprint.description>
+	<!-- EN: military helicopter -->
+	<VVE_Louie_Blueprint.label>военный вертолёт</VVE_Louie_Blueprint.label>
+	<!-- EN: Main turret -&gt;   &lt;VVE_Marshal.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;TODO&lt;/VVE_Marshal.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;    &lt;!- EN: Left track -->
+	<VVE_Marshal.components.1.label>левая гусеница</VVE_Marshal.components.1.label>
+	<!-- EN: Right armor plating -->
+	<VVE_Marshal.components.10.label>правый броневой лист</VVE_Marshal.components.10.label>
+	<!-- EN: Rear armor plating -->
+	<VVE_Marshal.components.11.label>задний броневой лист</VVE_Marshal.components.11.label>
+	<!-- EN: Steering apparatus -->
+	<VVE_Marshal.components.14.label>рулевой механизм</VVE_Marshal.components.14.label>
+	<!-- EN: Right track -->
+	<VVE_Marshal.components.2.label>правая гусеница</VVE_Marshal.components.2.label>
+	<!-- EN: Front left drive sprocket -->
+	<VVE_Marshal.components.3.label>переднее левое ведущее колесо</VVE_Marshal.components.3.label>
+	<!-- EN: Front right drive sprocket -->
+	<VVE_Marshal.components.4.label>переднее правое ведущее колесо</VVE_Marshal.components.4.label>
+	<!-- EN: Back left drive sprocket -->
+	<VVE_Marshal.components.5.label>заднее левое ведущее колесо</VVE_Marshal.components.5.label>
+	<!-- EN: Back right drive sprocket -->
+	<VVE_Marshal.components.6.label>заднее правое ведущее колесо</VVE_Marshal.components.6.label>
+	<!-- EN: Front armor plating -->
+	<VVE_Marshal.components.8.label>передний броневой лист</VVE_Marshal.components.8.label>
+	<!-- EN: Left armor plating -->
+	<VVE_Marshal.components.9.label>левый броневой лист</VVE_Marshal.components.9.label>
+	<!-- EN: smokepop -->
+	<VVE_Marshal.comps.CompReloadableWithVerbs.chargeNoun>дымовой заряд</VVE_Marshal.comps.CompReloadableWithVerbs.chargeNoun>
+	<!-- EN: A defensive smokescreen. When activated, it will release a cloud of smoke, obscuring incoming shots and preventing turrets from locking on. Has three charges and will require a chemfuel reload after they are spent. Right click to reload. -->
+	<VVE_Marshal.comps.CompReloadableWithVerbs.commandDescriptions>Защитная дымовая завеса. При активации выпускает облако дыма, скрывающее от входящего огня и мешающее башням захватывать цель. Имеет три заряда, после расхода которых потребуется перезарядка химтопливом. Щёлкните правой кнопкой, чтобы перезарядить.</VVE_Marshal.comps.CompReloadableWithVerbs.commandDescriptions>
+	<!-- EN: on cooldown -->
+	<VVE_Marshal.comps.CompReloadableWithVerbs.cooldownGerund>в перезарядке</VVE_Marshal.comps.CompReloadableWithVerbs.cooldownGerund>
+	<!-- EN: pop smoke -->
+	<VVE_Marshal.comps.CompReloadableWithVerbs.verbs.pop_smoke.label>пустить дым</VVE_Marshal.comps.CompReloadableWithVerbs.verbs.pop_smoke.label>
+	<!-- EN: A general-purpose battletank, fitted with a powerful main cannon and a secondary machinegun. It's slightly more armored than a medium tank, focused on battle in any kind of terrain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Marshal.description>Основной боевой танк общего назначения, оснащённый мощной главной пушкой и вспомогательным пулемётом. Немного лучше бронирован, чем средний танк, и сосредоточен на боях на любой местности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Marshal.description>
+	<!-- EN: heavy tank -->
+	<VVE_Marshal.label>тяжёлый танк</VVE_Marshal.label>
+	<!-- EN: machine gunner -->
+	<VVE_Marshal.properties.roles.2.label>пулемётчик</VVE_Marshal.properties.roles.2.label>
+	<!-- EN: A general-purpose battletank, fitted with a powerful main cannon and a secondary machinegun. It's slightly more armored than a medium tank, focused on battle in any kind of terrain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Marshal_Blueprint.description>Основной боевой танк общего назначения, оснащённый мощной главной пушкой и вспомогательным пулемётом. Немного лучше бронирован, чем средний танк, и сосредоточен на боях на любой местности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Marshal_Blueprint.description>
+	<!-- EN: heavy tank -->
+	<VVE_Marshal_Blueprint.label>тяжёлый танк</VVE_Marshal_Blueprint.label>
+	<!-- EN: Front left wheel -->
+	<VVE_Nomad.components.1.label>переднее левое колесо</VVE_Nomad.components.1.label>
+	<!-- EN: Left side panel -->
+	<VVE_Nomad.components.10.label>левая боковая панель</VVE_Nomad.components.10.label>
+	<!-- EN: Right side panel -->
+	<VVE_Nomad.components.11.label>правая боковая панель</VVE_Nomad.components.11.label>
+	<!-- EN: Front panel -->
+	<VVE_Nomad.components.12.label>передняя панель</VVE_Nomad.components.12.label>
+	<!-- EN: Front bumper -->
+	<VVE_Nomad.components.14.label>передний бампер</VVE_Nomad.components.14.label>
+	<!-- EN: Rear bumper -->
+	<VVE_Nomad.components.15.label>задний бампер</VVE_Nomad.components.15.label>
+	<!-- EN: Steering wheel -->
+	<VVE_Nomad.components.18.label>руль</VVE_Nomad.components.18.label>
+	<!-- EN: Front right wheel -->
+	<VVE_Nomad.components.2.label>переднее правое колесо</VVE_Nomad.components.2.label>
+	<!-- EN: Back left wheel -->
+	<VVE_Nomad.components.3.label>заднее левое колесо</VVE_Nomad.components.3.label>
+	<!-- EN: Back right wheel -->
+	<VVE_Nomad.components.4.label>заднее правое колесо</VVE_Nomad.components.4.label>
+	<!-- EN: Front left suspension -->
+	<VVE_Nomad.components.5.label>передняя левая подвеска</VVE_Nomad.components.5.label>
+	<!-- EN: Front right suspension -->
+	<VVE_Nomad.components.6.label>передняя правая подвеска</VVE_Nomad.components.6.label>
+	<!-- EN: Back left suspension -->
+	<VVE_Nomad.components.7.label>задняя левая подвеска</VVE_Nomad.components.7.label>
+	<!-- EN: Back right suspension -->
+	<VVE_Nomad.components.8.label>задняя правая подвеска</VVE_Nomad.components.8.label>
+	<!-- EN: An incredibly versatile off-road vehicle, able to transport passengers and cargo, with light armor for protection. Works well in any terrain, with minor issues in winter.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Nomad.description>Невероятно универсальное внедорожное транспортное средство, способное перевозить пассажиров и грузы, с лёгкой бронёй для защиты. Хорошо работает на любой местности, с небольшими затруднениями зимой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Nomad.description>
+	<!-- EN: off-road jeep -->
+	<VVE_Nomad.label>внедорожный джип</VVE_Nomad.label>
+	<!-- EN: An incredibly versatile off-road vehicle, able to transport passengers and cargo, with light armor for protection. Works well in any terrain, with minor issues in winter.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Nomad_Blueprint.description>Невероятно универсальное внедорожное транспортное средство, способное перевозить пассажиров и грузы, с лёгкой бронёй для защиты. Хорошо работает на любой местности, с небольшими затруднениями зимой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Nomad_Blueprint.description>
+	<!-- EN: off-road jeep -->
+	<VVE_Nomad_Blueprint.label>внедорожный джип</VVE_Nomad_Blueprint.label>
+	<!-- EN: An ancient, wrecked off-road jeep. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into an off-road jeep.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_OffroadJeepWreck.description>Древний разбитый внедорожный джип. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах его можно восстановить во внедорожный джип.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_OffroadJeepWreck.description>
+	<!-- EN: off-road jeep wreck -->
+	<VVE_OffroadJeepWreck.label>остов внедорожного джипа</VVE_OffroadJeepWreck.label>
+	<!-- EN: Main turret -&gt;   &lt;VVE_Paladin.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;TODO&lt;/VVE_Paladin.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;    &lt;!- EN: First left wheel -->
+	<VVE_Paladin.components.1.label>первое левое колесо</VVE_Paladin.components.1.label>
+	<!-- EN: Second left suspension -->
+	<VVE_Paladin.components.10.label>вторая левая подвеска</VVE_Paladin.components.10.label>
+	<!-- EN: Third left suspension -->
+	<VVE_Paladin.components.11.label>третья левая подвеска</VVE_Paladin.components.11.label>
+	<!-- EN: Fourth left suspension -->
+	<VVE_Paladin.components.12.label>четвёртая левая подвеска</VVE_Paladin.components.12.label>
+	<!-- EN: First right suspension -->
+	<VVE_Paladin.components.13.label>первая правая подвеска</VVE_Paladin.components.13.label>
+	<!-- EN: Second right suspension -->
+	<VVE_Paladin.components.14.label>вторая правая подвеска</VVE_Paladin.components.14.label>
+	<!-- EN: Third right suspension -->
+	<VVE_Paladin.components.15.label>третья правая подвеска</VVE_Paladin.components.15.label>
+	<!-- EN: Fourth right suspension -->
+	<VVE_Paladin.components.16.label>четвёртая правая подвеска</VVE_Paladin.components.16.label>
+	<!-- EN: Front armor plating -->
+	<VVE_Paladin.components.18.label>передний броневой лист</VVE_Paladin.components.18.label>
+	<!-- EN: Left armor plating -->
+	<VVE_Paladin.components.19.label>левый броневой лист</VVE_Paladin.components.19.label>
+	<!-- EN: Second left wheel -->
+	<VVE_Paladin.components.2.label>второе левое колесо</VVE_Paladin.components.2.label>
+	<!-- EN: Right armor plating -->
+	<VVE_Paladin.components.20.label>правый броневой лист</VVE_Paladin.components.20.label>
+	<!-- EN: Rear armor plating -->
+	<VVE_Paladin.components.21.label>задний броневой лист</VVE_Paladin.components.21.label>
+	<!-- EN: Steering apparatus -->
+	<VVE_Paladin.components.24.label>рулевой механизм</VVE_Paladin.components.24.label>
+	<!-- EN: Third left wheel -->
+	<VVE_Paladin.components.3.label>третье левое колесо</VVE_Paladin.components.3.label>
+	<!-- EN: Fourth left wheel -->
+	<VVE_Paladin.components.4.label>четвёртое левое колесо</VVE_Paladin.components.4.label>
+	<!-- EN: First right wheel -->
+	<VVE_Paladin.components.5.label>первое правое колесо</VVE_Paladin.components.5.label>
+	<!-- EN: Second right wheel -->
+	<VVE_Paladin.components.6.label>второе правое колесо</VVE_Paladin.components.6.label>
+	<!-- EN: Third right wheel -->
+	<VVE_Paladin.components.7.label>третье правое колесо</VVE_Paladin.components.7.label>
+	<!-- EN: Fourth right wheel -->
+	<VVE_Paladin.components.8.label>четвёртое правое колесо</VVE_Paladin.components.8.label>
+	<!-- EN: First left suspension -->
+	<VVE_Paladin.components.9.label>первая левая подвеска</VVE_Paladin.components.9.label>
+	<!-- EN: A lightly armored vehicle, with offroad capability, for quickly deploying or extracting troops in the battlefield. Has a smoke launcher to aid in retreat, but its armor isn't intended for frontline combat.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Paladin.description>Лёгкая бронированная машина с внедорожными возможностями для быстрой высадки или эвакуации войск на поле боя. Имеет дымовую установку для помощи при отступлении, но её броня не предназначена для боя на передовой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Paladin.description>
+	<!-- EN: armored scout -->
+	<VVE_Paladin.label>бронированный разведчик</VVE_Paladin.label>
+	<!-- EN: A Lightly Armored Vehicle, with offroad capability, for quickly deploying or extracting troops in the battlefield. Has a smoke launcher to aid in retreat, but its armor isn't intended for frontline combat.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Paladin_Blueprint.description>Лёгкая бронированная машина с внедорожными возможностями для быстрой высадки или эвакуации войск на поле боя. Имеет дымовую установку для помощи при отступлении, но её броня не предназначена для боя на передовой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Paladin_Blueprint.description>
+	<!-- EN: armored scout -->
+	<VVE_Paladin_Blueprint.label>бронированный разведчик</VVE_Paladin_Blueprint.label>
+	<!-- EN: An ancient, wrecked refrigerated truck. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a refrigerated truck.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_RefrigeratedTruckWreck.description>Древняя разбитая машина-рефрижератор. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах её можно восстановить в машину-рефрижератор.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_RefrigeratedTruckWreck.description>
+	<!-- EN: refrigerated truck wreck -->
+	<VVE_RefrigeratedTruckWreck.label>остов машины-рефрижератора</VVE_RefrigeratedTruckWreck.label>
+	<!-- EN: An ancient, wrecked missile artillery truck. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a missile artillery truck.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_RocketArtilleryWreck.description>Древняя разбитая ракетно-артиллерийская машина. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах её можно восстановить в ракетно-артиллерийскую машину.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_RocketArtilleryWreck.description>
+	<!-- EN: missile artillery truck wreck -->
+	<VVE_RocketArtilleryWreck.label>остов ракетно-артиллерийской машины</VVE_RocketArtilleryWreck.label>
+	<!-- EN: An ancient, wrecked heavy siege pod. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a heavy siege pod.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_SiegePodWreck.description>Древняя разбитая тяжёлая осадная капсула. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах её можно восстановить в тяжёлую осадную капсулу.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_SiegePodWreck.description>
+	<!-- EN: heavy siege pod wreck -->
+	<VVE_SiegePodWreck.label>остов тяжёлой осадной капсулы</VVE_SiegePodWreck.label>
+	<!-- EN: Front left wheel -->
+	<VVE_Springbok.components.1.label>переднее левое колесо</VVE_Springbok.components.1.label>
+	<!-- EN: Left side panel -->
+	<VVE_Springbok.components.10.label>левая боковая панель</VVE_Springbok.components.10.label>
+	<!-- EN: Right side panel -->
+	<VVE_Springbok.components.11.label>правая боковая панель</VVE_Springbok.components.11.label>
+	<!-- EN: Front bumper -->
+	<VVE_Springbok.components.13.label>передний бампер</VVE_Springbok.components.13.label>
+	<!-- EN: Rear bumper -->
+	<VVE_Springbok.components.14.label>задний бампер</VVE_Springbok.components.14.label>
+	<!-- EN: Steering wheel -->
+	<VVE_Springbok.components.17.label>руль</VVE_Springbok.components.17.label>
+	<!-- EN: Front right wheel -->
+	<VVE_Springbok.components.2.label>переднее правое колесо</VVE_Springbok.components.2.label>
+	<!-- EN: Back left wheel -->
+	<VVE_Springbok.components.3.label>заднее левое колесо</VVE_Springbok.components.3.label>
+	<!-- EN: Back right wheel -->
+	<VVE_Springbok.components.4.label>заднее правое колесо</VVE_Springbok.components.4.label>
+	<!-- EN: Front left suspension -->
+	<VVE_Springbok.components.5.label>передняя левая подвеска</VVE_Springbok.components.5.label>
+	<!-- EN: Front right suspension -->
+	<VVE_Springbok.components.6.label>передняя правая подвеска</VVE_Springbok.components.6.label>
+	<!-- EN: Back left suspension -->
+	<VVE_Springbok.components.7.label>задняя левая подвеска</VVE_Springbok.components.7.label>
+	<!-- EN: Back right suspension -->
+	<VVE_Springbok.components.8.label>задняя правая подвеска</VVE_Springbok.components.8.label>
+	<!-- EN: A classic and very stylish car, which provides its passengers with a mood bonus. The loud engine has high visibility and low fuel efficiency, but it has decent cargo. It will travel fast on roads, but struggle in hills and cold terrain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Springbok.description>Классический и очень стильный автомобиль, дающий пассажирам бонус к настроению. Громкий двигатель имеет высокую заметность и низкий топливный КПД, но у него приличная грузовместимость. Он быстро едет по дорогам, но с трудом справляется с холмами и холодной местностью.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Springbok.description>
+	<!-- EN: vintage car -->
+	<VVE_Springbok.label>винтажный автомобиль</VVE_Springbok.label>
+	<!-- EN: A classic and very stylish car, which provides its passengers with a mood bonus. The loud engine has high visibility and low fuel efficiency, but it has good cargo. It will travel fast on roads, but struggle in hills and cold terrain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Springbok_Blueprint.description>Классический и очень стильный автомобиль, дающий пассажирам бонус к настроению. Громкий двигатель имеет высокую заметность и низкий топливный КПД, но у него хорошая грузовместимость. Он быстро едет по дорогам, но с трудом справляется с холмами и холодной местностью.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Springbok_Blueprint.description>
+	<!-- EN: vintage car -->
+	<VVE_Springbok_Blueprint.label>винтажный автомобиль</VVE_Springbok_Blueprint.label>
+	<!-- EN: An ancient, wrecked supercar. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a supercar.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_SupercarWreck.description>Древний разбитый суперкар. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах его можно восстановить в суперкар.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_SupercarWreck.description>
+	<!-- EN: supercar wreck -->
+	<VVE_SupercarWreck.label>остов суперкара</VVE_SupercarWreck.label>
+	<!-- EN: An ancient, wrecked freight truck. Everything that isn't rusted away was looted long ago. Given enough resources, it can be restored into a freight truck.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_TruckWreck.description>Древняя разбитая грузовая машина. Всё, что не сгнило от ржавчины, давно разграбили. При достаточных ресурсах её можно восстановить в грузовую машину.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_TruckWreck.description>
+	<!-- EN: freight truck wreck -->
+	<VVE_TruckWreck.label>остов грузовой машины</VVE_TruckWreck.label>
+	<!-- EN: Main turret -&gt;   &lt;VVE_Udar.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;TODO&lt;/VVE_Udar.&lt;CompPropsVehicleTurrets&gt;k__BackingField.turrets.0.gizmoLabel&gt;    &lt;!- EN: Left track -->
+	<VVE_Udar.components.1.label>левая гусеница</VVE_Udar.components.1.label>
+	<!-- EN: Right armor plating -->
+	<VVE_Udar.components.10.label>правый броневой лист</VVE_Udar.components.10.label>
+	<!-- EN: Rear armor plating -->
+	<VVE_Udar.components.11.label>задний броневой лист</VVE_Udar.components.11.label>
+	<!-- EN: Steering apparatus -->
+	<VVE_Udar.components.14.label>рулевой механизм</VVE_Udar.components.14.label>
+	<!-- EN: Right track -->
+	<VVE_Udar.components.2.label>правая гусеница</VVE_Udar.components.2.label>
+	<!-- EN: Front left drive sprocket -->
+	<VVE_Udar.components.3.label>переднее левое ведущее колесо</VVE_Udar.components.3.label>
+	<!-- EN: Front right drive sprocket -->
+	<VVE_Udar.components.4.label>переднее правое ведущее колесо</VVE_Udar.components.4.label>
+	<!-- EN: Back left drive sprocket -->
+	<VVE_Udar.components.5.label>заднее левое ведущее колесо</VVE_Udar.components.5.label>
+	<!-- EN: Back right drive sprocket -->
+	<VVE_Udar.components.6.label>заднее правое ведущее колесо</VVE_Udar.components.6.label>
+	<!-- EN: Front armor plating -->
+	<VVE_Udar.components.8.label>передний броневой лист</VVE_Udar.components.8.label>
+	<!-- EN: Left armor plating -->
+	<VVE_Udar.components.9.label>левый броневой лист</VVE_Udar.components.9.label>
+	<!-- EN: A mobile artillery vehicle (a.k.a. Self-Propelled Gun) intended to provide superior firepower at long range. It's very vulnerable to enemy attack and not fuel-efficient, but can move decently in any terrain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Udar.description>Мобильная артиллерийская машина (известна как самоходная артиллерийская установка), предназначенная для обеспечения превосходной огневой мощи на большой дальности. Она очень уязвима для вражеских атак и неэкономна в расходе топлива, но может достойно двигаться по любой местности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Udar.description>
+	<!-- EN: SPG -->
+	<VVE_Udar.label>САУ</VVE_Udar.label>
+	<!-- EN: A artillery vehicle (a.k.a. Self-Propelled Gun) intended to provide superior firepower at long range. It's very vulnerable to enemy attack and not fuel-efficient, but can move decently in any terrain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt; -->
+	<VVE_Udar_Blueprint.description>Артиллерийская машина (известна как самоходная артиллерийская установка), предназначенная для обеспечения превосходной огневой мощи на большой дальности. Она очень уязвима для вражеских атак и неэкономна в расходе топлива, но может достойно двигаться по любой местности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Vehicles Expanded - Tier 3&lt;/color&gt;&lt;/i&gt;</VVE_Udar_Blueprint.description>
+	<!-- EN: SPG -->
+	<VVE_Udar_Blueprint.label>САУ</VVE_Udar_Blueprint.label>
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: This pawn's effectiveness in melee duels. This stat value is compared against the opponents, and influcenes the outcome of the duel.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt; -->
+	<AM_DuelAbility.description>Эффективность этой пешки в дуэлях ближнего боя. Это значение стата сравнивается со значением соперника и влияет на исход дуэли.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt;</AM_DuelAbility.description>
+	<!-- EN: Melee Duel Ability -->
+	<AM_DuelAbility.label>Способность к дуэлям в ближнем бою</AM_DuelAbility.label>
+	<!-- EN: The cooldown, measured in seconds, between melee executions. Affected by pawn melee skill and other factors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt; -->
+	<AM_ExecutionCooldown.description>Время перезарядки, измеряемое в секундах, между казнями в ближнем бою. Влияют навык ближнего боя пешки и другие факторы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt;</AM_ExecutionCooldown.description>
+	<!-- EN: Execution Cooldown -->
+	<AM_ExecutionCooldown.label>Перезарядка казни</AM_ExecutionCooldown.label>
+	<!-- EN: The cooldown, measured in seconds, between lasso uses. Affected by lasso type and pawn health status.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt; -->
+	<AM_GrappleCooldown.description>Время перезарядки, измеряемое в секундах, между применениями аркана. Влияют тип аркана и состояние здоровья пешки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt;</AM_GrappleCooldown.description>
+	<!-- EN: Lasso Cooldown -->
+	<AM_GrappleCooldown.label>Перезарядка аркана</AM_GrappleCooldown.label>
+	<!-- EN: The maximum distance from which an enemy can be lassoed by this pawn. Affected by the equipped lasso type.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt; -->
+	<AM_GrappleRadius.description>Максимальная дистанция, с которой эта пешка может заарканить врага. Влияет тип экипированного аркана.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt;</AM_GrappleRadius.description>
+	<!-- EN: Max Lasso Distance -->
+	<AM_GrappleRadius.label>Максимальная дистанция аркана</AM_GrappleRadius.label>
+	<!-- EN: The speed of ensnaring and then reeling in an enemy using a lasso. Higher values mean that it takes less time to grab and pull the target into melee range. This is NOT the lasso cooldown.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt; -->
+	<AM_GrappleSpeed.description>Скорость захвата и затем подтягивания врага арканом. Более высокие значения означают, что захват цели и подтягивание её в зону ближнего боя займут меньше времени. Это НЕ перезарядка аркана.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt;</AM_GrappleSpeed.description>
+	<!-- EN: Lasso Reel Speed -->
+	<AM_GrappleSpeed.label>Скорость сматывания аркана</AM_GrappleSpeed.label>
+	<!-- EN: This pawn's lethality when performing executions. This value represents the chance to kill when performing execution animations, including when winning a duel.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt; -->
+	<AM_Lethality.description>Смертельность этой пешки при выполнении казней. Это значение представляет шанс убийства при казнях анимацией, включая победу в дуэли.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Melee Animation&lt;/color&gt;&lt;/i&gt;</AM_Lethality.description>
+	<!-- EN: Melee Lethality -->
+	<AM_Lethality.label>Смертельность в ближнем бою</AM_Lethality.label>
+</LanguageData>
