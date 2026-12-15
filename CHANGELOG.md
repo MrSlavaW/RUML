@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.4.1] - 2026-12-15
+
+### Fixed
+- Cloud packs whose files share a relative path under `Languages/Russian/...` (e.g. `lurw_Keyed.xml` in two LFS mods, `alpha__*.xml` in Alpha Books/Crafts) were silently dropped by vanilla `LoadedLanguage`, which deduplicates files by relative path per ModContentPack — all downloaded author folders belong to RUML's single pack, so only the first pack won and the auditor reported 0% for the losers despite the pack being installed. RUML now renames colliding pack files with a per-mod slug suffix on startup, after single installs, and after batch downloads, making every relative path unique so all packs load. The template pipeline applies the same unique naming to newly built packs.
+
 ## [2.4.0] - 2026-12-15
 
 ### Added

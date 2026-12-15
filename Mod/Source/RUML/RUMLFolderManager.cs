@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
+using System.Text;
 using RimWorld;
 using Verse;
 
@@ -184,9 +185,89 @@ namespace RUML
             }
         }
 
+        // Vanilla LoadedLanguage.LoadData deduplicates language files by path RELATIVE
+        // to each load folder, scoped per ModContentPack. All downloaded author folders
+        // belong to RUML's single pack, so packs whose files share a relative path
+        // (e.g. Languages/Russian/Keyed/lurw_Keyed.xml in two LFS mods) lose all but
+        // the first file — the losing pack never loads in vanilla (auditor shows 0%)
+        // even though RUML's sanitizer still injects it into live defs. Rename
+        // colliding files with a per-mod slug suffix so every relative path is unique.
+        public static void EnsureUniquePackFileNames()
+        {
+            try
+            {
+                string extDir = GetExternalTranslationsDir();
+                if (!Directory.Exists(extDir)) return;
+
+                Dictionary<string, string> seen = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+                int renamed = 0;
+
+                string[] modDirs = Directory.GetDirectories(extDir);
+                Array.Sort(modDirs, StringComparer.OrdinalIgnoreCase);
+                for (int m = 0; m < modDirs.Length; m++)
+                {
+                    string[] authorDirs = Directory.GetDirectories(modDirs[m]);
+                    Array.Sort(authorDirs, StringComparer.OrdinalIgnoreCase);
+                    for (int a = 0; a < authorDirs.Length; a++)
+                    {
+                        string authorDir = authorDirs[a];
+                        string[] files = Directory.GetFiles(authorDir, "*", SearchOption.AllDirectories);
+                        Array.Sort(files, StringComparer.OrdinalIgnoreCase);
+                        for (int i = 0; i < files.Length; i++)
+                        {
+                            string file = files[i];
+                            if (string.Equals(Path.GetFileName(file), "info.json", StringComparison.OrdinalIgnoreCase)) continue;
+                            string rel = Path.GetRelativePath(authorDir, file).Replace('\\', '/');
+                            if (!rel.StartsWith("Languages/", StringComparison.OrdinalIgnoreCase)) continue;
+
+                            string owner;
+                            if (seen.TryGetValue(rel, out owner) && !string.Equals(owner, authorDir, StringComparison.OrdinalIgnoreCase))
+                            {
+                                string slug = Path.GetFileName(modDirs[m]);
+                                StringBuilder sb = new StringBuilder();
+                                for (int c = 0; c < slug.Length && sb.Length < 48; c++)
+                                {
+                                    char ch = slug[c];
+                                    if (char.IsLetterOrDigit(ch) || ch == '_' || ch == '-') sb.Append(ch); else sb.Append('_');
+                                }
+                                string dir = Path.GetDirectoryName(file);
+                                string stem = Path.GetFileNameWithoutExtension(file);
+                                string ext = Path.GetExtension(file);
+                                string dest = Path.Combine(dir, stem + "__" + sb + ext);
+                                int n = 2;
+                                while (File.Exists(dest))
+                                {
+                                    dest = Path.Combine(dir, stem + "__" + sb + "_" + n + ext);
+                                    n++;
+                                }
+                                File.Move(file, dest);
+                                renamed++;
+                                string newRel = Path.GetRelativePath(authorDir, dest).Replace('\\', '/');
+                                seen[newRel] = authorDir;
+                            }
+                            else
+                            {
+                                seen[rel] = authorDir;
+                            }
+                        }
+                    }
+                }
+
+                if (renamed > 0)
+                {
+                    Log.Message("[RUML] Renamed " + renamed + " colliding translation pack files to unique names (vanilla language dedup fix).");
+                }
+            }
+            catch (Exception ex)
+            {
+                Log.Warning("[RUML] Failed to ensure unique pack file names: " + ex.Message);
+            }
+        }
+
         public static void Initialize(ModContentPack content, RUMLSettings settings)
         {
             if (content == null) return;
+            EnsureUniquePackFileNames();
 
             FieldInfo field = typeof(ModContentPack).GetField("foldersToLoadDescendingOrder", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
             if (field == null) { LogMissingFoldersFieldOnce(); return; }

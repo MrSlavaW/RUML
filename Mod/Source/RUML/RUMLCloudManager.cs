@@ -600,6 +600,7 @@ namespace RUML
 
                     ExtractPackZip(tempZip, targetDir);
 
+                    RUMLFolderManager.EnsureUniquePackFileNames();
                     SaveInstalledMeta(targetDir, item);
                     RUMLFolderManager.InvalidateCache();
                     item.IsInstalled = true;
@@ -923,6 +924,8 @@ namespace RUML
                         try { if (File.Exists(tempZip)) File.Delete(tempZip); } catch { /* best-effort temp cleanup */ }
                     }
                 }
+
+                RUMLFolderManager.EnsureUniquePackFileNames();
 
                 DownloadPercent = 100f;
                 CurrentActionItem = "";
