@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], asks for urgent help. [angreiferFaction_pawnsPlural] of [angreiferFaction_name] are storming one of [asker_possessive] settlements. The walls are breached and parts of it are burning. The defenders are still holding out, but they will not last long on their own.  Help them drive off the attackers. If the defenders fall before the attackers are beaten, the settlement is lost. -->
+	<CBF_MO_Quest_ContestedSite.questDescriptionRules.rulesStrings>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], asks for urgent help. [angreiferFaction_pawnsPlural] of [angreiferFaction_name] are storming one of [asker_possessive] settlements. The walls are breached and parts of it are burning. The defenders are still holding out, but they will not last long on their own.  Help them drive off the attackers. If the defenders fall before the attackers are beaten, the settlement is lost.</CBF_MO_Quest_ContestedSite.questDescriptionRules.rulesStrings>
+	<!-- EN: questName-&gt;The Siege of [asker_nameDef]'s [place] -->
+	<CBF_MO_Quest_ContestedSite.questNameRules.rulesStrings>questName-&gt;The Siege of [asker_nameDef]'s [place]</CBF_MO_Quest_ContestedSite.questNameRules.rulesStrings>
+	<!-- EN: Quest failed: [resolvedQuestName] -->
+	<CBF_MO_Quest_ContestedSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Задание провалено: [resolvedQuestName]</CBF_MO_Quest_ContestedSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+	<!-- EN: We did not arrive in time. The settlement has fallen to the attackers. The quest [resolvedQuestName] has failed. -->
+	<CBF_MO_Quest_ContestedSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Мы не успели вовремя. Поселение пало, захвачено нападавшими. Задание [resolvedQuestName] провалено.</CBF_MO_Quest_ContestedSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+	<!-- EN: Payment arrived -->
+	<CBF_MO_Quest_ContestedSite.root.nodes.siteAllEnemiesDefeated.node.customLetterLabel.slateRef>Оплата пришла</CBF_MO_Quest_ContestedSite.root.nodes.siteAllEnemiesDefeated.node.customLetterLabel.slateRef>
+	<!-- EN: The attackers are beaten and the settlement is saved.  The payment from [asker_faction_name] has arrived. -->
+	<CBF_MO_Quest_ContestedSite.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>Нападавшие разбиты, поселение спасено.  Оплата от [asker_faction_name] пришла.</CBF_MO_Quest_ContestedSite.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>
+	<!-- EN: [asker_faction_royalFavorLabel] -->
+	<CBF_MO_Quest_ContestedSite.root.nodes.siteAllEnemiesDefeated.node.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</CBF_MO_Quest_ContestedSite.root.nodes.siteAllEnemiesDefeated.node.nodeIfChosenPawnSignalUsed.label.slateRef>
+	<!-- EN: These colonists took part in the fight for [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
+	<CBF_MO_Quest_ContestedSite.root.nodes.siteAllEnemiesDefeated.node.nodeIfChosenPawnSignalUsed.text.slateRef>Эти колонисты участвовали в бою за [resolvedQuestName]. [asker_definite] хочет знать, кто должен получить [royalFavorReward_amount] [asker_faction_royalFavorLabel] за эту услугу.</CBF_MO_Quest_ContestedSite.root.nodes.siteAllEnemiesDefeated.node.nodeIfChosenPawnSignalUsed.text.slateRef>
+	<!-- EN: Quest failed: [resolvedQuestName] -->
+	<CBF_MO_Quest_ContestedSite.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Задание провалено: [resolvedQuestName]</CBF_MO_Quest_ContestedSite.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+	<!-- EN: We left the settlement while the attackers were still there. The quest [resolvedQuestName] has ended. -->
+	<CBF_MO_Quest_ContestedSite.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Мы покинули поселение, пока нападавшие ещё были там. Задание [resolvedQuestName] завершено.</CBF_MO_Quest_ContestedSite.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+	<!-- EN: Quest failed: [resolvedQuestName] -->
+	<CBF_MO_Quest_ContestedSite.root.nodes.siteVerteidigerGefallen.node.nodes.Letter.label.slateRef>Задание провалено: [resolvedQuestName]</CBF_MO_Quest_ContestedSite.root.nodes.siteVerteidigerGefallen.node.nodes.Letter.label.slateRef>
+	<!-- EN: The last defenders have fallen. The settlement is lost. The quest [resolvedQuestName] has failed. -->
+	<CBF_MO_Quest_ContestedSite.root.nodes.siteVerteidigerGefallen.node.nodes.Letter.text.slateRef>Последние защитники пали. Поселение потеряно. Задание [resolvedQuestName] провалено.</CBF_MO_Quest_ContestedSite.root.nodes.siteVerteidigerGefallen.node.nodes.Letter.text.slateRef>
+	<!-- EN: questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], asks for help. [siteFaction_pawnsPlural] of [siteFaction_name] have overrun one of [asker_possessive] settlements. Parts of it are burnt and the walls are breached.  [asker_nameDef] asks us to drive them out. Whatever is left in the settlement will be our reward.  After the fight we decide: leave the settlement to [asker_faction_name] for goodwill, or take what the bandits left behind. If the settlement goes back to [asker_faction_name], taking items or claiming buildings there costs goodwill. -->
+	<CBF_MO_Quest_RaidedSite.questDescriptionRules.rulesStrings>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], asks for help. [siteFaction_pawnsPlural] of [siteFaction_name] have overrun one of [asker_possessive] settlements. Parts of it are burnt and the walls are breached.  [asker_nameDef] asks us to drive them out. Whatever is left in the settlement will be our reward.  After the fight we decide: leave the settlement to [asker_faction_name] for goodwill, or take what the bandits left behind. If the settlement goes back to [asker_faction_name], taking items or claiming buildings there costs goodwill.</CBF_MO_Quest_RaidedSite.questDescriptionRules.rulesStrings>
+	<!-- EN: questName-&gt;The Raided [place] -->
+	<CBF_MO_Quest_RaidedSite.questNameRules.rulesStrings>questName-&gt;The Raided [place]</CBF_MO_Quest_RaidedSite.questNameRules.rulesStrings>
+	<!-- EN: Quest expired: [resolvedQuestName] -->
+	<CBF_MO_Quest_RaidedSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Срок задания истёк: [resolvedQuestName]</CBF_MO_Quest_RaidedSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+	<!-- EN: The bandits have looted the settlement and moved on. The quest [resolvedQuestName] has expired. -->
+	<CBF_MO_Quest_RaidedSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Бандиты разграбили поселение и ушли. Срок задания [resolvedQuestName] истёк.</CBF_MO_Quest_RaidedSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+	<!-- EN: Quest failed: [resolvedQuestName] -->
+	<CBF_MO_Quest_RaidedSite.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Задание провалено: [resolvedQuestName]</CBF_MO_Quest_RaidedSite.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+	<!-- EN: We left the settlement before the bandits were driven out. The quest [resolvedQuestName] has ended. -->
+	<CBF_MO_Quest_RaidedSite.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Мы покинули поселение до того, как бандиты были выбиты. Задание [resolvedQuestName] завершено.</CBF_MO_Quest_RaidedSite.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+</LanguageData>
