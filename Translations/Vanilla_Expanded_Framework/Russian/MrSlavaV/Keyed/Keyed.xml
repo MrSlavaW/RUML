@@ -1,0 +1,1139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Add faction(s) -->
+	<AskForPopUp>Добавить фракции</AskForPopUp>
+	<!-- EN: Click this to be asked for each faction if you want it to be added to your game -->
+	<AskForPopUpExplained>Нажмите это, чтобы вас спросили по каждой фракции, хотите ли вы добавить её в свою игру</AskForPopUpExplained>
+	<!-- EN: Enable structure generation debugging log: -->
+	<CSGLog>Включить журнал отладки генерации структур:</CSGLog>
+	<!-- EN: Custom structure generation: -->
+	<CSGTitle>Пользовательская генерация структур:</CSGTitle>
+	<!-- EN: {0} faction(s) can be added to your current save -->
+	<CanAddXFaction>В ваше текущее сохранение можно добавить фракций: {0}</CanAddXFaction>
+	<!-- EN: Faction Discovery -->
+	<FDTitle>Обнаружение фракций</FDTitle>
+	<!-- EN: Choose Fourth Ingredient -->
+	<IP_ChooseIngredientFourth>Выберите четвёртый ингредиент</IP_ChooseIngredientFourth>
+	<!-- EN: Choose Output -->
+	<IP_ChooseOutput>Выберите выход</IP_ChooseOutput>
+	<!-- EN: {0}'s 4th slot is filled with {1} -->
+	<IP_FilledWithFourth>4-й слот у {0} заполнен {1}</IP_FilledWithFourth>
+	<!-- EN: Insert -->
+	<IP_InsertFourthItemDesc>Вставить</IP_InsertFourthItemDesc>
+	<!-- EN: No modded recipes found for this factory -->
+	<IP_NoRecipesHere>Модовых рецептов для этой фабрики не найдено</IP_NoRecipesHere>
+	<!-- EN: Output {0} -->
+	<IP_Output>Выход {0}</IP_Output>
+	<!-- EN: Processor will output {0}. It needs to be fed {1} -->
+	<IP_OutputDesc>Переработчик даст на выходе {0}. Ему нужно подать {1}</IP_OutputDesc>
+	<!-- EN: Output {0} from {1} -->
+	<IP_OutputVariable>Выход {0} из {1}</IP_OutputVariable>
+	<!-- EN: Waiting for output to clear. Output limit is {0} -->
+	<IP_OverThreshold>Ожидание освобождения выхода. Лимит выхода — {0}</IP_OverThreshold>
+	<!-- EN: {0} is paused: -->
+	<IP_ProcessorPaused>{0} на паузе:</IP_ProcessorPaused>
+	<!-- EN: Reset Machine -->
+	<IP_ResetFullAuto>Сбросить машину</IP_ResetFullAuto>
+	<!-- EN: Fully resets the machine and makes it stop. Warning, it will destroy the process and the input items -->
+	<IP_ResetFullAutoDesc>Полностью сбрасывает машину и останавливает её. Внимание: это уничтожит процесс и входные предметы</IP_ResetFullAutoDesc>
+	<!-- EN: Pause / Restart -->
+	<IP_TogglePause>Пауза / Перезапуск</IP_TogglePause>
+	<!-- EN: Pause / Restart this machine's processing -->
+	<IP_TogglePauseDesc>Пауза / Перезапуск обработки этой машины</IP_TogglePauseDesc>
+	<!-- EN: Add -->
+	<KCSG.Add>Добавить</KCSG.Add>
+	<!-- EN: Allow fogged position -->
+	<KCSG.AllowFoggedPosition>Разрешить затуманенную позицию</KCSG.AllowFoggedPosition>
+	<!-- EN: Cannot enter {0} -->
+	<KCSG.CantEnter>Нельзя войти в {0}</KCSG.CantEnter>
+	<!-- EN: Enter {0} -->
+	<KCSG.Enter>Войти в {0}</KCSG.Enter>
+	<!-- EN: Map contains -->
+	<KCSG.Mapcontains>Карта содержит</KCSG.Mapcontains>
+	<!-- EN: Remove -->
+	<KCSG.Remove>Убрать</KCSG.Remove>
+	<!-- EN: Spawn near center -->
+	<KCSG.SpawnNearCenter>Появляться рядом с центром</KCSG.SpawnNearCenter>
+	<!-- EN: Spawn part of ennemy faction -->
+	<KCSG.SpawnPartOfEnnemyFaction>Появляться частью вражеской фракции</KCSG.SpawnPartOfEnnemyFaction>
+	<!-- EN: Still on cooldown. {0} left. -->
+	<MVCF.Cooldown>Всё ещё на перезарядке. Осталось {0}.</MVCF.Cooldown>
+	<!-- EN: Multi-Verb Combat Framework -->
+	<MVCF.Setting>Multi-Verb Combat Framework</MVCF.Setting>
+	<!-- EN: Developer Mode -->
+	<MVCF.Settings.Debug>Режим разработчика</MVCF.Settings.Debug>
+	<!-- EN: Log level: -->
+	<MVCF.Settings.LogLevel>Уровень журнала:</MVCF.Settings.LogLevel>
+	<!-- EN: Important -->
+	<MVCF.Settings.LogLevel.Important>Важно</MVCF.Settings.LogLevel.Important>
+	<!-- EN: Info -->
+	<MVCF.Settings.LogLevel.Info>Инфо</MVCF.Settings.LogLevel.Info>
+	<!-- EN: None -->
+	<MVCF.Settings.LogLevel.None>Нет</MVCF.Settings.LogLevel.None>
+	<!-- EN: Silly -->
+	<MVCF.Settings.LogLevel.Silly>Отладочно</MVCF.Settings.LogLevel.Silly>
+	<!-- EN: Tick -->
+	<MVCF.Settings.LogLevel.Tick>По тикам</MVCF.Settings.LogLevel.Tick>
+	<!-- EN: Verbose -->
+	<MVCF.Settings.LogLevel.Verbose>Подробно</MVCF.Settings.LogLevel.Verbose>
+	<!-- EN: Toggle {0} -->
+	<MVCF.Toggle>Переключить {0}</MVCF.Toggle>
+	<!-- EN: Toggle automatic usage -->
+	<MVCF.ToggleAuto>Переключить автоматическое использование</MVCF.ToggleAuto>
+	<!-- EN: Toggle automatic reloading while drafted -->
+	<MVCF.ToggleAutoReload>Переключить автоматическую перезарядку у призванных</MVCF.ToggleAutoReload>
+	<!-- EN: Toggle using {0} automatically -->
+	<MVCF.ToggleUsing>Автоматически переключать использование {0}</MVCF.ToggleUsing>
+	<!-- EN: All settings need a restart to be applied -->
+	<NeedRestart>Для применения всех настроек требуется перезапуск</NeedRestart>
+	<!-- EN: You first need to load a save -->
+	<NeedToBeInGame>Сначала нужно загрузить сохранение</NeedToBeInGame>
+	<!-- EN: Body clock -->
+	<NocturnalAnimals.BodyClock>Биологические часы</NocturnalAnimals.BodyClock>
+	<!-- EN: Crepuscular -->
+	<NocturnalAnimals.BodyClock_Crepuscular>Сумеречный</NocturnalAnimals.BodyClock_Crepuscular>
+	<!-- EN: Determines when the animal sleeps and when it is awake.  Diurnal animals sleep during the night and are awake during the day, while nocturnal animals sleep during the day and are awake during the night. Crepuscular animals are mainly active during dusk. -->
+	<NocturnalAnimals.BodyClock_Description>Определяет, когда животное спит, а когда бодрствует. Дневные животные спят ночью и бодрствуют днём, а ночные животные спят днём и бодрствуют ночью. Сумеречные животные активны в основном в сумерках.</NocturnalAnimals.BodyClock_Description>
+	<!-- EN: Diurnal -->
+	<NocturnalAnimals.BodyClock_Diurnal>Дневной</NocturnalAnimals.BodyClock_Diurnal>
+	<!-- EN: Nocturnal -->
+	<NocturnalAnimals.BodyClock_Nocturnal>Ночной</NocturnalAnimals.BodyClock_Nocturnal>
+	<!-- EN: Outpost abandoned -->
+	<Outposts.Abandoned>Аванпост заброшен</Outposts.Abandoned>
+	<!-- EN: {0} has been abonded due to having no one inside to run it. It will very quickly be looted and taken over by nature, leaving no trace it was ever there. -->
+	<Outposts.Abandoned.Desc>{0} был заброшен из-за отсутствия внутри кого-либо для управления им. Он очень быстро будет разграблен и поглощён природой, не оставив следов своего существования.</Outposts.Abandoned.Desc>
+	<!-- EN: Add to outpost -->
+	<Outposts.AddTo>Добавить в аванпост</Outposts.AddTo>
+	<!-- EN: Your transport pods have arrived. {0} has been added to {1}. -->
+	<Outposts.AddedFromTransportPods>Ваши транспортные капсулы прибыли. {0} добавлен в {1}.</Outposts.AddedFromTransportPods>
+	<!-- EN: Must be in one of the following biomes: -->
+	<Outposts.AllowedBiomes>Должен находиться в одном из следующих биомов:</Outposts.AllowedBiomes>
+	<!-- EN: Already packing -->
+	<Outposts.AlreadyPacking>Уже упаковывается</Outposts.AlreadyPacking>
+	<!-- EN: Cannot be made in {0} -->
+	<Outposts.CannotBeMade>Нельзя создать в {0}</Outposts.CannotBeMade>
+	<!-- EN: Cannot remove pawns: Only 1 inhabitant. If you want to remove this outpost, select "Pack". -->
+	<Outposts.Command.Remove.Only1>Нельзя убирать пешек: всего 1 житель. Если вы хотите убрать этот аванпост, выберите «Упаковать».</Outposts.Command.Remove.Only1>
+	<!-- EN: Transfer a pawn from this caravan to the outpost -->
+	<Outposts.Commands.AddPawn.Desc>Переместить пешку из этого каравана в аванпост</Outposts.Commands.AddPawn.Desc>
+	<!-- EN: Add pawn -->
+	<Outposts.Commands.AddPawn.Label>Добавить пешку</Outposts.Commands.AddPawn.Label>
+	<!-- EN: Create a new outpost using this caravan. -->
+	<Outposts.Commands.Create.Desc>Создать новый аванпост с помощью этого каравана.</Outposts.Commands.Create.Desc>
+	<!-- EN: Create outpost -->
+	<Outposts.Commands.Create.Label>Создать аванпост</Outposts.Commands.Create.Label>
+	<!-- EN: Select which colony will recieve the goods. Currently: {0} -->
+	<Outposts.Commands.DeliveryColony.Desc>Выберите, какая колония получит товары. Сейчас: {0}</Outposts.Commands.DeliveryColony.Desc>
+	<!-- EN: Delivery destination -->
+	<Outposts.Commands.DeliveryColony.Label>Место доставки</Outposts.Commands.DeliveryColony.Label>
+	<!-- EN: Take items from {0} and add them to the outpost -->
+	<Outposts.Commands.GiveItems.Desc>Взять предметы из {0} и добавить их в аванпост</Outposts.Commands.GiveItems.Desc>
+	<!-- EN: Give items -->
+	<Outposts.Commands.GiveItems.Label>Отдать предметы</Outposts.Commands.GiveItems.Label>
+	<!-- EN: Begin packing this outpost back into a caravan -->
+	<Outposts.Commands.Pack.Desc>Начать упаковку этого аванпоста обратно в караван</Outposts.Commands.Pack.Desc>
+	<!-- EN: Pack -->
+	<Outposts.Commands.Pack.Label>Упаковать</Outposts.Commands.Pack.Label>
+	<!-- EN: Remove a pawn from this outpost into a new caravan -->
+	<Outposts.Commands.Remove.Desc>Убрать пешку из этого аванпоста в новый караван</Outposts.Commands.Remove.Desc>
+	<!-- EN: Remove pawn -->
+	<Outposts.Commands.Remove.Label>Убрать пешку</Outposts.Commands.Remove.Label>
+	<!-- EN: Cancel packing this outpost into a caravan -->
+	<Outposts.Commands.StopPack.Desc>Отменить упаковку этого аванпоста в караван</Outposts.Commands.StopPack.Desc>
+	<!-- EN: Stop packing -->
+	<Outposts.Commands.StopPack.Label>Остановить упаковку</Outposts.Commands.StopPack.Label>
+	<!-- EN: Take items from {0} and add them to the caravan -->
+	<Outposts.Commands.TakeItems.Desc>Взять предметы из {0} и добавить их в караван</Outposts.Commands.TakeItems.Desc>
+	<!-- EN: Take items -->
+	<Outposts.Commands.TakeItems.Label>Взять предметы</Outposts.Commands.TakeItems.Label>
+	<!-- EN: Contains {0} pawns -->
+	<Outposts.Contains>Содержит пешек: {0}</Outposts.Contains>
+	<!-- EN: Create -->
+	<Outposts.Dialog.Create>Создать</Outposts.Dialog.Create>
+	<!-- EN: Cannot be in any of the following biomes: -->
+	<Outposts.DisallowedBiomes>Не может находиться ни в одном из следующих биомов:</Outposts.DisallowedBiomes>
+	<!-- EN: Give -->
+	<Outposts.Give>Отдать</Outposts.Give>
+	<!-- EN: Must have ability to grow plants -->
+	<Outposts.GrowingRequired>Должна быть способность выращивать растения</Outposts.GrowingRequired>
+	<!-- EN: We have managed to capture {0} in the aftermath -->
+	<Outposts.Letters.BattleWon.Captured>Нам удалось захватить {0} после битвы</Outposts.Letters.BattleWon.Captured>
+	<!-- EN: Outpost battle won -->
+	<Outposts.Letters.BattleWon.Label>Победа в битве за аванпост</Outposts.Letters.BattleWon.Label>
+	<!-- EN: We have managed to recover {0}'s body -->
+	<Outposts.Letters.BattleWon.Rescued>Нам удалось вернуть тело {0}</Outposts.Letters.BattleWon.Rescued>
+	<!-- EN: We have secured: {0} worth of goods and weapons from the raiders -->
+	<Outposts.Letters.BattleWon.Secured>Мы добыли: товаров и оружия на {0} у рейдеров</Outposts.Letters.BattleWon.Secured>
+	<!-- EN: We have successfully won the battle for {0}.{1} -->
+	<Outposts.Letters.BattleWon.Text>Мы успешно выиграли битву за {0}.{1}</Outposts.Letters.BattleWon.Text>
+	<!-- EN: Items From {0} -->
+	<Outposts.Letters.Items.Label>Предметы от {0}</Outposts.Letters.Items.Label>
+	<!-- EN: You have received the follow items from the outpost {0}: -->
+	<Outposts.Letters.Items.Text>Вы получили следующие предметы от аванпоста {0}:</Outposts.Letters.Items.Text>
+	<!-- EN: Outpost lost -->
+	<Outposts.Letters.Lost.Label>Аванпост потерян</Outposts.Letters.Lost.Label>
+	<!-- EN: Regretfully, due to the deaths of all inhabitants, the outpost of {0} has been lost to us. -->
+	<Outposts.Letters.Lost.Text>К сожалению, из-за гибели всех жителей аванпост {0} для нас потерян.</Outposts.Letters.Lost.Text>
+	<!-- EN: Must have {0} in caravan -->
+	<Outposts.MustHaveInCaravan>В караване должен быть {0}</Outposts.MustHaveInCaravan>
+	<!-- EN: No valid pawns to add to outpost -->
+	<Outposts.NoValidPawns>Нет подходящих пешек для добавления в аванпост</Outposts.NoValidPawns>
+	<!-- EN: Not enough pawns in caravan, need at least {0} -->
+	<Outposts.NotEnoughPawns>Недостаточно пешек в караване, нужно не менее {0}</Outposts.NotEnoughPawns>
+	<!-- EN: Pawns are not skilled enough, need a cumulative {0} skill of at least {1} -->
+	<Outposts.NotSkilledEnough>Пешки недостаточно квалифицированы, нужен суммарный навык {0} не менее {1}</Outposts.NotSkilledEnough>
+	<!-- EN: Must have at least {0} pawns willing to join the outpost -->
+	<Outposts.NumPawns>Должно быть не менее {0} пешек, желающих присоединиться к аванпосту</Outposts.NumPawns>
+	<!-- EN: Packing into caravan. Done in {0} -->
+	<Outposts.Packing>Упаковка в караван. Завершится через {0}</Outposts.Packing>
+	<!-- EN: Cumulative {0} skill must be at least {1} -->
+	<Outposts.RequiredSkill>Суммарный навык {0} должен быть не менее {1}</Outposts.RequiredSkill>
+	<!-- EN: Resting at outpost {0} -->
+	<Outposts.RestingAt>Отдых в аванпосте {0}</Outposts.RestingAt>
+	<!-- EN: Confirm sending items to the outpost? They will be permanently lost. -->
+	<Outposts.SendNonPawns>Подтвердить отправку предметов в аванпост? Они будут безвозвратно потеряны.</Outposts.SendNonPawns>
+	<!-- EN: Minimum Pawns to Create -->
+	<Outposts.Setting.MinimumPawns>Минимум пешек для создания</Outposts.Setting.MinimumPawns>
+	<!-- EN: Pack Time -->
+	<Outposts.Setting.PackTime>Время упаковки</Outposts.Setting.PackTime>
+	<!-- EN: Production Time -->
+	<Outposts.Setting.ProductionTime>Время производства</Outposts.Setting.ProductionTime>
+	<!-- EN: Range -->
+	<Outposts.Setting.Range>Радиус</Outposts.Setting.Range>
+	<!-- EN: Delivery method -->
+	<Outposts.Settings.DeliveryMethod>Способ доставки</Outposts.Settings.DeliveryMethod>
+	<!-- EN: Always send drop pods -->
+	<Outposts.Settings.DeliveryMethod.ForcePods>Всегда отправлять десантные капсулы</Outposts.Settings.DeliveryMethod.ForcePods>
+	<!-- EN: Send pack animal carrying items to colony -->
+	<Outposts.Settings.DeliveryMethod.PackAnimal>Отправить вьючное животное с предметами в колонию</Outposts.Settings.DeliveryMethod.PackAnimal>
+	<!-- EN: Pods if available, otherwise pack animal -->
+	<Outposts.Settings.DeliveryMethod.PackOrPods>Капсулы, если доступны, иначе вьючное животное</Outposts.Settings.DeliveryMethod.PackOrPods>
+	<!-- EN: Store items at outpost -->
+	<Outposts.Settings.DeliveryMethod.Store>Хранить предметы в аванпосте</Outposts.Settings.DeliveryMethod.Store>
+	<!-- EN: Teleport items to colony -->
+	<Outposts.Settings.DeliveryMethod.Teleport>Телепортировать предметы в колонию</Outposts.Settings.DeliveryMethod.Teleport>
+	<!-- EN: Enable Outpost Raids? -->
+	<Outposts.Settings.DoRaids>Включить рейды на аванпосты?</Outposts.Settings.DoRaids>
+	<!-- EN: Gloabal Production Multiplier: {0} -->
+	<Outposts.Settings.Multiplier.Production>Глобальный множитель производства: {0}</Outposts.Settings.Multiplier.Production>
+	<!-- EN: Global Time Multiplier: {0} -->
+	<Outposts.Settings.Multiplier.Time>Глобальный множитель времени: {0}</Outposts.Settings.Multiplier.Time>
+	<!-- EN: Production Multiplier -->
+	<Outposts.Settings.Production>Множитель производства</Outposts.Settings.Production>
+	<!-- EN: Global Raid Difficulty Multiplier: {0} -->
+	<Outposts.Settings.RaidDifficulty>Глобальный множитель сложности рейдов: {0}</Outposts.Settings.RaidDifficulty>
+	<!-- EN: Raid Frequency Range -->
+	<Outposts.Settings.RaidFrequency>Диапазон частоты рейдов</Outposts.Settings.RaidFrequency>
+	<!-- EN: VE Framework - Outposts -->
+	<Outposts.Settings.Title>VE Framework — аванпосты</Outposts.Settings.Title>
+	<!-- EN: Due to changes in skill level, {0} can no longer produce {1} -->
+	<Outposts.SkillChange>Из-за изменения уровня навыка {0} больше не может производить {1}</Outposts.SkillChange>
+	<!-- EN: Take -->
+	<Outposts.Take>Взять</Outposts.Take>
+	<!-- EN: Too close to settlement or other outpost, must have at least 1 tile between them. -->
+	<Outposts.TooClose>Слишком близко к поселению или другому аванпосту, между ними должна быть хотя бы 1 клетка.</Outposts.TooClose>
+	<!-- EN: Cumulative {0} skill: {1} -->
+	<Outposts.TotalSkill>Суммарный навык {0}: {1}</Outposts.TotalSkill>
+	<!-- EN: Will produce some items in {0} -->
+	<Outposts.WillProduce.0>Произведёт некоторые предметы через {0}</Outposts.WillProduce.0>
+	<!-- EN: Will produce {0} {1} in {2} -->
+	<Outposts.WillProduce.1>Произведёт {0} {1} через {2}</Outposts.WillProduce.1>
+	<!-- EN: Will produce {0} {1} and {2} {3} in {4} -->
+	<Outposts.WillProduce.2>Произведёт {0} {1} и {2} {3} через {4}</Outposts.WillProduce.2>
+	<!-- EN: Will produce the following in {0}: {1} -->
+	<Outposts.WillProduce.N>Произведёт следующее через {0}: {1}</Outposts.WillProduce.N>
+	<!-- EN: Add process -->
+	<PipeSystem_AddProcess>Добавить процесс</PipeSystem_AddProcess>
+	<!-- EN: Allow manual refill -->
+	<PipeSystem_AllowManualRefill>Разрешить ручную перезаправку</PipeSystem_AllowManualRefill>
+	<!-- EN: Allow pawns to directly refill storage -->
+	<PipeSystem_AllowManualRefillDesc>Разрешить пешкам напрямую перезаправлять хранилище</PipeSystem_AllowManualRefillDesc>
+	<!-- EN: Maximum amount stored here: {0} -->
+	<PipeSystem_AmountOut>Максимум хранится здесь: {0}</PipeSystem_AmountOut>
+	<!-- EN: +1 -->
+	<PipeSystem_AugmentStack>+1</PipeSystem_AugmentStack>
+	<!-- EN: +10 -->
+	<PipeSystem_AugmentStackB>+10</PipeSystem_AugmentStackB>
+	<!-- EN: Augment output maximum stack size by 1. -->
+	<PipeSystem_AugmentStackDesc>Увеличить максимальный размер стака на выходе на 1.</PipeSystem_AugmentStackDesc>
+	<!-- EN: Augment output maximum stack size by 10. -->
+	<PipeSystem_AugmentStackDescB>Увеличить максимальный размер стака на выходе на 10.</PipeSystem_AugmentStackDescB>
+	<!-- EN: Cancel current process -->
+	<PipeSystem_CancelCurrentProcess>Отменить текущий процесс</PipeSystem_CancelCurrentProcess>
+	<!-- EN: Can't extract: Tanks are full -->
+	<PipeSystem_CantExtract>Нельзя извлечь: баки полны</PipeSystem_CantExtract>
+	<!-- EN: {0} can only be placed on the {1} deposit. Use ground-penetrating scanner to find the deposits. -->
+	<PipeSystem_CantPlaceHere>{0} можно размещать только на месторождении {1}. Используйте георадар, чтобы найти месторождения.</PipeSystem_CantPlaceHere>
+	<!-- EN: Choose result -->
+	<PipeSystem_ChooseResult>Выберите результат</PipeSystem_ChooseResult>
+	<!-- EN: Choose processor result. -->
+	<PipeSystem_ChooseResultDesc>Выберите результат переработчика.</PipeSystem_ChooseResultDesc>
+	<!-- EN: {0} consumption -->
+	<PipeSystem_Consumption>Расход {0}</PipeSystem_Consumption>
+	<!-- EN: The amount per day of {0} this building will draw from the {1} grid. -->
+	<PipeSystem_ConsumptionExplained>Количество {0} в день, которое это здание будет брать из сети {1}.</PipeSystem_ConsumptionExplained>
+	<!-- EN: Content will rot in {0} due to a lack of power. -->
+	<PipeSystem_ContentWillRot>Содержимое сгниёт через {0} из-за отсутствия энергии.</PipeSystem_ContentWillRot>
+	<!-- EN: Copy processes -->
+	<PipeSystem_CopyProcesses>Копировать процессы</PipeSystem_CopyProcesses>
+	<!-- EN: Process hasn't reached Awful quality yet -->
+	<PipeSystem_CurrentNotReachedAwful>Процесс ещё не достиг качества «Ужасно»</PipeSystem_CurrentNotReachedAwful>
+	<!-- EN: Current quality: {0} -->
+	<PipeSystem_CurrentQuality>Текущее качество: {0}</PipeSystem_CurrentQuality>
+	<!-- EN: Only deconstruct pipes part of the {0} network. -->
+	<PipeSystem_DeconstructDesc>Разбирать только трубы, являющиеся частью сети {0}.</PipeSystem_DeconstructDesc>
+	<!-- EN: Deconstruct {0} pipes -->
+	<PipeSystem_DeconstructLabel>Разобрать трубы {0}</PipeSystem_DeconstructLabel>
+	<!-- EN: -1 -->
+	<PipeSystem_DecreaseStack>-1</PipeSystem_DecreaseStack>
+	<!-- EN: -10 -->
+	<PipeSystem_DecreaseStackB>-10</PipeSystem_DecreaseStackB>
+	<!-- EN: Decrease output maximum stack size by 1. -->
+	<PipeSystem_DecreaseStackDesc>Уменьшить максимальный размер стака на выходе на 1.</PipeSystem_DecreaseStackDesc>
+	<!-- EN: Decrease output maximum stack size by 10. -->
+	<PipeSystem_DecreaseStackDescB>Уменьшить максимальный размер стака на выходе на 10.</PipeSystem_DecreaseStackDescB>
+	<!-- EN: {0} net excess/stored in network: {1} {3}/d / {2} {3} -->
+	<PipeSystem_ExcessStored>Чистый избыток/накоплено {0} в сети: {1} {3}/д / {2} {3}</PipeSystem_ExcessStored>
+	<!-- EN: Extract at current quality -->
+	<PipeSystem_ExtractAtCurrentQuality>Извлечь при текущем качестве</PipeSystem_ExtractAtCurrentQuality>
+	<!-- EN: Extract the product at the current quality. -->
+	<PipeSystem_ExtractAtCurrentQuality_Desc>Извлеките продукт при текущем качестве.</PipeSystem_ExtractAtCurrentQuality_Desc>
+	<!-- EN: Extracting product at current quality -->
+	<PipeSystem_ExtractingAtCurrent>Извлечение продукта при текущем качестве</PipeSystem_ExtractingAtCurrent>
+	<!-- EN: {0} idle consumption -->
+	<PipeSystem_IdleConsumption>Расход {0} в простое</PipeSystem_IdleConsumption>
+	<!-- EN: The amount of {0} this building will draw from the {1} grid when idle. -->
+	<PipeSystem_IdleConsumptionExplained>Количество {0}, которое это здание будет брать из сети {1} в простое.</PipeSystem_IdleConsumptionExplained>
+	<!-- EN: Can’t breed fish due to gill rot -->
+	<PipeSystem_InterruptedByGillRot>Нельзя разводить рыбу из-за жаберной гнили</PipeSystem_InterruptedByGillRot>
+	<!-- EN: Make {0} -->
+	<PipeSystem_MakeProcess>Сделать {0}</PipeSystem_MakeProcess>
+	<!-- EN: Transfering content to other available storages... -->
+	<PipeSystem_MarkedToTransferContent>Перемещение содержимого в другие доступные хранилища...</PipeSystem_MarkedToTransferContent>
+	<!-- EN: Missing inputs: {0} -->
+	<PipeSystem_MissingInputIngredients>Не хватает входных ингредиентов: {0}</PipeSystem_MissingInputIngredients>
+	<!-- EN: No current process -->
+	<PipeSystem_NoProcess>Нет текущего процесса</PipeSystem_NoProcess>
+	<!-- EN: No process available -->
+	<PipeSystem_NoProcessAvailable>Нет доступного процесса</PipeSystem_NoProcessAvailable>
+	<!-- EN: No storage connected -->
+	<PipeSystem_NoStorageInNet>Хранилище не подключено</PipeSystem_NoStorageInNet>
+	<!-- EN: The following networks are not connected to any storage building, but need one: -->
+	<PipeSystem_NoStorageInNetDesc>Следующие сети не подключены ни к одному зданию хранилища, но нуждаются в нём:</PipeSystem_NoStorageInNetDesc>
+	<!-- EN: Not connected to {0}. -->
+	<PipeSystem_NotConnected>Не подключено к {0}.</PipeSystem_NotConnected>
+	<!-- EN: This processor is not situated in a room that counts as a {0}, and will receive a {1} penalty to its work speed. This will be recalculated once a process has started. -->
+	<PipeSystem_NotInRoomExplanation>Этот переработчик находится не в помещении, которое считается {0}, и получит штраф {1} к скорости работы. Это будет пересчитано после запуска процесса.</PipeSystem_NotInRoomExplanation>
+	<!-- EN: Nothing to pick-up -->
+	<PipeSystem_NothingToPickUp>Нечего подбирать</PipeSystem_NothingToPickUp>
+	<!-- EN: No thing to refill {0} -->
+	<PipeSystem_NothingToRefill>Нечего перезаправить {0}</PipeSystem_NothingToRefill>
+	<!-- EN: or {0} net -->
+	<PipeSystem_OrNet>или сеть {0}</PipeSystem_OrNet>
+	<!-- EN: Output factory hopper too full (max {0} units) -->
+	<PipeSystem_OutputFactoryHopperFull>Выходной бункер фабрики слишком полон (макс. {0} единиц)</PipeSystem_OutputFactoryHopperFull>
+	<!-- EN: Output factory hopper absent or not accepting item due to storage configuration. -->
+	<PipeSystem_OutputFactoryHopperIncorrect>Выходной бункер фабрики отсутствует или не принимает предмет из-за конфигурации хранилища.</PipeSystem_OutputFactoryHopperIncorrect>
+	<!-- EN: Can output on ground -->
+	<PipeSystem_OutputOnGround>Может выводить на землю</PipeSystem_OutputOnGround>
+	<!-- EN: {0} to net -->
+	<PipeSystem_OutputToNet>{0} в сеть</PipeSystem_OutputToNet>
+	<!-- EN: Paste all processes -->
+	<PipeSystem_PasteAllRecipes>Вставить все процессы</PipeSystem_PasteAllRecipes>
+	<!-- EN: Paste all copied processes into this processor. You can select multiple and the processes will be pasted to all of them. -->
+	<PipeSystem_PasteAllRecipes_Desc>Вставьте все скопированные процессы в этот переработчик. Вы можете выбрать несколько, и процессы будут вставлены во все из них.</PipeSystem_PasteAllRecipes_Desc>
+	<!-- EN: Paste processes -->
+	<PipeSystem_PasteProcesses>Вставить процессы</PipeSystem_PasteProcesses>
+	<!-- EN: Process needs to advance at least until the Awful quality time, which is {0} -->
+	<PipeSystem_ProcessNeedsAwfulAtLeast>Процессу нужно продвинуться как минимум до времени качества «Ужасно», то есть {0}</PipeSystem_ProcessNeedsAwfulAtLeast>
+	<!-- EN: Processes -->
+	<PipeSystem_Processes>Процессы</PipeSystem_Processes>
+	<!-- EN: Buffer: {0} -->
+	<PipeSystem_ProcessorBuffer>Буфер: {0}</PipeSystem_ProcessorBuffer>
+	<!-- EN: Produce {0} {1} from {2} {3}. -->
+	<PipeSystem_Produce>Произвести {0} {1} из {2} {3}.</PipeSystem_Produce>
+	<!-- EN: Produce {0} {1} using: -->
+	<PipeSystem_ProduceLabel>Произвести {0} {1} с помощью:</PipeSystem_ProduceLabel>
+	<!-- EN: Producing {0} {1}. Cycle progress: {2}. -->
+	<PipeSystem_Producing>Производство {0} {1}. Прогресс цикла: {2}.</PipeSystem_Producing>
+	<!-- EN: Product -->
+	<PipeSystem_Product>Продукт</PipeSystem_Product>
+	<!-- EN: {0} production -->
+	<PipeSystem_Production>Производство {0}</PipeSystem_Production>
+	<!-- EN: The amount per day of {0} this building will produce for the {1} grid. -->
+	<PipeSystem_ProductionExplained>Количество {0} в день, которое это здание будет производить для сети {1}.</PipeSystem_ProductionExplained>
+	<!-- EN: {0}: {1} -->
+	<PipeSystem_ProgressInInfobox>{0}: {1}</PipeSystem_ProgressInInfobox>
+	<!-- EN: Select the quality at which this process will stop -->
+	<PipeSystem_QualitySelector>Выберите качество, на котором остановится этот процесс</PipeSystem_QualitySelector>
+	<!-- EN: Amount left in deposit: {0}. -->
+	<PipeSystem_ResourceLeft>Осталось в месторождении: {0}.</PipeSystem_ResourceLeft>
+	<!-- EN: {0} needed: -->
+	<PipeSystem_ResourceNeeded>Требуется {0}:</PipeSystem_ResourceNeeded>
+	<!-- EN: {0} output: -->
+	<PipeSystem_ResourceOutput>Выход {0}:</PipeSystem_ResourceOutput>
+	<!-- EN: {0} stored: -->
+	<PipeSystem_ResourceStored>Накоплено {0}:</PipeSystem_ResourceStored>
+	<!-- EN: {0} content rotted away due to a lack of power. -->
+	<PipeSystem_StorageContentRotted>Содержимое {0} сгнило из-за отсутствия энергии.</PipeSystem_StorageContentRotted>
+	<!-- EN: {0} stored in network: -->
+	<PipeSystem_Stored>Накоплено {0} в сети:</PipeSystem_Stored>
+	<!-- EN: Transfer storage content -->
+	<PipeSystem_TransferContent>Переместить содержимое хранилища</PipeSystem_TransferContent>
+	<!-- EN: Transfer storage content to other available storages. -->
+	<PipeSystem_TransferContentDesc>Переместить содержимое хранилища в другие доступные хранилища.</PipeSystem_TransferContentDesc>
+	<!-- EN: no {RESOURCENAME} -->
+	<PipeSystem_TurretResourceOff>нет {RESOURCENAME}</PipeSystem_TurretResourceOff>
+	<!-- EN: Valve closed. -->
+	<PipeSystem_ValveClosed>Клапан закрыт.</PipeSystem_ValveClosed>
+	<!-- EN: Valve opened. -->
+	<PipeSystem_ValveOpened>Клапан открыт.</PipeSystem_ValveOpened>
+	<!-- EN: work speed -->
+	<PipeSystem_WorkSpeed>скорость работы</PipeSystem_WorkSpeed>
+	<!-- EN: {0} from net -->
+	<PipeSystem_XFromNet>{0} из сети</PipeSystem_XFromNet>
+	<!-- EN: Ammo: {0} / {1} -->
+	<Reloading.Ammo>Боеприпасы: {0} / {1}</Reloading.Ammo>
+	<!-- EN: No Ammo -->
+	<Reloading.NoAmmo>Нет боеприпасов</Reloading.NoAmmo>
+	<!-- EN: Reload {GEAR} with {AMMO_label} -->
+	<Reloading.Reload>Перезарядить {GEAR} с помощью {AMMO_label}</Reloading.Reload>
+	<!-- EN: Unload {GEAR_labelShort} -->
+	<Reloading.Unload>Разгрузить {GEAR_labelShort}</Reloading.Unload>
+	<!-- EN: insect creep -->
+	<TerrainTagVFEI2_Creep>насекомое ползком</TerrainTagVFEI2_Creep>
+	<!-- EN: jellyfloor -->
+	<TerrainTagVFEI2_JellyFloor>желейный пол</TerrainTagVFEI2_JellyFloor>
+	<!-- EN: royal jellyfloor -->
+	<TerrainTagVFEI2_RoyalJellyFloor>пол из королевского желе</TerrainTagVFEI2_RoyalJellyFloor>
+	<!-- EN: These animal behaviours options will affect all animal mods that share code from the Vanilla Expanded Framework -->
+	<VCE_AffectsAllAnimalMods>Эти параметры поведения животных повлияют на все моды животных, использующие код Vanilla Expanded Framework</VCE_AffectsAllAnimalMods>
+	<!-- EN: Allow chronic health conditions in food (Diabetes, Cholesterol and High Blood Pressure) -->
+	<VCE_AllowConditions>Разрешить хронические состояния здоровья в пище (диабет, холестерин и высокое кровяное давление)</VCE_AllowConditions>
+	<!-- EN: Allow animal particles (gas and filth) -->
+	<VCE_AnimalParticlesOption>Разрешить частицы животных (газ и грязь)</VCE_AnimalParticlesOption>
+	<!-- EN: Allow asexual reproduction -->
+	<VCE_AsexualReproductionOption>Разрешить бесполое размножение</VCE_AsexualReproductionOption>
+	<!-- EN: Allow "blink" mechanics (for example, Skiphounds) -->
+	<VCE_BlinkMechanicsOption>Разрешить механики «мерцания» (например, Skiphounds)</VCE_BlinkMechanicsOption>
+	<!-- EN: Allow animals building things (for example, beavers building dams) -->
+	<VCE_BuildPeriodicallyOption>Разрешить животным строить вещи (например, бобры строят плотины)</VCE_BuildPeriodicallyOption>
+	<!-- EN: Allow animals recharging nearby batteries or refueling -->
+	<VCE_ChargeBatteriesOption>Разрешить животным подзаряжать близлежащие батареи или заправляться</VCE_ChargeBatteriesOption>
+	<!-- EN: Allow corpse decaying mechanics (for example, Helixien slug's effect) -->
+	<VCE_CorpseDecayingEffectOption>Разрешить механики разложения трупов (например, эффект Helixien slug)</VCE_CorpseDecayingEffectOption>
+	<!-- EN: Allows animals digging for things periodically -->
+	<VCE_DigPeriodicallyOption>Разрешить животным периодически рыть в поисках вещей</VCE_DigPeriodicallyOption>
+	<!-- EN: Allow digging when hungry mechanics (for example, Frostmites digging corpses) -->
+	<VCE_DigWhenHungryOption>Разрешить механики рытья при голоде (например, Frostmites роют трупы)</VCE_DigWhenHungryOption>
+	<!-- EN: Allows animals causing hediffs, mental states or thoughts -->
+	<VCE_EffecterOption>Разрешает животным вызывать хеды, психические состояния или мысли</VCE_EffecterOption>
+	<!-- EN: Allow animals' eggs that explode (such as dragons') -->
+	<VCE_ExplodingEggsOption>Разрешить взрывающиеся яйца животных (например, у драконов)</VCE_ExplodingEggsOption>
+	<!-- EN: Allow animals changing graphics (for example, Chameleon Yak) -->
+	<VCE_GraphicChangingOption>Разрешить животным менять графику (например, Chameleon Yak)</VCE_GraphicChangingOption>
+	<!-- EN: Allow animals "hovering", ignoring terrain movement costs and waterstriding -->
+	<VCE_HoveringOption>Разрешить животным «парить», игнорируя затраты движения по рельефу и ходьбу по воде</VCE_HoveringOption>
+	<!-- EN: In equatorial region, growing 30% faster. -->
+	<VCE_InEquator>В экваториальном регионе, растёт на 30% быстрее.</VCE_InEquator>
+	<!-- EN: Vanilla Cooking Expanded must be installed for these options to have any effect -->
+	<VCE_MustBeInstalled>Для этих параметров должен быть установлен Vanilla Cooking Expanded</VCE_MustBeInstalled>
+	<!-- EN: This plant needs to grow in shade: outside, but under a roof. -->
+	<VCE_NeedsShade>Это растение должно расти в тени: снаружи, но под крышей.</VCE_NeedsShade>
+	<!-- EN: Too far away from the sea, no extra growth bonus -->
+	<VCE_NoSeaTilesNearby>Слишком далеко от моря, дополнительного бонуса к росту нет</VCE_NoSeaTilesNearby>
+	<!-- EN: Lack of a body of water nearby is impeding this plant's growth -->
+	<VCE_NoWaterNearby>Отсутствие близлежащего водоёма мешает росту этого растения</VCE_NoWaterNearby>
+	<!-- EN: Not in equatorial region (in this planet, below {0} latitude). Growing normally. -->
+	<VCE_NotInEquator>Не в экваториальном регионе (на этой планете ниже широты {0}). Растёт нормально.</VCE_NotInEquator>
+	<!-- EN: No apiary found in a 6 tiles radius (calculated on sowing) -->
+	<VCE_NotPollinated>В радиусе 6 клеток пасека не найдена (рассчитывается при посеве)</VCE_NotPollinated>
+	<!-- EN: Apiary found nearby -->
+	<VCE_Pollinated>Рядом найдена пасека</VCE_Pollinated>
+	<!-- EN: Allow health regeneration (active and passive) -->
+	<VCE_RegenerationOption>Разрешить регенерацию здоровья (активную и пассивную)</VCE_RegenerationOption>
+	<!-- EN: Allow animals to auto-resurrect (for example Phoenix Owlcat) -->
+	<VCE_ResurrectionOption>Разрешить животным автоматически воскресать (например, Phoenix Owlcat)</VCE_ResurrectionOption>
+	<!-- EN: {0} sea tiles nearby, providing {0}% growth bonus -->
+	<VCE_SeaTilesNearby>Морских клеток рядом: {0}, бонус к росту {0}%</VCE_SeaTilesNearby>
+	<!-- EN: Growth impossible due to too fertile terrain -->
+	<VCE_StoppedGrowthFertility>Рост невозможен из-за слишком плодородного рельефа</VCE_StoppedGrowthFertility>
+	<!-- EN: Growth reduced due to non-rocky terrain -->
+	<VCE_StuntedGrowthFertility>Рост снижен из-за нескального рельефа</VCE_StuntedGrowthFertility>
+	<!-- EN: Allow some animals to be untameable -->
+	<VCE_UntameableOption>Разрешить некоторым животным быть неприручаемыми</VCE_UntameableOption>
+	<!-- EN: A body of water nearby is impeding this plant's growth -->
+	<VCE_WaterNearby>Близлежащий водоём мешает росту этого растения</VCE_WaterNearby>
+	<!-- EN: Available contracts: {0} -->
+	<VEF.AvailableContracts>Доступные контракты: {0}</VEF.AvailableContracts>
+	<!-- EN: Available Silver: {0} -->
+	<VEF.AvailableSilver>Доступно серебра: {0}</VEF.AvailableSilver>
+	<!-- EN: Breakdown -->
+	<VEF.Breakdown>Поломка</VEF.Breakdown>
+	<!-- EN: Cancel -->
+	<VEF.Cancel>Отмена</VEF.Cancel>
+	<!-- EN: Cancel Contract -->
+	<VEF.CancelContract>Расторгнуть контракт</VEF.CancelContract>
+	<!-- EN: How many of that unit do you want to have? -->
+	<VEF.ChooseNumberOfUnits>Сколько единиц вам нужно?</VEF.ChooseNumberOfUnits>
+	<!-- EN: Attack this {0}. -->
+	<VEF.CommandAttackMovingBaseDesc>Атаковать этот {0}.</VEF.CommandAttackMovingBaseDesc>
+	<!-- EN: View contract with {0} -->
+	<VEF.ContractInfo>Посмотреть контракт с {0}</VEF.ContractInfo>
+	<!-- EN: Contract with {0} -->
+	<VEF.ContractTitle>Контракт с {0}</VEF.ContractTitle>
+	<!-- EN: Cost to hire -->
+	<VEF.Cost>Стоимость найма</VEF.Cost>
+	<!-- EN: {0} Customization -->
+	<VEF.CustomizationTitle>Настройка {0}</VEF.CustomizationTitle>
+	<!-- EN: Customize {0} -->
+	<VEF.Customize>Настроить {0}</VEF.Customize>
+	<!-- EN: Amount of Days -->
+	<VEF.DayAmount>Количество дней</VEF.DayAmount>
+	<!-- EN: Disable mod source reports -->
+	<VEF.DisableModSourceReport>Отключить отчёты об источниках модов</VEF.DisableModSourceReport>
+	<!-- EN: Default -->
+	<VEF.DoorLockDefault>По умолчанию</VEF.DoorLockDefault>
+	<!-- EN: Everyone -->
+	<VEF.DoorLockEveryone>Все</VEF.DoorLockEveryone>
+	<!-- EN: Only colonists and animals -->
+	<VEF.DoorLockOnlyColonistsAndAnimals>Только колонисты и животные</VEF.DoorLockOnlyColonistsAndAnimals>
+	<!-- EN: Only colonists, animals and friendlies -->
+	<VEF.DoorLockOnlyColonistsAndAnimalsAndFriendlies>Только колонисты, животные и союзники</VEF.DoorLockOnlyColonistsAndAnimalsAndFriendlies>
+	<!-- EN: Only drafted -->
+	<VEF.DoorLockOnlyDrafted>Только призванные</VEF.DoorLockOnlyDrafted>
+	<!-- EN: Current door lock policy "{0}" -->
+	<VEF.DoorLockState>Текущая политика блокировки дверей «{0}»</VEF.DoorLockState>
+	<!-- EN: Click to change current door lock policy. -->
+	<VEF.DoorLockStateDesc>Нажмите, чтобы изменить текущую политику блокировки дверей.</VEF.DoorLockStateDesc>
+	<!-- EN: Power is off. Impossible to change door lock policy. -->
+	<VEF.DoorLockStatePowerOff>Питание отключено. Невозможно изменить политику блокировки дверей.</VEF.DoorLockStatePowerOff>
+	<!-- EN: Hunt -->
+	<VEF.DraftHuntLabel>Охота</VEF.DraftHuntLabel>
+	<!-- EN: {0} -->
+	<VEF.EnableWeatherDamage>{0}</VEF.EnableWeatherDamage>
+	<!-- EN: Gifting {ILLEGALTHING_label} to {ILLEGALFACTION_name} is against {FACTION_name} law. This may or may not affect your relations with them in the future -->
+	<VEF.Factions.Contraband_Booze_GiftIllegalWarning>Дарение {ILLEGALTHING_label} фракции {ILLEGALFACTION_name} противоречит закону {FACTION_name}. Это может повлиять или не повлиять на ваши отношения с ними в будущем</VEF.Factions.Contraband_Booze_GiftIllegalWarning>
+	<!-- EN: Gifting {ILLEGALTHING_label} is against {FACTION_name} law. This may or may not affect your relations with them in the future -->
+	<VEF.Factions.Contraband_Booze_GiftWarning>Дарение {ILLEGALTHING_label} противоречит закону {FACTION_name}. Это может повлиять или не повлиять на ваши отношения с ними в будущем</VEF.Factions.Contraband_Booze_GiftWarning>
+	<!-- EN: {FACTION_name} caught wind that you have been gifting {ILLEGALTHING_label} behind their back. They consider it to be against the law, and your relations have degraded -->
+	<VEF.Factions.Contraband_Booze_LetterDescGift>{FACTION_name} узнал, что вы дарите {ILLEGALTHING_label} у них за спиной. Они считают это противозаконным, и ваши отношения ухудшились</VEF.Factions.Contraband_Booze_LetterDescGift>
+	<!-- EN: {FACTION_name} caught wind that you have been gifting {ILLEGALTHING_label} to {ILLEGALFACTION_name} behind their back. They consider it to be against the law, and your relations have degraded -->
+	<VEF.Factions.Contraband_Booze_LetterDescIllegalGift>{FACTION_name} узнал, что вы дарите {ILLEGALTHING_label} фракции {ILLEGALFACTION_name} у них за спиной. Они считают это противозаконным, и ваши отношения ухудшились</VEF.Factions.Contraband_Booze_LetterDescIllegalGift>
+	<!-- EN: {FACTION_name} caught wind that you have been selling {ILLEGALTHING_label} to {ILLEGALFACTION_name} behind their back. They consider it to be against the law, and your relations have degraded -->
+	<VEF.Factions.Contraband_Booze_LetterDescIllegalSold>{FACTION_name} узнал, что вы продаёте {ILLEGALTHING_label} фракции {ILLEGALFACTION_name} у них за спиной. Они считают это противозаконным, и ваши отношения ухудшились</VEF.Factions.Contraband_Booze_LetterDescIllegalSold>
+	<!-- EN: {FACTION_name} caught wind that you have been selling {ILLEGALTHING_label} behind their back. They consider it to be against the law, and your relations have degraded -->
+	<VEF.Factions.Contraband_Booze_LetterDescSold>{FACTION_name} узнал, что вы продаёте {ILLEGALTHING_label} у них за спиной. Они считают это противозаконным, и ваши отношения ухудшились</VEF.Factions.Contraband_Booze_LetterDescSold>
+	<!-- EN: {FACTION_name} angered -->
+	<VEF.Factions.Contraband_Booze_LetterLabel>{FACTION_name} разгневана</VEF.Factions.Contraband_Booze_LetterLabel>
+	<!-- EN: Goodwill with {FACTION_name} is now {1}. (Changed by {2}) -->
+	<VEF.Factions.Contraband_Booze_RelationInfo>Доброжелательность с {FACTION_name} теперь {1}. (Изменено на {2})</VEF.Factions.Contraband_Booze_RelationInfo>
+	<!-- EN: Selling {ILLEGALTHING_label} to {ILLEGALFACTION_name} is against {FACTION_name} law. This may or may not affect your relations with them in the future -->
+	<VEF.Factions.Contraband_Booze_SellIllegalWarning>Продажа {ILLEGALTHING_label} фракции {ILLEGALFACTION_name} противоречит закону {FACTION_name}. Это может повлиять или не повлиять на ваши отношения с ними в будущем</VEF.Factions.Contraband_Booze_SellIllegalWarning>
+	<!-- EN: Selling {ILLEGALTHING_label} is against {FACTION_name} law. This may or may not affect your relations with them in the future -->
+	<VEF.Factions.Contraband_Booze_SellWarning>Продажа {ILLEGALTHING_label} противоречит закону {FACTION_name}. Это может повлиять или не повлиять на ваши отношения с ними в будущем</VEF.Factions.Contraband_Booze_SellWarning>
+	<!-- EN: Trading details -->
+	<VEF.Factions.FactionDef_Description_Contraband>Детали торговли</VEF.Factions.FactionDef_Description_Contraband>
+	<!-- EN: Negative goodwill from trading {0} -->
+	<VEF.Factions.FactionDef_Description_Negatives>Отрицательная доброжелательность от торговли {0}</VEF.Factions.FactionDef_Description_Negatives>
+	<!-- EN: Positive goodwill from trading {0} -->
+	<VEF.Factions.FactionDef_Description_Positives>Положительная доброжелательность от торговли {0}</VEF.Factions.FactionDef_Description_Positives>
+	<!-- EN: Hire {0} -->
+	<VEF.Hire>Нанять {0}</VEF.Hire>
+	<!-- EN: Hire some {0} to help around the colony, for example with defense. -->
+	<VEF.HireDesc>Нанять немного {0} для помощи в колонии, например, с обороной.</VEF.HireDesc>
+	<!-- EN: You can hire {0} for any period of time.You can only have one contract active at a time, and you cannot mix and match the factions from which you hire. If hired {0} die on duty, you will incur an additional 5% increase to contract price per dead pirate on all future contracts for a full year. -->
+	<VEF.HiringDesc>Вы можете нанять {0} на любой срок. Одновременно может быть активен только один контракт, и вы не можете смешивать фракции, у которых нанимаете. Если нанятые {0} погибнут при исполнении, вы понесёте дополнительное увеличение цены контракта на 5% за каждого погибшего пирата на все будущие контракты в течение полного года.</VEF.HiringDesc>
+	<!-- EN: While this is on characters will automatically move to engage nearby targets.  You can right-click this button to toggle autofire for ALL abilities on the selected pawn. -->
+	<VEF.HuntDescription>Когда это включено, персонажи будут автоматически двигаться для вступления в бой с близлежащими целями. Вы можете нажать эту кнопку правой кнопкой мыши, чтобы переключить автострельбу для ВСЕХ способностей выбранной пешки.</VEF.HuntDescription>
+	<!-- EN: Long term contracts are significantly more expensive -->
+	<VEF.LongTerm>Долгосрочные контракты значительно дороже</VEF.LongTerm>
+	<!-- EN: Mechanoids -->
+	<VEF.MechsSection>Механоиды</VEF.MechsSection>
+	<!-- EN: min {MIN}% -->
+	<VEF.MinCapacityLevel>мин. {MIN}%</VEF.MinCapacityLevel>
+	<!-- EN: Name -->
+	<VEF.Name>Имя</VEF.Name>
+	<!-- EN: Cancelling your contract will not refund the silver you spent on it. -->
+	<VEF.NoRefund>Расторжение контракта не вернёт потраченное на него серебро.</VEF.NoRefund>
+	<!-- EN: Contracted: -->
+	<VEF.PawnsList>По контракту:</VEF.PawnsList>
+	<!-- EN: This quest is a part of a quest chain. Completing it may trigger continuation quests.  {0}  {1} -->
+	<VEF.QuestChainTooltip>Это задание является частью цепочки заданий. Его выполнение может запустить задания-продолжения.  {0}  {1}</VEF.QuestChainTooltip>
+	<!-- EN: Dodge -->
+	<VEF.RangedDodge.ShotReportReadout>Уклонение</VEF.RangedDodge.ShotReportReadout>
+	<!-- EN: Risk multiplier -->
+	<VEF.RiskMult>Множитель риска</VEF.RiskMult>
+	<!-- EN: Set weapons to be usable or not usable with shields. -->
+	<VEF.Shields.ExplanationTitle>Установите, какое оружие можно использовать со щитами, а какое нельзя.</VEF.Shields.ExplanationTitle>
+	<!-- EN: Reset mod settings to default -->
+	<VEF.Shields.ResetModSettingsToDefault>Сбросить настройки мода к значениям по умолчанию</VEF.Shields.ResetModSettingsToDefault>
+	<!-- EN: Search: -->
+	<VEF.Shields.Search>Поиск:</VEF.Shields.Search>
+	<!-- EN: Show melee weapons -->
+	<VEF.Shields.ShowMeleeWeapons>Показать оружие ближнего боя</VEF.Shields.ShowMeleeWeapons>
+	<!-- EN: Show range weapons -->
+	<VEF.Shields.ShowRangeWeapons>Показать дальнобойное оружие</VEF.Shields.ShowRangeWeapons>
+	<!-- EN: Silver spent: -->
+	<VEF.Spent>Потрачено серебра:</VEF.Spent>
+	<!-- EN: Teleport to {0} -->
+	<VEF.TeleportTo>Телепортироваться к {0}</VEF.TeleportTo>
+	<!-- EN: Time remaining: -->
+	<VEF.TimeLeft>Осталось времени:</VEF.TimeLeft>
+	<!-- EN: Market value range (base) -->
+	<VEF.TotalMarketValueRange>Диапазон рыночной стоимости (база)</VEF.TotalMarketValueRange>
+	<!-- EN: Total market value range (minimum and maximum) of the objects that can be found by opening this loot box. -->
+	<VEF.TotalMarketValueRange_Desc>Полный диапазон рыночной стоимости (минимум и максимум) предметов, которые можно найти, открыв этот ящик с добычей.</VEF.TotalMarketValueRange_Desc>
+	<!-- EN: Market value range (by quality) -->
+	<VEF.TotalMarketValueRange_Quality>Диапазон рыночной стоимости (по качеству)</VEF.TotalMarketValueRange_Quality>
+	<!-- EN: Total market value range (minimum and maximum) of the objects that can be found by opening this loot box. Box quality has modified the base value by a factor of {0} -->
+	<VEF.TotalMarketValueRange_Quality_Desc>Полный диапазон рыночной стоимости (минимум и максимум) предметов, которые можно найти, открыв этот ящик с добычей. Качество ящика изменило базовую стоимость на коэффициент {0}</VEF.TotalMarketValueRange_Quality_Desc>
+	<!-- EN: Total Price -->
+	<VEF.TotalPrice>Итоговая цена</VEF.TotalPrice>
+	<!-- EN: Value -->
+	<VEF.Value>Стоимость</VEF.Value>
+	<!-- EN: Ammo per charge -->
+	<VEF.Weapons.Stat_Thing_MaterialPerCharge>Боеприпасов на заряд</VEF.Weapons.Stat_Thing_MaterialPerCharge>
+	<!-- EN: The amount of {0} per charge this ability needs to be recharged. -->
+	<VEF.Weapons.Stat_Thing_MaterialPerCharge_Desc>Количество {0} на заряд, необходимое для перезарядки этой способности.</VEF.Weapons.Stat_Thing_MaterialPerCharge_Desc>
+	<!-- EN: {0} {1} per charge (total {2} charges) -->
+	<VEF.Weapons.Stat_Thing_MaterialPerCharge_Value>{0} {1} на заряд (всего {2} зарядов)</VEF.Weapons.Stat_Thing_MaterialPerCharge_Value>
+	<!-- EN: Weather damages -->
+	<VEF.WeatherDamages>Повреждения от погоды</VEF.WeatherDamages>
+	<!-- EN: Always -->
+	<VEF_Always>Всегда</VEF_Always>
+	<!-- EN: Ores mined by pawns are always unforbidden -->
+	<VEF_AlwaysDesc>Руды, добытые пешками, всегда снимают запрет</VEF_AlwaysDesc>
+	<!-- EN: Base special animal products interval for this animal is {0} days. Adjusted by its animal products interval factor this will result in {1} days instead. This value is capped at a minimum of 1 day. -->
+	<VEF_AnimalProductIntervalFactorDetails>Базовый интервал специальных продуктов животного у этого животного составляет {0} дней. С учётом его фактора интервала продуктов животного это даст вместо этого {1} дней. Это значение ограничено минимумом в 1 день.</VEF_AnimalProductIntervalFactorDetails>
+	<!-- EN: Base special animal products production for this animal is {0} {1}. Adjusted by its animal product yield factor this will result in {2} {1} instead. -->
+	<VEF_AnimalProductYieldFactorDetails>Базовое производство специальных продуктов животного у этого животного составляет {0} {1}. С учётом его фактора выхода продуктов животного это даст вместо этого {2} {1}.</VEF_AnimalProductYieldFactorDetails>
+	<!-- EN: Base special animal products production for this animal is {0} of a selection of randomized or terrain dependent items. Adjusted by its animal product yield factor this will result in {1} units instead. -->
+	<VEF_AnimalProductYieldFactorDetails_Random>Базовое производство специальных продуктов животного у этого животного составляет {0} из набора случайных или зависящих от рельефа предметов. С учётом его фактора выхода продуктов животного это даст вместо этого {1} единиц.</VEF_AnimalProductYieldFactorDetails_Random>
+	<!-- EN: Search: -->
+	<VEF_AnimalsSearch>Поиск:</VEF_AnimalsSearch>
+	<!-- EN: {0} has cloned itself. -->
+	<VEF_AsexualCloning>{0} клонировал себя.</VEF_AsexualCloning>
+	<!-- EN: {0} has reproduced asexually. -->
+	<VEF_AsexualHatched>{0} размножился бесполым путём.</VEF_AsexualHatched>
+	<!-- EN: {0} has sporulated. -->
+	<VEF_AsexualHatchedEgg>{0} спорулировал.</VEF_AsexualHatchedEgg>
+	<!-- EN: Requires {0} Kg total mass -->
+	<VEF_BillRequiresMass>Требуется общая масса {0} кг</VEF_BillRequiresMass>
+	<!-- EN: Custom Structure Generation: -->
+	<VEF_CustomStructureGeneration>Пользовательская генерация структур:</VEF_CustomStructureGeneration>
+	<!-- EN: Will be consumed in {0} -->
+	<VEF_DigestionTime>Будет переварено через {0}</VEF_DigestionTime>
+	<!-- EN: Disable {0} -->
+	<VEF_DisableAnimal>Отключить {0}</VEF_DisableAnimal>
+	<!-- EN: Disable corpse decaying -->
+	<VEF_DisableCorpseDecaying>Отключить разложение трупов</VEF_DisableCorpseDecaying>
+	<!-- EN: Disable the constant corpse decaying ability of this animal. -->
+	<VEF_DisableCorpseDecayingDesc>Отключите постоянную способность этого животного к разложению трупов.</VEF_DisableCorpseDecayingDesc>
+	<!-- EN: Disable digging for food -->
+	<VEF_DisableDigging>Отключить рытьё пищи</VEF_DisableDigging>
+	<!-- EN: Disable the ability to dig the terrain for food of this animal. -->
+	<VEF_DisableDiggingDesc>Отключите способность этого животного рыть рельеф в поисках пищи.</VEF_DisableDiggingDesc>
+	<!-- EN: Disable gas production -->
+	<VEF_DisableGas>Отключить производство газа</VEF_DisableGas>
+	<!-- EN: Disable the ability to produce gas of this animal. -->
+	<VEF_DisableGasDesc>Отключите способность этого животного производить газ.</VEF_DisableGasDesc>
+	<!-- EN: Disable Texture Caching -->
+	<VEF_DisableTextureCaching>Отключить кэширование текстур</VEF_DisableTextureCaching>
+	<!-- EN: Enable corpse decaying -->
+	<VEF_EnableCorpseDecaying>Включить разложение трупов</VEF_EnableCorpseDecaying>
+	<!-- EN: Enable the constant corpse decaying ability of this animal. -->
+	<VEF_EnableCorpseDecayingDesc>Включить постоянную способность этого животного к разложению трупов.</VEF_EnableCorpseDecayingDesc>
+	<!-- EN: Enable digging for food -->
+	<VEF_EnableDigging>Включить рытьё пищи</VEF_EnableDigging>
+	<!-- EN: Enable the ability to dig the terrain for food of this animal. -->
+	<VEF_EnableDiggingDesc>Включите способность этого животного рыть рельеф в поисках пищи.</VEF_EnableDiggingDesc>
+	<!-- EN: Enable gas production -->
+	<VEF_EnableGas>Включить производство газа</VEF_EnableGas>
+	<!-- EN: Enable the ability to produce gas of this animal. -->
+	<VEF_EnableGasDesc>Включите способность этого животного производить газ.</VEF_EnableGasDesc>
+	<!-- EN: Enable PipeSystem no storage alert -->
+	<VEF_EnablePipeSystemNoStorageAlert>Включить оповещение об отсутствии хранилища в PipeSystem</VEF_EnablePipeSystemNoStorageAlert>
+	<!-- EN: Faction Discovery -->
+	<VEF_FactionDiscovery>Обнаружение фракций</VEF_FactionDiscovery>
+	<!-- EN: General -->
+	<VEF_GeneralTitle>Общие</VEF_GeneralTitle>
+	<!-- EN: Home Area -->
+	<VEF_HomeArea>Домашняя зона</VEF_HomeArea>
+	<!-- EN: Ores mined by pawns are only unforbidden if mined in the home area -->
+	<VEF_HomeAreaDesc>Руды, добытые пешками, снимают запрет только если добыты в домашней зоне</VEF_HomeAreaDesc>
+	<!-- EN: Weeds: {PLANTDEF_labelPlural} -->
+	<VEF_LetterLabelWeeds>Сорняки: {PLANTDEF_labelPlural}</VEF_LetterLabelWeeds>
+	<!-- EN: Weeds have spread across your {PLANTDEF_labelPlural}, as well as other nearby blooming flowers, greatly affecting their beauty.  You can order your colonists to remove the weeds, though it is a time consuming process. -->
+	<VEF_LetterWeeds>Сорняки распространились по вашим {PLANTDEF_labelPlural}, а также другим близлежащим цветущим цветам, сильно повлияв на их красоту. Вы можете приказать колонистам убрать сорняки, хотя это трудоёмкий процесс.</VEF_LetterWeeds>
+	<!-- EN: Never -->
+	<VEF_Never>Никогда</VEF_Never>
+	<!-- EN: Never unforbid mined ores (this is how the base game works for non-human pawns, such as animals and mechs) -->
+	<VEF_NeverDesc>Никогда не снимать запрет с добытых руд (так работает базовая игра для нечеловеческих пешек, таких как животные и механоиды)</VEF_NeverDesc>
+	<!-- EN: This creature is untameable -->
+	<VEF_NotTameable>Это существо нельзя приручить</VEF_NotTameable>
+	<!-- EN: Range Attack Speed Factor -->
+	<VEF_RangeAttackSpeedFactor>Фактор скорости дальних атак</VEF_RangeAttackSpeedFactor>
+	<!-- EN: {0} creatures swallowed whole. -->
+	<VEF_StomachContents>Сущностей, проглоченных целиком: {0}.</VEF_StomachContents>
+	<!-- EN: Toggleable patches -->
+	<VEF_TPTitle>Переключаемые патчи</VEF_TPTitle>
+	<!-- EN: The terrain needs to be diggable to do this -->
+	<VEF_TerrainsNeedsDiggable>Для этого рельеф должен быть пригодным для рытья</VEF_TerrainsNeedsDiggable>
+	<!-- EN: Texture Variations: -->
+	<VEF_TextureVariations>Вариации текстур:</VEF_TextureVariations>
+	<!-- EN: Animal expires in: {0} -->
+	<VEF_TimeToDie>Животное погибнет через: {0}</VEF_TimeToDie>
+	<!-- EN: Time to metamorphosis: {0} -->
+	<VEF_TimeToMetamorphosis>Время до метаморфозы: {0}</VEF_TimeToMetamorphosis>
+	<!-- EN: Unforbid mined ores -->
+	<VEF_UnforbidMinedOres>Снимать запрет с добытых руд</VEF_UnforbidMinedOres>
+	<!-- EN: Verbose logging -->
+	<VEF_VerboseLogging>Подробное ведение журнала</VEF_VerboseLogging>
+	<!-- EN: Warning, this egg explodes when hatching! -->
+	<VEF_WarningEggExplodes>Внимание, это яйцо взрывается при вылуплении!</VEF_WarningEggExplodes>
+	<!-- EN: While caravaning, produces {0} {1} every: -->
+	<VEF_WhileCaravaning>В караване производит {0} {1} каждые:</VEF_WhileCaravaning>
+	<!-- EN: Change color to {0} -->
+	<VFE.ChangeColorTo>Изменить цвет на {0}</VFE.ChangeColorTo>
+	<!-- EN: Set a specific visual for the building or item. -->
+	<VFE.ChangeVisualDesc>Установить конкретный внешний вид для здания или предмета.</VFE.ChangeVisualDesc>
+	<!-- EN: Change visual -->
+	<VFE.ChangeVisualLabel>Изменить внешний вид</VFE.ChangeVisualLabel>
+	<!-- EN: Power is off. Impossible to switch color. -->
+	<VFE.ColorSwitchPowerOff>Питание отключено. Невозможно сменить цвет.</VFE.ColorSwitchPowerOff>
+	<!-- EN: Switch light color -->
+	<VFE.SwitchLightColor>Сменить цвет света</VFE.SwitchLightColor>
+	<!-- EN: Change current light colour. -->
+	<VFE.SwitchLightColorDesc>Изменить текущий цвет света.</VFE.SwitchLightColorDesc>
+	<!-- EN: {0} is on cooldown for {1} -->
+	<VFEA.AbilityDisableReasonCooldown>{0} на перезарядке ещё {1}</VFEA.AbilityDisableReasonCooldown>
+	<!-- EN: {0} doesn't meet the requirements -->
+	<VFEA.AbilityDisableReasonGeneral>{0} не соответствует требованиям</VFEA.AbilityDisableReasonGeneral>
+	<!-- EN: Duration -->
+	<VFEA.AbilityStatsDuration>Длительность</VFEA.AbilityStatsDuration>
+	<!-- EN: Power -->
+	<VFEA.AbilityStatsPower>Сила</VFEA.AbilityStatsPower>
+	<!-- EN: Minimum radius -->
+	<VFEA.MinRadius>Минимальный радиус</VFEA.MinRadius>
+	<!-- EN: Right-click to enable autocasting. -->
+	<VFEA.RClickToAuto>Правый клик для включения автоиспользования.</VFEA.RClickToAuto>
+	<!-- EN: Right-click to disable autocasting. -->
+	<VFEA.RClickToNoAuto>Правый клик для отключения автоиспользования.</VFEA.RClickToNoAuto>
+	<!-- EN: Target must be hostile -->
+	<VFEA.TargetMustBeHostile>Цель должна быть враждебной</VFEA.TargetMustBeHostile>
+	<!-- EN: advanced -->
+	<VFECore.Advanced>продвинутый</VFECore.Advanced>
+	<!-- EN: is too -->
+	<VFECore.IsToo>слишком</VFECore.IsToo>
+	<!-- EN: primitive -->
+	<VFECore.Primitive>примитивный</VFECore.Primitive>
+	<!-- EN: Powered -->
+	<VFECore.StatsReport_Powered>Запитан</VFECore.StatsReport_Powered>
+	<!-- EN: Unpowered -->
+	<VFECore.StatsReport_Unpowered>Не запитан</VFECore.StatsReport_Unpowered>
+	<!-- EN: {MACHINE_nameDef} ran out of power, and was left behind. -->
+	<VFEM.CaravanMachineRanOutPower>У {MACHINE_nameDef} закончилась энергия, и его оставили позади.</VFEM.CaravanMachineRanOutPower>
+	<!-- EN: The drone's name is now {0}. -->
+	<VFEM.DroneGainsName>Теперь имя дрона — {0}.</VFEM.DroneGainsName>
+	<!-- EN: This droid is rideable. People in a caravan will ride the fastest available animals/droids, improving the speed of the caravan as a whole. -->
+	<VFEMRideableMachineTip>На этом дроиде можно ездить. Люди в караване будут ездить на самых быстрых доступных животных/дроидах, улучшая скорость каравана в целом.</VFEMRideableMachineTip>
+	<!-- EN: Attach Turret -->
+	<VFEMechAttachTurret>Прикрепить турель</VFEMechAttachTurret>
+	<!-- EN: Construct a turret atop this mobile platform. This will require a colonist to deliver resources equal to that turret's normal construction cost. -->
+	<VFEMechAttachTurretDesc>Построить турель поверх этой мобильной платформы. Для этого потребуется, чтобы колонист доставил ресурсы, равные обычной стоимости строительства этой турели.</VFEMechAttachTurretDesc>
+	<!-- EN: Force Recharge -->
+	<VFEMechForceRecharge>Принудительная перезарядка</VFEMechForceRecharge>
+	<!-- EN: Order the associated machine to return to this platform for charging, regardless of its current battery level. -->
+	<VFEMechForceRechargeDesc>Прикажите связанной машине вернуться на эту платформу для зарядки независимо от текущего уровня батареи.</VFEMechForceRechargeDesc>
+	<!-- EN: Reduce range -->
+	<VFEMechLowerRange>Уменьшить радиус</VFEMechLowerRange>
+	<!-- EN: Reduce the number of tiles this machine will travel. -->
+	<VFEMechLowerRangeDesc>Уменьшить количество клеток, которые эта машина будет преодолевать.</VFEMechLowerRangeDesc>
+	<!-- EN: Machine destroyed -->
+	<VFEMechMachineDied>Машина уничтожена</VFEMechMachineDied>
+	<!-- EN: One of your machines has been destroyed! You can dismantle its remains at a machining table. In order to construct a replacement, one of your colonists will need to deliver the following parts to its platform:  {0} -->
+	<VFEMechMachineDiedDesc>Одна из ваших машин уничтожена! Вы можете разобрать её останки за обрабатывающим столом. Для строительства замены один из ваших колонистов должен доставить следующие части на её платформу:  {0}</VFEMechMachineDiedDesc>
+	<!-- EN: Machine has run into an obstacle! -->
+	<VFEMechMachineHitObstacle>Машина наткнулась на препятствие!</VFEMechMachineHitObstacle>
+	<!-- EN: Not enough resources -->
+	<VFEMechNoResources>Недостаточно ресурсов</VFEMechNoResources>
+	<!-- EN: No active mobile turret -->
+	<VFEMechNoTurret>Нет активной мобильной турели</VFEMechNoTurret>
+	<!-- EN: Increase range -->
+	<VFEMechRaiseRange>Увеличить радиус</VFEMechRaiseRange>
+	<!-- EN: Increase the number of tiles this machine will travel. -->
+	<VFEMechRaiseRangeDesc>Увеличить количество клеток, которые эта машина будет преодолевать.</VFEMechRaiseRangeDesc>
+	<!-- EN: Needed to rebuild machine: -->
+	<VFEMechReconstruct>Требуется для восстановления машины:</VFEMechReconstruct>
+	<!-- EN: Set area -->
+	<VFEMechSetArea>Установить зону</VFEMechSetArea>
+	<!-- EN: Set the allowed area for all of this platform's associated machines. -->
+	<VFEMechSetAreaDesc>Установить разрешённую зону для всех связанных машин этой платформы.</VFEMechSetAreaDesc>
+	<!-- EN: Start machine -->
+	<VFEMechStartMachine>Запустить машину</VFEMechStartMachine>
+	<!-- EN: Start this machine. -->
+	<VFEMechStartMachineDesc>Запустить эту машину.</VFEMechStartMachineDesc>
+	<!-- EN: Stop machine -->
+	<VFEMechStopMachine>Остановить машину</VFEMechStopMachine>
+	<!-- EN: Stop this machine's progress and force it to return to base. -->
+	<VFEMechStopMachineDesc>Остановить продвижение этой машины и заставить её вернуться на базу.</VFEMechStopMachineDesc>
+	<!-- EN: Needed to construct turret: -->
+	<VFEMechTurretResources>Требуется для строительства турели:</VFEMechTurretResources>
+	<!-- EN: Asexual reproduction disabled via mod options -->
+	<VFE_AsexualReproductionDisabled>Бесполое размножение отключено в настройках мода</VFE_AsexualReproductionDisabled>
+	<!-- EN: Random Graphic -->
+	<VFE_ChangeGraphic>Случайная графика</VFE_ChangeGraphic>
+	<!-- EN: Change Graphic of this building randomly between those available -->
+	<VFE_ChangeGraphicDesc>Случайно изменить графику этого здания из доступных</VFE_ChangeGraphicDesc>
+	<!-- EN: Choose Graphic -->
+	<VFE_ChooseGraphic>Выбрать графику</VFE_ChooseGraphic>
+	<!-- EN: Choose Graphic of this building via a menu with all available options -->
+	<VFE_ChooseGraphicDesc>Выбрать графику этого здания через меню со всеми доступными вариантами</VFE_ChooseGraphicDesc>
+	<!-- EN: Choose chunk type to drill -->
+	<VFE_ChooseMine>Выберите тип куска для бурения</VFE_ChooseMine>
+	<!-- EN: Choose chunk type to drill. You can choose any of the map's rock types, or random -->
+	<VFE_ChooseMineDesc>Выберите тип куска для бурения. Вы можете выбрать любой тип породы карты или случайный</VFE_ChooseMineDesc>
+	<!-- EN: Drill for Random Chunks -->
+	<VFE_ChunkRandomMine>Бурить случайные куски</VFE_ChunkRandomMine>
+	<!-- EN: Drill for {0} -->
+	<VFE_ChunkToMine>Бурить в поисках {0}</VFE_ChunkToMine>
+	<!-- EN: Deep drill cannot be used with {0}. -->
+	<VFE_DeepDrillNo>Глубокий бур нельзя использовать с {0}.</VFE_DeepDrillNo>
+	<!-- EN: Hide the "Random Graphic" and "Choose Graphic" buttons -->
+	<VFE_HideRandomizeButton>Скрыть кнопки «Случайная графика» и «Выбрать графику»</VFE_HideRandomizeButton>
+	<!-- EN: This building must be placed on sand -->
+	<VFE_NeedsSand>Это здание должно быть размещено на песке</VFE_NeedsSand>
+	<!-- EN: This building must be placed on water -->
+	<VFE_NeedsWater>Это здание должно быть размещено на воде</VFE_NeedsWater>
+	<!-- EN: This building doesn't have extra random graphics to choose from. Some modder added the comp class to the building without alternative graphics, which is weird -->
+	<VFE_NoGraphics>У этого здания нет дополнительных случайных графических вариантов на выбор. Какой-то моддер добавил класс компонента к зданию без альтернативной графики, что странно</VFE_NoGraphics>
+	<!-- EN: Select machine output -->
+	<VFE_PleaseSelectOutput>Выберите выход машины</VFE_PleaseSelectOutput>
+	<!-- EN: Make random graphics buildings NOT start randomized -->
+	<VFE_RandomBuildingsDontStartRandom>Сделать здания со случайной графикой НЕ стартующими случайными</VFE_RandomBuildingsDontStartRandom>
+	<!-- EN: Random chunk -->
+	<VFE_RandomRock>Случайный кусок</VFE_RandomRock>
+	<!-- EN: {0} has hatched from an egg! -->
+	<VGE_EggHatched>{0} вылупился из яйца!</VGE_EggHatched>
+	<!-- EN: {0} hatched! -->
+	<VGE_EggHatchedLabel>{0} вылупился!</VGE_EggHatchedLabel>
+	<!-- EN: {0} has laid an egg! Keep it warm and protected. -->
+	<VGE_EggLaid>{0} отложил яйцо! Держите его в тепле и безопасности.</VGE_EggLaid>
+	<!-- EN: {0} laid an egg! -->
+	<VGE_EggLaidLabel>{0} отложил яйцо!</VGE_EggLaidLabel>
+	<!-- EN: {0}'s eggs have been fertilized! The egglaying process will continue until a fertile egg is laid. -->
+	<VGE_EggPregnancy>Яйца у {0} оплодотворены! Процесс откладывания продолжится до появления плодородного яйца.</VGE_EggPregnancy>
+	<!-- EN: {0} fertilized! -->
+	<VGE_EggPregnancyLabel>{0} оплодотворён!</VGE_EggPregnancyLabel>
+	<!-- EN: {0} only gene. -->
+	<VGE_ForGenderOnly>Ген только для {0}.</VGE_ForGenderOnly>
+	<!-- EN: Males don't lay eggs -->
+	<VGE_Male_Egg>Самцы не откладывают яйца</VGE_Male_Egg>
+	<!-- EN: Pregnancy factor gene: {0} gestation speed -->
+	<VGE_PregnancyFactor>Ген фактора беременности: скорость вынашивания {0}</VGE_PregnancyFactor>
+	<!-- EN: light sensitivity -->
+	<VGE_StatsReport_AnyLightSensitivity>чувствительность к свету</VGE_StatsReport_AnyLightSensitivity>
+	<!-- EN: armoured -->
+	<VGE_StatsReport_Armoured>бронированный</VGE_StatsReport_Armoured>
+	<!-- EN: below 0ºC -->
+	<VGE_StatsReport_Below0>ниже 0ºC</VGE_StatsReport_Below0>
+	<!-- EN: below 50% health -->
+	<VGE_StatsReport_Below50Health>здоровье ниже 50%</VGE_StatsReport_Below50Health>
+	<!-- EN: on colony map -->
+	<VGE_StatsReport_ColonyMap>на карте колонии</VGE_StatsReport_ColonyMap>
+	<!-- EN: during day (hour between 11 and 17) -->
+	<VGE_StatsReport_Day>днём (час от 11 до 17)</VGE_StatsReport_Day>
+	<!-- EN: below 50% lit -->
+	<VGE_StatsReport_InDarkness>освещённость ниже 50%</VGE_StatsReport_InDarkness>
+	<!-- EN: in great pain (&gt;20%) -->
+	<VGE_StatsReport_InGreatPain>в сильной боли (&gt;20%)</VGE_StatsReport_InGreatPain>
+	<!-- EN: above 50% lit -->
+	<VGE_StatsReport_InLight>освещённость выше 50%</VGE_StatsReport_InLight>
+	<!-- EN: in pain -->
+	<VGE_StatsReport_InPain>в боли</VGE_StatsReport_InPain>
+	<!-- EN: in the planet -->
+	<VGE_StatsReport_InPlanet>на планете</VGE_StatsReport_InPlanet>
+	<!-- EN: in polluted terrain -->
+	<VGE_StatsReport_InPollution>на загрязнённом рельефе</VGE_StatsReport_InPollution>
+	<!-- EN: in Space -->
+	<VGE_StatsReport_InSpace>в космосе</VGE_StatsReport_InSpace>
+	<!-- EN: in vacuum -->
+	<VGE_StatsReport_InVacuum>в вакууме</VGE_StatsReport_InVacuum>
+	<!-- EN: indoors -->
+	<VGE_StatsReport_Inside>в помещении</VGE_StatsReport_Inside>
+	<!-- EN: during night (hour between 23 and 5) -->
+	<VGE_StatsReport_Night>ночью (час от 23 до 5)</VGE_StatsReport_Night>
+	<!-- EN: no sunlight -->
+	<VGE_StatsReport_NoSunlight>нет солнечного света</VGE_StatsReport_NoSunlight>
+	<!-- EN: on dry land -->
+	<VGE_StatsReport_NotWater>на суше</VGE_StatsReport_NotWater>
+	<!-- EN: outdoors -->
+	<VGE_StatsReport_Outside>на улице</VGE_StatsReport_Outside>
+	<!-- EN: outside colony map -->
+	<VGE_StatsReport_OutsideColonyMap>вне карты колонии</VGE_StatsReport_OutsideColonyMap>
+	<!-- EN: over 40ºC -->
+	<VGE_StatsReport_Over40>выше 40ºC</VGE_StatsReport_Over40>
+	<!-- EN: on water -->
+	<VGE_StatsReport_Water>на воде</VGE_StatsReport_Water>
+	<!-- EN: {0} needs one of the following memes to be chosen too to work: {1} -->
+	<VME_MessageNeedsThePairedMeme>{0} требует, чтобы также был выбран один из следующих мемов для работы: {1}</VME_MessageNeedsThePairedMeme>
+	<!-- EN: Age beauty modifier -->
+	<VPE_AgeBeautyModifier>Модификатор красоты по возрасту</VPE_AgeBeautyModifier>
+	<!-- EN: The beauty of this plant will increase by this amount for every year it is kept alive, up to a maximum of +{0}. -->
+	<VPE_AgeBeautyModifier_Desc>Красота этого растения будет увеличиваться на эту величину за каждый год, когда оно остаётся живым, максимум до +{0}.</VPE_AgeBeautyModifier_Desc>
+	<!-- EN: Beauty by age: +{0} -->
+	<VPE_BeautyByAge>Красота по возрасту: +{0}</VPE_BeautyByAge>
+	<!-- EN: Beauty by blooming: x{0} -->
+	<VPE_BeautyByBloming>Красота при цветении: x{0}</VPE_BeautyByBloming>
+	<!-- EN: Leafless beauty: {0} -->
+	<VPE_BeautyByLeafless>Красота без листьев: {0}</VPE_BeautyByLeafless>
+	<!-- EN: Beauty because of weeds: {0} -->
+	<VPE_BeautyByWeeds>Красота из-за сорняков: {0}</VPE_BeautyByWeeds>
+	<!-- EN: Bloom beauty modifier -->
+	<VPE_BloomBeautyModifier>Модификатор красоты при цветении</VPE_BloomBeautyModifier>
+	<!-- EN: The beauty of this plant will be multiplied by this amount when in its blooming stage. -->
+	<VPE_BloomBeautyModifier_Desc>Красота этого растения будет умножена на эту величину в стадии цветения.</VPE_BloomBeautyModifier_Desc>
+	<!-- EN: Maximum bloom temperature -->
+	<VPE_BloomTemperatureMax>Максимальная температура цветения</VPE_BloomTemperatureMax>
+	<!-- EN: The maximum temperature the plant will need to be below to enter a blooming stage.  {0} -->
+	<VPE_BloomTemperatureMax_Desc>Максимальная температура, ниже которой растению необходимо быть, чтобы войти в стадию цветения.  {0}</VPE_BloomTemperatureMax_Desc>
+	<!-- EN: Minimum bloom temperature -->
+	<VPE_BloomTemperatureMin>Минимальная температура цветения</VPE_BloomTemperatureMin>
+	<!-- EN: The minimum temperature the plant will need to enter a blooming stage.  {0} -->
+	<VPE_BloomTemperatureMin_Desc>Минимальная температура, необходимая растению для входа в стадию цветения.  {0}</VPE_BloomTemperatureMin_Desc>
+	<!-- EN: Blooming period -->
+	<VPE_BloomingPeriod>Период цветения</VPE_BloomingPeriod>
+	<!-- EN: This flower will enter a blooming stage in this period, or the equivalent in days of the year in permanent summer / winter. -->
+	<VPE_BloomingPeriod_Desc>Этот цветок войдёт в стадию цветения в этот период, или эквивалент в днях года при вечном лете / вечной зиме.</VPE_BloomingPeriod_Desc>
+	<!-- EN: If the blooming stops due to low temperature, this flower can enter a blooming stage again if the conditions improve. -->
+	<VPE_CanBloom>Если цветение прекратится из-за низкой температуры, этот цветок сможет снова войти в стадию цветения при улучшении условий.</VPE_CanBloom>
+	<!-- EN: Cancel extraction -->
+	<VPE_CancelExtractFlower>Отменить извлечение</VPE_CancelExtractFlower>
+	<!-- EN: Cancel extracting this flower. -->
+	<VPE_CancelExtractFlower_Desc>Отменить извлечение этого цветка.</VPE_CancelExtractFlower_Desc>
+	<!-- EN: Cancel weed removal -->
+	<VPE_CancelWeedRemoval>Отменить удаление сорняков</VPE_CancelWeedRemoval>
+	<!-- EN: Cancel removing the weeds from this flower. -->
+	<VPE_CancelWeedRemoval_Desc>Отменить удаление сорняков у этого цветка.</VPE_CancelWeedRemoval_Desc>
+	<!-- EN: If the blooming stops due to low temperature, this flower won't be able to bloom again until next year! -->
+	<VPE_CantBloom>Если цветение прекратится из-за низкой температуры, этот цветок не сможет снова зацвести до следующего года!</VPE_CantBloom>
+	<!-- EN: Deadly cold temperature -->
+	<VPE_DeadlyColdTemperature>Смертельно холодная температура</VPE_DeadlyColdTemperature>
+	<!-- EN: Below this temperature, the plant will start dying. -->
+	<VPE_DeadlyColdTemperature_Desc>Ниже этой температуры растение начнёт умирать.</VPE_DeadlyColdTemperature_Desc>
+	<!-- EN: Extract flower -->
+	<VPE_ExtractFlower>Извлечь цветок</VPE_ExtractFlower>
+	<!-- EN: Extract this flower while keeping it alive, so that it can be replanted elsewhere. -->
+	<VPE_ExtractFlower_Desc>Извлеките этот цветок, сохранив его живым, чтобы его можно было пересадить в другом месте.</VPE_ExtractFlower_Desc>
+	<!-- EN: Flower is blooming -->
+	<VPE_FlowerIsBlooming>Цветок цветёт</VPE_FlowerIsBlooming>
+	<!-- EN: Leafless beauty -->
+	<VPE_LeaflessBeauty>Красота без листьев</VPE_LeaflessBeauty>
+	<!-- EN: Blooming flowers are pretty ugly when leafless due to cold. They won't die just for being leafless, but their beauty will be greatly affected. -->
+	<VPE_LeaflessBeauty_Desc>Цветущие цветы довольно уродливы без листьев из-за холода. Они не погибнут просто из-за отсутствия листьев, но их красота сильно пострадает.</VPE_LeaflessBeauty_Desc>
+	<!-- EN: Extracted flower will die in {time} unless replanted. -->
+	<VPE_MinifiedFlowerWillDieIn>Извлечённый цветок погибнет через {time}, если его не пересадить.</VPE_MinifiedFlowerWillDieIn>
+	<!-- EN: Plant must be fully grown before you can add age to it -->
+	<VPE_MustBeGrown>Растение должно полностью вырасти, прежде чем вы сможете добавить ему возраст</VPE_MustBeGrown>
+	<!-- EN: Age: {0} -->
+	<VPE_RealAge>Возраст: {0}</VPE_RealAge>
+	<!-- EN: Remove weeds -->
+	<VPE_RemoveWeeds>Убрать сорняки</VPE_RemoveWeeds>
+	<!-- EN: Remove the weeds that are negatively impacting this flower's beauty. -->
+	<VPE_RemoveWeeds_Desc>Убрать сорняки, отрицательно влияющие на красоту этого цветка.</VPE_RemoveWeeds_Desc>
+	<!-- EN: Replant -->
+	<VPE_ReplantFlower>Пересадить</VPE_ReplantFlower>
+	<!-- EN: The flower is currently packaged up for storage and transport. Use this command to replant it in the new location. -->
+	<VPE_ReplantFlower_Desc>Цветок в настоящее время упакован для хранения и транспортировки. Используйте эту команду, чтобы пересадить его в новом месте.</VPE_ReplantFlower_Desc>
+	<!-- EN: Temperature too high for blooming -->
+	<VPE_TempTooHighForBlooming>Температура слишком высокая для цветения</VPE_TempTooHighForBlooming>
+	<!-- EN: Temperature too low for blooming -->
+	<VPE_TempTooLowForBlooming>Температура слишком низкая для цветения</VPE_TempTooLowForBlooming>
+	<!-- EN: Ability added -->
+	<VQEMH_AbilityAdded>Добавлена способность</VQEMH_AbilityAdded>
+	<!-- EN: This attribute will add this ability when present -->
+	<VQEMH_AbilityAdded_Desc>Этот атрибут добавит эту способность при наличии</VQEMH_AbilityAdded_Desc>
+	<!-- EN: Additional butchery products -->
+	<VQEMH_AdditionalButcherProducts>Дополнительные продукты разделки</VQEMH_AdditionalButcherProducts>
+	<!-- EN: Additional butchery products (besides leather and meat) that will be produced when the animal is butchered -->
+	<VQEMH_AdditionalButcherProducts_Desc>Дополнительные продукты разделки (помимо кожи и мяса), которые будут произведены при разделке животного</VQEMH_AdditionalButcherProducts_Desc>
+	<!-- EN: Attribute category -->
+	<VQEMH_AttributeCategory>Категория атрибута</VQEMH_AttributeCategory>
+	<!-- EN: The category of attributes this particular attribute belongs to -->
+	<VQEMH_AttributeCategoryDesc>Категория атрибутов, к которой принадлежит этот конкретный атрибут</VQEMH_AttributeCategoryDesc>
+	<!-- EN: Crossbreeds with -->
+	<VQEMH_CrossbreedsWith>Скрёщивается с</VQEMH_CrossbreedsWith>
+	<!-- EN: Can freely interbreed with these animals -->
+	<VQEMH_CrossbreedsWith_Desc>Может свободно скрёщиваться с этими животными</VQEMH_CrossbreedsWith_Desc>
+	<!-- EN: Leather type -->
+	<VQEMH_LeatherType>Тип кожи</VQEMH_LeatherType>
+	<!-- EN: Meat type -->
+	<VQEMH_MeatType>Тип мяса</VQEMH_MeatType>
+	<!-- EN: The meat type that will be produced when the animal is butchered -->
+	<VQEMH_MeatType_Desc>Тип мяса, который будет произведён при разделке животного</VQEMH_MeatType_Desc>
+	<!-- EN: Monster attributes -->
+	<VQEMH_MonsterAttributes>Атрибуты монстра</VQEMH_MonsterAttributes>
+	<!-- EN: A list of the attributes that modify the characteristics of this monster -->
+	<VQEMH_MonsterAttributes_Desc>Список атрибутов, модифицирующих характеристики этого монстра</VQEMH_MonsterAttributes_Desc>
+	<!-- EN: The monster refuses to be tamed! -->
+	<VQEMH_MonsterNotTameable>Монстр отказывается быть приручённым!</VQEMH_MonsterNotTameable>
+	<!-- EN: Power level -->
+	<VQEMH_PowerLevel>Уровень мощи</VQEMH_PowerLevel>
+	<!-- EN: The relative power level of this monster attribute -->
+	<VQEMH_PowerLevelDesc>Относительный уровень мощи этого атрибута монстра</VQEMH_PowerLevelDesc>
+	<!-- EN: Power level indicates the total difficulty that the monster will pose. It’s derived from all the attributes present on the monster. -->
+	<VQEMH_PowerLevelDesc_Complete>Уровень мощи показывает общую сложность, которую представит монстр. Он выводится из всех атрибутов, присутствующих у монстра.</VQEMH_PowerLevelDesc_Complete>
+	<!-- EN: Relevant monster attributes -->
+	<VQEMH_StatsReport_Attributes>Соответствующие атрибуты монстра</VQEMH_StatsReport_Attributes>
+	<!-- EN: Monster -->
+	<VQEMH_TabMonster>Монстр</VQEMH_TabMonster>
+	<!-- EN: Weapon added -->
+	<VQEMH_WeaponAdded>Добавлено оружие</VQEMH_WeaponAdded>
+	<!-- EN: This attribute will add this weapon when present -->
+	<VQEMH_WeaponAdded_Desc>Этот атрибут добавит это оружие при наличии</VQEMH_WeaponAdded_Desc>
+	<!-- EN: Allowed partners -->
+	<VRE_AllowedPartners>Разрешённые партнёры</VRE_AllowedPartners>
+	<!-- EN: A list of all feratypes belonging to the {0} feratype family that this animal can make offspring with. -->
+	<VRE_AllowedPartnersDesc>Список всех фератипов, принадлежащих к семейству фератипов {0}, с которыми это животное может давать потомство.</VRE_AllowedPartnersDesc>
+	<!-- EN: Animal genes -->
+	<VRE_AnimalGenes>Гены животных</VRE_AnimalGenes>
+	<!-- EN: Genes present in this animal -->
+	<VRE_AnimalGenesDesc>Гены, присутствующие у этого животного</VRE_AnimalGenesDesc>
+	<!-- EN: The genes associated with this feratype. -->
+	<VRE_AnimalGenesFeratypeDesc>Гены, связанные с этим фератипом.</VRE_AnimalGenesFeratypeDesc>
+	<!-- EN: Animal illness MTB -->
+	<VRE_AnimalIllness>MTB болезней животных</VRE_AnimalIllness>
+	<!-- EN: Animal tantrum MTB -->
+	<VRE_AnimalTantrum>MTB истерики животных</VRE_AnimalTantrum>
+	<!-- EN: days -->
+	<VRE_Days>дней</VRE_Days>
+	<!-- EN: Gene family -->
+	<VRE_FamilyTag>Семейство генов</VRE_FamilyTag>
+	<!-- EN: Feratype -->
+	<VRE_Feratype>Фератип</VRE_Feratype>
+	<!-- EN: feratype family -->
+	<VRE_FeratypeFamily>семейство фератипов</VRE_FeratypeFamily>
+	<!-- EN: This feratype belongs to the {0} feratype family:  {1} -->
+	<VRE_FeratypeFamilyDesc>Этот фератип принадлежит к семейству фератипов {0}:  {1}</VRE_FeratypeFamilyDesc>
+	<!-- EN: Lifespan -->
+	<VRE_LifespanFactor>Продолжительность жизни</VRE_LifespanFactor>
+	<!-- EN: Lifespan factor of this animal according to its genetic stability -->
+	<VRE_LifespanFactorDesc>Фактор продолжительности жизни этого животного согласно его генетической стабильности</VRE_LifespanFactorDesc>
+	<!-- EN: More information is available on this feratype's information screen. -->
+	<VRE_MoreInfoInInfoScreen>Подробнее можно узнать на информационном экране этого фератипа.</VRE_MoreInfoInInfoScreen>
+	<!-- EN: This animal is not pregnant -->
+	<VRE_NotPregnant>Это животное не беременное</VRE_NotPregnant>
+	<!-- EN: Prevent slaughter -->
+	<VRE_PreventSlaughter>Предотвратить убой</VRE_PreventSlaughter>
+	<!-- EN: Prevent this animal from being slaughtered by the slaughter designation and the auto-slaughter system. -->
+	<VRE_PreventSlaughterDesc>Предотвратить убой этого животного с помощью обозначения убоя и системы автоубоя.</VRE_PreventSlaughterDesc>
+	<!-- EN: Specialized gene -->
+	<VRE_SpecializedGene>Специализированный ген</VRE_SpecializedGene>
+	<!-- EN: This gene is only inherited by offspring whose feratype contains a gene from this family. -->
+	<VRE_SpecializedGeneDesc>Этот ген наследуется только потомством, фератип которого содержит ген из этого семейства.</VRE_SpecializedGeneDesc>
+	<!-- EN: Stability -->
+	<VRE_Stability>Стабильность</VRE_Stability>
+	<!-- EN: Stability represents the complexity of an animal's genetic code and affecting predictability of gene inheritance.  High stability ensures offspring typically inherit the average of their parents' genes, whereas low stability increases the likelihood that offspring will deviate from parental traits towards the natural median. -->
+	<VRE_StabilityDesc>Стабильность представляет сложность генетического кода животного и влияет на предсказуемость наследования генов. Высокая стабильность гарантирует, что потомство обычно унаследует среднее от генов родителей, а низкая стабильность увеличивает вероятность отклонения потомства от родительских черт к естественной медиане.</VRE_StabilityDesc>
+	<!-- EN: Relevant animal genes -->
+	<VRE_StatsReport_Genes>Соответствующие гены животных</VRE_StatsReport_Genes>
+	<!-- EN: Your {0}, {1} gave birth to a stillborn offspring. -->
+	<VRE_StillbornDesc>Ваша {0}, {1} родила мёртвое потомство.</VRE_StillbornDesc>
+	<!-- EN: Stillborn {0} -->
+	<VRE_StillbornLabel>Мёртвый {0}</VRE_StillbornLabel>
+	<!-- EN: Genes -->
+	<VRE_TabAnimalGenes>Гены</VRE_TabAnimalGenes>
+	<!-- EN: Trainability set to -->
+	<VRE_Trainability>Обучаемость установлена в</VRE_Trainability>
+	<!-- EN: cost: {0} goodwill -->
+	<VSE.CostGoodwill>стоимость: {0} доброжелательности</VSE.CostGoodwill>
+	<!-- EN: Reinforcements -->
+	<VSE.Reinforcements>Подкрепление</VSE.Reinforcements>
+	<!-- EN: Seeing that your forces suffered losses, {FACTION_name} has decided to reinforce their raiding force -->
+	<VSE.ReinforcementsDesc>Видя, что ваши силы понесли потери, {FACTION_name} решила усилить свой рейдерский отряд</VSE.ReinforcementsDesc>
+	<!-- EN: Weapon requires powered armor -->
+	<VWE.CannotEquipHeavy>Оружие требует силовой брони</VWE.CannotEquipHeavy>
+	<!-- EN: Shots fired when standing still warm-up the weapon allowing for increased firing speed. Overheating can lead to detonation. -->
+	<VWEL_ToggleHotshotDesc>Выстрелы при неподвижной стойке прогревают оружие, позволяя увеличить скорость стрельбы. Перегрев может привести к детонации.</VWEL_ToggleHotshotDesc>
+	<!-- EN: Weapon warm-up -->
+	<VWEL_ToggleHotshotLabel>Прогрев оружия</VWEL_ToggleHotshotLabel>
+	<!-- EN: Affect hidden -->
+	<VanillaFactionsExpanded.AffectHiddenFactions>Влиять на скрытые</VanillaFactionsExpanded.AffectHiddenFactions>
+	<!-- EN: All factions -->
+	<VanillaFactionsExpanded.AllFactions>Все фракции</VanillaFactionsExpanded.AllFactions>
+	<!-- EN: All factions including hidden -->
+	<VanillaFactionsExpanded.AllFactionsIncludingHidden>Все фракции, включая скрытые</VanillaFactionsExpanded.AllFactionsIncludingHidden>
+	<!-- EN: Always hostile -->
+	<VanillaFactionsExpanded.AlwaysHostile>Всегда враждебная</VanillaFactionsExpanded.AlwaysHostile>
+	<!-- EN: an unknown mod -->
+	<VanillaFactionsExpanded.AnUnknownMod>неизвестный мод</VanillaFactionsExpanded.AnUnknownMod>
+	<!-- EN: Equip {0} as shield -->
+	<VanillaFactionsExpanded.EquipShield>Экипировать {0} как щит</VanillaFactionsExpanded.EquipShield>
+	<!-- EN: (unusable with {0}) -->
+	<VanillaFactionsExpanded.EquipWarningShieldUnusable>(неиспользуемо с {0})</VanillaFactionsExpanded.EquipWarningShieldUnusable>
+	<!-- EN: ({0} will be unusable) -->
+	<VanillaFactionsExpanded.EquipWarningShieldUnusableWithWeapon>({0} будет неиспользуемым)</VanillaFactionsExpanded.EquipWarningShieldUnusableWithWeapon>
+	<!-- EN: Add the faction -->
+	<VanillaFactionsExpanded.FactionButtonAdd>Добавить фракцию</VanillaFactionsExpanded.FactionButtonAdd>
+	<!-- EN: Add the faction with settlements -->
+	<VanillaFactionsExpanded.FactionButtonAddFull>Добавить фракцию с поселениями</VanillaFactionsExpanded.FactionButtonAddFull>
+	<!-- EN: Cancel -->
+	<VanillaFactionsExpanded.FactionButtonCancel>Отмена</VanillaFactionsExpanded.FactionButtonCancel>
+	<!-- EN: Don't ask for this faction again -->
+	<VanillaFactionsExpanded.FactionButtonIgnore>Больше не спрашивать об этой фракции</VanillaFactionsExpanded.FactionButtonIgnore>
+	<!-- EN: Do nothing -->
+	<VanillaFactionsExpanded.FactionButtonSkip>Ничего не делать</VanillaFactionsExpanded.FactionButtonSkip>
+	<!-- EN: Spawn -->
+	<VanillaFactionsExpanded.FactionButtonSpawn>Появиться</VanillaFactionsExpanded.FactionButtonSpawn>
+	<!-- EN: It is marked as required, and you must add it to the game. -->
+	<VanillaFactionsExpanded.FactionDiscoveryRequired>Она отмечена как обязательная, и вы должны добавить её в игру.</VanillaFactionsExpanded.FactionDiscoveryRequired>
+	<!-- EN: Failed to generate this faction. It is recommended to try again, but you can now skip adding this faction. Skipping may cause issues. -->
+	<VanillaFactionsExpanded.FactionFailedMessage>Не удалось сгенерировать эту фракцию. Рекомендуется попробовать снова, но теперь вы можете пропустить добавление этой фракции. Пропуск может вызвать проблемы.</VanillaFactionsExpanded.FactionFailedMessage>
+	<!-- EN: Failed to add the faction. -->
+	<VanillaFactionsExpanded.FactionMessageFailed>Не удалось добавить фракцию.</VanillaFactionsExpanded.FactionMessageFailed>
+	<!-- EN: Failed to create a faction with settlements. -->
+	<VanillaFactionsExpanded.FactionMessageFailedFull>Не удалось создать фракцию с поселениями.</VanillaFactionsExpanded.FactionMessageFailedFull>
+	<!-- EN: Added {FactionName}. -->
+	<VanillaFactionsExpanded.FactionMessageSuccess>Добавлено {FactionName}.</VanillaFactionsExpanded.FactionMessageSuccess>
+	<!-- EN: Added {FactionName} with {Amount} settlements. -->
+	<VanillaFactionsExpanded.FactionMessageSuccessFull>Добавлено {FactionName}: поселений {Amount}.</VanillaFactionsExpanded.FactionMessageSuccessFull>
+	<!-- EN: The minimum distance from player bases (recommended are {0}): {1} -->
+	<VanillaFactionsExpanded.FactionMinDistance>Минимальное расстояние от баз игрока (рекомендуется {0}): {1}</VanillaFactionsExpanded.FactionMinDistance>
+	<!-- EN: {REQUIRED_multiple ? It is recommended to have at least {REQUIRED} factions of {FACTION} type, but currently there's only {COUNT}. : It is recommended to enable {FACTION}.} -->
+	<VanillaFactionsExpanded.FactionRecommended>{REQUIRED_multiple ? Рекомендуется иметь не менее {REQUIRED} фракций типа {FACTION}, но сейчас имеется только {COUNT}. : Рекомендуется включить {FACTION}.}</VanillaFactionsExpanded.FactionRecommended>
+	<!-- EN: {FACTION} cannot be disabled{REQUIRED_multiple ? , you need at least {REQUIRED} factions of that type. : .} -->
+	<VanillaFactionsExpanded.FactionRequired>{FACTION} нельзя отключить{REQUIRED_multiple ? , вам нужно не менее {REQUIRED} фракций этого типа. : .}</VanillaFactionsExpanded.FactionRequired>
+	<!-- EN: Please select how to proceed: -->
+	<VanillaFactionsExpanded.FactionSelectOption>Выберите, как поступить:</VanillaFactionsExpanded.FactionSelectOption>
+	<!-- EN: Settlements to spawn (recommended are {0}): {1} -->
+	<VanillaFactionsExpanded.FactionSettlementsToSpawn>Поселений для появления (рекомендуется {0}): {1}</VanillaFactionsExpanded.FactionSettlementsToSpawn>
+	<!-- EN: New faction: {FactionName} -->
+	<VanillaFactionsExpanded.FactionTitle>Новая фракция: {FactionName}</VanillaFactionsExpanded.FactionTitle>
+	<!-- EN: This is a hidden faction and won't show up in your faction list. -->
+	<VanillaFactionsExpanded.HiddenFactionInfo>Это скрытая фракция и она не будет показана в списке ваших фракций.</VanillaFactionsExpanded.HiddenFactionInfo>
+	<!-- EN: This faction is added by {ModName} and not currently present in your game. -->
+	<VanillaFactionsExpanded.ModInfo>Эта фракция добавлена {ModName} и в настоящее время отсутствует в вашей игре.</VanillaFactionsExpanded.ModInfo>
+	<!-- EN: Natural -->
+	<VanillaFactionsExpanded.NaturalGoodwill>Естественная</VanillaFactionsExpanded.NaturalGoodwill>
+	<!-- EN: This faction is marked as non-spawning and you should probably just ignore it. -->
+	<VanillaFactionsExpanded.NonSpawningFactionInfo>Эта фракция отмечена как не появляющаяся, и вам, вероятно, следует просто её игнорировать.</VanillaFactionsExpanded.NonSpawningFactionInfo>
+	<!-- EN: {0} to {1} -->
+	<VanillaFactionsExpanded.NumberRange>{0} — {1}</VanillaFactionsExpanded.NumberRange>
+	<!-- EN: Protects -->
+	<VanillaFactionsExpanded.Protects>Защищает</VanillaFactionsExpanded.Protects>
+	<!-- EN: What body parts the shield protects. -->
+	<VanillaFactionsExpanded.Protects_Desc>Какие части тела защищает щит.</VanillaFactionsExpanded.Protects_Desc>
+	<!-- EN: It is marked as required by {ModName}. -->
+	<VanillaFactionsExpanded.RequiredFactionInfo>Она отмечена как обязательная в {ModName}.</VanillaFactionsExpanded.RequiredFactionInfo>
+	<!-- EN: Faction relation modifiers -->
+	<VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>Модификаторы отношений с фракциями</VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>
+	<!-- EN: Starting -->
+	<VanillaFactionsExpanded.StartingGoodwill>Начальная</VanillaFactionsExpanded.StartingGoodwill>
+	<!-- EN: Usable with shields -->
+	<VanillaFactionsExpanded.UsableWithShield>Используемо со щитами</VanillaFactionsExpanded.UsableWithShield>
+	<!-- EN: Whether or not this weapon can be used if the character also has a shield equipped. -->
+	<VanillaFactionsExpanded.UsableWithShield_Desc>Можно ли использовать это оружие, если персонаж также экипировал щит.</VanillaFactionsExpanded.UsableWithShield_Desc>
+	<!-- EN: {0} patches found -->
+	<XPatchFound>Найдено патчей: {0}</XPatchFound>
+</LanguageData>

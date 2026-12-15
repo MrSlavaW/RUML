@@ -1,0 +1,1855 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Great Fair in {0} -->
+	<RimMarket.AlertFairSoon>Великая ярмарка через {0}</RimMarket.AlertFairSoon>
+	<!-- EN: The Great Fair opens on {0} at {1}h. Keep the market stalls free and the market open: caravans will try to set up all at once, and crowds will follow. -->
+	<RimMarket.AlertFairSoonDesc>Великая ярмарка открывается {0} в {1}ч. Держите прилавки свободными, а рынок открытым: караваны попытаются обустроиться все сразу, и толпы последуют.</RimMarket.AlertFairSoonDesc>
+	<!-- EN: Great Fair today -->
+	<RimMarket.AlertFairToday>Великая ярмарка сегодня</RimMarket.AlertFairToday>
+	<!-- EN: The Great Fair runs until {0}h. Expect caravans, crowds, cheerful colonists and busy pickpockets. -->
+	<RimMarket.AlertFairTodayDesc>Великая ярмарка идёт до {0}ч. Ожидайте караваны, толпы, весёлых колонистов и занятых карманников.</RimMarket.AlertFairTodayDesc>
+	<!-- EN: Caravan needs a stall -->
+	<RimMarket.AlertNoStall>Каравану нужен прилавок</RimMarket.AlertNoStall>
+	<!-- EN: These caravans want to set up at your market but cannot:  {0}  Build another stall, or clear the way to a free one. They set up as soon as one is free, and camp outside until then. -->
+	<RimMarket.AlertNoStallDesc>Эти караваны хотят обустроиться на вашем рынке, но не могут:  {0}  Постройте ещё прилавок или расчистите путь к свободному. Они обустроятся, как только один освободится, и до тех пор стоят лагерем снаружи.</RimMarket.AlertNoStallDesc>
+	<!-- EN: Thief on the run -->
+	<RimMarket.AlertThief>Вор убегает</RimMarket.AlertThief>
+	<!-- EN: Running off with a merchant's goods:  {0}  Right-click a thief with a colonist to tackle them before they reach the edge of the map. -->
+	<RimMarket.AlertThiefDesc>Убегает с товарами торговца:  {0}  Правый клик колонистом по вору, чтобы повалить его до того, как он достигнет края карты.</RimMarket.AlertThiefDesc>
+	<!-- EN: Offers on your notice: {0} -->
+	<RimMarket.AlertWantedOffers>Предложения по вашему объявлению: {0}</RimMarket.AlertWantedOffers>
+	<!-- EN: Towns answered your wanted notice. Click to see their offers. -->
+	<RimMarket.AlertWantedOffersDesc>Города ответили на ваше объявление о розыске. Нажмите, чтобы увидеть их предложения.</RimMarket.AlertWantedOffersDesc>
+	<!-- EN: Erase camp area -->
+	<RimMarket.AreaEraseCamp>Стереть зону лагеря</RimMarket.AreaEraseCamp>
+	<!-- EN: Drag to take cells out of the camp. The spot always stays inside. -->
+	<RimMarket.AreaEraseDescCamp>Потяните, чтобы убрать клетки из лагеря. Место всегда остаётся внутри.</RimMarket.AreaEraseDescCamp>
+	<!-- EN: Drag to take cells out of the guards' area. The spot always stays inside. -->
+	<RimMarket.AreaEraseDescGuard>Потяните, чтобы убрать клетки из зоны охраны. Место всегда остаётся внутри.</RimMarket.AreaEraseDescGuard>
+	<!-- EN: Drag to take cells out of the market square. The marker always stays inside. -->
+	<RimMarket.AreaEraseDescMarket>Потяните, чтобы убрать клетки с рыночной площади. Маркер всегда остаётся внутри.</RimMarket.AreaEraseDescMarket>
+	<!-- EN: Erase guard area -->
+	<RimMarket.AreaEraseGuard>Стереть зону охраны</RimMarket.AreaEraseGuard>
+	<!-- EN: Erase market area -->
+	<RimMarket.AreaEraseMarket>Стереть зону рынка</RimMarket.AreaEraseMarket>
+	<!-- EN: The camp spot has to stay inside its area. -->
+	<RimMarket.AreaKeepCamp>Место лагеря должно оставаться внутри своей зоны.</RimMarket.AreaKeepCamp>
+	<!-- EN: The rest spot has to stay inside its area. -->
+	<RimMarket.AreaKeepGuard>Место отдыха должно оставаться внутри своей зоны.</RimMarket.AreaKeepGuard>
+	<!-- EN: The marker has to stay inside the market. -->
+	<RimMarket.AreaKeepMarket>Маркер должен оставаться внутри рынка.</RimMarket.AreaKeepMarket>
+	<!-- EN: Paint camp area -->
+	<RimMarket.AreaPaintCamp>Разметить зону лагеря</RimMarket.AreaPaintCamp>
+	<!-- EN: Drag to add cells where the pack animals wait, like a stockpile zone. Once you paint, your shape replaces the circle. -->
+	<RimMarket.AreaPaintDescCamp>Потяните, чтобы добавить клетки, где ждут вьючные животные, как у складской зоны. После разметки ваша форма заменит круг.</RimMarket.AreaPaintDescCamp>
+	<!-- EN: Drag to add cells where off duty guards sit, chat and eat, like a stockpile zone. Once you paint, your shape replaces the circle. -->
+	<RimMarket.AreaPaintDescGuard>Потяните, чтобы добавить клетки, где охранники вне смены сидят, болтают и едят, как у складской зоны. После разметки ваша форма заменит круг.</RimMarket.AreaPaintDescGuard>
+	<!-- EN: Drag to add cells to the market square, like a stockpile zone. Once you paint, your shape replaces the circle. -->
+	<RimMarket.AreaPaintDescMarket>Потяните, чтобы добавить клетки к рыночной площади, как у складской зоны. После разметки ваша форма заменит круг.</RimMarket.AreaPaintDescMarket>
+	<!-- EN: Paint guard area -->
+	<RimMarket.AreaPaintGuard>Разметить зону охраны</RimMarket.AreaPaintGuard>
+	<!-- EN: Paint market area -->
+	<RimMarket.AreaPaintMarket>Разметить зону рынка</RimMarket.AreaPaintMarket>
+	<!-- EN: Too far, this area reaches {0} cells at most from its spot. -->
+	<RimMarket.AreaTooFar>Слишком далеко: эта зона простирается не более чем на {0} клеток от своего места.</RimMarket.AreaTooFar>
+	<!-- EN: The {0} slaver will auction off the slaves they brought ({1} lots) at your auction post in two hours. Bring silver. -->
+	<RimMarket.AuctionAnnounced>Работорговец {0} выставит на аукцион привезённых рабов ({1} лотов) у вашего аукционного столба через два часа. Принесите серебро.</RimMarket.AuctionAnnounced>
+	<!-- EN: Bid {1} silver for {0}. If nobody outbids you before the gavel falls, the silver comes out of your stockpiles and {0} is yours, as if bought from the slaver. -->
+	<RimMarket.AuctionBidDesc>Ставка {1} серебра за {0}. Если никто не перебьёт вас до удара молотка, серебро спишется с ваших складов, и {0} ваш, будто куплен у работорговца.</RimMarket.AuctionBidDesc>
+	<!-- EN: Bid {0} -->
+	<RimMarket.AuctionBidLabel>Ставка {0}</RimMarket.AuctionBidLabel>
+	<!-- EN: Current bid: {0} silver by {1}. The gavel falls in {2}. -->
+	<RimMarket.AuctionBidLine>Текущая ставка: {0} серебра от {1}. Молоток упадёт через {2}.</RimMarket.AuctionBidLine>
+	<!-- EN: The winning bid on {0} fell through: the buyer is gone or can't pay. The slaver keeps the lot. -->
+	<RimMarket.AuctionBuyerGone>Выигрышная ставка на {0} сорвалась: покупатель ушёл или не может заплатить. Работорговец оставляет лот.</RimMarket.AuctionBuyerGone>
+	<!-- EN: {0} of {1} -->
+	<RimMarket.AuctionBuyerNamed>{0} от {1}</RimMarket.AuctionBuyerNamed>
+	<!-- EN: Buyers are on their way for the auction: {0}. They take a seat in front of the post, bid with their own silver and leave with whatever they win. -->
+	<RimMarket.AuctionBuyersComing>Покупатели в пути на аукцион: {0}. Они садятся перед столбом, делают ставки своим серебром и уходят с тем, что выиграли.</RimMarket.AuctionBuyersComing>
+	<!-- EN: Your colony could not pay for {0} when the gavel fell. The slaver keeps them. -->
+	<RimMarket.AuctionCannotPay>Ваша колония не смогла заплатить за {0}, когда молоток упал. Работорговец оставляет их себе.</RimMarket.AuctionCannotPay>
+	<!-- EN: Your colony has {0} silver to bid with. -->
+	<RimMarket.AuctionColonySilver>У вашей колонии есть {0} серебра для ставок.</RimMarket.AuctionColonySilver>
+	<!-- EN: {0} handed to the {1} merchant for the auction. {2} silver paid in advance. -->
+	<RimMarket.AuctionConsigned>{0} передан торговцу {1} для аукциона. Уплачено вперёд {2} серебра.</RimMarket.AuctionConsigned>
+	<!-- EN: No takers for {0}. The {1} merchant keeps them for the advance. -->
+	<RimMarket.AuctionConsignedNoTakers>Нет покупателей на {0}. Торговец {1} оставляет их себе за аванс.</RimMarket.AuctionConsignedNoTakers>
+	<!-- EN: {0} sold to {1} for {2} silver. Your share on top of the advance: {3} silver. -->
+	<RimMarket.AuctionConsignedSold>{0} продано {1} за {2} серебра. Ваша доля сверх аванса: {3} серебра.</RimMarket.AuctionConsignedSold>
+	<!-- EN: No auction under way. -->
+	<RimMarket.AuctionIdle>Аукцион не идёт.</RimMarket.AuctionIdle>
+	<!-- EN: nobody yet -->
+	<RimMarket.AuctionLeaderNone>пока никто</RimMarket.AuctionLeaderNone>
+	<!-- EN: your colony -->
+	<RimMarket.AuctionLeaderYou>ваша колония</RimMarket.AuctionLeaderYou>
+	<!-- EN: Lot {0}: {1}, worth about {2} silver. -->
+	<RimMarket.AuctionLotLine>Лот {0}: {1}, ценностью около {2} серебра.</RimMarket.AuctionLotLine>
+	<!-- EN: Lot {0} at the post: {1}. Bidding opens at {2} silver. -->
+	<RimMarket.AuctionLotOpen>Лот {0} у столба: {1}. Торг начинается с {2} серебра.</RimMarket.AuctionLotOpen>
+	<!-- EN: {0} was taken off the post. -->
+	<RimMarket.AuctionLotWithdrawn>{0} снят со столба.</RimMarket.AuctionLotWithdrawn>
+	<!-- EN: Auction under way: next lot in {0}. -->
+	<RimMarket.AuctionNextLot>Аукцион идёт: следующий лот через {0}.</RimMarket.AuctionNextLot>
+	<!-- EN: The {0} slaver brought slaves to sell ({1}), but no auction post stands in this market square. -->
+	<RimMarket.AuctionNoBlock>Работорговец {0} привёз рабов на продажу ({1}), но на этой рыночной площади нет аукционного столба.</RimMarket.AuctionNoBlock>
+	<!-- EN: The {0} slaver has no one to sell this time, so there is no auction. -->
+	<RimMarket.AuctionNoSlaves>Работорговцу {0} в этот раз некого продавать, поэтому аукциона нет.</RimMarket.AuctionNoSlaves>
+	<!-- EN: The {0} slaver has no one to sell: their ideology does not approve of slavery, whatever the sign on the wagon says. No auction today. -->
+	<RimMarket.AuctionNoSlavesIdeo>Работорговцу {0} некого продавать: его идеология не одобряет рабство, что бы ни гласила табличка на повозке. Аукциона сегодня нет.</RimMarket.AuctionNoSlavesIdeo>
+	<!-- EN: No takers for {0}. The slaver keeps them. -->
+	<RimMarket.AuctionNoTakers>Нет покупателей на {0}. Работорговец оставляет их себе.</RimMarket.AuctionNoTakers>
+	<!-- EN: not enough silver in your stockpiles for a bid of {0} -->
+	<RimMarket.AuctionNotEnoughSilver>в ваших складах недостаточно серебра для ставки {0}</RimMarket.AuctionNotEnoughSilver>
+	<!-- EN: {0} outbids your colony at {1} silver. -->
+	<RimMarket.AuctionOutbid>{0} перебивает вашу колонию ставкой {1} серебра.</RimMarket.AuctionOutbid>
+	<!-- EN: The {0} slaver closes the auction. -->
+	<RimMarket.AuctionOver>Работорговец {0} закрывает аукцион.</RimMarket.AuctionOver>
+	<!-- EN: this lot is yours -->
+	<RimMarket.AuctionOwnLot>этот лот ваш</RimMarket.AuctionOwnLot>
+	<!-- EN: The {0} slaver stops the auction for today, {1} lots left. The sale goes on at {2}h. -->
+	<RimMarket.AuctionPaused>Работорговец {0} останавливает аукцион на сегодня, осталось лотов: {1}. Продажа продолжится в {2}ч.</RimMarket.AuctionPaused>
+	<!-- EN: Auction stopped for today. The sale goes on at {0}h. -->
+	<RimMarket.AuctionPausedLine>Аукцион остановлен на сегодня. Продажа продолжится в {0}ч.</RimMarket.AuctionPausedLine>
+	<!-- EN: The {0} slaver goes on with the auction in two hours, {1} lots left. Bring silver. -->
+	<RimMarket.AuctionResumes>Работорговец {0} продолжит аукцион через два часа, осталось лотов: {1}. Принесите серебро.</RimMarket.AuctionResumes>
+	<!-- EN: {0} sold to {1} for {2} silver. -->
+	<RimMarket.AuctionSoldTo>{0} продано {1} за {2} серебра.</RimMarket.AuctionSoldTo>
+	<!-- EN: Sold to your colony: {0}, for {1} silver. -->
+	<RimMarket.AuctionSoldToYou>Продано вашей колонии: {0}, за {1} серебра.</RimMarket.AuctionSoldToYou>
+	<!-- EN: The {0} slaver brought slaves to sell ({1} lots). The auction opens at {2}h, they wait for it. -->
+	<RimMarket.AuctionWaitsForOpening>Работорговец {0} привёз рабов на продажу ({1} лотов). Аукцион открывается в {2}ч, он ждёт.</RimMarket.AuctionWaitsForOpening>
+	<!-- EN: your colony holds the highest bid -->
+	<RimMarket.AuctionYouLead>ваша колония держит высшую ставку</RimMarket.AuctionYouLead>
+	<!-- EN: already holding a stall -->
+	<RimMarket.AwayAlreadyHolding>уже держит прилавок</RimMarket.AwayAlreadyHolding>
+	<!-- EN: {0}: cannot hold a stall ({1}). -->
+	<RimMarket.AwayCannotStart>{0}: не может держать прилавок ({1}).</RimMarket.AwayCannotStart>
+	<!-- EN: Holding a stall at {0}: {1} left, {2} items sold for {3} silver. -->
+	<RimMarket.AwayCaravanInspect>Держит прилавок в {0}: осталось {1}, продано предметов на {2} за {3} серебра.</RimMarket.AwayCaravanInspect>
+	<!-- EN: their market saw your stall recently, come back in {0} -->
+	<RimMarket.AwayCooldown>их рынок недавно видел ваш прилавок, возвращайтесь через {0}</RimMarket.AwayCooldown>
+	<!-- EN: {0} left {1} and took its stall along. -->
+	<RimMarket.AwayEndMoved>{0} покинул {1} и унёс свой прилавок с собой.</RimMarket.AwayEndMoved>
+	<!-- EN: {0} packs up its stall at {1} at the end of the market day. -->
+	<RimMarket.AwayEndNormal>{0} собирает свой прилавок в {1} в конце рыночного дня.</RimMarket.AwayEndNormal>
+	<!-- EN: {0} packs up its stall at {1} early. -->
+	<RimMarket.AwayEndPackedUp>{0} собирает свой прилавок в {1} раньше.</RimMarket.AwayEndPackedUp>
+	<!-- EN: {0} sold everything it put up at the {1} market and packs up. -->
+	<RimMarket.AwayEndSoldOut>{0} продал всё, что выставил на рынке {1}, и собирается.</RimMarket.AwayEndSoldOut>
+	<!-- EN: It is a festival day at {0}. Twice the usual crowd, and everyone has spending money. -->
+	<RimMarket.AwayEventFestival>В {0} праздничный день. Вдвое больше обычной толпы, и у всех есть деньги на траты.</RimMarket.AwayEventFestival>
+	<!-- EN: A pickpocket walked off with {0} {1}. Nobody saw a thing, as is traditional. -->
+	<RimMarket.AwayEventPickpocket>Карманник унёс {0} {1}. Никто ничего не видел, по традиции.</RimMarket.AwayEventPickpocket>
+	<!-- EN: {0} caught a pickpocket by the wrist before anything left the stall. -->
+	<RimMarket.AwayEventPickpocketCaught>{0} схватил карманника за запястье до того, как что-то покинуло прилавок.</RimMarket.AwayEventPickpocketCaught>
+	<!-- EN: A wealthy customer bought the {0} for {1} silver without haggling, which is rude in its own way. -->
+	<RimMarket.AwayEventRich>Богатый покупатель купил {0} за {1} серебра без торга, что само по себе невежливо.</RimMarket.AwayEventRich>
+	<!-- EN: A rival merchant has set up across the square at {0}. Half your customers wander over to them. -->
+	<RimMarket.AwayEventRival>Торговец-конкурент обустроился через площадь в {0}. Половина ваших покупателей бредёт к нему.</RimMarket.AwayEventRival>
+	<!-- EN: Count -->
+	<RimMarket.AwayGoodsCount>Количество</RimMarket.AwayGoodsCount>
+	<!-- EN: Pick what goes on the counter and what stays in your bags. -->
+	<RimMarket.AwayGoodsDesc>Выберите, что ложится на стойку, а что остаётся в ваших сумках.</RimMarket.AwayGoodsDesc>
+	<!-- EN: Untick what stays in your bags, the rest goes on the counter. Food and medicine stay in your bags unless you tick them, and Sell all leaves them alone. You can change it any time with the Stall goods button on the caravan. Your choices carry over to your next stall. -->
+	<RimMarket.AwayGoodsIntro>Снимите то, что остаётся в ваших сумках, остальное ложится на стойку. Еда и лекарства остаются в сумках, если вы их не отметите, а «Продать всё» их не трогает. Изменить можно в любой момент кнопкой «Товары прилавка» у каравана. Ваш выбор переносится на следующий прилавок.</RimMarket.AwayGoodsIntro>
+	<!-- EN: Goods -->
+	<RimMarket.AwayGoodsItem>Товары</RimMarket.AwayGoodsItem>
+	<!-- EN: Keep all -->
+	<RimMarket.AwayGoodsKeepAll>Оставить всё</RimMarket.AwayGoodsKeepAll>
+	<!-- EN: Stall goods -->
+	<RimMarket.AwayGoodsLabel>Товары прилавка</RimMarket.AwayGoodsLabel>
+	<!-- EN: Sell -->
+	<RimMarket.AwayGoodsSell>Продавать</RimMarket.AwayGoodsSell>
+	<!-- EN: Sell all -->
+	<RimMarket.AwayGoodsSellAll>Продать всё</RimMarket.AwayGoodsSellAll>
+	<!-- EN: {0} of {1} kinds of goods on the counter, worth about {2} silver. -->
+	<RimMarket.AwayGoodsSummary>На стойке {0} из {1} видов товаров, ценностью около {2} серебра.</RimMarket.AwayGoodsSummary>
+	<!-- EN: Your stall at {0} -->
+	<RimMarket.AwayGoodsTitle>Ваш прилавок в {0}</RimMarket.AwayGoodsTitle>
+	<!-- EN: Value -->
+	<RimMarket.AwayGoodsValue>Ценность</RimMarket.AwayGoodsValue>
+	<!-- EN: Festival day: twice the usual crowd. -->
+	<RimMarket.AwayInspectFestival>Праздничный день: вдвое больше обычной толпы.</RimMarket.AwayInspectFestival>
+	<!-- EN: A rival merchant is taking half the customers. -->
+	<RimMarket.AwayInspectRival>Торговец-конкурент забирает половину покупателей.</RimMarket.AwayInspectRival>
+	<!-- EN: Your stall at {0} is gone: the caravan or the market is no longer there. -->
+	<RimMarket.AwayLost>Ваш прилавок в {0} исчез: каравана или рынка больше нет.</RimMarket.AwayLost>
+	<!-- EN: Nothing sold. -->
+	<RimMarket.AwayNoSales>Ничего не продано.</RimMarket.AwayNoSales>
+	<!-- EN: no one able to trade -->
+	<RimMarket.AwayNoSeller>нет никого, кто мог бы торговать</RimMarket.AwayNoSeller>
+	<!-- EN: nothing they want to buy -->
+	<RimMarket.AwayNothingToSell>нечего, что они захотят купить</RimMarket.AwayNothingToSell>
+	<!-- EN: Hold a market stall at {0} (one day) -->
+	<RimMarket.AwayOption>Держать рыночный прилавок в {0} (один день)</RimMarket.AwayOption>
+	<!-- EN: Close the stall now and get ready to leave. Moving the caravan does the same. -->
+	<RimMarket.AwayPackUpDesc>Закрыть прилавок сейчас и готовиться к уходу. Перемещение каравана делает то же.</RimMarket.AwayPackUpDesc>
+	<!-- EN: Pack up the stall -->
+	<RimMarket.AwayPackUpLabel>Собрать прилавок</RimMarket.AwayPackUpLabel>
+	<!-- EN: going to hold a stall at {0} -->
+	<RimMarket.AwayReport>идёт держать прилавок в {0}</RimMarket.AwayReport>
+	<!-- EN: another of your caravans holds a stall here -->
+	<RimMarket.AwayStallTaken>другой ваш караван держит прилавок здесь</RimMarket.AwayStallTaken>
+	<!-- EN: {0} sets up a stall at the {1} market for one market day. The stall fee is {2}% of sales. -->
+	<RimMarket.AwayStarted>{0} обустраивает прилавок на рынке {1} на один рыночный день. Плата за прилавок — {2}% от продаж.</RimMarket.AwayStarted>
+	<!-- EN: Takings: {0} items sold for {1} silver, {2} of it paid to the market. -->
+	<RimMarket.AwayTakings>Выручка: продано предметов — {0} за {1} серебра, из них рынку уплачено {2}.</RimMarket.AwayTakings>
+	<!-- EN: Your stall was here recently. Their market will have you back in {0}. -->
+	<RimMarket.AwayTownCooldown>Ваш прилавок был здесь недавно. Их рынок примет вас снова через {0}.</RimMarket.AwayTownCooldown>
+	<!-- EN: Your caravan {0} holds a stall at the market here. -->
+	<RimMarket.AwayTownHolding>Ваш караван {0} держит прилавок на рынке здесь.</RimMarket.AwayTownHolding>
+	<!-- EN: {0} other stalls repainted to match. -->
+	<RimMarket.AwningAppliedAll>Перекрашено ещё прилавков: {0}.</RimMarket.AwningAppliedAll>
+	<!-- EN: Apply to every stall -->
+	<RimMarket.AwningApplyAll>Применить ко всем прилавкам</RimMarket.AwningApplyAll>
+	<!-- EN: Canvas colour -->
+	<RimMarket.AwningCanvas>Цвет полотна</RimMarket.AwningCanvas>
+	<!-- EN: Edge -->
+	<RimMarket.AwningEdge>Край</RimMarket.AwningEdge>
+	<!-- EN: Pattern -->
+	<RimMarket.AwningPattern>Узор</RimMarket.AwningPattern>
+	<!-- EN: Surprise me -->
+	<RimMarket.AwningRandom>Удиви меня</RimMarket.AwningRandom>
+	<!-- EN: Pattern colour -->
+	<RimMarket.AwningStripe>Цвет узора</RimMarket.AwningStripe>
+	<!-- EN: Paint the awning -->
+	<RimMarket.AwningTitle>Раскрасить тент</RimMarket.AwningTitle>
+	<!-- EN: Appeal -->
+	<RimMarket.AxisAppeal>Привлекательность</RimMarket.AxisAppeal>
+	<!-- EN: Fair dealing -->
+	<RimMarket.AxisFairness>Честная торговля</RimMarket.AxisFairness>
+	<!-- EN: Fees -->
+	<RimMarket.AxisFees>Платы</RimMarket.AxisFees>
+	<!-- EN: Safety -->
+	<RimMarket.AxisSafety>Безопасность</RimMarket.AxisSafety>
+	<!-- EN: Place market buildings without digging through the Architect menu: stalls, the caravan camp, the guard rest spot and the auction post. -->
+	<RimMarket.BuildMenuDesc>Размещайте рыночные постройки, не копаясь в меню Архитектора: прилавки, лагерь каравана, место отдыха охраны и аукционный столб.</RimMarket.BuildMenuDesc>
+	<!-- EN: Build -->
+	<RimMarket.BuildMenuLabel>Строительство</RimMarket.BuildMenuLabel>
+	<!-- EN: not available yet -->
+	<RimMarket.BuildMenuLocked>ещё недоступно</RimMarket.BuildMenuLocked>
+	<!-- EN: The {0} caravan is shut in behind your walls. They saw the danger out there and will wait for it to pass rather than break out. -->
+	<RimMarket.CaravanWaitsDanger>Караван {0} закрыт за вашими стенами. Они увидели опасность снаружи и переждут её, вместо того чтобы прорываться.</RimMarket.CaravanWaitsDanger>
+	<!-- EN: The {0} caravan was about to pack up, but there is fighting on the map. They stay at their stall until it is over. -->
+	<RimMarket.CaravanWaitsFighting>Караван {0} собирался уходить, но на карте идёт бой. Они остаются у своего прилавка до его окончания.</RimMarket.CaravanWaitsFighting>
+	<!-- EN: caught red-handed, no hard feelings -->
+	<RimMarket.CaughtRedHanded>пойман с поличным, без обид</RimMarket.CaughtRedHanded>
+	<!-- EN: {0}! Do I hear {1}? -->
+	<RimMarket.ChantBid1>{0}! Слышу {1}?</RimMarket.ChantBid1>
+	<!-- EN: I got {0}, who'll make it {1}? -->
+	<RimMarket.ChantBid2>У меня {0}, кто даст {1}?</RimMarket.ChantBid2>
+	<!-- EN: {0}, {0}, now {1}, {1}! -->
+	<RimMarket.ChantBid3>{0}, {0}, теперь {1}, {1}!</RimMarket.ChantBid3>
+	<!-- EN: {0} on the floor! {1} anyone? -->
+	<RimMarket.ChantBid4>{0} на столе! {1} кто-нибудь?</RimMarket.ChantBid4>
+	<!-- EN: {0}, going once... -->
+	<RimMarket.ChantGoingOnce>{0}, раз...</RimMarket.ChantGoingOnce>
+	<!-- EN: {0}, going twice... -->
+	<RimMarket.ChantGoingTwice>{0}, два...</RimMarket.ChantGoingTwice>
+	<!-- EN: Last call, {0} silver! -->
+	<RimMarket.ChantLastCall>Последний шанс, {0} серебра!</RimMarket.ChantLastCall>
+	<!-- EN: {0} does {1} too, level {2}! -->
+	<RimMarket.ChantMore1>{0} умеет и {1}, уровень {2}!</RimMarket.ChantMore1>
+	<!-- EN: Handy at {1} as well, folks! -->
+	<RimMarket.ChantMore2>Хорош и в {1}, господа!</RimMarket.ChantMore2>
+	<!-- EN: And {1} {2} on top, what a deal! -->
+	<RimMarket.ChantMore3>И {1} {2} сверху — что за сделка!</RimMarket.ChantMore3>
+	<!-- EN: Healthy, eats little, never complains! -->
+	<RimMarket.ChantMorePlain>Здоров, ест мало, никогда не жалуется!</RimMarket.ChantMorePlain>
+	<!-- EN: No takers? Shame. -->
+	<RimMarket.ChantNoTakers1>Никого? Жаль.</RimMarket.ChantNoTakers1>
+	<!-- EN: Nobody? Moving on, folks. -->
+	<RimMarket.ChantNoTakers2>Никого? Идём дальше, господа.</RimMarket.ChantNoTakers2>
+	<!-- EN: Come on, {0} to start! -->
+	<RimMarket.ChantNudge1>Ну же, {0} за начало!</RimMarket.ChantNudge1>
+	<!-- EN: {0} silver, anybody? It's a steal! -->
+	<RimMarket.ChantNudge2>{0} серебра, кто-нибудь? Грабёж!</RimMarket.ChantNudge2>
+	<!-- EN: Don't be shy now, {0}! -->
+	<RimMarket.ChantNudge3>Не стесняемся, {0}!</RimMarket.ChantNudge3>
+	<!-- EN: Lot {0}! {1}, {2} {3}, who starts me off? -->
+	<RimMarket.ChantOpen1>Лот {0}! {1}, {2} {3}, кто начнёт?</RimMarket.ChantOpen1>
+	<!-- EN: Lot {0}, folks! {1}, {2} {3}, fine stock! -->
+	<RimMarket.ChantOpen2>Лот {0}, господа! {1}, {2} {3}, отличная партия!</RimMarket.ChantOpen2>
+	<!-- EN: Lot {0}! {1}, {2} {3}, works like a mule! -->
+	<RimMarket.ChantOpen3>Лот {0}! {1}, {2} {3}, работает как мул!</RimMarket.ChantOpen3>
+	<!-- EN: Lot {0}! {1}, best {2} you'll see all year! -->
+	<RimMarket.ChantOpen4>Лот {0}! {1}, лучший {2}, какой увидите за год!</RimMarket.ChantOpen4>
+	<!-- EN: Lot {0}! {1}, {2} {3}, and loves the work! -->
+	<RimMarket.ChantOpenPassion>Лот {0}! {1}, {2} {3} и любит работу!</RimMarket.ChantOpenPassion>
+	<!-- EN: Lot {0}! {1}, strong back, all their teeth! -->
+	<RimMarket.ChantOpenPlain>Лот {0}! {1}, сильная спина, все зубы на месте!</RimMarket.ChantOpenPlain>
+	<!-- EN: Sold! {0} silver! -->
+	<RimMarket.ChantSold1>Продано! За {0} серебра!</RimMarket.ChantSold1>
+	<!-- EN: Gone for {0}! -->
+	<RimMarket.ChantSold2>Ушло за {0}!</RimMarket.ChantSold2>
+	<!-- EN: Sold, {0}, pleasure doing business! -->
+	<RimMarket.ChantSold3>Продано, {0}, приятно иметь дело!</RimMarket.ChantSold3>
+	<!-- EN: Hopeless at {1}, mind you! -->
+	<RimMarket.ChantWeak1>А {1} у него никуда не годится, имейте в виду!</RimMarket.ChantWeak1>
+	<!-- EN: Don't ask {0} to do {1}, trust me. -->
+	<RimMarket.ChantWeak2>Не просите {0} делать {1}, поверьте мне.</RimMarket.ChantWeak2>
+	<!-- EN: {1}? Not so much. Everything else though! -->
+	<RimMarket.ChantWeak3>{1}? Так себе. А всё остальное — хоть куда!</RimMarket.ChantWeak3>
+	<!-- EN: Send {0} merchant(s) packing right now? -->
+	<RimMarket.CloseMarketConfirm>Отправить торговец(торговцы) ({0}) собираться прямо сейчас?</RimMarket.CloseMarketConfirm>
+	<!-- EN: Send every merchant at this market's stalls home right away. They pack up and leave by the usual road. Other markets on the map are not touched, and this does not close the market for future caravans. -->
+	<RimMarket.CloseMarketDesc>Сразу отправить всех торговцев у прилавков этого рынка домой. Они соберутся и уйдут обычной дорогой. Прочие рынки на карте не затрагиваются, и это не закрывает рынок для будущих караванов.</RimMarket.CloseMarketDesc>
+	<!-- EN: Close market now -->
+	<RimMarket.CloseMarketLabel>Закрыть рынок сейчас</RimMarket.CloseMarketLabel>
+	<!-- EN: {0} is trading from this stall -->
+	<RimMarket.ColonyStallBusy>{0} торгует с этого прилавка</RimMarket.ColonyStallBusy>
+	<!-- EN: Colony stall: nothing for sale yet. Use Set up the stall. -->
+	<RimMarket.ColonyStallEmpty>Прилавок колонии: пока ничего не продаётся. Используйте «Настроить прилавок».</RimMarket.ColonyStallEmpty>
+	<!-- EN: Colony stall, for sale: -->
+	<RimMarket.ColonyStallForSale>Прилавок колонии, на продажу:</RimMarket.ColonyStallForSale>
+	<!-- EN: Shopkeeper: {0} -->
+	<RimMarket.ColonyStallKeeper>Лавочник: {0}</RimMarket.ColonyStallKeeper>
+	<!-- EN: and {0} more -->
+	<RimMarket.ColonyStallMoreOrders>и ещё {0}</RimMarket.ColonyStallMoreOrders>
+	<!-- EN: No shopkeeper at the counter, so nothing sells -->
+	<RimMarket.ColonyStallNoKeeper>Нет лавочника у стойки, поэтому ничего не продаётся</RimMarket.ColonyStallNoKeeper>
+	<!-- EN: The stall has nothing to sell -->
+	<RimMarket.ColonyStallNothingToSell>Прилавку нечего продавать</RimMarket.ColonyStallNothingToSell>
+	<!-- EN: {0}: {1} to sell, {2} on the counter, {3} of value -->
+	<RimMarket.ColonyStallOrderLine>{0}: на продажу {1}, на стойке {2}, ценность {3}</RimMarket.ColonyStallOrderLine>
+	<!-- EN: {0}: kept at {1}, {2} on the counter, {3} of value -->
+	<RimMarket.ColonyStallRefillLine>{0}: поддерживается {1}, на стойке {2}, ценность {3}</RimMarket.ColonyStallRefillLine>
+	<!-- EN: Set up the stall -->
+	<RimMarket.ColonyStallSetup>Настроить прилавок</RimMarket.ColonyStallSetup>
+	<!-- EN: Open the sales table: what this stall sells, how many and at what price. -->
+	<RimMarket.ColonyStallSetupDesc>Открыть таблицу продаж: что продаёт этот прилавок, сколько и по какой цене.</RimMarket.ColonyStallSetupDesc>
+	<!-- EN: Sold so far: {0} silver over {1} sales -->
+	<RimMarket.ColonyStallTakings>Продано пока что: {0} серебра за {1} продаж</RimMarket.ColonyStallTakings>
+	<!-- EN: Colony stall -->
+	<RimMarket.ColonyStallToggle>Прилавок колонии</RimMarket.ColonyStallToggle>
+	<!-- EN: Keep this stall for the colony's own goods. Visiting merchants will look elsewhere. Choose what it sells, how many and at what price in its sales table; your haulers bring the goods over, shoppers and guests pay at the counter, and the silver lands at the end of it for someone to put away.  Switching it back clears the table and puts whatever is left on the counter down in front of it. -->
+	<RimMarket.ColonyStallToggleDesc>Оставить этот прилавок для собственных товаров колонии. Приезжие торговцы посмотрят в другом месте. Выберите, что он продаёт, сколько и по какой цене в его таблице продаж; ваши носильщики принесут товары, покупатели и гости заплатят у стойки, а серебро ляжет в конце прилавка, чтобы его убрали.  При обратном переключении таблица очищается, а остаток на стойке опускается перед ним.</RimMarket.ColonyStallToggleDesc>
+	<!-- EN: Market inn -->
+	<RimMarket.CommandInnBed>Рыночная гостиница</RimMarket.CommandInnBed>
+	<!-- EN: Rent this bed out to the people who come for the market: merchants, off-duty guards and passing shoppers. They pay by the night (price in the mod settings) and leave the silver by the bed. Colonists, prisoners and slaves will not use it. A nice private room pleases them, a bedroll in a shed does not. -->
+	<RimMarket.CommandInnBedDesc>Сдавать эту кровать людям, которые приходят на рынок: торговцам, охранникам вне смены и проходящим покупателям. Они платят по ночам (цена в настройках мода) и оставляют серебро у кровати. Колонисты, заключённые и рабы пользоваться ею не будут. Хороший приватный номер им по душе, спальник в сарае — нет.</RimMarket.CommandInnBedDesc>
+	<!-- EN: Hand over ({0}) -->
+	<RimMarket.ConsignButton>Передать ({0})</RimMarket.ConsignButton>
+	<!-- EN: Age -->
+	<RimMarket.ConsignColAge>Возраст</RimMarket.ConsignColAge>
+	<!-- EN: Status -->
+	<RimMarket.ConsignColKind>Статус</RimMarket.ConsignColKind>
+	<!-- EN: Name -->
+	<RimMarket.ConsignColName>Имя</RimMarket.ConsignColName>
+	<!-- EN: Paid now -->
+	<RimMarket.ConsignColNow>Платится сейчас</RimMarket.ConsignColNow>
+	<!-- EN: Opens at -->
+	<RimMarket.ConsignColOpen>Открывается при</RimMarket.ConsignColOpen>
+	<!-- EN: Outcome -->
+	<RimMarket.ConsignColOutcome>Итог</RimMarket.ConsignColOutcome>
+	<!-- EN: Paid -->
+	<RimMarket.ConsignColPaid>Уплачено</RimMarket.ConsignColPaid>
+	<!-- EN: Consign -->
+	<RimMarket.ConsignColPick>Сдать</RimMarket.ConsignColPick>
+	<!-- EN: Value -->
+	<RimMarket.ConsignColValue>Ценность</RimMarket.ConsignColValue>
+	<!-- EN: Hand them over to the {0} merchant?  {1}  The merchant pays {2} silver now. Each one then goes up for auction, and anything bid above the opening price is yours too, minus the {3}% cut.  This cannot be undone. -->
+	<RimMarket.ConsignConfirm>Передать их торговцу {0}?  {1}  Торговец платит сейчас {2} серебра. Затем каждый выставляется на аукцион, и всё, что наторгуют сверх начальной цены, — ваше тоже, минус доля {3}%.  Отменить нельзя.</RimMarket.ConsignConfirm>
+	<!-- EN: Hand prisoners or slaves of yours to the merchant at the market. They go up at this post with the other lots and buyers bid on them.  The merchant pays the opening price right away and the rest after the sale, and keeps {0}% of it all. If nobody bids, or the caravan leaves before the sale, the merchant keeps them and the advance is all you get.  Your colonists feel about it like about any sale of a prisoner. -->
+	<RimMarket.ConsignDesc>Передайте своих заключённых или рабов торговцу на рынке. Они выставляются у этого столба вместе с прочими лотами, и покупатели делают на них ставки.  Торговец сразу платит начальную цену, а остаток после продажи, и удерживает {0}% от всего. Если никто не сделает ставку или караван уйдёт до продажи, торговец оставляет их себе, а аванс — всё, что вы получите.  Ваши колонисты относятся к этому как к любой продаже заключённого.</RimMarket.ConsignDesc>
+	<!-- EN: The merchant could not take {0}. -->
+	<RimMarket.ConsignFailed>Торговец не смог взять {0}.</RimMarket.ConsignFailed>
+	<!-- EN: Tick who you hand over. The merchant pays the opening price right away and the rest after the sale, and keeps {0}% of it all. If nobody bids, the merchant keeps them and what was paid up front is all you get. -->
+	<RimMarket.ConsignIntro>Отметьте, кого передаёте. Торговец сразу платит начальную цену, а остаток после продажи, и удерживает {0}% от всего. Если никто не сделает ставку, торговец оставляет их себе, и уплаченное вперёд — всё, что вы получите.</RimMarket.ConsignIntro>
+	<!-- EN: Consign slaves -->
+	<RimMarket.ConsignLabel>Сдать рабов на аукцион</RimMarket.ConsignLabel>
+	<!-- EN: This lot is yours. At this price your share is {0} silver on top of the advance. -->
+	<RimMarket.ConsignLotLine>Этот лот ваш. По этой цене ваша доля — {0} серебра сверх аванса.</RimMarket.ConsignLotLine>
+	<!-- EN: the merchant is still on the way to the stall -->
+	<RimMarket.ConsignMerchantComing>торговец ещё в пути к прилавку</RimMarket.ConsignMerchantComing>
+	<!-- EN: no merchant who buys people is set up at this market -->
+	<RimMarket.ConsignNoMerchant>на этом рынке не обустроился торговец, покупающий людей</RimMarket.ConsignNoMerchant>
+	<!-- EN: nobody here is willing to sell them -->
+	<RimMarket.ConsignNoSeller>никто здесь не согласен их продать</RimMarket.ConsignNoSeller>
+	<!-- EN: No prisoner or slave of yours that the merchant can reach and would take. -->
+	<RimMarket.ConsignNobody>Нет вашего заключённого или раба, которого торговец может достать и согласится взять.</RimMarket.ConsignNobody>
+	<!-- EN: {0}: {1} silver now, bidding opens at {2} -->
+	<RimMarket.ConsignOption>{0}: сейчас {1} серебра, торг начинается с {2}</RimMarket.ConsignOption>
+	<!-- EN: Tick all -->
+	<RimMarket.ConsignPickAll>Отметить всех</RimMarket.ConsignPickAll>
+	<!-- EN: Untick all -->
+	<RimMarket.ConsignPickNone>Снять отметки</RimMarket.ConsignPickNone>
+	<!-- EN: The merchant has {0} silver -->
+	<RimMarket.ConsignPurse>У торговца есть {0} серебра</RimMarket.ConsignPurse>
+	<!-- EN: on the block now, at {0} silver -->
+	<RimMarket.ConsignStateBlock>сейчас на столбе, при {0} серебра</RimMarket.ConsignStateBlock>
+	<!-- EN: no longer with the caravan -->
+	<RimMarket.ConsignStateGone>больше не с караваном</RimMarket.ConsignStateGone>
+	<!-- EN: sold to {0} for {1} silver -->
+	<RimMarket.ConsignStateSold>продано {0} за {1} серебра</RimMarket.ConsignStateSold>
+	<!-- EN: no takers, the merchant keeps them -->
+	<RimMarket.ConsignStateUnsold>нет покупателей, торговец оставляет их себе</RimMarket.ConsignStateUnsold>
+	<!-- EN: waits for the auction -->
+	<RimMarket.ConsignStateWaiting>ждёт аукциона</RimMarket.ConsignStateWaiting>
+	<!-- EN: {0} ticked, the merchant pays {1} silver now. -->
+	<RimMarket.ConsignSummary>Отмечено: {0}, торговец платит сейчас {1} серебра.</RimMarket.ConsignSummary>
+	<!-- EN: {0} ticked for {1} silver, but the merchant only has {2}. -->
+	<RimMarket.ConsignSummaryShort>Отмечено на {1} серебра: {0}, но у торговца есть только {2}.</RimMarket.ConsignSummaryShort>
+	<!-- EN: Consign to the {0} merchant -->
+	<RimMarket.ConsignTitle>Сдать торговцу {0}</RimMarket.ConsignTitle>
+	<!-- EN: Already with the merchant, {0} silver paid so far -->
+	<RimMarket.ConsignWithMerchant>Уже у торговца, уплачено пока {0} серебра</RimMarket.ConsignWithMerchant>
+	<!-- EN: The trade convoy from {0} has been ambushed by {1}! -->
+	<RimMarket.ConvoyAmbushed>Торговый обоз из {0} попал в засаду {1}!</RimMarket.ConvoyAmbushed>
+	<!-- EN: The trade convoy from {0} has been ambushed by {1}!  They circled up and can hold out for about {2}. Send a caravan if you want to lend a hand, or let them sort it out. -->
+	<RimMarket.ConvoyAmbushedHelp>Торговый обоз из {0} попал в засаду {1}!  Они построились кругом и могут продержаться около {2}. Отправьте караван, если хотите помочь, или дайте им разобраться самим.</RimMarket.ConvoyAmbushedHelp>
+	<!-- EN: Convoy ambushed -->
+	<RimMarket.ConvoyAmbushedLabel>Обоз в засаде</RimMarket.ConvoyAmbushedLabel>
+	<!-- EN: Convoy under attack -->
+	<RimMarket.ConvoyBattleLabel>Обоз под атакой</RimMarket.ConvoyBattleLabel>
+	<!-- EN: {0} found the convoy from {1} circled up and under attack by {2}.  Keep {3} alive and drive the attackers off. If the merchant dies or gets dragged away, the convoy is lost. -->
+	<RimMarket.ConvoyBattleText>{0} нашёл обоз из {1} построенным кругом и под атакой {2}.  Держите {3} в живых и отгоните нападающих. Если торговец умрёт или его утащат, обоз потерян.</RimMarket.ConvoyBattleText>
+	<!-- EN: Convoy waiting -->
+	<RimMarket.ConvoyBlockedLabel>Обоз ждёт</RimMarket.ConvoyBlockedLabel>
+	<!-- EN: The trade convoy from {0} ({1}) has reached the edge of your land, but people from {2} are on your map right now, and they are at war with {1}.  The convoy won't come in on its own. It will wait up to a day and then go home.  You can let it in anyway. If the two sides run into each other, they may fight. -->
+	<RimMarket.ConvoyBlockedText>Торговый обоз из {0} ({1}) достиг края ваших земель, но люди из {2} сейчас на вашей карте, и они воюют с {1}.  Обоз сам не войдёт. Он подождёт до дня и затем уйдёт домой.  Вы можете впустить его всё равно. Если две стороны встретятся, они могут сразиться.</RimMarket.ConvoyBlockedText>
+	<!-- EN: Bound for {0}, arriving in about {1}. -->
+	<RimMarket.ConvoyBound>В пути в {0}, прибывает примерно через {1}.</RimMarket.ConvoyBound>
+	<!-- EN: Travelling by sea. -->
+	<RimMarket.ConvoyBySea>Путешествует морем.</RimMarket.ConvoyBySea>
+	<!-- EN: Merchant: {0}. -->
+	<RimMarket.ConvoyCarrying>Торговец: {0}.</RimMarket.ConvoyCarrying>
+	<!-- EN: Carrying your order: {0} -->
+	<RimMarket.ConvoyCarryingOrder>Везёт ваш заказ: {0}</RimMarket.ConvoyCarryingOrder>
+	<!-- EN: Travelling with an escort. -->
+	<RimMarket.ConvoyEscorted>Путешествует с эскортом.</RimMarket.ConvoyEscorted>
+	<!-- EN: Convoy lost -->
+	<RimMarket.ConvoyFellLabel>Обоз потерян</RimMarket.ConvoyFellLabel>
+	<!-- EN: The merchant from {0} is gone, and the convoy with them. Whatever they carried is lying around for anyone who wants it. -->
+	<RimMarket.ConvoyFellText>Торговец из {0} исчез, и обоз вместе с ним. Что они везли, лежит вокруг для любого желающего.</RimMarket.ConvoyFellText>
+	<!-- EN: Let them wait -->
+	<RimMarket.ConvoyKeepWaiting>Пусть ждут</RimMarket.ConvoyKeepWaiting>
+	<!-- EN: Let them in -->
+	<RimMarket.ConvoyLetIn>Впустить их</RimMarket.ConvoyLetIn>
+	<!-- EN: The trade convoy from {0} was overrun by {1}. The next one leaves as planned. -->
+	<RimMarket.ConvoyLost>Торговый обоз из {0} разгромлен {1}. Следующий уйдёт по плану.</RimMarket.ConvoyLost>
+	<!-- EN: The trade convoy from {0} got away from {1}, minus about {2} of its goods. It carries on with what is left. -->
+	<RimMarket.ConvoyPlundered>Торговый обоз из {0} ушёл от {1}, потеряв около {2} своих товаров. Он продолжает путь с тем, что осталось.</RimMarket.ConvoyPlundered>
+	<!-- EN: Lost about {0} of its goods on the way. -->
+	<RimMarket.ConvoyPlunderedLine>Потерял около {0} своих товаров в пути.</RimMarket.ConvoyPlunderedLine>
+	<!-- EN: The trade convoy from {0} fought off {1} and is back on the road, a few hours late. -->
+	<RimMarket.ConvoyRepelled>Торговый обоз из {0} отбил атаку {1} и снова в пути, с опозданием на несколько часов.</RimMarket.ConvoyRepelled>
+	<!-- EN: Their stall fee is on the house when they arrive. -->
+	<RimMarket.ConvoySavedFee>Плата за их прилавок по прибытии — за наш счёт.</RimMarket.ConvoySavedFee>
+	<!-- EN: Convoy saved -->
+	<RimMarket.ConvoySavedLabel>Обоз спасён</RimMarket.ConvoySavedLabel>
+	<!-- EN: The attackers are gone. The merchants from {0} load up their wounded and get back on the road.  {1} won't forget it: +{2} goodwill. -->
+	<RimMarket.ConvoySavedText>Нападающие ушли. Торговцы из {0} грузят раненых и возвращаются в путь.  {1} не забудет этого: +{2} расположения.</RimMarket.ConvoySavedText>
+	<!-- EN: Under attack by {0}! They can hold out for about {1}. -->
+	<RimMarket.ConvoyUnderAttack>Под атакой {0}! Они могут продержаться около {1}.</RimMarket.ConvoyUnderAttack>
+	<!-- EN: Under attack by {0}! Your people are fighting alongside them. -->
+	<RimMarket.ConvoyUnderAttackHelped>Под атакой {0}! Ваши люди сражаются рядом с ними.</RimMarket.ConvoyUnderAttackHelped>
+	<!-- EN: Waiting to enter {0}. -->
+	<RimMarket.ConvoyWaiting>Ждёт входа в {0}.</RimMarket.ConvoyWaiting>
+	<!-- EN: {0}! Come have a look! -->
+	<RimMarket.Cry1>{0}! Подходите посмотреть!</RimMarket.Cry1>
+	<!-- EN: Looking for {0}? Over here! -->
+	<RimMarket.Cry10>Ищете {0}? Сюда!</RimMarket.Cry10>
+	<!-- EN: Hey, you! Need {0}? -->
+	<RimMarket.Cry11>Эй, вы! Нужен {0}?</RimMarket.Cry11>
+	<!-- EN: {0}, straight off the road! -->
+	<RimMarket.Cry12>{0}, прямо с дороги!</RimMarket.Cry12>
+	<!-- EN: Nobody else has {0} like this! -->
+	<RimMarket.Cry13>Больше ни у кого нет такого {0}!</RimMarket.Cry13>
+	<!-- EN: {0}! Cheaper than you think! -->
+	<RimMarket.Cry14>{0}! Дешевле, чем вы думаете!</RimMarket.Cry14>
+	<!-- EN: Come closer, looking is free! -->
+	<RimMarket.Cry15>Подходите, посмотреть бесплатно!</RimMarket.Cry15>
+	<!-- EN: Last {0} before we pack up! -->
+	<RimMarket.Cry16>Последний {0} перед тем, как соберёмся!</RimMarket.Cry16>
+	<!-- EN: Fine {0}, fair price! -->
+	<RimMarket.Cry2>Отличный {0}, честная цена!</RimMarket.Cry2>
+	<!-- EN: {0}, right here! -->
+	<RimMarket.Cry3>{0}, прямо здесь!</RimMarket.Cry3>
+	<!-- EN: Who needs {0}? -->
+	<RimMarket.Cry4>Кому нужен {0}?</RimMarket.Cry4>
+	<!-- EN: Best {0} on this side of the rim! -->
+	<RimMarket.Cry5>Лучший {0} по эту сторону края!</RimMarket.Cry5>
+	<!-- EN: {0}! Won't last long! -->
+	<RimMarket.Cry6>{0}! Долго не пролежит!</RimMarket.Cry6>
+	<!-- EN: Take a look at this {0}! -->
+	<RimMarket.Cry7>Взгляните на этот {0}!</RimMarket.Cry7>
+	<!-- EN: {0} for sale! -->
+	<RimMarket.Cry8>{0} на продажу!</RimMarket.Cry8>
+	<!-- EN: Good {0}, good price! -->
+	<RimMarket.Cry9>Хороший {0}, хорошая цена!</RimMarket.Cry9>
+	<!-- EN: Customers for your stall -->
+	<RimMarket.CustomersLetterLabel>Покупатели для вашего прилавка</RimMarket.CustomersLetterLabel>
+	<!-- EN: Your colony stall has goods on it. Who comes to buy, and what brings more of them:  - Shoppers from friendly factions walk over during the day, from 8h to 18h, when the colony is safe. How often is a setting (mod settings, Visitors). - Prices matter most. Sell cheap and they come up to twice as often, sell dear and they come a lot less. The sales table tells you how often to expect them. - Selling a lot of the same thing lowers demand for it for a few days, so vary your goods. - A merchant at a stall draws shoppers of their own, an hour or two after setting up. They browse your stalls too. - With Hospitality or Hotels and Recreation, your guests buy at the counter. - A Great Fair brings the biggest crowds.  The Guide button on the marker has the rest. -->
+	<RimMarket.CustomersLetterText>На вашем прилавке колонии есть товары. Кто приходит покупать и что приводит их больше:  — Покупатели от дружественных фракций подходят днём, с 8ч до 18ч, когда колония в безопасности. Как часто — настройка (настройки мода, Посетители). — Цены важнее всего. Продавайте дёшево — они придут до вдвое чаще, продавайте дорого — будут приходить намного реже. Таблица продаж подскажет, как часто их ждать. — Продажа большого количества одного и того же снижает спрос на это на несколько дней, поэтому варьируйте товары. — Торговец у прилавка приводит собственных покупателей через час-два после обустройства. Они осматривают и ваши прилавки. — С Hospitality или Hotels and Recreation ваши гости покупают у стойки. — Великая ярмарка приводит самые большие толпы.  Остальное — в кнопке «Руководство» на маркере.</RimMarket.CustomersLetterText>
+	<!-- EN: Their caravan is at your market. -->
+	<RimMarket.DealsAtMarket>Их караван на вашем рынке.</RimMarket.DealsAtMarket>
+	<!-- EN: {0} holds the stall for another {1}. -->
+	<RimMarket.DealsAwayStatus>{0} держит прилавок ещё {1}.</RimMarket.DealsAwayStatus>
+	<!-- EN: a barter -->
+	<RimMarket.DealsBarter>бартер</RimMarket.DealsBarter>
+	<!-- EN: Goods -->
+	<RimMarket.DealsColGoods>Товары</RimMarket.DealsColGoods>
+	<!-- EN: Merchant -->
+	<RimMarket.DealsColMerchant>Торговец</RimMarket.DealsColMerchant>
+	<!-- EN: Sold -->
+	<RimMarket.DealsColSold>Продано</RimMarket.DealsColSold>
+	<!-- EN: Status -->
+	<RimMarket.DealsColStatus>Статус</RimMarket.DealsColStatus>
+	<!-- EN: Town -->
+	<RimMarket.DealsColTown>Город</RimMarket.DealsColTown>
+	<!-- EN: every {0} days -->
+	<RimMarket.DealsEvery>каждые {0} дней</RimMarket.DealsEvery>
+	<!-- EN: Market deals ({0}) -->
+	<RimMarket.DealsGizmo>Рыночные сделки ({0})</RimMarket.DealsGizmo>
+	<!-- EN: See everything your market has under way: trade routes and their convoys, special orders, your wanted notice and its offers, and your own caravans holding a stall in another town. -->
+	<RimMarket.DealsGizmoDesc>Посмотрите всё, что ваш рынок ведёт сейчас: торговые пути и их обозы, особые заказы, ваше объявление о розыске и его предложения, а также ваши собственные караваны, держащие прилавок в другом городе.</RimMarket.DealsGizmoDesc>
+	<!-- EN: A caravan packs up on its own at the end of the market day. -->
+	<RimMarket.DealsHintAway>Караван собирается сам в конце рыночного дня.</RimMarket.DealsHintAway>
+	<!-- EN: Open, close or change these from a comms console, by talking to the faction. -->
+	<RimMarket.DealsHintComms>Открывайте, закрывайте или меняйте это с консоли связи, поговорив с фракцией.</RimMarket.DealsHintComms>
+	<!-- EN: None of your caravans is holding a stall. Send one to a friendly town and pick "Hold a market stall" when it gets there. -->
+	<RimMarket.DealsNoAway>Ни один из ваших караванов не держит прилавок. Отправьте один в дружественный город и выберите «Держать рыночный прилавок» по прибытии.</RimMarket.DealsNoAway>
+	<!-- EN: No wanted notice posted. Post one from a comms console. -->
+	<RimMarket.DealsNoNotice>Объявление о розыске не размещено. Разместите его с консоли связи.</RimMarket.DealsNoNotice>
+	<!-- EN: No special order under way. Place one by talking to a faction from a comms console. -->
+	<RimMarket.DealsNoOrders>Особых заказов в пути нет. Разместите один, поговорив с фракцией с консоли связи.</RimMarket.DealsNoOrders>
+	<!-- EN: No trade route open. Talk to a faction from a comms console to open one. -->
+	<RimMarket.DealsNoRoutes>Торговых путей не открыто. Поговорите с фракцией с консоли связи, чтобы открыть.</RimMarket.DealsNoRoutes>
+	<!-- EN: {0} town(s) still to answer, {1} offer(s) so far. Replies close in {2}. -->
+	<RimMarket.DealsNoticeStatus>Городов ещё не ответило: {0}, предложений пока: {1}. Ответы закрываются через {2}.</RimMarket.DealsNoticeStatus>
+	<!-- EN: Offers it for {0}, delivered in about {1}. -->
+	<RimMarket.DealsOffer>Предлагает за {0}, доставка примерно через {1}.</RimMarket.DealsOffer>
+	<!-- EN: Offers board -->
+	<RimMarket.DealsOpenBoard>Доска предложений</RimMarket.DealsOpenBoard>
+	<!-- EN: {0} silver paid -->
+	<RimMarket.DealsPaid>Уплачено {0} серебра</RimMarket.DealsPaid>
+	<!-- EN: {0} silver -->
+	<RimMarket.DealsPrice>{0} серебра</RimMarket.DealsPrice>
+	<!-- EN: Show caravan -->
+	<RimMarket.DealsShowCaravan>Показать караван</RimMarket.DealsShowCaravan>
+	<!-- EN: Show convoy -->
+	<RimMarket.DealsShowConvoy>Показать обоз</RimMarket.DealsShowConvoy>
+	<!-- EN: Show town -->
+	<RimMarket.DealsShowTown>Показать город</RimMarket.DealsShowTown>
+	<!-- EN: {0} item(s), {1} silver -->
+	<RimMarket.DealsSold>Предметов: {0}, {1} серебра</RimMarket.DealsSold>
+	<!-- EN: Away stalls ({0}) -->
+	<RimMarket.DealsTabAway>Выездные прилавки ({0})</RimMarket.DealsTabAway>
+	<!-- EN: Special orders ({0}) -->
+	<RimMarket.DealsTabOrders>Особые заказы ({0})</RimMarket.DealsTabOrders>
+	<!-- EN: Trade routes ({0}/{1}) -->
+	<RimMarket.DealsTabRoutes>Торговые пути ({0}/{1})</RimMarket.DealsTabRoutes>
+	<!-- EN: Wanted notice ({0}) -->
+	<RimMarket.DealsTabWanted>Объявление о розыске ({0})</RimMarket.DealsTabWanted>
+	<!-- EN: Market deals -->
+	<RimMarket.DealsTitle>Рыночные сделки</RimMarket.DealsTitle>
+	<!-- EN: Your notice -->
+	<RimMarket.DealsYourNotice>Ваше объявление</RimMarket.DealsYourNotice>
+	<!-- EN: relaxed -->
+	<RimMarket.DifficultyRelaxed>расслабленная</RimMarket.DifficultyRelaxed>
+	<!-- EN: standard -->
+	<RimMarket.DifficultyStandard>обычная</RimMarket.DifficultyStandard>
+	<!-- EN: tough -->
+	<RimMarket.DifficultyTough>жёсткая</RimMarket.DifficultyTough>
+	<!-- EN: A Great Fair is already planned -->
+	<RimMarket.FairAlreadyPlanned>Великая ярмарка уже запланирована</RimMarket.FairAlreadyPlanned>
+	<!-- EN: Hold a Great Fair on {0}? The heralds cost {1} silver, paid now. -->
+	<RimMarket.FairAnnounceConfirm>Провести Великую ярмарку {0}? Глашатаи стоят {1} серебра, платятся сейчас.</RimMarket.FairAnnounceConfirm>
+	<!-- EN: Send heralds to every friendly faction: in {1} days your market holds a Great Fair, from dawn to dusk. Up to {2} caravans set up at once, crowds of shoppers walk over with fuller purses, your colonists make a day of it, and pickpockets make a week of it. A good fair does wonders for the market's name.  The heralds cost {0} silver. -->
+	<RimMarket.FairAnnounceDesc>Отправить глашатаев ко всем дружественным фракциям: через {1} дней ваш рынок проводит Великую ярмарку, с рассвета до сумерек. До {2} караванов обустраиваются одновременно, толпы покупателей приходят с более полными кошельками, ваши колонисты устраивают себе праздник, а карманники — неделю. Хорошая ярмарка творит чудеса для имени рынка.  Глашатаи стоят {0} серебра.</RimMarket.FairAnnounceDesc>
+	<!-- EN: Announce a Great Fair -->
+	<RimMarket.FairAnnounceLabel>Объявить Великую ярмарку</RimMarket.FairAnnounceLabel>
+	<!-- EN: Great Fair announced -->
+	<RimMarket.FairAnnouncedLabel>Великая ярмарка объявлена</RimMarket.FairAnnouncedLabel>
+	<!-- EN: The heralds are on the road. Your market holds a Great Fair on {0}, from {1}h to {2}h.  On the day, caravans from every friendly faction will try to set up at once, and crowds of shoppers will follow them. Keep the stalls free and the square safe. -->
+	<RimMarket.FairAnnouncedText>Глашатаи уже в пути. Ваш рынок проводит Великую ярмарку {0}, с {1}ч до {2}ч.  В этот день караваны от каждой дружественной фракции попытаются обустроиться одновременно, а толпы покупателей последуют за ними. Держите прилавки свободными, а площадь безопасной.</RimMarket.FairAnnouncedText>
+	<!-- EN: Call off the Great Fair? The heralds will not give the silver back, and they will tell everyone why. -->
+	<RimMarket.FairCancelConfirm>Отменить Великую ярмарку? Глашатаи не вернут серебро и расскажут всем почему.</RimMarket.FairCancelConfirm>
+	<!-- EN: Call the fair off. The heralds keep their silver. -->
+	<RimMarket.FairCancelDesc>Отменить ярмарку. Глашатаи оставляют серебро себе.</RimMarket.FairCancelDesc>
+	<!-- EN: Cancel the Great Fair -->
+	<RimMarket.FairCancelLabel>Отменить Великую ярмарку</RimMarket.FairCancelLabel>
+	<!-- EN: The Great Fair is off. -->
+	<RimMarket.FairCancelled>Великая ярмарка отменена.</RimMarket.FairCancelled>
+	<!-- EN: The market marker is gone, and the Great Fair with it. -->
+	<RimMarket.FairCancelledMarker>Маркер рынка исчез, а вместе с ним и Великая ярмарка.</RimMarket.FairCancelledMarker>
+	<!-- EN: A crowd from {0} has come for the fair. -->
+	<RimMarket.FairCrowd>Толпа от {0} пришла на ярмарку.</RimMarket.FairCrowd>
+	<!-- EN: Choose which factions the heralds invite to your Great Fairs. -->
+	<RimMarket.FairGuestsDesc>Выберите, какие фракции глашатаи приглашают на ваши Великие ярмарки.</RimMarket.FairGuestsDesc>
+	<!-- EN: At war with -->
+	<RimMarket.FairGuestsEnemies>Воюет с</RimMarket.FairGuestsEnemies>
+	<!-- EN: Faction -->
+	<RimMarket.FairGuestsFaction>Фракция</RimMarket.FairGuestsFaction>
+	<!-- EN: Goodwill -->
+	<RimMarket.FairGuestsGoodwill>Расположение</RimMarket.FairGuestsGoodwill>
+	<!-- EN: Untick a faction to keep it away from your Great Fairs: no caravans and no crowds from them while a fair is on. With the market truce off (mod settings), factions at war won't share a market, so leaving one out keeps its enemies at their stalls. -->
+	<RimMarket.FairGuestsIntro>Снимите фракцию, чтобы держать её подальше от ваших Великих ярмарок: никаких караванов и толп от неё во время ярмарки. При выключенном рыночном перемирии (настройки мода) воюющие фракции не делят рынок, поэтому исключение одной оставляет её врагов у их прилавков.</RimMarket.FairGuestsIntro>
+	<!-- EN: Invite all -->
+	<RimMarket.FairGuestsInviteAll>Пригласить всех</RimMarket.FairGuestsInviteAll>
+	<!-- EN: Invite none -->
+	<RimMarket.FairGuestsInviteNone>Не приглашать никого</RimMarket.FairGuestsInviteNone>
+	<!-- EN: Invited -->
+	<RimMarket.FairGuestsInvited>Приглашена</RimMarket.FairGuestsInvited>
+	<!-- EN: Fair guests -->
+	<RimMarket.FairGuestsLabel>Гости ярмарки</RimMarket.FairGuestsLabel>
+	<!-- EN: {0} of {1} factions invited. -->
+	<RimMarket.FairGuestsSummary>Приглашено фракций: {0} из {1}.</RimMarket.FairGuestsSummary>
+	<!-- EN: Great Fair guests -->
+	<RimMarket.FairGuestsTitle>Гости Великой ярмарки</RimMarket.FairGuestsTitle>
+	<!-- EN: Great Fair announced for {0}, from {1}h -->
+	<RimMarket.FairInspectAnnounced>Великая ярмарка объявлена на {0}, с {1}ч</RimMarket.FairInspectAnnounced>
+	<!-- EN: Great Fair today: {0} caravans, {1} crowds of shoppers, until {2}h -->
+	<RimMarket.FairInspectRunning>Великая ярмарка сегодня: караванов {0}, толп покупателей {1}, до {2}ч</RimMarket.FairInspectRunning>
+	<!-- EN: Needs at least {0} market stalls around the marker -->
+	<RimMarket.FairNeedStalls>Нужно минимум {0} рыночных прилавков вокруг маркера</RimMarket.FairNeedStalls>
+	<!-- EN: Needs {0} silver for the heralds -->
+	<RimMarket.FairNoSilver>Нужно {0} серебра глашатаям</RimMarket.FairNoSilver>
+	<!-- EN: The Great Fair is open. Caravans are on their way. -->
+	<RimMarket.FairOpens>Великая ярмарка открыта. Караваны уже в пути.</RimMarket.FairOpens>
+	<!-- EN: Nobody came to the Great Fair. The heralds swear they told everyone. The market's name has not improved. -->
+	<RimMarket.FairOverEmpty>На Великую ярмарку никто не пришёл. Глашатаи клянутся, что сказали всем. Имя рынка не улучшилось.</RimMarket.FairOverEmpty>
+	<!-- EN: The Great Fair is over -->
+	<RimMarket.FairOverLabel>Великая ярмарка закончилась</RimMarket.FairOverLabel>
+	<!-- EN: The Great Fair is over and the square smells of trampled grass.  Caravans: {0} ({1}). Crowds of shoppers: {2}. Stall fees taken: {3} silver. Sold at the colony stalls: {4} silver. Spent by visitors with the merchants: {5} silver. Thieves caught: {6}. Thieves who got away: {7}.  Word of the fair is spreading, and the market's name with it. The caravans pack up tomorrow morning. -->
+	<RimMarket.FairOverText>Великая ярмарка закончилась, и площадь пахнет вытоптанной травой.  Караванов: {0} ({1}). Толп покупателей: {2}. Взято плат за прилавки: {3} серебра. Продано на прилавках колонии: {4} серебра. Потрачено посетителями у торговцев: {5} серебра. Воров поймано: {6}. Воров ушло: {7}.  Слово о ярмарке расходится, и имя рынка с ним. Караваны соберутся завтра утром.</RimMarket.FairOverText>
+	<!-- EN: Best stall: {0} of {1}, with {2} silver taken. -->
+	<RimMarket.FairOverWinner>Лучший прилавок: {0} из {1}, выручка {2} серебра.</RimMarket.FairOverWinner>
+	<!-- EN: Best stall: the colony's own, with {0} silver taken. -->
+	<RimMarket.FairOverWinnerColony>Лучший прилавок: собственный прилавок колонии, выручка {0} серебра.</RimMarket.FairOverWinnerColony>
+	<!-- EN: The judges have spoken: the best stall of the Great Fair is the colony's own, with {0} silver taken since dawn. Your colonists will not stop talking about it. -->
+	<RimMarket.FairPrizeColony>Судьи вынесли вердикт: лучший прилавок Великой ярмарки — собственный прилавок колонии, выручивший с рассвета {0} серебра. Ваши колонисты без умолку говорят об этом.</RimMarket.FairPrizeColony>
+	<!-- EN: The judges have spoken: {0} of {1} runs the best stall of the Great Fair, with {2} silver taken since dawn. {1} is flattered (+{3} goodwill). -->
+	<RimMarket.FairPrizeMerchant>Судьи вынесли вердикт: {0} из {1} держит лучший прилавок Великой ярмарки, выручив с рассвета {2} серебра. {1} польщён (+{3} расположения).</RimMarket.FairPrizeMerchant>
+	<!-- EN: Best stall of the fair! -->
+	<RimMarket.FairPrizeMote>Лучший прилавок ярмарки!</RimMarket.FairPrizeMote>
+	<!-- EN: The last fair is still the talk of the road. Wait {0}. -->
+	<RimMarket.FairTooSoon>Прошлая ярмарка всё ещё тема разговоров на дороге. Подождите {0}.</RimMarket.FairTooSoon>
+	<!-- EN: on arrival -->
+	<RimMarket.FeeModeArrival>по прибытии</RimMarket.FeeModeArrival>
+	<!-- EN: How merchants pay for a stall in this market. Fee on arrival: silver counted on the counter before they set up. No fee: the stall is free. Or follow the mod setting. -->
+	<RimMarket.FeeModeDesc>Как торговцы платят за прилавок на этом рынке. Плата по прибытии: серебро отсчитывается на стойке до обустройства. Без платы: прилавок бесплатен. Или следовать настройке мода.</RimMarket.FeeModeDesc>
+	<!-- EN: Share of takings: a cut of what your guests (Hospitality or Hotels and Recreation) spend at the stall, left on the counter during the visit. What you buy yourself is never taxed. -->
+	<RimMarket.FeeModeDescShare>Доля от выручки: часть от того, что ваши гости (Hospitality или Hotels and Recreation) тратят у прилавка, остаётся на стойке во время визита. Ваши собственные покупки никогда не облагаются налогом.</RimMarket.FeeModeDescShare>
+	<!-- EN: {0}, as in the mod settings -->
+	<RimMarket.FeeModeGlobal>{0}, как в настройках мода</RimMarket.FeeModeGlobal>
+	<!-- EN: {0} (mod) -->
+	<RimMarket.FeeModeGlobalShort>{0} (мод)</RimMarket.FeeModeGlobalShort>
+	<!-- EN: Fee: {0} -->
+	<RimMarket.FeeModeLabel>Плата: {0}</RimMarket.FeeModeLabel>
+	<!-- EN: none -->
+	<RimMarket.FeeModeNone>нет</RimMarket.FeeModeNone>
+	<!-- EN: share of sales -->
+	<RimMarket.FeeModeShare>доля от продаж</RimMarket.FeeModeShare>
+	<!-- EN: Build an auction post (Architect, Market) inside the market. When a caravan brings slaves, the auction is announced two hours ahead and buyers come to sit in front of the post. Each lot opens at half its value.  Lots are only called during the auction hours (mod settings, Events). After that the slaver goes to rest and the sale goes on the next day, and the caravan stays until its last lot.  Select the post while a lot is up to bid. If nobody outbids you, the silver comes out of your stockpiles and the slave joins your colony.  You can sell your own prisoners and slaves there too. While a merchant who buys people is at the market, select the post and click Consign slaves. A table lists them with what each would bring, tick the ones you hand over. The merchant pays the opening price at once, puts them up with the other lots and hands you the rest after the sale, minus a cut. The same table then shows how each sale went. -->
+	<RimMarket.Guide.AuctionBody>Постройте аукционный столб (Архитектор, Рынок) внутри рынка. Когда караван привозит рабов, аукцион объявляют за два часа, и покупатели приходят садиться перед столбом. Каждый лот открывается с половины его ценности.  Лоты выкликаются только в аукционные часы (настройки мода, События). После этого работорговец идёт отдыхать, и продажа продолжается на следующий день, а караван остаётся до своего последнего лота.  Выберите столб, пока лот выставлен, чтобы сделать ставку. Если никто не перебьёт вас, серебро спишется с ваших складов, и раб присоединится к вашей колонии.  Вы также можете продавать там своих заключённых и рабов. Пока торговец, покупающий людей, на рынке, выберите столб и нажмите «Сдать рабов на аукцион». Таблица перечисляет их с тем, что каждый принесёт, отметьте тех, кого передаёте. Торговец сразу платит начальную цену, выставляет их вместе с прочими лотами и отдаёт остаток после продажи, минус доля. Та же таблица затем показывает, как прошла каждая продажа.</RimMarket.Guide.AuctionBody>
+	<!-- EN: An auction post -->
+	<RimMarket.Guide.AuctionPost>Аукционный столб</RimMarket.Guide.AuctionPost>
+	<!-- EN: Slave auctions -->
+	<RimMarket.Guide.AuctionTitle>Работорговые аукционы</RimMarket.Guide.AuctionTitle>
+	<!-- EN: Any stall can sell your own goods: select it and make it a colony stall. Its sales table lists what you own. Pick what to sell, how many and at what price, and your haulers bring the goods over. With several stalls, set one up, copy its sales table and paste it on the others.  Shoppers from friendly factions and your guests pay at the counter. Cheaper prices bring shoppers by more often. Selling a lot of the same thing lowers demand for it for a few days, the bar under each name in the sales table shows it, so vary your goods. -->
+	<RimMarket.Guide.ColonyStallBody>Любой прилавок может продавать ваши собственные товары: выберите его и сделайте прилавком колонии. Его таблица продаж перечисляет то, что у вас есть. Выберите, что продавать, сколько и по какой цене, и ваши носильщики принесут товары. При нескольких прилавках настройте один, скопируйте его таблицу продаж и вставьте на остальные.  Покупатели от дружественных фракций и ваши гости платят у стойки. Более дешёвые цены приводят покупателей чаще. Продажа большого количества одного и того же снижает спрос на это на несколько дней, полоса под каждым именем в таблице продаж показывает это, поэтому варьируйте товары.</RimMarket.Guide.ColonyStallBody>
+	<!-- EN: A colony stall -->
+	<RimMarket.Guide.ColonyStallBuilt>Прилавок колонии</RimMarket.Guide.ColonyStallBuilt>
+	<!-- EN: Goods on its sales table -->
+	<RimMarket.Guide.ColonyStallStocked>Товары в его таблице продаж</RimMarket.Guide.ColonyStallStocked>
+	<!-- EN: Your colony stall -->
+	<RimMarket.Guide.ColonyStallTitle>Прилавок вашей колонии</RimMarket.Guide.ColonyStallTitle>
+	<!-- EN: Trade caravans come at the storyteller's pace, about one every few days, and a good reputation brings extra ones. If one came and walked past your market, the reason is in the list below. -->
+	<RimMarket.Guide.DiagBody>Торговые караваны приходят в ритме рассказчика, примерно один раз в несколько дней, а хорошая репутация приводит дополнительных. Если караван пришёл и прошёл мимо вашего рынка, причина в списке ниже.</RimMarket.Guide.DiagBody>
+	<!-- EN: Caravans that cannot pay the stall fee are turned away (mod settings) -->
+	<RimMarket.Guide.DiagBroke>Караваны, не могущие заплатить плату за прилавок, отворачиваются (настройки мода)</RimMarket.Guide.DiagBroke>
+	<!-- EN: {0} keeps visitors and caravans away -->
+	<RimMarket.Guide.DiagCondition>{0} держит посетителей и караваны подальше</RimMarket.Guide.DiagCondition>
+	<!-- EN: Friendly factions that send caravans: {0} -->
+	<RimMarket.Guide.DiagFactions>Дружественные фракции, посылающие караваны: {0}</RimMarket.Guide.DiagFactions>
+	<!-- EN: A free stall with its merchant's spot clear -->
+	<RimMarket.Guide.DiagFreeStall>Свободный прилавок с расчищенным местом торговца</RimMarket.Guide.DiagFreeStall>
+	<!-- EN: No faction refuses your market -->
+	<RimMarket.Guide.DiagNoRefuse>Ни одна фракция не отказывает вашему рынку</RimMarket.Guide.DiagNoRefuse>
+	<!-- EN: The market is open -->
+	<RimMarket.Guide.DiagOpen>Рынок открыт</RimMarket.Guide.DiagOpen>
+	<!-- EN: A free stall caravans can reach from the map edge -->
+	<RimMarket.Guide.DiagReach>Свободный прилавок, до которого караваны могут дойти от края карты</RimMarket.Guide.DiagReach>
+	<!-- EN: Your reputation keeps some away: {0} -->
+	<RimMarket.Guide.DiagRefuse>Ваша репутация держит некоторых подальше: {0}</RimMarket.Guide.DiagRefuse>
+	<!-- EN: Room for another merchant ({0} of {1} taken) -->
+	<RimMarket.Guide.DiagRoom>Место для ещё одного торговца ({0} из {1} занято)</RimMarket.Guide.DiagRoom>
+	<!-- EN: Room for another merchant ({0} trading, no limit) -->
+	<RimMarket.Guide.DiagRoomNoLimit>Место для ещё одного торговца ({0} торгует, без ограничения)</RimMarket.Guide.DiagRoomNoLimit>
+	<!-- EN: Why no caravan? -->
+	<RimMarket.Guide.DiagTitle>Почему нет каравана?</RimMarket.Guide.DiagTitle>
+	<!-- EN: A caravan from {0} is waiting: {1} -->
+	<RimMarket.Guide.DiagWaiting>Караван из {0} ждёт: {1}</RimMarket.Guide.DiagWaiting>
+	<!-- EN: The temperature lets {0} of these {1} factions travel here -->
+	<RimMarket.Guide.DiagWeather>Температура позволяет {0} из этих {1} фракций путешествовать сюда</RimMarket.Guide.DiagWeather>
+	<!-- EN: Too cold or too hot outside for any of these factions to travel here -->
+	<RimMarket.Guide.DiagWeatherNone>Слишком холодно или слишком жарко снаружи, чтобы любая из этих фракций могла сюда путешествовать</RimMarket.Guide.DiagWeatherNone>
+	<!-- EN: With three stalls or more, the marker can announce a Great Fair three days ahead. On the day, up to six caravans set up at once, crowds of shoppers come with fuller purses (the more stalls, the bigger the crowds), and your colonists come to enjoy it.  At six in the evening the judges pick the best stall. The fair closes at ten with sky lanterns, or fireworks if most stalls are built from metal. -->
+	<RimMarket.Guide.FairBody>При трёх или более прилавках маркер может объявить Великую ярмарку за три дня. В этот день до шести караванов обустраиваются одновременно, толпы покупателей приходят с более полными кошельками (чем больше прилавков, тем больше толпы), а ваши колонисты приходят насладиться.  В шесть вечера судьи выбирают лучший прилавок. Ярмарка закрывается в десять небесными фонариками или фейерверком, если большинство прилавков построено из металла.</RimMarket.Guide.FairBody>
+	<!-- EN: The Great Fair -->
+	<RimMarket.Guide.FairTitle>Великая ярмарка</RimMarket.Guide.FairTitle>
+	<!-- EN: Market day: {0} -->
+	<RimMarket.Guide.FeeDay>Рыночный день: {0}</RimMarket.Guide.FeeDay>
+	<!-- EN: Market difficulty: {0} -->
+	<RimMarket.Guide.FeeDifficulty>Сложность рынка: {0}</RimMarket.Guide.FeeDifficulty>
+	<!-- EN: Haggling: {0} -->
+	<RimMarket.Guide.FeeHaggle>Торг: {0}</RimMarket.Guide.FeeHaggle>
+	<!-- EN: Stall fee: {0} -->
+	<RimMarket.Guide.FeeMode>Плата за прилавок: {0}</RimMarket.Guide.FeeMode>
+	<!-- EN: Merchants pay a stall fee on arrival, counted out on the counter, then stay a market day. Trade with them from the stall or by talking to the merchant, with the usual trade window.  Once per visit you can haggle from the trade window: it uses your negotiator's Social skill, and a failure costs as much as a success would have gained. The fee, haggling and the length of a market day are in the mod settings, and a marker can set its own fee. -->
+	<RimMarket.Guide.FeesBody>Торговцы платят плату за прилавок по прибытии, отсчитанную на стойке, затем остаются на рыночный день. Торгуйте с ними с прилавка или поговорив с торговцем, в обычном окне торговли.  Раз за визит вы можете торговаться из окна торговли: это использует навык «Социальность» вашего переговорщика, а неудача стоит столько же, сколько дал бы успех. Плата, торг и длина рыночного дня — в настройках мода, а маркер может задать свою плату.</RimMarket.Guide.FeesBody>
+	<!-- EN: Fees and haggling -->
+	<RimMarket.Guide.FeesTitle>Платы и торг</RimMarket.Guide.FeesTitle>
+	<!-- EN: Open the market guide: where to place everything, what your market still needs on this map, and why no caravan has come yet. -->
+	<RimMarket.Guide.GizmoDesc>Открыть руководство по рынку: где разместить всё, чего вашему рынку ещё не хватает на этой карте и почему караван ещё не пришёл.</RimMarket.Guide.GizmoDesc>
+	<!-- EN: Guide -->
+	<RimMarket.Guide.GizmoLabel>Руководство</RimMarket.Guide.GizmoLabel>
+	<!-- EN: With Hegemony, the towns you trade with keep real stocks.  When your caravan holds a stall in a town, it sells at that town's prices: goods the town lacks sell for more, goods it has plenty of for less. Materials you sell go into the town's reserves.  Sales at your colony stalls, at your stalls in other towns and at auctions count toward Hegemony's trade goodwill, like trading in the vanilla trade window.  Trade convoys crossing land held by a hostile faction can be ambushed by it.  Each part can be turned off in the Trade settings. -->
+	<RimMarket.Guide.HegemonyBody>С Hegemony города, с которыми вы торгуете, ведут настоящие запасы.  Когда ваш караван держит прилавок в городе, он продаёт по ценам этого города: товары, которых городу не хватает, продаются дороже, которых в избытке — дешевле. Материалы, которые вы продаёте, попадают в резервы города.  Продажи на ваших прилавках колонии, на ваших прилавках в других городах и на аукционах засчитываются в торговое расположение Hegemony, как торговля в ванильном окне торговли.  Торговые обозы, пересекающие землю, удерживаемую враждебной фракцией, могут попасть в засаду от неё.  Каждую часть можно отключить в настройках торговли.</RimMarket.Guide.HegemonyBody>
+	<!-- EN: Hegemony -->
+	<RimMarket.Guide.HegemonyTitle>Hegemony</RimMarket.Guide.HegemonyTitle>
+	<!-- EN: At least one inn bed -->
+	<RimMarket.Guide.InnBed>Хотя бы одна гостиничная кровать</RimMarket.Guide.InnBed>
+	<!-- EN: Any bed can become an inn bed: select it, click its For colonists button (the one that switches between colonists, prisoners and slaves) and pick Market inn. Without Ideology it is a Market inn button of its own. You can select several beds and do them all at once. The bed can be anywhere on the map, it doesn't need to be inside the market. Merchants, their guards and shoppers pay by the night, and a caravan pays out of its packs. Rooms come in three kinds: a dorm (shared or shabby) costs half, a room the full price, a suite (an impressive private room with a double bed and an end table or dresser) twice as much. Merchants and their guards get the beds first, and the merchant takes the best room. The inn register, on the marker or any inn bed, shows every bed, sets the prices and keeps a guest book of what your lodgers thought. A merchant who sleeps in a fine room at a fair price keeps the stall open half a day longer, and guards who slept at the inn are quicker to tackle a thief the next day.  A fine private room makes your market more appealing, a poor room or a steep price does the opposite. Guests who slept well at a fair price also leave on slightly better terms with you. -->
+	<RimMarket.Guide.InnBody>Любая кровать может стать гостиничной: выберите её, нажмите её кнопку «Для колонистов» (ту, что переключает между колонистами, заключёнными и рабами) и выберите «Рыночная гостиница». Без Ideology это собственная кнопка «Рыночная гостиница». Можно выбрать несколько кроватей и сделать все сразу. Кровать может быть где угодно на карте, ей не нужно быть внутри рынка. Торговцы, их охранники и покупатели платят по ночам, а караван платит из своих запасов. Номера бывают трёх типов: дортуар (общий или убогий) стоит половину, номер — полную цену, люкс (внушительный приватный номер с двуспальной кроватью и тумбочкой или комодом) — вдвое больше. Торговцы и их охранники получают кровати первыми, а торговец занимает лучший номер. Гостиничная книга на маркере или любой гостиничной кровати показывает каждую кровать, задаёт цены и ведёт книгу отзывов о том, что подумали ваши постояльцы. Торговец, переночевавший в хорошем номере по честной цене, держит прилавок открытым ещё полдня, а охранники, спавшие в гостинице, на следующий день быстрее валят вора.  Хороший приватный номер делает ваш рынок привлекательнее, плохой номер или крутая цена — наоборот. Гости, хорошо выспавшиеся по честной цене, также уходят с вами в чуть лучших отношениях.</RimMarket.Guide.InnBody>
+	<!-- EN: The inn -->
+	<RimMarket.Guide.InnTitle>Гостиница</RimMarket.Guide.InnTitle>
+	<!-- EN: Everything starts with the market marker (Architect, Market). Put it in the middle of your square: every stall inside its area belongs to the market. The area is a circle around it at first.  Select it to paint the area by hand like a stockpile or erase part of it, set the stall fee, open or close the market, see your reputation and announce a Great Fair. Once the square is built you can hide it.  The area reaches at most 30 cells from the marker. For a bigger market, or one inside and one outside your walls, place another marker: you can have several, on this map or on others.  While a marker stands in your colony the market truce holds: visitors from factions at war with each other don't fight there, and nobody packs up over it. It can be turned off in the mod settings. -->
+	<RimMarket.Guide.MarkerBody>Всё начинается с маркера рынка (Архитектор, Рынок). Поставьте его в середину вашей площади: каждый прилавок внутри его зоны принадлежит рынку. Сначала зона — круг вокруг него.  Выберите его, чтобы размечать зону вручную как складскую или стирать часть, задать плату за прилавок, открыть или закрыть рынок, увидеть репутацию и объявить Великую ярмарку. Когда площадь построена, маркер можно скрыть.  Зона простирается не более чем на 30 клеток от маркера. Для большего рынка или одного внутри и одного снаружи ваших стен разместите другой маркер: их может быть несколько, на этой карте или на других.  Пока маркер стоит в вашей колонии, действует рыночное перемирие: посетители фракций, воюющих друг с другом, не дерутся там, и никто из-за этого не собирается. Его можно отключить в настройках мода.</RimMarket.Guide.MarkerBody>
+	<!-- EN: The market is open -->
+	<RimMarket.Guide.MarkerOpen>Рынок открыт</RimMarket.Guide.MarkerOpen>
+	<!-- EN: A market marker on this map -->
+	<RimMarket.Guide.MarkerPlaced>Маркер рынка на этой карте</RimMarket.Guide.MarkerPlaced>
+	<!-- EN: The market marker -->
+	<RimMarket.Guide.MarkerTitle>Маркер рынка</RimMarket.Guide.MarkerTitle>
+	<!-- EN: More to do -->
+	<RimMarket.Guide.More>Ещё предстоит сделать</RimMarket.Guide.More>
+	<!-- EN: Load a colony to see where your market stands. -->
+	<RimMarket.Guide.NoMap>Загрузите колонию, чтобы увидеть, в каком положении ваш рынок.</RimMarket.Guide.NoMap>
+	<!-- EN: off -->
+	<RimMarket.Guide.Off>выкл</RimMarket.Guide.Off>
+	<!-- EN: on -->
+	<RimMarket.Guide.On>вкл</RimMarket.Guide.On>
+	<!-- EN: Open the settings -->
+	<RimMarket.Guide.OpenSettings>Открыть настройки</RimMarket.Guide.OpenSettings>
+	<!-- EN: optional -->
+	<RimMarket.Guide.Optional>необязательно</RimMarket.Guide.Optional>
+	<!-- EN: Place an auction post -->
+	<RimMarket.Guide.PlaceAuction>Разместить аукционный столб</RimMarket.Guide.PlaceAuction>
+	<!-- EN: Place a caravan camp -->
+	<RimMarket.Guide.PlaceCamp>Разместить лагерь каравана</RimMarket.Guide.PlaceCamp>
+	<!-- EN: Place a marker -->
+	<RimMarket.Guide.PlaceMarker>Разместить маркер</RimMarket.Guide.PlaceMarker>
+	<!-- EN: Place a guard rest spot -->
+	<RimMarket.Guide.PlaceRest>Разместить место отдыха охраны</RimMarket.Guide.PlaceRest>
+	<!-- EN: Place a stall -->
+	<RimMarket.Guide.PlaceStall>Разместить прилавок</RimMarket.Guide.PlaceStall>
+	<!-- EN: Your market: {0} of {1} steps done -->
+	<RimMarket.Guide.Progress>Ваш рынок: выполнено шагов {0} из {1}</RimMarket.Guide.Progress>
+	<!-- EN: From the comms console you can open a trade route (a town sends a convoy every week or two), place a special order for a cartload of goods, or post a wanted notice. Towns answer the notice over the next days, and you accept their offers from the marker.  Your own caravans can also hold a stall in a friendly town for a market day. -->
+	<RimMarket.Guide.RoutesBody>С консоли связи вы можете открыть торговый путь (город посылает обоз раз в неделю-две), разместить особый заказ на воз товаров или разместить объявление о розыске. Города отвечают на объявление в ближайшие дни, а предложения вы принимаете с маркера.  Ваши собственные караваны также могут держать прилавок в дружественном городе на один рыночный день.</RimMarket.Guide.RoutesBody>
+	<!-- EN: Routes, orders and notices -->
+	<RimMarket.Guide.RoutesTitle>Пути, заказы и объявления</RimMarket.Guide.RoutesTitle>
+	<!-- EN: {0}: {1} -->
+	<RimMarket.Guide.SettingState>{0}: {1}</RimMarket.Guide.SettingState>
+	<!-- EN: Show the marker -->
+	<RimMarket.Guide.ShowMarker>Показать маркер</RimMarket.Guide.ShowMarker>
+	<!-- EN: Show my stalls -->
+	<RimMarket.Guide.ShowStalls>Показать мои прилавки</RimMarket.Guide.ShowStalls>
+	<!-- EN: A caravan camp for the pack animals -->
+	<RimMarket.Guide.SpotCamp>Лагерь каравана для вьючных животных</RimMarket.Guide.SpotCamp>
+	<!-- EN: A table or a campfire in the market area for the evenings -->
+	<RimMarket.Guide.SpotEvening>Стол или костёр в зоне рынка по вечерам</RimMarket.Guide.SpotEvening>
+	<!-- EN: A guard rest spot for the escort -->
+	<RimMarket.Guide.SpotRest>Место отдыха охраны для эскорта</RimMarket.Guide.SpotRest>
+	<!-- EN: Two spots keep the square tidy (Architect, Market). The caravan camp is where the pack animals wait: fence it in and they stay put. The guard rest spot is where off duty guards sit, chat, eat and play at any game table or TV in its area while one of them stands post at the stall. Select a spot to paint its area by hand, like a stockpile.  Both are optional and can go anywhere on the map, inside or outside the market: caravans use the nearest one. Without them, animals and guards wait just outside the market. Each spot can be hidden once you know where it is.  A table with chairs or a campfire inside the market area gives them a place for the evening: from 8 until bedtime, merchants, off duty guards and shoppers sit there together. -->
+	<RimMarket.Guide.SpotsBody>Два места поддерживают порядок на площади (Архитектор, Рынок). Лагерь каравана — где ждут вьючные животные: огородите его — и они останутся на месте. Место отдыха охраны — где охранники вне смены сидят, болтают, едят и играют за любым игровым столом или телевизором в его зоне, пока один из них стоит на посту у прилавка. Выберите место, чтобы размечать его зону вручную, как складскую.  Оба необязательны и могут располагаться где угодно на карте, внутри или снаружи рынка: караваны используют ближайшее. Без них животные и охранники ждут сразу за рынком. Каждое место можно скрыть, когда вы запомнили, где оно.  Стол со стульями или костёр внутри зоны рынка даёт им место на вечер: с 8 до сна торговцы, охранники вне смены и покупатели сидят там вместе.</RimMarket.Guide.SpotsBody>
+	<!-- EN: Camp and rest spot -->
+	<RimMarket.Guide.SpotsTitle>Лагерь и место отдыха</RimMarket.Guide.SpotsTitle>
+	<!-- EN: Caravans can walk to every stall from the map edge -->
+	<RimMarket.Guide.StallFromEdge>Караваны могут дойти до каждого прилавка от края карты</RimMarket.Guide.StallFromEdge>
+	<!-- EN: At least one stall inside the marker's area -->
+	<RimMarket.Guide.StallInside>Хотя бы один прилавок внутри зоны маркера</RimMarket.Guide.StallInside>
+	<!-- EN: No stall left outside the marker's area -->
+	<RimMarket.Guide.StallNoneOutside>Ни одного прилавка вне зоны маркера</RimMarket.Guide.StallNoneOutside>
+	<!-- EN: The Market stalls research is done -->
+	<RimMarket.Guide.StallResearch>Исследование «Рыночные прилавки» завершено</RimMarket.Guide.StallResearch>
+	<!-- EN: The merchant's spot is free on every stall -->
+	<RimMarket.Guide.StallSpotFree>Место торговца свободно на каждом прилавке</RimMarket.Guide.StallSpotFree>
+	<!-- EN: Three stalls or more, for a Great Fair -->
+	<RimMarket.Guide.StallThree>Три или более прилавка для Великой ярмарки</RimMarket.Guide.StallThree>
+	<!-- EN: Build market stalls (Architect, Market) inside the marker's area. Each one needs its merchant's spot free: the cell at the end of the counter, outlined in white while you place it.  Caravans walk in from the map edge and open your doors like any friendly visitor, so leave them a way in. The counter takes the colour of its material, and the awning is yours to paint from the stall. -->
+	<RimMarket.Guide.StallsBody>Стройте рыночные прилавки (Архитектор, Рынок) внутри зоны маркера. Каждому нужно свободное место торговца: клетка у торца стойки, очерченная белым, пока вы размещаете.  Караваны входят с края карты и открывают ваши двери, как любой дружелюбный посетитель, поэтому оставьте им путь. Стойка принимает цвет материала, а тент можно раскрасить с самого прилавка.</RimMarket.Guide.StallsBody>
+	<!-- EN: Your stalls -->
+	<RimMarket.Guide.StallsTitle>Ваши прилавки</RimMarket.Guide.StallsTitle>
+	<!-- EN: Market guide -->
+	<RimMarket.Guide.Title>Руководство по рынку</RimMarket.Guide.Title>
+	<!-- EN: Your first market -->
+	<RimMarket.GuideLetterLabel>Ваш первый рынок</RimMarket.GuideLetterLabel>
+	<!-- EN: The marker is down. Now build a few market stalls inside its area, keep the merchant's spot at the end of each counter free, and leave caravans a way in from the map edge.  Select the marker and press Guide to see, step by step, what your market still needs and why no caravan has come yet. -->
+	<RimMarket.GuideLetterText>Маркер установлен. Теперь постройте несколько рыночных прилавков внутри его зоны, держите место торговца у торца каждой стойки свободным и оставьте караванам путь от края карты.  Выберите маркер и нажмите «Руководство», чтобы пошагово увидеть, чего вашему рынку не хватает и почему караван ещё не пришёл.</RimMarket.GuideLetterText>
+	<!-- EN: Haggle -->
+	<RimMarket.HaggleButton>Торговаться</RimMarket.HaggleButton>
+	<!-- EN: Haggled: {0}% better -->
+	<RimMarket.HaggleDone>Торг удался: лучше на {0}%</RimMarket.HaggleDone>
+	<!-- EN: Haggle failed: {0}% worse -->
+	<RimMarket.HaggleFailed>Торг не удался: хуже на {0}%</RimMarket.HaggleFailed>
+	<!-- EN: {0} tries to talk the prices down. One attempt per visit. Success: {1}% better prices both ways. Failure: {1}% worse, and the merchant packs up earlier. -->
+	<RimMarket.HaggleTip>{0} пытается сбить цены. Одна попытка за визит. Успех: цены на {1}% лучше в обе стороны. Неудача: на {1}% хуже, и торговец соберётся раньше.</RimMarket.HaggleTip>
+	<!-- EN: Help the convoy -->
+	<RimMarket.HelpConvoy>Помочь обозу</RimMarket.HelpConvoy>
+	<!-- EN: Couldn't set up the convoy fight, they'll have to manage on their own. -->
+	<RimMarket.HelpFailed>Не удалось устроить бой обоза, им придётся справляться самим.</RimMarket.HelpFailed>
+	<!-- EN: something else is already going on there -->
+	<RimMarket.HelpNoRoom>там уже происходит что-то другое</RimMarket.HelpNoRoom>
+	<!-- EN: you're not at war with {0} -->
+	<RimMarket.HelpNotAtWar>вы не воюете с {0}</RimMarket.HelpNotAtWar>
+	<!-- EN: going to help the convoy from {0} -->
+	<RimMarket.HelpingConvoy>идёт помогать обозу из {0}</RimMarket.HelpingConvoy>
+	<!-- EN: This is a hotel guest bed. Take it off the hotel first. -->
+	<RimMarket.InnBedHotelGuest>Это гостиничная гостевая кровать. Сначала снимите её с отеля.</RimMarket.InnBedHotelGuest>
+	<!-- EN: Market inn, {1}: {0} silver a night. -->
+	<RimMarket.InnBedInspect>Рыночная гостиница, {1}: {0} серебра за ночь.</RimMarket.InnBedInspect>
+	<!-- EN: Market inn, {0}: free of charge. -->
+	<RimMarket.InnBedInspectFree>Рыночная гостиница, {0}: бесплатно.</RimMarket.InnBedInspectFree>
+	<!-- EN: Inn ({0}) -->
+	<RimMarket.InnBedLabel>Гостиница ({0})</RimMarket.InnBedLabel>
+	<!-- EN: Inn (free) -->
+	<RimMarket.InnBedLabelFree>Гостиница (бесплатно)</RimMarket.InnBedLabelFree>
+	<!-- EN: This bed is rented out as a market inn. Turn off Market inn first. -->
+	<RimMarket.InnBedLocked>Эта кровать сдаётся как рыночная гостиница. Сначала отключите «Рыночную гостиницу».</RimMarket.InnBedLocked>
+	<!-- EN: A prison cell makes a poor inn. -->
+	<RimMarket.InnBedPrisonCell>Тюремная камера — плохая гостиница.</RimMarket.InnBedPrisonCell>
+	<!-- EN: this bed can't take lodgers -->
+	<RimMarket.InnBedUnsupported>эта кровать не принимает постояльцев</RimMarket.InnBedUnsupported>
+	<!-- EN: Average {0}/5 over the last {1} nights -->
+	<RimMarket.InnRegisterAverage>Средняя оценка {0}/5 за последние {1} ночей</RimMarket.InnRegisterAverage>
+	<!-- EN: Beds -->
+	<RimMarket.InnRegisterBeds>Кровати</RimMarket.InnRegisterBeds>
+	<!-- EN: Guest book -->
+	<RimMarket.InnRegisterBook>Книга отзывов</RimMarket.InnRegisterBook>
+	<!-- EN: Nobody has slept here yet. -->
+	<RimMarket.InnRegisterBookEmpty>Здесь ещё никто не спал.</RimMarket.InnRegisterBookEmpty>
+	<!-- EN: Earned -->
+	<RimMarket.InnRegisterColEarned>Заработано</RimMarket.InnRegisterColEarned>
+	<!-- EN: Nights -->
+	<RimMarket.InnRegisterColNights>Ночей</RimMarket.InnRegisterColNights>
+	<!-- EN: Price -->
+	<RimMarket.InnRegisterColPrice>Цена</RimMarket.InnRegisterColPrice>
+	<!-- EN: Kind -->
+	<RimMarket.InnRegisterColRoom>Тип</RimMarket.InnRegisterColRoom>
+	<!-- EN: Tonight -->
+	<RimMarket.InnRegisterColTonight>Сегодня ночью</RimMarket.InnRegisterColTonight>
+	<!-- EN: Default from the settings: {0} silver. Shift: 25 at a time. -->
+	<RimMarket.InnRegisterDefault>По умолчанию из настроек: {0} серебра. Shift: по 25.</RimMarket.InnRegisterDefault>
+	<!-- EN: See your inn at a glance: who sleeps where tonight, what each bed has earned, the prices of each kind of room and what your guests wrote in the guest book. -->
+	<RimMarket.InnRegisterDesc>Видите гостиницу в целом: кто спит где сегодня ночью, сколько заработала каждая кровать, цены каждого типа номера и что ваши гости написали в книге отзывов.</RimMarket.InnRegisterDesc>
+	<!-- EN: free -->
+	<RimMarket.InnRegisterFree>бесплатно</RimMarket.InnRegisterFree>
+	<!-- EN: Click to go to this bed. -->
+	<RimMarket.InnRegisterJump>Нажмите, чтобы перейти к этой кровати.</RimMarket.InnRegisterJump>
+	<!-- EN: Inn register -->
+	<RimMarket.InnRegisterLabel>Гостиничная книга</RimMarket.InnRegisterLabel>
+	<!-- EN: Price a night -->
+	<RimMarket.InnRegisterPrices>Цена за ночь</RimMarket.InnRegisterPrices>
+	<!-- EN: Back to defaults -->
+	<RimMarket.InnRegisterReset>Вернуть значения по умолчанию</RimMarket.InnRegisterReset>
+	<!-- EN: Tonight: {0} of {1} beds taken. So far the inn has made {2} silver over {3} nights. -->
+	<RimMarket.InnRegisterSummary>Сегодня ночью: занято кроватей {0} из {1}. Пока гостиница заработала {2} серебра за {3} ночей.</RimMarket.InnRegisterSummary>
+	<!-- EN: Inn register -->
+	<RimMarket.InnRegisterTitle>Гостиничная книга</RimMarket.InnRegisterTitle>
+	<!-- EN: {0}, {1} silver, {2}/5, {3} ago -->
+	<RimMarket.InnReviewStay>{0}, {1} серебра, {2}/5, {3} назад</RimMarket.InnReviewStay>
+	<!-- EN: {0}, {1} from {2} -->
+	<RimMarket.InnReviewWho>{0}, {1} от {2}</RimMarket.InnReviewWho>
+	<!-- EN: caravan guard -->
+	<RimMarket.InnRoleGuard>охранник каравана</RimMarket.InnRoleGuard>
+	<!-- EN: merchant -->
+	<RimMarket.InnRoleMerchant>торговец</RimMarket.InnRoleMerchant>
+	<!-- EN: shopper -->
+	<RimMarket.InnRoleShopper>покупатель</RimMarket.InnRoleShopper>
+	<!-- EN: {0} slept like a king at your inn and keeps the stall open half a day longer. -->
+	<RimMarket.InnStayLonger>{0} спал как король в вашей гостинице и держит прилавок открытым ещё полдня.</RimMarket.InnStayLonger>
+	<!-- EN: dorm -->
+	<RimMarket.InnTierDorm>дортуар</RimMarket.InnTierDorm>
+	<!-- EN: A shared room, a shabby one, or a bed out in the open. -->
+	<RimMarket.InnTierDormDesc>Общая комната, убогая комната или кровать под открытым небом.</RimMarket.InnTierDormDesc>
+	<!-- EN: room -->
+	<RimMarket.InnTierRoom>номер</RimMarket.InnTierRoom>
+	<!-- EN: A private room that isn't shabby. -->
+	<RimMarket.InnTierRoomDesc>Приватный номер, не убогий.</RimMarket.InnTierRoomDesc>
+	<!-- EN: suite -->
+	<RimMarket.InnTierSuite>люкс</RimMarket.InnTierSuite>
+	<!-- EN: An impressive private room with a double bed and some furniture by it, like an end table or a dresser. -->
+	<RimMarket.InnTierSuiteDesc>Внушительный приватный номер с двуспальной кроватью и какой-нибудь мебелью рядом с ней, например тумбочкой или комодом.</RimMarket.InnTierSuiteDesc>
+	<!-- EN: Fees collected so far: {0} silver -->
+	<RimMarket.MarkerCollected>Собрано плат пока что: {0} серебра</RimMarket.MarkerCollected>
+	<!-- EN: The colony stalls have taken {0} silver -->
+	<RimMarket.MarkerColonySales>Прилавки колонии выручили {0} серебра</RimMarket.MarkerColonySales>
+	<!-- EN: Stall fee: {0} -->
+	<RimMarket.MarkerFee>Плата за прилавок: {0}</RimMarket.MarkerFee>
+	<!-- EN: Guests have spent {0} silver at the stalls -->
+	<RimMarket.MarkerGuestSales>Гости потратили {0} серебра у прилавков</RimMarket.MarkerGuestSales>
+	<!-- EN: Marker hidden -->
+	<RimMarket.MarkerHidden>Маркер скрыт</RimMarket.MarkerHidden>
+	<!-- EN: Reputation: {0} -->
+	<RimMarket.MarkerReputation>Репутация: {0}</RimMarket.MarkerReputation>
+	<!-- EN: Thieves caught {0}, got away {1}, scared off {2}. -->
+	<RimMarket.MarkerSecurity>Воров поймано {0}, ушло {1}, отпугнуто {2}.</RimMarket.MarkerSecurity>
+	<!-- EN: Stalls: {0} ({1} free, {2} taken) -->
+	<RimMarket.MarkerStalls>Прилавки: {0} ({1} свободно, {2} занято)</RimMarket.MarkerStalls>
+	<!-- EN: Word of your takings draws thieves: x{0} -->
+	<RimMarket.MarkerWealthThieves>Слово о вашей выручке привлекает воров: x{0}</RimMarket.MarkerWealthThieves>
+	<!-- EN: Market closed to new caravans -->
+	<RimMarket.MarketClosed>Рынок закрыт для новых караванов</RimMarket.MarketClosed>
+	<!-- EN: Market open -->
+	<RimMarket.MarketOpen>Рынок открыт</RimMarket.MarketOpen>
+	<!-- EN: The {0} caravan cannot afford the {1} silver stall fee and stays outside the market. -->
+	<RimMarket.MessageCannotAfford>Караван {0} не может позволить себе плату за прилавок {1} серебра и остаётся за пределами рынка.</RimMarket.MessageCannotAfford>
+	<!-- EN: {0} was caught red-handed. {1} will not hold the arrest against you, and will not thank you for letting them go either. -->
+	<RimMarket.MessageCulpritCaptured>{0} пойман с поличным. {1} не будет держать арест против вас, но и не поблагодарит за освобождение.</RimMarket.MessageCulpritCaptured>
+	<!-- EN: {0} paid the stall fee: {1} silver on the counter. -->
+	<RimMarket.MessageFeePaid>{0} уплатил плату за прилавок: {1} серебра на стойке.</RimMarket.MessageFeePaid>
+	<!-- EN: The {0} merchant had nothing to pay the stall fee with. The stall is theirs anyway. -->
+	<RimMarket.MessageFeeUnpaid>Торговцу {0} нечем было платить плату за прилавок. Прилавок всё равно его.</RimMarket.MessageFeeUnpaid>
+	<!-- EN: The {0} merchant will not trade next to {1}, who are now their enemies, and packs up before anyone draws steel. -->
+	<RimMarket.MessageFeudLeaving>Торговец {0} не будет торговать рядом с {1}, которые теперь его враги, и собирается, прежде чем кто-то обнажит сталь.</RimMarket.MessageFeudLeaving>
+	<!-- EN: {0} pushed too hard. {1} is offended: worse prices, and the stall closes earlier. -->
+	<RimMarket.MessageHaggleLost>{0} надавил слишком сильно. {1} обиделся: цены хуже, а прилавок закрывается раньше.</RimMarket.MessageHaggleLost>
+	<!-- EN: {0} talked the merchant down: {1}% better prices. -->
+	<RimMarket.MessageHaggleWon>{0} сбил торговца с цены: цены лучше на {1}%.</RimMarket.MessageHaggleWon>
+	<!-- EN: The {0} merchant leaves the market early. -->
+	<RimMarket.MessageLeavingEarly>Торговец {0} уходит с рынка раньше.</RimMarket.MessageLeavingEarly>
+	<!-- EN: Market closed: {0} merchant(s) sent packing. -->
+	<RimMarket.MessageMarketClosed>Рынок закрыт: торговцев отправлено собираться: {0}.</RimMarket.MessageMarketClosed>
+	<!-- EN: The market is closing: the {0} merchant packs up. -->
+	<RimMarket.MessageMarketClosedLeaving>Рынок закрывается: торговец {0} собирается.</RimMarket.MessageMarketClosedLeaving>
+	<!-- EN: The market is full: the {0} caravan waits outside until a merchant leaves. -->
+	<RimMarket.MessageMarketFull>Рынок полон: караван {0} ждёт снаружи, пока торговец не уйдёт.</RimMarket.MessageMarketFull>
+	<!-- EN: The {0} merchant moves to another stall. -->
+	<RimMarket.MessageMovingStall>Торговец {0} переезжает к другому прилавку.</RimMarket.MessageMovingStall>
+	<!-- EN: Every stall is taken: the {0} caravan waits outside until one frees up. -->
+	<RimMarket.MessageNoFreeStall>Все прилавки заняты: караван {0} ждёт снаружи, пока один не освободится.</RimMarket.MessageNoFreeStall>
+	<!-- EN: Nobody can trade at this stall right now. -->
+	<RimMarket.MessageNoNegotiator>Сейчас у этого прилавка никто не может торговать.</RimMarket.MessageNoNegotiator>
+	<!-- EN: The {0} caravan cannot reach any free stall. Select a stall to see what is blocking it. -->
+	<RimMarket.MessageNoReachableStall>Караван {0} не может дойти ни до одного свободного прилавка. Выберите прилавок, чтобы увидеть, что ему мешает.</RimMarket.MessageNoReachableStall>
+	<!-- EN: The {0} merchant packs up and leaves the market. -->
+	<RimMarket.MessagePackingUp>Торговец {0} собирается и уходит с рынка.</RimMarket.MessagePackingUp>
+	<!-- EN: The {0} caravan remembers its last market day here and camps outside. -->
+	<RimMarket.MessageRefuseGrudge>Караван {0} помнит свой прошлый рыночный день здесь и стоит лагерем снаружи.</RimMarket.MessageRefuseGrudge>
+	<!-- EN: The {0} caravan will not pay your racket and camps outside. -->
+	<RimMarket.MessageRefuseRacket>Караван {0} не будет платить ваш рэкет и стоит лагерем снаружи.</RimMarket.MessageRefuseRacket>
+	<!-- EN: The {0} caravan has heard your market is not worth the detour and camps outside. -->
+	<RimMarket.MessageRefuseShabby>Караван {0} слышал, что ваш рынок не стоит крюка, и стоит лагерем снаружи.</RimMarket.MessageRefuseShabby>
+	<!-- EN: The {0} caravan has heard merchants get a raw deal at your market and camps outside. -->
+	<RimMarket.MessageRefuseUnfair>Караван {0} слышал, что торговцев на вашем рынке обделяют, и стоит лагерем снаружи.</RimMarket.MessageRefuseUnfair>
+	<!-- EN: The {0} caravan has heard your market is a den of thieves and camps outside. -->
+	<RimMarket.MessageRefuseUnsafe>Караван {0} слышал, что ваш рынок — притон воров, и стоит лагерем снаружи.</RimMarket.MessageRefuseUnsafe>
+	<!-- EN: {0} left the market's share on the counter: {1} silver. -->
+	<RimMarket.MessageSharePaid>{0} оставил долю рынка на стойке: {1} серебра.</RimMarket.MessageSharePaid>
+	<!-- EN: Thief! {0} grabbed {1} from the {2} stall and is running for it. Right-click the thief with a colonist to tackle them. -->
+	<RimMarket.MessageSnatched>Вор! {0} схватил {1} с прилавка {2} и убегает. Правый клик колонистом по вору, чтобы повалить его.</RimMarket.MessageSnatched>
+	<!-- EN: The stall is gone: the {0} merchant packs up and leaves. -->
+	<RimMarket.MessageStallGone>Прилавок исчез: торговец {0} собирается и уходит.</RimMarket.MessageStallGone>
+	<!-- EN: The {0} caravan is heading for the market. {1} takes a stall. -->
+	<RimMarket.MessageTakingStall>Караван {0} идёт к рынку. {1} занимает прилавок.</RimMarket.MessageTakingStall>
+	<!-- EN: {0} arrested the thief {1}. The goods go back to the merchant. -->
+	<RimMarket.MessageThiefArrested>{0} арестовал вора {1}. Товары возвращаются торговцу.</RimMarket.MessageThiefArrested>
+	<!-- EN: The thief {0} is down. The goods go back to the merchant. Caught red-handed, the thief can go to prison without upsetting their faction, or you can leave them to limp home when they come to. -->
+	<RimMarket.MessageThiefCaught>Вор {0} повержен. Товары возвращаются торговцу. Пойманный с поличным вор может отправиться в тюрьму, не испортив отношения с его фракцией, или вы можете оставить его, чтобы он, очнувшись, хромал домой.</RimMarket.MessageThiefCaught>
+	<!-- EN: {0} tackled the thief {1}. The goods go back to the merchant. Caught red-handed, the thief can go to prison without upsetting their faction, or you can leave them to limp home when they come to. -->
+	<RimMarket.MessageThiefCaughtBy>{0} повалил вора {1}. Товары возвращаются торговцу. Пойманный с поличным вор может отправиться в тюрьму, не испортив отношения с его фракцией, или вы можете оставить его, чтобы он, очнувшись, хромал домой.</RimMarket.MessageThiefCaughtBy>
+	<!-- EN: {0} eyed the stalls, counted the people watching and decided to be honest today. -->
+	<RimMarket.MessageThiefDeterred>{0} осмотрел прилавки, посчитал наблюдающих и решил сегодня быть честным.</RimMarket.MessageThiefDeterred>
+	<!-- EN: The thief got away with {0}. The {1} merchant blames your market and will pack up early. -->
+	<RimMarket.MessageThiefEscaped>Вор ушёл с {0}. Торговец {1} винит ваш рынок и соберётся раньше.</RimMarket.MessageThiefEscaped>
+	<!-- EN: The {0} merchant packs up grumbling about {1}. -->
+	<RimMarket.MessageVerdictGrumbling>Торговец {0} собирается, ворча о {1}.</RimMarket.MessageVerdictGrumbling>
+	<!-- EN: The {0} merchant packs up with a smile: {1}. -->
+	<RimMarket.MessageVerdictPleased>Торговец {0} собирается с улыбкой: {1}.</RimMarket.MessageVerdictPleased>
+	<!-- EN: Word of your market has spread: a caravan from {0} ({1}) is coming for the market day. -->
+	<RimMarket.MessageWordSpread>Слово о вашем рынке разошлось: караван от {0} ({1}) идёт на рыночный день.</RimMarket.MessageWordSpread>
+	<!-- EN: {0}: {1} silver -->
+	<RimMarket.MoteBought>{0}: {1} серебра</RimMarket.MoteBought>
+	<!-- EN: Deal! -->
+	<RimMarket.MoteDeal>Договорились!</RimMarket.MoteDeal>
+	<!-- EN: Got you! -->
+	<RimMarket.MoteGotYou>Попался!</RimMarket.MoteGotYou>
+	<!-- EN: Got you! Slept well, see? -->
+	<RimMarket.MoteGotYouRested>Попался! Выспался, видишь?</RimMarket.MoteGotYouRested>
+	<!-- EN: Not today. -->
+	<RimMarket.MoteNotToday>Не сегодня.</RimMarket.MoteNotToday>
+	<!-- EN: No. -->
+	<RimMarket.MoteRefused>Нет.</RimMarket.MoteRefused>
+	<!-- EN: Returned -->
+	<RimMarket.MoteReturned>Верни</RimMarket.MoteReturned>
+	<!-- EN: Slipped away! -->
+	<RimMarket.MoteSlipped>Ускользнул!</RimMarket.MoteSlipped>
+	<!-- EN: Thief! -->
+	<RimMarket.MoteThief>Вор!</RimMarket.MoteThief>
+	<!-- EN: Show news after updates -->
+	<RimMarket.News.KeepShowing>Показывать новости после обновлений</RimMarket.News.KeepShowing>
+	<!-- EN: New in RimMarket -->
+	<RimMarket.News.Title>Новое в RimMarket</RimMarket.News.Title>
+	<!-- EN: Also: when a caravan sets up a stall in another town, what you untick stays unticked at your next stall. -->
+	<RimMarket.News3.Also>Также: когда караван обустраивает прилавок в другом городе, то, что вы сняли, останется снятым и у вашего следующего прилавка.</RimMarket.News3.Also>
+	<!-- EN: The market buildings left Misc. The marker, the stalls, the caravan camp, the guard rest spot and the auction post now sit in a Market tab of the Architect menu.  With Better Architect Menu, look in World, right under Miscellaneous. -->
+	<RimMarket.News3.Body>Рыночные постройки покинули Misc. Маркер, прилавки, лагерь каравана, место отдыха охраны и аукционный столб теперь находятся во вкладке «Рынок» меню Архитектора.  С Better Architect Menu ищите их в World, сразу под Miscellaneous.</RimMarket.News3.Body>
+	<!-- EN: The market gets its own tab -->
+	<RimMarket.News3.Headline>У рынка собственная вкладка</RimMarket.News3.Headline>
+	<!-- EN: While open, trade caravans that arrive take a free stall inside this marker's area. Close it and new caravans idle outside your walls as usual; merchants already at a stall stay until they leave. -->
+	<RimMarket.OpenMarketDesc>Пока открыто, прибывающие торговые караваны занимают свободный прилавок внутри зоны этого маркера. Закройте — и новые караваны бездельничают за вашими стенами как обычно; торговцы, уже у прилавка, остаются до ухода.</RimMarket.OpenMarketDesc>
+	<!-- EN: Market open -->
+	<RimMarket.OpenMarketLabel>Рынок открыт</RimMarket.OpenMarketLabel>
+	<!-- EN: The {0} caravan from {1} has arrived with your order: {2}.  The goods ride on their pack animals and are for sale at their usual prices, nobody said anything about discounts. Trade with them at their stall to buy what you want: whatever you leave goes home with them.  The trip is paid for, so they take a stall without paying the fee. -->
+	<RimMarket.OrderArrivedFamilyText>Караван {0} из {1} прибыл с вашим заказом: {2}.  Товары едут на их вьючных животных и продаются по обычным ценам, никто не говорил о скидках. Торгуйте у их прилавка, чтобы купить нужное: что оставите, уйдёт с ними домой.  Поездка оплачена, поэтому прилавок они занимают без платы.</RimMarket.OrderArrivedFamilyText>
+	<!-- EN: Special order arrived -->
+	<RimMarket.OrderArrivedLabel>Особый заказ прибыл</RimMarket.OrderArrivedLabel>
+	<!-- EN: The {0} caravan from {1} has arrived with your order: {2}.  Your side of the deal is settled. They hand the goods over next to their stall as soon as they set up, or after a few hours at most, and a letter tells you where.  The trip is paid for, so they take a stall without paying the fee. -->
+	<RimMarket.OrderArrivedPaidText>Караван {0} из {1} прибыл с вашим заказом: {2}.  Ваша часть сделки улажена. Товары они передадут рядом со своим прилавком, как только обустроятся, или не более чем через несколько часов, и письмо скажет где.  Поездка оплачена, поэтому прилавок они занимают без платы.</RimMarket.OrderArrivedPaidText>
+	<!-- EN: {0} can no longer fill your order from {1}. {2} silver comes back. -->
+	<RimMarket.OrderCancelledGone>{0} больше не может заполнить ваш заказ из {1}. Возвращается {2} серебра.</RimMarket.OrderCancelledGone>
+	<!-- EN: Your order from {1} has nowhere to go. {2} silver comes back. -->
+	<RimMarket.OrderCancelledHome>Вашему заказу из {1} некуда деться. Возвращается {2} серебра.</RimMarket.OrderCancelledHome>
+	<!-- EN: {0} turned on you, and your order from {1} with it. {2} silver comes back, which is more than most enemies would do. -->
+	<RimMarket.OrderCancelledHostile>{0} обернулся против вас, и ваш заказ из {1} вместе с ним. Возвращается {2} серебра, что больше, чем сделали бы большинство врагов.</RimMarket.OrderCancelledHostile>
+	<!-- EN: Your order from {1} never made it. {2} silver comes back, the rest is somebody else's loot now. -->
+	<RimMarket.OrderCancelledLost>Ваш заказ из {1} так и не дошёл. Возвращается {2} серебра, остальное теперь чья-то добыча.</RimMarket.OrderCancelledLost>
+	<!-- EN: The caravan from {1} cannot find a road to you. {2} silver comes back. -->
+	<RimMarket.OrderCancelledNoRoad>Караван из {1} не может найти дорогу к вам. Возвращается {2} серебра.</RimMarket.OrderCancelledNoRoad>
+	<!-- EN: {0}, a full caravan ({1} silver) -->
+	<RimMarket.OrderFamilyLarge>{0}, полный караван ({1} серебра)</RimMarket.OrderFamilyLarge>
+	<!-- EN: nothing of the sort to sell -->
+	<RimMarket.OrderFamilyNothing>такого на продажу нет</RimMarket.OrderFamilyNothing>
+	<!-- EN: {0}, a cartload ({1} silver) -->
+	<RimMarket.OrderFamilySmall>{0}, воз ({1} серебра)</RimMarket.OrderFamilySmall>
+	<!-- EN: weapons and armour -->
+	<RimMarket.OrderFamily_Arms>оружие и броня</RimMarket.OrderFamily_Arms>
+	<!-- EN: luxuries -->
+	<RimMarket.OrderFamily_Luxuries>предметы роскоши</RimMarket.OrderFamily_Luxuries>
+	<!-- EN: cloth and materials -->
+	<RimMarket.OrderFamily_Materials>ткань и материалы</RimMarket.OrderFamily_Materials>
+	<!-- EN: food and medicine -->
+	<RimMarket.OrderFamily_Provisions>еда и лекарства</RimMarket.OrderFamily_Provisions>
+	<!-- EN: Your order left {0}. About {1} on the road. -->
+	<RimMarket.OrderLeft>Ваш заказ покинул {0}. Примерно {1} в пути.</RimMarket.OrderLeft>
+	<!-- EN: order limit reached ({0}) -->
+	<RimMarket.OrderLimit>достигнут предел заказов ({0})</RimMarket.OrderLimit>
+	<!-- EN: {0} has no caravan that can travel to your land, so your order from {1} is off. All {2} silver comes back. -->
+	<RimMarket.OrderNoCaravans>У {0} нет каравана, способного путешествовать к вашим землям, поэтому ваш заказ из {1} отменяется. Все {2} серебра возвращаются.</RimMarket.OrderNoCaravans>
+	<!-- EN: Special order -->
+	<RimMarket.OrderOption>Особый заказ</RimMarket.OrderOption>
+	<!-- EN: {0}'s courier left before handing over your order. {1} silver comes back. -->
+	<RimMarket.OrderParcelRefunded>Курьер {0} ушёл, не передав ваш заказ. Возвращается {1} серебра.</RimMarket.OrderParcelRefunded>
+	<!-- EN: an order is already on its way -->
+	<RimMarket.OrderPending>заказ уже в пути</RimMarket.OrderPending>
+	<!-- EN: Your order from {0}: {1}. Paid: {2} silver.  {3} -->
+	<RimMarket.OrderPendingNode>Ваш заказ из {0}: {1}. Уплачено: {2} серебра.  {3}</RimMarket.OrderPendingNode>
+	<!-- EN: Which town of {0} should fill the order? The farther it is, the longer the wait and the bigger the bill. -->
+	<RimMarket.OrderPickSettlement>Какой город {0} должен заполнить заказ? Чем дальше он, тем дольше ожидание и больше счёт.</RimMarket.OrderPickSettlement>
+	<!-- EN: What should {0} bring?  Pick a family of goods: they load a caravan with that sort of thing on top of their usual stock. The order only pays for the trip. You still buy the goods at their prices when they arrive, and they skip the stall fee.  After something specific? Post a wanted notice from the comms console instead, and let every friendly town make you an offer.  Silver in the colony: {1}. -->
+	<RimMarket.OrderPickWhat>Что привезти {0}?  Выберите группу товаров: они загрузят караван таким товаром сверх обычного запаса. Заказ оплачивает только поездку. Товары вы по-прежнему покупаете по их ценам по прибытии, и они пропускают плату за прилавок.  Нужно что-то конкретное? Вместо этого разместите объявление о розыске с консоли связи и дайте каждому дружественному городу сделать предложение.  Серебра в колонии: {1}.</RimMarket.OrderPickWhat>
+	<!-- EN: Order sent to {0}: {1}, for {2} silver. They need a little while to gather it before they set off. -->
+	<RimMarket.OrderPlaced>Заказ отправлен в {0}: {1}, за {2} серебра. Им нужно немного времени, чтобы собрать его, прежде чем отправиться.</RimMarket.OrderPlaced>
+	<!-- EN: They are still gathering the goods, leaving in about {0}. -->
+	<RimMarket.OrderStatusPacking>Они всё ещё собирают товары, уходят примерно через {0}.</RimMarket.OrderStatusPacking>
+	<!-- EN: One order is worth {0} at most. Even the finest caravans have limits. -->
+	<RimMarket.OrderTooBig>Один заказ стоит не более {0}. Даже у лучших караванов есть пределы.</RimMarket.OrderTooBig>
+	<!-- EN: One order holds {0} different goods at most. -->
+	<RimMarket.OrderTooManyLines>Один заказ вмещает не более {0} разных товаров.</RimMarket.OrderTooManyLines>
+	<!-- EN: The caravan from {1} waited at the edge of your land and gave up. {2} silver of your order comes back. -->
+	<RimMarket.OrderTurnedBack>Караван из {1} подождал у края ваших земель и сдался. {2} серебра вашего заказа возвращается.</RimMarket.OrderTurnedBack>
+	<!-- EN: a full caravan of {0} -->
+	<RimMarket.OrderWhatLarge>полный караван {0}</RimMarket.OrderWhatLarge>
+	<!-- EN: a cartload of {0} -->
+	<RimMarket.OrderWhatSmall>воз {0}</RimMarket.OrderWhatSmall>
+	<!-- EN: Value of the goods: {0} -->
+	<RimMarket.OrderWindowValue>Ценность товаров: {0}</RimMarket.OrderWindowValue>
+	<!-- EN: Paint the awning -->
+	<RimMarket.PaintAwning>Раскрасить тент</RimMarket.PaintAwning>
+	<!-- EN: Pick an edge, a pattern and two colours for this stall's awning. Merchants have opinions about stripes. They keep them to themselves, mostly. -->
+	<RimMarket.PaintAwningDesc>Выберите край, узор и два цвета для тента этого прилавка. У торговцев есть мнения о полосках. Чаще всего они держат их при себе.</RimMarket.PaintAwningDesc>
+	<!-- EN: Too close to another stall: the awnings would overlap. -->
+	<RimMarket.PlaceCanopyOverlap>Слишком близко к другому прилавку: тенты пересекутся.</RimMarket.PlaceCanopyOverlap>
+	<!-- EN: The customer's spot (outlined in cyan) must be free. -->
+	<RimMarket.PlaceCustomerCellBlocked>Место покупателя (очерчено голубым) должно быть свободно.</RimMarket.PlaceCustomerCellBlocked>
+	<!-- EN: The merchant's spot (outlined in white) must be free. -->
+	<RimMarket.PlaceMerchantCellBlocked>Место торговца (очерчено белым) должно быть свободно.</RimMarket.PlaceMerchantCellBlocked>
+	<!-- EN: The merchant or customer spot would end up inside another stall. -->
+	<RimMarket.PlaceSpotUnderStall>Место торговца или покупателя окажется внутри другого прилавка.</RimMarket.PlaceSpotUnderStall>
+	<!-- EN: Would take the merchant or customer spot of the stall next door. Neighbours have long memories. -->
+	<RimMarket.PlaceTakesNeighbourSpot>Заберёт место торговца или покупателя соседнего прилавка. Соседи такого не забывают.</RimMarket.PlaceTakesNeighbourSpot>
+	<!-- EN: Any quality -->
+	<RimMarket.QualityAny>Любое качество</RimMarket.QualityAny>
+	<!-- EN: Any -->
+	<RimMarket.QualityAnyShort>Любое</RimMarket.QualityAnyShort>
+	<!-- EN: {0}+ -->
+	<RimMarket.QualityFromShort>{0}+</RimMarket.QualityFromShort>
+	<!-- EN: {0} only -->
+	<RimMarket.QualityOnly>Только {0}</RimMarket.QualityOnly>
+	<!-- EN: {0} or better -->
+	<RimMarket.QualityOrBetter>{0} и лучше</RimMarket.QualityOrBetter>
+	<!-- EN: {0} or worse -->
+	<RimMarket.QualityOrWorse>{0} и хуже</RimMarket.QualityOrWorse>
+	<!-- EN: Up to {0} -->
+	<RimMarket.QualityUpTo>До {0}</RimMarket.QualityUpTo>
+	<!-- EN: a proper market with plenty of stalls -->
+	<RimMarket.ReasonBigMarket>настоящий рынок с множеством прилавков</RimMarket.ReasonBigMarket>
+	<!-- EN: plenty of browsers -->
+	<RimMarket.ReasonBusy>множество зевак</RimMarket.ReasonBusy>
+	<!-- EN: losing people from the caravan -->
+	<RimMarket.ReasonCaravanHurt>потеря людей из каравана</RimMarket.ReasonCaravanHurt>
+	<!-- EN: being sent packing early -->
+	<RimMarket.ReasonClosedEarly>раннее отправление собираться</RimMarket.ReasonClosedEarly>
+	<!-- EN: a full market day -->
+	<RimMarket.ReasonFullDay>полный рыночный день</RimMarket.ReasonFullDay>
+	<!-- EN: a gentle fee -->
+	<RimMarket.ReasonGentleFee>мягкая плата</RimMarket.ReasonGentleFee>
+	<!-- EN: good sales to your guests -->
+	<RimMarket.ReasonGoodSales>хорошие продажи вашим гостям</RimMarket.ReasonGoodSales>
+	<!-- EN: hard haggling -->
+	<RimMarket.ReasonHaggledHard>жёсткий торг</RimMarket.ReasonHaggledHard>
+	<!-- EN: a handsome square -->
+	<RimMarket.ReasonHandsome>красивая площадь</RimMarket.ReasonHandsome>
+	<!-- EN: a good night at your inn -->
+	<RimMarket.ReasonInnFine>хорошая ночь в вашей гостинице</RimMarket.ReasonInnFine>
+	<!-- EN: a flea-bitten night at your inn -->
+	<RimMarket.ReasonInnPoor>ночь с блохами в вашей гостинице</RimMarket.ReasonInnPoor>
+	<!-- EN: paying through the nose for a bed -->
+	<RimMarket.ReasonInnSteep>плата втридорога за кровать</RimMarket.ReasonInnSteep>
+	<!-- EN: an insulting haggle -->
+	<RimMarket.ReasonInsulted>оскорбительный торг</RimMarket.ReasonInsulted>
+	<!-- EN: the merchant getting hurt -->
+	<RimMarket.ReasonMerchantHurt>торговец пострадал</RimMarket.ReasonMerchantHurt>
+	<!-- EN: a free stall -->
+	<RimMarket.ReasonNoFee>бесплатный прилавок</RimMarket.ReasonNoFee>
+	<!-- EN: a fee that smells of racket -->
+	<RimMarket.ReasonRacket>плата с душком рэкета</RimMarket.ReasonRacket>
+	<!-- EN: a thief who got away -->
+	<RimMarket.ReasonRobbed>ушедший вор</RimMarket.ReasonRobbed>
+	<!-- EN: a quiet, safe square -->
+	<RimMarket.ReasonSafe>тихая, безопасная площадь</RimMarket.ReasonSafe>
+	<!-- EN: a shabby square -->
+	<RimMarket.ReasonShabby>убогая площадь</RimMarket.ReasonShabby>
+	<!-- EN: losing the stall -->
+	<RimMarket.ReasonStallGone>потеря прилавка</RimMarket.ReasonStallGone>
+	<!-- EN: a steep fee -->
+	<RimMarket.ReasonSteepFee>крутая плата</RimMarket.ReasonSteepFee>
+	<!-- EN: being taxed twice in one day -->
+	<RimMarket.ReasonTaxedTwice>двойное налогообложение за день</RimMarket.ReasonTaxedTwice>
+	<!-- EN: a thief caught -->
+	<RimMarket.ReasonThiefCaught>пойманный вор</RimMarket.ReasonThiefCaught>
+	<!-- EN: a thief scared off -->
+	<RimMarket.ReasonThiefDeterred>отпугнутый вор</RimMarket.ReasonThiefDeterred>
+	<!-- EN: cutthroat -->
+	<RimMarket.RepCutthroat>опасный</RimMarket.RepCutthroat>
+	<!-- EN: dubious -->
+	<RimMarket.RepDubious>сомнительный</RimMarket.RepDubious>
+	<!-- EN: Word travels: an extra caravan comes for the market about every {0} days. -->
+	<RimMarket.RepEffectCaravans>Слово распространяется: дополнительный караван приходит на рынок примерно каждые {0} дней.</RimMarket.RepEffectCaravans>
+	<!-- EN: Nothing yet. Your market is neither famous nor infamous. -->
+	<RimMarket.RepEffectNone>Пока ничего. Ваш рынок ни славен, ни печально известен.</RimMarket.RepEffectNone>
+	<!-- EN: Merchants give {0}% better prices at your stalls. -->
+	<RimMarket.RepEffectPricesBetter>Торговцы дают цены на {0}% лучше у ваших прилавков.</RimMarket.RepEffectPricesBetter>
+	<!-- EN: Merchants charge {0}% more at your stalls. -->
+	<RimMarket.RepEffectPricesWorse>Торговцы берут на {0}% больше у ваших прилавков.</RimMarket.RepEffectPricesWorse>
+	<!-- EN: Rare merchants are more likely to make the trip. -->
+	<RimMarket.RepEffectRare>Редкие торговцы чаще совершают поездку.</RimMarket.RepEffectRare>
+	<!-- EN: About {0}% of caravans refuse to set up at your market. -->
+	<RimMarket.RepEffectRefusal>Около {0}% караванов отказываются обустраиваться на вашем рынке.</RimMarket.RepEffectRefusal>
+	<!-- EN: Their caravans refuse to set up about {0}% of the time. -->
+	<RimMarket.RepEffectRefusalFaction>Их караваны отказываются обустраиваться примерно в {0}% случаев.</RimMarket.RepEffectRefusalFaction>
+	<!-- EN: What it changes: -->
+	<RimMarket.RepEffectsHeader>Что это меняет:</RimMarket.RepEffectsHeader>
+	<!-- EN: What it changes for their caravans: -->
+	<RimMarket.RepEffectsHeaderFaction>Что это меняет для их караванов:</RimMarket.RepEffectsHeaderFaction>
+	<!-- EN: Reputation effects are turned off in the mod settings. -->
+	<RimMarket.RepEffectsOff>Эффекты репутации отключены в настройках мода.</RimMarket.RepEffectsOff>
+	<!-- EN: The bars show what they remember of their own visits. Their opinion mixes that memory ({0}%) with what everyone says about your market. -->
+	<RimMarket.RepFactionNote>Полосы показывают, что они помнят о собственных визитах. Их мнение смешивает эту память ({0}%) с тем, что говорят все о вашем рынке.</RimMarket.RepFactionNote>
+	<!-- EN: In the eyes of {0}: {1} -->
+	<RimMarket.RepFactionTitle>Глазами {0}: {1}</RimMarket.RepFactionTitle>
+	<!-- EN: Too few visits from {0} so far for them to trust their own memory. -->
+	<RimMarket.RepFactionUnknown>Пока слишком мало визитов от {0}, чтобы они доверяли собственной памяти.</RimMarket.RepFactionUnknown>
+	<!-- EN: Whole market (all factions) -->
+	<RimMarket.RepGlobal>Весь рынок (все фракции)</RimMarket.RepGlobal>
+	<!-- EN: grasping -->
+	<RimMarket.RepGrasping>жадный</RimMarket.RepGrasping>
+	<!-- EN: honest -->
+	<RimMarket.RepHonest>честный</RimMarket.RepHonest>
+	<!-- EN: Recent market days -->
+	<RimMarket.RepJournal>Последние рыночные дни</RimMarket.RepJournal>
+	<!-- EN: No market day yet. -->
+	<RimMarket.RepJournalEmpty>Рыночных дней ещё не было.</RimMarket.RepJournalEmpty>
+	<!-- EN: {0} ago: {1} of {2} packed up {3}. -->
+	<RimMarket.RepJournalLine>{0} назад: {1} из {2} собрались {3}.</RimMarket.RepJournalLine>
+	<!-- EN: {0} ago: {1} of {2} packed up {3} ({4}). -->
+	<RimMarket.RepJournalLineReasons>{0} назад: {1} из {2} собрались {3} ({4}).</RimMarket.RepJournalLineReasons>
+	<!-- EN: lively -->
+	<RimMarket.RepLively>оживлённый</RimMarket.RepLively>
+	<!-- EN: low taxes -->
+	<RimMarket.RepLowTax>низкие налоги</RimMarket.RepLowTax>
+	<!-- EN: Too few market days so far for anyone to have an opinion. Hold a few markets. -->
+	<RimMarket.RepNotEstablished>Пока слишком мало рыночных дней, чтобы у кого-то сложилось мнение. Проведите несколько рынков.</RimMarket.RepNotEstablished>
+	<!-- EN: notorious -->
+	<RimMarket.RepNotorious>печально известный</RimMarket.RepNotorious>
+	<!-- EN: racket -->
+	<RimMarket.RepRacket>рэкет</RimMarket.RepRacket>
+	<!-- EN: renowned -->
+	<RimMarket.RepRenowned>прославленный</RimMarket.RepRenowned>
+	<!-- EN: respectable -->
+	<RimMarket.RepRespectable>уважаемый</RimMarket.RepRespectable>
+	<!-- EN: safe -->
+	<RimMarket.RepSafe>безопасный</RimMarket.RepSafe>
+	<!-- EN: shabby -->
+	<RimMarket.RepShabby>убогий</RimMarket.RepShabby>
+	<!-- EN: unknown -->
+	<RimMarket.RepUnknown>неизвестный</RimMarket.RepUnknown>
+	<!-- EN: unremarkable -->
+	<RimMarket.RepUnremarkable>незаметный</RimMarket.RepUnremarkable>
+	<!-- EN: Market reputation: {0} -->
+	<RimMarket.RepWindowTitle>Репутация рынка: {0}</RimMarket.RepWindowTitle>
+	<!-- EN: running off with stolen goods. -->
+	<RimMarket.ReportFleeing>убегает с крадеными товарами.</RimMarket.ReportFleeing>
+	<!-- EN: heading for a bed at the inn. -->
+	<RimMarket.ReportGoingToInn>идёт к кровати в гостинице.</RimMarket.ReportGoingToInn>
+	<!-- EN: See what merchants say about your market, and what it changes. -->
+	<RimMarket.ReputationDesc>Узнайте, что торговцы говорят о вашем рынке, и что это меняет.</RimMarket.ReputationDesc>
+	<!-- EN: Reputation -->
+	<RimMarket.ReputationLabel>Репутация</RimMarket.ReputationLabel>
+	<!-- EN: a bit crowded -->
+	<RimMarket.ReviewDorm>немного тесно</RimMarket.ReviewDorm>
+	<!-- EN: fair price -->
+	<RimMarket.ReviewFair>честная цена</RimMarket.ReviewFair>
+	<!-- EN: lovely room -->
+	<RimMarket.ReviewFine>милый номер</RimMarket.ReviewFine>
+	<!-- EN: and it was free -->
+	<RimMarket.ReviewFree>и к тому же бесплатно</RimMarket.ReviewFree>
+	<!-- EN: slept under the sky -->
+	<RimMarket.ReviewOutdoors>спал под небом</RimMarket.ReviewOutdoors>
+	<!-- EN: shabby place -->
+	<RimMarket.ReviewPoor>убогое место</RimMarket.ReviewPoor>
+	<!-- EN: way too pricey -->
+	<RimMarket.ReviewPricey>слишком дорого</RimMarket.ReviewPricey>
+	<!-- EN: clean enough -->
+	<RimMarket.ReviewRoom>достаточно чисто</RimMarket.ReviewRoom>
+	<!-- EN: what a suite -->
+	<RimMarket.ReviewSuite>какой люкс</RimMarket.ReviewSuite>
+	<!-- EN: {0} merchants -->
+	<RimMarket.RoundsCount>Торговцев: {0}</RimMarket.RoundsCount>
+	<!-- EN: Send one colonist to trade with every merchant at this market, one stall after the other, nearest first. The trade window opens at each counter. -->
+	<RimMarket.RoundsDesc>Отправить одного колониста торговать с каждым торговцем на этом рынке, прилавок за прилавком, сначала с ближайшими. Окно торговли откроется у каждой стойки.</RimMarket.RoundsDesc>
+	<!-- EN: Make the rounds -->
+	<RimMarket.RoundsLabel>Обойти всех</RimMarket.RoundsLabel>
+	<!-- EN: can't trade with anyone here -->
+	<RimMarket.RoundsNobody>не с кем здесь торговать</RimMarket.RoundsNobody>
+	<!-- EN: Close the route from {0} -->
+	<RimMarket.RouteClose>Закрыть путь из {0}</RimMarket.RouteClose>
+	<!-- EN: Close the trade route from {0}? Its convoys stop coming, the one on the road turns back, and the fee stays spent. -->
+	<RimMarket.RouteCloseConfirm>Закрыть торговый путь из {0}? Его обозы перестанут приходить, тот, что в пути, развернётся, а плата останется потраченной.</RimMarket.RouteCloseConfirm>
+	<!-- EN: Close it -->
+	<RimMarket.RouteCloseYes>Закрыть</RimMarket.RouteCloseYes>
+	<!-- EN: The trade route with {0} is closed: {1} is no longer theirs to send convoys from. -->
+	<RimMarket.RouteClosedGone>Торговый путь с {0} закрыт: {1} больше не их, чтобы посылать обозы.</RimMarket.RouteClosedGone>
+	<!-- EN: {0} closes the trade route from {1}: they no longer trust your market. -->
+	<RimMarket.RouteClosedGrudge>{0} закрывает торговый путь из {1}: они больше не доверяют вашему рынку.</RimMarket.RouteClosedGrudge>
+	<!-- EN: The trade route with {0} is closed: your market town is gone. -->
+	<RimMarket.RouteClosedHome>Торговый путь с {0} закрыт: ваш рыночный город исчез.</RimMarket.RouteClosedHome>
+	<!-- EN: The trade route with {0} is closed: they are now hostile. -->
+	<RimMarket.RouteClosedHostile>Торговый путь с {0} закрыт: теперь они враждебны.</RimMarket.RouteClosedHostile>
+	<!-- EN: The trade route with {0} is closed: {1} has no caravan that can travel to your land. -->
+	<RimMarket.RouteClosedNoCaravans>Торговый путь с {0} закрыт: у {1} нет каравана, способного путешествовать к вашим землям.</RimMarket.RouteClosedNoCaravans>
+	<!-- EN: The trade route with {0} is closed: no road reaches your market from {1} any more. -->
+	<RimMarket.RouteClosedNoRoad>Торговый путь с {0} закрыт: никакая дорога больше не ведёт к вашему рынку из {1}.</RimMarket.RouteClosedNoRoad>
+	<!-- EN: {0} close the trade route from {1} after too many bad days at your market. -->
+	<RimMarket.RouteClosedStrikes>{0} закрывают торговый путь из {1} после слишком многих плохих дней на вашем рынке.</RimMarket.RouteClosedStrikes>
+	<!-- EN: The trade convoy from {0} has reached your land but cannot come in yet. It will try again. -->
+	<RimMarket.RouteConvoyDelayed>Торговый обоз из {0} достиг ваших земель, но пока не может войти. Он попробует снова.</RimMarket.RouteConvoyDelayed>
+	<!-- EN: A trade convoy has left {0} for your market with a {1}. It should arrive in about {2}. -->
+	<RimMarket.RouteConvoyLeft>Торговый обоз покинул {0} к вашему рынку с {1}. Он должен прибыть примерно через {2}.</RimMarket.RouteConvoyLeft>
+	<!-- EN: The trade convoy from {0} gave up waiting and went home. -->
+	<RimMarket.RouteConvoyTurnedBack>Торговый обоз из {0} устал ждать и ушёл домой.</RimMarket.RouteConvoyTurnedBack>
+	<!-- EN: On this road, about {0} of convoys run into trouble, mostly from {1}. An escort brings that down to about {2}, and escorted convoys that are attacked usually come through. -->
+	<RimMarket.RouteEscortNote>На этой дороге примерно {0} обозов попадают в беду, чаще всего от {1}. Эскорт снижает это примерно до {2}, а сопровождаемые обозы, на которые напали, обычно прорываются.</RimMarket.RouteEscortNote>
+	<!-- EN: a route is already open -->
+	<RimMarket.RouteExists>путь уже открыт</RimMarket.RouteExists>
+	<!-- EN: Every two weeks: {0} silver to open, then {1} per convoy -->
+	<RimMarket.RouteFortnightly>Каждые две недели: {0} серебра на открытие, затем {1} за обоз</RimMarket.RouteFortnightly>
+	<!-- EN: Every two weeks, with an escort: {0} silver to open, then {1} per convoy -->
+	<RimMarket.RouteFortnightlyEscort>Каждые две недели, с эскортом: {0} серебра на открытие, затем {1} за обоз</RimMarket.RouteFortnightlyEscort>
+	<!-- EN: they hold a grudge against your market -->
+	<RimMarket.RouteGrudge>они держат зло на ваш рынок</RimMarket.RouteGrudge>
+	<!-- EN: they are hostile -->
+	<RimMarket.RouteHostile>они враждебны</RimMarket.RouteHostile>
+	<!-- EN: route limit reached -->
+	<RimMarket.RouteLimit>достигнут предел путей</RimMarket.RouteLimit>
+	<!-- EN: {0}: {1}, every {2} days. {3} -->
+	<RimMarket.RouteLine>{0}: {1}, каждые {2} дней. {3}</RimMarket.RouteLine>
+	<!-- EN: no open market in this colony -->
+	<RimMarket.RouteNeedsMarket>в этой колонии нет открытого рынка</RimMarket.RouteNeedsMarket>
+	<!-- EN: no merchant willing to come -->
+	<RimMarket.RouteNoKinds>нет торговца, готового прийти</RimMarket.RouteNoKinds>
+	<!-- EN: no road to your market -->
+	<RimMarket.RouteNoRoad>нет дороги к вашему рынку</RimMarket.RouteNoRoad>
+	<!-- EN: {0} silver needed -->
+	<RimMarket.RouteNoSilver>Нужно {0} серебра</RimMarket.RouteNoSilver>
+	<!-- EN: They have no town to send convoys from. -->
+	<RimMarket.RouteNoTowns>У них нет города, из которого посылать обозы.</RimMarket.RouteNoTowns>
+	<!-- EN: Open a trade route -->
+	<RimMarket.RouteOpen>Открыть торговый путь</RimMarket.RouteOpen>
+	<!-- EN: Agreed. The first {1} convoy leaves {0} within a day or so. You will see it on the world map. -->
+	<RimMarket.RouteOpened>Договорились. Первый обоз {1} уйдёт из {0} примерно в течение дня. Вы увидите его на мировой карте.</RimMarket.RouteOpened>
+	<!-- EN: How often should the {0} convoy leave {1}? You pay once to open the route, then a convoy fee each time a convoy arrives, in silver from your stores and home area (you have {2}). If nobody can pay the fee, the convoy turns back, and the town counts it against the route. -->
+	<RimMarket.RoutePickCadence>Как часто обоз {0} должен уходить из {1}? Вы платите один раз за открытие пути, затем плату за обоз каждый раз при прибытии обоза, серебром из ваших складов и домашней зоны (у вас есть {2}). Если никто не может заплатить плату, обоз разворачивается, и город засчитывает это против пути.</RimMarket.RoutePickCadence>
+	<!-- EN: What should the convoys from {0} bring? -->
+	<RimMarket.RoutePickKind>Что должны привозить обозы из {0}?</RimMarket.RoutePickKind>
+	<!-- EN: Which town of {0} should send the convoys? The farther it is, the longer the road and the higher the fee. -->
+	<RimMarket.RoutePickSettlement>Какой город {0} должен посылать обозы? Чем дальше он, тем дольше дорога и выше плата.</RimMarket.RoutePickSettlement>
+	<!-- EN: {0} chance of an ambush, mostly {1} -->
+	<RimMarket.RouteRisk>шанс засады {0}, чаще всего {1}</RimMarket.RouteRisk>
+	<!-- EN: a safe road -->
+	<RimMarket.RouteRiskSafe>безопасная дорога</RimMarket.RouteRiskSafe>
+	<!-- EN: by sea, no ambushes -->
+	<RimMarket.RouteRiskSea>морем, без засад</RimMarket.RouteRiskSea>
+	<!-- EN: {0} ({1} tiles, about {2}, {3}) -->
+	<RimMarket.RouteSeaOption>{0} ({1} клеток, примерно {2}, {3})</RimMarket.RouteSeaOption>
+	<!-- EN: {0} ({1} tiles, about {2} on the road, {3}) -->
+	<RimMarket.RouteSettlementOption>{0} ({1} клеток, примерно {2} в пути, {3})</RimMarket.RouteSettlementOption>
+	<!-- EN: Ambushed {0} time(s), {1} convoy(s) lost. -->
+	<RimMarket.RouteStatusAmbushes>Засад: {0}, потеряно обозов: {1}.</RimMarket.RouteStatusAmbushes>
+	<!-- EN: The convoy is under attack by {0}! -->
+	<RimMarket.RouteStatusAttacked>Обоз под атакой {0}!</RimMarket.RouteStatusAttacked>
+	<!-- EN: Escorted. -->
+	<RimMarket.RouteStatusEscort>С эскортом.</RimMarket.RouteStatusEscort>
+	<!-- EN: Next convoy leaves in about {0}. -->
+	<RimMarket.RouteStatusNext>Следующий обоз уйдёт примерно через {0}.</RimMarket.RouteStatusNext>
+	<!-- EN: A convoy is on the road, arriving in about {0}. -->
+	<RimMarket.RouteStatusOnRoad>Обоз в пути, прибывает примерно через {0}.</RimMarket.RouteStatusOnRoad>
+	<!-- EN: Convoy fee: {0} silver. -->
+	<RimMarket.RouteStatusToll>Плата за обоз: {0} серебра.</RimMarket.RouteStatusToll>
+	<!-- EN: A convoy is waiting at the edge of your land. -->
+	<RimMarket.RouteStatusWaiting>Обоз ждёт у края ваших земель.</RimMarket.RouteStatusWaiting>
+	<!-- EN: {0} are losing faith in the trade route after a bad day at your market ({1} of {2}). -->
+	<RimMarket.RouteStrike>{0} теряют веру в торговый путь после плохого дня на вашем рынке ({1} из {2}).</RimMarket.RouteStrike>
+	<!-- EN: The convoy from {0} has arrived. {1} silver paid for the trip. -->
+	<RimMarket.RouteTollPaid>Обоз из {0} прибыл. Уплачено за поездку {1} серебра.</RimMarket.RouteTollPaid>
+	<!-- EN: The convoy from {0} turned back: nobody could pay the {1} silver convoy fee. Strike {2} of {3} for the route. -->
+	<RimMarket.RouteTollUnpaid>Обоз из {0} развернулся: никто не смог заплатить плату за обоз {1} серебра. Страйк {2} из {3} для пути.</RimMarket.RouteTollUnpaid>
+	<!-- EN: they don't know your market yet -->
+	<RimMarket.RouteUnknown>они ещё не знают ваш рынок</RimMarket.RouteUnknown>
+	<!-- EN: {0} have never traded at your market or hosted your stall. Trade with them there first, then come back. -->
+	<RimMarket.RouteUnknownHelp>{0} никогда не торговали на вашем рынке и не принимали ваш прилавок. Сначала поторгуйте с ними там, затем возвращайтесь.</RimMarket.RouteUnknownHelp>
+	<!-- EN: Every week: {0} silver to open, then {1} per convoy -->
+	<RimMarket.RouteWeekly>Каждую неделю: {0} серебра на открытие, затем {1} за обоз</RimMarket.RouteWeekly>
+	<!-- EN: Every week, with an escort: {0} silver to open, then {1} per convoy -->
+	<RimMarket.RouteWeeklyEscort>Каждую неделю, с эскортом: {0} серебра на открытие, затем {1} за обоз</RimMarket.RouteWeeklyEscort>
+	<!-- EN: A trade route with {0}: one of their towns sends a merchant convoy to your market at a set pace. You pay once to open the route, then a convoy fee each time a convoy arrives. Your market's reputation lets it keep {1} route(s) in all. -->
+	<RimMarket.RoutesNode>Торговый путь с {0}: один из их городов посылает торговый обоз на ваш рынок с заданной частотой. Вы платите один раз за открытие пути, затем плату за обоз каждый раз при прибытии обоза. Репутация вашего рынка позволяет держать всего путей: {1}.</RimMarket.RoutesNode>
+	<!-- EN: Trade routes ({0}/{1}) -->
+	<RimMarket.RoutesOption>Торговые пути ({0}/{1})</RimMarket.RoutesOption>
+	<!-- EN: Auction closes at -->
+	<RimMarket.Settings.AuctionEndHour>Аукцион закрывается в</RimMarket.Settings.AuctionEndHour>
+	<!-- EN: Lots are only called between these hours. A lot already at the post is finished, then the slaver goes to rest like any other merchant and the sale goes on the next day. The caravan waits for its last lot before packing up, one extra day at most.  0h to 24h: the auction never stops, like before. -->
+	<RimMarket.Settings.AuctionHoursHint>Лоты выкликаются только в эти часы. Лот, уже у столба, доигрывается, затем работорговец идёт отдыхать, как любой торговец, и продажа продолжается на следующий день. Караван ждёт свой последний лот, прежде чем собраться, максимум один лишний день.  0ч до 24ч: аукцион никогда не останавливается, как прежде.</RimMarket.Settings.AuctionHoursHint>
+	<!-- EN: Auction opens at -->
+	<RimMarket.Settings.AuctionStartHour>Аукцион открывается в</RimMarket.Settings.AuctionStartHour>
+	<!-- EN: Stalls in other towns -->
+	<RimMarket.Settings.AwayStalls>Прилавки в других городах</RimMarket.Settings.AwayStalls>
+	<!-- EN: Lets a caravan set up a stall at a friendly settlement for one market day and sell its goods to the townsfolk. Allies charge a smaller stall fee. Food and medicine stay with the caravan unless you put them on the counter. -->
+	<RimMarket.Settings.AwayStallsHint>Позволяет каравану обустроить прилавок в дружественном поселении на один рыночный день и продать товары горожанам. Союзники берут меньшую плату за прилавок. Еда и лекарства остаются у каравана, если вы не положите их на стойку.</RimMarket.Settings.AwayStallsHint>
+	<!-- EN: Price sway -->
+	<RimMarket.Settings.BargainEffect>Влияние цены</RimMarket.Settings.BargainEffect>
+	<!-- EN: 100%: shoppers come twice as often to a stall selling at 85% of value or less, and about a third as often at double the value. 0%: prices change nothing about how often they come, only whether they buy. 200%: bargains are the talk of the region. -->
+	<RimMarket.Settings.BargainEffectHint>100%: покупатели приходят вдвое чаще к прилавку, продающему за 85% ценности или дешевле, и примерно втрое реже при двойной ценности. 0%: цены никак не меняют частоту прихода, только то, купят ли они. 200%: выгодные покупки — тема разговоров региона.</RimMarket.Settings.BargainEffectHint>
+	<!-- EN: Caravans -->
+	<RimMarket.Settings.CaptionCaravans>Караваны</RimMarket.Settings.CaptionCaravans>
+	<!-- EN: Colony stalls and inn -->
+	<RimMarket.Settings.CaptionColony>Прилавки колонии и гостиница</RimMarket.Settings.CaptionColony>
+	<!-- EN: Hegemony -->
+	<RimMarket.Settings.CaptionHegemony>Hegemony</RimMarket.Settings.CaptionHegemony>
+	<!-- EN: Colonists browse the stalls -->
+	<RimMarket.Settings.ColonistsBrowse>Колонисты осматривают прилавки</RimMarket.Settings.ColonistsBrowse>
+	<!-- EN: Idle colonists wander over, look at the wares and chat with the merchant. They never spend colony silver on their own. -->
+	<RimMarket.Settings.ColonistsBrowseHint>Свободные колонисты подходят, смотрят товары и болтают с торговцем. Сами по себе они никогда не тратят серебро колонии.</RimMarket.Settings.ColonistsBrowseHint>
+	<!-- EN: Colony stall shoppers, one group every -->
+	<RimMarket.Settings.ColonyShopperDays>Покупатели прилавков колонии, одна группа каждые</RimMarket.Settings.ColonyShopperDays>
+	<!-- EN: How often a group of shoppers walks over for the colony stalls when no merchant is in town, counting only daytime market hours, with prices at 110% of value. Cheaper or dearer stalls change this, as set below. -->
+	<RimMarket.Settings.ColonyShopperDaysHint>Как часто группа покупателей приходит к прилавкам колонии, когда в городе нет торговца, считая только дневные рыночные часы, при ценах 110% от ценности. Более дешёвые или дорогие прилавки меняют это, как задано ниже.</RimMarket.Settings.ColonyShopperDaysHint>
+	<!-- EN: {0} d -->
+	<RimMarket.Settings.Days>{0} д</RimMarket.Settings.Days>
+	<!-- EN: Market difficulty -->
+	<RimMarket.Settings.Difficulty>Сложность рынка</RimMarket.Settings.Difficulty>
+	<!-- EN: How hard your market has to work for its silver.  Relaxed: your stalls sell a bit dearer, demand drops slowly, shoppers carry more silver and thieves come less often. Standard: the market as intended. Tough: your stalls sell a bit cheaper, demand drops fast, shoppers carry less and thieves come more often, drawn harder by your takings. -->
+	<RimMarket.Settings.DifficultyHint>Насколько тяжело вашему рынку зарабатывать серебро.  Расслабленная: ваши прилавки продают немного дороже, спрос падает медленно, покупатели несут больше серебра, а воры приходят реже. Обычная: рынок как задумано. Жёсткая: ваши прилавки продают немного дешевле, спрос падает быстро, покупатели несут меньше, а воры приходят чаще, сильнее привлечённые вашей выручкой.</RimMarket.Settings.DifficultyHint>
+	<!-- EN: Evening at the market -->
+	<RimMarket.Settings.EveningGathering>Вечер на рынке</RimMarket.Settings.EveningGathering>
+	<!-- EN: From 8 in the evening until bedtime, merchants, off duty guards and shoppers sit together at a table or a lit campfire inside the market area. The stalls are left alone meanwhile, a merchant walks back when one of your colonists comes to trade. Does nothing without a table or a campfire in the market. -->
+	<RimMarket.Settings.EveningGatheringHint>С 8 вечера до сна торговцы, охранники вне смены и покупатели сидят вместе за столом или у зажжённого костра внутри зоны рынка. Прилавки тем временем оставляют в покое, торговец возвращается, когда ваш колонист приходит торговать. Ничего не делает без стола или костра на рынке.</RimMarket.Settings.EveningGatheringHint>
+	<!-- EN: Extra caravans from reputation -->
+	<RimMarket.Settings.ExtraCaravans>Дополнительные караваны от репутации</RimMarket.Settings.ExtraCaravans>
+	<!-- EN: A well liked market draws caravans on top of the ones the storyteller sends, up to one every two days or so. Turn it down for fewer visits, at 0% none come extra. Rarer merchants and better prices still work. -->
+	<RimMarket.Settings.ExtraCaravansHint>Популярный рынок привлекает караваны сверх тех, что посылает рассказчик, до одного примерно каждые два дня. Убавьте для меньшего числа визитов, при 0% дополнительных нет вовсе. Редкие торговцы и лучшие цены по-прежнему работают.</RimMarket.Settings.ExtraCaravansHint>
+	<!-- EN: Great Fairs -->
+	<RimMarket.Settings.Fair>Великие ярмарки</RimMarket.Settings.Fair>
+	<!-- EN: Between two fairs -->
+	<RimMarket.Settings.FairCooldown>Между двумя ярмарками</RimMarket.Settings.FairCooldown>
+	<!-- EN: The least number of days between two Great Fairs. -->
+	<RimMarket.Settings.FairCooldownHint>Наименьшее число дней между двумя Великими ярмарками.</RimMarket.Settings.FairCooldownHint>
+	<!-- EN: Heralds cost -->
+	<RimMarket.Settings.FairCost>Цена глашатаев</RimMarket.Settings.FairCost>
+	<!-- EN: What the heralds charge to announce a Great Fair, in silver. -->
+	<RimMarket.Settings.FairCostHint>Сколько глашатаи берут за объявление Великой ярмарки, в серебре.</RimMarket.Settings.FairCostHint>
+	<!-- EN: A button on the market marker announces a Great Fair a few days ahead: a day of caravans, crowds and bunting. Off: no fairs. -->
+	<RimMarket.Settings.FairHint>Кнопка на маркере рынка объявляет Великую ярмарку за несколько дней: день караванов, толп и флажков. Выключено: ярмарок нет.</RimMarket.Settings.FairHint>
+	<!-- EN: At most -->
+	<RimMarket.Settings.FeeCap>Не более</RimMarket.Settings.FeeCap>
+	<!-- EN: The arrival fee never goes above this, in silver. -->
+	<RimMarket.Settings.FeeCapHint>Плата по прибытии никогда не превышает эту сумму в серебре.</RimMarket.Settings.FeeCapHint>
+	<!-- EN: Take goods if short of silver -->
+	<RimMarket.Settings.FeeInGoods>Брать товары при нехватке серебра</RimMarket.Settings.FeeInGoods>
+	<!-- EN: The merchant pays the difference with wares from the caravan, dropped at the stall. -->
+	<RimMarket.Settings.FeeInGoodsHint>Торговец доплачивает недостачу товарами из каравана, сброшенными у прилавка.</RimMarket.Settings.FeeInGoodsHint>
+	<!-- EN: Stall fee -->
+	<RimMarket.Settings.FeeMode>Плата за прилавок</RimMarket.Settings.FeeMode>
+	<!-- EN: How caravans pay for their stall: on arrival, as a share of what guests spend (Hospitality or Hotels and Recreation), or not at all. Each market marker can set its own. -->
+	<RimMarket.Settings.FeeModeHint>Как караваны платят за прилавок: по прибытии, долей от трат гостей (Hospitality или Hotels and Recreation) или вообще никак. Каждый маркер рынка может задать свой режим.</RimMarket.Settings.FeeModeHint>
+	<!-- EN: Share of their goods -->
+	<RimMarket.Settings.FeePercent>Доля от их товаров</RimMarket.Settings.FeePercent>
+	<!-- EN: The arrival fee is this share of the value of the goods the caravan carries. -->
+	<RimMarket.Settings.FeePercentHint>Плата по прибытии — эта доля от стоимости товаров, которые везёт караван.</RimMarket.Settings.FeePercentHint>
+	<!-- EN: Guards per stall -->
+	<RimMarket.Settings.GuardsAtStall>Охранники у прилавка</RimMarket.Settings.GuardsAtStall>
+	<!-- EN: They stand beside the counter and chase thieves. The other guards wait at your guard rest spot, the pack animals at your caravan camp. Without them, both wait just outside the market. -->
+	<RimMarket.Settings.GuardsAtStallHint>Они стоят у стойки и гонятся за ворами. Прочие охранники ждут в вашем месте отдыха охраны, вьючные животные — в вашем лагере каравана. Без них те и другие ждут сразу за рынком.</RimMarket.Settings.GuardsAtStallHint>
+	<!-- EN: Guests shop at the stalls -->
+	<RimMarket.Settings.GuestsShop>Гости совершают покупки у прилавков</RimMarket.Settings.GuestsShop>
+	<!-- EN: Needs Hospitality or Hotels and Recreation. Guests with silver in their pockets, or budget left for their stay at your hotel, buy wares at the stalls and at your colony stall, and come to watch slave auctions. With the share of takings fee, the market takes its cut of every sale. -->
+	<RimMarket.Settings.GuestsShopHint>Нужен Hospitality или Hotels and Recreation. Гости с серебром в кармане или с бюджетом на проживание в вашем отеле покупают товары у прилавков и у вашего прилавка колонии и приходят смотреть работорговые аукционы. При доле от выручки рынок забирает свою часть с каждой продажи.</RimMarket.Settings.GuestsShopHint>
+	<!-- EN: Haggling -->
+	<RimMarket.Settings.Haggle>Торг</RimMarket.Settings.Haggle>
+	<!-- EN: Bonus -->
+	<RimMarket.Settings.HaggleBonus>Бонус</RimMarket.Settings.HaggleBonus>
+	<!-- EN: What a good haggle takes off the prices, and what a bad one adds. -->
+	<RimMarket.Settings.HaggleBonusHint>Сколько хороший торг сбрасывает с цен и сколько плохой добавляет.</RimMarket.Settings.HaggleBonusHint>
+	<!-- EN: One attempt per visit. Social skill and goodwill against the merchant's patience. Failure costs you the same amount the other way, and the merchant leaves earlier. -->
+	<RimMarket.Settings.HaggleHint>Одна попытка за визит. Социальный навык и расположение против терпения торговца. Неудача стоит вам ту же сумму в обратную сторону, и торговец уходит раньше.</RimMarket.Settings.HaggleHint>
+	<!-- EN: Stall sales count as trade -->
+	<RimMarket.Settings.HegemonyGoodwill>Продажи у прилавка считаются торговлей</RimMarket.Settings.HegemonyGoodwill>
+	<!-- EN: Colony stall sales, away stall sales and auctions count toward Hegemony's trade goodwill, like trading in the vanilla trade window. -->
+	<RimMarket.Settings.HegemonyGoodwillHint>Продажи прилавков колонии, выездных прилавков и аукционов засчитываются в торговое расположение Hegemony, как торговля в ванильном окне торговли.</RimMarket.Settings.HegemonyGoodwillHint>
+	<!-- EN: Local prices at away stalls -->
+	<RimMarket.Settings.HegemonyPrices>Местные цены у выездных прилавков</RimMarket.Settings.HegemonyPrices>
+	<!-- EN: Stalls in other towns sell at that town's Hegemony prices: goods it lacks sell for more, goods it has plenty of for less. -->
+	<RimMarket.Settings.HegemonyPricesHint>Прилавки в других городах продают по ценам Hegemony этого города: товары, которых ему не хватает, продаются дороже, которых в избытке — дешевле.</RimMarket.Settings.HegemonyPricesHint>
+	<!-- EN: Sold goods fill the town's stock -->
+	<RimMarket.Settings.HegemonyStock>Проданные товары пополняют запас города</RimMarket.Settings.HegemonyStock>
+	<!-- EN: Materials and other goods Hegemony accepts go into the town's reserves when your away stall sells them. Off: they simply vanish, like without Hegemony. -->
+	<RimMarket.Settings.HegemonyStockHint>Материалы и прочие товары, принимаемые Hegemony, попадают в резервы города, когда их продаёт ваш выездной прилавок. Выключено: они просто исчезают, как без Hegemony.</RimMarket.Settings.HegemonyStockHint>
+	<!-- EN: Ambushes in hostile territory -->
+	<RimMarket.Settings.HegemonyTerritory>Засады на враждебной территории</RimMarket.Settings.HegemonyTerritory>
+	<!-- EN: Trade convoys crossing land claimed by a hostile faction risk an ambush from that faction. -->
+	<RimMarket.Settings.HegemonyTerritoryHint>Торговые обозы, пересекающие землю, заявленную враждебной фракцией, рискуют попасть в засаду от этой фракции.</RimMarket.Settings.HegemonyTerritoryHint>
+	<!-- EN: {0}h -->
+	<RimMarket.Settings.HourOfDay>{0}ч</RimMarket.Settings.HourOfDay>
+	<!-- EN: Market inn, silver per night -->
+	<RimMarket.Settings.InnPrice>Рыночная гостиница, серебра за ночь</RimMarket.Settings.InnPrice>
+	<!-- EN: Default price of a night in a room. A dorm costs half, a suite twice as much. Each colony can set its own prices in the inn register. The merchant pays for the caravan's guards, shoppers pay for themselves. Zero keeps the inn free. -->
+	<RimMarket.Settings.InnPriceHint>Цена по умолчанию за ночь в номере. Дортуар стоит половину, люкс — вдвое больше. Каждая колония может задать свои цены в гостиничной книге. Торговец платит за охрану каравана, покупатели платят сами. Ноль сохраняет гостиницу бесплатной.</RimMarket.Settings.InnPriceHint>
+	<!-- EN: Market day -->
+	<RimMarket.Settings.MarketDays>Рыночный день</RimMarket.Settings.MarketDays>
+	<!-- EN: How long a caravan stays at its stall before packing up. -->
+	<RimMarket.Settings.MarketDaysHint>Сколько караван торгует у своего прилавка, прежде чем собраться.</RimMarket.Settings.MarketDaysHint>
+	<!-- EN: Demand drops when you flood the market -->
+	<RimMarket.Settings.MarketSaturation>Спрос падает, когда вы наводняете рынок</RimMarket.Settings.MarketSaturation>
+	<!-- EN: Selling a lot of the same thing at your colony stalls lowers demand for it: it sells less often and for less, then demand comes back over a few days. Vary what you sell. With Vanilla Trading Expanded only the selling chance drops, VTE already lowers the price. -->
+	<RimMarket.Settings.MarketSaturationHint>Продажа большого количества одного и того же на прилавках колонии снижает спрос на это: оно продаётся реже и дешевле, затем спрос возвращается за несколько дней. Варьируйте, что продаёте. С Vanilla Trading Expanded падает только шанс продажи, VTE уже снижает цену.</RimMarket.Settings.MarketSaturationHint>
+	<!-- EN: Market truce -->
+	<RimMarket.Settings.MarketTruce>Рыночное перемирие</RimMarket.Settings.MarketTruce>
+	<!-- EN: With a market marker in your colony, people from factions at peace with you don't fight each other there, even when their factions are at war. A merchant no longer packs up because enemies of theirs are in town, and caravans, shoppers and fair guests come whoever is already there.  Off: like before. Factions at war are kept apart, and a merchant packs up when enemies of theirs are on the map. -->
+	<RimMarket.Settings.MarketTruceHint>При маркере рынка в вашей колонии люди фракций, мирных с вами, не дерутся друг с другом там, даже когда их фракции воюют. Торговец больше не собирается из-за того, что в городе его враги, а караваны, покупатели и гости ярмарки приходят, кто бы уже ни был там.  Выключено: как прежде. Воюющие фракции держатся порознь, и торговец собирается, когда его враги на карте.</RimMarket.Settings.MarketTruceHint>
+	<!-- EN: Guards per caravan, at most -->
+	<RimMarket.Settings.MaxGuards>Охранников на караван, не более</RimMarket.Settings.MaxGuards>
+	<!-- EN: Caravans heading for a map with a market bring no more guards than this, the strongest ones. The rest stay home. Always at least one more than the guards per stall, so someone can take over. -->
+	<RimMarket.Settings.MaxGuardsHint>Караваны, идущие на карту с рынком, приводят не больше охранников, чем это число, и самых сильных. Остальные остаются дома. Всегда как минимум на одного больше, чем охранников у прилавка, чтобы была смена.</RimMarket.Settings.MaxGuardsHint>
+	<!-- EN: Merchants at once -->
+	<RimMarket.Settings.MaxMerchants>Торговцев одновременно</RimMarket.Settings.MaxMerchants>
+	<!-- EN: How many caravans can trade at your market at the same time. -->
+	<RimMarket.Settings.MaxMerchantsHint>Сколько караванов могут торговать на вашем рынке одновременно.</RimMarket.Settings.MaxMerchantsHint>
+	<!-- EN: Market messages -->
+	<RimMarket.Settings.Messages>Рыночные сообщения</RimMarket.Settings.Messages>
+	<!-- EN: Messages in the corner of the screen about what happens at the market. -->
+	<RimMarket.Settings.MessagesHint>Сообщения в углу экрана о том, что происходит на рынке.</RimMarket.Settings.MessagesHint>
+	<!-- EN: Update news -->
+	<RimMarket.Settings.News>Новости обновлений</RimMarket.Settings.News>
+	<!-- EN: A window that shows what is new, once, the first time you load a colony after a RimMarket update. -->
+	<RimMarket.Settings.NewsHint>Окно с новостями, показываемое один раз при первой загрузке колонии после обновления RimMarket.</RimMarket.Settings.NewsHint>
+	<!-- EN: No limit -->
+	<RimMarket.Settings.NoLimit>Без ограничения</RimMarket.Settings.NoLimit>
+	<!-- EN: Open the market guide -->
+	<RimMarket.Settings.OpenGuide>Открыть руководство по рынку</RimMarket.Settings.OpenGuide>
+	<!-- EN: Reputation -->
+	<RimMarket.Settings.Reputation>Репутация</RimMarket.Settings.Reputation>
+	<!-- EN: A good reputation brings extra caravans, rarer merchants and better prices. A bad one makes caravans camp outside and prices climb. With this off, the reputation is still kept but changes nothing. -->
+	<RimMarket.Settings.ReputationHint>Хорошая репутация приносит дополнительные караваны, редких торговцев и лучшие цены. Плохая заставляет караваны стоять лагерем за стенами, а цены расти. При выключенной репутации она по-прежнему ведётся, но ничего не меняет.</RimMarket.Settings.ReputationHint>
+	<!-- EN: Reset this tab -->
+	<RimMarket.Settings.ResetTab>Сбросить вкладку</RimMarket.Settings.ResetTab>
+	<!-- EN: Price to open -->
+	<RimMarket.Settings.RouteOpenCost>Цена открытия</RimMarket.Settings.RouteOpenCost>
+	<!-- EN: Scales the price to open a route: about {0} silver for a town 20 tiles away. -->
+	<RimMarket.Settings.RouteOpenCostHint>Масштабирует цену открытия пути: около {0} серебра за город в 20 клетках.</RimMarket.Settings.RouteOpenCostHint>
+	<!-- EN: Fee per convoy -->
+	<RimMarket.Settings.RouteToll>Плата за обоз</RimMarket.Settings.RouteToll>
+	<!-- EN: Scales the fee paid for each convoy: about {0} silver from 20 tiles away. 0% lets convoys come for free. -->
+	<RimMarket.Settings.RouteTollHint>Масштабирует плату за каждый обоз: около {0} серебра с 20 клеток. 0% — караваны приходят бесплатно.</RimMarket.Settings.RouteTollHint>
+	<!-- EN: Tainted apparel on colony stalls -->
+	<RimMarket.Settings.SellTainted>Одежда с трупов на прилавках колонии</RimMarket.Settings.SellTainted>
+	<!-- EN: Off: apparel taken from a corpse is never put on a colony stall, so it stays out of your sales and your refills. -->
+	<RimMarket.Settings.SellTaintedHint>Выключено: одежда, снятая с трупа, никогда не попадает на прилавок колонии, поэтому не попадает в ваши продажи и пополнения.</RimMarket.Settings.SellTaintedHint>
+	<!-- EN: Share of guest spending -->
+	<RimMarket.Settings.SharePercent>Доля от трат гостей</RimMarket.Settings.SharePercent>
+	<!-- EN: The market's cut of what guests spend at the stalls, left on the counter during the visit. What you buy yourself is never taxed. -->
+	<RimMarket.Settings.SharePercentHint>Доля рынка от трат гостей у прилавков, остающаяся на стойке во время визита. Ваши собственные покупки никогда не облагаются налогом.</RimMarket.Settings.SharePercentHint>
+	<!-- EN: Colony stalls need a shopkeeper -->
+	<RimMarket.Settings.Shopkeepers>Прилавкам колонии нужен лавочник</RimMarket.Settings.Shopkeepers>
+	<!-- EN: Off: colony stalls sell on their own, on trust. On: a colonist with the Shopkeep work type has to stand at the counter while customers are in town. Their Social skill raises prices, customers buy a little more readily, and every sale teaches them something. The Shopkeep column appears in the Work tab after a restart. -->
+	<RimMarket.Settings.ShopkeepersHint>Выключено: прилавки колонии продают сами по себе, на доверии. Включено: колонист с видом работ «Торговля» должен стоять у стойки, пока посетители в городе. Его навык «Социальность» повышает цены, покупатели покупают немного охотнее, и каждая продажа чему-то его учит. Столбец «Торговля» появляется во вкладке «Работа» после перезапуска.</RimMarket.Settings.ShopkeepersHint>
+	<!-- EN: Passing shoppers -->
+	<RimMarket.Settings.ShoppersVisit>Проходящие покупатели</RimMarket.Settings.ShoppersVisit>
+	<!-- EN: An hour or two after a merchant sets up, a few people from a friendly faction walk over with some silver, browse the stalls, buy what they can afford and go home about five hours later, or the next morning if they took a bed at your inn. Groups also come for your colony stalls when no merchant is in town, as often as set below. No Hospitality needed.  Off: no shoppers at all. Hospitality guests still buy. -->
+	<RimMarket.Settings.ShoppersVisitHint>Через час-два после того, как торговец обустроился, несколько человек от дружественной фракции подходит с серебром, осматривает прилавки, покупает, что может себе позволить, и уходит домой примерно через пять часов, или на следующее утро, если заняли кровать в вашей гостинице. Группы также приходят к вашим прилавкам колонии, когда в городе нет торговца, с частотой, заданной ниже. Hospitality не нужен.  Выключено: покупателей нет вовсе. Гости Hospitality по-прежнему покупают.</RimMarket.Settings.ShoppersVisitHint>
+	<!-- EN: Slave auctions -->
+	<RimMarket.Settings.SlaveAuctions>Работорговые аукционы</RimMarket.Settings.SlaveAuctions>
+	<!-- EN: When a caravan with slaves for sale sets up at your market and an auction post stands in the square, the slaver auctions them there, one lot at a time. Buyers from other factions come to bid, your guests join in, and so can you. -->
+	<RimMarket.Settings.SlaveAuctionsHint>Когда караван с рабами на продажу обустраивается на вашем рынке и на площади стоит аукционный столб, работорговец продаёт их там по одному лоту. Покупатели от других фракций приходят делать ставки, ваши гости присоединяются, и вы тоже можете.</RimMarket.Settings.SlaveAuctionsHint>
+	<!-- EN: Special orders -->
+	<RimMarket.Settings.SpecialOrders>Особые заказы</RimMarket.Settings.SpecialOrders>
+	<!-- EN: From the comms console (or a messenger table with Medieval Overhaul), pay a faction to bring a caravan full of what you asked for. They set up at a stall and skip the stall fee, since you already paid them to come. -->
+	<RimMarket.Settings.SpecialOrdersHint>С консоли связи (или стола гонца с Medieval Overhaul) платите фракции, чтобы она привезла караван, полный того, что вы попросили. Они обустраиваются у прилавка и пропускают плату за прилавок, поскольку вы уже заплатили им за приход.</RimMarket.Settings.SpecialOrdersHint>
+	<!-- EN: Events -->
+	<RimMarket.Settings.TabEvents>События</RimMarket.Settings.TabEvents>
+	<!-- EN: Market -->
+	<RimMarket.Settings.TabMarket>Рынок</RimMarket.Settings.TabMarket>
+	<!-- EN: Trade -->
+	<RimMarket.Settings.TabTrade>Торговля</RimMarket.Settings.TabTrade>
+	<!-- EN: Visitors -->
+	<RimMarket.Settings.TabVisitors>Посетители</RimMarket.Settings.TabVisitors>
+	<!-- EN: Keep speed -->
+	<RimMarket.Settings.ThiefKeepSpeed>Оставить скорость</RimMarket.Settings.ThiefKeepSpeed>
+	<!-- EN: One every -->
+	<RimMarket.Settings.ThiefMtb>Один каждые</RimMarket.Settings.ThiefMtb>
+	<!-- EN: Average number of market days between two thieves. -->
+	<RimMarket.Settings.ThiefMtbHint>Среднее число рыночных дней между двумя ворами.</RimMarket.Settings.ThiefMtbHint>
+	<!-- EN: Normal speed -->
+	<RimMarket.Settings.ThiefNormalSpeed>Обычная скорость</RimMarket.Settings.ThiefNormalSpeed>
+	<!-- EN: Pause -->
+	<RimMarket.Settings.ThiefPause>Пауза</RimMarket.Settings.ThiefPause>
+	<!-- EN: When a thief strikes -->
+	<RimMarket.Settings.ThiefReaction>Когда вор наносит удар</RimMarket.Settings.ThiefReaction>
+	<!-- EN: What the game does when a thief grabs something.  Keep speed: nothing changes. Normal speed: the game drops to normal speed until the thief is caught or gone, like it does in a fight. Pause: the game pauses the moment it happens. -->
+	<RimMarket.Settings.ThiefReactionHint>Что делает игра, когда вор что-то хватает.  Оставить скорость: ничего не меняется. Обычная скорость: игра замедляется до обычной, пока вора не поймают или он не уйдёт, как в бою. Пауза: игра ставится на паузу в тот же момент.</RimMarket.Settings.ThiefReactionHint>
+	<!-- EN: Thieves -->
+	<RimMarket.Settings.Thieves>Воры</RimMarket.Settings.Thieves>
+	<!-- EN: Now and then a pickpocket mingles with the crowd, lifts something from a counter and runs for it. The caravan's guards give chase, and your colonists can tackle a fleeing thief with a right click. The more people around a stall, the less a thief dares. -->
+	<RimMarket.Settings.ThievesHint>Иногда карманник затешивается в толпе, стаскивает что-то со стойки и убегает. Охрана каравана бросается в погоню, а ваши колонисты могут свалить бегущего вора правым кликом. Чем больше людей у прилавка, тем меньше вор осмеливается.</RimMarket.Settings.ThievesHint>
+	<!-- EN: Trade routes -->
+	<RimMarket.Settings.TradeRoutes>Торговые пути</RimMarket.Settings.TradeRoutes>
+	<!-- EN: Adds a Trade routes option when you talk to a faction by comms console, or by bird post with Medieval Overhaul. For a fee in silver, one of their towns sends a convoy to your market every week or two, and you can watch it travel on the world map. Roads near hostile towns (or through hostile territory, with Faction Territories and Vassalage) get convoys ambushed; an escort costs more and helps. Off: no new routes and no convoys leave, but existing routes are kept. -->
+	<RimMarket.Settings.TradeRoutesHint>Добавляет пункт «Торговые пути», когда вы разговариваете с фракцией через консоль связи или по голубиной почте с Medieval Overhaul. За плату в серебре один из их городов раз в неделю-две посылает обоз на ваш рынок, и вы можете следить за его путём на мировой карте. Дороги у враждебных городов (или по враждебной территории, с Faction Territories and Vassalage) приводят к засадам на обозы; эскорт дороже и помогает. Выключено: новых путей нет, и обозы не уходят, но существующие пути сохраняются.</RimMarket.Settings.TradeRoutesHint>
+	<!-- EN: Turn away those who can't pay -->
+	<RimMarket.Settings.TurnAwayIfBroke>Отворачивать неплательщиков</RimMarket.Settings.TurnAwayIfBroke>
+	<!-- EN: Off: they pay what they have and set up anyway. On: they skip the market and idle outside your walls like a vanilla caravan. -->
+	<RimMarket.Settings.TurnAwayIfBrokeHint>Выключено: они платят, что имеют, и всё равно обустраиваются. Включено: они пропускают рынок и бездельничают за вашими стенами, как ванильный караван.</RimMarket.Settings.TurnAwayIfBrokeHint>
+	<!-- EN: Free after a RimToll toll -->
+	<RimMarket.Settings.WaiveAfterToll>Бесплатно после пошлины RimToll</RimMarket.Settings.WaiveAfterToll>
+	<!-- EN: Only matters when RimToll is loaded. A faction that paid your toll post less than a day ago is not charged a second time at the stall. -->
+	<RimMarket.Settings.WaiveAfterTollHint>Важно, только когда загружен RimToll. С фракции, заплатившей вашему посту пошлины меньше дня назад, второй раз у прилавка не взимают плату.</RimMarket.Settings.WaiveAfterTollHint>
+	<!-- EN: Wanted notice prices -->
+	<RimMarket.Settings.WantedPrice>Цены объявлений о розыске</RimMarket.Settings.WantedPrice>
+	<!-- EN: Scales what factions ask, in silver or in goods, when they answer one of your wanted notices. -->
+	<RimMarket.Settings.WantedPriceHint>Масштабирует то, что фракции просят, в серебре или товарах, когда отвечают на ваше объявление о розыске.</RimMarket.Settings.WantedPriceHint>
+	<!-- EN: Shoppers from {0} have heard about the market and are walking over. -->
+	<RimMarket.ShoppersArrived>Покупатели от {0} услышали о рынке и уже идут сюда.</RimMarket.ShoppersArrived>
+	<!-- EN: Shoppers from {0} heard the colony sells cheap and have come for a bargain. -->
+	<RimMarket.ShoppersForBargains>Покупатели от {0} услышали, что колония продаёт дёшево, и пришли за выгодной покупкой.</RimMarket.ShoppersForBargains>
+	<!-- EN: Shoppers from {0} have come to see what the colony has on its stalls. -->
+	<RimMarket.ShoppersForColonyStall>Покупатели от {0} пришли посмотреть, что колония выставила на прилавках.</RimMarket.ShoppersForColonyStall>
+	<!-- EN: A wealthy buyer from {0} has come for your {1}. -->
+	<RimMarket.ShoppersRich>Богатый покупатель от {0} пришёл за вашим {1}.</RimMarket.ShoppersRich>
+	<!-- EN: Show or hide the spot on the ground. The market keeps working either way, and the maypole still goes up on it during a Great Fair. -->
+	<RimMarket.ShowMarkerDesc>Показать или скрыть место на земле. Рынок продолжает работать в любом случае, а майское дерево на Великой ярмарке по-прежнему ставят на нём.</RimMarket.ShowMarkerDesc>
+	<!-- EN: Show marker -->
+	<RimMarket.ShowMarkerLabel>Показать маркер</RimMarket.ShowMarkerLabel>
+	<!-- EN: Show or hide the spot on the ground. It keeps working either way, and you can still select it by clicking its cell. -->
+	<RimMarket.ShowSpotDesc>Показать или скрыть место на земле. Оно продолжает работать в любом случае, и его по-прежнему можно выбрать кликом по его клетке.</RimMarket.ShowSpotDesc>
+	<!-- EN: Show spot -->
+	<RimMarket.ShowSpotLabel>Показать место</RimMarket.ShowSpotLabel>
+	<!-- EN: Spot hidden -->
+	<RimMarket.SpotHidden>Место скрыто</RimMarket.SpotHidden>
+	<!-- EN: The merchant's spot is blocked -->
+	<RimMarket.StallBlocked>Место торговца заблокировано</RimMarket.StallBlocked>
+	<!-- EN: Copy sales table -->
+	<RimMarket.StallCopySetup>Копировать таблицу продаж</RimMarket.StallCopySetup>
+	<!-- EN: Copy what this stall sells: articles, counts, prices, quality, refill and keep home. Paste it on other stalls to set them up the same way. -->
+	<RimMarket.StallCopySetupDesc>Копировать, что продаёт этот прилавок: товары, количества, цены, качество, пополнение и резерв дома. Вставьте на другие прилавки, чтобы настроить их так же.</RimMarket.StallCopySetupDesc>
+	<!-- EN: Stall fee due: {0} silver -->
+	<RimMarket.StallFeeDue>Плата за прилавок к уплате: {0} серебра</RimMarket.StallFeeDue>
+	<!-- EN: Stall fee paid: {0} silver -->
+	<RimMarket.StallFeePaid>Плата за прилавок уплачена: {0} серебра</RimMarket.StallFeePaid>
+	<!-- EN: Stall fee: they had nothing to pay with -->
+	<RimMarket.StallFeeUnpaid>Плата за прилавок: платить было нечем</RimMarket.StallFeeUnpaid>
+	<!-- EN: Stall fee waived -->
+	<RimMarket.StallFeeWaived>Плата за прилавок отменена</RimMarket.StallFeeWaived>
+	<!-- EN: Waiting for the fighting to end before packing up -->
+	<RimMarket.StallFightingHold>Ждёт окончания боя, прежде чем собраться</RimMarket.StallFightingHold>
+	<!-- EN: Free -->
+	<RimMarket.StallFree>Свободно</RimMarket.StallFree>
+	<!-- EN: Freezer off: the goods on this stall spoil as usual -->
+	<RimMarket.StallFreezerOff>Морозильник выключен: товары на этом прилавке портятся как обычно</RimMarket.StallFreezerOff>
+	<!-- EN: Freezer running: the goods on this stall do not spoil -->
+	<RimMarket.StallFreezerOn>Морозильник работает: товары на этом прилавке не портятся</RimMarket.StallFreezerOn>
+	<!-- EN: Sold to guests: {0} silver -->
+	<RimMarket.StallGuestSales>Продано гостям: {0} серебра</RimMarket.StallGuestSales>
+	<!-- EN: Haggling: the merchant took offence -->
+	<RimMarket.StallHaggleLost>Торг: торговец обиделся</RimMarket.StallHaggleLost>
+	<!-- EN: Haggling: not tried yet -->
+	<RimMarket.StallHaggleOpen>Торг: ещё не пробовали</RimMarket.StallHaggleOpen>
+	<!-- EN: Haggling: better prices -->
+	<RimMarket.StallHaggleWon>Торг: цены лучше</RimMarket.StallHaggleWon>
+	<!-- EN: The market is closed -->
+	<RimMarket.StallMarketClosed>Рынок закрыт</RimMarket.StallMarketClosed>
+	<!-- EN: No market marker covers this stall -->
+	<RimMarket.StallNoMarker>Ни один маркер рынка не покрывает этот прилавок</RimMarket.StallNoMarker>
+	<!-- EN: Here on your special order: no stall fee. -->
+	<RimMarket.StallOrderLine>Здесь по вашему особому заказу: платы за прилавок нет.</RimMarket.StallOrderLine>
+	<!-- EN: Paste sales table -->
+	<RimMarket.StallPasteSetup>Вставить таблицу продаж</RimMarket.StallPasteSetup>
+	<!-- EN: Replace this stall's sales table with the copied one. A stall that was not a colony stall becomes one. Select several stalls to set them all up at once.  Counts are per stall: 50 to sell, pasted on five stalls, is 250 to sell. -->
+	<RimMarket.StallPasteSetupDesc>Заменить таблицу продаж этого прилавка скопированной. Прилавок, не бывший прилавком колонии, становится им. Выберите несколько прилавков, чтобы настроить все сразу.  Количества — на прилавок: 50 на продажу, вставленные на пять прилавков, — это 250 на продажу.</RimMarket.StallPasteSetupDesc>
+	<!-- EN: Change of guard: {0} is coming to take over from {1} -->
+	<RimMarket.StallRelief>Смена охраны: {0} идёт сменить {1}</RimMarket.StallRelief>
+	<!-- EN: Your market's reputation: prices {0}% better -->
+	<RimMarket.StallRepBetter>Репутация вашего рынка: цены лучше на {0}%</RimMarket.StallRepBetter>
+	<!-- EN: Your market's reputation: prices {0}% worse -->
+	<RimMarket.StallRepWorse>Репутация вашего рынка: цены хуже на {0}%</RimMarket.StallRepWorse>
+	<!-- EN: How many to sell, out of what the colony has. With Refill ticked, how many to keep on the counter. Type a number in the box, or use the buttons: hold Shift for 10 at a time, Ctrl for 100. All: everything, or nothing if it is already everything. Drag across the All buttons to set several lines at once. -->
+	<RimMarket.StallSetupAdjustTip>Сколько продать из того, что есть в колонии. При отмеченном «Пополнение» — сколько держать на стойке. Введите число в поле или используйте кнопки: Shift — по 10, Ctrl — по 100. «Всё»: всё, или ничего, если это уже всё. Потяните через кнопки «Всё», чтобы задать несколько строк сразу.</RimMarket.StallSetupAdjustTip>
+	<!-- EN: All -->
+	<RimMarket.StallSetupAll>Всё</RimMarket.StallSetupAll>
+	<!-- EN: In colony -->
+	<RimMarket.StallSetupAvailable>В колонии</RimMarket.StallSetupAvailable>
+	<!-- EN: Demand: {0}. Every sale of this lowers it, it comes back over a few days. Low demand means fewer and cheaper sales. -->
+	<RimMarket.StallSetupDemandTip>Спрос: {0}. Каждая продажа этого снижает его, он возвращается за несколько дней. Низкий спрос означает меньшие и более дешёвые продажи.</RimMarket.StallSetupDemandTip>
+	<!-- EN: With Vanilla Trading Expanded, demand only changes how often it sells. The price follows VTE's market. -->
+	<RimMarket.StallSetupDemandVte>С Vanilla Trading Expanded спрос меняет только то, как часто оно продаётся. Цена следует рынку VTE.</RimMarket.StallSetupDemandVte>
+	<!-- EN: At these prices a group of shoppers comes about once every {0}, while the market is open in the daytime. -->
+	<RimMarket.StallSetupDraw>По этим ценам группа покупателей приходит примерно раз в {0}, пока рынок открыт днём.</RimMarket.StallSetupDraw>
+	<!-- EN: Word of the bargains gets around: a group of shoppers comes about once every {0}, while the market is open in the daytime. -->
+	<RimMarket.StallSetupDrawBargain>Слово о выгодных покупках расходится: группа покупателей приходит примерно раз в {0}, пока рынок открыт днём.</RimMarket.StallSetupDrawBargain>
+	<!-- EN: At these prices word gets around slowly: a group of shoppers comes about once every {0}, while the market is open in the daytime. -->
+	<RimMarket.StallSetupDrawDear>По этим ценам слово расходится медленно: группа покупателей приходит примерно раз в {0}, пока рынок открыт днём.</RimMarket.StallSetupDrawDear>
+	<!-- EN: Shoppers are switched off in the mod settings. Only Hospitality guests buy here. -->
+	<RimMarket.StallSetupDrawOff>Покупатели выключены в настройках мода. Здесь покупают только гости Hospitality.</RimMarket.StallSetupDrawOff>
+	<!-- EN: Choose what goes on the counter, how many and at what price. Your haulers bring the goods over by themselves. A line stops once its count is sold, unless you tick Refill: then the stall keeps that many on the counter for good. Customers pay with their own silver; the dearer the article, the more of them walk on. -->
+	<RimMarket.StallSetupIntro>Выберите, что лежит на стойке, сколько и по какой цене. Ваши носильщики принесут товары сами. Строка останавливается, когда её количество продано, если не отмечено «Пополнение»: тогда прилавок постоянно держит на стойке это число. Покупатели платят своим серебром; чем дороже товар, тем больше людей проходит мимо.</RimMarket.StallSetupIntro>
+	<!-- EN: Article -->
+	<RimMarket.StallSetupItem>Товар</RimMarket.StallSetupItem>
+	<!-- EN: None on the map right now. -->
+	<RimMarket.StallSetupNoneAround>Сейчас ничего нет на карте.</RimMarket.StallSetupNoneAround>
+	<!-- EN: Nothing in the colony matches. -->
+	<RimMarket.StallSetupNothing>В колонии ничего не совпадает.</RimMarket.StallSetupNothing>
+	<!-- EN: On counter -->
+	<RimMarket.StallSetupOnCounter>На стойке</RimMarket.StallSetupOnCounter>
+	<!-- EN: Only what is for sale -->
+	<RimMarket.StallSetupOnlyForSale>Только продаваемое</RimMarket.StallSetupOnlyForSale>
+	<!-- EN: Price -->
+	<RimMarket.StallSetupPrice>Цена</RimMarket.StallSetupPrice>
+	<!-- EN: The asking price, as a share of the article's sell value. Like in vanilla, weapons sell for 20% of their worth and furniture for 70%. Shift: 25% at a time. -->
+	<RimMarket.StallSetupPriceHeaderTip>Запрашиваемая цена как доля от цены продажи товара. Как в ваниле, оружие продаётся за 20% его стоимости, а мебель — за 70%. Shift: по 25% за раз.</RimMarket.StallSetupPriceHeaderTip>
+	<!-- EN: {0} of its sell value: {1} silver each. At this price a customer who fancies it buys it {2} of the time. -->
+	<RimMarket.StallSetupPriceTip>{0} от его цены продажи: {1} серебра за штуку. По этой цене желающий купит его в {2} случаев.</RimMarket.StallSetupPriceTip>
+	<!-- EN: Quality -->
+	<RimMarket.StallSetupQuality>Качество</RimMarket.StallSetupQuality>
+	<!-- EN: Only goods in this quality range go on the counter. Pick a range to get rid of your poor stuff, or to sell only the good things. -->
+	<RimMarket.StallSetupQualityTip>На стойку попадают только товары в этом диапазоне качества. Выберите диапазон, чтобы избавиться от плохого, или чтобы продавать только хорошее.</RimMarket.StallSetupQualityTip>
+	<!-- EN: Refill -->
+	<RimMarket.StallSetupRefill>Пополнение</RimMarket.StallSetupRefill>
+	<!-- EN: Ticked: the stall keeps this many on the counter and your haulers bring more after every sale. The line never runs out. Unticked: it sells this many, then the line is done.  Drag across the boxes to set several lines at once. -->
+	<RimMarket.StallSetupRefillTip>Отмечено: прилавок держит это число на стойке, и ваши носильщики принесут ещё после каждой продажи. Строка никогда не кончается. Не отмечено: продаётся это число, затем строка завершена.  Потяните через поля, чтобы задать несколько строк сразу.</RimMarket.StallSetupRefillTip>
+	<!-- EN: Keep home -->
+	<RimMarket.StallSetupReserve>Резерв дома</RimMarket.StallSetupReserve>
+	<!-- EN: Your haulers stop bringing this to the stall once the colony is down to this many, so you never sell your last medicine. What is already on the counter stays for sale.  Hold Shift for 10 at a time, Ctrl for 100. -->
+	<RimMarket.StallSetupReserveTip>Ваши носильщики перестанут приносить это к прилавку, когда в колонии останется это число, чтобы вы никогда не продали последние лекарства. Что уже на стойке, остаётся на продажу.  Удерживайте Shift для шага 10, Ctrl — 100.</RimMarket.StallSetupReserveTip>
+	<!-- EN: {0} articles to sell across {1} lines, about {2} silver if it all goes. -->
+	<RimMarket.StallSetupSummary>На продажу {0} товаров в {1} строках, около {2} серебра, если всё уйдёт.</RimMarket.StallSetupSummary>
+	<!-- EN: Nothing for sale yet. -->
+	<RimMarket.StallSetupSummaryNone>Пока ничего не продаётся.</RimMarket.StallSetupSummaryNone>
+	<!-- EN: {0}: sales table -->
+	<RimMarket.StallSetupTitle>{0}: таблица продаж</RimMarket.StallSetupTitle>
+	<!-- EN: To sell -->
+	<RimMarket.StallSetupToSell>На продажу</RimMarket.StallSetupToSell>
+	<!-- EN: Share collected: {0} silver ({1} owed) -->
+	<RimMarket.StallShare>Собрано доли: {0} серебра (долг {1})</RimMarket.StallShare>
+	<!-- EN: {0} of {1} ({2}) -->
+	<RimMarket.StallTaken>{0} из {1} ({2})</RimMarket.StallTaken>
+	<!-- EN: Packs up in {0} hours -->
+	<RimMarket.StallTimeLeft>Соберётся через {0} часов</RimMarket.StallTimeLeft>
+	<!-- EN: Merchants cannot reach the merchant's spot from the map edge -->
+	<RimMarket.StallUnreachable>Торговцы не могут дойти до места торговца от края карты</RimMarket.StallUnreachable>
+	<!-- EN: On watch: {0} -->
+	<RimMarket.StallWatch>На посту: {0}</RimMarket.StallWatch>
+	<!-- EN: A merchant is using this stall -->
+	<RimMarket.SwapSideBusy>Торговец пользуется этим прилавком</RimMarket.SwapSideBusy>
+	<!-- EN: Move the merchant's spot to the other end of the stall. -->
+	<RimMarket.SwapSideDesc>Переместить место торговца к другому торцу прилавка.</RimMarket.SwapSideDesc>
+	<!-- EN: Swap side -->
+	<RimMarket.SwapSideLabel>Поменять сторону</RimMarket.SwapSideLabel>
+	<!-- EN: {0} is incapable of violence -->
+	<RimMarket.TackleIncapable>{0} не способен к насилию</RimMarket.TackleIncapable>
+	<!-- EN: Tackle {0} -->
+	<RimMarket.TackleThief>Повалить {0}</RimMarket.TackleThief>
+	<!-- EN: you bought {0} silver of goods -->
+	<RimMarket.TakingsBought>вы купили товаров на {0} серебра</RimMarket.TakingsBought>
+	<!-- EN: the market collected {0} in fees -->
+	<RimMarket.TakingsFees>рынок собрал {0} плат</RimMarket.TakingsFees>
+	<!-- EN: guests spent {0} -->
+	<RimMarket.TakingsGuests>гости потратили {0}</RimMarket.TakingsGuests>
+	<!-- EN: the inn earned {0} -->
+	<RimMarket.TakingsInn>гостиница заработала {0}</RimMarket.TakingsInn>
+	<!-- EN: Takings: {0}. -->
+	<RimMarket.TakingsLine>Выручка: {0}.</RimMarket.TakingsLine>
+	<!-- EN: No business done. -->
+	<RimMarket.TakingsNone>Дел не было.</RimMarket.TakingsNone>
+	<!-- EN: you sold them {0} silver worth -->
+	<RimMarket.TakingsSold>вы продали им на {0} серебра</RimMarket.TakingsSold>
+	<!-- EN: Send a colonist to the counter to trade with {0}. -->
+	<RimMarket.TradeGizmoDesc>Отправить колониста к стойке торговать с {0}.</RimMarket.TradeGizmoDesc>
+	<!-- EN: Trade -->
+	<RimMarket.TradeGizmoLabel>Торговля</RimMarket.TradeGizmoLabel>
+	<!-- EN: {0} can't trade right now: {1}. -->
+	<RimMarket.TradeNotNow>{0} сейчас не может торговать: {1}.</RimMarket.TradeNotNow>
+	<!-- EN: asleep, come back when they wake up -->
+	<RimMarket.TradeWhyAsleep>спит, возвращайтесь, когда проснётся</RimMarket.TradeWhyAsleep>
+	<!-- EN: busy with something else, try again in a moment -->
+	<RimMarket.TradeWhyBusy>занят другим делом, попробуйте через минуту</RimMarket.TradeWhyBusy>
+	<!-- EN: gone -->
+	<RimMarket.TradeWhyGone>ушёл</RimMarket.TradeWhyGone>
+	<!-- EN: packing up to leave -->
+	<RimMarket.TradeWhyLeaving>собирается уходить</RimMarket.TradeWhyLeaving>
+	<!-- EN: not in a fit state -->
+	<RimMarket.TradeWhyUnwell>не в подходящей форме</RimMarket.TradeWhyUnwell>
+	<!-- EN: the merchant is not trading right now -->
+	<RimMarket.TraderBusy>торговец сейчас не торгует</RimMarket.TraderBusy>
+	<!-- EN: A Trading Control spot is on this map: caravans wait there until a stall is free. -->
+	<RimMarket.TradingControlNote>На этой карте есть место Trading Control: караваны ждут там, пока не освободится прилавок.</RimMarket.TradingControlNote>
+	<!-- EN: grumbling -->
+	<RimMarket.VerdictGrumbling>ворча</RimMarket.VerdictGrumbling>
+	<!-- EN: without a word -->
+	<RimMarket.VerdictNeutral>молча</RimMarket.VerdictNeutral>
+	<!-- EN: with a smile -->
+	<RimMarket.VerdictPleased>с улыбкой</RimMarket.VerdictPleased>
+	<!-- EN: the market has reached its merchant limit (mod settings) -->
+	<RimMarket.WaitMarketFull>рынок достиг предела торговцев (настройки мода)</RimMarket.WaitMarketFull>
+	<!-- EN: every stall is taken -->
+	<RimMarket.WaitNoFreeStall>все прилавки заняты</RimMarket.WaitNoFreeStall>
+	<!-- EN: the free stalls are out of their reach -->
+	<RimMarket.WaitUnreachable>свободные прилавки недостижимы для них</RimMarket.WaitUnreachable>
+	<!-- EN: Accept -->
+	<RimMarket.WantedAccept>Принять</RimMarket.WantedAccept>
+	<!-- EN: You accepted the offer from {0}. The goods leave {1} shortly. -->
+	<RimMarket.WantedAccepted>Вы приняли предложение от {0}. Товары скоро покинут {1}.</RimMarket.WantedAccepted>
+	<!-- EN: a notice is already out -->
+	<RimMarket.WantedAlreadyOut>объявление уже размещено</RimMarket.WantedAlreadyOut>
+	<!-- EN: Barter fell through -->
+	<RimMarket.WantedBarterFailedLabel>Бартер сорвался</RimMarket.WantedBarterFailedLabel>
+	<!-- EN: {0} came for {1}, or {2} silver, and found neither. They keep your goods and remember the trip. -->
+	<RimMarket.WantedBarterFailedText>{0} пришёл за {1} или {2} серебра и не нашёл ни того ни другого. Они оставляют ваши товары себе и помнят поездку.</RimMarket.WantedBarterFailedText>
+	<!-- EN: You do not have it in storage right now. -->
+	<RimMarket.WantedBarterMissing>Сейчас этого нет у вас на складе.</RimMarket.WantedBarterMissing>
+	<!-- EN: The barter goods were gone, so {0} took {1} silver instead. -->
+	<RimMarket.WantedBarterSilver>Товаров бартера не оказалось, поэтому {0} взял вместо этого {1} серебра.</RimMarket.WantedBarterSilver>
+	<!-- EN: {0} collected the barter: {1}. -->
+	<RimMarket.WantedBarterTaken>{0} забрал бартер: {1}.</RimMarket.WantedBarterTaken>
+	<!-- EN: a barter -->
+	<RimMarket.WantedBarterWord>бартер</RimMarket.WantedBarterWord>
+	<!-- EN: You asked for: {0}. -->
+	<RimMarket.WantedBoardHead>Вы просили: {0}.</RimMarket.WantedBoardHead>
+	<!-- EN: No offers yet. Towns take their time. -->
+	<RimMarket.WantedBoardNone>Предложений пока нет. Города не торопятся.</RimMarket.WantedBoardNone>
+	<!-- EN: Offers on your wanted notice -->
+	<RimMarket.WantedBoardTitle>Предложения по вашему объявлению</RimMarket.WantedBoardTitle>
+	<!-- EN: More answers may still come. -->
+	<RimMarket.WantedBoardWaiting>Могут ещё прийти ответы.</RimMarket.WantedBoardWaiting>
+	<!-- EN: See your wanted notice -->
+	<RimMarket.WantedCallBoard>Посмотреть ваше объявление</RimMarket.WantedCallBoard>
+	<!-- EN: Ask every friendly town for something specific and see who answers. -->
+	<RimMarket.WantedCallInfo>Попросить каждый дружественный город о чём-то конкретном и посмотреть, кто ответит.</RimMarket.WantedCallInfo>
+	<!-- EN: Post a wanted notice -->
+	<RimMarket.WantedCallLabel>Разместить объявление о розыске</RimMarket.WantedCallLabel>
+	<!-- EN: Your wanted notice has run its course. -->
+	<RimMarket.WantedClosed>Срок вашего объявления о розыске истёк.</RimMarket.WantedClosed>
+	<!-- EN: Type an amount, then press Enter or click elsewhere. The buttons go faster with Shift (10 at a time) or Ctrl (100 at a time). -->
+	<RimMarket.WantedCountTip>Введите количество, затем нажмите Enter или кликните в другом месте. Кнопки идут быстрее с Shift (по 10) или Ctrl (по 100).</RimMarket.WantedCountTip>
+	<!-- EN: special orders are turned off in the settings -->
+	<RimMarket.WantedDisabled>особые заказы отключены в настройках</RimMarket.WantedDisabled>
+	<!-- EN: Offer stands for {0}. -->
+	<RimMarket.WantedExpires>Предложение действует {0}.</RimMarket.WantedExpires>
+	<!-- EN: Haggle -->
+	<RimMarket.WantedHaggle>Торговаться</RimMarket.WantedHaggle>
+	<!-- EN: {0} off ({1} chance) -->
+	<RimMarket.WantedHaggleAsk>Скидку {0} (шанс {1})</RimMarket.WantedHaggleAsk>
+	<!-- EN: {0} off ({1} chance, they may walk away if it fails) -->
+	<RimMarket.WantedHaggleAskRisky>Скидку {0} (шанс {1}, при неудаче могут уйти)</RimMarket.WantedHaggleAskRisky>
+	<!-- EN: {0} off ({1} chance, they walk away if it fails) -->
+	<RimMarket.WantedHaggleAskSure>Скидку {0} (шанс {1}, при неудаче уйдут)</RimMarket.WantedHaggleAskSure>
+	<!-- EN: {0}, your best talker, haggles over this offer. One try per offer. Ask for a little and they may say no, ask for too much and they may take the offer back. -->
+	<RimMarket.WantedHaggleDesc>{0}, ваш лучший болтун, торгуется по этому предложению. Одна попытка на предложение. Попросите немного — могут отказать, попросите слишком много — могут забрать предложение.</RimMarket.WantedHaggleDesc>
+	<!-- EN: Already haggled over this offer. -->
+	<RimMarket.WantedHaggleDone>По этому предложению уже торговались.</RimMarket.WantedHaggleDone>
+	<!-- EN: {0} asks for -->
+	<RimMarket.WantedHaggleMenu>{0} просит</RimMarket.WantedHaggleMenu>
+	<!-- EN: None of your colonists here can negotiate. -->
+	<RimMarket.WantedHaggleNoOne>Никто из ваших колонистов здесь не может вести переговоры.</RimMarket.WantedHaggleNoOne>
+	<!-- EN: {0} won't budge. The offer stands as it was. -->
+	<RimMarket.WantedHaggleRefused>{0} не уступит. Предложение остаётся как было.</RimMarket.WantedHaggleRefused>
+	<!-- EN: {0} took offence and withdrew the offer. -->
+	<RimMarket.WantedHaggleWalked>{0} обиделся и забрал предложение.</RimMarket.WantedHaggleWalked>
+	<!-- EN: {0} talked {1} down. The offer is now {2} silver. -->
+	<RimMarket.WantedHaggleWon>{0} сбил {1} с цены. Теперь предложение — {2} серебра.</RimMarket.WantedHaggleWon>
+	<!-- EN: {0} talked {1} down. They ask for less in trade. -->
+	<RimMarket.WantedHaggleWonBarter>{0} сбил {1} с цены. Они просят меньше в торговле.</RimMarket.WantedHaggleWonBarter>
+	<!-- EN: Order handed over -->
+	<RimMarket.WantedHandedOverLabel>Заказ передан</RimMarket.WantedHandedOverLabel>
+	<!-- EN: {0} handed over your goods next to their stall: {1}.  They are yours now. Your haulers will put them away, or you can jump to them from this letter. -->
+	<RimMarket.WantedHandedOverText>{0} передал ваши товары рядом со своим прилавком: {1}.  Теперь они ваши. Ваши носильщики уберут их, или вы можете перейти к ним из этого письма.</RimMarket.WantedHandedOverText>
+	<!-- EN: Nobody seems interested in your notice. Try other goods, or make some friends first. -->
+	<RimMarket.WantedNobody>Кажется, ваше объявление никого не заинтересовало. Попробуйте другие товары или сначала заведите друзей.</RimMarket.WantedNobody>
+	<!-- EN: {0} answered your wanted notice: {1}. -->
+	<RimMarket.WantedOfferIn>{0} ответил на ваше объявление о розыске: {1}.</RimMarket.WantedOfferIn>
+	<!-- EN: {0}, from {1}. Here in about {2}. {3} -->
+	<RimMarket.WantedOfferTitle>{0}, из {1}. Здесь примерно через {2}. {3}</RimMarket.WantedOfferTitle>
+	<!-- EN: (only part of what you asked) -->
+	<RimMarket.WantedPartial>(только часть запрошенного)</RimMarket.WantedPartial>
+	<!-- EN: Barter: they want {0}, collected when they arrive. If it is gone by then, {1} silver instead. -->
+	<RimMarket.WantedPayBarter>Бартер: им нужно {0}, заберут по прибытии. Если к тому времени этого не будет, вместо этого {1} серебра.</RimMarket.WantedPayBarter>
+	<!-- EN: Price: {0} silver, paid now. -->
+	<RimMarket.WantedPaySilver>Цена: {0} серебра, платятся сейчас.</RimMarket.WantedPaySilver>
+	<!-- EN: Post the notice -->
+	<RimMarket.WantedPost>Разместить объявление</RimMarket.WantedPost>
+	<!-- EN: Your wanted notice is out. Offers should trickle in over the next few days. -->
+	<RimMarket.WantedPosted>Ваше объявление о розыске размещено. Предложения будут поступать в ближайшие дни.</RimMarket.WantedPosted>
+	<!-- EN: {0} silver -->
+	<RimMarket.WantedSilverWord>{0} серебра</RimMarket.WantedSilverWord>
+	<!-- EN: Their town is gone. -->
+	<RimMarket.WantedTownGone>Их город исчез.</RimMarket.WantedTownGone>
+	<!-- EN: Name exactly what you want, up to {0} different goods. The notice goes to every town that is not at war with you. Over the next few days some of them answer with an offer: a price, a delay, sometimes only part of the lot, and now and then a barter instead of silver.  Offers usually cost the trip plus a good share of the goods' value, less if they like you. The offer pays for the goods: when the caravan arrives, they are yours. -->
+	<RimMarket.WantedWindowIntro>Назовите точно, что вам нужно, до {0} разных товаров. Объявление уходит в каждый город, не воюющий с вами. В ближайшие дни некоторые ответят предложением: ценой, задержкой, иногда лишь частью партии, а порой бартером вместо серебра.  Предложения обычно стоят поездку плюс хорошую долю ценности товаров, дешевле, если вы им нравитесь. Предложение оплачивает товары: по прибытии каравана они ваши.</RimMarket.WantedWindowIntro>
+	<!-- EN: Wanted notice -->
+	<RimMarket.WantedWindowTitle>Объявление о розыске</RimMarket.WantedWindowTitle>
+	<!-- EN: Take the notice down -->
+	<RimMarket.WantedWithdraw>Снять объявление</RimMarket.WantedWithdraw>
+	<!-- EN: Take the notice down? Every offer on it is dropped. -->
+	<RimMarket.WantedWithdrawConfirm>Снять объявление? Все предложения по нему отбрасываются.</RimMarket.WantedWithdrawConfirm>
+</LanguageData>

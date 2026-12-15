@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: An enclosed, space-efficient growing unit designed for use on gravships. Built into the floor for unobstructed movement, it features integrated sunlamps and a nutrient system that must remain powered, as plants will die if power is cut.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Agrocell.description>Закрытое компактное устройство выращивания, предназначенное для гравикораблей. Встроено в пол для беспрепятственного перемещения, оснащено встроенными солнечными лампами и системой питания, которая должна оставаться включённой, иначе растения погибнут при отключении питания.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Agrocell.description>
+	<!-- EN: agrocell -->
+	<VGE_Agrocell.label>агроячейка</VGE_Agrocell.label>
+	<!-- EN: A small-sized box containing large uranium shells. Used by different gauss artillery turrets to reload. A box is fed directly into an adjacent gravship artillery when it needs to be reloaded.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_AmmoBox_GaussShell.description>Небольшой ящик с крупными урановыми снарядами. Используется различными гаусс-артиллерийскими турелями для перезарядки. Ящик подаётся напрямую в соседнюю артиллерию гравикорабля, когда ей нужна перезарядка.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_AmmoBox_GaussShell.description>
+	<!-- EN: gauss shell ammo box -->
+	<VGE_AmmoBox_GaussShell.label>ящик боеприпасов гаусс-снарядов</VGE_AmmoBox_GaussShell.label>
+	<!-- EN: A medium gravship-mounted energy weapon that fires short, razor-sharp bursts of cutting beam with surgical precision. Built to punch holes through critical systems, the caster trades sustained suppression for rapid, accurate strikes. Requires a linked targeting terminal with an operator to function. Uses a lot of power to fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_AnticraftCaster.description>Среднее энергетическое оружие гравикорабля, стреляющее короткими острыми залпами режущего луча с хирургической точностью. Созданный для пробивания критических систем, излучатель жертвует длительным подавлением ради быстрых точных ударов. Для работы требует связанного терминала наведения с оператором. При стрельбе расходует много энергии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_AnticraftCaster.description>
+	<!-- EN: anticraft caster -->
+	<VGE_AnticraftCaster.label>противокорабельный излучатель</VGE_AnticraftCaster.label>
+	<!-- EN: oxygen u³ -->
+	<VGE_Apparel_OxygenPack.comps.CompApparelOxygenProvider.chargeNoun>кислород, м³</VGE_Apparel_OxygenPack.comps.CompApparelOxygenProvider.chargeNoun>
+	<!-- EN: A utility pack containing a large supply of compressed oxygen. When worn with vacuum-sealed apparel, it provides full immunity to vacuum by supplying breathable air. The pack only consumes oxygen while in vacuum and must be periodically reloaded. It also dramatically reduces exposure to pollution through the lungs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Apparel_OxygenPack.description>Утилитарный ранец с большим запасом сжатого кислорода. При ношении с вакуумно-герметичной одеждой он обеспечивает полную невосприимчивость к вакууму, снабжая пригодным для дыхания воздухом. Ранец потребляет кислород только в вакууме и должен периодически перезаправляться. Он также резко снижает воздействие загрязнения через лёгкие.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Apparel_OxygenPack.description>
+	<!-- EN: oxygen pack -->
+	<VGE_Apparel_OxygenPack.label>кислородный ранец</VGE_Apparel_OxygenPack.label>
+	<!-- EN: A helmet that efficiently recycles the user's oxygen, allowing them to breathe in the vacuum of space for hours at a time. The process isn't perfectly efficient, so the user must periodically return to a pressurized environment.  Expensive and beautiful, prestige vacsuit helmet like this is usually made for those of high status in the royal navy. Embedded eltex threads also enhance the wearer's psychic sensitivity.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Apparel_VacsuitHelmet_Prestige.description>Шлем, эффективно перерабатывающий кислород пользователя, позволяя ему дышать в вакууме космоса часами. Процесс неидеален по эффективности, поэтому пользователь должен периодически возвращаться в среду с давлением. Дорогие и красивые престижные шлемы вакуумных костюмов такого рода обычно изготавливаются для лиц высокого статуса в королевском флоте. Встроенные нити элтекса также повышают психическую чувствительность владельца.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Apparel_VacsuitHelmet_Prestige.description>
+	<!-- EN: prestige vacsuit helmet -->
+	<VGE_Apparel_VacsuitHelmet_Prestige.label>престижный шлем вакуумного костюма</VGE_Apparel_VacsuitHelmet_Prestige.label>
+	<!-- EN: A protective suit that keeps the user safe in the vacuum of space. The suit restricts the wearer's movement, considerably reducing their movement speed.  Expensive and beautiful, prestige vacsuits like this is usually made for those of high status in the royal navy. Embedded eltex threads also enhance the wearer's psychic sensitivity.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Apparel_Vacsuit_Prestige.description>Защитный костюм, сохраняющий безопасность пользователя в вакууме космоса. Костюм ограничивает движения владельца, значительно снижая его скорость передвижения. Дорогие и красивые престижные вакуумные костюмы такого рода обычно изготавливаются для лиц высокого статуса в королевском флоте. Встроенные нити элтекса также повышают психическую чувствительность владельца.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Apparel_Vacsuit_Prestige.description>
+	<!-- EN: prestige vacsuit -->
+	<VGE_Apparel_Vacsuit_Prestige.label>престижный вакуумный костюм</VGE_Apparel_Vacsuit_Prestige.label>
+	<!-- EN: astrofire -->
+	<VGE_Astrofire.label>астропламя</VGE_Astrofire.label>
+	<!-- EN: A high-energy synthetic fuel. Used to power gravship thrusters and boosters, or to generate electricity in specialized systems. Extremely combustible, it burns violently even in low-oxygen environments.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Astrofuel.description>Высокоэнергетическое синтетическое топливо. Используется для питания двигателей и ускорителей гравикорабля или для выработки электричества в специализированных системах. Чрезвычайно горюче, яростно горит даже в среде с низким содержанием кислорода.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Astrofuel.description>
+	<!-- EN: astrofuel -->
+	<VGE_Astrofuel.label>астротопливо</VGE_Astrofuel.label>
+	<!-- EN: astrofuel drain -->
+	<VGE_AstrofuelDrain.label>слив астротоплива</VGE_AstrofuelDrain.label>
+	<!-- EN: Produces power by consuming astrofuel. Marginally more efficient than chemfuel generators.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_AstrofuelGenerator.description>Производит энергию, потребляя астротопливо. Незначительно эффективнее генераторов химтоплива.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_AstrofuelGenerator.description>
+	<!-- EN: astrofuel generator -->
+	<VGE_AstrofuelGenerator.label>генератор астротоплива</VGE_AstrofuelGenerator.label>
+	<!-- EN: A large pipe for transporting high-grade astrofuel around. Unlike other pipes, it’s big, bulky and acts as cover.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_AstrofuelPipe.description>Большая труба для транспортировки высококачественного астротоплива. В отличие от других труб, она большая, громоздкая и служит укрытием.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_AstrofuelPipe.description>
+	<!-- EN: astrofuel pipe -->
+	<VGE_AstrofuelPipe.label>труба астротоплива</VGE_AstrofuelPipe.label>
+	<!-- EN: A specialized structure that refines chemfuel into high-grade astrofuel. It must be connected to the astrofuel pipe network and linked to at least one astrofuel tank to operate. Once connected, it automatically converts inserted chemfuel into astrofuel for use in engines and systems.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_AstrofuelSynthesizer.description>Специализированное сооружение, которое перерабатывает химтопливо в высококачественное астротопливо. Для работы оно должно быть подключено к сети труб астротоплива и связано как минимум с одним баком астротоплива. После подключения оно автоматически преобразует вставленное химтопливо в астротопливо для двигателей и систем.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_AstrofuelSynthesizer.description>
+	<!-- EN: astrofuel synthesizer -->
+	<VGE_AstrofuelSynthesizer.label>синтезатор астротоплива</VGE_AstrofuelSynthesizer.label>
+	<!-- EN: astrofuel tap -->
+	<VGE_AstrofuelTap.label>кран астротоплива</VGE_AstrofuelTap.label>
+	<!-- EN: Switches astrofuel flow on and off.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_AstrofuelValve.description>Включает и отключает подачу астротоплива.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_AstrofuelValve.description>
+	<!-- EN: astrofuel valve -->
+	<VGE_AstrofuelValve.label>клапан астротоплива</VGE_AstrofuelValve.label>
+	<!-- EN: A medium sized mechanoid designed to perform construction and firefighting tasks in orbit. It can perform blunt melee attacks if necessary. It is not affected by the slow space traversing speeds.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Astronaut.description>Механоид средних размеров, предназначенный для строительных и противопожарных задач на орбите. При необходимости может выполнять тупые атаки в ближнем бою. Он не подвержен медленным скоростям перемещения в космосе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Astronaut.description>
+	<!-- EN: astronaut -->
+	<VGE_Astronaut.label>астронавт</VGE_Astronaut.label>
+	<!-- EN: torso -->
+	<VGE_Astronaut.tools.torso.label>торс</VGE_Astronaut.tools.torso.label>
+	<!-- EN: Heavily armored mechanoids adapted for zero-G warfare. Astropedes drift silently through space using gravitic stabilizers, unleashing explosive kinetic barrages from their minified mass lances. Their hovering profile makes them ideal for shipboard assaults and station breaches, though their slow movement speed leaves them vulnerable to concentrated fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Astropede.description>Тяжёлобронированные механоиды, адаптированные для войны в невесомости. Астропеды бесшумно дрейфуют в космосе с помощью гравитационных стабилизаторов, высвобождая взрывные кинетические залпы из своих миниатюрных копи-ускорителей массы. Их парящий профиль делает их идеальными для корабельных штурмов и прорывов на станции, хотя их медленное движение делает их уязвимыми для сосредоточенного огня.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Astropede.description>
+	<!-- EN: astropede -->
+	<VGE_Astropede.label>астропед</VGE_Astropede.label>
+	<!-- EN: head -->
+	<VGE_Astropede.tools.head.label>голова</VGE_Astropede.tools.head.label>
+	<!-- EN: A gravtech unit that enhances the precision and stability of astrofuel refinement. When placed next to an astrofuel synthesizer, it enables perfect 1:1 conversion from chemfuel to astrofuel, though the process takes twice as long.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Astropurifier.description>Устройство гравитехнологий, повышающее точность и стабильность переработки астротоплива. При размещении рядом с синтезатором астротоплива оно обеспечивает идеальное преобразование химтоплива в астротопливо в соотношении 1:1, хотя процесс занимает вдвое больше времени.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Astropurifier.description>
+	<!-- EN: astropurifier -->
+	<VGE_Astropurifier.label>астроочиститель</VGE_Astropurifier.label>
+	<!-- EN: A specialized device that balances and synchronizes energy flow between nearby capacitors. It passively boosts their charge and discharge efficiency to peak performance. Requires power to operate.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CapacitorHarmonizer.description>Специализированное устройство, балансирующее и синхронизирующее поток энергии между близлежащими конденсаторами. Оно пассивно повышает эффективность их зарядки и разрядки до пиковой производительности. Для работы требуется энергия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CapacitorHarmonizer.description>
+	<!-- EN: capacitor harmonizer -->
+	<VGE_CapacitorHarmonizer.label>гармонизатор конденсаторов</VGE_CapacitorHarmonizer.label>
+	<!-- EN: Summon diabolus threat -->
+	<VGE_CommsTerminal.comps.CompUsable.useLabel>Вызвать угрозу диавола</VGE_CommsTerminal.comps.CompUsable.useLabel>
+	<!-- EN: A compact version of a comms console that allows radio contact with other factions and orbital traders. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CommsTerminal.description>Компактная версия пульта связи, позволяющая радиосвязь с другими фракциями и орбитальными торговцами. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CommsTerminal.description>
+	<!-- EN: comms terminal -->
+	<VGE_CommsTerminal.label>терминал связи</VGE_CommsTerminal.label>
+	<!-- EN: compact biosculpter pod -->
+	<VGE_CompactBiosculpterPod.label>компактная биоскульпторная капсула</VGE_CompactBiosculpterPod.label>
+	<!-- EN: A space-efficient, gravship-powered drug lab designed for use aboard gravships. Despite its smaller frame, it’s equipped with containers, heaters, and measurement devices for producing various drugs. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CompactDrugLab.description>Компактная нарколаборатория с питанием от гравикорабля, предназначенная для использования на гравикораблях. Несмотря на меньшие размеры, она оснащена контейнерами, нагревателями и измерительными приборами для производства различных наркотиков. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CompactDrugLab.description>
+	<!-- EN: compact drug lab -->
+	<VGE_CompactDrugLab.label>компактная нарколаборатория</VGE_CompactDrugLab.label>
+	<!-- EN: A space-efficient, gravship-powered fabrication bench designed for use aboard gravships. Despite its smaller frame, it’s equipped with advanced tools for producing technological marvels from simpler materials. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CompactFabBench.description>Компактный фабричный верстак с питанием от гравикорабля, предназначенный для использования на гравикораблях. Несмотря на меньшие размеры, он оснащён передовыми инструментами для производства технологических чудес из более простых материалов. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CompactFabBench.description>
+	<!-- EN: compact fabrication bench -->
+	<VGE_CompactFabBench.label>компактный фабричный верстак</VGE_CompactFabBench.label>
+	<!-- EN: A miniaturized version of the gene bank, designed to fit within the confined spaces of a gravship. It stores genepacks and makes them usable for creating new xenogerms when placed near a gene assembler. It draws power directly from the grav engine and prevents genepacks from deteriorating while slowly repairing deterioration.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CompactGeneBank.description>Миниатюрная версия генбанка, предназначенная для тесных пространств гравикорабля. Он хранит генопакеты и делает их пригодными для создания новых ксенозародышей при размещении рядом с геносборщиком. Он питается напрямую от гравидвигателя и предотвращает порчу генопакетов, одновременно медленно исправляя повреждения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CompactGeneBank.description>
+	<!-- EN: compact gene bank -->
+	<VGE_CompactGeneBank.label>компактный генбанк</VGE_CompactGeneBank.label>
+	<!-- EN: A space-efficient, gravship-powered machining table designed for use aboard gravships. Despite its smaller frame, it’s ideal for assembling machinery like guns and ammunition, or breaking down dead mechanoids. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CompactMachiningTable.description>Компактный обрабатывающий стол с питанием от гравикорабля, предназначенный для использования на гравикораблях. Несмотря на меньшие размеры, он идеален для сборки машин, таких как пушки и боеприпасы, или разборки мёртвых механоидов. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CompactMachiningTable.description>
+	<!-- EN: compact machining table -->
+	<VGE_CompactMachiningTable.label>компактный обрабатывающий стол</VGE_CompactMachiningTable.label>
+	<!-- EN: A miniaturized version of the multi-analyzer, designed to work aboard a gravship. While taking up less space, it performs the same essential function: increasing research speed when placed near a high-tech research bench and unlocking advanced projects. Each bench can only benefit from one multi-analyzer. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CompactMultiAnalyzer.description>Миниатюрная версия мультианализатора, предназначенная для работы на гравикорабле. Занимая меньше места, он выполняет ту же основную функцию: увеличивает скорость исследований при размещении рядом с высокотехнологичным исследовательским столом и открывает продвинутые проекты. Каждый стол может получить пользу только от одного мультианализатора. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CompactMultiAnalyzer.description>
+	<!-- EN: compact multi-analyzer -->
+	<VGE_CompactMultiAnalyzer.label>компактный мультианализатор</VGE_CompactMultiAnalyzer.label>
+	<!-- EN: A space-efficient, gravship-powered biofuel refinery designed for use aboard gravships. Despite its smaller frame, it refines biological matter like wood or plant matter into chemfuel. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CompactRefinery.description>Компактный биотопливный завод с питанием от гравикорабля, предназначенный для использования на гравикораблях. Несмотря на меньшие размеры, он перерабатывает биологическое сырьё, такое как древесина или растительное вещество, в химтопливо. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CompactRefinery.description>
+	<!-- EN: compact biofuel refinery -->
+	<VGE_CompactRefinery.label>компактный биотопливный завод</VGE_CompactRefinery.label>
+	<!-- EN: A miniaturized version of the high-tech research bench, designed to fit within the confined spaces of a gravship. Despite its compact size, it features the same computers and electronic equipment, providing the same research capabilities and unlocking advanced projects as its larger counterpart. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CompactResearchBench.description>Миниатюрная версия высокотехнологичного исследовательского стола, предназначенная для тесных пространств гравикорабля. Несмотря на компактные размеры, он оснащён теми же компьютерами и электронным оборудованием, предоставляя те же исследовательские возможности и открывая продвинутые проекты, что и его более крупный аналог. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CompactResearchBench.description>
+	<!-- EN: compact research bench -->
+	<VGE_CompactResearchBench.label>компактный исследовательский стол</VGE_CompactResearchBench.label>
+	<!-- EN: A space-efficient, gravship-powered smithy designed for use aboard gravships. Despite its smaller frame, it can be used to smith non-mechanical weapons and tools, as well as extract usable metal from slag chunks. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CompactSmithy.description>Компактная кузница с питанием от гравикорабля, предназначенная для использования на гравикораблях. Несмотря на меньшие размеры, её можно использовать для изготовления немеханического оружия и инструментов, а также для извлечения пригодного металла из шлаковых кусков. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CompactSmithy.description>
+	<!-- EN: compact smithy -->
+	<VGE_CompactSmithy.label>компактная кузница</VGE_CompactSmithy.label>
+	<!-- EN: A space-efficient, gravship-powered stove designed for use aboard gravships. Despite its smaller frame, it contains a high-efficiency cooktop and integrated prep surface, as well as a butchering slate. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CompactStove.description>Компактная плита с питанием от гравикорабля, предназначенная для использования на гравикораблях. Несмотря на меньшие размеры, она содержит высокоэффективную варочную поверхность и встроенную разделочную поверхность, а также разделочную доску. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CompactStove.description>
+	<!-- EN: compact stove -->
+	<VGE_CompactStove.label>компактная плита</VGE_CompactStove.label>
+	<!-- EN: A space-efficient, gravship-powered tailor bench designed for use aboard gravships. Despite its smaller frame, this workbench comes with a sewing machine for rapid tailoring of clothes. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CompactTailor.description>Компактный швейный стол с питанием от гравикорабля, предназначенный для использования на гравикораблях. Несмотря на меньшие размеры, этот верстак оснащён швейной машиной для быстрого пошива одежды. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CompactTailor.description>
+	<!-- EN: compact tailor bench -->
+	<VGE_CompactTailor.label>компактный швейный стол</VGE_CompactTailor.label>
+	<!-- EN: Gold-rich strata crushed and recrystallized into a tight, resilient vein. Found only in deep space.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Compressed_Gold.description>Богатые золотом слои, раздавленные и перекристаллизованные в плотную устойчивую жилу. Встречается только в глубоком космосе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Compressed_Gold.description>
+	<!-- EN: compressed gold ore -->
+	<VGE_Compressed_Gold.label>прессованная золотая руда</VGE_Compressed_Gold.label>
+	<!-- EN: Jade-bearing vacstone compacted into a rigid, fine-grained mass. Found only in deep space.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Compressed_Jade.description>Содержащий нефрит вакуумит, спрессованный в жёсткую мелкозернистую массу. Встречается только в глубоком космосе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Compressed_Jade.description>
+	<!-- EN: compressed jade -->
+	<VGE_Compressed_Jade.label>прессованный нефрит</VGE_Compressed_Jade.label>
+	<!-- EN: Ultra-dense plasteel conglomerate formed in vacuum over generations; brutally tough to mine. Found only in deep space.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Compressed_Plasteel.description>Сверхплотный конгломерат пластали, сформировавшийся в вакууме за поколения; чрезвычайно трудно добывать. Встречается только в глубоком космосе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Compressed_Plasteel.description>
+	<!-- EN: compressed plasteel -->
+	<VGE_Compressed_Plasteel.label>прессованный пласталь</VGE_Compressed_Plasteel.label>
+	<!-- EN: Silver-bearing rock compacted under extreme pressure into a dense, uniform seam. Found only in deep space.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Compressed_Silver.description>Содержащая серебро порода, спрессованная под экстремальным давлением в плотный однородный пласт. Встречается только в глубоком космосе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Compressed_Silver.description>
+	<!-- EN: compressed silver ore -->
+	<VGE_Compressed_Silver.label>прессованная серебряная руда</VGE_Compressed_Silver.label>
+	<!-- EN: Ancient structural mass fused into a single, ultra-dense vacstone-steel deposit. Found only in deep space.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Compressed_Steel.description>Древняя структурная масса, сплавившаяся в единое сверхплотное месторождение вакуумита и стали. Встречается только в глубоком космосе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Compressed_Steel.description>
+	<!-- EN: compressed steel -->
+	<VGE_Compressed_Steel.label>прессованная сталь</VGE_Compressed_Steel.label>
+	<!-- EN: Uranium-laden rock sintered into a nearly monolithic deposit, difficult to fracture. Found only in deep space.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Compressed_Uranium.description>Порода, насыщенная ураном, спекшаяся в почти монолитное месторождение, трудно поддающееся разрушению. Встречается только в глубоком космосе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Compressed_Uranium.description>
+	<!-- EN: compressed uranium ore -->
+	<VGE_Compressed_Uranium.label>прессованная урановая руда</VGE_Compressed_Uranium.label>
+	<!-- EN: An ultra-dense mass of asteroid rock and dust, compacted over millennia into a near-indestructible block. Found only in deep space.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Compressed_Vacstone.description>Сверхплотная масса астероидной породы и пыли, спрессованной за тысячелетия в почти неразрушимый блок. Встречается только в глубоком космосе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Compressed_Vacstone.description>
+	<!-- EN: compressed vacstone -->
+	<VGE_Compressed_Vacstone.label>прессованный вакуумит</VGE_Compressed_Vacstone.label>
+	<!-- EN: An auxiliary interface that allows a copilot to assist in launching and piloting a gravship. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CopilotConsole.description>Вспомогательный интерфейс, позволяющий второму пилоту помогать в запуске и пилотировании гравикорабля. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CopilotConsole.description>
+	<!-- EN: copilot console -->
+	<VGE_CopilotConsole.label>консоль второго пилота</VGE_CopilotConsole.label>
+	<!-- EN: A compact double-tiered bed designed for gravship use. Maximizes limited space by allowing two crew members to rest in the footprint of one bed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CrewBunkBed.description>Компактная двухъярусная кровать, предназначенная для гравикораблей. Максимизирует ограниченное пространство, позволяя двум членам экипажа отдыхать на площади одной кровати.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CrewBunkBed.description>
+	<!-- EN: crew bunk bed -->
+	<VGE_CrewBunkBed.label>двухъярусная кровать экипажа</VGE_CrewBunkBed.label>
+	<!-- EN: A set of compact lockers designed for gravship crew quarters. Provides a small comfort bonus to all nearby bunk beds. Placing more than one locker near the same bed has no effect.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_CrewLockers.description>Набор компактных шкафчиков, предназначенный для жилых помещений экипажа гравикорабля. Даёт небольшой бонус к комфорту всем близлежащим двухъярусным кроватям. Размещение более одного шкафчика рядом с одной кроватью не даёт эффекта.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_CrewLockers.description>
+	<!-- EN: crew lockers -->
+	<VGE_CrewLockers.label>шкафчики экипажа</VGE_CrewLockers.label>
+	<!-- EN: Opening... -->
+	<VGE_DamagedEscapePod.comps.CompHackableEscapePod.hackedInspectString>Открытие...</VGE_DamagedEscapePod.comps.CompHackableEscapePod.hackedInspectString>
+	<!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+	<VGE_DamagedEscapePod.comps.CompHackableEscapePod.hackedMessage>{HACKER_labelShort} закончил взламывать {SUBJECT_labelNoParenthesisDef}.</VGE_DamagedEscapePod.comps.CompHackableEscapePod.hackedMessage>
+	<!-- EN: Hack to open. -->
+	<VGE_DamagedEscapePod.comps.CompHackableEscapePod.notHackedInspectString>Взломайте, чтобы открыть.</VGE_DamagedEscapePod.comps.CompHackableEscapePod.notHackedInspectString>
+	<!-- EN: A crashlanded, damaged escape pod. Can be hacked open to reveal what's inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_DamagedEscapePod.description>Разбившаяся повреждённая спасательная капсула. Можно взломать, чтобы узнать, что внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_DamagedEscapePod.description>
+	<!-- EN: damaged escape pod -->
+	<VGE_DamagedEscapePod.label>повреждённая спасательная капсула</VGE_DamagedEscapePod.label>
+	<!-- EN: An interface used to monitor the maintenance status of all gravship components. It draws power directly from the grav engine.  &lt;color=#E5E54C&gt;Gameplay impact:&lt;/color&gt; Reduces maintenance sensitivity of all gravship structures on this gravship by 0.5.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_EngineeringConsole.description>Интерфейс, используемый для мониторинга состояния обслуживания всех компонентов гравикорабля. Питается напрямую от гравидвигателя.  &lt;color=#E5E54C&gt;Влияние на геймплей:&lt;/color&gt; Снижает чувствительность к обслуживанию всех структур этого гравикорабля на 0.5.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_EngineeringConsole.description>
+	<!-- EN: engineering console -->
+	<VGE_EngineeringConsole.label>инженерная консоль</VGE_EngineeringConsole.label>
+	<!-- EN: An artificial plant in a sturdy metal pot. It requires no light, water, or air, making it perfect for adding beauty to even the most inhospitable gravship environments.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_FauxPlant.description>Искусственное растение в прочном металлическом горшке. Оно не требует света, воды или воздуха, что делает его идеальным для добавления красоты даже в самые негостеприимные условия гравикорабля.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_FauxPlant.description>
+	<!-- EN: faux plant -->
+	<VGE_FauxPlant.label>искусственное растение</VGE_FauxPlant.label>
+	<!-- EN: A puddle of flammable astrofuel.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Filth_Astrofuel.description>Лужа горючего астротоплива.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Filth_Astrofuel.description>
+	<!-- EN: astrofuel puddle -->
+	<VGE_Filth_Astrofuel.label>лужа астротоплива</VGE_Filth_Astrofuel.label>
+	<!-- EN: Debris from damaged gravship substructure.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Filth_DamagedSubstructure.description>Обломки повреждённой субструктуры гравикорабля.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Filth_DamagedSubstructure.description>
+	<!-- EN: damaged substructure debris -->
+	<VGE_Filth_DamagedSubstructure.label>обломки повреждённой субструктуры</VGE_Filth_DamagedSubstructure.label>
+	<!-- EN: An advanced computational unit that optimizes data collection during gravship travel. Increases the amount of gravdata gained from each launch.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_FlightComputer.description>Продвинутое вычислительное устройство, оптимизирующее сбор данных во время путешествий гравикорабля. Увеличивает количество гравиданных, получаемых с каждого запуска.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_FlightComputer.description>
+	<!-- EN: flight computer -->
+	<VGE_FlightComputer.label>бортовой компьютер</VGE_FlightComputer.label>
+	<!-- EN: Uranium slugs -->
+	<VGE_GaussGun.comps.CompRefuelable.fuelGizmoLabel>Урановые болванки</VGE_GaussGun.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Uranium slugs -->
+	<VGE_GaussGun.comps.CompRefuelable.fuelLabel>Урановые болванки</VGE_GaussGun.comps.CompRefuelable.fuelLabel>
+	<!-- EN: A small, single-barrel electromagnetic cannon that launches dense uranium slugs at extreme velocities. Designed for both local bombardments and medium-range engagements, it can also target other gravships in orbit. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GaussGun.description>Небольшая одноствольная электромагнитная пушка, запускающая плотные урановые болванки на экстремальных скоростях. Предназначена как для локальных бомбардировок, так и для боёв на средней дистанции, также может поражать другие гравикорабли на орбите. Для работы требует связанного терминала наведения с оператором. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GaussGun.description>
+	<!-- EN: gauss gun -->
+	<VGE_GaussGun.label>гаусс-пушка</VGE_GaussGun.label>
+	<!-- EN: A monumental astrofuel storage tank that supplies fuel for thrusters on a gravship.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GiantAstrofuelTank.description>Монументальный бак хранения астротоплива, снабжающий топливом двигатели гравикорабля.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GiantAstrofuelTank.description>
+	<!-- EN: giant astrofuel tank -->
+	<VGE_GiantAstrofuelTank.label>гигантский бак астротоплива</VGE_GiantAstrofuelTank.label>
+	<!-- EN: A massive, reinforced astrofuel thruster built with advanced alloys and ultra-dense vacstone plating. It massively increases the range and maximum size of the gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.  Requires vacstone blocks, which can be obtained from orbital asteroids.  A gravship can support up to four giant thrusters.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GiantThruster.description>Массивный усиленный двигатель на астротопливе, построенный из современных сплавов и сверхплотной обшивки из вакуумита. Он значительно увеличивает дальность и максимальный размер гравикорабля. Двигатели требуют свободного пространства без крупных зданий и субструктуры гравикорабля. Требуются блоки вакуумита, которые можно получить из орбитальных астероидов. Гравикорабль может поддерживать до четырёх гигантских двигателей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GiantThruster.description>
+	<!-- EN: giant thruster -->
+	<VGE_GiantThruster.label>гигантский двигатель</VGE_GiantThruster.label>
+	<!-- EN: An advanced ultratech device that dramatically increases the size of a gravship.  It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support. Must be built near a grav engine. A gravship can support up to four grav field amplifiers.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravFieldAmplifier.description>Передовое ультратехнологичное устройство, значительно увеличивающее размер гравикорабля. Оно расширяет зону строительства субструктуры и увеличивает объём субструктуры, которую может поддерживать гравикорабль. Должно быть построено рядом с гравидвигателем. Гравикорабль может поддерживать до четырёх усилителей гравиполя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravFieldAmplifier.description>
+	<!-- EN: grav field amplifier -->
+	<VGE_GravFieldAmplifier.label>усилитель гравиполя</VGE_GravFieldAmplifier.label>
+	<!-- EN: A massive gravtech reactor that channels and amplifies gravitational wave energy into immense electrical output. Its reinforced coils can handle extreme flux, making it one of the most potent power sources available for gravships. Adjacent gravcore power cells will increase the power output by 15% for each gravcore power cell.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravcorePowerCoil.description>Массивный гравитехнологичный реактор, направляющий и усиливающий энергию гравитационных волн в огромный электрический выход. Его усиленные катушки выдерживают экстремальный поток, делая его одним из самых мощных источников энергии, доступных гравикораблям. Соседние силовые ячейки гравиядра увеличат выход мощности на 15% за каждую ячейку.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravcorePowerCoil.description>
+	<!-- EN: gravcore power coil -->
+	<VGE_GravcorePowerCoil.label>силовая катушка гравиядра</VGE_GravcorePowerCoil.label>
+	<!-- EN: A specialized thermal sink that draws all residual heat from the grav engine, instantly clearing its cooldown. The absorbed heat leaves the gravheat absorber inoperable for an extended period while it safely dissipates the stored energy. Furthermore, the specialized design provides protection from the heat of solar flares encountered in space, preventing excessive heat from bleeding into the gravship's interior.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravheatAbsorber.description>Специализированный теплоотвод, который отводит всё остаточное тепло от гравидвигателя, мгновенно сбрасывая его перезарядку. Поглощённое тепло делает поглотитель гравитепла неработоспособным на длительный период, пока он безопасно рассеивает накопленную энергию. Кроме того, специализированная конструкция обеспечивает защиту от тепла солнечных вспышек в космосе, предотвращая проникновение избыточного тепла внутрь гравикорабля.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravheatAbsorber.description>
+	<!-- EN: gravheat absorber -->
+	<VGE_GravheatAbsorber.label>поглотитель гравитепла</VGE_GravheatAbsorber.label>
+	<!-- EN: The gravhulk is a colossal class of gravship, engineered to transport entire megacolonies, orbital platforms, or mobile city-cores across the skies of a planet. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.  When launched, anything on substructure that's connected to the grav engine will be transported to a new map.  Gravhulks are the pride of glitterworld infrastructure fleets, often used to deploy prefabricated settlements, floating arcologies, or deep-strata excavation hubs. Their sheer scale demands enormous production facilities and crew specialization, making them one of the rarest and most powerful gravships ever built.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravhulkEngine.description>Гравикорпус — это колоссальный класс гравикорабля, спроектированный для транспортировки целых мегаколоний, орбитальных платформ или мобильных городских ядер через небо планеты. Гравидвигатель создаёт подъёмную силу, инвертируя и усиливая действие гравитации в поле вокруг себя. Этот двигатель может подниматься вверх, но не создаёт тяги вперёд. Он не может функционировать далеко от крупного гравитационного колодца, такого как планета, поэтому бесполезен для межпланетных путешествий. При запуске всё на субструктуре, связанной с гравидвигателем, будет перенесено на новую карту. Гравикорпуса — гордость инфраструктурных флотов сверкающих миров, часто используются для развёртывания сборных поселений, плавучих аркологий или глубоководных добывающих узлов. Их огромный масштаб требует колоссальных производственных мощностей и специализации экипажа, делая их одними из самых редких и мощных гравикораблей из когда-либо построенных.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravhulkEngine.description>
+	<!-- EN: gravhulk engine -->
+	<VGE_GravhulkEngine.label>двигатель гравикорпуса</VGE_GravhulkEngine.label>
+	<!-- EN: A compact gravtech engine designed for short-range jumps within a planet’s atmosphere. The gravjumper engine creates a brief, localized distortion in gravitational flow, allowing rapid vertical lift, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.  When launched, anything on substructure that's connected to the grav engine will be transported to a new map.  Often used by explorers, scouts, and smugglers, gravjumper engines are prized for their agility and minimal power requirements. They are simpler to produce than full gravship engines, but still rely on high-grade materials and advanced fabrication.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravjumperEngine.description>Компактный гравитехнологичный двигатель, предназначенный для коротких прыжков в пределах атмосферы планеты. Двигатель гравипрыгуна создаёт кратковременное локальное искажение гравитационного потока, позволяя быстрый вертикальный подъём, но не создаёт тяги вперёд. Он не может функционировать далеко от крупного гравитационного колодца, такого как планета, поэтому бесполезен для межпланетных путешествий. При запуске всё на субструктуре, связанной с гравидвигателем, будет перенесено на новую карту. Часто используяемый исследователями, разведчиками и контрабандистами, двигатели гравипрыгунов ценятся за манёвренность и минимальные требования к энергии. Их проще производить, чем полноценные двигатели гравикораблей, но они всё ещё требуют высококачественных материалов и передового производства.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravjumperEngine.description>
+	<!-- EN: gravjumper engine -->
+	<VGE_GravjumperEngine.label>двигатель гравипрыгуна</VGE_GravjumperEngine.label>
+	<!-- EN: A complex vertical launch and stabilization platform integrated into the gravship’s core structure. The gravlift provides the immense thrust required for vertical takeoff from planetary surfaces and stabilizes orbital insertion, allowing the gravship to remain suspended in space. It also softens the crash landing greatly, reducing the damage taken and ensuring substructure does not suffer critical damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Gravlift.description>Сложная вертикальная пусковая и стабилизирующая платформа, интегрированная в ядро структуры гравикорабля. Гравитационный подъёмник обеспечивает огромную тягу, необходимую для вертикального взлёта с планетарных поверхностей, и стабилизирует выход на орбиту, позволяя гравикораблю оставаться подвешенным в космосе. Он также значительно смягчает аварийную посадку, уменьшая получаемый урон и гарантируя, что субструктура не получит критических повреждений.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Gravlift.description>
+	<!-- EN: gravlift -->
+	<VGE_Gravlift.label>гравитационный подъёмник</VGE_Gravlift.label>
+	<!-- EN: A miniaturized version of the mech recharger, designed to fit within the confined spaces of a gravship. Lightweight mechanoids can recharge here. During recharge, this recharger produces toxic wastepacks and stores them internally. Haulers must remove the wastepacks from time to time. It draws most of the power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravshipBasicRecharger.description>Миниатюрная версия подзарядки механоидов, предназначенная для тесных пространств гравикорабля. Здесь могут подзаряжаться лёгкие механоиды. Во время подзарядки эта подзарядка производит токсичные упаковки отходов и хранит их внутри. Носильщики должны время от времени извлекать упаковки отходов. Она потребляет большую часть энергии напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravshipBasicRecharger.description>
+	<!-- EN: compact mech recharger -->
+	<VGE_GravshipBasicRecharger.label>компактная подзарядка механоидов</VGE_GravshipBasicRecharger.label>
+	<!-- EN: An indestructible advanced recorder integrated into the gravship’s systems. It greatly increases gravdata yield, captures any overflow that would normally be wasted, and allows stored gravdata to be converted directly into research points. A gravship can support only one black box.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravshipBlackBox.description>Неразрушимый продвинутый регистратор, интегрированный в системы гравикорабля. Он значительно увеличивает выход гравиданных, улавливает любой избыток, который обычно был бы потерян, и позволяет напрямую преобразовывать сохранённые гравиданные в очки исследований. Гравикорабль может поддерживать только один чёрный ящик.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravshipBlackBox.description>
+	<!-- EN: gravship black box -->
+	<VGE_GravshipBlackBox.label>чёрный ящик гравикорабля</VGE_GravshipBlackBox.label>
+	<!-- EN: Stores high amounts of electricity for later use. Constructed in the gravship substructure, gravship capacitors do not obstruct movement.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravshipCapacitor.description>Хранит большое количество электричества для последующего использования. Построенные в субструктуре гравикорабля, конденсаторы гравикорабля не препятствуют движению.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravshipCapacitor.description>
+	<!-- EN: gravship capacitor -->
+	<VGE_GravshipCapacitor.label>конденсатор гравикорабля</VGE_GravshipCapacitor.label>
+	<!-- EN: Orbital scanner only supports passive scanning -->
+	<VGE_GravshipScannerCluster.comps.CompScannerCluster_OrbitalScannerModule.noActiveScanningMessage>Орбитальный сканер поддерживает только пассивное сканирование</VGE_GravshipScannerCluster.comps.CompScannerCluster_OrbitalScannerModule.noActiveScanningMessage>
+	<!-- EN: An advanced multi-frequency sensor cluster used by researchers to detect resources underground, across the planet, or in orbit. The scanner can be tuned to target specific minerals underground, or over long range, or set to scan for orbital objects. Detection rates depend on the operator's research ability. Buried resources will require deep drills to extract, while distant mineral deposits and orbital objects must be visited to be collected. Building multiple units does not increase the frequency of orbital detections. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravshipScannerCluster.description>Продвинутый многочастотный сенсорный кластер, используемый исследователями для обнаружения ресурсов под землёй, по всей планете или на орбите. Сканер можно настроить на конкретные минералы под землёй, на большом расстоянии или на поиск орбитальных объектов. Скорость обнаружения зависит от исследовательской способности оператора. Закопанные ресурсы потребуется извлекать глубокими бурами, а далёкие месторождения и орбитальные объекты необходимо посетить для сбора. Строительство нескольких устройств не увеличивает частоту орбитальных обнаружений. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravshipScannerCluster.description>
+	<!-- EN: gravship scanner cluster -->
+	<VGE_GravshipScannerCluster.label>сканерный кластер гравикорабля</VGE_GravshipScannerCluster.label>
+	<!-- EN: gravship shelf -->
+	<VGE_GravshipShelf.label>полка гравикорабля</VGE_GravshipShelf.label>
+	<!-- EN: A miniaturized version of the large mech recharger, designed to fit within the confined spaces of a gravship. Medium, heavy, and ultraheavy mechanoids can recharge here. During recharge, this recharger produces toxic wastepacks and stores them internally. Haulers must remove the wastepacks from time to time. It draws most of the power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravshipStandardRecharger.description>Миниатюрная версия подзарядки больших механоидов, предназначенная для тесных пространств гравикорабля. Здесь могут подзаряжаться средние, тяжёлые и сверхтяжёлые механоиды. Во время подзарядки эта подзарядка производит токсичные упаковки отходов и хранит их внутри. Носильщики должны время от времени извлекать упаковки отходов. Она потребляет большую часть энергии напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravshipStandardRecharger.description>
+	<!-- EN: compact large mech recharger -->
+	<VGE_GravshipStandardRecharger.label>компактная подзарядка больших механоидов</VGE_GravshipStandardRecharger.label>
+	<!-- EN: A structural beam around which a gravship can be constructed. It extends the area in which substructure can be built in a 5x5 square. If destroyed, it causes adjacent beams to collapse.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravshipStructuralBeam.description>Структурная балка, вокруг которой можно строить гравикорабль. Она расширяет зону строительства субструктуры квадратом 5x5. При разрушении вызывает обрушение соседних балок.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravshipStructuralBeam.description>
+	<!-- EN: gravship structural beam -->
+	<VGE_GravshipStructuralBeam.label>структурная балка гравикорабля</VGE_GravshipStructuralBeam.label>
+	<!-- EN: An interface used to analyze gravdata gathered from gravship launches and travel. In orbit, gravtech researcher can work the console to generate a continuous stream of gravdata. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GravtechConsole.description>Интерфейс, используемый для анализа гравиданных, собранных при запусках и путешествиях гравикорабля. На орбите исследователь гравитехнологий может работать за консолью, генерируя непрерывный поток гравиданных. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GravtechConsole.description>
+	<!-- EN: gravtech console -->
+	<VGE_GravtechConsole.label>консоль гравитехнологий</VGE_GravtechConsole.label>
+	<!-- EN: A medium gravship-mounted energy weapon.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Gun_AnticraftCaster.description>Среднее энергетическое оружие гравикорабля.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Gun_AnticraftCaster.description>
+	<!-- EN: anticraft caster -->
+	<VGE_Gun_AnticraftCaster.label>противокорабельный излучатель</VGE_Gun_AnticraftCaster.label>
+	<!-- EN: anticraft caster -->
+	<VGE_Gun_AnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>противокорабельный излучатель</VGE_Gun_AnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>
+	<!-- EN: A small, single-barrel electromagnetic cannon.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Gun_GaussGun.description>Небольшая одноствольная электромагнитная пушка.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Gun_GaussGun.description>
+	<!-- EN: gauss gun -->
+	<VGE_Gun_GaussGun.label>гаусс-пушка</VGE_Gun_GaussGun.label>
+	<!-- EN: gauss gun -->
+	<VGE_Gun_GaussGun.verbs.Verb_ShootWithSmoke.label>гаусс-пушка</VGE_Gun_GaussGun.verbs.Verb_ShootWithSmoke.label>
+	<!-- EN: A heavy pulse-charged weapon for mechanoid defense.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Gun_HeavyChargeAnnihilator.description>Тяжёлое импульсно-зарядовое оружие для обороны механоидов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Gun_HeavyChargeAnnihilator.description>
+	<!-- EN: heavy charge annihilator -->
+	<VGE_Gun_HeavyChargeAnnihilator.label>тяжёлый зарядовый аннигилятор</VGE_Gun_HeavyChargeAnnihilator.label>
+	<!-- EN: heavy charge annihilator -->
+	<VGE_Gun_HeavyChargeAnnihilator.verbs.Verb_Shoot.label>тяжёлый зарядовый аннигилятор</VGE_Gun_HeavyChargeAnnihilator.verbs.Verb_Shoot.label>
+	<!-- EN: A compact multi-tube missile platform.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Gun_JavelinPod.description>Компактная многотрубная ракетная платформа.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Gun_JavelinPod.description>
+	<!-- EN: javelin pod -->
+	<VGE_Gun_JavelinPod.label>пусковая установка «Джавелин»</VGE_Gun_JavelinPod.label>
+	<!-- EN: javelin pod -->
+	<VGE_Gun_JavelinPod.verbs.Verb_ShootWithWorldTargeting.label>пусковая установка «Джавелин»</VGE_Gun_JavelinPod.verbs.Verb_ShootWithWorldTargeting.label>
+	<!-- EN: A triple-barrel electromagnetic artillery system.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Gun_MassDriver.description>Трёхствольная электромагнитная артиллерийская система.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Gun_MassDriver.description>
+	<!-- EN: mass driver -->
+	<VGE_Gun_MassDriver.label>ускоритель массы</VGE_Gun_MassDriver.label>
+	<!-- EN: mass driver -->
+	<VGE_Gun_MassDriver.verbs.Verb_ShootWithSmoke.label>ускоритель массы</VGE_Gun_MassDriver.verbs.Verb_ShootWithSmoke.label>
+	<!-- EN: A rapid-fire gun for point-defense applications.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Gun_PointDefense.description>Скорострельная пушка для задач точечной обороны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Gun_PointDefense.description>
+	<!-- EN: point defense gun -->
+	<VGE_Gun_PointDefense.label>пушка точечной обороны</VGE_Gun_PointDefense.label>
+	<!-- EN: point defense gun -->
+	<VGE_Gun_PointDefense.verbs.Verb_Shoot.label>пушка точечной обороны</VGE_Gun_PointDefense.verbs.Verb_Shoot.label>
+	<!-- EN: A low-grade subpersona specialized in gravship combat. It can link with a single gravship artillery piece and control it the same way a crewmember manning a targeting terminal can. It's combat capabilities are beyond that of even the best human gunner. A gravship can support up to two gunner subpersona cores.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_GunnerSubpersonaCore.description>Низкосортное субъядро персонификации, специализирующееся на бое гравикорабля. Оно может связываться с одним артиллерийским орудием гравикорабля и управлять им так же, как член экипажа за терминалом наведения. Его боевые способности превосходят даже лучшего человеческого наводчика. Гравикорабль может поддерживать до двух субъядер персонификации наводчика.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_GunnerSubpersonaCore.description>
+	<!-- EN: gunner subpersona core -->
+	<VGE_GunnerSubpersonaCore.label>субъядро персонификации наводчика</VGE_GunnerSubpersonaCore.label>
+	<!-- EN: A heavy pulse-charged weapon, designed for sustained suppressive fire in defense of mechanoid orbital platforms. Its upgraded capacitors and cooling systems allow it to unleash longer, more devastating bursts than standard charge blasters, saturating entire areas with surprisingly accurate shots.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_HeavyChargeAnnihilator.description>Тяжёлое импульсно-зарядовое оружие, предназначенное для длительного подавляющего огня в обороне орбитальных платформ механоидов. Его усовершенствованные конденсаторы и системы охлаждения позволяют ему выпускать более длинные и разрушительные залпы, чем у стандартных зарядовых бластеров, насыщая целые зоны на удивление точными выстрелами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_HeavyChargeAnnihilator.description>
+	<!-- EN: heavy charge annihilator -->
+	<VGE_HeavyChargeAnnihilator.label>тяжёлый зарядовый аннигилятор</VGE_HeavyChargeAnnihilator.label>
+	<!-- EN: A hidden, reinforced tube for transporting high-grade astrofuel around. While it’s not visible, it is much more expensive to construct.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_HiddenAstrofuelPipe.description>Скрытая усиленная труба для транспортировки высококачественного астротоплива. Хотя она не видна, её строительство намного дороже.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_HiddenAstrofuelPipe.description>
+	<!-- EN: hidden astrofuel pipe -->
+	<VGE_HiddenAstrofuelPipe.label>скрытая труба астротоплива</VGE_HiddenAstrofuelPipe.label>
+	<!-- EN: A hidden, reinforced tube for moving oxygen around. While it’s not visible, it is much more expensive to construct.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_HiddenOxygenPipe.description>Скрытая усиленная труба для перемещения кислорода. Хотя она не видна, её строительство намного дороже.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_HiddenOxygenPipe.description>
+	<!-- EN: hidden oxygen pipe -->
+	<VGE_HiddenOxygenPipe.label>скрытая кислородная труба</VGE_HiddenOxygenPipe.label>
+	<!-- EN: A fast, human-sized combat mechanoid designed for zero-gravity warfare. It drifts effortlessly through space, closing in on the target before unleashing devastating salvos from the twin-linked javelin launcher. While the missiles strike with lethal precision, their short range forces hunters into dangerous proximity with the enemy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Hunter.description>Быстрый боеспособный механоид человеческих размеров, предназначенный для войны в невесомости. Он легко дрейфует в космосе, приближаясь к цели, прежде чем выпустить разрушительные залпы из спаренной пусковой установки «Джавелин». Хотя ракеты поражают с летальной точностью, их малая дальность заставляет охотников сближаться с врагом на опасное расстояние.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Hunter.description>
+	<!-- EN: hunter -->
+	<VGE_Hunter.label>охотник</VGE_Hunter.label>
+	<!-- EN: head -->
+	<VGE_Hunter.tools.head.label>голова</VGE_Hunter.tools.head.label>
+	<!-- EN: Produces a large amount of power by consuming astrofuel. Much more efficient than chemfuel generators.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_IndustrialAstrofuelGenerator.description>Производит большое количество энергии, потребляя астротопливо. Намного эффективнее генераторов химтоплива.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_IndustrialAstrofuelGenerator.description>
+	<!-- EN: industrial astrofuel generator -->
+	<VGE_IndustrialAstrofuelGenerator.label>промышленный генератор астротоплива</VGE_IndustrialAstrofuelGenerator.label>
+	<!-- EN: A powerful unit that releases large amounts of oxygen into the surrounding room, allowing enclosed areas to repressurize in space. Essential for long stays in orbit.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_IndustrialOxygenPump.description>Мощное устройство, выпускающее большое количество кислорода в окружающее помещение, позволяя закрытым зонам повторно герметизироваться в космосе. Необходимо для длительных пребываний на орбите.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_IndustrialOxygenPump.description>
+	<!-- EN: industrial oxygen pump -->
+	<VGE_IndustrialOxygenPump.label>промышленный кислородный насос</VGE_IndustrialOxygenPump.label>
+	<!-- EN: Astrofuel -->
+	<VGE_JavelinPod.comps.CompRefuelable.fuelGizmoLabel>Астротопливо</VGE_JavelinPod.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Astrofuel -->
+	<VGE_JavelinPod.comps.CompRefuelable.fuelLabel>Астротопливо</VGE_JavelinPod.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Missing rockets -->
+	<VGE_JavelinPod.comps.CompRefuelable.outOfFuelMessage>Нет ракет</VGE_JavelinPod.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A compact multi-tube missile platform that launches a volley of six guided astrofuel javelins. Meant for fast, hard-hitting strikes against exposed gravships and unarmored surface forces. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_JavelinPod.description>Компактная многотрубная ракетная платформа, запускающая залп из шести управляемых астротопливных «Джавелинов». Предназначена для быстрых мощных ударов по открытым гравикораблям и небронированным наземным силам. Для работы требует связанного терминала наведения с оператором. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_JavelinPod.description>
+	<!-- EN: javelin pod -->
+	<VGE_JavelinPod.label>пусковая установка «Джавелин»</VGE_JavelinPod.label>
+	<!-- EN: A large thermal regulator that absorbs heat from gravship travel and slowly converts part of it into usable power while preventing system overheating and decreasing the grav engine cooldown duration. A gravship can support up to six large heatsinks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_LargeHeatsink.description>Большой терморегулятор, который поглощает тепло от путешествия гравикорабля и медленно преобразует его часть в пригодную для использования энергию, предотвращая перегрев систем и сокращая длительность перезарядки гравидвигателя. Гравикорабль может поддерживать до шести больших теплоотводов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_LargeHeatsink.description>
+	<!-- EN: large heatsink -->
+	<VGE_LargeHeatsink.label>большой теплоотвод</VGE_LargeHeatsink.label>
+	<!-- EN: A massive astrofuel thruster built by the mechanoid core to propel their orbital platforms. Its construction mirrors human design but is reinforced with mechanical precision and efficiency, lined with thick vacstone plating that shrugs off extreme heat and stress. These thrusters allow mechanoid platforms to maneuver and maintain position in orbit. While unusable for human gravships, destroying one will yield a small supply of precious vacstone blocks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_LargeMechanoidThruster.description>Массивный двигатель на астротопливе, построенный ядром механоидов для приведения в движение их орбитальных платформ. Его конструкция повторяет человеческий дизайн, но усилена механической точностью и эффективностью, обшита толстыми пластинами вакуумита, выдерживающими экстремальное тепло и напряжение. Эти двигатели позволяют платформам механоидов маневрировать и сохранять позицию на орбите. Хотя они непригодны для человеческих гравикораблей, уничтожение одного даст небольшой запас драгоценных блоков вакуумита.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_LargeMechanoidThruster.description>
+	<!-- EN: large mechanoid thruster -->
+	<VGE_LargeMechanoidThruster.label>большой механоидный двигатель</VGE_LargeMechanoidThruster.label>
+	<!-- EN: A large oxygen tank that supplies oxygen to pumps throughout the gravship.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_LargeOxygenTank.description>Большой кислородный бак, снабжающий кислородом насосы по всему гравикораблю.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_LargeOxygenTank.description>
+	<!-- EN: large oxygen tank -->
+	<VGE_LargeOxygenTank.label>большой кислородный бак</VGE_LargeOxygenTank.label>
+	<!-- EN: Oxyalgae -->
+	<VGE_LifeSupportSystem.comps.CompRefuelable_IgnoreFlickableComp.fuelGizmoLabel>Оксиводоросли</VGE_LifeSupportSystem.comps.CompRefuelable_IgnoreFlickableComp.fuelGizmoLabel>
+	<!-- EN: Oxyalgae -->
+	<VGE_LifeSupportSystem.comps.CompRefuelable_IgnoreFlickableComp.fuelLabel>Оксиводоросли</VGE_LifeSupportSystem.comps.CompRefuelable_IgnoreFlickableComp.fuelLabel>
+	<!-- EN: A vital device that processes harvested oxyalgae into breathable oxygen. Converts biomass into gas and pumps it into the oxygen network to supply pressurized rooms and equipment.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_LifeSupportSystem.description>Жизненно важное устройство, перерабатывающее собранные оксиводоросли в пригодный для дыхания кислород. Преобразует биомассу в газ и подаёт его в кислородную сеть для снабжения помещений под давлением и оборудования.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_LifeSupportSystem.description>
+	<!-- EN: algae oxygenator -->
+	<VGE_LifeSupportSystem.label>кислородогенератор водорослей</VGE_LifeSupportSystem.label>
+	<!-- EN: A centralized system that optimizes and automates routine upkeep across the gravship. It passively reduces the maintenance decay rate of all connected machinery. Requires power to work.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_MaintenanceHub.description>Централизованная система, оптимизирующая и автоматизирующая рутинное обслуживание по всему гравикораблю. Она пассивно снижает скорость распада обслуживания всех подключённых машин. Для работы требуется энергия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_MaintenanceHub.description>
+	<!-- EN: maintenance hub -->
+	<VGE_MaintenanceHub.label>центр обслуживания</VGE_MaintenanceHub.label>
+	<!-- EN: A triple-barrel electromagnetic artillery system built into mechanoid defense platforms. It fires dense slugs at incredible velocities, tearing through both armored gravships in orbit and ground targets with equal ease. The weapon is fully autonomous, operated by a machine brain that requires no crew. Commonly seen on orbital bombardment platforms.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_MassDriver.description>Трёхствольная электромагнитная артиллерийская система, встроенная в оборонительные платформы механоидов. Она стреляет плотными болванками на невероятных скоростях, с одинаковой лёгкостью пробивая как бронированные гравикорабли на орбите, так и наземные цели. Оружие полностью автономно и управляется машинным мозгом, не требующим экипажа. Часто встречается на орбитальных бомбардировочных платформах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_MassDriver.description>
+	<!-- EN: mass driver -->
+	<VGE_MassDriver.label>ускоритель массы</VGE_MassDriver.label>
+	<!-- EN: A mechanoid-mounted portable mass driver artillery. It fires dense slugs at incredible velocities, capable of destroying even heavily armored gravships.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_MassLance.description>Переносная артиллерия типа ускорителя массы, устанавливаемая на механоида. Она стреляет плотными болванками на невероятных скоростях, способная уничтожать даже сильно бронированные гравикорабли.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_MassLance.description>
+	<!-- EN: mass lance -->
+	<VGE_MassLance.label>копа-ускоритель массы</VGE_MassLance.label>
+	<!-- EN: barrel -->
+	<VGE_MassLance.tools.barrel.label>ствол</VGE_MassLance.tools.barrel.label>
+	<!-- EN: mass lance -->
+	<VGE_MassLance.verbs.Verb_Shoot.label>копа-ускоритель массы</VGE_MassLance.verbs.Verb_Shoot.label>
+	<!-- EN: A compact fuel reservoir integrated into mechanoid platforms. It stores refined astrofuel for their systems, but when damaged it is highly unstable and prone to violent explosions.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_MechanoidAstrofuelNode.description>Компактный резервуар топлива, интегрированный в платформы механоидов. Он хранит очищенное астротопливо для их систем, но при повреждении крайне нестабилен и склонен к мощным взрывам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_MechanoidAstrofuelNode.description>
+	<!-- EN: astrofuel node -->
+	<VGE_MechanoidAstrofuelNode.label>узел астротоплива</VGE_MechanoidAstrofuelNode.label>
+	<!-- EN: The cold, artificial heart of a mechanoid orbital platform. Unlike human-built grav engines, these are constructed by the mechanoid core itself, optimized for ruthless efficiency and unending operation. They generate immense lift and stabilization fields that allow entire platforms to remain suspended in orbit, forming the backbone of mechanoid dominance in space. While largely incompatible with human systems and not usable for gravship construction, they can be destroyed to yield a gravcore, a rare and valuable prize for any who dare to challenge them.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_MechanoidGravEngine.description>Холодное искусственное сердце орбитальной платформы механоидов. В отличие от гравидвигателей человеческой постройки, эти сконструированы самим ядром механоидов, оптимизированы для безжалостной эффективности и непрерывной работы. Они генерируют огромные поля подъёма и стабилизации, позволяющие целым платформам оставаться подвешенными на орбите, образуя основу доминирования механоидов в космосе. Хотя они в основном несовместимы с человеческими системами и непригодны для строительства гравикораблей, их можно уничтожить, чтобы получить гравиядро — редкий и ценный приз для любого, кто осмелится с ними бросить вызов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_MechanoidGravEngine.description>
+	<!-- EN: mechanoid grav engine -->
+	<VGE_MechanoidGravEngine.label>механоидный гравидвигатель</VGE_MechanoidGravEngine.label>
+	<!-- EN: A mechanized launch bay that periodically fires drop pods packed with mechanoids. These pods strike distant targets or nearby ships, allowing the platform to project its forces far beyond its hull.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_MechanoidPodLauncher.description>Механизированный пусковой отсек, периодически запускающий десантные капсулы, заполненные механоидами. Эти капсулы поражают далёкие цели или близлежащие корабли, позволяя платформе проецировать свои силы далеко за пределы корпуса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_MechanoidPodLauncher.description>
+	<!-- EN: mechanoid pod launcher -->
+	<VGE_MechanoidPodLauncher.label>механоидная пусковая установка капсул</VGE_MechanoidPodLauncher.label>
+	<!-- EN: A machine-built structure that sustains mechanoid platforms by breaking down cosmic debris and wreckage into usable resources. It operates at regular intervals, steadily producing metals and fuels needed to keep their orbiting strongholds supplied.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_MechanoidResourceProcessor.description>Машинное сооружение, поддерживающее платформы механоидов, разбирая космический мусор и обломки на пригодные ресурсы. Оно работает с регулярными интервалами, стабильно производя металлы и топливо, необходимые для снабжения их орбитальных крепостей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_MechanoidResourceProcessor.description>
+	<!-- EN: resource processor -->
+	<VGE_MechanoidResourceProcessor.label>переработчик ресурсов</VGE_MechanoidResourceProcessor.label>
+	<!-- EN: A compact defense unit that projects a localized shield around itself. The barrier activates only for a short time before collapsing, after which the device must cool down before it can deploy again.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_MechanoidTempShield.description>Компактное оборонительное устройство, проецирующее локализованный щит вокруг себя. Барьер активируется лишь на короткое время перед разрушением, после чего устройство должно остыть, прежде чем снова развернуться.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_MechanoidTempShield.description>
+	<!-- EN: mechanoid temp shield -->
+	<VGE_MechanoidTempShield.label>временный щит механоидов</VGE_MechanoidTempShield.label>
+	<!-- EN: A specialized gravship bed equipped with an integrated vitals monitor. Designed for medbays, it improves medical outcomes over normal beds. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_MedbayBed.description>Специализированная кровать гравикорабля со встроенным монитором жизненных показателей. Предназначена для медотсеков, улучшает медицинские исходы по сравнению с обычными кроватями. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_MedbayBed.description>
+	<!-- EN: medbay bed -->
+	<VGE_MedbayBed.label>кровать медотсека</VGE_MedbayBed.label>
+	<!-- EN: minified thing -->
+	<VGE_MinifiedGravhulkEngine.label>миниатюризированная вещь</VGE_MinifiedGravhulkEngine.label>
+	<!-- EN: minified thing -->
+	<VGE_MinifiedGravjumperEngine.label>миниатюризированная вещь</VGE_MinifiedGravjumperEngine.label>
+	<!-- EN: A high-grade subcore specialized in gravship combat. It can link with a single gravship artillery piece and control it the same way a crewmember manning a targeting terminal can. It’s combat capabilities are subpar, but it allows for autonomous artillery batteries without the need for human operators.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_OperatorSubpersonaCore.description>Высококачественное субъядро, специализирующееся на бое гравикорабля. Оно может связываться с одним артиллерийским орудием гравикорабля и управлять им так же, как член экипажа за терминалом наведения. Его боевые способности посредственны, но оно позволяет создавать автономные артиллерийские батареи без человеческих операторов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_OperatorSubpersonaCore.description>
+	<!-- EN: operator subpersona core -->
+	<VGE_OperatorSubpersonaCore.label>субъядро персонификации оператора</VGE_OperatorSubpersonaCore.label>
+	<!-- EN: A dense mat of harvested aquatic algae, cultivated for use in life support systems. Oxyalgae provides steady oxygen generation but spoils quickly if not processed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_Oxyalgae.description>Плотный пласт собранных водных водорослей, культивируемый для использования в системах жизнеобеспечения. Оксиводоросли обеспечивают стабильную генерацию кислорода, но быстро портятся, если их не переработать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_Oxyalgae.description>
+	<!-- EN: oxyalgae -->
+	<VGE_Oxyalgae.label>оксиводоросли</VGE_Oxyalgae.label>
+	<!-- EN: A fast-growing aquatic plant cultivated in hydroponics and used to generate oxygen when converted in algae oxygenator. Rots quickly when harvested, making immediate processing essential.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_OxyalgaePlant.description>Быстрорастущее водное растение, культивируемое в гидропонике и используемое для генерации кислорода при переработке в кислородогенераторе водорослей. Быстро гниёт после сбора, что делает немедленную переработку необходимой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_OxyalgaePlant.description>
+	<!-- EN: oxyalgae plant -->
+	<VGE_OxyalgaePlant.label>растение оксиводорослей</VGE_OxyalgaePlant.label>
+	<!-- EN: A life-sustaining gas. Used to pressurize rooms, supply breathable air, or fuel specialized equipment and survival gear. Volatile when damaged.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_OxygenCanister.description>Жизненно важный газ. Используется для создания давления в помещениях, снабжения пригодным для дыхания воздухом или питания специализированного оборудования и снаряжения для выживания. Взрывоопасен при повреждении.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_OxygenCanister.description>
+	<!-- EN: oxygen canister -->
+	<VGE_OxygenCanister.label>кислородная канистра</VGE_OxygenCanister.label>
+	<!-- EN: oxygen canister emptier -->
+	<VGE_OxygenCanisterEmptier.label>опорожнитель кислородных канистр</VGE_OxygenCanisterEmptier.label>
+	<!-- EN: oxygen canister filler -->
+	<VGE_OxygenCanisterFiller.label>заправщик кислородных канистр</VGE_OxygenCanisterFiller.label>
+	<!-- EN: A device that draws in breathable oxygen from the surrounding atmosphere and stores it in the oxygen network. It functions only on planetary surfaces with an atmosphere and will not operate in vacuum or low-oxygen environments.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_OxygenHarvester.description>Устройство, которое забирает пригодный для дыхания кислород из окружающей атмосферы и хранит его в кислородной сети. Оно работает только на планетарных поверхностях с атмосферой и не будет действовать в вакууме или среде с низким содержанием кислорода.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_OxygenHarvester.description>
+	<!-- EN: oxygen harvester -->
+	<VGE_OxygenHarvester.label>сборщик кислорода</VGE_OxygenHarvester.label>
+	<!-- EN: A reinforced tube for moving oxygen around. Can be placed under walls and other buildings.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_OxygenPipe.description>Усиленная труба для перемещения кислорода. Можно размещать под стенами и другими зданиями.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_OxygenPipe.description>
+	<!-- EN: oxygen pipe -->
+	<VGE_OxygenPipe.label>кислородная труба</VGE_OxygenPipe.label>
+	<!-- EN: A self-contained atmospheric unit that extracts trace oxygen from surrounding gases. It produces oxygen at a slow, steady rate, but requires no input materials. Needs to be connected to an oxygen tank via oxygen pipes to work.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_OxygenReclaimer.description>Автономное атмосферное устройство, извлекающее следовые количества кислорода из окружающих газов. Оно производит кислород медленно и равномерно, но не требует входных материалов. Для работы его необходимо подключить к кислородному баку кислородными трубами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_OxygenReclaimer.description>
+	<!-- EN: oxygen reclaimer -->
+	<VGE_OxygenReclaimer.label>рекуператор кислорода</VGE_OxygenReclaimer.label>
+	<!-- EN: Switches oxygen flow on and off.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_OxygenValve.description>Включает и отключает подачу кислорода.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_OxygenValve.description>
+	<!-- EN: oxygen valve -->
+	<VGE_OxygenValve.label>кислородный клапан</VGE_OxygenValve.label>
+	<!-- EN: An interface that allows launching and piloting a gravhulk. It draws power directly from the gravhulk engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_PilotBridge.description>Интерфейс, позволяющий запускать и пилотировать гравикорпус. Питается напрямую от двигателя гравикорпуса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_PilotBridge.description>
+	<!-- EN: pilot bridge -->
+	<VGE_PilotBridge.label>мостик пилота</VGE_PilotBridge.label>
+	<!-- EN: An interface that allows launching and piloting a gravjumper. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_PilotCockpit.description>Интерфейс, позволяющий запускать и пилотировать гравипрыгун. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_PilotCockpit.description>
+	<!-- EN: pilot cockpit -->
+	<VGE_PilotCockpit.label>кабина пилота</VGE_PilotCockpit.label>
+	<!-- EN: Ammunition -->
+	<VGE_PointDefenseTurret.comps.CompRefuelable.fuelGizmoLabel>Боеприпасы</VGE_PointDefenseTurret.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Ammunition -->
+	<VGE_PointDefenseTurret.comps.CompRefuelable.fuelLabel>Боеприпасы</VGE_PointDefenseTurret.comps.CompRefuelable.fuelLabel>
+	<!-- EN: A specialized defensive turret built exclusively for gravships. It intercepts explosive projectiles and incoming drop pods within its protective radius, but cannot engage ground targets. Interception chance scales with the target’s velocity.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_PointDefenseTurret.description>Специализированная оборонительная турель, построенная исключительно для гравикораблей. Она перехватывает взрывные снаряды и входящие десантные капсулы в пределах защитного радиуса, но не может атаковать наземные цели. Шанс перехвата зависит от скорости цели.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_PointDefenseTurret.description>
+	<!-- EN: point defense turret -->
+	<VGE_PointDefenseTurret.label>турель точечной обороны</VGE_PointDefenseTurret.label>
+	<!-- EN: A mechanoid-mounted, minified, twin-linked rocketswarm launcher. It is very effective against large groups of weaker combatants, but less effective against small numbers of armored targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_RocketswarmPod.description>Миниатюрная спаренная пусковая установка роевых ракет, устанавливаемая на механоида. Она очень эффективна против больших групп слабых противников, но менее эффективна против небольшого количества бронированных целей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_RocketswarmPod.description>
+	<!-- EN: rocketswarm pod -->
+	<VGE_RocketswarmPod.label>роевой ракетный модуль</VGE_RocketswarmPod.label>
+	<!-- EN: barrel -->
+	<VGE_RocketswarmPod.tools.barrel.label>ствол</VGE_RocketswarmPod.tools.barrel.label>
+	<!-- EN: rocketswarm pod -->
+	<VGE_RocketswarmPod.verbs.Verb_Shoot.label>роевой ракетный модуль</VGE_RocketswarmPod.verbs.Verb_Shoot.label>
+	<!-- EN: A hardened mass of rapidly-expanding polymer foam. Produced by a sealant popper, it forms an airtight plug that seals breaches in gravship rooms exposed to vacuum. While effective at restoring pressure, it is brittle and easy to destroy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_SealantGoop.description>Затвердевшая масса быстро расширяющейся полимерной пены. Произведённая распылителем герметика, она образует воздухонепроницаемую пробку, заделывающую пробоины в помещениях гравикорабля, открытых вакууму. Хотя она эффективно восстанавливает давление, она хрупка и легко разрушается.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_SealantGoop.description>
+	<!-- EN: sealant goop -->
+	<VGE_SealantGoop.label>герметизирующая масса</VGE_SealantGoop.label>
+	<!-- EN: Trigger {0_label} -->
+	<VGE_SealantPopper.comps.CompUsable.useLabel>Активировать {0_label}</VGE_SealantPopper.comps.CompUsable.useLabel>
+	<!-- EN: When it detects vacuum levels above 25%, this safety device pops and releases a fast-expanding sealant goo. The substance quickly solidifies, sealing gaps and breaches to restore pressure in the room. Can also be triggered manually.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_SealantPopper.description>Когда это предохранительное устройство обнаруживает уровень вакуума выше 25%, оно лопается и выпускает быстро расширяющуюся герметизирующую массу. Вещество быстро затвердевает, заделывая щели и пробоины и восстанавливая давление в помещении. Также можно запустить вручную.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_SealantPopper.description>
+	<!-- EN: sealant popper -->
+	<VGE_SealantPopper.label>распылитель герметика</VGE_SealantPopper.label>
+	<!-- EN: A compact thermal regulator that absorbs heat from gravship travel and slowly converts part of it into usable power while preventing system overheating and decreasing the grav engine cooldown duration. A gravship can support up to ten small heatsinks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_SmallHeatsink.description>Компактный терморегулятор, который поглощает тепло от путешествия гравикорабля и медленно преобразует его часть в пригодную для использования энергию, предотвращая перегрев систем и сокращая длительность перезарядки гравидвигателя. Гравикорабль может поддерживать до десяти малых теплоотводов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_SmallHeatsink.description>
+	<!-- EN: small heatsink -->
+	<VGE_SmallHeatsink.label>малый теплоотвод</VGE_SmallHeatsink.label>
+	<!-- EN: An oxygen tank that supplies oxygen to pumps throughout the gravship.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_SmallOxygenTank.description>Кислородный бак, снабжающий кислородом насосы по всему гравикораблю.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_SmallOxygenTank.description>
+	<!-- EN: small oxygen tank -->
+	<VGE_SmallOxygenTank.label>малый кислородный бак</VGE_SmallOxygenTank.label>
+	<!-- EN: Produces electricity from sunlight. Does not work in the dark or under artificial light. Does not obstruct movement or provide cover, but can only be constructed on the gravship substructure.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_SolarPanelling.description>Производит электричество от солнечного света. Не работает в темноте или под искусственным светом. Не препятствует движению и не даёт укрытия, но может строиться только на субструктуре гравикорабля.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_SolarPanelling.description>
+	<!-- EN: solar panelling -->
+	<VGE_SolarPanelling.label>солнечные панели</VGE_SolarPanelling.label>
+	<!-- EN: A control station dedicated to operating a single gravship artillery piece. Requires a crew member to manually aim and fire the weapon. It draws power directly from the grav engine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_TargetingTerminal.description>Пульт управления, предназначенный для управления одним артиллерийским орудием гравикорабля. Требует члена экипажа для ручного прицеливания и стрельбы оружием. Питается напрямую от гравидвигателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_TargetingTerminal.description>
+	<!-- EN: targeting terminal -->
+	<VGE_TargetingTerminal.label>терминал наведения</VGE_TargetingTerminal.label>
+	<!-- EN: An ultrasonic barrier that prevents depressurization in space. The field compresses air molecules near the threshold, preventing gases from escaping while allowing people to freely travel through it. A vac barrier will do nothing to prevent intruders.  Must be powered to prevent depressurization.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_VacBarrierDouble.description>Ультразвуковой барьер, предотвращающий разгерметизацию в космосе. Поле сжимает молекулы воздуха у порога, не позволяя газам выходить, при этом позволяя людям свободно проходить. Вакуумный барьер никак не помешает злоумышленникам. Для предотвращения разгерметизации требуется питание.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_VacBarrierDouble.description>
+	<!-- EN: vac barrier (2x1) -->
+	<VGE_VacBarrierDouble.label>вакуумный барьер (2x1)</VGE_VacBarrierDouble.label>
+	<!-- EN: An ultrasonic barrier that prevents depressurization in space. The field compresses air molecules near the threshold, preventing gases from escaping while allowing people to freely travel through it. A vac barrier will do nothing to prevent intruders.  Must be powered to prevent depressurization.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_VacBarrierQuintuple.description>Ультразвуковой барьер, предотвращающий разгерметизацию в космосе. Поле сжимает молекулы воздуха у порога, не позволяя газам выходить, при этом позволяя людям свободно проходить. Вакуумный барьер никак не помешает злоумышленникам. Для предотвращения разгерметизации требуется питание.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_VacBarrierQuintuple.description>
+	<!-- EN: vac barrier (5x1) -->
+	<VGE_VacBarrierQuintuple.label>вакуумный барьер (5x1)</VGE_VacBarrierQuintuple.label>
+	<!-- EN: An ultrasonic barrier that prevents depressurization in space. The field compresses air molecules near the threshold, preventing gases from escaping while allowing people to freely travel through it. A vac barrier will do nothing to prevent intruders.  Must be powered to prevent depressurization.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_VacBarrierTriple.description>Ультразвуковой барьер, предотвращающий разгерметизацию в космосе. Поле сжимает молекулы воздуха у порога, не позволяя газам выходить, при этом позволяя людям свободно проходить. Вакуумный барьер никак не помешает злоумышленникам. Для предотвращения разгерметизации требуется питание.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_VacBarrierTriple.description>
+	<!-- EN: vac barrier (3x1) -->
+	<VGE_VacBarrierTriple.label>вакуумный барьер (3x1)</VGE_VacBarrierTriple.label>
+	<!-- EN: A safety checkpoint indicating the entrance to vacuum environment. Colonists will not cross it without required vacuum resistance.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_VacCheckpoint.description>Предохранительный контрольный пункт, обозначающий вход в вакуумную среду. Колонисты не пересекут его без требуемой устойчивости к вакууму.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_VacCheckpoint.description>
+	<!-- EN: vac checkpoint -->
+	<VGE_VacCheckpoint.label>вакуумный контрольный пункт</VGE_VacCheckpoint.label>
+	<!-- EN: Trigger {0_label} -->
+	<VGE_WallFirefoamPopper.comps.CompUsable.useLabel>Активировать {0_label}</VGE_WallFirefoamPopper.comps.CompUsable.useLabel>
+	<!-- EN: A wall-mounted variant of the firefoam popper. When it detects fire, it bursts and sprays fire-retardant foam in a circular area around itself. Can also be triggered manually.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_WallFirefoamPopper.description>Настенный вариант распылителя огнегасящей пены. При обнаружении огня он лопается и распыляет огнестойкую пену по кругу вокруг себя. Также можно запустить вручную.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_WallFirefoamPopper.description>
+	<!-- EN: wall firefoam popper -->
+	<VGE_WallFirefoamPopper.label>настенный распылитель огнегасящей пены</VGE_WallFirefoamPopper.label>
+	<!-- EN: A wall-mounted version of an orbital trade beacon, required for orbital trading. You can only sell goods to orbital traders if they're near an orbital trade beacon. Can be placed indoors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_WallOrbitalTradeBeacon.description>Настенная версия орбитального торгового маяка, необходимая для орбитальной торговли. Вы можете продавать товары орбитальным торговцам, только если они находятся рядом с орбитальным торговым маяком. Можно размещать в помещении.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_WallOrbitalTradeBeacon.description>
+	<!-- EN: wall orbital trade beacon -->
+	<VGE_WallOrbitalTradeBeacon.label>настенный орбитальный торговый маяк</VGE_WallOrbitalTradeBeacon.label>
+	<!-- EN: A wall-mounted version of a tool cabinet. Increases work speed when placed near a workbench. One workbench can use up to two tool cabinets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VGE_WallToolCabinet.description>Настенная версия шкафа для инструментов. Увеличивает скорость работы при размещении рядом с верстаком. Один верстак может использовать до двух шкафов для инструментов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VGE_WallToolCabinet.description>
+	<!-- EN: wall tool cabinet -->
+	<VGE_WallToolCabinet.label>настенный шкаф для инструментов</VGE_WallToolCabinet.label>
+	<!-- EN: This device once expanded a gravship’s build area, but it is now shattered. Some valuable parts can still be reclaimed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_DestroyedGravExtender.description>Это устройство когда-то расширяло зону строительства гравикорабля, но теперь оно разбито. Некоторые ценные части ещё можно восстановить.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VQEA_DestroyedGravExtender.description>
+	<!-- EN: destroyed grav field extender -->
+	<VQEA_DestroyedGravExtender.label>уничтоженный расширитель гравиполя</VQEA_DestroyedGravExtender.label>
+	<!-- EN: This powerful thruster once pushed gravships across space, but now it lies broken. Even ruined, it holds some useful salvage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_DestroyedLargeThruster.description>Этот мощный двигатель когда-то толкал гравикорабли через космос, но теперь он сломан. Даже разрушенный, он содержит немного полезного утиля.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VQEA_DestroyedLargeThruster.description>
+	<!-- EN: destroyed large thruster -->
+	<VQEA_DestroyedLargeThruster.label>уничтоженный большой двигатель</VQEA_DestroyedLargeThruster.label>
+	<!-- EN: This tank once stored astrofuel for thrusters, but it has been destroyed. Its frame still holds recoverable materials.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_DestroyedSmallAstrofuelTank.description>Этот бак когда-то хранил астротопливо для двигателей, но он уничтожен. Его каркас всё ещё содержит пригодные для восстановления материалы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VQEA_DestroyedSmallAstrofuelTank.description>
+	<!-- EN: destroyed small astrofuel tank -->
+	<VQEA_DestroyedSmallAstrofuelTank.label>уничтоженный малый бак астротоплива</VQEA_DestroyedSmallAstrofuelTank.label>
+	<!-- EN: This heatsink once cooled the gravship’s systems, but it has burned out. Some steel can still be recovered from the wreck.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_DestroyedSmallHeatsink.description>Этот теплоотвод когда-то охлаждал системы гравикорабля, но он перегорел. Из обломков ещё можно восстановить немного стали.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VQEA_DestroyedSmallHeatsink.description>
+	<!-- EN: destroyed small heatsink -->
+	<VQEA_DestroyedSmallHeatsink.label>уничтоженный малый теплоотвод</VQEA_DestroyedSmallHeatsink.label>
+	<!-- EN: This tank once supplied oxygen to the gravship, but it’s now broken and useless. Some steel can still be salvaged from it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_DestroyedSmallOxygenTank.description>Этот бак когда-то снабжал гравикорабль кислородом, но теперь он сломан и бесполезен. Из него ещё можно извлечь немного стали.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VQEA_DestroyedSmallOxygenTank.description>
+	<!-- EN: destroyed small oxygen tank -->
+	<VQEA_DestroyedSmallOxygenTank.label>уничтоженный малый кислородный бак</VQEA_DestroyedSmallOxygenTank.label>
+	<!-- EN: This thruster once powered the gravship, but it is now wrecked beyond use. Scraps of metal and components can still be taken.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_DestroyedSmallThruster.description>Этот двигатель когда-то приводил в движение гравикорабль, но теперь он полностью вышел из строя. Ещё можно взять куски металла и компоненты.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Gravship Expanded - Chapter 1&lt;/color&gt;&lt;/i&gt;</VQEA_DestroyedSmallThruster.description>
+	<!-- EN: destroyed small thruster -->
+	<VQEA_DestroyedSmallThruster.label>уничтоженный малый двигатель</VQEA_DestroyedSmallThruster.label>
+</LanguageData>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: A multiplier on the interval of time needed for this animal to produce special animal products.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_AnimalProductIntervalFactor.description>Множитель временного интервала, необходимого этому животному для производства специальных продуктов животного.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_AnimalProductIntervalFactor.description>
+	<!-- EN: animal product interval factor -->
+	<VEF_AnimalProductIntervalFactor.label>фактор интервала продуктов животного</VEF_AnimalProductIntervalFactor.label>
+	<!-- EN: A multiplier on the amount of special animal products produced by this animal.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_AnimalProductYieldFactor.description>Множитель количества специальных продуктов животного, производимых этим животным.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_AnimalProductYieldFactor.description>
+	<!-- EN: animal product yield factor -->
+	<VEF_AnimalProductYieldFactor.label>фактор выхода продуктов животного</VEF_AnimalProductYieldFactor.label>
+	<!-- EN: Increases the size of the pawn by a multiple of their current size  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_BodySize_Multiplier.description>Увеличивает размер пешки в кратное её текущего размера  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_BodySize_Multiplier.description>
+	<!-- EN: body size multiplier -->
+	<VEF_BodySize_Multiplier.label>множитель размера тела</VEF_BodySize_Multiplier.label>
+	<!-- EN: Increases the size of the pawn relative to their current size  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_BodySize_Offset.description>Увеличивает размер пешки относительно её текущего размера  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_BodySize_Offset.description>
+	<!-- EN: body size offset -->
+	<VEF_BodySize_Offset.label>смещение размера тела</VEF_BodySize_Offset.label>
+	<!-- EN: A multiplier on how often this building breaks down.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_BuildingBreakdownFactor.description>Множитель того, как часто это здание ломается.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_BuildingBreakdownFactor.description>
+	<!-- EN: breakdown factor -->
+	<VEF_BuildingBreakdownFactor.label>фактор поломок</VEF_BuildingBreakdownFactor.label>
+	<!-- EN: A multiplier on how quickly children learn during lessons which are assisted by this.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_BuildingLearningRateOffset.description>Множитель того, как быстро дети учатся на уроках, которым это помогает.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_BuildingLearningRateOffset.description>
+	<!-- EN: learning rate -->
+	<VEF_BuildingLearningRateOffset.label>скорость обучения</VEF_BuildingLearningRateOffset.label>
+	<!-- EN: A multiplier on the maximum possible overclock of a factory.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_BuildingMaxOverclockFactor.description>Множитель максимальной возможной перегрузки фабрики.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_BuildingMaxOverclockFactor.description>
+	<!-- EN: maximum overclock factor -->
+	<VEF_BuildingMaxOverclockFactor.label>макс. фактор перегрузки</VEF_BuildingMaxOverclockFactor.label>
+	<!-- EN: Increases the size of the pawn by a multiple of their current size  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_CosmeticBodySize_Multiplier.description>Увеличивает размер пешки в кратное её текущего размера  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_CosmeticBodySize_Multiplier.description>
+	<!-- EN: cosmetic body size multiplier -->
+	<VEF_CosmeticBodySize_Multiplier.label>косметический множитель размера тела</VEF_CosmeticBodySize_Multiplier.label>
+	<!-- EN: Increases the size of the pawn relative to their current size  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_CosmeticBodySize_Offset.description>Увеличивает размер пешки относительно её текущего размера  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_CosmeticBodySize_Offset.description>
+	<!-- EN: cosmetic body size offset -->
+	<VEF_CosmeticBodySize_Offset.label>косметическое смещение размера тела</VEF_CosmeticBodySize_Offset.label>
+	<!-- EN: The maximum energy the shield can have. More energy allows the shield to absorb more damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_EnergyShieldEnergyMaxBuilding.description>Максимальная энергия, которую может иметь щит. Больше энергии позволяет щиту поглощать больше урона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_EnergyShieldEnergyMaxBuilding.description>
+	<!-- EN: {0}00 -->
+	<VEF_EnergyShieldEnergyMaxBuilding.formatString>{0}00</VEF_EnergyShieldEnergyMaxBuilding.formatString>
+	<!-- EN: shield max energy -->
+	<VEF_EnergyShieldEnergyMaxBuilding.label>макс. энергия щита</VEF_EnergyShieldEnergyMaxBuilding.label>
+	<!-- EN: Factor of the maximum shield energy that the user can boost through various means.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_EnergyShieldEnergyMaxFactor.description>Фактор максимальной энергии щита, которую пользователь может усилить различными способами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_EnergyShieldEnergyMaxFactor.description>
+	<!-- EN: Shield max energy factor -->
+	<VEF_EnergyShieldEnergyMaxFactor.label>Фактор макс. энергии щита</VEF_EnergyShieldEnergyMaxFactor.label>
+	<!-- EN: Offset of the maximum shield energy that the user can boost through various means.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_EnergyShieldEnergyMaxOffset.description>Смещение максимальной энергии щита, которую пользователь может усилить различными способами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_EnergyShieldEnergyMaxOffset.description>
+	<!-- EN: Shield max energy offset -->
+	<VEF_EnergyShieldEnergyMaxOffset.label>Смещение макс. энергии щита</VEF_EnergyShieldEnergyMaxOffset.label>
+	<!-- EN: The area covered when the energy shield is active.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_EnergyShieldRadiusApparel.description>Площадь, покрываемая при активном энергетическом щите.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_EnergyShieldRadiusApparel.description>
+	<!-- EN: {0} c -->
+	<VEF_EnergyShieldRadiusApparel.formatString>{0} кл.</VEF_EnergyShieldRadiusApparel.formatString>
+	<!-- EN: shield radius -->
+	<VEF_EnergyShieldRadiusApparel.label>радиус щита</VEF_EnergyShieldRadiusApparel.label>
+	<!-- EN: The radius of the energy shield protection.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_EnergyShieldRadiusBuilding.description>Радиус зоны защиты энергетического щита.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_EnergyShieldRadiusBuilding.description>
+	<!-- EN: {0} c -->
+	<VEF_EnergyShieldRadiusBuilding.formatString>{0} кл.</VEF_EnergyShieldRadiusBuilding.formatString>
+	<!-- EN: shield radius -->
+	<VEF_EnergyShieldRadiusBuilding.label>радиус щита</VEF_EnergyShieldRadiusBuilding.label>
+	<!-- EN: The rate at which the shield recharges energy per second, as long as it is not broken.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_EnergyShieldRechargeRateBuilding.description>Скорость, с которой щит перезаряжает энергию в секунду, пока он не сломан.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_EnergyShieldRechargeRateBuilding.description>
+	<!-- EN: {0}/s -->
+	<VEF_EnergyShieldRechargeRateBuilding.formatString>{0}/с</VEF_EnergyShieldRechargeRateBuilding.formatString>
+	<!-- EN: shield recharge rate -->
+	<VEF_EnergyShieldRechargeRateBuilding.label>скорость перезарядки щита</VEF_EnergyShieldRechargeRateBuilding.label>
+	<!-- EN: A multiplier on the heat per second produced by a factory.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_FactoryHeatPerSecondFactor.description>Множитель тепла в секунду, производимого фабрикой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_FactoryHeatPerSecondFactor.description>
+	<!-- EN: heat per second factor -->
+	<VEF_FactoryHeatPerSecondFactor.label>фактор тепла в секунду</VEF_FactoryHeatPerSecondFactor.label>
+	<!-- EN: Increases the size of the pawn's hunger bar. This does not affect hunger  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_FoodCapacityMultiplier.description>Увеличивает размер шкалы голода пешки. Не влияет на голод  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_FoodCapacityMultiplier.description>
+	<!-- EN: body food capacity multiplier -->
+	<VEF_FoodCapacityMultiplier.label>множитель вместимости пищи тела</VEF_FoodCapacityMultiplier.label>
+	<!-- EN: How much the damage dealt is modified (as a percentage of the base damage) for each previously hit target.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_GaussProjectileDamageModifier.description>Насколько изменяется наносимый урон (в процентах от базового урона) для каждой ранее поражённой цели.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_GaussProjectileDamageModifier.description>
+	<!-- EN: piercing damage modifier -->
+	<VEF_GaussProjectileDamageModifier.label>модификатор пробивающего урона</VEF_GaussProjectileDamageModifier.label>
+	<!-- EN: Increases the amount of growth points accumulated by children when learning  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_GrowthPointMultiplier.description>Увеличивает количество очков развития, накапливаемых детьми при обучении  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_GrowthPointMultiplier.description>
+	<!-- EN: growth point multiplier -->
+	<VEF_GrowthPointMultiplier.label>множитель очков развития</VEF_GrowthPointMultiplier.label>
+	<!-- EN: head size multiplier -->
+	<VEF_HeadSize_Cosmetic.label>множитель размера головы</VEF_HeadSize_Cosmetic.label>
+	<!-- EN: A factor on how fast heatstroke will be gained.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_HeatstrokeBuildupMultiplier.description>Фактор того, как быстро накапливается тепловой удар.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_HeatstrokeBuildupMultiplier.description>
+	<!-- EN: Heatstroke buildup multiplier -->
+	<VEF_HeatstrokeBuildupMultiplier.label>Множитель накопления теплового удара</VEF_HeatstrokeBuildupMultiplier.label>
+	<!-- EN: A factor of the mean time between (MTB) this person looking for some lovin'.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_MTBLovinFactor.description>Фактор среднего времени между (MTB) тем, как этот человек ищет ласк.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_MTBLovinFactor.description>
+	<!-- EN: MTB Lovin Factor -->
+	<VEF_MTBLovinFactor.label>Фактор MTB ласк</VEF_MTBLovinFactor.label>
+	<!-- EN: Total mass carrying capacity of the pawn in caravans.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_MassCarryCapacity.description>Общая масса, которую пешка может нести в караванах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_MassCarryCapacity.description>
+	<!-- EN: {0} kg -->
+	<VEF_MassCarryCapacity.formatString>{0} кг</VEF_MassCarryCapacity.formatString>
+	<!-- EN: {0} kg -->
+	<VEF_MassCarryCapacity.formatStringUnfinalized>{0} кг</VEF_MassCarryCapacity.formatStringUnfinalized>
+	<!-- EN: Mass carry capacity -->
+	<VEF_MassCarryCapacity.label>Вместимость по массе</VEF_MassCarryCapacity.label>
+	<!-- EN: A multiplier on melee attack damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_MeleeAttackDamageFactor.description>Множитель урона в ближнем бою.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_MeleeAttackDamageFactor.description>
+	<!-- EN: melee attack damage factor -->
+	<VEF_MeleeAttackDamageFactor.label>фактор урона в ближнем бою</VEF_MeleeAttackDamageFactor.label>
+	<!-- EN: The range of this melee weapon.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_MeleeWeaponRange.description>Дальность этого оружия ближнего боя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_MeleeWeaponRange.description>
+	<!-- EN: melee weapon range -->
+	<VEF_MeleeWeaponRange.label>дальность оружия ближнего боя</VEF_MeleeWeaponRange.label>
+	<!-- EN: The duration of negative thoughts is multiplied by this value.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_NegativeThoughtDurationFactor.description>Длительность отрицательных мыслей умножается на это значение.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_NegativeThoughtDurationFactor.description>
+	<!-- EN: thought duration factor - negative -->
+	<VEF_NegativeThoughtDurationFactor.label>фактор длительности мыслей — отрицательная</VEF_NegativeThoughtDurationFactor.label>
+	<!-- EN: The duration of neutral thoughts is multiplied by this value.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_NeutralThoughtDurationFactor.description>Длительность нейтральных мыслей умножается на это значение.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_NeutralThoughtDurationFactor.description>
+	<!-- EN: thought duration factor - neutral -->
+	<VEF_NeutralThoughtDurationFactor.label>фактор длительности мыслей — нейтральная</VEF_NeutralThoughtDurationFactor.label>
+	<!-- EN: A multiplier on the interval of time between this animal's nuzzling attempts.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_NuzzleIntervalFactor.description>Множитель временного интервала между попытками этого животного ласкаться носом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_NuzzleIntervalFactor.description>
+	<!-- EN: nuzzle interval factor -->
+	<VEF_NuzzleIntervalFactor.label>фактор интервала ласк носом</VEF_NuzzleIntervalFactor.label>
+	<!-- EN: Modifies the pawn's rendered position in y-axis.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_PawnRenderPosOffset.description>Изменяет отрисованную позицию пешки по оси Y.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_PawnRenderPosOffset.description>
+	<!-- EN: pawn render offset -->
+	<VEF_PawnRenderPosOffset.label>смещение отрисовки пешки</VEF_PawnRenderPosOffset.label>
+	<!-- EN: The duration of positive thoughts is multiplied by this value.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_PositiveThoughtDurationFactor.description>Длительность положительных мыслей умножается на это значение.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_PositiveThoughtDurationFactor.description>
+	<!-- EN: thought duration factor - positive -->
+	<VEF_PositiveThoughtDurationFactor.label>фактор длительности мыслей — положительная</VEF_PositiveThoughtDurationFactor.label>
+	<!-- EN: A multiplier on range attack damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_RangeAttackDamageFactor.description>Множитель урона на расстоянии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_RangeAttackDamageFactor.description>
+	<!-- EN: range attack damage factor -->
+	<VEF_RangeAttackDamageFactor.label>фактор урона на расстоянии</VEF_RangeAttackDamageFactor.label>
+	<!-- EN: The cooldown on ranged weapons of the wearer is multiplied by this value.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_RangedCooldownFactor.description>Перезарядка дальнего оружия владельца умножается на это значение.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_RangedCooldownFactor.description>
+	<!-- EN: ranged cooldown factor -->
+	<VEF_RangedCooldownFactor.label>фактор перезарядки дальнего оружия</VEF_RangedCooldownFactor.label>
+	<!-- EN: Chance to dodge a ranged attack that would've otherwise hit, or (if negative) get hit by a ranged attack that was meant for a different target.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_RangedDodgeChance.description>Шанс уклониться от дальнобойной атаки, которая в противном случае попала бы, или (если отрицательно) получить попадание дальнобойной атаки, предназначенной для другой цели.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_RangedDodgeChance.description>
+	<!-- EN: ranged dodge chance -->
+	<VEF_RangedDodgeChance.label>шанс уклонения от дальних атак</VEF_RangedDodgeChance.label>
+	<!-- EN: The range on weapons is multiplied by this value.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_VerbRangeFactor.description>Дальность оружия умножается на это значение.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_VerbRangeFactor.description>
+	<!-- EN: weapon range factor -->
+	<VEF_VerbRangeFactor.label>фактор дальности оружия</VEF_VerbRangeFactor.label>
+	<!-- EN: weapon range factor (people) -->
+	<VEF_VerbRangeFactor.labelForFullStatList>фактор дальности оружия (люди)</VEF_VerbRangeFactor.labelForFullStatList>
+	<!-- EN: Base health multiplier of this animal due to its genes and attributes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VRE_HealthFromGenesScale.description>Базовый множитель здоровья этого животного благодаря его генам и атрибутам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VRE_HealthFromGenesScale.description>
+	<!-- EN: base health multiplier -->
+	<VRE_HealthFromGenesScale.label>базовый множитель здоровья</VRE_HealthFromGenesScale.label>
+</LanguageData>

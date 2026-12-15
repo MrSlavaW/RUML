@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: In order to strike a deal with the Merchant's Guild, you need to provide them with enough goods for the deal to become fair. Value of every item is skewed in random direction slightly. Higher negotiation ability will increase the value of your items. -->
+	<VFEM2_BarterExplanation>Чтобы заключить сделку с гильдией торговцев, нужно предоставить им достаточно товаров, чтобы сделка стала честной. Стоимость каждого предмета слегка смещается в случайную сторону. Более высокий навык переговоров повысит ценность ваших предметов.</VFEM2_BarterExplanation>
+	<!-- EN: Barter fairness -->
+	<VFEM2_BarterFairness>Честность торговли</VFEM2_BarterFairness>
+	<!-- EN: Barter with {0} -->
+	<VFEM2_BarterWith>Торговать с {0}</VFEM2_BarterWith>
+	<!-- EN: Animal skill too low, needs 5 -->
+	<VFEM2_BelowAnimalSkill>Слишком низкий навык с животными, нужно 5</VFEM2_BelowAnimalSkill>
+	<!-- EN: This boil pot is not working at the moment -->
+	<VFEM2_BoilPotNotWorking>Этот котёл для варки сейчас не работает</VFEM2_BoilPotNotWorking>
+	<!-- EN: Barter -->
+	<VFEM2_CommandBarter>Торговля</VFEM2_CommandBarter>
+	<!-- EN: Barter with this merchant guild. -->
+	<VFEM2_CommandBarterDesc>Торговать с этой гильдией торговцев.</VFEM2_CommandBarterDesc>
+	<!-- EN: Edit Faction -->
+	<VFEM2_EditFactionHeraldry>Изменить фракцию</VFEM2_EditFactionHeraldry>
+	<!-- EN: Edit Target -->
+	<VFEM2_EditThingHeraldry>Изменить цель</VFEM2_EditThingHeraldry>
+	<!-- EN: {0} has been improved to {1} quality level due to the smithing anvil. -->
+	<VFEM2_ItemImproved_Anvil>{0} улучшено до уровня качества {1} благодаря кузнечной наковальне.</VFEM2_ItemImproved_Anvil>
+	<!-- EN: {0} has been improved to {1} quality level due to the stone polisher. -->
+	<VFEM2_ItemImproved_Polisher>{0} улучшено до уровня качества {1} благодаря полировщику камня.</VFEM2_ItemImproved_Polisher>
+	<!-- EN: The merchant's guild camp has been destroyed. -->
+	<VFEM2_LetterFactionBaseDefeated>Лагерь гильдии торговцев уничтожен.</VFEM2_LetterFactionBaseDefeated>
+	<!-- EN: Since this was their last camp, {0} has been defeated. -->
+	<VFEM2_LetterFactionBaseDefeated_FactionDestroyed>Поскольку это был их последний лагерь, {0} разгромлены.</VFEM2_LetterFactionBaseDefeated_FactionDestroyed>
+	<!-- EN: Merchant's guild camp destroyed -->
+	<VFEM2_LetterLabelFactionBaseDefeated>Лагерь гильдии торговцев уничтожен</VFEM2_LetterLabelFactionBaseDefeated>
+	<!-- EN: This mead fermenting barrel is not working at the moment -->
+	<VFEM2_MeadFermentingBarrelNotWorking>Эта бочка для брожения медовинины сейчас не работает</VFEM2_MeadFermentingBarrelNotWorking>
+	<!-- EN: Merchant caravan spawn count (scalable with world polulation size) -->
+	<VFEM2_MerchantCaravanSpawnCount>Количество появления караванов торговцев (масштабируется с размером населения мира)</VFEM2_MerchantCaravanSpawnCount>
+	<!-- EN: Merchant's Guild will pack and move in: {0} -->
+	<VFEM2_MerchantCaravanStayPeriod>Гильдия торговцев соберётся и переедет сюда: {0}</VFEM2_MerchantCaravanStayPeriod>
+	<!-- EN: The apiary needs {0} more flowers around it for bees to forage around. -->
+	<VFEM2_NeedFlower>Пасеке нужно ещё {0} цветов вокруг, чтобы пчёлы могли собирать нектар.</VFEM2_NeedFlower>
+	<!-- EN: The apiary needs {0} more flowers around it for bees to forage around. -->
+	<VFEM2_NeedFlower.Many>Пасеке нужно ещё {0} цветов вокруг, чтобы пчёлы могли собирать нектар.</VFEM2_NeedFlower.Many>
+	<!-- EN: The apiary needs {0} more flower around it for bees to forage around. -->
+	<VFEM2_NeedFlower.One>Пасеке нужно ещё {0} цветов вокруг, чтобы пчёлы могли собирать нектар.</VFEM2_NeedFlower.One>
+	<!-- EN: The apiary needs tending in {0} -->
+	<VFEM2_NeedTIn>Пасеке в {0} нужен уход</VFEM2_NeedTIn>
+	<!-- EN: The apiary needs to be tended to -->
+	<VFEM2_NeedTend>Пасеке нужен уход</VFEM2_NeedTend>
+	<!-- EN: The apiary needs to be three cells away from any other apiaries -->
+	<VFEM2_PlaceWorker>Пасека должна находиться в трёх клетках от любых других пасек</VFEM2_PlaceWorker>
+	<!-- EN: The apiary can't be built under a roof -->
+	<VFEM2_PlaceWorkerNoRoof>Пасеку нельзя строить под крышей</VFEM2_PlaceWorkerNoRoof>
+	<!-- EN: Honey ready -->
+	<VFEM2_Ready>Мёд готов</VFEM2_Ready>
+	<!-- EN: Reset -->
+	<VFEM2_ResetToFaction>Сброс</VFEM2_ResetToFaction>
+	<!-- EN: The apiary is resting because the ambient temperature is below 10°C -->
+	<VFEM2_Resting>Пасека отдыхает, потому что температура окружающей среды ниже 10°C</VFEM2_Resting>
+	<!-- EN: Pattern -->
+	<VFEM2_SetPattern>Узор</VFEM2_SetPattern>
+	<!-- EN: Symbol -->
+	<VFEM2_SetSymbol>Символ</VFEM2_SetSymbol>
+	<!-- EN: Timbered wall: +50% -->
+	<VFEM2_StatsReport_Flammability>Фахверковая стена: +50%</VFEM2_StatsReport_Flammability>
+	<!-- EN: Edit Heraldry -->
+	<VFEM2_StyleHeraldics>Изменить геральдику</VFEM2_StyleHeraldics>
+	<!-- EN: Tending failed -->
+	<VFEM2_TendingFailed>Уход не удался</VFEM2_TendingFailed>
+	<!-- EN: This wine fermenting barrel is not working at the moment -->
+	<VFEM2_WineBarrelNotWorking>Эта бочка для брожения вина сейчас не работает</VFEM2_WineBarrelNotWorking>
+	<!-- EN: Due to the amount of completed research projects, the research  cost is increased to: {0} -->
+	<VFEM_MaynardMedievalResearchModifier>Из-за количества завершённых исследовательских проектов стоимость исследования увеличена до: {0}</VFEM_MaynardMedievalResearchModifier>
+	<!-- EN: A group of vikings from {0} have arrived nearby. They will attempt to burn your colony down, stealing whatever they can before they leave. Prepare a defense or attack them preemptively. -->
+	<VFEM_PillageRaidDesc>Рядом прибыла группа викингов из {0}. Они попытаются сжечь вашу колонию, унеся всё, что смогут, перед уходом. Приготовьте оборону или атакуйте их превентивно.</VFEM_PillageRaidDesc>
+</LanguageData>

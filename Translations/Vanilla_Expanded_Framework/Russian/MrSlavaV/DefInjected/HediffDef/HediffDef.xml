@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: A splash of acid that continues to cause burn wounds for quite some time after the initial attack. Can be treated to remove the acid and stop the burning.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_AcidBuildup.description>Брызги кислоты, продолжающие вызывать ожоговые раны ещё долгое время после первоначальной атаки. Можно обработать, чтобы удалить кислоту и остановить ожог.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_AcidBuildup.description>
+	<!-- EN: acid burn -->
+	<VEF_AcidBuildup.label>кислотный ожог</VEF_AcidBuildup.label>
+	<!-- EN: major, receiving burns -->
+	<VEF_AcidBuildup.stages.major_receiving_burns.label>сильный, получает ожоги</VEF_AcidBuildup.stages.major_receiving_burns.label>
+	<!-- EN: minor, receiving burns -->
+	<VEF_AcidBuildup.stages.minor_receiving_burns.label>лёгкий, получает ожоги</VEF_AcidBuildup.stages.minor_receiving_burns.label>
+	<!-- EN: moderate, receiving burns -->
+	<VEF_AcidBuildup.stages.moderate_receiving_burns.label>умеренный, получает ожоги</VEF_AcidBuildup.stages.moderate_receiving_burns.label>
+	<!-- EN: serious, receiving burns -->
+	<VEF_AcidBuildup.stages.serious_receiving_burns.label>серьёзный, получает ожоги</VEF_AcidBuildup.stages.serious_receiving_burns.label>
+	<!-- EN: acid burn scar -->
+	<VEF_AcidBurn.comps.HediffComp_GetsPermanent.permanentLabel>шрам от кислотного ожога</VEF_AcidBurn.comps.HediffComp_GetsPermanent.permanentLabel>
+	<!-- EN: An acid burn.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_AcidBurn.description>Кислотный ожог.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_AcidBurn.description>
+	<!-- EN: acid burn -->
+	<VEF_AcidBurn.label>кислотный ожог</VEF_AcidBurn.label>
+	<!-- EN: an acid burn -->
+	<VEF_AcidBurn.labelNoun>кислотный ожог</VEF_AcidBurn.labelNoun>
+	<!-- EN: {0} in the {1} -->
+	<VEF_AcidBurn.labelNounPretty>{0} в {1}</VEF_AcidBurn.labelNounPretty>
+	<!-- EN: Shrouded in a veil of controlled invisibility.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_ControlledInvisibility.description>Окутан завесой контролируемой невидимости.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_ControlledInvisibility.description>
+	<!-- EN: invisibility -->
+	<VEF_ControlledInvisibility.label>невидимость</VEF_ControlledInvisibility.label>
+	<!-- EN: Boom.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_Kamikaze.description>Бум.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_Kamikaze.description>
+	<!-- EN: sudden detonation -->
+	<VEF_Kamikaze.label>внезапная детонация</VEF_Kamikaze.label>
+	<!-- EN: critical -->
+	<VEF_Kamikaze.stages.critical.label>критическая</VEF_Kamikaze.stages.critical.label>
+	<!-- EN: initial-hidden -->
+	<VEF_Kamikaze.stages.initialhidden.label>начальная-скрытая</VEF_Kamikaze.stages.initialhidden.label>
+	<!-- EN: This creature feeds on sunlight. Inadequate levels of light will kill it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_LightSustenance.description>Это существо питается солнечным светом. Недостаточный уровень света убьёт его.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_LightSustenance.description>
+	<!-- EN: level of sunlight -->
+	<VEF_LightSustenance.label>уровень солнечного света</VEF_LightSustenance.label>
+	<!-- EN: adequate light -->
+	<VEF_LightSustenance.stages.adequate_light.label>достаточный свет</VEF_LightSustenance.stages.adequate_light.label>
+	<!-- EN: extreme lack of sustenance -->
+	<VEF_LightSustenance.stages.extreme_lack_of_sustenance.label>крайняя нехватка питания</VEF_LightSustenance.stages.extreme_lack_of_sustenance.label>
+	<!-- EN: lack of sunlight -->
+	<VEF_LightSustenance.stages.lack_of_sunlight.label>отсутствие солнечного света</VEF_LightSustenance.stages.lack_of_sunlight.label>
+	<!-- EN: poor light levels -->
+	<VEF_LightSustenance.stages.poor_light_levels.label>низкий уровень света</VEF_LightSustenance.stages.poor_light_levels.label>
+	<!-- EN: very low light levels -->
+	<VEF_LightSustenance.stages.very_low_light_levels.label>очень низкий уровень света</VEF_LightSustenance.stages.very_low_light_levels.label>
+	<!-- EN: permanent burn -->
+	<VEF_PermanentBurn.comps.HediffComp_GetsPermanent.permanentLabel>неизлечимый ожог</VEF_PermanentBurn.comps.HediffComp_GetsPermanent.permanentLabel>
+	<!-- EN: A permanent burn scar that cannot be treated.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_PermanentBurn.description>Неизлечимый ожоговый шрам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_PermanentBurn.description>
+	<!-- EN: Burned off -->
+	<VEF_PermanentBurn.injuryProps.destroyedLabel>Сгорел</VEF_PermanentBurn.injuryProps.destroyedLabel>
+	<!-- EN: Burned out -->
+	<VEF_PermanentBurn.injuryProps.destroyedOutLabel>Выгорел</VEF_PermanentBurn.injuryProps.destroyedOutLabel>
+	<!-- EN: permanent burn -->
+	<VEF_PermanentBurn.label>неизлечимый ожог</VEF_PermanentBurn.label>
+	<!-- EN: a permanent burn -->
+	<VEF_PermanentBurn.labelNoun>неизлечимый ожог</VEF_PermanentBurn.labelNoun>
+	<!-- EN: {0} in the {1} -->
+	<VEF_PermanentBurn.labelNounPretty>{0} в {1}</VEF_PermanentBurn.labelNounPretty>
+	<!-- EN: This animal died due to non-specific complications during pregnancy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_StillbornAnimal.description>Это животное умерло из-за неспецифических осложнений во время беременности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_StillbornAnimal.description>
+	<!-- EN: stillborn animal -->
+	<VEF_StillbornAnimal.label>мертворождённое животное</VEF_StillbornAnimal.label>
+	<!-- EN: Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.  At high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.  Contrary to base game toxic buildup, creatures who die with this toxic damage can be eaten.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt; -->
+	<VEF_ToxicBuildup.description>Токсины в крови. Это могут быть различные источники, включая токсины окружающей среды, ядовитые укусы или отравленное оружие. При высоких дозах токсичное накопление смертельно. Даже при низких дозах оно может вызывать рак. В отличие от токсичного накопления базовой игры, существ, умерших от этого токсичного повреждения, можно есть.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Expanded Framework&lt;/color&gt;&lt;/i&gt;</VEF_ToxicBuildup.description>
+	<!-- EN: toxic buildup -->
+	<VEF_ToxicBuildup.label>токсичное накопление</VEF_ToxicBuildup.label>
+	<!-- EN: extreme -->
+	<VEF_ToxicBuildup.stages.extreme.label>экстремальная</VEF_ToxicBuildup.stages.extreme.label>
+	<!-- EN: initial -->
+	<VEF_ToxicBuildup.stages.initial-0.label>начальная</VEF_ToxicBuildup.stages.initial-0.label>
+	<!-- EN: initial -->
+	<VEF_ToxicBuildup.stages.initial-1.label>начальная</VEF_ToxicBuildup.stages.initial-1.label>
+	<!-- EN: minor -->
+	<VEF_ToxicBuildup.stages.minor.label>лёгкая</VEF_ToxicBuildup.stages.minor.label>
+	<!-- EN: moderate -->
+	<VEF_ToxicBuildup.stages.moderate.label>умеренная</VEF_ToxicBuildup.stages.moderate.label>
+	<!-- EN: serious -->
+	<VEF_ToxicBuildup.stages.serious.label>серьёзная</VEF_ToxicBuildup.stages.serious.label>
+</LanguageData>

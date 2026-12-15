@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: space -->
+	<TerrainTagSpace>космос</TerrainTagSpace>
+	<!-- EN: Absorb gravheat -->
+	<VGE_AbsorbGravheat>Поглотить гравитепло</VGE_AbsorbGravheat>
+	<!-- EN: Flush any remaining structural heat from the grav engine onto this gravheat absorber, allowing for an immediate gravship launch. Gravheat absorber will enter a long cooldown period during which it can't absorb any more heat. -->
+	<VGE_AbsorbGravheatDesc>Сбросьте любое оставшееся структурное тепло гравидвигателя на этот поглотитель гравитепла, что позволит немедленно запустить гравикорабль. Поглотитель гравитепла войдёт в длительную перезарядку, в течение которой не сможет поглощать дополнительное тепло.</VGE_AbsorbGravheatDesc>
+	<!-- EN: Keeping the sun lamp on will make the agrocell produce light during the day, increasing power usage and allowing most plants to grow. However, disabling it allows for plants that require darkness to grow while saving some power at the same time. -->
+	<VGE_AgrocellSunLampDesc>Включённая солнечная лампа заставит агроячейку производить свет в дневное время, увеличивая расход энергии и позволяя расти большинству растений. Однако её отключение позволяет расти растениям, требующим темноты, одновременно экономя часть энергии.</VGE_AgrocellSunLampDesc>
+	<!-- EN: Turn sun lamp off -->
+	<VGE_AgrocellSunLampDisable>Выключить солнечную лампу</VGE_AgrocellSunLampDisable>
+	<!-- EN: Turn sun lamp on -->
+	<VGE_AgrocellSunLampEnable>Включить солнечную лампу</VGE_AgrocellSunLampEnable>
+	<!-- EN: Gravship maintenance low -->
+	<VGE_Alert_LowMaintenance>Низкое обслуживание гравикорабля</VGE_Alert_LowMaintenance>
+	<!-- EN: Some gravship components have low maintenance. This can result in negative launch outcomes and eventual break downs. Consider assigning a colonist to maintain them. Gravship components with low maintenance:   {0} -->
+	<VGE_Alert_LowMaintenance_Desc>У некоторых компонентов гравикорабля низкое обслуживание. Это может привести к негативным исходам запуска и в конечном итоге к поломкам. Рассмотрите возможность назначить колониста для их обслуживания. Компоненты гравикорабля с низким обслуживанием:   {0}</VGE_Alert_LowMaintenance_Desc>
+	<!-- EN: Low oxygen -->
+	<VGE_Alert_LowOxygen>Низкий уровень кислорода</VGE_Alert_LowOxygen>
+	<!-- EN: You are dangerously low on oxygen.      Oxygen in storage: {0}u³     Colonists and prisoners breathing oxygen: {1}  When oxygen runs out, the gravship will start filling with vacuum. -->
+	<VGE_Alert_LowOxygenExplanation>У вас опасно мало кислорода.      Кислорода на складе: {0}м³     Колонистов и заключённых, дышащих кислородом: {1}  Когда кислород закончится, гравикорабль начнёт заполняться вакуумом.</VGE_Alert_LowOxygenExplanation>
+	<!-- EN: Astrofire! -->
+	<VGE_AstrofireInHomeArea>Астропламя!</VGE_AstrofireInHomeArea>
+	<!-- EN: There is an astrofire in the home area. -->
+	<VGE_AstrofireInHomeAreaDesc>В домашней зоне происходит астропламя.</VGE_AstrofireInHomeAreaDesc>
+	<!-- EN: Switches astrofuel flow on/off. -->
+	<VGE_AstrofuelValve>Включает и отключает подачу астротоплива.</VGE_AstrofuelValve>
+	<!-- EN: Switches astrofuel flow on/off. A pawn will come open/close the valve. -->
+	<VGE_AstrofuelValveDesc>Включает и отключает подачу астротоплива. Пешка придёт открыть/закрыть клапан.</VGE_AstrofuelValveDesc>
+	<!-- EN: You can't build {0} if you already have another grav engine under construction. -->
+	<VGE_BuildSingleGravEngineBuildBlueprintOnly>Нельзя построить {0}, если у вас уже есть другой гравидвигатель, находящийся в строительстве.</VGE_BuildSingleGravEngineBuildBlueprintOnly>
+	<!-- EN: You can't build {0} if you already have another grav engine. -->
+	<VGE_BuildSingleGravEngineOnly>Нельзя построить {0}, если у вас уже есть другой гравидвигатель.</VGE_BuildSingleGravEngineOnly>
+	<!-- EN: Can’t land here due to indestructible obstacles present. Choose another landing location. -->
+	<VGE_CannotLandIndestructibleObstacles>Нельзя садиться здесь из-за присутствующих неразрушимых препятствий. Выберите другую локацию посадки.</VGE_CannotLandIndestructibleObstacles>
+	<!-- EN: Can’t launch the gravship due to a gravitational anomaly -->
+	<VGE_CannotLaunchGravAnomaly>Нельзя запустить гравикорабль из-за гравитационной аномалии</VGE_CannotLaunchGravAnomaly>
+	<!-- EN: Can't use: already in orbit. -->
+	<VGE_CantLaunchAlreadyInOrbit>Нельзя использовать: уже на орбите.</VGE_CantLaunchAlreadyInOrbit>
+	<!-- EN: Choose a starting gravship -->
+	<VGE_ChooseAStartingGravship>Выберите стартовый гравикорабль</VGE_ChooseAStartingGravship>
+	<!-- EN: Choose which gravship you’d like to start the scenario with. Starting resources will be deposited on that gravship. Different gravships may start with different structures. -->
+	<VGE_ChooseAStartingGravshipDesc>Выберите, с каким гравикораблём вы хотели бы начать сценарий. Стартовые ресурсы будут размещены на этом гравикорабле. Разные гравикорабли могут стартовать с разными сооружениями.</VGE_ChooseAStartingGravshipDesc>
+	<!-- EN: Select any color using a color picker menu. -->
+	<VGE_ColorPickerMenu>Выберите любой цвет с помощью меню выбора цвета.</VGE_ColorPickerMenu>
+	<!-- EN: brightness -->
+	<VGE_ColorPickerValue>яркость</VGE_ColorPickerValue>
+	<!-- EN: Choose a color by setting the color brightness.  Brightness refers to "value" from HSV color model - hue, saturation, and value/brightness. -->
+	<VGE_ColorPickerValueTooltip>Выберите цвет, задав яркость цвета. Яркость относится к параметру яркости из цветовой модели HSV — оттенок, насыщенность и значение/яркость.</VGE_ColorPickerValueTooltip>
+	<!-- EN: Landing on this location will be considered a crash. Any highlighted structures underneath the gravship will damage any structures on the gravship in corresponding locations.  The substructure may also become damaged and will need replacing before the next launch.  Some indestructible objects underneath may completely destroy the substructure and any objects on it.  Consider picking a different landing zone. -->
+	<VGE_ConfirmCrashLanding>Посадка в этой локации будет считаться аварийной. Любые подсвеченные сооружения под гравикораблём повредят любые сооружения на гравикорабле в соответствующих местах. Субструктура также может быть повреждена и потребует замены перед следующим запуском. Некоторые неразрушимые объекты внизу могут полностью уничтожить субструктуру и объекты на ней. Рассмотрите другую зону посадки.</VGE_ConfirmCrashLanding>
+	<!-- EN: Convert gravdata -->
+	<VGE_ConvertGravdata>Преобразовать гравиданные</VGE_ConvertGravdata>
+	<!-- EN: Convert stored gravdata into points towards the chosen non-gravtech research project. Conversion rate is one to one. -->
+	<VGE_ConvertGravdataDesc>Преобразуйте сохранённые гравиданные в очки по выбранному негравитехнологическому исследовательскому проекту. Коэффициент преобразования — один к одному.</VGE_ConvertGravdataDesc>
+	<!-- EN: Converted {0} gravdata to research points for {1}. -->
+	<VGE_ConvertedGravdataToResearch>Преобразовано {0} гравиданных в очки исследований для {1}.</VGE_ConvertedGravdataToResearch>
+	<!-- EN: Cooldown remaining: {0} -->
+	<VGE_CooldownRemaining>Остаток перезарядки: {0}</VGE_CooldownRemaining>
+	<!-- EN: Landing on this location will be considered a crash and will damage the gravship. -->
+	<VGE_CrashLandingWarning>Посадка в этой локации будет считаться аварийной и повредит гравикорабль.</VGE_CrashLandingWarning>
+	<!-- EN: Build vac barrier roof area -->
+	<VGE_DesignatorAreaBuildVacBarrierRoofExpand>Построить зону вакуумных барьерных крыш</VGE_DesignatorAreaBuildVacBarrierRoofExpand>
+	<!-- EN: Colonists will build vac barrier roofs in this area. -->
+	<VGE_DesignatorAreaBuildVacBarrierRoofExpandDesc>Колонисты будут строить вакуумные барьерные крыши в этой зоне.</VGE_DesignatorAreaBuildVacBarrierRoofExpandDesc>
+	<!-- EN: Remove vac barrier roof area -->
+	<VGE_DesignatorAreaNoVacBarrierRoofExpand>Убрать зону вакуумных барьерных крыш</VGE_DesignatorAreaNoVacBarrierRoofExpand>
+	<!-- EN: Colonists will remove vac barrier roofs in this area. -->
+	<VGE_DesignatorAreaNoVacBarrierRoofExpandDesc>Колонисты будут убирать вакуумные барьерные крыши в этой зоне.</VGE_DesignatorAreaNoVacBarrierRoofExpandDesc>
+	<!-- EN: Grab a color from an existing vac barrier roof, building, or a floor. -->
+	<VGE_DesignatorEyeDropperDesc_Universal>Возьмите цвет с существующей вакуумной барьерной крыши, здания или пола.</VGE_DesignatorEyeDropperDesc_Universal>
+	<!-- EN: Recolor vac barrier roofs... -->
+	<VGE_DesignatorRecolorVacBarrierRoof>Перекрасить вакуумные барьерные крыши...</VGE_DesignatorRecolorVacBarrierRoof>
+	<!-- EN: Immediately recolor any vac barrier roofs. -->
+	<VGE_DesignatorRecolorVacBarrierRoofDesc>Немедленно перекрасить любые вакуумные барьерные крыши.</VGE_DesignatorRecolorVacBarrierRoofDesc>
+	<!-- EN: Remove substructure -->
+	<VGE_DesignatorRemoveSubstructure>Убрать субструктуру</VGE_DesignatorRemoveSubstructure>
+	<!-- EN: Remove substructure from the gravship. -->
+	<VGE_DesignatorRemoveSubstructureDesc>Убрать субструктуру с гравикорабля.</VGE_DesignatorRemoveSubstructureDesc>
+	<!-- EN: Can’t harvest oxygen: No atmosphere. -->
+	<VGE_DisabledNoAtmosphere>Нельзя собирать кислород: нет атмосферы.</VGE_DisabledNoAtmosphere>
+	<!-- EN: Requires a connection to the astrofuel network and astrofuel in the tank to work. -->
+	<VGE_DisabledNoFuel>Для работы требуется подключение к сети астротоплива и астротопливо в баке.</VGE_DisabledNoFuel>
+	<!-- EN: Discard the map -->
+	<VGE_DiscardMap>Отбросить карту</VGE_DiscardMap>
+	<!-- EN: Don't settle -->
+	<VGE_DontSettle>Не основывать</VGE_DontSettle>
+	<!-- EN: {PAWN} is equipping an oxygen pack without wearing vacuum resistant gear. {APPAREL_labelNoParenthesis} will not work. -->
+	<VGE_EquippingIneffectiveOxygenPack>{PAWN} экипирует кислородный ранец, не надев вакуумно-устойчивое снаряжение. {APPAREL_labelNoParenthesis} работать не будет.</VGE_EquippingIneffectiveOxygenPack>
+	<!-- EN: {PAWN} is equipping an oxygen pack on {TARGET} without wearing vacuum resistant gear. {APPAREL_labelNoParenthesis} will not work. -->
+	<VGE_EquippingOnOtherIneffectiveOxygenPack>{PAWN} экипирует кислородный ранец на {TARGET}, не надев вакуумно-устойчивое снаряжение. {APPAREL_labelNoParenthesis} работать не будет.</VGE_EquippingOnOtherIneffectiveOxygenPack>
+	<!-- EN: Escape pod crash -->
+	<VGE_EscapePodCrash>Крушение спасательной капсулы</VGE_EscapePodCrash>
+	<!-- EN: A damaged escape pod has crashed on the map. It can be hacked open to reveal what's inside. -->
+	<VGE_EscapePodCrashDesc>Повреждённая спасательная капсула разбилась на карте. Её можно взломать, чтобы узнать, что внутри.</VGE_EscapePodCrashDesc>
+	<!-- EN: Extract astrofuel -->
+	<VGE_ExtractAstrofuel>Извлечь астротопливо</VGE_ExtractAstrofuel>
+	<!-- EN: Extract all astrofuel from the tank. A pawn will come to extract it. -->
+	<VGE_ExtractAstrofuelDesc>Извлечь всё астротопливо из бака. Пешка придёт извлёчь его.</VGE_ExtractAstrofuelDesc>
+	<!-- EN: you need at least {RESOURCEMIN}l of astrofuel in the tank -->
+	<VGE_ExtractAstrofuelDisabled>вам нужно не менее {RESOURCEMIN} л астротоплива в баке</VGE_ExtractAstrofuelDisabled>
+	<!-- EN: Extract {THINGEXTRACTCOUNT} oxygen canisters -->
+	<VGE_ExtractOxygen>Извлечь кислородные канистры: {THINGEXTRACTCOUNT}</VGE_ExtractOxygen>
+	<!-- EN: Extract {THINGEXTRACTCOUNT} oxygen canisters from the tank. A pawn will come to extract it. -->
+	<VGE_ExtractOxygenDesc>Извлечь {THINGEXTRACTCOUNT} кислородных канистр из бака. Пешка придёт извлёчь их.</VGE_ExtractOxygenDesc>
+	<!-- EN: you need at least {RESOURCEMIN}u³ of oxygen in the tank -->
+	<VGE_ExtractOxygenDisabled>вам нужно не менее {RESOURCEMIN} м³ кислорода в баке</VGE_ExtractOxygenDisabled>
+	<!-- EN: fuel -->
+	<VGE_FuelTab_OtherFuel>топливо</VGE_FuelTab_OtherFuel>
+	<!-- EN: other fuel -->
+	<VGE_FuelTab_OtherFuelTitle>прочее топливо</VGE_FuelTab_OtherFuelTitle>
+	<!-- EN: range -->
+	<VGE_FuelTab_Range>дальность</VGE_FuelTab_Range>
+	<!-- EN: connected thrusters -->
+	<VGE_FuelTab_Thrusters>подключённые двигатели</VGE_FuelTab_Thrusters>
+	<!-- EN: {RESOURCE} thrusters -->
+	<VGE_FuelTab_ThrustersTitle>двигатели на {RESOURCE}</VGE_FuelTab_ThrustersTitle>
+	<!-- EN: fuel consumption: {COST} {RESOURCE} per tile -->
+	<VGE_FuelTab_UsagePerTile>расход топлива: {COST} {RESOURCE} на клетку</VGE_FuelTab_UsagePerTile>
+	<!-- EN: Grab {BUILDING_labelNoParenthesis} color: {COLOR} -->
+	<VGE_GrabBuildingColor>Взять цвет {BUILDING_labelNoParenthesis}: {COLOR}</VGE_GrabBuildingColor>
+	<!-- EN: Grab floor color: {COLOR} -->
+	<VGE_GrabFloorColor>Взять цвет пола: {COLOR}</VGE_GrabFloorColor>
+	<!-- EN: Grab vac barrier roof color -->
+	<VGE_GrabVacBarrierRoofColor>Взять цвет вакуумной барьерной крыши</VGE_GrabVacBarrierRoofColor>
+	<!-- EN: Grav engine disabled: -->
+	<VGE_GravEngineDisabled>Гравидвигатель отключён:</VGE_GravEngineDisabled>
+	<!-- EN: gravcore tax -->
+	<VGE_GravcoreTax>налог на гравиядро</VGE_GravcoreTax>
+	<!-- EN: Gravdata stored: {0} -->
+	<VGE_GravdataStored>Сохранено гравиданных: {0}</VGE_GravdataStored>
+	<!-- EN: Stored gravdata will automatically be applied to the selected gravtech research project on next landing. -->
+	<VGE_GravdataStoredInfo>Сохранённые гравиданные автоматически применятся к выбранному проекту гравитехнологий при следующей посадке.</VGE_GravdataStoredInfo>
+	<!-- EN: Estimated gravdata yield: {0} -->
+	<VGE_GravdataYieldInfo>Предполагаемый выход гравиданных: {0}</VGE_GravdataYieldInfo>
+	<!-- EN: Gravheat absorber is cooling down. Available in: {0} -->
+	<VGE_GravheatAbsorberCoolingDown>Поглотитель гравитепла остывает. Доступен через: {0}</VGE_GravheatAbsorberCoolingDown>
+	<!-- EN: gravhulk -->
+	<VGE_Gravhulk>гравикорпус</VGE_Gravhulk>
+	<!-- EN: gravjumper -->
+	<VGE_Gravjumper>гравипрыгун</VGE_Gravjumper>
+	<!-- EN: gravship -->
+	<VGE_Gravship>гравикорабль</VGE_Gravship>
+	<!-- EN: Artillery cannot fire in this direction. -->
+	<VGE_GravshipArtilleryInvalidFiringMode>Артиллерия не может стрелять в этом направлении.</VGE_GravshipArtilleryInvalidFiringMode>
+	<!-- EN: Artillery cannot fire from ground to ground -->
+	<VGE_GravshipArtilleryInvalidGroundToGround>Артиллерия не может стрелять по поверхности с поверхности</VGE_GravshipArtilleryInvalidGroundToGround>
+	<!-- EN: Artillery cannot fire from planet to space. -->
+	<VGE_GravshipArtilleryInvalidGroundToSpace>Артиллерия не может стрелять с поверхности в космос.</VGE_GravshipArtilleryInvalidGroundToSpace>
+	<!-- EN: Artillery cannot fire from space to ground. -->
+	<VGE_GravshipArtilleryInvalidSpaceToGround>Артиллерия не может стрелять из космоса по поверхности.</VGE_GravshipArtilleryInvalidSpaceToGround>
+	<!-- EN: Artillery cannot fire from space to space. -->
+	<VGE_GravshipArtilleryInvalidSpaceToSpace>Артиллерия не может стрелять из космоса в космос.</VGE_GravshipArtilleryInvalidSpaceToSpace>
+	<!-- EN: Gravship artillery needs to target a visible, explored map. -->
+	<VGE_GravshipArtilleryNeedsVisibleMap>Артиллерии гравикорабля необходимо целиться в видимую исследованную карту.</VGE_GravshipArtilleryNeedsVisibleMap>
+	<!-- EN: another gravship is currently active -->
+	<VGE_GravshipCurrentlyActive>другой гравикорабль сейчас активен</VGE_GravshipCurrentlyActive>
+	<!-- EN: Fuel -->
+	<VGE_GravshipFuelTab>Топливо</VGE_GravshipFuelTab>
+	<!-- EN: another gravship is currently preparing to launch -->
+	<VGE_GravshipLaunchCurrentlyActive>другой гравикорабль сейчас готовится к запуску</VGE_GravshipLaunchCurrentlyActive>
+	<!-- EN: gravship range ({0}) -->
+	<VGE_GravshipRangeCurrentLayer>дальность гравикорабля ({0})</VGE_GravshipRangeCurrentLayer>
+	<!-- EN: {0} needs gravdata to complete. Obtain gravdata by travelling with your gravship. -->
+	<VGE_GravtechNeedsGravdata>{0} нуждается в гравиданных для завершения. Получайте гравиданные, путешествуя на вашем гравикорабле.</VGE_GravtechNeedsGravdata>
+	<!-- EN: {0} / {1} heat units -->
+	<VGE_HeatsinkHeatStored>{0} / {1} единиц тепла</VGE_HeatsinkHeatStored>
+	<!-- EN: Ineffective oxygen pack -->
+	<VGE_IneffectiveOxygenPack>Неэффективный кислородный ранец</VGE_IneffectiveOxygenPack>
+	<!-- EN: Someone is wearing an oxygen pack without any vacuum-protective apparel. The oxygen pack will not work. Consider equipping other vacuum-resistant apparel.  Colonists without vacuum-protective apparel: -->
+	<VGE_IneffectiveOxygenPackDesc>Кто-то носит кислородный ранец без вакуумно-защитной одежды. Кислородный ранец работать не будет. Рассмотрите возможность экипировки другой вакуумно-устойчивой одеждой. Колонисты без вакуумно-защитной одежды:</VGE_IneffectiveOxygenPackDesc>
+	<!-- EN: You can't install {0} if you already have another grav engine under construction nearby. -->
+	<VGE_InstallSingleGravEngineBuildBlueprintOnly>Нельзя установить {0}, если у вас уже есть другой строящийся гравидвигатель рядом.</VGE_InstallSingleGravEngineBuildBlueprintOnly>
+	<!-- EN: You can't install {0} if there's another grav engine blueprint nearby. -->
+	<VGE_InstallSingleGravEngineInstallBlueprintOnly>Нельзя установить {0}, если рядом находится чертёж гравидвигателя.</VGE_InstallSingleGravEngineInstallBlueprintOnly>
+	<!-- EN: You can't install {0} if there's another grav engine present nearby. -->
+	<VGE_InstallSingleGravEngineOnMap>Нельзя установить {0}, если рядом присутствует другой гравидвигатель.</VGE_InstallSingleGravEngineOnMap>
+	<!-- EN: {1_labelShort} is incapable of intellectual work -->
+	<VGE_IsIncapableOfIntellectualLower>{1_labelShort} неспособен к интеллектуальной работе</VGE_IsIncapableOfIntellectualLower>
+	<!-- EN: Keep the map -->
+	<VGE_KeepMap>Сохранить карту</VGE_KeepMap>
+	<!-- EN: With the current predictions, there is a {0}% chance for a positive boon to happen. -->
+	<VGE_LaunchBoonChanceInfo>По текущим прогнозам имеется {0}% шанс положительного бонуса.</VGE_LaunchBoonChanceInfo>
+	<!-- EN: Based on the gravship's launch, there was a {0_percentage} chance of a positive outcome. -->
+	<VGE_LaunchBoonOutcomeChanceLetterExtra>Исходя из запуска гравикорабля, был {0_percentage} шанс положительного исхода.</VGE_LaunchBoonOutcomeChanceLetterExtra>
+	<!-- EN: This launch will consume the following fuel: -->
+	<VGE_LaunchFuelInfo>Этот запуск потребит следующее топливо:</VGE_LaunchFuelInfo>
+	<!-- EN: However, landing in a location containing a grav anchor will completely remove the launch cooldown. -->
+	<VGE_LaunchGravAnchorCooldownInfo>Однако посадка в локации с гравиякорем полностью снимет перезарядку запуска.</VGE_LaunchGravAnchorCooldownInfo>
+	<!-- EN: This launch will generate about {0} heat units, raising the temperature across the gravship. -->
+	<VGE_LaunchHeatUnitsInfo>Этот запуск сгенерирует около {0} единиц тепла, подняв температуру по всему гравикораблю.</VGE_LaunchHeatUnitsInfo>
+	<!-- EN: The heatsinks will reduce the launch cooldown time by {0}. -->
+	<VGE_LaunchHeatsinkCooldownInfo>Теплоотводы сократят время перезарядки запуска на {0}.</VGE_LaunchHeatsinkCooldownInfo>
+	<!-- EN: Launch to orbit -->
+	<VGE_LaunchToOrbit>Запуск на орбиту</VGE_LaunchToOrbit>
+	<!-- EN: Launch the gravship directly upwards and stabilize it in orbit. This is still considered a gravship journey and the grav engine will enter cooldown, potentially leaving you stranded in orbit. -->
+	<VGE_LaunchToOrbitDesc>Запустите гравикорабль прямо вверх и стабилизируйте его на орбите. Это всё ещё считается путешествием гравикорабля, и гравидвигатель войдёт в перезарядку, что может оставить вас в ловушке на орбите.</VGE_LaunchToOrbitDesc>
+	<!-- EN: The mechhive's scanning process is close to determining your location. When it locates your {GRAVSHIP}, it will send a massive mechanoid force to kill you.  Gather your supplies, then flee the map by selecting the {CONSOLE}, and selecting launch. -->
+	<VGE_LetterTextMechanoidThreat>Процесс сканирования мехаулея близок к определению вашего местоположения. Когда он обнаружит ваш {GRAVSHIP}, он пришлёт массивные силы механоидов, чтобы убить вас. Соберите припасы, затем покиньте карту, выбрав {CONSOLE} и запуск.</VGE_LetterTextMechanoidThreat>
+	<!-- EN: Link with a terminal -->
+	<VGE_LinkWithTerminal>Связать с терминалом</VGE_LinkWithTerminal>
+	<!-- EN: Select a targeting terminal to link with. A targeting terminal is required to operate gravship artillery. -->
+	<VGE_LinkWithTerminalDesc>Выберите терминал наведения для связывания. Для управления артиллерией гравикорабля требуется терминал наведения.</VGE_LinkWithTerminalDesc>
+	<!-- EN: Link with a turret -->
+	<VGE_LinkWithTurret>Связать с турелью</VGE_LinkWithTurret>
+	<!-- EN: Select a turret to link with. This targeting terminal will be used to operate that turret. -->
+	<VGE_LinkWithTurretDesc>Выберите турель для связывания. Этот терминал наведения будет использоваться для управления этой турелью.</VGE_LinkWithTurretDesc>
+	<!-- EN: Maintain part -->
+	<VGE_Maintain>Обслужить часть</VGE_Maintain>
+	<!-- EN: Part maintenance: {0} -->
+	<VGE_Maintenance>Обслуживание части: {0}</VGE_Maintenance>
+	<!-- EN: Maintenance loss multiplier (higher is faster maintennace loss) -->
+	<VGE_MaintenanceMultiplier>Множитель потери обслуживания (выше — быстрее потеря обслуживания)</VGE_MaintenanceMultiplier>
+	<!-- EN: The amount of maintenance lost both over time and when travelling with the gravship will be multiplied by this number. So 2 means you'll lose maintenance twice as fast. Added due to Sam Streamer being an insufferable crybaby. -->
+	<VGE_MaintenanceMultiplierDesc>Количество обслуживания, теряемого со временем и при путешествиях на гравикорабле, будет умножено на это число. Так, 2 означает, что вы будете терять обслуживание вдвое быстрее. Добавлено из-за того, что Sam Streamer — невыносимый плакса.</VGE_MaintenanceMultiplierDesc>
+	<!-- EN: Your gravship has launched. You can now decide whether you want to settle the previous map.  If you settle it, it will still be present as a colony map until you abandon it.  If you decide to not settle it, the map will still be kept around until it is discarded automatically. It is currently kept around due to you having colonists in there, a shuttle or drop pods travelling there, or some special building present on the map. Please note that keeping several maps open may affect your performance. -->
+	<VGE_MapDecisionSettleText>Ваш гравикорабль запущен. Теперь вы можете решить, хотите ли основать колонию на предыдущей карте. Если вы оснуете её, она останется как карта колонии до момента, когда вы её покинете. Если вы решите не основывать её, карта всё равно будет сохранена до автоматического сброса. Сейчас она сохраняется из-за того, что там находятся ваши колонисты, туда летят шаттл или десантные капсулы, или там присутствует какое-то особое здание. Обратите внимание: несколько открытых карт могут повлиять на производительность.</VGE_MapDecisionSettleText>
+	<!-- EN: Your gravship has launched. You can now decide whether you want to keep the previous map around, or if you want to discard it.  If you keep it around, it will still be present as a colony map until you abandon it.  If you discard it, it may be replaced by an abandoned settlement, returned to its original owner, turned back into a special/quest location, or destroyed. Please note that keeping several maps open may affect your performance. -->
+	<VGE_MapDecisionText>Ваш гравикорабль запущен. Теперь вы можете решить, хотите ли сохранить предыдущую карту или отбросить её. Если вы сохраните её, она останется как карта колонии до момента, когда вы её покинете. Если вы отбросите её, она может быть заменена заброшенным поселением, возвращена исходному владельцу, превращена обратно в особую локацию или задание либо уничтожена. Обратите внимание: несколько открытых карт могут повлиять на производительность.</VGE_MapDecisionText>
+	<!-- EN: {0} pod gestation completes in: {1}. -->
+	<VGE_MechanoidPodGestation>Вынашивание капсулы {0} завершается через: {1}.</VGE_MechanoidPodGestation>
+	<!-- EN: Remaining mechanoid pods to complete: {0}. -->
+	<VGE_MechanoidPodsLeft>Осталось завершить капсул механоидов: {0}.</VGE_MechanoidPodsLeft>
+	<!-- EN: More -->
+	<VGE_More>Ещё</VGE_More>
+	<!-- EN: multiple grav engines present -->
+	<VGE_MultipleGravEnginesPresent>присутствует несколько гравидвигателей</VGE_MultipleGravEnginesPresent>
+	<!-- EN: Must be aimed using an equipped targeting device. -->
+	<VGE_MustBeAimedViaEquippedTargeter>Необходимо прицеливаться с помощью экипированного прицельного устройства.</VGE_MustBeAimedViaEquippedTargeter>
+	<!-- EN: Must be placed in range of a grav engine or grav field amplifier. -->
+	<VGE_MustBePlacedInRangeOfGravSource>Должно быть размещено в радиусе действия гравидвигателя или усилителя гравиполя.</VGE_MustBePlacedInRangeOfGravSource>
+	<!-- EN: This ability needs to target a pilot console. -->
+	<VGE_MustTargetPilotConsole>Эта способность должна быть нацелена на пилотную консоль.</VGE_MustTargetPilotConsole>
+	<!-- EN: Needs a manned targeting terminal. -->
+	<VGE_NeedsMannedTargetingTerminal>Требуется занятый терминал наведения.</VGE_NeedsMannedTargetingTerminal>
+	<!-- EN: No available designators -->
+	<VGE_NoAvailableDesignators>Нет доступных назначений</VGE_NoAvailableDesignators>
+	<!-- EN: No cooldown to absorb -->
+	<VGE_NoCooldownToAbsorb>Нет перезарядки для поглощения</VGE_NoCooldownToAbsorb>
+	<!-- EN: No grav engine found -->
+	<VGE_NoGravEngine>Гравидвигатель не найден</VGE_NoGravEngine>
+	<!-- EN: No gravtech research project selected. Launching will not yield any gravdata. -->
+	<VGE_NoGravtechProjectSelected>Проект гравитехнологий не выбран. Запуск не даст гравиданных.</VGE_NoGravtechProjectSelected>
+	<!-- EN: No non-gravtech research project selected. -->
+	<VGE_NoNonGravtechProjectSelected>Негравитехнологический исследовательский проект не выбран.</VGE_NoNonGravtechProjectSelected>
+	<!-- EN: Orbital objects multiplier -->
+	<VGE_OrbitObjectsMultiplier>Множитель орбитальных объектов</VGE_OrbitObjectsMultiplier>
+	<!-- EN: By default the game will try to keep 3,8,12 or 20 locations in orbit (depending on globe coverage of the planet). With this slider you can apply a multiplier to this number, making your planet orbits super sparse or very cluttered! -->
+	<VGE_OrbitObjectsMultiplierDesc>По умолчанию игра старается держать на орбите 3, 8, 12 или 20 локаций (в зависимости от покрытия планеты глобусом). С помощью этого ползунка вы можете применить множитель к этому числу, сделав орбиты вашей планеты супер-разреженными или очень загромождёнными!</VGE_OrbitObjectsMultiplierDesc>
+	<!-- EN: other fuel -->
+	<VGE_OtherFuel>прочее топливо</VGE_OtherFuel>
+	<!-- EN: Oxygen drain per day (if active): {0} u³ -->
+	<VGE_OxygenDrainIfActive>Расход кислорода в день (если активен): {0} м³</VGE_OxygenDrainIfActive>
+	<!-- EN: inactive -->
+	<VGE_OxygenPackInactive>неактивен</VGE_OxygenPackInactive>
+	<!-- EN: Replenish oxygen at: {0} u³ -->
+	<VGE_OxygenReplenishAt>Пополнять кислород при: {0} м³</VGE_OxygenReplenishAt>
+	<!-- EN: Automatic replenishment of oxygen disabled. -->
+	<VGE_OxygenReplenishDisabled>Автоматическое пополнение кислорода отключено.</VGE_OxygenReplenishDisabled>
+	<!-- EN: This determines whether {PAWN_nameDef} will automatically replenish oxygen canisters when oxygen in {PAWN_possessive} equipment is below {MIN} u³.  Automatic oxygen replenishment is currently {ONOFF}. -->
+	<VGE_OxygenReplenishOnOffDesc>Это определяет, будет ли {PAWN_nameDef} автоматически пополнять кислородные канистры, когда кислорода в оборудовании {PAWN_possessive} будет ниже {MIN} м³. Автоматическое пополнение кислорода сейчас {ONOFF}.</VGE_OxygenReplenishOnOffDesc>
+	<!-- EN: This determines whether the wearer will automatically replenish oxygen canisters when oxygen in their equipment is below {MIN} u³.  Automatic oxygen replenishment is currently {ONOFF}. -->
+	<VGE_OxygenReplenishOnOffNoWearerDesc>Это определяет, будет ли носитель автоматически пополнять кислородные канистры, когда кислорода в его оборудовании будет ниже {MIN} м³. Автоматическое пополнение кислорода сейчас {ONOFF}.</VGE_OxygenReplenishOnOffNoWearerDesc>
+	<!-- EN: oxygen u³ -->
+	<VGE_OxygenUnits>кислород, м³</VGE_OxygenUnits>
+	<!-- EN: Permanently disabled (warcomputer destroyed) -->
+	<VGE_PermanentlyDisabled>Навсегда отключено (боевой компьютер уничтожен)</VGE_PermanentlyDisabled>
+	<!-- EN: Launch gravhulk -->
+	<VGE_PilotGravhulk>Запустить гравикорпус</VGE_PilotGravhulk>
+	<!-- EN: Launch gravjumper -->
+	<VGE_PilotGravjumper>Запустить гравипрыгун</VGE_PilotGravjumper>
+	<!-- EN: An orbital colony owned by player faction. -->
+	<VGE_PlayerOwnedOrbitalColonyDesc>Орбитальная колония, принадлежащая фракции игрока.</VGE_PlayerOwnedOrbitalColonyDesc>
+	<!-- EN: Protecting from space solar flare -->
+	<VGE_ProtectingFromSpaceSolarFlare>Защита от космической солнечной вспышки</VGE_ProtectingFromSpaceSolarFlare>
+	<!-- EN: Rapidly deteriorating due to the vacuum of space. -->
+	<VGE_RapidlyDeterioratingInSpace>Быстро разрушается из-за вакуума космоса.</VGE_RapidlyDeterioratingInSpace>
+	<!-- EN: Reload {GEAR_labelShort} with {AMMO_label} -->
+	<VGE_Refill>Перезаправить {GEAR_labelShort} с помощью {AMMO_label}</VGE_Refill>
+	<!-- EN: Cannot carry enough {AMMO_label} to refill 1 charge. -->
+	<VGE_RefillCannotCarryEnough>Нельзя унести достаточно {AMMO_label}, чтобы перезаправить 1 заряд.</VGE_RefillCannotCarryEnough>
+	<!-- EN: Remaining shield time: {0} -->
+	<VGE_RemainingShieldTime>Остаток времени щита: {0}</VGE_RemainingShieldTime>
+	<!-- EN: A new discovery! -->
+	<VGE_RenameAsteroid>Новое открытие!</VGE_RenameAsteroid>
+	<!-- EN: Since {0} was the first to discover the {1} nearby, they get to name it. -->
+	<VGE_RenameAsteroidDesc>Поскольку {0} первым обнаружил ближайший {1}, ему позволено назвать его.</VGE_RenameAsteroidDesc>
+	<!-- EN: beating astrofire out. -->
+	<VGE_ReportBeatAstrofire>тушит астропламя.</VGE_ReportBeatAstrofire>
+	<!-- EN: extinguishing astrofires nearby. -->
+	<VGE_ReportExtinguishAstrofiresNearby>тушит ближайшие астропламена.</VGE_ReportExtinguishAstrofiresNearby>
+	<!-- EN: Requires substructure or scaffold to be build on. -->
+	<VGE_RequiresSubstructureOrScaffolding>Требуется субструктура или леса для строительства на них.</VGE_RequiresSubstructureOrScaffolding>
+	<!-- EN: Reset -->
+	<VGE_Reset>Сбросить</VGE_Reset>
+	<!-- EN: resistant to vacuum -->
+	<VGE_ResistantToVacuumExposure>устойчив к вакууму</VGE_ResistantToVacuumExposure>
+	<!-- EN: {0} {1} production completes in: {2} Remaining production processes to complete: {3} -->
+	<VGE_ResourceProcessorInfo>Производство {0} {1} завершается через: {2} Осталось производственных процессов: {3}</VGE_ResourceProcessorInfo>
+	<!-- EN: Long-range {RESOURCE} -->
+	<VGE_ScannerCluster_LongRangeResource>Дальний {RESOURCE}</VGE_ScannerCluster_LongRangeResource>
+	<!-- EN: Missing {RESEARCH_label} research -->
+	<VGE_ScannerCluster_MissingResearchPrerequisite>Отсутствует исследование {RESEARCH_label}</VGE_ScannerCluster_MissingResearchPrerequisite>
+	<!-- EN: Random deep resource -->
+	<VGE_ScannerCluster_RandomResource>Случайный глубокий ресурс</VGE_ScannerCluster_RandomResource>
+	<!-- EN: Nothing -->
+	<VGE_ScannerCluster_TunedToNothing>Ничего</VGE_ScannerCluster_TunedToNothing>
+	<!-- EN: Passive orbital scanning -->
+	<VGE_ScannerCluster_TunedToOrbitalScanning>Пассивное орбитальное сканирование</VGE_ScannerCluster_TunedToOrbitalScanning>
+	<!-- EN: Deep {RESOURCE} -->
+	<VGE_ScannerCluster_UndergroundResource>Глубокий {RESOURCE}</VGE_ScannerCluster_UndergroundResource>
+	<!-- EN: Select specific color from tile -->
+	<VGE_SelectColorFromTile>Выбрать конкретный цвет с клетки</VGE_SelectColorFromTile>
+	<!-- EN: Select linked terminal -->
+	<VGE_SelectLinkedTerminal>Выбрать связанный терминал</VGE_SelectLinkedTerminal>
+	<!-- EN: Show the linked targeting terminal. -->
+	<VGE_SelectLinkedTerminalDesc>Показать связанный терминал наведения.</VGE_SelectLinkedTerminalDesc>
+	<!-- EN: Select linked {0} -->
+	<VGE_SelectLinkedTurret>Выбрать связанный {0}</VGE_SelectLinkedTurret>
+	<!-- EN: Show the linked turret. -->
+	<VGE_SelectLinkedTurretDesc>Показать связанную турель.</VGE_SelectLinkedTurretDesc>
+	<!-- EN: Set desired maintenance -->
+	<VGE_SetDesiredMaintenance>Установить желаемое обслуживание</VGE_SetDesiredMaintenance>
+	<!-- EN: Set the desired maintenance for all gravship components on this gravship. Colonists assigned to construction will maintain the structures if they fall below the set level. -->
+	<VGE_SetDesiredMaintenanceDesc>Установите желаемое обслуживание для всех компонентов этого гравикорабля. Колонисты, назначенные на строительство, будут обслуживать сооружения, если они упадут ниже заданного уровня.</VGE_SetDesiredMaintenanceDesc>
+	<!-- EN: Set world target -->
+	<VGE_SetWorldTarget>Установить мировую цель</VGE_SetWorldTarget>
+	<!-- EN: Set the target on the world map for the gravship artillery to fire at. Shots fired over the world map are less accurate. Can only fire at revealed locations. -->
+	<VGE_SetWorldTargetDesc>Установите цель на мировой карте для стрельбы артиллерией гравикорабля. Выстрелы по мировой карте менее точны. Можно стрелять только по открытым локациям.</VGE_SetWorldTargetDesc>
+	<!-- EN: Settle map -->
+	<VGE_SettleMap>Основать колонию</VGE_SettleMap>
+	<!-- EN: Solid ice with traces of {RESOURCE_label} -->
+	<VGE_SoildIceAsteroid>Твёрдый лёд со следами {RESOURCE_label}</VGE_SoildIceAsteroid>
+	<!-- EN: Source: {0} -->
+	<VGE_SourceMod>Источник: {0}</VGE_SourceMod>
+	<!-- EN: Global maintenance sensitivity -->
+	<VGE_StatsReport_GravEngineGlobalMaintenanceSensitivity>Глобальная чувствительность к обслуживанию</VGE_StatsReport_GravEngineGlobalMaintenanceSensitivity>
+	<!-- EN: Target is out of range. -->
+	<VGE_TargetOutOfRange>Цель вне зоны досягаемости.</VGE_TargetOutOfRange>
+	<!-- EN: Targeting terminal can only link with gravship artillery. -->
+	<VGE_TargetingTerminalCanOnlyLinkWithGravshipArtillery>Терминал наведения может связываться только с артиллерией гравикорабля.</VGE_TargetingTerminalCanOnlyLinkWithGravshipArtillery>
+	<!-- EN: death from vacuum exposure in {0} -->
+	<VGE_TimeUntilVacuumExposureDeath>смерть от воздействия вакуума через {0}</VGE_TimeUntilVacuumExposureDeath>
+	<!-- EN: Automatic maintenance -->
+	<VGE_ToggleMaintainBuilding>Автоматическое обслуживание</VGE_ToggleMaintainBuilding>
+	<!-- EN: This determines whether colonists will automatically maintain this building. -->
+	<VGE_ToggleMaintainBuildingDesc>Это определяет, будут ли колонисты автоматически обслуживать это здание.</VGE_ToggleMaintainBuildingDesc>
+	<!-- EN: Unlink with a terminal -->
+	<VGE_UnlinkWithTerminal>Отвязать терминал</VGE_UnlinkWithTerminal>
+	<!-- EN: Break the current link to a targeting terminal, allowing you to link with a different one. -->
+	<VGE_UnlinkWithTerminalDesc>Разорвите текущую связь с терминалом наведения, чтобы связаться с другим.</VGE_UnlinkWithTerminalDesc>
+	<!-- EN: Unlink {0} -->
+	<VGE_UnlinkWithTurret>Отвязать {0}</VGE_UnlinkWithTurret>
+	<!-- EN: Break the current link to a turret, allowing you to link with a different turret. -->
+	<VGE_UnlinkWithTurretDesc>Разорвите текущую связь с турелью, чтобы связаться с другой турелью.</VGE_UnlinkWithTurretDesc>
+	<!-- EN: Drafted colonists always allowed passage -->
+	<VGE_VacCheckpoint_AllowDrafted>Призванным колонистам всегда разрешён проход</VGE_VacCheckpoint_AllowDrafted>
+	<!-- EN: Always allow drafted -->
+	<VGE_VacCheckpoint_AllowDraftedCheckbox>Всегда разрешать призванным</VGE_VacCheckpoint_AllowDraftedCheckbox>
+	<!-- EN: Drafted colonists check for vacuum resistance -->
+	<VGE_VacCheckpoint_DisallowDrafted>Призванные колонисты проверяются на устойчивость к вакууму</VGE_VacCheckpoint_DisallowDrafted>
+	<!-- EN: Minimum vacuum resistance: {0_percentage} -->
+	<VGE_VacCheckpoint_MinimumVacuumResistance>Минимальная устойчивость к вакууму: {0_percentage}</VGE_VacCheckpoint_MinimumVacuumResistance>
+	<!-- EN: Set desired vacuum resistance -->
+	<VGE_VacCheckpoint_SetVacuumResistance>Установить требуемую устойчивость к вакууму</VGE_VacCheckpoint_SetVacuumResistance>
+	<!-- EN: Set the percentage of vacuum resistance required to cross through this checkpoint. Colonists without sufficient vacuum resistance will not naturally path through this checkpoint. Does not affect drafted colonists. -->
+	<VGE_VacCheckpoint_SetVacuumResistanceDesc>Установите процент устойчивости к вакууму, необходимый для прохода через этот контрольный пункт. Колонисты без достаточной устойчивости к вакууму не будут естественным образом проходить через этот контрольный пункт. Не влияет на призванных колонистов.</VGE_VacCheckpoint_SetVacuumResistanceDesc>
+	<!-- EN: Vacuum resistance: {0_percentage} -->
+	<VGE_VacCheckpoint_VacuumResistancePercent>Устойчивость к вакууму: {0_percentage}</VGE_VacCheckpoint_VacuumResistancePercent>
+	<!-- EN: a valid {THING_label} -->
+	<VGE_ValidThing>подходящий {THING_label}</VGE_ValidThing>
+	<!-- EN: Switches oxygen flow on/off. -->
+	<VSGE_OxygenValve>Включает и отключает подачу кислорода.</VSGE_OxygenValve>
+	<!-- EN: Switches oxygen flow on/off. A pawn will come open/close the valve. -->
+	<VSGE_OxygenValveDesc>Включает и отключает подачу кислорода. Пешка придёт открыть/закрыть клапан.</VSGE_OxygenValveDesc>
+</LanguageData>
