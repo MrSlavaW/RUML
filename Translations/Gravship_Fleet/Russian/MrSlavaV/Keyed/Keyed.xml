@@ -86,4 +86,42 @@
 	<FleetThreatsActiveDesc>Несколько угроз одновременно ведут бой с вашим флотом. Каждая будет бомбардировать корабль, за которым пришла, пока не будет уничтожена.  {0}</FleetThreatsActiveDesc>
 	<!-- EN: Attention is drawn by your fleet as a whole. Most of it sits on {0}. That is the hull they will come for. -->
 	<FleetVisibilityShared>Внимание привлекает ваш флот как целое. Большая часть сосредоточена на {0}. Именно за этот корпус они придут.</FleetVisibilityShared>
+	<AsuNib_Fleet_JumpNeedsTwo>Требуется два готовых к запуску гравикорабля.</AsuNib_Fleet_JumpNeedsTwo>
+	<AsuNib_Fleet_AlreadyOrdered>уже получил приказ на запуск</AsuNib_Fleet_AlreadyOrdered>
+	<AsuNib_Fleet_AboardShip>На борту {0}</AsuNib_Fleet_AboardShip>
+	<AsuNib_Fleet_DockLabel>Стыковка</AsuNib_Fleet_DockLabel>
+	<AsuNib_Fleet_DockDesc>Отправить этот гравикорабль в ангар другого гравикорабля на этой карте. Пока он пристыкован, он полетит туда, куда полетит тот гравикорабль.</AsuNib_Fleet_DockDesc>
+	<AsuNib_Fleet_CancelDock>Отменить стыковку</AsuNib_Fleet_CancelDock>
+	<AsuNib_Fleet_DeployLabel>Выгрузить</AsuNib_Fleet_DeployLabel>
+	<AsuNib_Fleet_DeployDesc>Посадить гравикорабль, который перевозит этот корабль.</AsuNib_Fleet_DeployDesc>
+	<AsuNib_Fleet_Carrying>Перевозит: {0}</AsuNib_Fleet_Carrying>
+	<AsuNib_Fleet_StatusDocked>пристыкован в {0}</AsuNib_Fleet_StatusDocked>
+	<AsuNib_Fleet_DockNoRoom>недостаточно места</AsuNib_Fleet_DockNoRoom>
+	<AsuNib_Fleet_DockCarrying>Уже перевозит гравикорабль.</AsuNib_Fleet_DockCarrying>
+	<AsuNib_Fleet_NoHangar>нет ангара</AsuNib_Fleet_NoHangar>
+	<AsuNib_Fleet_HangarExpand>Расширить ангар</AsuNib_Fleet_HangarExpand>
+	<AsuNib_Fleet_HangarExpandDesc>Гравикорабли могут садиться в ангар и стыковаться с этим гравикораблём. Пристыкованный гравикорабль полетит туда, куда полетит этот.</AsuNib_Fleet_HangarExpandDesc>
+	<AsuNib_Fleet_HangarClear>Очистить ангар</AsuNib_Fleet_HangarClear>
+	<AsuNib_Fleet_HangarClearDesc>Убирает ангар. Гравикорабли больше не смогут стыковаться здесь.</AsuNib_Fleet_HangarClearDesc>
+	<AsuNib_Fleet_HangarOnly>Нельзя размещать вне ангара {0}</AsuNib_Fleet_HangarOnly>
+	<AsuNib_Fleet_HangarTaken>Заблокировано {0}</AsuNib_Fleet_HangarTaken>
+	<AsuNib_Fleet_HangarInspect>Ангар: {0} / {1} клеток свободно</AsuNib_Fleet_HangarInspect>
+	<AsuNib_Fleet_DockedInspect>Пристыкован в {0}</AsuNib_Fleet_DockedInspect>
+	<AsuNib_Fleet_DockAborted>Стыковка отменена. {0} может садиться в любом месте этой карты.</AsuNib_Fleet_DockAborted>
+	<AsuNib_Fleet_HangarNoWayIn>Нет свободного пути в ангар</AsuNib_Fleet_HangarNoWayIn>
+	<AsuNib_Fleet_BlockedInBy>заблокирован объектом {0}</AsuNib_Fleet_BlockedInBy>
+	<AsuNib_Fleet_NoWayOut>нет свободного пути из ангара</AsuNib_Fleet_NoWayOut>
+	<AsuNib_Fleet_FieldWidth>Ширина поля: {0}</AsuNib_Fleet_FieldWidth>
+	<AsuNib_Fleet_FieldNoPartner>Нет излучателя напротив</AsuNib_Fleet_FieldNoPartner>
+	<AsuNib_Fleet_PauseDuringTakeoff>Пауза при взлёте</AsuNib_Fleet_PauseDuringTakeoff>
+	<AsuNib_Fleet_PauseDuringTakeoffDesc>Если включено, игра ставится на паузу при взлёте с карты, которую вы просматриваете, как и без этого мода. Если выключено, колония продолжает работать.</AsuNib_Fleet_PauseDuringTakeoffDesc>
+	<AsuNib_Fleet_VisibilityShare>Видимость: {0} из состава флота</AsuNib_Fleet_VisibilityShare>
+	<AsuNib_Fleet_VisibilityRaised>Последний раз поднята {0} {1} назад</AsuNib_Fleet_VisibilityRaised>
+	<AsuNib_Fleet_NoiseLaunch>запуск</AsuNib_Fleet_NoiseLaunch>
+	<AsuNib_Fleet_NoiseGunfire>стрельба</AsuNib_Fleet_NoiseGunfire>
+	<AsuNib_Fleet_NoiseScan>орбитальное сканирование</AsuNib_Fleet_NoiseScan>
+	<AsuNib_Fleet_NoisePods>запуск капсул</AsuNib_Fleet_NoisePods>
+	<AsuNib_Fleet_HuntedBy>Преследуется: {0}</AsuNib_Fleet_HuntedBy>
+	<AsuNib_Fleet_PlatformTarget>Цель: {0}</AsuNib_Fleet_PlatformTarget>
+	<AsuNib_Fleet_MostAttention>{0} привлекает больше всего внимания.</AsuNib_Fleet_MostAttention>
 </LanguageData>
