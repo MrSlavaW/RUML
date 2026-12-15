@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Led by a colonist with the ability to start it. The best speaker free at the time leads it. -->
+	<RitualControl_AbilityNote>Ведёт колонист, способный его начать. Ведёт лучший оратор, свободный в это время.</RitualControl_AbilityNote>
+	<!-- EN: Can be held at any time. -->
+	<RitualControl_AnytimeNote>Можно проводить в любое время.</RitualControl_AnytimeNote>
+	<!-- EN: Keep to allowed areas -->
+	<RitualControl_Areas>Соблюдать разрешённые зоны</RitualControl_Areas>
+	<!-- EN: Colonists whose allowed area doesn't include the ritual's spot are left out. -->
+	<RitualControl_AreasTip>Колонисты, чья разрешённая зона не включает место ритуала, исключаются.</RitualControl_AreasTip>
+	<!-- EN: ascending -->
+	<RitualControl_Ascending>по возрастанию</RitualControl_Ascending>
+	<!-- EN: Start at -->
+	<RitualControl_AtHour>Начало в</RitualControl_AtHour>
+	<!-- EN: The hour of the day, on the map's own clock, when the ritual starts. -->
+	<RitualControl_AtHourTip>Час дня по собственным часам карты, когда начинается ритуал.</RitualControl_AtHourTip>
+	<!-- EN: Started automatically, this ritual chooses who it affects by itself, and what it does to them can't be undone.  Turn it on anyway? -->
+	<RitualControl_CautionConfirm>Если начать автоматически, этот ритуал сам выбирает, на кого он влияет, и то, что он с ними сделает, нельзя отменить.  Всё равно включить?</RitualControl_CautionConfirm>
+	<!-- EN: Started automatically, this ritual chooses who it affects by itself. Check its roles in the begin-ritual window before turning it on. -->
+	<RitualControl_CautionNote>Если начать автоматически, этот ритуал сам выбирает, на кого он влияет. Проверьте его роли в окне начала ритуала, прежде чем включать.</RitualControl_CautionNote>
+	<!-- EN: Started automatically, this ritual takes effect without you choosing the moment, and its effects can't be undone.  Turn it on anyway? -->
+	<RitualControl_CautionPsychicConfirm>Если начать автоматически, этот ритуал вступит в силу без вашего выбора момента, и его эффекты нельзя отменить.  Всё равно включить?</RitualControl_CautionPsychicConfirm>
+	<!-- EN: Started automatically, this ritual takes effect without you choosing the moment. Read its description before turning it on. -->
+	<RitualControl_CautionPsychicNote>Если начать автоматически, этот ритуал вступит в силу без вашего выбора момента. Прочитайте его описание, прежде чем включать.</RitualControl_CautionPsychicNote>
+	<!-- EN: Only if -->
+	<RitualControl_Conditions>Только если</RitualControl_Conditions>
+	<!-- EN: Applies on the ritual's date, and on each later day it's still allowed. At a set hour: starts at that hour, or up to a few hours late if something holds it up. Between hours: starts at the first chance in that window. Whenever possible: starts as soon as nothing holds it up. -->
+	<RitualControl_DateModeTip>Применяется в дату ритуала и в каждый последующий день, когда это ещё разрешено. В заданный час: начинается в этот час или с опозданием до нескольких часов, если что-то мешает. Между часами: начинается при первой возможности в этом окне. Когда возможно: начинается, как только ничто не мешает.</RitualControl_DateModeTip>
+	<!-- EN: Held once a year, on {0}. It can be held that day or up to {1} days later. -->
+	<RitualControl_DateNote>Проводится раз в год, {0}. Его можно провести в этот день или не более чем на {1} дней позже.</RitualControl_DateNote>
+	<!-- EN: descending -->
+	<RitualControl_Descending>по убыванию</RitualControl_Descending>
+	<!-- EN: Held only when it's due, such as a funeral after a death. -->
+	<RitualControl_DueNote>Проводится только когда должен состояться, например похороны после смерти.</RitualControl_DueNote>
+	<!-- EN: Choose which rituals the list shows. -->
+	<RitualControl_FilterTip>Выберите, какие ритуалы показывать в списке.</RitualControl_FilterTip>
+	<!-- EN: Show -->
+	<RitualControl_FilterTitle>Показать</RitualControl_FilterTitle>
+	<!-- EN: All -->
+	<RitualControl_Filter_All>Все</RitualControl_Filter_All>
+	<!-- EN: Every ritual, whether it's started automatically or not. -->
+	<RitualControl_Filter_AllTip>Каждый ритуал, независимо от того, начинается он автоматически или нет.</RitualControl_Filter_AllTip>
+	<!-- EN: Rituals your colonists don't start themselves. -->
+	<RitualControl_Filter_OffTip>Ритуалы, которые колонисты не начинают сами.</RitualControl_Filter_OffTip>
+	<!-- EN: From -->
+	<RitualControl_From>С</RitualControl_From>
+	<!-- EN: The first hour of the window, on the map's own clock. -->
+	<RitualControl_FromTip>Первый час окна по собственным часам карты.</RitualControl_FromTip>
+	<!-- EN: Hide rituals that can't be automated -->
+	<RitualControl_HideLocked>Скрыть ритуалы, которые нельзя автоматизировать</RitualControl_HideLocked>
+	<!-- EN: Leaves out rituals that are never started automatically, such as executions and role changes. -->
+	<RitualControl_HideLockedTip>Исключает ритуалы, которые никогда не начинаются автоматически, например казни и смену ролей.</RitualControl_HideLockedTip>
+	<!-- EN: Invoker: the most psychically sensitive -->
+	<RitualControl_InvokerAny>Призыватель: самый психически чувствительный</RitualControl_InvokerAny>
+	<!-- EN: Invoker: {PAWN_labelShort} -->
+	<RitualControl_InvokerChosen>Призыватель: {PAWN_labelShort}</RitualControl_InvokerChosen>
+	<!-- EN: Any invoker -->
+	<RitualControl_InvokerClear>Любой призыватель</RitualControl_InvokerClear>
+	<!-- EN: Choose invoker... -->
+	<RitualControl_InvokerPick>Выбрать призывателя...</RitualControl_InvokerPick>
+	<!-- EN: Choose a colonist on this map to lead the ritual. Otherwise the most psychically sensitive colonist free at the time leads it. -->
+	<RitualControl_InvokerPickTip>Выберите колониста на этой карте, который поведёт ритуал. Иначе ритуал поведёт самый психически чувствительный колонист, свободный в это время.</RitualControl_InvokerPickTip>
+	<!-- EN: Last check: {0} -->
+	<RitualControl_LastStatus>Последняя проверка: {0}</RitualControl_LastStatus>
+	<!-- EN: Days after its date it may still start -->
+	<RitualControl_LateDays>Дней после даты, когда ещё можно начать</RitualControl_LateDays>
+	<!-- EN: As long as the game allows -->
+	<RitualControl_LateDaysAll>Пока позволяет игра</RitualControl_LateDaysAll>
+	<!-- EN: Only on its date -->
+	<RitualControl_LateDaysNone>Только в его дату</RitualControl_LateDaysNone>
+	<!-- EN: If something holds the ritual up on its date, it's tried again on the following days, up to this many. The game lets a date ritual be held for {0} days after its date. -->
+	<RitualControl_LateDaysTip>Если что-то мешает ритуалу в его дату, попытки повторяются в следующие дни, не более стольких. Игра позволяет провести ритуал по дате в течение {0} дней после его даты.</RitualControl_LateDaysTip>
+	<!-- EN: Up to this many hours late -->
+	<RitualControl_LateHours>Опоздание не более чем на столько часов</RitualControl_LateHours>
+	<!-- EN: If something holds the ritual up at its hour, it's tried again each hour for this many hours, then left until the next day. -->
+	<RitualControl_LateHoursTip>Если что-то мешает ритуалу в его час, попытки повторяются каждый час в течение стольких часов, затем откладываются до следующего дня.</RitualControl_LateHoursTip>
+	<!-- EN: Rituals -->
+	<RitualControl_ListTitle>Ритуалы</RitualControl_ListTitle>
+	<!-- EN: Can't be started automatically -->
+	<RitualControl_Locked>Нельзя начать автоматически</RitualControl_Locked>
+	<!-- EN: This ritual needs a decision only you can make, such as who is accused, executed or born, or whether to launch, so it's never started automatically. -->
+	<RitualControl_Locked_Never>Для этого ритуала нужно решение, которое можете принять только вы, например кто обвинён, казнён или рождён, или запускать ли его, поэтому он никогда не начинается автоматически.</RitualControl_Locked_Never>
+	<!-- EN: This ritual gives someone a role, and which role is your choice, so it's never started automatically. -->
+	<RitualControl_Locked_RoleChange>Этот ритуал даёт кому-то роль, и выбор роли — за вами, поэтому он никогда не начинается автоматически.</RitualControl_Locked_RoleChange>
+	<!-- EN: This ritual is started in a way Ritual Control can't do for you. -->
+	<RitualControl_Locked_Unsupported>Этот ритуал начинается способом, который Ritual Control не может выполнить за вас.</RitualControl_Locked_Unsupported>
+	<!-- EN: Most chanters -->
+	<RitualControl_MaxChanters>Максимум певцов</RitualControl_MaxChanters>
+	<!-- EN: Chanters add power to the ritual. The most psychically sensitive free colonists chant, up to this many; the rest stay at work. -->
+	<RitualControl_MaxChantersTip>Певцы добавляют ритуалу силы. Поют самые психически чувствительные свободные колонисты, не более стольких; остальные остаются работать.</RitualControl_MaxChantersTip>
+	<!-- EN: Most spectators -->
+	<RitualControl_MaxSpectators>Максимум зрителей</RitualControl_MaxSpectators>
+	<!-- EN: Spectators beyond this stay at work. The ritual's own believers are kept first, then the happiest. -->
+	<RitualControl_MaxSpectatorsTip>Зрители сверх этого остаются работать. Верующие этого ритуала сохраняются первыми, затем самые счастливые.</RitualControl_MaxSpectatorsTip>
+	<!-- EN: At least this many colonists on the map -->
+	<RitualControl_MinColonists>Минимум столько колонистов на карте</RitualControl_MinColonists>
+	<!-- EN: Free colonists on the map, whether or not they can take part. -->
+	<RitualControl_MinColonistsTip>Свободные колонисты на карте, независимо от того, могут ли они участвовать.</RitualControl_MinColonistsTip>
+	<!-- EN: Days between automatic starts -->
+	<RitualControl_MinDays>Дней между автоматическими началами</RitualControl_MinDays>
+	<!-- EN: The fewest days between two automatic starts of this ritual. 0 lets it run as often as its schedule allows. -->
+	<RitualControl_MinDaysTip>Минимальное число дней между двумя автоматическими началами этого ритуала. 0 позволяет запускать его так часто, как позволяет расписание.</RitualControl_MinDaysTip>
+	<!-- EN: Average mood at least -->
+	<RitualControl_MinMood>Среднее настроение не ниже</RitualControl_MinMood>
+	<!-- EN: The average mood of the free colonists on the map. -->
+	<RitualControl_MinMoodTip>Среднее настроение свободных колонистов на карте.</RitualControl_MinMoodTip>
+	<!-- EN: Expected quality at least -->
+	<RitualControl_MinQuality>Ожидаемое качество не ниже</RitualControl_MinQuality>
+	<!-- EN: The lowest quality the begin-ritual window would predict with the colonists who'd take part. -->
+	<RitualControl_MinQualityTip>Самое низкое качество, которое предскажет окно начала ритуала при участии тех колонистов, что будут участвовать.</RitualControl_MinQualityTip>
+	<!-- EN: At a set hour: starts at that hour each day, or up to a few hours late if something holds it up. Between hours: starts once a day, at the first chance in that window. Whenever possible: starts as soon as nothing holds it up. -->
+	<RitualControl_ModeTip>В заданный час: начинается в этот час каждый день или с опозданием до нескольких часов, если что-то мешает. Между часами: начинается один раз в день при первой возможности в этом окне. Когда возможно: начинается, как только ничто не мешает.</RitualControl_ModeTip>
+	<!-- EN: At a set hour -->
+	<RitualControl_Mode_AtHour>В заданный час</RitualControl_Mode_AtHour>
+	<!-- EN: Between hours -->
+	<RitualControl_Mode_Between>Между часами</RitualControl_Mode_Between>
+	<!-- EN: Whenever possible -->
+	<RitualControl_Mode_WhenDue>Когда возможно</RitualControl_Mode_WhenDue>
+	<!-- EN: No limit -->
+	<RitualControl_NoLimit>Без ограничения</RitualControl_NoLimit>
+	<!-- EN: No rituals match the search or filter. -->
+	<RitualControl_NoMatch>Ни один ритуал не соответствует поиску или фильтру.</RitualControl_NoMatch>
+	<!-- EN: Your colony has no rituals yet. -->
+	<RitualControl_NothingSelected>В вашей колонии пока нет ритуалов.</RitualControl_NothingSelected>
+	<!-- EN: Off -->
+	<RitualControl_Off>Выключено</RitualControl_Off>
+	<!-- EN: Off, held on {0} -->
+	<RitualControl_OffDate>Выключено, проводится {0}</RitualControl_OffDate>
+	<!-- EN: Rituals your colonists start themselves. -->
+	<RitualControl_OnTip>Ритуалы, которые ваши колонисты начинают сами.</RitualControl_OnTip>
+	<!-- EN: Automatic -->
+	<RitualControl_OnTitle>Автоматически</RitualControl_OnTitle>
+	<!-- EN: No one on this map can take this role -->
+	<RitualControl_PawnNone>Никто на этой карте не может взять эту роль</RitualControl_PawnNone>
+	<!-- EN: The spot is outside {PAWN_labelShort}'s allowed area -->
+	<RitualControl_Pawn_Area>Место находится вне разрешённой зоны {PAWN_labelShort}</RitualControl_Pawn_Area>
+	<!-- EN: {PAWN_labelShort} is asleep -->
+	<RitualControl_Pawn_Asleep>{PAWN_labelShort} спит</RitualControl_Pawn_Asleep>
+	<!-- EN: {PAWN_labelShort} is busy with urgent work -->
+	<RitualControl_Pawn_Busy>{PAWN_labelShort} занят срочной работой</RitualControl_Pawn_Busy>
+	<!-- EN: {PAWN_labelShort} is downed -->
+	<RitualControl_Pawn_Downed>{PAWN_labelShort} находится без сознания</RitualControl_Pawn_Downed>
+	<!-- EN: {PAWN_labelShort} is drafted -->
+	<RitualControl_Pawn_Drafted>{PAWN_labelShort} призван</RitualControl_Pawn_Drafted>
+	<!-- EN: {PAWN_labelShort} is having a mental break -->
+	<RitualControl_Pawn_Mental>У {PAWN_labelShort} нервный срыв</RitualControl_Pawn_Mental>
+	<!-- EN: {PAWN_labelShort} needs medical rest -->
+	<RitualControl_Pawn_Resting>{PAWN_labelShort} нужен медицинский отдых</RitualControl_Pawn_Resting>
+	<!-- EN: {PAWN_labelShort} is a slave -->
+	<RitualControl_Pawn_Slave>{PAWN_labelShort} — раб</RitualControl_Pawn_Slave>
+	<!-- EN: The spot is too hot or cold for {PAWN_labelShort} -->
+	<RitualControl_Pawn_Temperature>Место слишком горячее или холодное для {PAWN_labelShort}</RitualControl_Pawn_Temperature>
+	<!-- EN: Who takes part -->
+	<RitualControl_People>Кто участвует</RitualControl_People>
+	<!-- EN: Automatic rituals that were due but couldn't start. Select one to see why. -->
+	<RitualControl_ProblemTip>Автоматические ритуалы, которые должны были начаться, но не смогли. Выберите один, чтобы узнать причину.</RitualControl_ProblemTip>
+	<!-- EN: Held up -->
+	<RitualControl_ProblemTitle>Задержано</RitualControl_ProblemTitle>
+	<!-- EN: Psychic rituals -->
+	<RitualControl_PsychicGroup>Психические ритуалы</RitualControl_PsychicGroup>
+	<!-- EN: Psychic ritual -->
+	<RitualControl_PsychicHeading>Психический ритуал</RitualControl_PsychicHeading>
+	<!-- EN: Held at one of your psychic ritual spots. Its cooldown and offering apply as usual. -->
+	<RitualControl_PsychicNote>Проводится в одном из ваших мест психических ритуалов. Его перезарядка и подношение применяются как обычно.</RitualControl_PsychicNote>
+	<!-- EN: When -->
+	<RitualControl_Schedule>Когда</RitualControl_Schedule>
+	<!-- EN: {0} found -->
+	<RitualControl_SearchFound>Найдено: {0}</RitualControl_SearchFound>
+	<!-- EN: Search rituals... -->
+	<RitualControl_SearchHint>Поиск ритуалов...</RitualControl_SearchHint>
+	<!-- EN: Shows only rituals whose name or kind contains this text. -->
+	<RitualControl_SearchTip>Показывает только ритуалы, чьё название или тип содержит этот текст.</RitualControl_SearchTip>
+	<!-- EN: Search -->
+	<RitualControl_SearchTitle>Поиск</RitualControl_SearchTitle>
+	<!-- EN: As usual -->
+	<RitualControl_Settings_AllOn>Как обычно</RitualControl_Settings_AllOn>
+	<!-- EN: Changed -->
+	<RitualControl_Settings_Changed>Изменено</RitualControl_Settings_Changed>
+	<!-- EN: Doctors at work -->
+	<RitualControl_Settings_Doctors>Врачи за работой</RitualControl_Settings_Doctors>
+	<!-- EN: Colonists tending, rescuing or doing other doctor work aren't called away to a ritual. -->
+	<RitualControl_Settings_DoctorsTip>Колонисты, оказывающие помощь, спасающие или занятые другой врачебной работой, не отрываются от неё ради ритуала.</RitualControl_Settings_DoctorsTip>
+	<!-- EN: Firefighters at work -->
+	<RitualControl_Settings_Firefighters>Пожарные за работой</RitualControl_Settings_Firefighters>
+	<!-- EN: Colonists putting out fires aren't called away to a ritual. -->
+	<RitualControl_Settings_FirefightersTip>Колонисты, тушащие пожары, не отрываются от них ради ритуала.</RitualControl_Settings_FirefightersTip>
+	<!-- EN: Until fires in the home area are out -->
+	<RitualControl_Settings_Fires>Пока пожары в домашней зоне не потухнут</RitualControl_Settings_Fires>
+	<!-- EN: No ritual starts automatically while anything in the home area is burning. -->
+	<RitualControl_Settings_FiresTip>Ни один ритуал не начинается автоматически, пока что-либо в домашней зоне горит.</RitualControl_Settings_FiresTip>
+	<!-- EN: Hours between automatic rituals on a map -->
+	<RitualControl_Settings_Gap>Часов между автоматическими ритуалами на карте</RitualControl_Settings_Gap>
+	<!-- EN: After a ritual starts automatically, no other starts automatically on the same map for this long. -->
+	<RitualControl_Settings_GapTip>После автоматического начала ритуала ни один другой автоматически не начинается на той же карте в течение этого времени.</RitualControl_Settings_GapTip>
+	<!-- EN: Window height: {0} -->
+	<RitualControl_Settings_Height>Высота окна: {0}</RitualControl_Settings_Height>
+	<!-- EN: The height of the Rituals tab, as a share of its usual height. -->
+	<RitualControl_Settings_HeightTip>Высота вкладки «Ритуалы» как доля её обычной высоты.</RitualControl_Settings_HeightTip>
+	<!-- EN: {0} h -->
+	<RitualControl_Settings_HoursValue>{0} ч</RitualControl_Settings_HoursValue>
+	<!-- EN: Until urgent patients are tended -->
+	<RitualControl_Settings_Patients>Пока срочным пациентам не окажут помощь</RitualControl_Settings_Patients>
+	<!-- EN: No ritual starts automatically while a colonist or prisoner needs urgent tending, such as for bleeding. -->
+	<RitualControl_Settings_PatientsTip>Ни один ритуал не начинается автоматически, пока колонисту или пленнику не нужна срочная помощь, например при кровотечении.</RitualControl_Settings_PatientsTip>
+	<!-- EN: Reset -->
+	<RitualControl_Settings_Reset>Сбросить</RitualControl_Settings_Reset>
+	<!-- EN: Nothing has been changed. -->
+	<RitualControl_Settings_ResetNothing>Ничего не изменено.</RitualControl_Settings_ResetNothing>
+	<!-- EN: Put these settings back as they were. -->
+	<RitualControl_Settings_ResetTip>Вернуть эти настройки к исходным.</RitualControl_Settings_ResetTip>
+	<!-- EN: Reset size -->
+	<RitualControl_Settings_ResetWindow>Сбросить размер</RitualControl_Settings_ResetWindow>
+	<!-- EN: Put the window size back as it was. -->
+	<RitualControl_Settings_ResetWindowTip>Вернуть размер окна к исходному.</RitualControl_Settings_ResetWindowTip>
+	<!-- EN: Until the map is safe -->
+	<RitualControl_Settings_Safety>Пока карта не станет безопасной</RitualControl_Settings_Safety>
+	<!-- EN: No ritual starts automatically while there's any danger on the map, such as raiders or manhunters. -->
+	<RitualControl_Settings_SafetyTip>Ни один ритуал не начинается автоматически, пока на карте есть хоть какая-то опасность, например налётчики или бешеные животные.</RitualControl_Settings_SafetyTip>
+	<!-- EN: Never take from -->
+	<RitualControl_Settings_Spare>Никогда не брать</RitualControl_Settings_Spare>
+	<!-- EN: Rituals -->
+	<RitualControl_Settings_TabName>Ритуалы</RitualControl_Settings_TabName>
+	<!-- EN: Wait before starting -->
+	<RitualControl_Settings_Wait>Ждать перед началом</RitualControl_Settings_Wait>
+	<!-- EN: Window width: {0} -->
+	<RitualControl_Settings_Width>Ширина окна: {0}</RitualControl_Settings_Width>
+	<!-- EN: The width of the Rituals tab, as a share of its usual width. -->
+	<RitualControl_Settings_WidthTip>Ширина вкладки «Ритуалы» как доля её обычной ширины.</RitualControl_Settings_WidthTip>
+	<!-- EN: Window -->
+	<RitualControl_Settings_Window>Окно</RitualControl_Settings_Window>
+	<!-- EN: Include slaves -->
+	<RitualControl_Slaves>Включать рабов</RitualControl_Slaves>
+	<!-- EN: When unticked, slaves stay at work. -->
+	<RitualControl_SlavesTip>Если не отмечено, рабы остаются работать.</RitualControl_SlavesTip>
+	<!-- EN: Wake sleeping colonists -->
+	<RitualControl_Sleeping>Будите спящих колонистов</RitualControl_Sleeping>
+	<!-- EN: When ticked, colonists asleep are woken to take part. Otherwise they're left to sleep. -->
+	<RitualControl_SleepingTip>Если отмечено, спящие колонисты будятся для участия. Иначе им дают спать.</RitualControl_SleepingTip>
+	<!-- EN: Sorted by {0}, {1}, within each group. Rituals that can't be started automatically always come last. -->
+	<RitualControl_SortTip>Сортировка по {0}, {1}, внутри каждой группы. Ритуалы, которые нельзя начать автоматически, всегда идут последними.</RitualControl_SortTip>
+	<!-- EN: Sort rituals -->
+	<RitualControl_SortTitle>Сортировать ритуалы</RitualControl_SortTitle>
+	<!-- EN: Kind -->
+	<RitualControl_Sort_Kind>Тип</RitualControl_Sort_Kind>
+	<!-- EN: By the kind of ritual, such as funeral or dance party, then by name. -->
+	<RitualControl_Sort_KindTip>По типу ритуала, например похороны или вечеринка с танцами, затем по названию.</RitualControl_Sort_KindTip>
+	<!-- EN: Last started -->
+	<RitualControl_Sort_LastStarted>Последнее начало</RitualControl_Sort_LastStarted>
+	<!-- EN: By when the ritual was last started, automatically or with Start now. Descending puts the most recent first. -->
+	<RitualControl_Sort_LastStartedTip>По дате последнего начала ритуала — автоматически или кнопкой «Начать сейчас». По убыванию первыми идут самые недавние.</RitualControl_Sort_LastStartedTip>
+	<!-- EN: Name -->
+	<RitualControl_Sort_Name>Название</RitualControl_Sort_Name>
+	<!-- EN: Alphabetically by name. -->
+	<RitualControl_Sort_NameTip>По алфавиту названий.</RitualControl_Sort_NameTip>
+	<!-- EN: Status -->
+	<RitualControl_Sort_Status>Статус</RitualControl_Sort_Status>
+	<!-- EN: Held up first, then automatic, then off. -->
+	<RitualControl_Sort_StatusTip>Сначала задержанные, затем автоматические, затем выключенные.</RitualControl_Sort_StatusTip>
+	<!-- EN: Where -->
+	<RitualControl_Spot>Где</RitualControl_Spot>
+	<!-- EN: Held wherever the colonist leading it chooses. -->
+	<RitualControl_SpotAbility>Проводится там, где выберет ведущий его колонист.</RitualControl_SpotAbility>
+	<!-- EN: The best spot available -->
+	<RitualControl_SpotAny>Лучшее доступное место</RitualControl_SpotAny>
+	<!-- EN: Any spot -->
+	<RitualControl_SpotClear>Любое место</RitualControl_SpotClear>
+	<!-- EN: No spot on this map can hold this ritual right now -->
+	<RitualControl_SpotNone>Сейчас ни одно место на этой карте не подходит для этого ритуала</RitualControl_SpotNone>
+	<!-- EN: A spot can be chosen while this ritual is due. -->
+	<RitualControl_SpotNotDue>Место можно выбрать, пока этот ритуал должен состояться.</RitualControl_SpotNotDue>
+	<!-- EN: A spot can be chosen while this ritual is due, from {0}. -->
+	<RitualControl_SpotNotDueDate>Место можно выбрать, пока этот ритуал должен состояться, с {0}.</RitualControl_SpotNotDueDate>
+	<!-- EN: Prefer a spot... -->
+	<RitualControl_SpotPin>Предпочесть место...</RitualControl_SpotPin>
+	<!-- EN: Choose a spot on this map to try first. If it can't be used, the best other spot is used. -->
+	<RitualControl_SpotPinTip>Выберите место на этой карте, которое попробовать первым. Если его нельзя использовать, будет использовано лучшее другое место.</RitualControl_SpotPinTip>
+	<!-- EN: Prefers {0} ({1}) -->
+	<RitualControl_SpotPinned>Предпочитает {0} ({1})</RitualControl_SpotPinned>
+	<!-- EN: Start now -->
+	<RitualControl_StartNow>Начать сейчас</RitualControl_StartNow>
+	<!-- EN: Open one of your colony's maps to start a ritual there. -->
+	<RitualControl_StartNowNoMap>Откройте одну из карт вашей колонии, чтобы начать там ритуал.</RitualControl_StartNowNoMap>
+	<!-- EN: Start this ritual on the current map now, with the colonists these settings allow. The schedule, the conditions and the expected quality are ignored. -->
+	<RitualControl_StartNowTip>Начать этот ритуал сейчас на текущей карте с колонистами, которых допускают эти настройки. Расписание, условия и ожидаемое качество игнорируются.</RitualControl_StartNowTip>
+	<!-- EN: Started by hand -->
+	<RitualControl_StartedNow>Начат вручную</RitualControl_StartedNow>
+	<!-- EN: {PAWN_labelShort} can't use the ability yet -->
+	<RitualControl_Status_AbilityNotReady>{PAWN_labelShort} пока не может использовать способность</RitualControl_Status_AbilityNotReady>
+	<!-- EN: Another ritual just started on this map -->
+	<RitualControl_Status_AnotherStarted>Другой ритуал только что начался на этой карте</RitualControl_Status_AnotherStarted>
+	<!-- EN: The ritual can't begin -->
+	<RitualControl_Status_CantBegin>Ритуал не может начаться</RitualControl_Status_CantBegin>
+	<!-- EN: Waiting for the colony to be safe -->
+	<RitualControl_Status_Danger>Ожидание, пока колонии станет безопасно</RitualControl_Status_Danger>
+	<!-- EN: Next automatic start allowed in {0} -->
+	<RitualControl_Status_Days>Следующее автоматическое начало разрешено через {0}</RitualControl_Status_Days>
+	<!-- EN: The ritual didn't start -->
+	<RitualControl_Status_DidntStart>Ритуал не начался</RitualControl_Status_DidntStart>
+	<!-- EN: Already held today -->
+	<RitualControl_Status_Done>Сегодня уже проведён</RitualControl_Status_Done>
+	<!-- EN: Something went wrong; see the log -->
+	<RitualControl_Status_Error>Что-то пошло не так; см. журнал</RitualControl_Status_Error>
+	<!-- EN: Fewer than {0} colonists on the map -->
+	<RitualControl_Status_FewColonists>Меньше чем {0} колонистов на карте</RitualControl_Status_FewColonists>
+	<!-- EN: Waiting for fires in the home area to be put out -->
+	<RitualControl_Status_Fire>Ожидание, пока пожары в домашней зоне будут потушены</RitualControl_Status_Fire>
+	<!-- EN: Another ritual ran recently; next start in {0} -->
+	<RitualControl_Status_Gap>Другой ритуал недавно прошёл; следующее начало через {0}</RitualControl_Status_Gap>
+	<!-- EN: A gathering is under way -->
+	<RitualControl_Status_Gathering>Собрание уже идёт</RitualControl_Status_Gathering>
+	<!-- EN: {PAWN_labelShort}, the invoker, isn't on this map -->
+	<RitualControl_Status_InvokerAway>{PAWN_labelShort}, призыватель, отсутствует на этой карте</RitualControl_Status_InvokerAway>
+	<!-- EN: Average mood below {0} -->
+	<RitualControl_Status_LowMood>Среднее настроение ниже {0}</RitualControl_Status_LowMood>
+	<!-- EN: Expected quality {0}, below {1} -->
+	<RitualControl_Status_LowQuality>Ожидаемое качество {0}, ниже {1}</RitualControl_Status_LowQuality>
+	<!-- EN: Next on {0}, in {1} -->
+	<RitualControl_Status_NextDate>Следующий {0}, через {1}</RitualControl_Status_NextDate>
+	<!-- EN: No colonist can invoke it right now -->
+	<RitualControl_Status_NoInvoker>Сейчас ни один колонист не может его призвать</RitualControl_Status_NoInvoker>
+	<!-- EN: No colonist can lead it right now -->
+	<RitualControl_Status_NoOrganizer>Сейчас ни один колонист не может его вести</RitualControl_Status_NoOrganizer>
+	<!-- EN: No spot on the map can hold it -->
+	<RitualControl_Status_NoSpot>Ни одно место на карте не подходит для его проведения</RitualControl_Status_NoSpot>
+	<!-- EN: No target chosen -->
+	<RitualControl_Status_NoTarget>Цель не выбрана</RitualControl_Status_NoTarget>
+	<!-- EN: Not due -->
+	<RitualControl_Status_NotDue>Не должен состояться</RitualControl_Status_NotDue>
+	<!-- EN: This ritual opens its own window, which Ritual Control can't fill in -->
+	<RitualControl_Status_OwnWindow>Этот ритуал открывает собственное окно, которое Ritual Control не может заполнить</RitualControl_Status_OwnWindow>
+	<!-- EN: Waiting for urgent patients to be tended -->
+	<RitualControl_Status_Patient>Ожидание оказания помощи срочным пациентам</RitualControl_Status_Patient>
+	<!-- EN: Performed recently; waiting {0} -->
+	<RitualControl_Status_Penalty>Недавно проведён; ожидание {0}</RitualControl_Status_Penalty>
+	<!-- EN: Another ritual is under way -->
+	<RitualControl_Status_RitualRunning>Другой ритуал уже идёт</RitualControl_Status_RitualRunning>
+	<!-- EN: Started on {0} -->
+	<RitualControl_Status_Started>Начался {0}</RitualControl_Status_Started>
+	<!-- EN: {PAWN_labelShort}, the target, isn't on this map -->
+	<RitualControl_Status_TargetAway>{PAWN_labelShort}, цель, отсутствует на этой карте</RitualControl_Status_TargetAway>
+	<!-- EN: Only starts while its map is the one on screen -->
+	<RitualControl_Status_ViewMap>Начинается только пока его карта на экране</RitualControl_Status_ViewMap>
+	<!-- EN: Waiting for {0} -->
+	<RitualControl_Status_Waiting>Ожидание: {0}</RitualControl_Status_Waiting>
+	<!-- EN: At {0} -->
+	<RitualControl_Summary_AtHour>В {0}</RitualControl_Summary_AtHour>
+	<!-- EN: At {0}, up to {1} h late -->
+	<RitualControl_Summary_AtHourLate>В {0}, опоздание до {1} ч</RitualControl_Summary_AtHourLate>
+	<!-- EN: Once a day between {0} and {1} -->
+	<RitualControl_Summary_Between>Один раз в день между {0} и {1}</RitualControl_Summary_Between>
+	<!-- EN: {0}, {1} -->
+	<RitualControl_Summary_Date>{0}, {1}</RitualControl_Summary_Date>
+	<!-- EN: Whenever possible -->
+	<RitualControl_Summary_WhenDue>Когда возможно</RitualControl_Summary_WhenDue>
+	<!-- EN: Can't be started automatically -->
+	<RitualControl_SwitchLockedTip>Нельзя начать автоматически</RitualControl_SwitchLockedTip>
+	<!-- EN: Turn on to have your colonists start this ritual themselves. -->
+	<RitualControl_SwitchTip>Включите, чтобы колонисты сами начинали этот ритуал.</RitualControl_SwitchTip>
+	<!-- EN: Target: {PAWN_labelShort} -->
+	<RitualControl_TargetChosen>Цель: {PAWN_labelShort}</RitualControl_TargetChosen>
+	<!-- EN: Clear target -->
+	<RitualControl_TargetClear>Сбросить цель</RitualControl_TargetClear>
+	<!-- EN: Target: none chosen -->
+	<RitualControl_TargetNone>Цель: не выбрана</RitualControl_TargetNone>
+	<!-- EN: Choose target... -->
+	<RitualControl_TargetPick>Выбрать цель...</RitualControl_TargetPick>
+	<!-- EN: Choose who this ritual is performed on. It never starts until a target is chosen. -->
+	<RitualControl_TargetPickTip>Выберите, над кем совершается этот ритуал. Он никогда не начнётся, пока цель не выбрана.</RitualControl_TargetPickTip>
+	<!-- EN: Until -->
+	<RitualControl_To>До</RitualControl_To>
+	<!-- EN: The hour the window ends. A window may run past midnight. Equal hours mean all day. -->
+	<RitualControl_ToTip>Час окончания окна. Окно может переходить через полночь. Равные часы означают весь день.</RitualControl_ToTip>
+	<!-- EN: Wait until it's no longer "performed recently" -->
+	<RitualControl_WaitPenalty>Ждать, пока исчезнет «недавно проведён»</RitualControl_WaitPenalty>
+	<!-- EN: A ritual held again within 20 days loses quality. When ticked, it's only started automatically once that penalty is gone. -->
+	<RitualControl_WaitPenaltyTip>Ритуал, проведённый повторно в течение 20 дней, теряет в качестве. Если отмечено, он начинается автоматически только после исчезновения этого штрафа.</RitualControl_WaitPenaltyTip>
+	<!-- EN: Checked at the start of every hour. -->
+	<RitualControl_WhenDueNote>Проверяется в начале каждого часа.</RitualControl_WhenDueNote>
+</LanguageData>

@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Already designated -->
+	<KAU_AlreadyDesignated>Уже отмечено</KAU_AlreadyDesignated>
+	<!-- EN: Architect search hides non-matching items -->
+	<KAU_ArchitectSearchFilter>Поиск в архитекторе скрывает неподходящие предметы</KAU_ArchitectSearchFilter>
+	<!-- EN: Search filter: off Non-matching items are dimmed.  Click to show only matching items. -->
+	<KAU_ArchitectSearchFilterOff>Фильтр поиска: выключен. Неподходящие предметы затемнены. Нажмите, чтобы показывать только подходящие предметы.</KAU_ArchitectSearchFilterOff>
+	<!-- EN: Search filter: on Only matching items are shown.  Click to dim non-matching items instead. -->
+	<KAU_ArchitectSearchFilterOn>Фильтр поиска: включён. Показываются только подходящие предметы. Нажмите, чтобы вместо этого затемнять неподходящие.</KAU_ArchitectSearchFilterOn>
+	<!-- EN: When on, searching in the Architect menu shows only the items that match. When off, the game dims the items that do not match. You can also switch this with the funnel button next to the search box. -->
+	<KAU_ArchitectSearchFilter_Tip>Когда включено, поиск в меню архитектора показывает только подходящие предметы. Когда выключено, игра затемняет неподходящие предметы. Переключить можно также кнопкой-воронкой рядом с полем поиска.</KAU_ArchitectSearchFilter_Tip>
+	<!-- EN: Auto haul hunted animals -->
+	<KAU_AutoHaulHuntedAnimals>Автоперевозка убитых на охоте животных</KAU_AutoHaulHuntedAnimals>
+	<!-- EN: When an animal marked for hunting dies, its corpse is marked Haul Urgently. -->
+	<KAU_AutoHaulHuntedAnimals_Tip>Когда отмеченное для охоты животное умирает, его труп отмечается как «Срочно перевезти».</KAU_AutoHaulHuntedAnimals_Tip>
+	<!-- EN: Log def error sources -->
+	<KAU_DefErrorLog>Журналировать источники ошибок определений</KAU_DefErrorLog>
+	<!-- EN: Logs the source of any def errors in a new log-line after the error -->
+	<KAU_DefErrorLogToolTip>Записывает источник любых ошибок определений новой строкой журнала после ошибки</KAU_DefErrorLogToolTip>
+	<!-- EN: Floor picker -->
+	<KAU_DesignatorFloors>Выбор пола</KAU_DesignatorFloors>
+	<!-- EN: Allows you to pick a floor type to build -->
+	<KAU_DesignatorFloorsDesc>Позволяет выбрать тип пола для постройки</KAU_DesignatorFloorsDesc>
+	<!-- EN: Create a zone where your colonists will try to grow a certain kind of plant that only targets fertile tiles. -->
+	<KAU_DesignatorGrowingZoneDesc>Создать зону, где ваши колонисты будут пытаться выращивать определённое растение, целящуюся только в плодородные клетки.</KAU_DesignatorGrowingZoneDesc>
+	<!-- EN: Expand zone (Fertile only) -->
+	<KAU_DesignatorZoneExpand>Расширить зону (только плодородная)</KAU_DesignatorZoneExpand>
+	<!-- EN: Disable claim all -->
+	<KAU_DisableClaimAll>Отключить занятие всех дверей</KAU_DisableClaimAll>
+	<!-- EN: Right-click only (hide Finish work type) -->
+	<KAU_DisableFinishOffWorkType>Только по правому щелчку (скрыть тип работы «Добить»)</KAU_DisableFinishOffWorkType>
+	<!-- EN: Removes the Finish column from the work tab, plus the finish-off designator, gizmo and keybind. You can still right-click a downed pawn to order a colonist to finish it off. -->
+	<KAU_DisableFinishOffWorkType_Tip>Убирает колонку «Добить» со вкладки работы, а также инструмент добивания, кнопку и привязку клавиши. По-прежнему можно щёлкнуть правой кнопкой по выведенной из строя пешке и приказать колонисту добить её.</KAU_DisableFinishOffWorkType_Tip>
+	<!-- EN: Disable Melee requirement for finish off -->
+	<KAU_DisableMeleeRequirementForFinishOff>Отключить требование навыка рукопашного боя для добивания</KAU_DisableMeleeRequirementForFinishOff>
+	<!-- EN: Disable "items with no storage" alert -->
+	<KAU_DisableNoStorageAlert>Отключить предупреждение «предметы без хранилища»</KAU_DisableNoStorageAlert>
+	<!-- EN: Disable party hunt -->
+	<KAU_DisablePartyHunt>Отключить охоту группой</KAU_DisablePartyHunt>
+	<!-- EN: Disable ranged finish off -->
+	<KAU_DisableRangedFinishOff>Отключить добивание стрельбой</KAU_DisableRangedFinishOff>
+	<!-- EN: When off, a colonist holding a ranged weapon whose Shooting is higher than their Melee finishes off with a point-blank shot. The shot always kills. -->
+	<KAU_DisableRangedFinishOff_Tip>Когда выключено, колонист с дальнобойным оружием, чей навык «Стрельба» выше навыка рукопашного боя, добивает выстрелом в упор. Выстрел всегда убивает.</KAU_DisableRangedFinishOff_Tip>
+	<!-- EN: Disable "Select in rect" -->
+	<KAU_DisableSelectInRect>Отключить «Выбрать в прямоугольнике»</KAU_DisableSelectInRect>
+	<!-- EN: Disable "Select on map" -->
+	<KAU_DisableSelectOnMap>Отключить «Выбрать на карте»</KAU_DisableSelectOnMap>
+	<!-- EN: Disable "Select on screen" -->
+	<KAU_DisableSelectOnScreen>Отключить «Выбрать на экране»</KAU_DisableSelectOnScreen>
+	<!-- EN: Disable "Select rotting corpses" -->
+	<KAU_DisableSelectRotting>Отключить «Выбрать гниюшие трупы»</KAU_DisableSelectRotting>
+	<!-- EN: Disable Select Stored gizmo -->
+	<KAU_DisableSelectStored>Отключить кнопку «Выбрать хранимое»</KAU_DisableSelectStored>
+	<!-- EN: Exclude corpses from Allow All (Shift+Allow to include) -->
+	<KAU_ExcludeCorpsesFromAllowAll>Исключить трупы из «Разрешить всё» (Shift+Разрешить — включить)</KAU_ExcludeCorpsesFromAllowAll>
+	<!-- EN: Grab -->
+	<KAU_GrabTerrain>Захватить</KAU_GrabTerrain>
+	<!-- EN: Grabbed terrain -->
+	<KAU_GrabbedTerrain>Захваченная местность</KAU_GrabbedTerrain>
+	<!-- EN: Growing zone (Fertile only) -->
+	<KAU_GrowingZone>Зона выращивания (только плодородная)</KAU_GrowingZone>
+	<!-- EN: Marks plants at {0}% growth or more. Change this in the mod settings. -->
+	<KAU_GrownThresholdNote>Отмечает растения при росте {0}% или выше. Измените это в настройках мода.</KAU_GrownThresholdNote>
+	<!-- EN: Harvest wild grass -->
+	<KAU_HarvestWildGrass>Собирать дикую траву</KAU_HarvestWildGrass>
+	<!-- EN: When off, Harvest grown and Harvest all skip wild grass. Some mods make grass drop hay. Sown crops such as haygrass are always harvested. -->
+	<KAU_HarvestWildGrass_Tip>Когда выключено, «Собрать выросшее» и «Собрать всё» пропускают дикую траву. Некоторые моды делают так, что трава даёт сено. Посеянные культуры, такие как сенотрава, всегда собираются.</KAU_HarvestWildGrass_Tip>
+	<!-- EN: Finish off {0} [{1}] -->
+	<KAU_Kill>Добить {0} [{1}]</KAU_Kill>
+	<!-- EN: Melee too low {0} -->
+	<KAU_MeleeTooLow>Слишком низкий навык рукопашного боя {0}</KAU_MeleeTooLow>
+	<!-- EN: Log Multiplayer Select Similar decisions (diagnostic) -->
+	<KAU_MpDebugLogging>Журналировать решения «Выбрать похожее» в мультиплеере (диагностика)</KAU_MpDebugLogging>
+	<!-- EN: Off by default. When on, logs one line per Designate* call intercepted for Multiplayer sync exemption, plus one line per Select Similar drag reaching the override. Intended for capturing a single drag while diagnosing a multiplayer report — noisy under sustained use. -->
+	<KAU_MpDebugLogging_Tip>По умолчанию выключено. Когда включено, записывает одну строку на каждый перехваченный вызов Designate* для исключения из синхронизации в мультиплеере и ещё одну строку на каждое перетаскивание «Выбрать похожее», доходящее до переопределения. Предназначено для записи одного перетаскивания при диагностике жалобы в мультиплеере — при длительном использовании создаёт много шума.</KAU_MpDebugLogging_Tip>
+	<!-- EN: Not harvestable thing -->
+	<KAU_NoHarvestableThing>Не собираемый предмет</KAU_NoHarvestableThing>
+	<!-- EN: Cannot finish off -->
+	<KAU_NoKill>Нельзя добить</KAU_NoKill>
+	<!-- EN: No removable floors on this map -->
+	<KAU_NoRemovableFloors>На этой карте нет удаляемых полов</KAU_NoRemovableFloors>
+	<!-- EN: Items with no storage ({0}) -->
+	<KAU_NoStorageAlert>Предметы без хранилища ({0})</KAU_NoStorageAlert>
+	<!-- EN: No stockpile or storage on the map is allowed to take these items, so they will not be hauled. Allow them in a stockpile, or forbid them to hide this alert. -->
+	<KAU_NoStorageAlertDesc>Ни один склад или хранилище на карте не принимает эти предметы, поэтому их не будут перевозить. Разрешите их на складе или запретите их, чтобы скрыть это предупреждение.</KAU_NoStorageAlertDesc>
+	<!-- EN: Not a pawn -->
+	<KAU_NotAPawn>Не пешка</KAU_NotAPawn>
+	<!-- EN: Not a plant -->
+	<KAU_NotAPlant>Не растение</KAU_NotAPlant>
+	<!-- EN: Can't be built -->
+	<KAU_NotBuildable>Нельзя построить</KAU_NotBuildable>
+	<!-- EN: Not friendly or downed -->
+	<KAU_NotFriendlyOrDowned>Не дружественная или не выведенная из строя</KAU_NotFriendlyOrDowned>
+	<!-- EN: Not fully grown -->
+	<KAU_NotFullyGrown>Не полностью выросло</KAU_NotFullyGrown>
+	<!-- EN: Not harvestable -->
+	<KAU_NotHarvestable>Нельзя собрать</KAU_NotHarvestable>
+	<!-- EN: Out of bounds -->
+	<KAU_OOB>Вне границ</KAU_OOB>
+	<!-- EN: Party hunt -->
+	<KAU_PartyHunt>Охота группой</KAU_PartyHunt>
+	<!-- EN: While drafted with fire at will on, this colonist shoots animals marked for hunting that are in range. The colonist does not move. -->
+	<KAU_PartyHuntDesc>Когда пешка мобилизована и огонь по желанию включён, этот колонист стреляет в отмеченных для охоты животных в пределах досягаемости. Колонист не двигается.</KAU_PartyHuntDesc>
+	<!-- EN: Treat plants as grown at: {0}% -->
+	<KAU_PlantGrownLevel>Считать растения выросшими при: {0}%</KAU_PlantGrownLevel>
+	<!-- EN: Growth level used by Harvest grown, Chop grown wood and Cut grown. At 100% only mature plants are marked. Set it lower to also mark plants that are nearly grown. -->
+	<KAU_PlantGrownLevelTooltip>Уровень роста, используемый «Собрать выросшее», «Срубить выросшую древесину» и «Срезать выросшее». При 100% отмечаются только зрелые растения. Установите ниже, чтобы также отмечать почти выросшие растения.</KAU_PlantGrownLevelTooltip>
+	<!-- EN: {0}: remove all on map -->
+	<KAU_RemoveFloorAllOnMap>{0}: удалить всё на карте</KAU_RemoveFloorAllOnMap>
+	<!-- EN: {0}: drag to remove -->
+	<KAU_RemoveFloorDrag>{0}: перетащите, чтобы удалить</KAU_RemoveFloorDrag>
+	<!-- EN: Remove one floor type -->
+	<KAU_RemoveFloorMatching>Удалить один тип пола</KAU_RemoveFloorMatching>
+	<!-- EN: Pick a floor type on this map, then drag to mark only that type for removal, or mark all of it at once. Other floors are not touched. -->
+	<KAU_RemoveFloorMatchingDesc>Выберите тип пола на этой карте, затем перетащите, чтобы отметить на удаление только этот тип, или отметьте весь его сразу. Другие полы не затрагиваются.</KAU_RemoveFloorMatchingDesc>
+	<!-- EN: Research not finished -->
+	<KAU_ResearchNotFinished>Исследование не завершено</KAU_ResearchNotFinished>
+	<!-- EN: Architect menu -->
+	<KAU_Section_Architect>Меню архитектора</KAU_Section_Architect>
+	<!-- EN: Combat -->
+	<KAU_Section_Combat>Бой</KAU_Section_Combat>
+	<!-- EN: Diagnostics -->
+	<KAU_Section_Diagnostics>Диагностика</KAU_Section_Diagnostics>
+	<!-- EN: Hauling -->
+	<KAU_Section_Hauling>Перевозка</KAU_Section_Hauling>
+	<!-- EN: Mining -->
+	<KAU_Section_Mining>Добыча</KAU_Section_Mining>
+	<!-- EN: Plants -->
+	<KAU_Section_Plants>Растения</KAU_Section_Plants>
+	<!-- EN: Selection &amp; Allowing -->
+	<KAU_Section_Selection>Выделение и разрешение</KAU_Section_Selection>
+	<!-- EN: Shortcuts -->
+	<KAU_Section_Shortcuts>Сочетания клавиш</KAU_Section_Shortcuts>
+	<!-- EN: Keyz' Allow Utilities -->
+	<KAU_SettingsTitle>Keyz' Allow Utilities</KAU_SettingsTitle>
+	<!-- EN: Shift-click: pick the matching tool to drag over an area. -->
+	<KAU_ShiftClickTip>Щёлкните с Shift: выберите подходящий инструмент, чтобы перетащить по области.</KAU_ShiftClickTip>
+	<!-- EN: Shooting too low {0} -->
+	<KAU_ShootingTooLow>Слишком низкий навык стрельбы {0}</KAU_ShootingTooLow>
+	<!-- EN: Strip, then finish off {0} [{1}] -->
+	<KAU_StripKill>Раздеть, затем добить {0} [{1}]</KAU_StripKill>
+	<!-- EN: Strip Mine -->
+	<KAU_StripMine>Полосная добыча</KAU_StripMine>
+	<!-- EN: Mine a grid rather than everything -->
+	<KAU_StripMineDesc>Добывать сетку, а не всё подряд</KAU_StripMineDesc>
+	<!-- EN: Allow finish off on friendly pawns -->
+	<KAU_ToggleAllowFinishOffOnFriendly>Разрешить добивание дружественных пешек</KAU_ToggleAllowFinishOffOnFriendly>
+	<!-- EN: Disable Cut Designator and Gizmos -->
+	<KAU_ToggleCut>Отключить инструмент и кнопки срезания</KAU_ToggleCut>
+	<!-- EN: Disable all shortcuts -->
+	<KAU_ToggleDisableAllShortcuts>Отключить все сочетания клавиш</KAU_ToggleDisableAllShortcuts>
+	<!-- EN: Disable Allow/Forbid hotkeys -->
+	<KAU_ToggleDisableAllowShortcuts>Отключить горячие клавиши разрешить/запретить</KAU_ToggleDisableAllowShortcuts>
+	<!-- EN: Disable Fertile Grow Zone Designator -->
+	<KAU_ToggleFertileZone>Отключить инструмент зоны выращивания на плодородной почве</KAU_ToggleFertileZone>
+	<!-- EN: Disable Finish Off -->
+	<KAU_ToggleFinishOff>Отключить добивание</KAU_ToggleFinishOff>
+	<!-- EN: Disable Harvest Designator and Gizmos -->
+	<KAU_ToggleHarvest>Отключить инструмент и кнопки сбора</KAU_ToggleHarvest>
+	<!-- EN: Disable Harvest All Designator and Gizmos -->
+	<KAU_ToggleHarvestAll>Отключить инструмент и кнопки «Собрать всё»</KAU_ToggleHarvestAll>
+	<!-- EN: Disable Haul Urgently -->
+	<KAU_ToggleHaulUrgently>Отключить срочную перевозку</KAU_ToggleHaulUrgently>
+	<!-- EN: Disable No Hauling Designator and Gizmos -->
+	<KAU_ToggleNoHauling>Отключить инструмент и кнопки запрета перевозки</KAU_ToggleNoHauling>
+	<!-- EN: Disable Selection Gizmos -->
+	<KAU_ToggleSelection>Отключить кнопки выделения</KAU_ToggleSelection>
+	<!-- EN: Disable Strip Mine -->
+	<KAU_ToggleStripMine>Отключить полосную добычу</KAU_ToggleStripMine>
+	<!-- EN: Unable to melee -->
+	<KAU_Unable>Не может атаковать в рукопашном бою</KAU_Unable>
+	<!-- EN: Wild grass (turn on in mod settings) -->
+	<KAU_WildGrassExcluded>Дикая трава (включите в настройках мода)</KAU_WildGrassExcluded>
+	<!-- EN: Allow all across map -->
+	<KUA_AllowAll>Разрешить всё на карте</KUA_AllowAll>
+	<!-- EN: Allow all across map (except corpses) -->
+	<KUA_AllowAllExcludingCorpses>Разрешить всё на карте (кроме трупов)</KUA_AllowAllExcludingCorpses>
+	<!-- EN: {0} things allowed -->
+	<KUA_Allowed>Разрешено предметов: {0}</KUA_Allowed>
+	<!-- EN: {0} things allowed (corpses excluded) -->
+	<KUA_AllowedExcludingCorpses>Разрешено предметов: {0} (трупы исключены)</KUA_AllowedExcludingCorpses>
+	<!-- EN: Claim all doors -->
+	<KUA_ClaimAllDoors>Занять все двери</KUA_ClaimAllDoors>
+	<!-- EN: Claim all doors that can currently be claimed by the player on the map -->
+	<KUA_ClaimAllDoorsDesc>Занять все двери на карте, которые сейчас может занять игрок</KUA_ClaimAllDoorsDesc>
+	<!-- EN: Claimed {0} doors -->
+	<KUA_ClaimedDoors>Занято дверей: {0}</KUA_ClaimedDoors>
+	<!-- EN: Cut blighted -->
+	<KUA_CutBlighted>Срезать заражённое</KUA_CutBlighted>
+	<!-- EN: Cut only blighted plants -->
+	<KUA_CutBlightedDesc>Срезать только заражённые растения</KUA_CutBlightedDesc>
+	<!-- EN: Cut grown -->
+	<KUA_CutGrown>Срезать выросшее</KUA_CutGrown>
+	<!-- EN: Marks fully grown plants to be cut and destroyed. The plant will be completely removed, and any food or resource yield will be harvested. -->
+	<KUA_CutGrownDesc>Отмечает полностью выросшие растения для срезания и уничтожения. Растение будет полностью удалено, а любой пищевой или ресурсный выход будет собран.</KUA_CutGrownDesc>
+	<!-- EN: Cut all fully grown on map -->
+	<KUA_CutGrownOnMap>Срезать всё полностью выросшее на карте</KUA_CutGrownOnMap>
+	<!-- EN: Cut all fully grown on screen -->
+	<KUA_CutGrownOnScreen>Срезать всё полностью выросшее на экране</KUA_CutGrownOnScreen>
+	<!-- EN: {0} things designated -->
+	<KUA_DesignatedCount>Отмечено предметов: {0}</KUA_DesignatedCount>
+	<!-- EN: Forbid all across map -->
+	<KUA_ForbidAll>Запретить всё на карте</KUA_ForbidAll>
+	<!-- EN: {0} things forbidden -->
+	<KUA_Forbidden>Запрещено предметов: {0}</KUA_Forbidden>
+	<!-- EN: Harvest all -->
+	<KUA_HarvestAll>Собрать всё</KUA_HarvestAll>
+	<!-- EN: Marks harvestable plants to be harvested regardless of growth level. -->
+	<KUA_HarvestAllDesc>Отмечает собираемые растения для сбора независимо от уровня роста.</KUA_HarvestAllDesc>
+	<!-- EN: Harvest all on map (any growth) -->
+	<KUA_HarvestAllOnMap>Собрать всё на карте (любой рост)</KUA_HarvestAllOnMap>
+	<!-- EN: Harvest all on screen (any growth) -->
+	<KUA_HarvestAllOnScreen>Собрать всё на экране (любой рост)</KUA_HarvestAllOnScreen>
+	<!-- EN: Chop all wood -->
+	<KUA_HarvestAllWood>Срубить всю древесину</KUA_HarvestAllWood>
+	<!-- EN: Marks trees to be chopped down for wood regardless of growth level. -->
+	<KUA_HarvestAllWoodDesc>Отмечает деревья для рубки на древесину независимо от уровня роста.</KUA_HarvestAllWoodDesc>
+	<!-- EN: Chop all wood on map (any growth) -->
+	<KUA_HarvestAllWoodOnMap>Срубить всю древесину на карте (любой рост)</KUA_HarvestAllWoodOnMap>
+	<!-- EN: Chop all wood on screen (any growth) -->
+	<KUA_HarvestAllWoodOnScreen>Срубить всю древесину на экране (любой рост)</KUA_HarvestAllWoodOnScreen>
+	<!-- EN: Harvest grown -->
+	<KUA_HarvestGrown>Собрать выросшее</KUA_HarvestGrown>
+	<!-- EN: Marks fully grown plants to be harvested for their food or other products. -->
+	<KUA_HarvestGrownDesc>Отмечает полностью выросшие растения для сбора их еды или другой продукции.</KUA_HarvestGrownDesc>
+	<!-- EN: Chop grown wood -->
+	<KUA_HarvestGrownWood>Срубить выросшую древесину</KUA_HarvestGrownWood>
+	<!-- EN: Marks fully grown trees to be chopped down for wood. -->
+	<KUA_HarvestGrownWoodDesc>Отмечает полностью выросшие деревья для рубки на древесину.</KUA_HarvestGrownWoodDesc>
+	<!-- EN: Harvest all fully grown on map -->
+	<KUA_HarvestOnMap>Собрать всё полностью выросшее на карте</KUA_HarvestOnMap>
+	<!-- EN: Harvest all fully grown on screen -->
+	<KUA_HarvestOnScreen>Собрать всё полностью выросшее на экране</KUA_HarvestOnScreen>
+	<!-- EN: Haul urgently -->
+	<KUA_HaulUrgently>Срочно перевезти</KUA_HaulUrgently>
+	<!-- EN: High-priority hauling. -->
+	<KUA_HaulUrgentlyDesc>Перевозка с высоким приоритетом.</KUA_HaulUrgentlyDesc>
+	<!-- EN: Selection tools -->
+	<KUA_MultiSelect>Инструменты выделения</KUA_MultiSelect>
+	<!-- EN: Various selection tools for this item type. Hold shift to ignore stuff -->
+	<KUA_MultiSelectDesc>Различные инструменты выделения для этого типа предметов. Удерживайте Shift, чтобы игнорировать сырьё</KUA_MultiSelectDesc>
+	<!-- EN: Do not haul -->
+	<KUA_NoHaul>Не перевозить</KUA_NoHaul>
+	<!-- EN: Prevents this item from being hauled to e.g. stockpiles. This does not prevent the items being hauled to work - e.g. resources to a toolbench, or being used by a recipe at the toolbench -->
+	<KUA_NoHaulDesc>Запрещает перевозить этот предмет, например, на склады. Это не запрещает перевозить предметы к работе — например, ресурсы к верстаку или использовать их в рецепте у верстака</KUA_NoHaulDesc>
+	<!-- EN: Select similar items in rect -->
+	<KUA_SelectInRect>Выбрать похожие предметы в прямоугольнике</KUA_SelectInRect>
+	<!-- EN: Select similar items in rect made from {0} -->
+	<KUA_SelectInRectWithStuff>Выбрать похожие предметы в прямоугольнике, сделанные из {0}</KUA_SelectInRectWithStuff>
+	<!-- EN: Select similar items on map -->
+	<KUA_SelectOnMap>Выбрать похожие предметы на карте</KUA_SelectOnMap>
+	<!-- EN: Select similar items on map made from {0} -->
+	<KUA_SelectOnMapWithStuff>Выбрать похожие предметы на карте, сделанные из {0}</KUA_SelectOnMapWithStuff>
+	<!-- EN: Select similar items on screen -->
+	<KUA_SelectOnScreen>Выбрать похожие предметы на экране</KUA_SelectOnScreen>
+	<!-- EN: Select similar items on screen made from {0} -->
+	<KUA_SelectOnScreenWithStuff>Выбрать похожие предметы на экране, сделанные из {0}</KUA_SelectOnScreenWithStuff>
+	<!-- EN: Select rotting corpses -->
+	<KUA_SelectRotting>Выбрать гниюшие трупы</KUA_SelectRotting>
+	<!-- EN: Select corpses that have begun to rot or have dessicated. Right-click for on-screen/on-map options. -->
+	<KUA_SelectRottingDesc>Выбрать трупы, начавшие гнить или высохшие. Щёлкните правой кнопкой для вариантов на экране/на карте.</KUA_SelectRottingDesc>
+	<!-- EN: Select rotting corpses on map -->
+	<KUA_SelectRottingOnMap>Выбрать гниюшие трупы на карте</KUA_SelectRottingOnMap>
+	<!-- EN: Select rotting corpses on screen -->
+	<KUA_SelectRottingOnScreen>Выбрать гниюшие трупы на экране</KUA_SelectRottingOnScreen>
+	<!-- EN: Select similar -->
+	<KUA_SelectSimilar>Выбрать похожее</KUA_SelectSimilar>
+	<!-- EN: Selects items similar to those already selected -->
+	<KUA_SelectSimilarDesc>Выбирает предметы, похожие на уже выбранные</KUA_SelectSimilarDesc>
+	<!-- EN: Select stored -->
+	<KUA_SelectStored>Выбрать хранимое</KUA_SelectStored>
+	<!-- EN: Select all items in this storage. Hold Shift to add to current selection. -->
+	<KUA_SelectStoredDesc>Выбрать все предметы в этом хранилище. Удерживайте Shift, чтобы добавить к текущему выделению.</KUA_SelectStoredDesc>
+	<!-- EN: Finish off -->
+	<KUA_ToggleFinishOff>Добить</KUA_ToggleFinishOff>
+	<!-- EN: Toggle finishing off -->
+	<KUA_ToggleFinishOffDesc>Переключить добивание</KUA_ToggleFinishOffDesc>
+	<!-- EN: Cancel finish off -->
+	<KUA_ToggleFinishOffDisable>Отменить добивание</KUA_ToggleFinishOffDisable>
+	<!-- EN: Cancel finish off -->
+	<KUA_ToggleFinishOffDisableDesc>Отменить добивание</KUA_ToggleFinishOffDisableDesc>
+	<!-- EN: Haul urgently -->
+	<KUA_ToggleHaulUrgently>Срочно перевезти</KUA_ToggleHaulUrgently>
+	<!-- EN: Haul urgently -->
+	<KUA_ToggleHaulUrgentlyDesc>Срочно перевезти</KUA_ToggleHaulUrgentlyDesc>
+	<!-- EN: Cancel haul urgently -->
+	<KUA_ToggleHaulUrgentlyDisable>Отменить срочную перевозку</KUA_ToggleHaulUrgentlyDisable>
+	<!-- EN: Cancel haul urgently -->
+	<KUA_ToggleHaulUrgentlyDisableDesc>Отменить срочную перевозку</KUA_ToggleHaulUrgentlyDisableDesc>
+	<!-- EN: Haul all on map urgently -->
+	<KUA_ToggleHaulUrgentlyOnMap>Срочно перевезти всё на карте</KUA_ToggleHaulUrgentlyOnMap>
+	<!-- EN: Haul all on screen urgently -->
+	<KUA_ToggleHaulUrgentlyOnScreen>Срочно перевезти всё на экране</KUA_ToggleHaulUrgentlyOnScreen>
+	<!-- EN: Do not haul -->
+	<KUA_ToggleNoHaulUrgently>Не перевозить</KUA_ToggleNoHaulUrgently>
+	<!-- EN: Do not haul -->
+	<KUA_ToggleNoHaulUrgentlyDesc>Не перевозить</KUA_ToggleNoHaulUrgentlyDesc>
+	<!-- EN: Allow hauling -->
+	<KUA_ToggleNoHaulUrgentlyDisable>Разрешить перевозку</KUA_ToggleNoHaulUrgentlyDisable>
+	<!-- EN: Allow hauling -->
+	<KUA_ToggleNoHaulUrgentlyDisableDesc>Разрешить перевозку</KUA_ToggleNoHaulUrgentlyDisableDesc>
+	<!-- EN: Keyz' Allow Utilities -->
+	<KeyzAllowUtilities_SettingsCategory>Keyz' Allow Utilities</KeyzAllowUtilities_SettingsCategory>
+	<!-- EN: Max selected items: [{0}] -->
+	<KeyzAllowUtilities_Settings_MaxSelect>Макс. выбранных предметов: [{0}]</KeyzAllowUtilities_Settings_MaxSelect>
+</LanguageData>

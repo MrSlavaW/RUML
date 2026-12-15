@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Add operation -->
+	<ColonistSummary_AddOperation>Добавить операцию</ColonistSummary_AddOperation>
+	<!-- EN: Opens the list of operations, as on the Health tab. -->
+	<ColonistSummary_AddOperationTip>Открывает список операций, как на вкладке «Здоровье».</ColonistSummary_AddOperationTip>
+	<!-- EN: ascending -->
+	<ColonistSummary_Ascending>по возрастанию</ColonistSummary_Ascending>
+	<!-- EN: Bleeding wounds: -->
+	<ColonistSummary_BleedingWounds>Кровоточащие раны:</ColonistSummary_BleedingWounds>
+	<!-- EN: Blood left: {0} -->
+	<ColonistSummary_BloodLeft>Осталось крови: {0}</ColonistSummary_BloodLeft>
+	<!-- EN: Chronic conditions and permanent injuries: -->
+	<ColonistSummary_ChronicTip>Хронические состояния и постоянные травмы:</ColonistSummary_ChronicTip>
+	<!-- EN: Click for more information. -->
+	<ColonistSummary_ClickForInfo>Нажмите, чтобы узнать подробнее.</ColonistSummary_ClickForInfo>
+	<!-- EN: {0} colonists -->
+	<ColonistSummary_ColonistCount>{0} колонистов</ColonistSummary_ColonistCount>
+	<!-- EN: Colonists -->
+	<ColonistSummary_Colonists>Колонисты</ColonistSummary_Colonists>
+	<!-- EN: Age -->
+	<ColonistSummary_Column_Age>Возраст</ColonistSummary_Column_Age>
+	<!-- EN: Biological age in years. -->
+	<ColonistSummary_Column_AgeTip>Биологический возраст в годах.</ColonistSummary_Column_AgeTip>
+	<!-- EN: Apparel -->
+	<ColonistSummary_Column_Apparel>Одежда</ColonistSummary_Column_Apparel>
+	<!-- EN: Worn apparel, head to toe with outer layers first. Each slot lines up down the column, with an empty box where a colonist wears nothing in it. Click one to open its info card. Sorts by the number of items worn. -->
+	<ColonistSummary_Column_ApparelTip>Надетая одежда — с головы до ног, сначала внешние слои. Каждый слот выровнен по столбцу, а пустой квадрат означает, что колонист в этом слоте ничего не носит. Нажмите, чтобы открыть карточку предмета. Сортировка по числу надетых предметов.</ColonistSummary_Column_ApparelTip>
+	<!-- EN: Bleeding -->
+	<ColonistSummary_Column_Bleeding>Кровотечение</ColonistSummary_Column_Bleeding>
+	<!-- EN: Time until death by blood loss: red within half a day, yellow within a day. Green shows the bleed rate per day when there's no risk of bleeding out soon. Hover for the blood left and each bleeding wound. -->
+	<ColonistSummary_Column_BleedingTip>Время до смерти от кровопотери: красный цвет — менее чем через полдня, жёлтый — менее чем через день. Зелёный показывает скорость кровопотери в день, когда риска скорой смерти от кровотечения нет. Наведите курсор, чтобы увидеть оставшийся объём крови и каждую кровоточащую рану.</ColonistSummary_Column_BleedingTip>
+	<!-- EN: Blunt -->
+	<ColonistSummary_Column_Blunt>Тупое</ColonistSummary_Column_Blunt>
+	<!-- EN: Overall blunt armor, from apparel and body. The bar fills at 100%. -->
+	<ColonistSummary_Column_BluntTip>Общая защита от тупого урона — от одежды и тела. Шкала заполняется при 100%.</ColonistSummary_Column_BluntTip>
+	<!-- EN: Capacities -->
+	<ColonistSummary_Column_Capacities>Способности</ColonistSummary_Column_Capacities>
+	<!-- EN: A column for every capacity, such as consciousness, moving and sight: dim at 100%, green above, yellow below, red under half. Hover for what affects each. -->
+	<ColonistSummary_Column_CapacitiesTip>Отдельный столбец для каждой способности, например сознание, перемещение и зрение: тусклый при 100%, зелёный выше, жёлтый ниже, красный ниже половины. Наведите курсор, чтобы увидеть, что влияет на каждую.</ColonistSummary_Column_CapacitiesTip>
+	<!-- EN: Chronic -->
+	<ColonistSummary_Column_Chronic>Хронические</ColonistSummary_Column_Chronic>
+	<!-- EN: Chronic conditions, such as a bad back, cataracts or dementia, and permanent injuries like scars. Red when one is life-threatening. Hover for each. -->
+	<ColonistSummary_Column_ChronicTip>Хронические состояния, например больная спина, катаракта или слабоумие, и постоянные травмы, такие как шрамы. Красный цвет — если одно из них угрожает жизни. Наведите курсор на каждое.</ColonistSummary_Column_ChronicTip>
+	<!-- EN: Comfortable -->
+	<ColonistSummary_Column_Comfort>Комфорт</ColonistSummary_Column_Comfort>
+	<!-- EN: Comfortable temperature range, in green while the current temperature is inside it. Sorts by the lowest comfortable temperature. -->
+	<ColonistSummary_Column_ComfortTip>Диапазон комфортной температуры, зелёный, пока текущая температура находится внутри него. Сортировка по самой низкой комфортной температуре.</ColonistSummary_Column_ComfortTip>
+	<!-- EN: Conditions -->
+	<ColonistSummary_Column_Conditions>Состояния</ColonistSummary_Column_Conditions>
+	<!-- EN: Other harmful conditions, such as hypothermia, heatstroke, toxic buildup, food poisoning, malnutrition and addictions, plus pregnancy. Red when one is life-threatening. Hover for each. -->
+	<ColonistSummary_Column_ConditionsTip>Другие вредные состояния, например переохлаждение, тепловой удар, токсическое накопление, пищевое отравление, недоедание и зависимости, а также беременность. Красный цвет — если одно из них угрожает жизни. Наведите курсор на каждое.</ColonistSummary_Column_ConditionsTip>
+	<!-- EN: Food -->
+	<ColonistSummary_Column_Food>Еда</ColonistSummary_Column_Food>
+	<!-- EN: How fed each colonist is: yellow below 30%, red below 15%. -->
+	<ColonistSummary_Column_FoodTip>Насколько сыт каждый колонист: жёлтый ниже 30%, красный ниже 15%.</ColonistSummary_Column_FoodTip>
+	<!-- EN: Health -->
+	<ColonistSummary_Column_Health>Здоровье</ColonistSummary_Column_Health>
+	<!-- EN: Overall health, as the colonist bar shows it: green from 80%, yellow from 40%, red below. -->
+	<ColonistSummary_Column_HealthTip>Общее здоровье, как показано на панели колонистов: зелёный от 80%, жёлтый от 40%, красный ниже.</ColonistSummary_Column_HealthTip>
+	<!-- EN: Heat -->
+	<ColonistSummary_Column_Heat>Тепло</ColonistSummary_Column_Heat>
+	<!-- EN: Overall heat armor, from apparel and body. The bar fills at 100%. -->
+	<ColonistSummary_Column_HeatTip>Общая защита от жара — от одежды и тела. Шкала заполняется при 100%.</ColonistSummary_Column_HeatTip>
+	<!-- EN: Fight or flee -->
+	<ColonistSummary_Column_Hostility>Сражаться или бежать</ColonistSummary_Column_Hostility>
+	<!-- EN: What each colonist does when enemies come near. Click to change it. -->
+	<ColonistSummary_Column_HostilityTip>Что делает каждый колонист при приближении врагов. Нажмите, чтобы изменить.</ColonistSummary_Column_HostilityTip>
+	<!-- EN: Ideoligion -->
+	<ColonistSummary_Column_Ideo>Идеология</ColonistSummary_Column_Ideo>
+	<!-- EN: Click an icon to open the ideoligion. -->
+	<ColonistSummary_Column_IdeoTip>Нажмите на значок, чтобы открыть идеологию.</ColonistSummary_Column_IdeoTip>
+	<!-- EN: Implants -->
+	<ColonistSummary_Column_Implants>Импланты</ColonistSummary_Column_Implants>
+	<!-- EN: Prosthetics, bionics and implants. Hover for each and the body part it's in. -->
+	<ColonistSummary_Column_ImplantsTip>Протезы, бионические части и импланты. Наведите курсор на каждый и на часть тела, в которой он находится.</ColonistSummary_Column_ImplantsTip>
+	<!-- EN: Infection -->
+	<ColonistSummary_Column_Infection>Инфекция</ColonistSummary_Column_Infection>
+	<!-- EN: Infections and other diseases the body builds immunity to, such as flu, plague and malaria. Green while immunity is winning, yellow when it's winning only just, red while the disease is. With more than one, the cell shows the worst. -->
+	<ColonistSummary_Column_InfectionTip>Инфекции и другие болезни, к которым организм вырабатывает иммунитет, например грипп, чума и малярия. Зелёный цвет, пока иммунитет побеждает, жёлтый — когда побеждает едва-едва, красный — пока побеждает болезнь. Если болезней несколько, в ячейке показана самая тяжёлая.</ColonistSummary_Column_InfectionTip>
+	<!-- EN: Doing -->
+	<ColonistSummary_Column_Job>Занятие</ColonistSummary_Column_Job>
+	<!-- EN: What each colonist is doing right now, as their inspect pane says. -->
+	<ColonistSummary_Column_JobTip>Чем каждый колонист занимается прямо сейчас — как указано в его панели осмотра.</ColonistSummary_Column_JobTip>
+	<!-- EN: Medicine -->
+	<ColonistSummary_Column_MedicalCare>Медицина</ColonistSummary_Column_MedicalCare>
+	<!-- EN: The best medicine doctors may use on each pawn. Click to change it. -->
+	<ColonistSummary_Column_MedicalCareTip>Лучшая медицина, которую врачи могут использовать для каждой пешки. Нажмите, чтобы изменить.</ColonistSummary_Column_MedicalCareTip>
+	<!-- EN: Missing -->
+	<ColonistSummary_Column_Missing>Отсутствуют</ColonistSummary_Column_Missing>
+	<!-- EN: Missing body parts, in red. Hover for each. -->
+	<ColonistSummary_Column_MissingTip>Отсутствующие части тела красным. Наведите курсор на каждую.</ColonistSummary_Column_MissingTip>
+	<!-- EN: Mood -->
+	<ColonistSummary_Column_Mood>Настроение</ColonistSummary_Column_Mood>
+	<!-- EN: Mood, with marks at the minor, major and extreme break thresholds: green above minor, yellow below it, red below major. A colonist having a mental break shows it in red instead. Hover for the details. -->
+	<ColonistSummary_Column_MoodTip>Настроение с отметками порогов малого, серьёзного и крайнего срыва: зелёный выше малого, жёлтый ниже него, красный ниже серьёзного. Если у колониста уже срыв, вместо этого показывается красный цвет. Наведите курсор для подробностей.</ColonistSummary_Column_MoodTip>
+	<!-- EN: Move speed -->
+	<ColonistSummary_Column_MoveSpeed>Скорость перемещения</ColonistSummary_Column_MoveSpeed>
+	<!-- EN: Move speed in cells per second. Hover over a cell for the breakdown. -->
+	<ColonistSummary_Column_MoveSpeedTip>Скорость перемещения в клетках в секунду. Наведите курсор на ячейку, чтобы увидеть расчёт.</ColonistSummary_Column_MoveSpeedTip>
+	<!-- EN: Operations -->
+	<ColonistSummary_Column_Operations>Операции</ColonistSummary_Column_Operations>
+	<!-- EN: Queued operations. The dot is green when the next one can start, yellow when it's suspended and red when it can't start: no doctor, missing medicine or parts, or no bed. Hover for the queue and the reason. The + button adds an operation. -->
+	<ColonistSummary_Column_OperationsTip>Запланированные операции. Точка зелёная, когда следующая может начаться, жёлтая, когда она приостановлена, и красная, когда начаться не может: нет врача, не хватает медицины или частей тела, или нет кровати. Наведите курсор, чтобы увидеть очередь и причину. Кнопка «+» добавляет операцию.</ColonistSummary_Column_OperationsTip>
+	<!-- EN: Pain -->
+	<ColonistSummary_Column_Pain>Боль</ColonistSummary_Column_Pain>
+	<!-- EN: Pain level, as the Health tab shows it. Hover for what's causing it. -->
+	<ColonistSummary_Column_PainTip>Уровень боли, как на вкладке «Здоровье». Наведите курсор, чтобы увидеть причину.</ColonistSummary_Column_PainTip>
+	<!-- EN: Recreation -->
+	<ColonistSummary_Column_Recreation>Развлечения</ColonistSummary_Column_Recreation>
+	<!-- EN: Each colonist's recreation: yellow below 30%, red below 15%. -->
+	<ColonistSummary_Column_RecreationTip>Развлечения каждого колониста: жёлтый ниже 30%, красный ниже 15%.</ColonistSummary_Column_RecreationTip>
+	<!-- EN: Rest -->
+	<ColonistSummary_Column_Rest>Отдых</ColonistSummary_Column_Rest>
+	<!-- EN: How rested each colonist is: yellow below 30%, red below 15%. -->
+	<ColonistSummary_Column_RestTip>Насколько выспался каждый колонист: жёлтый ниже 30%, красный ниже 15%.</ColonistSummary_Column_RestTip>
+	<!-- EN: Self-tend -->
+	<ColonistSummary_Column_SelfTend>Самоперевязка</ColonistSummary_Column_SelfTend>
+	<!-- EN: Whether a colonist may tend their own injuries. Click to change it. Greyed out for colonists who can never doctor. -->
+	<ColonistSummary_Column_SelfTendTip>Может ли колонист перевязывать собственные травмы. Нажмите, чтобы изменить. Недоступно для колонистов, которые никогда не могут лечить.</ColonistSummary_Column_SelfTendTip>
+	<!-- EN: Sharp -->
+	<ColonistSummary_Column_Sharp>Острое</ColonistSummary_Column_Sharp>
+	<!-- EN: Overall sharp armor, from apparel and body. The bar fills at 100%. -->
+	<ColonistSummary_Column_SharpTip>Общая защита от острого урона — от одежды и тела. Шкала заполняется при 100%.</ColonistSummary_Column_SharpTip>
+	<!-- EN: Skills -->
+	<ColonistSummary_Column_Skills>Навыки</ColonistSummary_Column_Skills>
+	<!-- EN: A column for every skill, with its level and passion. -->
+	<ColonistSummary_Column_SkillsTip>Отдельный столбец для каждого навыка с его уровнем и страстью.</ColonistSummary_Column_SkillsTip>
+	<!-- EN: Tending -->
+	<ColonistSummary_Column_Tending>Перевязка</ColonistSummary_Column_Tending>
+	<!-- EN: Conditions that need tending now: red when one is bleeding, an infection or life-threatening, yellow otherwise. Shows "Tended" when every tendable condition is tended. Hover for each, with tend quality and time left. -->
+	<ColonistSummary_Column_TendingTip>Состояния, которым сейчас нужна перевязка: красный, если одно из них кровоточит, является инфекцией или угрозой для жизни, жёлтый — в остальных случаях. Показывает «Перевязано», когда все перевязываемые состояния перевязаны. Наведите курсор на каждое, чтобы увидеть качество перевязки и оставшееся время.</ColonistSummary_Column_TendingTip>
+	<!-- EN: Weapon -->
+	<ColonistSummary_Column_Weapon>Оружие</ColonistSummary_Column_Weapon>
+	<!-- EN: Equipped weapons. Click one to open its info card. -->
+	<ColonistSummary_Column_WeaponTip>Экипированное оружие. Нажмите, чтобы открыть его карточку.</ColonistSummary_Column_WeaponTip>
+	<!-- EN: Xenotype -->
+	<ColonistSummary_Column_Xenotype>Ксенотип</ColonistSummary_Column_Xenotype>
+	<!-- EN: Each colonist's xenotype. -->
+	<ColonistSummary_Column_XenotypeTip>Ксенотип каждого колониста.</ColonistSummary_Column_XenotypeTip>
+	<!-- EN: Other conditions: -->
+	<ColonistSummary_ConditionsTip>Другие состояния:</ColonistSummary_ConditionsTip>
+	<!-- EN: Current temperature: {0} -->
+	<ColonistSummary_CurrentTemperature>Текущая температура: {0}</ColonistSummary_CurrentTemperature>
+	<!-- EN: descending -->
+	<ColonistSummary_Descending>по убыванию</ColonistSummary_Descending>
+	<!-- EN: Added parts and implants: -->
+	<ColonistSummary_ImplantsTip>Добавленные части тела и импланты:</ColonistSummary_ImplantsTip>
+	<!-- EN: In caravan: {0} -->
+	<ColonistSummary_InCaravan>В караване: {0}</ColonistSummary_InCaravan>
+	<!-- EN: Immunity is winning, but only just: immune in {0}. -->
+	<ColonistSummary_InfectionClose>Иммунитет побеждает, но едва-едва: иммунитет будет через {0}.</ColonistSummary_InfectionClose>
+	<!-- EN: Keep it tended: untended, the disease would win. -->
+	<ColonistSummary_InfectionKeepTended>Не давайте ей зажить без перевязки: без перевязки болезнь победит.</ColonistSummary_InfectionKeepTended>
+	<!-- EN: Immunity {0}, severity {1} -->
+	<ColonistSummary_InfectionLevels>Иммунитет {0}, тяжесть {1}</ColonistSummary_InfectionLevels>
+	<!-- EN: The disease is winning: fatal in {0}, before immunity. -->
+	<ColonistSummary_InfectionLosing>Болезнь побеждает: смерть через {0}, раньше, чем появится иммунитет.</ColonistSummary_InfectionLosing>
+	<!-- EN: {0} +{1} -->
+	<ColonistSummary_InfectionMore>{0} +{1}</ColonistSummary_InfectionMore>
+	<!-- EN: Needs tending. -->
+	<ColonistSummary_InfectionNeedsTending>Требуется перевязка.</ColonistSummary_InfectionNeedsTending>
+	<!-- EN: Immunity is winning: the disease isn't getting worse. -->
+	<ColonistSummary_InfectionSafe>Иммунитет побеждает: болезнь не ухудшается.</ColonistSummary_InfectionSafe>
+	<!-- EN: Immunity is winning: immune in {0}. -->
+	<ColonistSummary_InfectionWinning>Иммунитет побеждает: иммунитет будет через {0}.</ColonistSummary_InfectionWinning>
+	<!-- EN: {0} listed -->
+	<ColonistSummary_ListedCount>В списке {0}</ColonistSummary_ListedCount>
+	<!-- EN: Missing body parts: -->
+	<ColonistSummary_MissingTip>Отсутствующие части тела:</ColonistSummary_MissingTip>
+	<!-- EN: {0}: {1}  Minor break below {2} Major break below {3} Extreme break below {4} -->
+	<ColonistSummary_MoodTip>{0}: {1}  Малый срыв ниже {2} Серьёзный срыв ниже {3} Крайний срыв ниже {4}</ColonistSummary_MoodTip>
+	<!-- EN: Name -->
+	<ColonistSummary_Name>Имя</ColonistSummary_Name>
+	<!-- EN: No colonists. -->
+	<ColonistSummary_NoColonists>Нет колонистов.</ColonistSummary_NoColonists>
+	<!-- EN: No operations available -->
+	<ColonistSummary_NoOperations>Нет доступных операций</ColonistSummary_NoOperations>
+	<!-- EN: No colonists match the search. -->
+	<ColonistSummary_NoneShown>Нет колонистов, соответствующих поиску.</ColonistSummary_NoneShown>
+	<!-- EN: Missing an ingredient: {0}. -->
+	<ColonistSummary_OpMissing>Не хватает ингредиента: {0}.</ColonistSummary_OpMissing>
+	<!-- EN: No bed the patient can use. -->
+	<ColonistSummary_OpNoBed>Нет кровати, которой может пользоваться пациент.</ColonistSummary_OpNoBed>
+	<!-- EN: No one else here is assigned to {0}. -->
+	<ColonistSummary_OpNoDoctor>Здесь больше никого не назначено на {0}.</ColonistSummary_OpNoDoctor>
+	<!-- EN: No one else here assigned to {0} has the skill: needs {1}. -->
+	<ColonistSummary_OpNoSkilledDoctor>Никто из назначенных здесь на {0} не имеет нужного навыка: требуется {1}.</ColonistSummary_OpNoSkilledDoctor>
+	<!-- EN: Not on a map, so no operation can start. -->
+	<ColonistSummary_OpNotOnMap>Не на карте, поэтому операция не может начаться.</ColonistSummary_OpNotOnMap>
+	<!-- EN: Ready: waiting for a doctor to start. -->
+	<ColonistSummary_OpReady>Готово: ожидает врача, чтобы начать.</ColonistSummary_OpReady>
+	<!-- EN: suspended -->
+	<ColonistSummary_OpSuspended>приостановлена</ColonistSummary_OpSuspended>
+	<!-- EN: The next operation is suspended. -->
+	<ColonistSummary_OpSuspendedTip>Следующая операция приостановлена.</ColonistSummary_OpSuspendedTip>
+	<!-- EN: Queued operations: -->
+	<ColonistSummary_OperationsTip>Запланированные операции:</ColonistSummary_OperationsTip>
+	<!-- EN: Health -->
+	<ColonistSummary_Page_Health>Здоровье</ColonistSummary_Page_Health>
+	<!-- EN: Each colonist's health: capacities, bleeding, infections, tending, missing and added parts, chronic and other conditions, and operations. Prisoners and animals can be listed too, in the mod settings. -->
+	<ColonistSummary_Page_HealthTip>Здоровье каждого колониста: способности, кровотечение, инфекции, перевязка, отсутствующие и добавленные части тела, хронические и другие состояния, операции. В настройках мода можно также вывести заключённых и животных.</ColonistSummary_Page_HealthTip>
+	<!-- EN: Summary -->
+	<ColonistSummary_Page_Summary>Сводка</ColonistSummary_Page_Summary>
+	<!-- EN: Each colonist's skills, gear, protection, mood and what they're doing. -->
+	<ColonistSummary_Page_SummaryTip>Навыки, снаряжение, защита, настроение и занятия каждого колониста.</ColonistSummary_Page_SummaryTip>
+	<!-- EN: Click to select this colonist and jump to them. -->
+	<ColonistSummary_RowTip>Нажмите, чтобы выбрать этого колониста и перейти к нему.</ColonistSummary_RowTip>
+	<!-- EN: Search -->
+	<ColonistSummary_Search>Поиск</ColonistSummary_Search>
+	<!-- EN: {0} found -->
+	<ColonistSummary_SearchFound>Найдено: {0}</ColonistSummary_SearchFound>
+	<!-- EN: Search colonists -->
+	<ColonistSummary_SearchHint>Поиск колонистов</ColonistSummary_SearchHint>
+	<!-- EN: Finds colonists by name, weapon or apparel. -->
+	<ColonistSummary_SearchTip>Ищет колонистов по имени, оружию или одежде.</ColonistSummary_SearchTip>
+	<!-- EN: All columns shown -->
+	<ColonistSummary_Settings_AllShown>Все столбцы показаны</ColonistSummary_Settings_AllShown>
+	<!-- EN: List animals -->
+	<ColonistSummary_Settings_Animals>Выводить животных</ColonistSummary_Settings_Animals>
+	<!-- EN: Lists your animals on the Health page after your colonists and prisoners. -->
+	<ColonistSummary_Settings_AnimalsTip>Выводит ваших животных на странице «Здоровье» после колонистов и заключённых.</ColonistSummary_Settings_AnimalsTip>
+	<!-- EN: Reset columns -->
+	<ColonistSummary_Settings_ColumnsReset>Сбросить столбцы</ColonistSummary_Settings_ColumnsReset>
+	<!-- EN: Every column is already shown, and the Health page lists prisoners but not animals. -->
+	<ColonistSummary_Settings_ColumnsResetNothing>Все столбцы уже показаны, а на странице «Здоровье» выводятся заключённые, но не животные.</ColonistSummary_Settings_ColumnsResetNothing>
+	<!-- EN: Shows every column on both pages again, lists prisoners on the Health page and stops listing animals. -->
+	<ColonistSummary_Settings_ColumnsResetTip>Снова показывает все столбцы на обеих страницах, выводит заключённых на странице «Здоровье» и перестаёт выводить животных.</ColonistSummary_Settings_ColumnsResetTip>
+	<!-- EN: Fill the screen's height -->
+	<ColonistSummary_Settings_FitHeight>Заполнить высоту экрана</ColonistSummary_Settings_FitHeight>
+	<!-- EN: Make the Summary tab as tall as the screen. -->
+	<ColonistSummary_Settings_FitHeightTip>Сделать вкладку «Сводка» во всю высоту экрана.</ColonistSummary_Settings_FitHeightTip>
+	<!-- EN: Height fits the colonists -->
+	<ColonistSummary_Settings_FitToColonists>Высота по числу колонистов</ColonistSummary_Settings_FitToColonists>
+	<!-- EN: Makes the Summary tab only as tall as its colonists need: it sits on the bottom bar, grows upwards as colonists join and shrinks as they leave. The height above is then the most it grows to; past that the list scrolls.  Searching doesn't change its height, so nothing moves under the mouse while you type. -->
+	<ColonistSummary_Settings_FitToColonistsTip>Вкладка «Сводка» становится не выше, чем нужно колонистам: она располагается на нижней панели, растёт вверх, когда появляются новые колонисты, и уменьшается, когда они уходят. При этом указанная выше высота — максимум, до которого она может вырасти; дальше список прокручивается. Поиск не меняет высоту, поэтому ничего не сдвигается из-под курсора во время ввода.</ColonistSummary_Settings_FitToColonistsTip>
+	<!-- EN: Fill the screen's width -->
+	<ColonistSummary_Settings_FitWidth>Заполнить ширину экрана</ColonistSummary_Settings_FitWidth>
+	<!-- EN: Make the Summary tab as wide as the screen. -->
+	<ColonistSummary_Settings_FitWidthTip>Сделать вкладку «Сводка» во всю ширину экрана.</ColonistSummary_Settings_FitWidthTip>
+	<!-- EN: Health page columns -->
+	<ColonistSummary_Settings_HealthPage>Столбцы страницы «Здоровье»</ColonistSummary_Settings_HealthPage>
+	<!-- EN: Window height: {0} -->
+	<ColonistSummary_Settings_Height>Высота окна: {0}</ColonistSummary_Settings_Height>
+	<!-- EN: The height of the Summary tab, as a share of its usual height. -->
+	<ColonistSummary_Settings_HeightTip>Высота вкладки «Сводка» как доля её обычной высоты.</ColonistSummary_Settings_HeightTip>
+	<!-- EN: {0} hidden -->
+	<ColonistSummary_Settings_HiddenCount>Скрыто: {0}</ColonistSummary_Settings_HiddenCount>
+	<!-- EN: with animals -->
+	<ColonistSummary_Settings_ListsAnimals>с животными</ColonistSummary_Settings_ListsAnimals>
+	<!-- EN: with prisoners and animals -->
+	<ColonistSummary_Settings_ListsBoth>с заключёнными и животными</ColonistSummary_Settings_ListsBoth>
+	<!-- EN: colonists only -->
+	<ColonistSummary_Settings_ListsColonists>только колонисты</ColonistSummary_Settings_ListsColonists>
+	<!-- EN: with prisoners -->
+	<ColonistSummary_Settings_ListsPrisoners>с заключёнными</ColonistSummary_Settings_ListsPrisoners>
+	<!-- EN: Needs {0}. -->
+	<ColonistSummary_Settings_NeedsDlc>Требуется {0}.</ColonistSummary_Settings_NeedsDlc>
+	<!-- EN: List prisoners -->
+	<ColonistSummary_Settings_Prisoners>Выводить заключённых</ColonistSummary_Settings_Prisoners>
+	<!-- EN: Lists prisoners on the Health page after your colonists. -->
+	<ColonistSummary_Settings_PrisonersTip>Выводит заключённых на странице «Здоровье» после ваших колонистов.</ColonistSummary_Settings_PrisonersTip>
+	<!-- EN: Reset window size -->
+	<ColonistSummary_Settings_Reset>Сбросить размер окна</ColonistSummary_Settings_Reset>
+	<!-- EN: The window size settings are already at their defaults. -->
+	<ColonistSummary_Settings_ResetNothing>Настройки размера окна уже установлены по умолчанию.</ColonistSummary_Settings_ResetNothing>
+	<!-- EN: Puts the window size settings back to their defaults. -->
+	<ColonistSummary_Settings_ResetTip>Возвращает настройки размера окна к значениям по умолчанию.</ColonistSummary_Settings_ResetTip>
+	<!-- EN: Summary page columns -->
+	<ColonistSummary_Settings_SummaryPage>Столбцы страницы «Сводка»</ColonistSummary_Settings_SummaryPage>
+	<!-- EN: Summary tab -->
+	<ColonistSummary_Settings_TabName>Вкладка «Сводка»</ColonistSummary_Settings_TabName>
+	<!-- EN: Window width: {0} -->
+	<ColonistSummary_Settings_Width>Ширина окна: {0}</ColonistSummary_Settings_Width>
+	<!-- EN: The width of the Summary tab, as a share of its usual width. -->
+	<ColonistSummary_Settings_WidthTip>Ширина вкладки «Сводка» как доля её обычной ширины.</ColonistSummary_Settings_WidthTip>
+	<!-- EN: Window -->
+	<ColonistSummary_Settings_Window>Окно</ColonistSummary_Settings_Window>
+	<!-- EN: {0}, fits the colonists -->
+	<ColonistSummary_Settings_WindowSummaryFit>{0}, по числу колонистов</ColonistSummary_Settings_WindowSummaryFit>
+	<!-- EN: {0} of {1} shown -->
+	<ColonistSummary_ShownOf>Показано {0} из {1}</ColonistSummary_ShownOf>
+	<!-- EN: Sorted by {0}, {1}. Click a column heading to sort by it, again to reverse, and a third time for the usual order, or open this menu for every choice. -->
+	<ColonistSummary_SortButtonTip>Сортировка по столбцу {0}, {1}. Нажмите на заголовок столбца, чтобы отсортировать по нему, ещё раз — чтобы изменить порядок на обратный, а в третий раз — чтобы вернуть обычный порядок, или откройте это меню и выберите любой вариант.</ColonistSummary_SortButtonTip>
+	<!-- EN: Sort colonists -->
+	<ColonistSummary_SortMenu>Сортировка колонистов</ColonistSummary_SortMenu>
+	<!-- EN: Sorts by name. -->
+	<ColonistSummary_SortNameTip>Сортировка по имени.</ColonistSummary_SortNameTip>
+	<!-- EN: Usual order -->
+	<ColonistSummary_Sort_Usual>Обычный порядок</ColonistSummary_Sort_Usual>
+	<!-- EN: The colonist bar's order. -->
+	<ColonistSummary_Sort_UsualTip>Порядок панели колонистов.</ColonistSummary_Sort_UsualTip>
+	<!-- EN: Bleeding -->
+	<ColonistSummary_Stat_Bleeding>Кровотечение</ColonistSummary_Stat_Bleeding>
+	<!-- EN: Colonists who are bleeding. -->
+	<ColonistSummary_Stat_BleedingTip>Колонисты с кровотечением.</ColonistSummary_Stat_BleedingTip>
+	<!-- EN: Colonists -->
+	<ColonistSummary_Stat_Colonists>Колонисты</ColonistSummary_Stat_Colonists>
+	<!-- EN: Free colonists on every map, in caravans and in transporters, except babies. -->
+	<ColonistSummary_Stat_ColonistsTip>Свободные колонисты на всех картах, в караванах и транспортёрах, кроме младенцев.</ColonistSummary_Stat_ColonistsTip>
+	<!-- EN: Downed -->
+	<ColonistSummary_Stat_Downed>Выбыл из строя</ColonistSummary_Stat_Downed>
+	<!-- EN: Listed pawns who are downed. -->
+	<ColonistSummary_Stat_DownedTip>Пешки в списке, выбывшие из строя.</ColonistSummary_Stat_DownedTip>
+	<!-- EN: Medicine -->
+	<ColonistSummary_Stat_Medicine>Медицина</ColonistSummary_Stat_Medicine>
+	<!-- EN: Medicine of every kind in stockpiles on your home maps. -->
+	<ColonistSummary_Stat_MedicineTip>Медицина всех видов на складах на домашних картах.</ColonistSummary_Stat_MedicineTip>
+	<!-- EN: Mental breaks -->
+	<ColonistSummary_Stat_Mental>Срывы</ColonistSummary_Stat_Mental>
+	<!-- EN: Colonists having a mental break. -->
+	<ColonistSummary_Stat_MentalTip>Колонисты с психическим срывом.</ColonistSummary_Stat_MentalTip>
+	<!-- EN: Awaiting surgery -->
+	<ColonistSummary_Stat_Surgery>Ожидает операции</ColonistSummary_Stat_Surgery>
+	<!-- EN: Listed pawns with operations queued. -->
+	<ColonistSummary_Stat_SurgeryTip>Пешки в списке с запланированными операциями.</ColonistSummary_Stat_SurgeryTip>
+	<!-- EN: Need tending -->
+	<ColonistSummary_Stat_Tending>Нужна перевязка</ColonistSummary_Stat_Tending>
+	<!-- EN: Listed pawns with injuries or illnesses that need tending now. -->
+	<ColonistSummary_Stat_TendingTip>Пешки в списке с травмами или болезнями, которым сейчас нужна перевязка.</ColonistSummary_Stat_TendingTip>
+	<!-- EN: Uncomfortable -->
+	<ColonistSummary_Stat_Uncomfortable>Неуютно</ColonistSummary_Stat_Uncomfortable>
+	<!-- EN: Colonists outside their comfortable temperature range where they are. -->
+	<ColonistSummary_Stat_UncomfortableTip>Колонисты, находящиеся вне комфортного для них температурного диапазона.</ColonistSummary_Stat_UncomfortableTip>
+	<!-- EN: tended -->
+	<ColonistSummary_Tended>перевязано</ColonistSummary_Tended>
+	<!-- EN: tended {0}, {1} left -->
+	<ColonistSummary_TendedQuality>перевязано {0}, осталось {1}</ColonistSummary_TendedQuality>
+	<!-- EN: Every tendable condition is tended: -->
+	<ColonistSummary_TendedTip>Все перевязываемые состояния перевязаны:</ColonistSummary_TendedTip>
+	<!-- EN: Needing tending: {0} -->
+	<ColonistSummary_TendingTip>Требуется перевязка: {0}</ColonistSummary_TendingTip>
+	<!-- EN: {0} untended -->
+	<ColonistSummary_Untended>{0} без перевязки</ColonistSummary_Untended>
+</LanguageData>

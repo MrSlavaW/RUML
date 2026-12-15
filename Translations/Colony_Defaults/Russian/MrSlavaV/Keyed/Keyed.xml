@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: all already match -->
+	<ColonyDefaults_AllMatch>все уже соответствуют</ColonyDefaults_AllMatch>
+	<!-- EN: already matches -->
+	<ColonyDefaults_AlreadyMatches>уже соответствует</ColonyDefaults_AlreadyMatches>
+	<!-- EN: Allowed area defaults -->
+	<ColonyDefaults_ApplyAreas>Разрешённые зоны по умолчанию</ColonyDefaults_ApplyAreas>
+	<!-- EN: Adds a Set as default button to the manage areas window, which saves your allowed areas' names and colors. Every new home map starts with those areas, empty and ready to draw, in place of the game's single area. Turn it off to keep the game's own area; your saved default is kept. -->
+	<ColonyDefaults_ApplyAreasTip>Добавляет кнопку «Сделать по умолчанию» в окно управления зонами, которая сохраняет названия и цвета ваших разрешённых зон. Каждая новая домашняя карта начинается с этими зонами — пустыми и готовыми к рисованию — вместо единственной зоны игры. Отключите, чтобы оставить зону игры; сохранённое значение по умолчанию сохранится.</ColonyDefaults_ApplyAreasTip>
+	<!-- EN: Default assignments for new colonists -->
+	<ColonyDefaults_ApplyAssignments>Назначения по умолчанию для новых колонистов</ColonyDefaults_ApplyAssignments>
+	<!-- EN: Adds a default button on the left of the Assign tab (or beside the settings button on UI Rethemed - Assign's title bar). Use it to make everything on a pawn's row the default, or to load the default onto pawns: hostility response, medical care, apparel, food, drug and reading policies, and what they carry. Every colonist or slave who joins your colony afterwards starts with it. Policies are matched by name, so a colony without a policy of that name keeps the game's default for it. Slaves can have a separate default; slaves without one get the colonist default. Defaults are shared across all your colonies. -->
+	<ColonyDefaults_ApplyAssignmentsTip>Добавляет кнопку значения по умолчанию слева на вкладке «Назначения» (или рядом с кнопкой настроек в заголовке UI Rethemed - Assign). Используйте её, чтобы сделать всю строку пешки значением по умолчанию или загрузить значение по умолчанию на пешек: реакцию на враждебность, медицинскую помощь, одежду, еду, наркотики и политику чтения, а также переносимые предметы. Каждый колонист или раб, присоединяющийся к колонии после этого, начнёт с ним. Политики сопоставляются по названию, поэтому колония без политики с таким названием сохранит значение игры по умолчанию для неё. Для рабов может быть отдельное значение по умолчанию; рабы без него получают значение по умолчанию для колониста. Значения по умолчанию общие для всех ваших колоний.</ColonyDefaults_ApplyAssignmentsTip>
+	<!-- EN: New bill defaults -->
+	<ColonyDefaults_ApplyBills>Новые задания по умолчанию</ColonyDefaults_ApplyBills>
+	<!-- EN: Adds a Set as default button to the bill details window, which saves where the bill stores its products (best stockpile or drop on floor), its ingredient radius and its allowed skill range. Every new production bill starts with them. Turn it off to keep the game's own settings; your saved default is kept. -->
+	<ColonyDefaults_ApplyBillsTip>Добавляет кнопку «Сделать по умолчанию» в окно деталей задания, которая сохраняет, куда задание складывает продукцию (лучший склад или сброс на пол), радиус поиска ингредиентов и разрешённый диапазон навыка. Каждое новое производственное задание начинается с ними. Отключите, чтобы оставить настройки игры; сохранённое значение по умолчанию сохранится.</ColonyDefaults_ApplyBillsTip>
+	<!-- EN: Medical care defaults -->
+	<ColonyDefaults_ApplyMedical>Настройки медицинской помощи по умолчанию</ColonyDefaults_ApplyMedical>
+	<!-- EN: Adds a Set as default button to the default medical care window, and applies the saved care levels (colonists, prisoners, slaves, animals, guests and so on) to new games. Turn it off to keep the game's own levels; your saved default is kept. -->
+	<ColonyDefaults_ApplyMedicalTip>Добавляет кнопку «Сделать по умолчанию» в окно медицинской помощи по умолчанию и применяет сохранённые уровни помощи (колонисты, пленники, рабы, животные, гости и т. д.) к новым играм. Отключите, чтобы оставить уровни игры; сохранённое значение по умолчанию сохранится.</ColonyDefaults_ApplyMedicalTip>
+	<!-- EN: Growing zone plant -->
+	<ColonyDefaults_ApplyPlant>Растение для зоны выращивания</ColonyDefaults_ApplyPlant>
+	<!-- EN: New growing zones start with this plant when it's researched and can grow there; otherwise the game picks as usual. -->
+	<ColonyDefaults_ApplyPlantTip>Новые зоны выращивания начинаются с этим растением, если оно исследовано и может там расти; иначе игра выбирает как обычно.</ColonyDefaults_ApplyPlantTip>
+	<!-- EN: Play settings for new games -->
+	<ColonyDefaults_ApplyPlaySettings>Игровые настройки для новых игр</ColonyDefaults_ApplyPlaySettings>
+	<!-- EN: New games start with these play settings, from the buttons at the bottom right of the map. Turn it off to keep the game's own starting settings. -->
+	<ColonyDefaults_ApplyPlaySettingsTip>Новые игры начинаются с этими игровыми настройками — кнопками в правом нижнем углу карты. Отключите, чтобы оставить стартовые настройки игры.</ColonyDefaults_ApplyPlaySettingsTip>
+	<!-- EN: Quest reward defaults -->
+	<ColonyDefaults_ApplyQuestRewards>Настройки наград за задания по умолчанию</ColonyDefaults_ApplyQuestRewards>
+	<!-- EN: Adds a Set as default button to the quest reward preferences window, and applies the saved Accept goodwill and Accept honor choices to factions in future games. Turn it off to keep the game's own choices; your saved default is kept. -->
+	<ColonyDefaults_ApplyQuestRewardsTip>Добавляет кнопку «Сделать по умолчанию» в окно настроек наград за задания и применяет сохранённые варианты «Принимать добрую волю» и «Принимать честь» к фракциям в будущих играх. Отключите, чтобы оставить выбор игры; сохранённое значение по умолчанию сохранится.</ColonyDefaults_ApplyQuestRewardsTip>
+	<!-- EN: Default schedule for new colonists -->
+	<ColonyDefaults_ApplySchedule>Расписание по умолчанию для новых колонистов</ColonyDefaults_ApplySchedule>
+	<!-- EN: Adds a default button beside each pawn's copy and paste buttons on the Schedule tab (or beside the settings button on UI Rethemed - Schedule's title bar). Use it to make a pawn's schedule the default, or to load the default onto pawns; every pawn that joins your colony afterwards starts with it. Slaves can have a separate default; slaves without one get the colonist default. Defaults are shared across all your colonies. -->
+	<ColonyDefaults_ApplyScheduleTip>Добавляет кнопку значения по умолчанию рядом с кнопками копирования и вставки у каждой пешки на вкладке «Расписание» (или рядом с кнопкой настроек в заголовке UI Rethemed - Schedule). Используйте её, чтобы сделать расписание пешки значением по умолчанию или загрузить значение по умолчанию на пешек; каждая пешка, присоединяющаяся к колонии после этого, начнёт с ним. Для рабов может быть отдельное значение по умолчанию; рабы без него получают значение по умолчанию для колониста. Значения по умолчанию общие для всех ваших колоний.</ColonyDefaults_ApplyScheduleTip>
+	<!-- EN: Self-tend for new colonists -->
+	<ColonyDefaults_ApplySelfTend>Самолечение для новых колонистов</ColonyDefaults_ApplySelfTend>
+	<!-- EN: Turns on self-tend for colonists and slaves who join with at least this Medicine skill. Pawns who can't doctor are left as they are. -->
+	<ColonyDefaults_ApplySelfTendTip>Включает самолечение колонистам и рабам, которые присоединяются с навыком «Медицина» не ниже указанного. Пешки, не умеющие лечить, остаются как есть.</ColonyDefaults_ApplySelfTendTip>
+	<!-- EN: Storyteller and difficulty defaults -->
+	<ColonyDefaults_ApplyStoryteller>Настройки рассказчика и сложности по умолчанию</ColonyDefaults_ApplyStoryteller>
+	<!-- EN: Adds a Set as default button to the storyteller page when starting a new game, and fills in the saved storyteller, difficulty (custom settings included) and reload-anytime or commitment mode the next time you start a colony. Turn it off to keep the game's own choices; your saved default is kept. -->
+	<ColonyDefaults_ApplyStorytellerTip>Добавляет кнопку «Сделать по умолчанию» на страницу рассказчика при запуске новой игры и заполняет сохранённые рассказчика, сложность (включая пользовательские настройки) и режим «перезагрузка в любое время» или «обязательство» при следующем запуске колонии. Отключите, чтобы оставить выбор игры; сохранённое значение по умолчанию сохранится.</ColonyDefaults_ApplyStorytellerTip>
+	<!-- EN: Cooler and heater temperatures -->
+	<ColonyDefaults_ApplyTemperatures>Температуры охладителей и обогревателей</ColonyDefaults_ApplyTemperatures>
+	<!-- EN: Newly built coolers and heaters start at these target temperatures. Reinstalled ones keep their own. -->
+	<ColonyDefaults_ApplyTemperaturesTip>Новые охладители и обогреватели начинают с этими целевыми температурами. Переустановленные сохраняют свои.</ColonyDefaults_ApplyTemperaturesTip>
+	<!-- EN: Default work priorities for new colonists -->
+	<ColonyDefaults_ApplyWorkPriorities>Приоритеты работы по умолчанию для новых колонистов</ColonyDefaults_ApplyWorkPriorities>
+	<!-- EN: Adds a default button beside each pawn's copy and paste buttons on the Work tab (or beside the settings button on UI Rethemed - Work's title bar). Use it to make a pawn's work priorities the default, or to load the default onto pawns; every colonist or slave who joins your colony afterwards starts with them. Jobs a pawn can't do are left as they are. Slaves can have a separate default; slaves without one get the colonist default. Defaults are shared across all your colonies. -->
+	<ColonyDefaults_ApplyWorkPrioritiesTip>Добавляет кнопку значения по умолчанию рядом с кнопками копирования и вставки у каждой пешки на вкладке «Работа» (или рядом с кнопкой настроек в заголовке UI Rethemed - Work). Используйте её, чтобы сделать приоритеты работы пешки значением по умолчанию или загрузить значение по умолчанию на пешек; каждый колонист или раб, присоединяющийся к колонии после этого, начнёт с ними. Работы, недоступные пешке, остаются как есть. Для рабов может быть отдельное значение по умолчанию; рабы без него получают значение по умолчанию для колониста. Значения по умолчанию общие для всех ваших колоний.</ColonyDefaults_ApplyWorkPrioritiesTip>
+	<!-- EN: World generation defaults -->
+	<ColonyDefaults_ApplyWorld>Настройки генерации мира по умолчанию</ColonyDefaults_ApplyWorld>
+	<!-- EN: Adds a Set as default button to the world generation page, and fills in the saved planet settings, factions, map size and starting season the next time you start a colony. The world seed is never saved. Turn it off to keep the game's own choices; your saved default is kept. -->
+	<ColonyDefaults_ApplyWorldTip>Добавляет кнопку «Сделать по умолчанию» на страницу генерации мира и заполняет сохранённые настройки планеты, фракции, размер карты и стартовый сезон при следующем запуске колонии. Сид мира никогда не сохраняется. Отключите, чтобы оставить выбор игры; сохранённое значение по умолчанию сохранится.</ColonyDefaults_ApplyWorldTip>
+	<!-- EN: Saved {0} allowed areas as the default for new maps. -->
+	<ColonyDefaults_AreaDefaultsSaved>Сохранено разрешённых зон: {0}. Они станут значением по умолчанию для новых карт.</ColonyDefaults_AreaDefaultsSaved>
+	<!-- EN: {0} now has the default assignments. -->
+	<ColonyDefaults_AssignmentsLoaded>Пешка {0} теперь имеет назначения по умолчанию.</ColonyDefaults_AssignmentsLoaded>
+	<!-- EN: {0}'s assignments are now the default for {1}. -->
+	<ColonyDefaults_AssignmentsSet>Назначения пешки {0} теперь являются значением по умолчанию для {1}.</ColonyDefaults_AssignmentsSet>
+	<!-- EN: The default assignments (hostility response, medical care, policies and carried items) for pawns that join the colony. Click to set this pawn's assignments as the default, load the default onto this pawn, or clear it. -->
+	<ColonyDefaults_AssignmentsTip>Назначения по умолчанию (реакция на враждебность, медицинская помощь, политики и переносимые предметы) для пешек, присоединяющихся к колонии. Нажмите, чтобы сделать назначения этой пешки значением по умолчанию, загрузить значение по умолчанию на эту пешку или очистить его.</ColonyDefaults_AssignmentsTip>
+	<!-- EN: Default assignments -->
+	<ColonyDefaults_AssignmentsTitle>Назначения по умолчанию</ColonyDefaults_AssignmentsTitle>
+	<!-- EN: The assignments every pawn who joins your colony starts with. Set them from a pawn, load them onto everyone, or clear them. -->
+	<ColonyDefaults_AssignmentsWindowTip>Назначения, с которыми начинает каждая пешка, присоединяющаяся к вашей колонии. Задайте их от пешки, загрузите на всех или очистите.</ColonyDefaults_AssignmentsWindowTip>
+	<!-- EN: Auto home area -->
+	<ColonyDefaults_AutoHomeArea>Автоматическая домашняя зона</ColonyDefaults_AutoHomeArea>
+	<!-- EN: Expand the home area automatically around new buildings. -->
+	<ColonyDefaults_AutoHomeAreaTip>Автоматически расширять домашнюю зону вокруг новых построек.</ColonyDefaults_AutoHomeAreaTip>
+	<!-- EN: Auto rebuild -->
+	<ColonyDefaults_AutoRebuild>Автоматическое восстановление</ColonyDefaults_AutoRebuild>
+	<!-- EN: Rebuild destroyed buildings automatically. -->
+	<ColonyDefaults_AutoRebuildTip>Автоматически восстанавливать разрушенные постройки.</ColonyDefaults_AutoRebuildTip>
+	<!-- EN: Saved as the default for new bills. -->
+	<ColonyDefaults_BillDefaultsSaved>Сохранено как значение по умолчанию для новых заданий.</ColonyDefaults_BillDefaultsSaved>
+	<!-- EN: Bill templates -->
+	<ColonyDefaults_BillTemplates>Шаблоны заданий</ColonyDefaults_BillTemplates>
+	<!-- EN: Bill templates: save this bench's bills to use again, or load a saved set of bills. Templates are kept between games. -->
+	<ColonyDefaults_BillTemplatesTip>Шаблоны заданий: сохраните задания этого верстака для повторного использования или загрузите сохранённый набор заданий. Шаблоны сохраняются между играми.</ColonyDefaults_BillTemplatesTip>
+	<!-- EN: Choose a difficulty before saving it as the default. -->
+	<ColonyDefaults_ChooseDifficultyFirst>Сначала выберите сложность, прежде чем сохранять её как значение по умолчанию.</ColonyDefaults_ChooseDifficultyFirst>
+	<!-- EN: Clear -->
+	<ColonyDefaults_Clear>Очистить</ColonyDefaults_Clear>
+	<!-- EN: Clear colonist default -->
+	<ColonyDefaults_ClearColonistDefault>Очистить значение по умолчанию для колониста</ColonyDefaults_ClearColonistDefault>
+	<!-- EN: Clear saved default -->
+	<ColonyDefaults_ClearSaved>Очистить сохранённое значение по умолчанию</ColonyDefaults_ClearSaved>
+	<!-- EN: Clear slave default -->
+	<ColonyDefaults_ClearSlaveDefault>Очистить значение по умолчанию для раба</ColonyDefaults_ClearSlaveDefault>
+	<!-- EN: Forget the saved default. Pawns and games already set up keep what they have. -->
+	<ColonyDefaults_ClearTip>Забыть сохранённое значение по умолчанию. Пешки и игры, уже настроенные, сохранят свои значения.</ColonyDefaults_ClearTip>
+	<!-- EN: Colonist default -->
+	<ColonyDefaults_ColonistDefault>Значение по умолчанию для колониста</ColonyDefaults_ColonistDefault>
+	<!-- EN: Colony -->
+	<ColonyDefaults_ColonySection>Колония</ColonyDefaults_ColonySection>
+	<!-- EN: Coolers -->
+	<ColonyDefaults_CoolerTemperature>Охладители</ColonyDefaults_CoolerTemperature>
+	<!-- EN: Plant -->
+	<ColonyDefaults_DefaultPlant>Растение</ColonyDefaults_DefaultPlant>
+	<!-- EN: The plant new growing zones start with. -->
+	<ColonyDefaults_DefaultPlantTip>Растение, с которого начинают новые зоны выращивания.</ColonyDefaults_DefaultPlantTip>
+	<!-- EN: Delete -->
+	<ColonyDefaults_Delete>Удалить</ColonyDefaults_Delete>
+	<!-- EN: Bill templates button on the bills tab -->
+	<ColonyDefaults_EnableBillTemplates>Кнопка шаблонов заданий на вкладке заданий</ColonyDefaults_EnableBillTemplates>
+	<!-- EN: Adds a small button beside the paste button on every workbench's bills tab. Use it to save the bench's bills as a named template, and to load a template onto any bench, in this game or a later one. -->
+	<ColonyDefaults_EnableBillTemplatesTip>Добавляет небольшую кнопку рядом с кнопкой вставки на вкладке заданий каждого верстака. Используйте её, чтобы сохранить задания верстака как именованный шаблон и загрузить шаблон на любой верстак — в этой игре или в следующей.</ColonyDefaults_EnableBillTemplatesTip>
+	<!-- EN: Forage spot templates button -->
+	<ColonyDefaults_EnableForageTemplates>Кнопка шаблонов мест сбора</ColonyDefaults_EnableForageTemplates>
+	<!-- EN: Needs Automatic Foraging, which adds forage spots. -->
+	<ColonyDefaults_EnableForageTemplatesNeedsMod>Требуется Automatic Foraging, который добавляет места сбора.</ColonyDefaults_EnableForageTemplatesNeedsMod>
+	<!-- EN: Adds a Forage spot templates button beside the copy and paste settings buttons of every forage spot. Use it to save a spot's plants, repeat mode and counts, gather radius and where it stores what it gathers as a named template, and to load a template onto every selected forage spot, in this game or a later one. -->
+	<ColonyDefaults_EnableForageTemplatesTip>Добавляет кнопку «Шаблоны мест сбора» рядом с кнопками копирования и вставки настроек каждого места сбора. Используйте её, чтобы сохранить растения места, режим повтора и количества, радиус сбора и место хранения собранного как именованный шаблон и загрузить шаблон на каждое выбранное место сбора — в этой игре или в следующей.</ColonyDefaults_EnableForageTemplatesTip>
+	<!-- EN: Policy templates button in the policy windows -->
+	<ColonyDefaults_EnablePolicyTemplates>Кнопка шаблонов политик в окнах политик</ColonyDefaults_EnablePolicyTemplates>
+	<!-- EN: Adds a Templates button under the policy list in the apparel, food, drug and reading policy windows. Use it to save a policy as a named template, and to load a template as a new policy, in this game or a later one. -->
+	<ColonyDefaults_EnablePolicyTemplatesTip>Добавляет кнопку «Шаблоны» под списком политик в окнах политик одежды, еды, наркотиков и чтения. Используйте её, чтобы сохранить политику как именованный шаблон и загрузить шаблон как новую политику — в этой игре или в следующей.</ColonyDefaults_EnablePolicyTemplatesTip>
+	<!-- EN: Storage templates button on stockpiles and shelves -->
+	<ColonyDefaults_EnableStorageTemplates>Кнопка шаблонов хранения на складах и полках</ColonyDefaults_EnableStorageTemplates>
+	<!-- EN: Adds a Storage templates button beside the copy and paste settings buttons of every stockpile and storage building. Use it to save the allowed items and priority as a named template, and to load a template onto every selected stockpile or building, in this game or a later one. -->
+	<ColonyDefaults_EnableStorageTemplatesTip>Добавляет кнопку «Шаблоны хранения» рядом с кнопками копирования и вставки настроек каждого склада и хранилища. Используйте её, чтобы сохранить разрешённые предметы и приоритет как именованный шаблон и загрузить шаблон на каждый выбранный склад или постройку — в этой игре или в следующей.</ColonyDefaults_EnableStorageTemplatesTip>
+	<!-- EN: Surgery templates button on the operations tab -->
+	<ColonyDefaults_EnableSurgeryTemplates>Кнопка шаблонов операций на вкладке операций</ColonyDefaults_EnableSurgeryTemplates>
+	<!-- EN: Adds a small button beside Add bill on a pawn's operations tab. Use it to save the pawn's queued operations as a named template, and to load a template onto any pawn, in this game or a later one. -->
+	<ColonyDefaults_EnableSurgeryTemplatesTip>Добавляет небольшую кнопку рядом с «Добавить задание» на вкладке операций пешки. Используйте её, чтобы сохранить поставленные в очередь операции пешки как именованный шаблон и загрузить шаблон на любую пешку — в этой игре или в следующей.</ColonyDefaults_EnableSurgeryTemplatesTip>
+	<!-- EN: new colonists -->
+	<ColonyDefaults_ForColonists>новые колонисты</ColonyDefaults_ForColonists>
+	<!-- EN: new slaves -->
+	<ColonyDefaults_ForSlaves>новые рабы</ColonyDefaults_ForSlaves>
+	<!-- EN: Load {0} ({1} of {2} plants grow here) -->
+	<ColonyDefaults_ForageTemplateLoad>Загрузить {0} (растений растёт здесь: {1} из {2})</ColonyDefaults_ForageTemplateLoad>
+	<!-- EN: Loaded the forage spot template "{0}". -->
+	<ColonyDefaults_ForageTemplateLoaded>Загружен шаблон места сбора «{0}».</ColonyDefaults_ForageTemplateLoaded>
+	<!-- EN: none of its plants grow here -->
+	<ColonyDefaults_ForageTemplateNoneHere>ни одно из его растений здесь не растёт</ColonyDefaults_ForageTemplateNoneHere>
+	<!-- EN: {0} (forage spot, {1} plants) -->
+	<ColonyDefaults_ForageTemplateRow>{0} (место сбора, растений: {1})</ColonyDefaults_ForageTemplateRow>
+	<!-- EN: Save these settings as a template... -->
+	<ColonyDefaults_ForageTemplateSave>Сохранить эти настройки как шаблон...</ColonyDefaults_ForageTemplateSave>
+	<!-- EN: Saved the forage spot template "{0}". -->
+	<ColonyDefaults_ForageTemplateSaved>Сохранён шаблон места сбора «{0}».</ColonyDefaults_ForageTemplateSaved>
+	<!-- EN: {0} of its plants don't grow here and were skipped. -->
+	<ColonyDefaults_ForageTemplateSkipped>Растений из него не растёт здесь: {0}. Они пропущены.</ColonyDefaults_ForageTemplateSkipped>
+	<!-- EN: Forage spot templates -->
+	<ColonyDefaults_ForageTemplates>Шаблоны мест сбора</ColonyDefaults_ForageTemplates>
+	<!-- EN: Save this forage spot's settings (plants, repeat mode and counts, gather radius and where it stores what it gathers) as a template, or load a saved template onto every selected forage spot. Plants that don't grow on this map are skipped, and stockpiles are matched by name. Templates are kept between games. -->
+	<ColonyDefaults_ForageTemplatesTip>Сохраните настройки этого места сбора (растения, режим повтора и количества, радиус сбора и место хранения собранного) как шаблон или загрузите сохранённый шаблон на каждое выбранное место сбора. Растения, не растущие на этой карте, пропускаются, а склады сопоставляются по названию. Шаблоны сохраняются между играми.</ColonyDefaults_ForageTemplatesTip>
+	<!-- EN: Game's choice -->
+	<ColonyDefaults_GameChoice>Выбор игры</ColonyDefaults_GameChoice>
+	<!-- EN: Heaters -->
+	<ColonyDefaults_HeaterTemperature>Обогреватели</ColonyDefaults_HeaterTemperature>
+	<!-- EN: Loaded the default onto {0} pawns. -->
+	<ColonyDefaults_LoadedAll>Значение по умолчанию загружено на пешек: {0}.</ColonyDefaults_LoadedAll>
+	<!-- EN: Manual work priorities -->
+	<ColonyDefaults_ManualPriorities>Ручные приоритеты работы</ColonyDefaults_ManualPriorities>
+	<!-- EN: Start the Work tab with numbered priorities instead of checkboxes. -->
+	<ColonyDefaults_ManualPrioritiesTip>Начинать вкладку «Работа» с числовыми приоритетами вместо флажков.</ColonyDefaults_ManualPrioritiesTip>
+	<!-- EN: This pawn matches the default. -->
+	<ColonyDefaults_MatchesTip>Эта пешка соответствует значению по умолчанию.</ColonyDefaults_MatchesTip>
+	<!-- EN: Saved these medical care levels as the default for new games. -->
+	<ColonyDefaults_MedicalDefaultsSaved>Эти уровни медицинской помощи сохранены как значение по умолчанию для новых игр.</ColonyDefaults_MedicalDefaultsSaved>
+	<!-- EN: Clear default -->
+	<ColonyDefaults_MenuClear>Очистить значение по умолчанию</ColonyDefaults_MenuClear>
+	<!-- EN: Clear slave default -->
+	<ColonyDefaults_MenuClearSlave>Очистить значение по умолчанию для раба</ColonyDefaults_MenuClearSlave>
+	<!-- EN: Load default -->
+	<ColonyDefaults_MenuLoad>Загрузить значение по умолчанию</ColonyDefaults_MenuLoad>
+	<!-- EN: Load default onto all colonists -->
+	<ColonyDefaults_MenuLoadAll>Загрузить значение по умолчанию на всех колонистов</ColonyDefaults_MenuLoadAll>
+	<!-- EN: Load slave default onto all slaves -->
+	<ColonyDefaults_MenuLoadAllSlave>Загрузить значение по умолчанию для раба на всех рабов</ColonyDefaults_MenuLoadAllSlave>
+	<!-- EN: Load slave default -->
+	<ColonyDefaults_MenuLoadSlave>Загрузить значение по умолчанию для раба</ColonyDefaults_MenuLoadSlave>
+	<!-- EN: Set as default -->
+	<ColonyDefaults_MenuSet>Сделать по умолчанию</ColonyDefaults_MenuSet>
+	<!-- EN: Set default from... -->
+	<ColonyDefaults_MenuSetFrom>Задать значение по умолчанию от...</ColonyDefaults_MenuSetFrom>
+	<!-- EN: Set slave default from... -->
+	<ColonyDefaults_MenuSetFromSlave>Задать значение по умолчанию для раба от...</ColonyDefaults_MenuSetFromSlave>
+	<!-- EN: Set as slave default -->
+	<ColonyDefaults_MenuSetSlave>Сделать значением по умолчанию для раба</ColonyDefaults_MenuSetSlave>
+	<!-- EN: Colony Defaults -->
+	<ColonyDefaults_ModName>Colony Defaults</ColonyDefaults_ModName>
+	<!-- EN: New colonists -->
+	<ColonyDefaults_NewColonistsSection>Новые колонисты</ColonyDefaults_NewColonistsSection>
+	<!-- EN: replaces {0} -->
+	<ColonyDefaults_NewFactionReplaces>заменяет {0}</ColonyDefaults_NewFactionReplaces>
+	<!-- EN: Add {0} to default -->
+	<ColonyDefaults_NewFactionsAdd>Добавить {0} в значение по умолчанию</ColonyDefaults_NewFactionsAdd>
+	<!-- EN: New factions added to this world and your default. -->
+	<ColonyDefaults_NewFactionsAdded>Новые фракции добавлены в этот мир и в ваше значение по умолчанию.</ColonyDefaults_NewFactionsAdded>
+	<!-- EN: These factions have been added to the game since you saved your default world settings. Ticked factions are added to this world and to your default. Factions left unticked won't be offered again. -->
+	<ColonyDefaults_NewFactionsIntro>Эти фракции были добавлены в игру с тех пор, как вы сохранили настройки мира по умолчанию. Отмеченные фракции будут добавлены в этот мир и в значение по умолчанию. Неотмеченные фракции больше не будут предложены.</ColonyDefaults_NewFactionsIntro>
+	<!-- EN: Ask me next time -->
+	<ColonyDefaults_NewFactionsLater>Спросить в следующий раз</ColonyDefaults_NewFactionsLater>
+	<!-- EN: Your default world settings don't record which factions were available when they were saved. These are all the factions your default doesn't include. Tick any you want to add to this world and to your default. Factions left unticked won't be offered again. -->
+	<ColonyDefaults_NewFactionsLegacy>Ваши настройки мира по умолчанию не записывают, какие фракции были доступны при их сохранении. Ниже перечислены все фракции, не входящие в значение по умолчанию. Отметьте те, которые хотите добавить в этот мир и в значение по умолчанию. Неотмеченные фракции больше не будут предложены.</ColonyDefaults_NewFactionsLegacy>
+	<!-- EN: A world can have at most {0} factions. Untick another faction first. -->
+	<ColonyDefaults_NewFactionsLimit>В мире может быть не более {0} фракций. Сначала снимите отметку с другой фракции.</ColonyDefaults_NewFactionsLimit>
+	<!-- EN: Don't add any -->
+	<ColonyDefaults_NewFactionsSkip>Ничего не добавлять</ColonyDefaults_NewFactionsSkip>
+	<!-- EN: New factions -->
+	<ColonyDefaults_NewFactionsTitle>Новые фракции</ColonyDefaults_NewFactionsTitle>
+	<!-- EN: Saved as the default for new games. -->
+	<ColonyDefaults_NewGameDefaultsSaved>Сохранено как значение по умолчанию для новых игр.</ColonyDefaults_NewGameDefaultsSaved>
+	<!-- EN: New games -->
+	<ColonyDefaults_NewGamesSection>Новые игры</ColonyDefaults_NewGamesSection>
+	<!-- EN: no colonists -->
+	<ColonyDefaults_NoColonists>нет колонистов</ColonyDefaults_NoColonists>
+	<!-- EN: no operations -->
+	<ColonyDefaults_NoOperations>нет операций</ColonyDefaults_NoOperations>
+	<!-- EN: no policy selected -->
+	<ColonyDefaults_NoPolicySelected>политика не выбрана</ColonyDefaults_NoPolicySelected>
+	<!-- EN: no slaves -->
+	<ColonyDefaults_NoSlaves>нет рабов</ColonyDefaults_NoSlaves>
+	<!-- EN: none -->
+	<ColonyDefaults_NotSaved>нет</ColonyDefaults_NotSaved>
+	<!-- EN: no default set -->
+	<ColonyDefaults_NotSet>значение по умолчанию не задано</ColonyDefaults_NotSet>
+	<!-- EN: Nothing saved yet. -->
+	<ColonyDefaults_NothingSaved>Пока ничего не сохранено.</ColonyDefaults_NothingSaved>
+	<!-- EN: {0} of {1} on -->
+	<ColonyDefaults_OnSummary>Включено: {0} из {1}</ColonyDefaults_OnSummary>
+	<!-- EN: Load {0} as a new policy -->
+	<ColonyDefaults_PolicyTemplateLoad>Загрузить {0} как новую политику</ColonyDefaults_PolicyTemplateLoad>
+	<!-- EN: Added the policy "{0}". -->
+	<ColonyDefaults_PolicyTemplateLoaded>Добавлена политика «{0}».</ColonyDefaults_PolicyTemplateLoaded>
+	<!-- EN: {0} (apparel policy) -->
+	<ColonyDefaults_PolicyTemplateRow_ApparelPolicy>{0} (политика одежды)</ColonyDefaults_PolicyTemplateRow_ApparelPolicy>
+	<!-- EN: {0} (drug policy) -->
+	<ColonyDefaults_PolicyTemplateRow_DrugPolicy>{0} (политика наркотиков)</ColonyDefaults_PolicyTemplateRow_DrugPolicy>
+	<!-- EN: {0} (food policy) -->
+	<ColonyDefaults_PolicyTemplateRow_FoodPolicy>{0} (политика еды)</ColonyDefaults_PolicyTemplateRow_FoodPolicy>
+	<!-- EN: {0} (reading policy) -->
+	<ColonyDefaults_PolicyTemplateRow_ReadingPolicy>{0} (политика чтения)</ColonyDefaults_PolicyTemplateRow_ReadingPolicy>
+	<!-- EN: Save {0} as a template... -->
+	<ColonyDefaults_PolicyTemplateSave>Сохранить {0} как шаблон...</ColonyDefaults_PolicyTemplateSave>
+	<!-- EN: Saved {0} as the template "{1}". -->
+	<ColonyDefaults_PolicyTemplateSaved>Сохранено {0} как шаблон «{1}».</ColonyDefaults_PolicyTemplateSaved>
+	<!-- EN: Policy templates: save the selected policy to use again, or load a saved policy as a new one. Templates are kept between games. -->
+	<ColonyDefaults_PolicyTemplatesTip>Шаблоны политик: сохраните выбранную политику для повторного использования или загрузите сохранённую политику как новую. Шаблоны сохраняются между играми.</ColonyDefaults_PolicyTemplatesTip>
+	<!-- EN: Saved quest reward preferences as the default for future games. -->
+	<ColonyDefaults_QuestRewardDefaultsSaved>Настройки наград за задания сохранены как значение по умолчанию для будущих игр.</ColonyDefaults_QuestRewardDefaultsSaved>
+	<!-- EN: saved -->
+	<ColonyDefaults_Saved>сохранено</ColonyDefaults_Saved>
+	<!-- EN: Saved default -->
+	<ColonyDefaults_SavedDefault>Сохранённое значение по умолчанию</ColonyDefaults_SavedDefault>
+	<!-- EN: {0} saved -->
+	<ColonyDefaults_SavedSummary>Сохранено: {0}</ColonyDefaults_SavedSummary>
+	<!-- EN: {0} now has the default schedule. -->
+	<ColonyDefaults_ScheduleLoaded>Пешка {0} теперь имеет расписание по умолчанию.</ColonyDefaults_ScheduleLoaded>
+	<!-- EN: {0}'s schedule is now the default for {1}. -->
+	<ColonyDefaults_ScheduleSet>Расписание пешки {0} теперь является значением по умолчанию для {1}.</ColonyDefaults_ScheduleSet>
+	<!-- EN: The default schedule for pawns that join the colony. Click to set this pawn's schedule as the default, load the default onto this pawn, or clear it. -->
+	<ColonyDefaults_ScheduleTip>Расписание по умолчанию для пешек, присоединяющихся к колонии. Нажмите, чтобы сделать расписание этой пешки значением по умолчанию, загрузить значение по умолчанию на эту пешку или очистить его.</ColonyDefaults_ScheduleTip>
+	<!-- EN: Default schedule -->
+	<ColonyDefaults_ScheduleTitle>Расписание по умолчанию</ColonyDefaults_ScheduleTitle>
+	<!-- EN: The schedule every pawn who joins your colony starts with. Set it from a pawn, load it onto everyone, or clear it. -->
+	<ColonyDefaults_ScheduleWindowTip>Расписание, с которым начинает каждая пешка, присоединяющаяся к вашей колонии. Задайте его от пешки, загрузите на всех или очистите.</ColonyDefaults_ScheduleWindowTip>
+	<!-- EN: Medicine skill needed -->
+	<ColonyDefaults_SelfTendSkill>Требуемый навык «Медицина»</ColonyDefaults_SelfTendSkill>
+	<!-- EN: The lowest Medicine skill at which a joining pawn gets self-tend. -->
+	<ColonyDefaults_SelfTendSkillTip>Минимальный навык «Медицина», при котором присоединяющаяся пешка получает самолечение.</ColonyDefaults_SelfTendSkillTip>
+	<!-- EN: Save the names and colors of these allowed areas. New home maps start with the same areas, empty and ready to draw. -->
+	<ColonyDefaults_SetAreaDefaultsTip>Сохранить названия и цвета этих разрешённых зон. Новые домашние карты начинаются с теми же зонами — пустыми и готовыми к рисованию.</ColonyDefaults_SetAreaDefaultsTip>
+	<!-- EN: Set as default -->
+	<ColonyDefaults_SetAsDefault>Сделать по умолчанию</ColonyDefaults_SetAsDefault>
+	<!-- EN: Save this bill's store mode, ingredient radius and allowed skill range as the default for new bills. A specific stockpile is saved as best stockpile. -->
+	<ColonyDefaults_SetBillDefaultsTip>Сохранить режим хранения этого задания, радиус поиска ингредиентов и разрешённый диапазон навыка как значение по умолчанию для новых заданий. Конкретный склад сохраняется как лучший склад.</ColonyDefaults_SetBillDefaultsTip>
+	<!-- EN: Save these medical care levels as the default for new games. -->
+	<ColonyDefaults_SetMedicalDefaultsTip>Сохранить эти уровни медицинской помощи как значение по умолчанию для новых игр.</ColonyDefaults_SetMedicalDefaultsTip>
+	<!-- EN: Save the current Accept goodwill and Accept honor choices by faction type and apply them when factions are created in future games. -->
+	<ColonyDefaults_SetQuestRewardDefaultsTip>Сохранить текущие варианты «Принимать добрую волю» и «Принимать честь» по типу фракции и применять их при создании фракций в будущих играх.</ColonyDefaults_SetQuestRewardDefaultsTip>
+	<!-- EN: Save the storyteller, difficulty (including custom difficulty settings) and reload-anytime or commitment mode as the default for new games. -->
+	<ColonyDefaults_SetStorytellerDefaultTip>Сохранить рассказчика, сложность (включая пользовательские настройки сложности) и режим «перезагрузка в любое время» или «обязательство» как значение по умолчанию для новых игр.</ColonyDefaults_SetStorytellerDefaultTip>
+	<!-- EN: Save planet coverage, rainfall, temperature, population, pollution, landmarks, factions, map size and starting season as the default for new games. The seed stays random. Factions added by mods later are offered when the world page opens. -->
+	<ColonyDefaults_SetWorldDefaultTip>Сохранить покрытие планеты, осадки, температуру, население, загрязнение, ориентиры, фракции, размер карты и стартовый сезон как значения по умолчанию для новых игр. Сид останется случайным. Фракции, добавленные модами позже, будут предложены при открытии страницы мира.</ColonyDefaults_SetWorldDefaultTip>
+	<!-- EN: Slave default -->
+	<ColonyDefaults_SlaveDefault>Значение по умолчанию для раба</ColonyDefaults_SlaveDefault>
+	<!-- EN: Slaves need the Ideology DLC. -->
+	<ColonyDefaults_SlaveDefaultNeedsIdeology>Для рабов требуется дополнение Ideology.</ColonyDefaults_SlaveDefaultNeedsIdeology>
+	<!-- EN: Slaves have their own default, so the menu here sets and loads the slave default. Slaves who join while no slave default is set get the colonist default. -->
+	<ColonyDefaults_SlaveTip>У рабов есть собственное значение по умолчанию, поэтому меню здесь задаёт и загружает значение по умолчанию для раба. Рабы, присоединяющиеся без заданного значения по умолчанию для раба, получают значение по умолчанию для колониста.</ColonyDefaults_SlaveTip>
+	<!-- EN: Load {0} -->
+	<ColonyDefaults_StorageTemplateLoad>Загрузить {0}</ColonyDefaults_StorageTemplateLoad>
+	<!-- EN: Loaded the storage template "{0}". -->
+	<ColonyDefaults_StorageTemplateLoaded>Загружен шаблон хранения «{0}».</ColonyDefaults_StorageTemplateLoaded>
+	<!-- EN: {0} (storage, {1} items) -->
+	<ColonyDefaults_StorageTemplateRow>{0} (хранение, предметов: {1})</ColonyDefaults_StorageTemplateRow>
+	<!-- EN: Save these settings as a template... -->
+	<ColonyDefaults_StorageTemplateSave>Сохранить эти настройки как шаблон...</ColonyDefaults_StorageTemplateSave>
+	<!-- EN: Saved the storage template "{0}". -->
+	<ColonyDefaults_StorageTemplateSaved>Сохранён шаблон хранения «{0}».</ColonyDefaults_StorageTemplateSaved>
+	<!-- EN: Storage templates -->
+	<ColonyDefaults_StorageTemplates>Шаблоны хранения</ColonyDefaults_StorageTemplates>
+	<!-- EN: Save these storage settings (allowed items and priority) as a template, or load a saved template onto every selected stockpile or storage building. Templates are kept between games. -->
+	<ColonyDefaults_StorageTemplatesTip>Сохраните эти настройки хранения (разрешённые предметы и приоритет) как шаблон или загрузите сохранённый шаблон на каждый выбранный склад или хранилище. Шаблоны сохраняются между играми.</ColonyDefaults_StorageTemplatesTip>
+	<!-- EN: none possible on this pawn -->
+	<ColonyDefaults_SurgeryNoneHere>на этой пешке невозможно</ColonyDefaults_SurgeryNoneHere>
+	<!-- EN: Load {0} ({1} of {2} operations) -->
+	<ColonyDefaults_SurgeryTemplateLoad>Загрузить {0} (операций: {1} из {2})</ColonyDefaults_SurgeryTemplateLoad>
+	<!-- EN: Added {0} operations from "{1}". -->
+	<ColonyDefaults_SurgeryTemplateLoaded>Добавлено операций из «{1}»: {0}.</ColonyDefaults_SurgeryTemplateLoaded>
+	<!-- EN: {0} ({1} operations) -->
+	<ColonyDefaults_SurgeryTemplateRow>{0} (операций: {1})</ColonyDefaults_SurgeryTemplateRow>
+	<!-- EN: Save these operations as a template... -->
+	<ColonyDefaults_SurgeryTemplateSave>Сохранить эти операции как шаблон...</ColonyDefaults_SurgeryTemplateSave>
+	<!-- EN: Saved {0} operations as the template "{1}". -->
+	<ColonyDefaults_SurgeryTemplateSaved>Сохранено операций: {0} как шаблон «{1}».</ColonyDefaults_SurgeryTemplateSaved>
+	<!-- EN: Surgery templates -->
+	<ColonyDefaults_SurgeryTemplates>Шаблоны операций</ColonyDefaults_SurgeryTemplates>
+	<!-- EN: Surgery templates: save this pawn's queued operations to use again, or load a saved set onto this pawn. Body parts are matched by name. Templates are kept between games. -->
+	<ColonyDefaults_SurgeryTemplatesTip>Шаблоны операций: сохраните поставленные в очередь операции этой пешки для повторного использования или загрузите сохранённый набор на эту пешку. Части тела сопоставляются по названию. Шаблоны сохраняются между играми.</ColonyDefaults_SurgeryTemplatesTip>
+	<!-- EN: The target temperature a newly built one starts at. -->
+	<ColonyDefaults_TemperatureTip>Целевая температура, с которой начинает новый.</ColonyDefaults_TemperatureTip>
+	<!-- EN: Delete a template... -->
+	<ColonyDefaults_TemplateDelete>Удалить шаблон...</ColonyDefaults_TemplateDelete>
+	<!-- EN: Delete the template "{0}"? This can't be undone. -->
+	<ColonyDefaults_TemplateDeleteConfirmAny>Удалить шаблон «{0}»? Это действие нельзя отменить.</ColonyDefaults_TemplateDeleteConfirmAny>
+	<!-- EN: bill limit reached -->
+	<ColonyDefaults_TemplateFull>достигнут лимит заданий</ColonyDefaults_TemplateFull>
+	<!-- EN: Load {0} ({1} of {2} bills) -->
+	<ColonyDefaults_TemplateLoad>Загрузить {0} (заданий: {1} из {2})</ColonyDefaults_TemplateLoad>
+	<!-- EN: Added {0} bills from "{1}". -->
+	<ColonyDefaults_TemplateLoaded>Добавлено заданий из «{1}»: {0}.</ColonyDefaults_TemplateLoaded>
+	<!-- EN: Template name -->
+	<ColonyDefaults_TemplateName>Название шаблона</ColonyDefaults_TemplateName>
+	<!-- EN: no bills -->
+	<ColonyDefaults_TemplateNoBills>нет заданий</ColonyDefaults_TemplateNoBills>
+	<!-- EN: No saved templates -->
+	<ColonyDefaults_TemplateNone>Нет сохранённых шаблонов</ColonyDefaults_TemplateNone>
+	<!-- EN: none can be made here -->
+	<ColonyDefaults_TemplateNoneHere>здесь ничего нельзя сделать</ColonyDefaults_TemplateNoneHere>
+	<!-- EN: A template called "{0}" already exists. Replace it? -->
+	<ColonyDefaults_TemplateReplaceAny>Шаблон с названием «{0}» уже существует. Заменить его?</ColonyDefaults_TemplateReplaceAny>
+	<!-- EN: {0} ({1} bills) -->
+	<ColonyDefaults_TemplateRow>{0} (заданий: {1})</ColonyDefaults_TemplateRow>
+	<!-- EN: Save these bills as a template... -->
+	<ColonyDefaults_TemplateSave>Сохранить эти задания как шаблон...</ColonyDefaults_TemplateSave>
+	<!-- EN: Saved {1} bills as the template "{0}". -->
+	<ColonyDefaults_TemplateSaved>Сохранено заданий: {1} как шаблон «{0}».</ColonyDefaults_TemplateSaved>
+	<!-- EN: Skipped: {0}. -->
+	<ColonyDefaults_TemplateSkipped>Пропущено: {0}.</ColonyDefaults_TemplateSkipped>
+	<!-- EN: Templates -->
+	<ColonyDefaults_Templates>Шаблоны</ColonyDefaults_Templates>
+	<!-- EN: No templates saved yet. -->
+	<ColonyDefaults_TemplatesNone>Шаблоны ещё не сохранены.</ColonyDefaults_TemplatesNone>
+	<!-- EN: Templates -->
+	<ColonyDefaults_TemplatesSection>Шаблоны</ColonyDefaults_TemplatesSection>
+	<!-- EN: {0} now has the default work priorities. -->
+	<ColonyDefaults_WorkPrioritiesLoaded>Пешка {0} теперь имеет приоритеты работы по умолчанию.</ColonyDefaults_WorkPrioritiesLoaded>
+	<!-- EN: {0}'s work priorities are now the default for {1}. -->
+	<ColonyDefaults_WorkPrioritiesSet>Приоритеты работы пешки {0} теперь являются значением по умолчанию для {1}.</ColonyDefaults_WorkPrioritiesSet>
+	<!-- EN: The default work priorities for pawns that join the colony. Click to set this pawn's work priorities as the default, load the default onto this pawn, or clear it. -->
+	<ColonyDefaults_WorkPrioritiesTip>Приоритеты работы по умолчанию для пешек, присоединяющихся к колонии. Нажмите, чтобы сделать приоритеты работы этой пешки значением по умолчанию, загрузить значение по умолчанию на эту пешку или очистить его.</ColonyDefaults_WorkPrioritiesTip>
+	<!-- EN: Default work priorities -->
+	<ColonyDefaults_WorkPrioritiesTitle>Приоритеты работы по умолчанию</ColonyDefaults_WorkPrioritiesTitle>
+	<!-- EN: The work priorities every pawn who joins your colony starts with. Set them from a pawn, load them onto everyone, or clear them. -->
+	<ColonyDefaults_WorkPrioritiesWindowTip>Приоритеты работы, с которыми начинает каждая пешка, присоединяющаяся к вашей колонии. Задайте их от пешки, загрузите на всех или очистите.</ColonyDefaults_WorkPrioritiesWindowTip>
+</LanguageData>
