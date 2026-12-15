@@ -1,0 +1,1539 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ CONTAINMENT CONTRACT ━━━&lt;/color&gt;  Site: {DUNGEON} ({RANK}) Distance: roughly {TILES} tiles from your colony Guild fee: {SILVER} silver on completion  {FLAVOUR}  &lt;color=#888888&gt;This one is already open. What was in the front of it is standing on the ground outside, and the rest is still inside. Clear what has come out, then go in and finish it.&lt;/color&gt; -->
+	<IsekaiDungeons.Contract.Broken.Desc>&lt;color=#FFD700&gt;━━━ КОНТРАКТ НА СОДЕРЖАНИЕ ━━━&lt;/color&gt; Место: {DUNGEON} ({RANK}) Расстояние: примерно {TILES} клеток от вашей колонии Плата гильдии: {SILVER} серебра по завершении {FLAVOUR} &lt;color=#888888&gt;Эти уже открыты. То, что было в их передней части, стоит на земле снаружи, а остальное всё ещё внутри. Зачистите то, что вышло, затем войдите и закончите их.&lt;/color&gt;</IsekaiDungeons.Contract.Broken.Desc>
+	<!-- EN: [Guild] {RANK}-Rank Dungeon Break -->
+	<IsekaiDungeons.Contract.Broken.Letter.Label>[Гильдия] Прорыв подземелья ранга {RANK}</IsekaiDungeons.Contract.Broken.Letter.Label>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ ADVENTURER'S GUILD ━━━&lt;/color&gt;  A gate has broken open.  Site: {DUNGEON} Threat Level: {RANK} Fee: {SILVER} silver  &lt;color=#888888&gt;Nobody reached it in time. It is draining onto open ground and it will keep draining. Containment pays better than prevention, which is the Guild's way of admitting we should have paid more for the first contract.&lt;/color&gt;  &lt;color=#666666&gt;- Sent by the Adventurer's Guild&lt;/color&gt; -->
+	<IsekaiDungeons.Contract.Broken.Letter.Text>&lt;color=#FFD700&gt;━━━ ГИЛЬДИЯ АВАНТЮРИСТОВ ━━━&lt;/color&gt; Врата прорвались. Место: {DUNGEON} Уровень угрозы: {RANK} Плата: {SILVER} серебра &lt;color=#888888&gt;Никто не добрался вовремя. Они истекают на открытую землю и будут продолжать истекать. Содержимое платит лучше предотвращения — это способ Гильдии признать, что мы должны были заплатить больше за первый контракт.&lt;/color&gt; &lt;color=#666666&gt;- Отправлено Гильдией Авантюристов&lt;/color&gt;</IsekaiDungeons.Contract.Broken.Letter.Text>
+	<!-- EN: [Guild] {RANK}-Rank Break: {DUNGEON} -->
+	<IsekaiDungeons.Contract.Broken.Title>[Гильдия] Прорыв ранга {RANK}: {DUNGEON}</IsekaiDungeons.Contract.Broken.Title>
+	<!-- EN: [Guild] {RANK}-Rank Gate Has Broken -->
+	<IsekaiDungeons.Contract.Converted.Letter.Label>[Гильдия] Врата ранга {RANK} прорвались</IsekaiDungeons.Contract.Converted.Letter.Label>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ ADVENTURER'S GUILD ━━━&lt;/color&gt;  The contract expired. The gate did not.  Site: {DUNGEON} Threat Level: {RANK}  &lt;color=#888888&gt;It has torn itself open and is emptying onto the ground around it. The contract has been reissued as containment work, at a higher fee, on the same tile.&lt;/color&gt;  &lt;color=#666666&gt;- Sent by the Adventurer's Guild&lt;/color&gt; -->
+	<IsekaiDungeons.Contract.Converted.Letter.Text>&lt;color=#FFD700&gt;━━━ ГИЛЬДИЯ АВАНТЮРИСТОВ ━━━&lt;/color&gt; Контракт истёк. Врата — нет. Место: {DUNGEON} Уровень угрозы: {RANK} &lt;color=#888888&gt;Они разорвали себя открытыми и выплёскиваются на землю вокруг себя. Контракт переиздан как работа по содержанию, за более высокую плату, на той же клетке.&lt;/color&gt; &lt;color=#666666&gt;- Отправлено Гильдией Авантюристов&lt;/color&gt;</IsekaiDungeons.Contract.Converted.Letter.Text>
+	<!-- EN: Guild payment received -->
+	<IsekaiDungeons.Contract.Fee.Label>Плата гильдии получена</IsekaiDungeons.Contract.Fee.Label>
+	<!-- EN: The Adventurer's Guild has settled its account for the {RANK}-Rank dungeon contract: {SILVER} silver, delivered by pod. -->
+	<IsekaiDungeons.Contract.Fee.Text>Гильдия Авантюристов рассчиталась за контракт подземелья ранга {RANK}: {SILVER} серебра, доставлено капсулой.</IsekaiDungeons.Contract.Fee.Text>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ DUNGEON CONTRACT ━━━&lt;/color&gt;  Site: {DUNGEON} ({RANK}) Distance: roughly {TILES} tiles from your colony Guild fee: {SILVER} silver on completion  {FLAVOUR}  &lt;color=#888888&gt;The gate is intact and its countdown is running. Reach it, go in, and put down whatever is holding the deepest room. Everything you carry out is yours; the fee is the Guild's, for the paperwork.&lt;/color&gt;  &lt;color=#999999&gt;If nobody takes this contract, the gate will open on its own terms instead of ours.&lt;/color&gt; -->
+	<IsekaiDungeons.Contract.Located.Desc>&lt;color=#FFD700&gt;━━━ КОНТРАКТ ПОДЗЕМЕЛЬЯ ━━━&lt;/color&gt; Место: {DUNGEON} ({RANK}) Расстояние: примерно {TILES} клеток от вашей колонии Плата гильдии: {SILVER} серебра по завершении {FLAVOUR} &lt;color=#888888&gt;Врата целы, и их обратный отсчёт идёт. Дойдите до них, войдите внутрь и уложите то, что удерживает глубочайшую комнату. Всё, что вы вынесете, ваше; плата — Гильдии, за бумажную работу.&lt;/color&gt; &lt;color=#999999&gt;Если никто не возьмёт этот контракт, врата откроются на своих условиях вместо наших.&lt;/color&gt;</IsekaiDungeons.Contract.Located.Desc>
+	<!-- EN: [Guild] {RANK}-Rank Dungeon Located -->
+	<IsekaiDungeons.Contract.Located.Letter.Label>[Гильдия] Найдено подземелье ранга {RANK}</IsekaiDungeons.Contract.Located.Letter.Label>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ ADVENTURER'S GUILD ━━━&lt;/color&gt;  Our scouts have found a gate.  Site: {DUNGEON} Threat Level: {RANK} Fee: {SILVER} silver  &lt;color=#888888&gt;It is intact, which means it is still on a clock. Send a caravan to the marked tile and clear it before that clock runs out.&lt;/color&gt;  &lt;color=#666666&gt;- Sent by the Adventurer's Guild&lt;/color&gt; -->
+	<IsekaiDungeons.Contract.Located.Letter.Text>&lt;color=#FFD700&gt;━━━ ГИЛЬДИЯ АВАНТЮРИСТОВ ━━━&lt;/color&gt; Наши разведчики нашли врата. Место: {DUNGEON} Уровень угрозы: {RANK} Плата: {SILVER} серебра &lt;color=#888888&gt;Они целы, что значит: они всё ещё на часах. Отправьте караван на отмеченную клетку и зачистите их, прежде чем часы истечёт.&lt;/color&gt; &lt;color=#666666&gt;- Отправлено Гильдией Авантюристов&lt;/color&gt;</IsekaiDungeons.Contract.Located.Letter.Text>
+	<!-- EN: [Guild] {RANK}-Rank Dungeon: {DUNGEON} -->
+	<IsekaiDungeons.Contract.Located.Title>[Гильдия] Подземелье ранга {RANK}: {DUNGEON}</IsekaiDungeons.Contract.Located.Title>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ RESCUE CONTRACT ━━━&lt;/color&gt;  Site: {DUNGEON} ({RANK}) Holding: {FACTION} Distance: roughly {TILES} tiles from your colony Guild fee: {SILVER} silver on completion  {FLAVOUR}  &lt;color=#888888&gt;The gate opened on somebody's doorstep. They are still alive in there and they are still fighting, which will not be true for long. Get to the settlement, clear the ground, and finish the gate.&lt;/color&gt;  &lt;color=#999999&gt;{FACTION} will remember whether anyone came.&lt;/color&gt; -->
+	<IsekaiDungeons.Contract.Rescue.Desc>&lt;color=#FFD700&gt;━━━ КОНТРАКТ НА СПАСЕНИЕ ━━━&lt;/color&gt; Место: {DUNGEON} ({RANK}) Удержание: {FACTION} Расстояние: примерно {TILES} клеток от вашей колонии Плата гильдии: {SILVER} серебра по завершении {FLAVOUR} &lt;color=#888888&gt;Врата открылись у кого-то на пороге. Они всё ещё живы там внутри и всё ещё дерутся, что скоро перестанет быть правдой. Дойдите до поселения, зачистите землю и закончите врата.&lt;/color&gt; &lt;color=#999999&gt;{FACTION} запомнит, пришёл ли кто-нибудь.&lt;/color&gt;</IsekaiDungeons.Contract.Rescue.Desc>
+	<!-- EN: [Guild] {RANK}-Rank Break on {FACTION} Land -->
+	<IsekaiDungeons.Contract.Rescue.Letter.Label>[Гильдия] Прорыв ранга {RANK} на земле {FACTION}</IsekaiDungeons.Contract.Rescue.Letter.Label>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ ADVENTURER'S GUILD ━━━&lt;/color&gt;  A gate has broken open on inhabited ground.  Site: {DUNGEON} Threat Level: {RANK} Holding: {FACTION} Fee: {SILVER} silver  &lt;color=#888888&gt;They are holding, barely. Anyone close enough to help is being asked to help.&lt;/color&gt;  &lt;color=#666666&gt;- Sent by the Adventurer's Guild&lt;/color&gt; -->
+	<IsekaiDungeons.Contract.Rescue.Letter.Text>&lt;color=#FFD700&gt;━━━ ГИЛЬДИЯ АВАНТЮРИСТОВ ━━━&lt;/color&gt; Врата прорвались на населённой земле. Место: {DUNGEON} Уровень угрозы: {RANK} Удержание: {FACTION} Плата: {SILVER} серебра &lt;color=#888888&gt;Они держатся, едва ли. Всех, кто достаточно близок, чтобы помочь, просят помочь.&lt;/color&gt; &lt;color=#666666&gt;- Отправлено Гильдией Авантюристов&lt;/color&gt;</IsekaiDungeons.Contract.Rescue.Letter.Text>
+	<!-- EN: [Guild] {RANK}-Rank Rescue: {DUNGEON} -->
+	<IsekaiDungeons.Contract.Rescue.Title>[Гильдия] Спасение ранга {RANK}: {DUNGEON}</IsekaiDungeons.Contract.Rescue.Title>
+	<!-- EN: Hides the room behind it until opened, and stays open after. It does not keep anything in. -->
+	<IsekaiDungeons.Door.Inspect>Прячет комнату за ней, пока не откроется, и остаётся открытой после. Ничего не удерживает внутри.</IsekaiDungeons.Door.Inspect>
+	<!-- EN: {NAME} calls up your reflections. {COUNT} copies step out of the light around her. -->
+	<IsekaiDungeons.Elijah.MirrorPhase>{NAME} призывает ваши отражения. {COUNT} копий выходят из света вокруг неё.</IsekaiDungeons.Elijah.MirrorPhase>
+	<!-- EN: The heat hits first. This {RANK}-rank hollow glows from below, the stone is scorched black, and the air tastes of iron and ash. -->
+	<IsekaiDungeons.Env.Abyss.Flavor>Жар ударяет первым. Эта низина ранга {RANK} светится снизу, камень почернел от ожогов, а воздух на вкус как железо и пепел.</IsekaiDungeons.Env.Abyss.Flavor>
+	<!-- EN: pits -->
+	<IsekaiDungeons.Env.Abyss.RoomNoun>ямы</IsekaiDungeons.Env.Abyss.RoomNoun>
+	<!-- EN: The Abyss -->
+	<IsekaiDungeons.Env.Abyss.Subtitle>Бездна</IsekaiDungeons.Env.Abyss.Subtitle>
+	<!-- EN: Ash, to every edge of sight, and nothing growing in it. The {RANK}-rank gate opens onto a burned plain under a low red sky, and the shapes on it are not rocks. -->
+	<IsekaiDungeons.Env.Ashland.Flavor>Пепел до каждого края зрения, и ничто не растёт в нём. Врата ранга {RANK} открываются на сожжённую равнину под низким красным небом, и формы на ней — не камни.</IsekaiDungeons.Env.Ashland.Flavor>
+	<!-- EN: burn grounds -->
+	<IsekaiDungeons.Env.Ashland.RoomNoun>выгоревших земель</IsekaiDungeons.Env.Ashland.RoomNoun>
+	<!-- EN: Ashen Waste -->
+	<IsekaiDungeons.Env.Ashland.Subtitle>Пепельная пустыня</IsekaiDungeons.Env.Ashland.Subtitle>
+	<!-- EN: Your people step through into cold, unmoving air. The {RANK}-rank dungeon is a warren gnawed out of the rock, and every sound they make comes back a moment too late. -->
+	<IsekaiDungeons.Env.Cavern.Flavor>Ваши люди шагают внутрь в холодный неподвижный воздух. Подземелье ранга {RANK} — это лабиринт, сгрызенный из породы, и каждый их звук возвращается с опозданием на миг.</IsekaiDungeons.Env.Cavern.Flavor>
+	<!-- EN: chambers -->
+	<IsekaiDungeons.Env.Cavern.RoomNoun>покоев</IsekaiDungeons.Env.Cavern.RoomNoun>
+	<!-- EN: Cavern -->
+	<IsekaiDungeons.Env.Cavern.Subtitle>Пещера</IsekaiDungeons.Env.Cavern.Subtitle>
+	<!-- EN: Pale marble, painfully bright, running to every horizon at once. The {RANK}-rank gate opened onto somewhere that does not want people in it. -->
+	<IsekaiDungeons.Env.Celestial.Flavor>Бледный мрамор, болезненно яркий, идёт до каждого горизонта разом. Врата ранга {RANK} открылись туда, где людям не рады.</IsekaiDungeons.Env.Celestial.Flavor>
+	<!-- EN: reaches -->
+	<IsekaiDungeons.Env.Celestial.RoomNoun>просторов</IsekaiDungeons.Env.Celestial.RoomNoun>
+	<!-- EN: Pale Reach -->
+	<IsekaiDungeons.Env.Celestial.Subtitle>Бледная даль</IsekaiDungeons.Env.Celestial.Subtitle>
+	<!-- EN: Cut stone, laid deliberately, a very long time ago. Whoever built this {RANK}-rank place meant it to be sealed — and it was, until now. -->
+	<IsekaiDungeons.Env.Crypt.Flavor>Вырезанный камень, уложенный намеренно очень давно. Кто бы ни построил это место ранга {RANK}, он хотел его запечатать — и оно было запечатано, до сих пор.</IsekaiDungeons.Env.Crypt.Flavor>
+	<!-- EN: vaults -->
+	<IsekaiDungeons.Env.Crypt.RoomNoun>сводов</IsekaiDungeons.Env.Crypt.RoomNoun>
+	<!-- EN: Crypt -->
+	<IsekaiDungeons.Env.Crypt.Subtitle>Склеп</IsekaiDungeons.Env.Crypt.Subtitle>
+	<!-- EN: Flat steel plate and machine-scarred ground, stretching further than it has any right to. Nothing about this {RANK}-rank place was grown, and nothing in it is asleep. -->
+	<IsekaiDungeons.Env.Foundry.Flavor>Плоские стальные плиты и изрубцованная машинами земля тянутся дальше, чем имеют право. Ничто в этом месте ранга {RANK} не было выращено, и ничто в нём не спит.</IsekaiDungeons.Env.Foundry.Flavor>
+	<!-- EN: yards -->
+	<IsekaiDungeons.Env.Foundry.RoomNoun>дворов</IsekaiDungeons.Env.Foundry.RoomNoun>
+	<!-- EN: The Foundry -->
+	<IsekaiDungeons.Env.Foundry.Subtitle>Литейная</IsekaiDungeons.Env.Foundry.Subtitle>
+	<!-- EN: The walls of this {RANK}-rank tunnel are too smooth, and they are warm. Something chewed these passages, and it did not do it alone. -->
+	<IsekaiDungeons.Env.Hive.Flavor>Стены этого тоннеля ранга {RANK} слишком гладкие, и они тёплые. Что-то сгрызло эти проходы, и оно делало это не в одиночку.</IsekaiDungeons.Env.Hive.Flavor>
+	<!-- EN: galleries -->
+	<IsekaiDungeons.Env.Hive.RoomNoun>галерей</IsekaiDungeons.Env.Hive.RoomNoun>
+	<!-- EN: Hive -->
+	<IsekaiDungeons.Env.Hive.Subtitle>Улей</IsekaiDungeons.Env.Hive.Subtitle>
+	<!-- EN: Old stonework, most of it down. The {RANK}-rank gate opens onto a broken field of somebody's city, and whatever moved in after them is still in residence. -->
+	<IsekaiDungeons.Env.Ruins.Flavor>Старая каменная кладка, большая часть повалена. Врата ранга {RANK} открываются на разбитое поле когда-то чьего-то города, и что бы ни въехало после них, всё ещё проживает.</IsekaiDungeons.Env.Ruins.Flavor>
+	<!-- EN: ruin grounds -->
+	<IsekaiDungeons.Env.Ruins.RoomNoun>земель руин</IsekaiDungeons.Env.Ruins.RoomNoun>
+	<!-- EN: Broken Field -->
+	<IsekaiDungeons.Env.Ruins.Subtitle>Разбитое поле</IsekaiDungeons.Env.Ruins.Subtitle>
+	<!-- EN: Your people step through into a wind that was not there a second ago. The {RANK}-rank gate opens onto an ice plain with no walls and no horizon worth the name — and things are standing out on it, waiting. -->
+	<IsekaiDungeons.Env.Snowfield.Flavor>Ваши люди шагают внутрь в ветер, которого не было секунду назад. Врата ранга {RANK} открываются на ледяную равнину без стен и горизонта, достойного названия, — и существа стоят на ней, ожидая.</IsekaiDungeons.Env.Snowfield.Flavor>
+	<!-- EN: hunting grounds -->
+	<IsekaiDungeons.Env.Snowfield.RoomNoun>охотничьих угодий</IsekaiDungeons.Env.Snowfield.RoomNoun>
+	<!-- EN: Frozen Expanse -->
+	<IsekaiDungeons.Env.Snowfield.Subtitle>Замёрзшая даль</IsekaiDungeons.Env.Snowfield.Subtitle>
+	<!-- EN: Green, and far too loud. The {RANK}-rank gate opens onto open forest that has never been cut, and the things holding ground out there heard you arrive. -->
+	<IsekaiDungeons.Env.Verdant.Flavor>Зелёно, и слишком громко. Врата ранга {RANK} открываются на открытый лес, который никогда не рубили, и существа, удерживающие землю там снаружи, услышали ваше прибытие.</IsekaiDungeons.Env.Verdant.Flavor>
+	<!-- EN: thickets -->
+	<IsekaiDungeons.Env.Verdant.RoomNoun>заросли</IsekaiDungeons.Env.Verdant.RoomNoun>
+	<!-- EN: Overgrowth -->
+	<IsekaiDungeons.Env.Verdant.Subtitle>Чаща</IsekaiDungeons.Env.Verdant.Subtitle>
+	<!-- EN: Your people step through and there is nothing to step onto but black glass, running flat to every edge of sight. The {RANK}-rank gate did not open onto a place — it opened onto the hole where one used to be kept. Nothing here casts a shadow, and something out there is already moving. -->
+	<IsekaiDungeons.Env.Voidscape.Flavor>Ваши люди шагают внутрь, и ступить им не на что, кроме чёрного стекла, ровно идущего до каждого края зрения. Врата ранга {RANK} открылись не на место — они открылись на дыру там, где место когда-то содержали. Ничто здесь не отбрасывает тени, и что-то там снаружи уже движется.</IsekaiDungeons.Env.Voidscape.Flavor>
+	<!-- EN: reaches -->
+	<IsekaiDungeons.Env.Voidscape.RoomNoun>просторов</IsekaiDungeons.Env.Voidscape.RoomNoun>
+	<!-- EN: The Unmade -->
+	<IsekaiDungeons.Env.Voidscape.Subtitle>Несозданное</IsekaiDungeons.Env.Voidscape.Subtitle>
+	<!-- EN: Ambush! They were waiting in the dark. -->
+	<IsekaiDungeons.Event.Ambush.Sprung>Засада! Они ждали во тьме.</IsekaiDungeons.Event.Ambush.Sprung>
+	<!-- EN: One of them is far bigger than the rest. -->
+	<IsekaiDungeons.Event.Champion.Entered>Один из них гораздо крупнее остальных.</IsekaiDungeons.Event.Champion.Entered>
+	<!-- EN: A hoard — and something coiled on top of it. -->
+	<IsekaiDungeons.Event.GuardedHoard.Entered>Сокровищница — и что-то, свернувшееся на ней.</IsekaiDungeons.Event.GuardedHoard.Entered>
+	<!-- EN: The mana shivers — something is coming for it. -->
+	<IsekaiDungeons.Event.ManaSpring.Stirs>Мана дрожит: что-то идёт за ней.</IsekaiDungeons.Event.ManaSpring.Stirs>
+	<!-- EN: Another party is already here — and they have seen you. -->
+	<IsekaiDungeons.Event.RivalParty.Entered>Другая группа уже здесь — и они вас заметили.</IsekaiDungeons.Event.RivalParty.Entered>
+	<!-- EN: Survivor found -->
+	<IsekaiDungeons.Event.Survivor.Label>Найден выживший</IsekaiDungeons.Event.Survivor.Label>
+	<!-- EN: {PAWN} is alive in here — barely. Whoever they came in with is not.  Carry them out through the gate and they will owe you a life. -->
+	<IsekaiDungeons.Event.Survivor.Text>{PAWN} жив здесь — едва ли. Кто бы ни пришёл с ним, его нет. Вынесите его через врата — и он будет должен вам жизнь.</IsekaiDungeons.Event.Survivor.Text>
+	<!-- EN: Something clicks under the floor. -->
+	<IsekaiDungeons.Event.Trap.Triggered>Что-то щёлкает под полом.</IsekaiDungeons.Event.Trap.Triggered>
+	<!-- EN: Let this colonist clear the dungeon on their own.  While toggled on, they will hunt down every creature in the dungeon, walking into each den to wake it and putting down anything that refuses to wake. When nothing is left alive, the toggle switches itself off and they stand down — the hoard is yours to haul out.  Melee fighters charge; shooters walk to a firing position and shoot on their own. When food or rest runs low and nothing is awake, they stand down to eat from their inventory or sleep on the ground, then pick the sweep back up. Any order you give them yourself takes priority until it is finished. -->
+	<IsekaiDungeons.Gate.Autopilot.Desc>Позвольте этому колонисту зачищать подземелье самому. Пока включено, он будет выслеживать каждое существо в подземелье, входя в каждое логово, чтобы его разбудить, и укладывать всё, что отказывается просыпаться. Когда живого не останется, переключатель сам выключится, и они остановятся: сокровищницу вам предстоит вынести. Бойцы ближнего боя атакуют; стрелки идут на огневую позицию и стреляют сами. Когда еда или отдых подходят к концу, а никто не бодрствует, они останавливаются поесть из инвентаря или поспать на земле, затем возобновляют зачистку. Любой ваш приказ им самим имеет приоритет, пока не завершён.</IsekaiDungeons.Gate.Autopilot.Desc>
+	<!-- EN: Nothing is left alive in the dungeon. Auto-clear has switched itself off, and the party is standing down. -->
+	<IsekaiDungeons.Gate.Autopilot.Done>В подземелье не осталось живого. Автозачистка выключилась сама, и группа останавливается.</IsekaiDungeons.Gate.Autopilot.Done>
+	<!-- EN: auto-clear -->
+	<IsekaiDungeons.Gate.Autopilot.Label>автозачистка</IsekaiDungeons.Gate.Autopilot.Label>
+	<!-- EN: the gate is collapsing -->
+	<IsekaiDungeons.Gate.CollapsingReason>врата рушатся</IsekaiDungeons.Gate.CollapsingReason>
+	<!-- EN: the space beyond this gate never formed -->
+	<IsekaiDungeons.Gate.GenerationFailedReason>пространство за этими вратами никогда не сформировалось</IsekaiDungeons.Gate.GenerationFailedReason>
+	<!-- EN: A gate cannot be opened from inside another one. -->
+	<IsekaiDungeons.GateScroll.CannotInDungeon>Врата нельзя открыть изнутри других врат.</IsekaiDungeons.GateScroll.CannotInDungeon>
+	<!-- EN: This scroll opens a {RANK}-rank gate, above anything this colony has fielded. It will be a red gate, and it will break if no one clears it.  Read it anyway? -->
+	<IsekaiDungeons.GateScroll.ConfirmRed>Этот свиток открывает врата ранга {RANK}, выше всего, что эта колония когда-либо выставляла. Они будут красными вратами и прорвутся, если никто их не зачистит. Прочитать всё равно?</IsekaiDungeons.GateScroll.ConfirmRed>
+	<!-- EN: The scroll's ink stirs, then settles. No dungeon answers at this rank. -->
+	<IsekaiDungeons.GateScroll.Fizzled>Чернила свитка шевелятся, затем оседают. Подземелье этого ранга не отвечает.</IsekaiDungeons.GateScroll.Fizzled>
+	<!-- EN: A gate can only be anchored on your colony's own ground. -->
+	<IsekaiDungeons.GateScroll.HomeOnly>Врата можно прикрепить только к собственной земле вашей колонии.</IsekaiDungeons.GateScroll.HomeOnly>
+	<!-- EN: There is no clear ground nearby for a gate to open on. -->
+	<IsekaiDungeons.GateScroll.NoRoom>Рядом нет чистой земли, на которой могли бы открыться врата.</IsekaiDungeons.GateScroll.NoRoom>
+	<!-- EN: {PAWN}'s body has finished ascending: it will not age past this day, no sickness can keep hold of it, and it cannot die while the brain endures. The hair has gone white as fresh snow. -->
+	<IsekaiDungeons.Godhood.BodyAscended>Тело {PAWN} закончило возноситься: оно не состарится дальше этого дня, ни одна болезнь не сможет в нём удержаться, и оно не может умереть, пока жив мозг. Волосы стали белыми, как свежий снег.</IsekaiDungeons.Godhood.BodyAscended>
+	<!-- EN: gate-bound ({RANK}) -->
+	<IsekaiDungeons.Hediff.GateBound.Label>привязанный к вратам ({RANK})</IsekaiDungeons.Hediff.GateBound.Label>
+	<!-- EN: Emptied — the gate is dying -->
+	<IsekaiDungeons.Inspect.BreachSpent>Опустошено — врата умирают</IsekaiDungeons.Inspect.BreachSpent>
+	<!-- EN: BREACHED — {SENT} of {WAVES} waves out -->
+	<IsekaiDungeons.Inspect.Breaching>ПРОРВАНЫ — вышло {SENT} из {WAVES} волн</IsekaiDungeons.Inspect.Breaching>
+	<!-- EN: Gate breaks in: {TIME} -->
+	<IsekaiDungeons.Inspect.BreakIn>Прорыв врат через: {TIME}</IsekaiDungeons.Inspect.BreakIn>
+	<!-- EN: Cleared — collapses in: {TIME} -->
+	<IsekaiDungeons.Inspect.ClearedLinger>Зачищено — рушится через: {TIME}</IsekaiDungeons.Inspect.ClearedLinger>
+	<!-- EN: Next wave in: {TIME} -->
+	<IsekaiDungeons.Inspect.NextWaveIn>Следующая волна через: {TIME}</IsekaiDungeons.Inspect.NextWaveIn>
+	<!-- EN: Rank: {RANK} -->
+	<IsekaiDungeons.Inspect.Rank>Ранг: {RANK}</IsekaiDungeons.Inspect.Rank>
+	<!-- EN: Cleared — waiting for everyone to come out -->
+	<IsekaiDungeons.Inspect.WaitingEmpty>Зачищено — ожидание, пока все выйдут</IsekaiDungeons.Inspect.WaitingEmpty>
+	<!-- EN: Dungeon settled: {RANK} -->
+	<IsekaiDungeons.Letter.BossSlain.Label>Подземелье улажено: {RANK}</IsekaiDungeons.Letter.BossSlain.Label>
+	<!-- EN: The master of {DUNGEON} is dead on your own ground, and the debt goes with it. The hoard it was carrying spills out where it fell.  Everyone who stood the line takes {XP} XP.  It would have been worth more inside — the treasure the dungeon hid in its side rooms burned with the gate. But the fight is over, and you won it. -->
+	<IsekaiDungeons.Letter.BossSlain.Text>Хозяин {DUNGEON} мёртв на вашей собственной земле, и долг уходит вместе с ним. Сокровищница, которую он нёс, высыпается там, где он пал. Каждый, кто стоял на линии, получает {XP} опыта. Внутри она стоила бы дороже: сокровище, которое подземелье прятало в боковых комнатах, сгорело вместе с вратами. Но бой окончен, и вы его выиграли.</IsekaiDungeons.Letter.BossSlain.Text>
+	<!-- EN: GATE BREACHED: {RANK} -->
+	<IsekaiDungeons.Letter.Breach.Label>ВРАТА ПРОРВАНЫ: {RANK}</IsekaiDungeons.Letter.Breach.Label>
+	<!-- EN: The countdown reached zero and the {RANK}-rank gate tore wide open. It did not shatter — it is worse than that. The dungeon is emptying itself onto your ground, and it is taking its time.  Expect {WAVES} waves, one a day, weakest first. The last one brings whatever rules the place.  The arch is still standing, and it still leads somewhere. If you go in now and kill the master before it walks out on its own, the rest never comes. -->
+	<IsekaiDungeons.Letter.Breach.Text>Обратный отсчёт достиг нуля, и врата ранга {RANK} широко распахнулись. Они не разбились — это хуже. Подземелье выплёскивает себя на вашу землю, и оно не торопится. Ожидайте {WAVES} волн, по одной в день, сначала слабейшие. Последняя принесёт то, что правит этим местом. Арка всё ещё стоит, и всё ещё ведёт куда-то. Если вы войдёте сейчас и убьёте хозяина, прежде чем он выйдет сам, остальное никогда не придёт.</IsekaiDungeons.Letter.Breach.Text>
+	<!-- EN: THE GATE EMPTIES: wave {WAVE}/{WAVES} -->
+	<IsekaiDungeons.Letter.BreachFinal.Label>ВРАТА ПУСТЕЮТ: волна {WAVE}/{WAVES}</IsekaiDungeons.Letter.BreachFinal.Label>
+	<!-- EN: The {RANK}-rank dungeon comes out all at once — {COUNT} of them, and the thing that ruled them walking in the middle of it. The arch behind them is already going dark.  It still carries the dungeon's hoard. Kill it here and the dungeon pays what it owed. -->
+	<IsekaiDungeons.Letter.BreachFinal.Text>Подземелье ранга {RANK} выходит всё разом — {COUNT} их, и существо, которое ими правит, идёт посередине. Арка за ними уже темнеет. Оно всё ещё несёт сокровищницу подземелья. Убейте его здесь — и подземелье заплатит свой долг.</IsekaiDungeons.Letter.BreachFinal.Text>
+	<!-- EN: Breach wave {WAVE}/{WAVES} -->
+	<IsekaiDungeons.Letter.BreachWave.Label>Волна прорыва {WAVE}/{WAVES}</IsekaiDungeons.Letter.BreachWave.Label>
+	<!-- EN: {COUNT} creatures walk out of the {RANK}-rank breach and turn on the colony. That is wave {WAVE} of {WAVES}.  Whatever is left inside is stronger than what just came out. -->
+	<IsekaiDungeons.Letter.BreachWave.Text>{COUNT} существ выходят из прорыва ранга {RANK} и поворачиваются на колонию. Это волна {WAVE} из {WAVES}. Что осталось внутри, сильнее того, что только что вышло.</IsekaiDungeons.Letter.BreachWave.Text>
+	<!-- EN: DUNGEON BREAK: {RANK} -->
+	<IsekaiDungeons.Letter.Break.Label>ПРОРЫВ ПОДЗЕМЕЛЬЯ: {RANK}</IsekaiDungeons.Letter.Break.Label>
+	<!-- EN: The countdown reached zero. The {RANK}-rank gate shattered like glass — and the dungeon emptied itself in a single breath.  {COUNT} creatures have poured out of the broken arch, mad with gate-mana and hostile to everything that breathes. There is no dungeon left to clear. There is only the fight. -->
+	<IsekaiDungeons.Letter.Break.Text>Обратный отсчёт достиг нуля. Врата ранга {RANK} разбились, как стекло, — и подземелье выплеснуло себя в один вдох. {COUNT} существ вылилось из сломанной арки, обезумевших от маны врат и враждебных всему, что дышит. Подземелья, которое можно было бы зачистить, больше нет. Есть только бой.</IsekaiDungeons.Letter.Break.Text>
+	<!-- EN: Dungeon cleared: {RANK} -->
+	<IsekaiDungeons.Letter.Cleared.Label>Подземелье зачищено: {RANK}</IsekaiDungeons.Letter.Cleared.Label>
+	<!-- EN: The boss is down, and the dungeon knows it. The crushing mana pressure collapses like a held breath let out — the countdown is broken. This {RANK}-rank gate will never burst.  Every colonist inside felt the dungeon's mana rush through them as it died: {XP} XP each.  The boss chamber holds the dungeon's hoard. Haul it out before the gate closes for good. -->
+	<IsekaiDungeons.Letter.Cleared.Text>Босс пал, и подземелье знает это. Давящее давление маны рушится, как выдохнутый удерживаемый вздох: обратный отсчёт сломан. Эти врата ранга {RANK} никогда не взорвутся. Каждый колонист внутри почувствовал, как мана подземелья хлынула сквозь него, когда оно умирало: {XP} опыта каждому. В покоях босса лежит сокровищница подземелья. Вытащите её, прежде чем врата закроются навсегда.</IsekaiDungeons.Letter.Cleared.Text>
+	<!-- EN: Entered {DUNGEON} ({RANK}) -->
+	<IsekaiDungeons.Letter.Entered.Label>Вошёл в {DUNGEON} ({RANK})</IsekaiDungeons.Letter.Entered.Label>
+	<!-- EN: Gate breaking soon: {RANK} -->
+	<IsekaiDungeons.Letter.FinalWarning.Label>Врата скоро прорвутся: {RANK}</IsekaiDungeons.Letter.FinalWarning.Label>
+	<!-- EN: The {RANK}-rank gate is failing. Hairline cracks of violet light crawl across the arch, and the mana pressure around it is strong enough to taste.  Only {TIME} remains. After that, the dungeon empties itself onto the colony. -->
+	<IsekaiDungeons.Letter.FinalWarning.Text>Врата ранга {RANK} разрушаются. Тонкие трещины фиолетового света ползут по арке, а давление маны вокруг достаточно сильно, чтобы его пробовать на вкус. Осталось только {TIME}. После этого подземелье выплеснет себя на колонию.</IsekaiDungeons.Letter.FinalWarning.Text>
+	<!-- EN: Floor {FLOOR} cleared -->
+	<IsekaiDungeons.Letter.FloorCleared.Label>Этаж {FLOOR} зачищен</IsekaiDungeons.Letter.FloorCleared.Label>
+	<!-- EN: Nothing on floor {FLOOR} is still moving. The stair at the far end has stopped refusing to open.  The floor was rated {RANK}. Everyone who fought here takes {XP} experience.  Up, or back down — the tower does not care which, and it will still be here either way. -->
+	<IsekaiDungeons.Letter.FloorCleared.Text>Ничто на этаже {FLOOR} больше не движется. Лестница в дальнем конце перестала отказываться открываться. Этаж был оценён как {RANK}. Каждый, кто сражался здесь, получает {XP} опыта. Вверх или обратно вниз: башне всё равно, и она в любом случае останется здесь.</IsekaiDungeons.Letter.FloorCleared.Text>
+	<!-- EN: {RANK}-rank gate opened -->
+	<IsekaiDungeons.Letter.GateSpawned.Label>Врата ранга {RANK} открылись</IsekaiDungeons.Letter.GateSpawned.Label>
+	<!-- EN: The air split open with a sound like tearing cloth. A stone arch now stands where there was nothing, and behind it hangs a darkness that presses against the skin — raw mana leaking through from somewhere else.  The pressure marks it plainly: this gate is {RANK}-rank. Clear the dungeon behind it — kill the boss that rules it — and the gate dies with its master.  If no one does, the gate will break in {DAYS} days, and everything nesting inside will pour out at once. -->
+	<IsekaiDungeons.Letter.GateSpawned.Text>Воздух раскололся со звуком рвущейся ткани. Каменная арка теперь стоит там, где не было ничего, а за ней висит тьма, которая давит на кожу: сырая мана протекает откуда-то ещё. Давление ясно это обозначает: эти врата — ранга {RANK}. Зачистите подземелье за ними — убейте босса, который им правит, — и врата умрут вместе с хозяином. Если никто не сделает этого, врата разрушатся через {DAYS} дн., и всё, что гнездится внутри, выльется разом.</IsekaiDungeons.Letter.GateSpawned.Text>
+	<!-- EN: {RANK}-rank gate summoned -->
+	<IsekaiDungeons.Letter.GateSummoned.Label>Врата ранга {RANK} призваны</IsekaiDungeons.Letter.GateSummoned.Label>
+	<!-- EN: {PAWN_nameDef} read the scroll aloud. The ink burned off the page line by line, and the air in front of {PAWN_objective} split open. A stone arch now stands there, with a darkness behind it that presses against the skin.  The pressure marks it plainly: this gate is {RANK}-rank. Clear the dungeon behind it and kill the boss that rules it, and the gate dies with its master.  A summoned gate is still a gate. If no one clears it, it will break in {DAYS} days. -->
+	<IsekaiDungeons.Letter.GateSummoned.Text>{PAWN_nameDef} прочитал свиток вслух. Чернила сгорели со страницы строка за строкой, и воздух перед {PAWN_objective} раскололся. Каменная арка теперь стоит там, с тьмой за ней, которая давит на кожу. Давление ясно это обозначает: эти врата — ранга {RANK}. Зачистите подземелье за ними и убейте босса, который им правит, — и врата умрут вместе с хозяином. Призванные врата всё равно врата. Если никто их не зачистит, они прорвутся через {DAYS} дн.</IsekaiDungeons.Letter.GateSummoned.Text>
+	<!-- EN: Gate at half-time: {RANK} -->
+	<IsekaiDungeons.Letter.HalfTime.Label>Врата на полпути: {RANK}</IsekaiDungeons.Letter.HalfTime.Label>
+	<!-- EN: Half of the {RANK}-rank gate's countdown is gone. The arch has begun to hum, and the darkness inside it swells against the surface like water behind glass.  Time remaining before the break: {TIME}. -->
+	<IsekaiDungeons.Letter.HalfTime.Text>Половина обратного отсчёта врат ранга {RANK} прошла. Арка начала гудеть, и тьма внутри неё набухает к поверхности, как вода за стеклом. Время до прорыва: {TIME}.</IsekaiDungeons.Letter.HalfTime.Text>
+	<!-- EN: &lt;color=#FF4444&gt;WARNING: This is a red gate. The mana pressure reads a full rank above anything this colony has ever fielded. Enter only with everything you have — or dig in and prepare for the break.&lt;/color&gt; -->
+	<IsekaiDungeons.Letter.RedGate.Suffix>&lt;color=#FF4444&gt;ПРЕДУПРЕЖДЕНИЕ: Это красные врата. Давление маны показывает ранг полностью выше всего, что эта колония когда-либо выставляла. Входите только со всем, что у вас есть, — или вкапывайтесь и готовьтесь к прорыву.&lt;/color&gt;</IsekaiDungeons.Letter.RedGate.Suffix>
+	<!-- EN: GUILD NOTICE: CLASSIFICATION UNIDENTIFIED -->
+	<IsekaiDungeons.Letter.TowerRises.Label>ОБЪЯВЛЕНИЕ ГИЛЬДИИ: КЛАССИФИКАЦИЯ НЕ ОПРЕДЕЛЕНА</IsekaiDungeons.Letter.TowerRises.Label>
+	<!-- EN: A tower went up overnight, a few days' travel from your colony. Nobody saw it being built and nothing has come out of it yet, so the Guild has no way to rank it. It stays on the board as unidentified until someone climbs it.  &lt;b&gt;Climb all {FLOORS} floors of the Tower of Gods.&lt;/b&gt;  • Each floor is a separate dungeon. Clear it and the stairs to the next floor open. • Floor 1 is F-rank, so a new colony can handle it. The ranks go up as you climb, and the last stretch is SSS. • There's no time limit and the tower won't break open. You can leave at any time and come back to the highest floor you've reached. • Floor {FLOORS} has a guardian. The Guild doesn't know what it is.  The reward for completing the tower is &lt;color=#FFD700&gt;&lt;b&gt;GODHOOD&lt;/b&gt;&lt;/color&gt;, which grants a godlike body. The floors on the way up have their own loot, and every one of them is worth a lot of experience.  Your colony is the closest charter, so the contract is yours. Climb as high as you can and report back.  &lt;color=#666666&gt;Posted under branch seal. The oldest record we have calls it the Tower of Gods, so that's the name on the notice.&lt;/color&gt;  &lt;color=#999999&gt;Archive note, unsigned: the entry we copied from is itself a copy. Three hands at least, and the earliest of them was already working from something older. Nobody in that chain surveyed anything either.&lt;/color&gt; -->
+	<IsekaiDungeons.Letter.TowerRises.Text>Башня выросла за ночь, в нескольких днях пути от вашей колонии. Никто не видел, как её строили, и из неё ещё ничего не вышло, так что Гильдии нечем её ранжировать. Она остаётся на доске как неопознанная, пока кто-нибудь не поднимется на неё. &lt;b&gt;Поднимитесь на все {FLOORS} этажей Башни Богов.&lt;/b&gt; • Каждый этаж — отдельное подземелье. Зачистите его — и лестницы на следующий этаж откроются. • Этаж 1 — ранга F, так что новая колония справится с ним. Ранги растут по мере подъёма, а последний отрезок — SSS. • Времени здесь нет лимита, и башня не прорвётся. Вы можете уйти в любое время и вернуться на высший достигнутый вами этаж. • На этаже {FLOORS} страж. Гильдия не знает, что это. Награда за завершение башни — &lt;color=#FFD700&gt;&lt;b&gt;БОЖЕСТВЕННОСТЬ&lt;/b&gt;&lt;/color&gt;, которая дарует божественное тело. Этажам по пути вверх достаётся своя добыча, и каждый из них стоит много опыта. Ваша колония — ближайший устав, так что контракт ваш. Поднимайтесь так высоко, как сможете, и доложите обратно. &lt;color=#666666&gt;Вывешено под печатью отделения. Старейшая запись, что у нас есть, называет её Башней Богов, так что это имя на объявлении.&lt;/color&gt; &lt;color=#999999&gt;Архивная заметка, без подписи: запись, с которой мы копировали, сама является копией. Руки как минимум три, и самая ранняя из них уже работала с чем-то старше. Никто в этой цепочке и ничего не исследовал.&lt;/color&gt;</IsekaiDungeons.Letter.TowerRises.Text>
+	<!-- EN: The gate is tearing open... -->
+	<IsekaiDungeons.LongEvent.OpeningBreach>Врата разрываются открываясь...</IsekaiDungeons.LongEvent.OpeningBreach>
+	<!-- EN: The {RANK}-rank gate collapses. Everything it held is out here with you now. -->
+	<IsekaiDungeons.Message.BreachSpent>Врата ранга {RANK} рушатся. Всё, что они удерживали, теперь здесь с вами.</IsekaiDungeons.Message.BreachSpent>
+	<!-- EN: The {RANK}-rank dungeon gate crumbles into dead stone. -->
+	<IsekaiDungeons.Message.Collapsed>Врата подземелья ранга {RANK} крошатся в мёртвый камень.</IsekaiDungeons.Message.Collapsed>
+	<!-- EN: The gate flickers and refuses to open. Whatever lies beyond it failed to take shape. -->
+	<IsekaiDungeons.Message.GenerationFailed>Врата мерцают и отказываются открываться. Что бы ни было за ними, оно не смогло принять форму.</IsekaiDungeons.Message.GenerationFailed>
+	<!-- EN: {NAME} has appeared to guard this place. -->
+	<IsekaiDungeons.Message.LateBoss>{NAME} явился охранять это место.</IsekaiDungeons.Message.LateBoss>
+	<!-- EN: Something in the dark has noticed you. -->
+	<IsekaiDungeons.Message.RoomAggro>Что-то во тьме заметило вас.</IsekaiDungeons.Message.RoomAggro>
+	<!-- EN: The dungeon is emptying around you — they are being pulled out through the gate. -->
+	<IsekaiDungeons.Message.WaveDeparting>Подземелье пустеет вокруг вас: их вытягивает через врата.</IsekaiDungeons.Message.WaveDeparting>
+	<!-- EN: The Mirror -->
+	<IsekaiDungeons.MirrorArena.Letter.Label>Зеркало</IsekaiDungeons.MirrorArena.Letter.Label>
+	<!-- EN: The hall was empty when you walked in. It is not empty now.  {COUNT} figures stand in the middle of the floor, and every one of them is somebody you brought. Same faces. Same names. Same scars, same gear, same tricks - everything you spent fifty floors becoming, standing on the other side.  The tower is done sending monsters. Beat yourselves, and the stair opens. -->
+	<IsekaiDungeons.MirrorArena.Letter.Text>Зал был пуст, когда вы вошли. Теперь он не пуст. {COUNT} фигур стоят посреди пола, и каждая из них — кто-то, кого вы привели. Те же лица. Те же имена. Те же шрамы, то же снаряжение, те же приёмы — всё, чем вы стали за пятьдесят этажей, стоит с другой стороны. Башня закончила посылать монстров. Побейте сами себя — и лестница откроется.</IsekaiDungeons.MirrorArena.Letter.Text>
+	<!-- EN: Defeat every mirror of your party. -->
+	<IsekaiDungeons.MirrorArena.Objective>Победите каждое зеркало вашей группы.</IsekaiDungeons.MirrorArena.Objective>
+	<!-- EN: Somebody is already inside. -->
+	<IsekaiDungeons.MultiFloor.AlreadyInside>Кто-то уже внутри.</IsekaiDungeons.MultiFloor.AlreadyInside>
+	<!-- EN: Floor {FLOOR} -->
+	<IsekaiDungeons.MultiFloor.Arrived.Label>Этаж {FLOOR}</IsekaiDungeons.MultiFloor.Arrived.Label>
+	<!-- EN: Floor {FLOOR} of {TOTAL}, in {PLACE}.  The way you came is behind you. The way on is at the far end, and it will not open while anything here is still standing. -->
+	<IsekaiDungeons.MultiFloor.Arrived.Text>Этаж {FLOOR} из {TOTAL}, в {PLACE}. Путь, которым вы пришли, за вами. Путь дальше в дальнем конце, и он не откроется, пока здесь что-либо ещё стоит.</IsekaiDungeons.MultiFloor.Arrived.Text>
+	<!-- EN: Climb to floor {FLOOR} -->
+	<IsekaiDungeons.MultiFloor.Ascend>Подняться на этаж {FLOOR}</IsekaiDungeons.MultiFloor.Ascend>
+	<!-- EN: The bottom is clear. Auto-clear is off; walk them out when you are ready. -->
+	<IsekaiDungeons.MultiFloor.Autopilot.BottomOff>Низ пуст. Автозачистка выключена; выведите их, когда будете готовы.</IsekaiDungeons.MultiFloor.Autopilot.BottomOff>
+	<!-- EN: Auto-clear will not take them deeper unattended. -->
+	<IsekaiDungeons.MultiFloor.Autopilot.Refused>Автозачистка не поведёт их глубже без присмотра.</IsekaiDungeons.MultiFloor.Autopilot.Refused>
+	<!-- EN: There is nothing below this. -->
+	<IsekaiDungeons.MultiFloor.Bottom>Ниже этого ничего нет.</IsekaiDungeons.MultiFloor.Bottom>
+	<!-- EN: The guild's bounty of {SILVER} silver is on its way to your colony by drop pod. -->
+	<IsekaiDungeons.MultiFloor.Conquered.Bounty>Награда гильдии в {SILVER} серебра уже в пути к вашей колонии капсулой.</IsekaiDungeons.MultiFloor.Conquered.Bounty>
+	<!-- EN: Beside the spoils of this floor, the bottom held something it was keeping for itself: {CHEST}. -->
+	<IsekaiDungeons.MultiFloor.Conquered.Chest>Рядом с добычей этого этажа низ хранил что-то для себя: {CHEST}.</IsekaiDungeons.MultiFloor.Conquered.Chest>
+	<!-- EN: {PLACE} conquered -->
+	<IsekaiDungeons.MultiFloor.Conquered.Label>{PLACE} покорено</IsekaiDungeons.MultiFloor.Conquered.Label>
+	<!-- EN: Carry out what you want to keep. Once the last of you is out, the place goes quiet for good and the guild strikes it from the map. -->
+	<IsekaiDungeons.MultiFloor.Conquered.Spent>Вынесите то, что хотите сохранить. Как только последний из вас выйдет, место замолкнет навсегда, и гильдия вычеркнет его с карты.</IsekaiDungeons.MultiFloor.Conquered.Spent>
+	<!-- EN: The last floor of {PLACE} is clear. All {TOTAL} floors, down to the {RANK} bottom, have been fought through, and what ruled the place is dead. -->
+	<IsekaiDungeons.MultiFloor.Conquered.Text>Последний этаж {PLACE} пуст. Все {TOTAL} этажей, до нижнего ранга {RANK}, были пробиты боем, и то, что правит местом, мертво.</IsekaiDungeons.MultiFloor.Conquered.Text>
+	<!-- EN: Descend to floor {FLOOR} -->
+	<IsekaiDungeons.MultiFloor.Descend>Спуститься на этаж {FLOOR}</IsekaiDungeons.MultiFloor.Descend>
+	<!-- EN: Enter {PLACE} -->
+	<IsekaiDungeons.MultiFloor.Enter>Войти в {PLACE}</IsekaiDungeons.MultiFloor.Enter>
+	<!-- EN: entering {PLACE} -->
+	<IsekaiDungeons.MultiFloor.EnterReport>входит в {PLACE}</IsekaiDungeons.MultiFloor.EnterReport>
+	<!-- EN: The way you came into {PLACE}. It does not lead to another floor. It leads out, all the way out, to the open ground above, and everyone leaves together or nobody does. -->
+	<IsekaiDungeons.MultiFloor.ExitDescription>Путь, которым вы вошли в {PLACE}. Он не ведёт на другой этаж. Он ведёт наружу, до самого конца, на открытую землю наверху, и все уходят вместе или никто не уходит.</IsekaiDungeons.MultiFloor.ExitDescription>
+	<!-- EN: the way down -->
+	<IsekaiDungeons.MultiFloor.ExitDown>путь вниз</IsekaiDungeons.MultiFloor.ExitDown>
+	<!-- EN: The way out. Floor {FLOOR} of {TOTAL}. -->
+	<IsekaiDungeons.MultiFloor.ExitInspect>Выход. Этаж {FLOOR} из {TOTAL}.</IsekaiDungeons.MultiFloor.ExitInspect>
+	<!-- EN: the way up -->
+	<IsekaiDungeons.MultiFloor.ExitUp>путь вверх</IsekaiDungeons.MultiFloor.ExitUp>
+	<!-- EN: Nobody of the colony is left in {PLACE}: the floor has closed behind them. -->
+	<IsekaiDungeons.MultiFloor.FloorAbandoned>Никого из колонии в {PLACE} не осталось: этаж закрылся за ними.</IsekaiDungeons.MultiFloor.FloorAbandoned>
+	<!-- EN: Floor {FLOOR} of {TOTAL} cleared -->
+	<IsekaiDungeons.MultiFloor.FloorCleared.Label>Этаж {FLOOR} из {TOTAL} зачищен</IsekaiDungeons.MultiFloor.FloorCleared.Label>
+	<!-- EN: Floor {FLOOR} of {TOTAL} in {PLACE} is clear. It was a {RANK} floor, and every colonist who fought on it gained {XP} XP.  The stair {ONWARD} is open. The way out is still where you came in, and a cleared floor stays cleared if you leave and come back. -->
+	<IsekaiDungeons.MultiFloor.FloorCleared.Text>Этаж {FLOOR} из {TOTAL} в {PLACE} пуст. Это был этаж ранга {RANK}, и каждый колонист, сражавшийся на нём, получил {XP} опыта. Лестница {ONWARD} открыта. Путь наружу всё ещё там, где вы вошли, а зачищенный этаж остаётся зачищенным, если вы уйдёте и вернётесь.</IsekaiDungeons.MultiFloor.FloorCleared.Text>
+	<!-- EN: Nothing on this floor was left lying out. Whatever it held has been carried down to the hoard on the bottom shelf, and that is the only place it will be found. -->
+	<IsekaiDungeons.MultiFloor.FloorCleared.Withheld>Ничего на этом этаже не оставили валяться. Что бы оно ни удерживало, это перенесено вниз в сокровищницу на нижней полке, и только там его можно найти.</IsekaiDungeons.MultiFloor.FloorCleared.Withheld>
+	<!-- EN: Floor {FLOOR} of {TOTAL}, in {PLACE}. Classified {RANK}. -->
+	<IsekaiDungeons.MultiFloor.FloorDesc>Этаж {FLOOR} из {TOTAL}, в {PLACE}. Классифицирован как {RANK}.</IsekaiDungeons.MultiFloor.FloorDesc>
+	<!-- EN: {PLACE} • Floor {FLOOR} -->
+	<IsekaiDungeons.MultiFloor.FloorTileName>{PLACE} • Этаж {FLOOR}</IsekaiDungeons.MultiFloor.FloorTileName>
+	<!-- EN: The hoard -->
+	<IsekaiDungeons.MultiFloor.Hoard.Label>Сокровищница</IsekaiDungeons.MultiFloor.Hoard.Label>
+	<!-- EN: The nest's master is dead, and the hoard it sat on is open. Everything the {FLOORS} floors above would have paid is piled here at the bottom of {PLACE}. -->
+	<IsekaiDungeons.MultiFloor.Hoard.Text>Хозяин гнезда мёртв, и сокровищница, на которой он сидел, открыта. Всё, за что заплатили бы {FLOORS} этажей выше, сложено здесь, внизу {PLACE}.</IsekaiDungeons.MultiFloor.Hoard.Text>
+	<!-- EN: Cleared to the bottom. -->
+	<IsekaiDungeons.MultiFloor.Inspect.Completed>Зачищено до самого низа.</IsekaiDungeons.MultiFloor.Inspect.Completed>
+	<!-- EN: {TOTAL} floors, {MINRANK} down to {MAXRANK}. -->
+	<IsekaiDungeons.MultiFloor.Inspect.Depth>{TOTAL} этажей, от {MINRANK} до {MAXRANK}.</IsekaiDungeons.MultiFloor.Inspect.Depth>
+	<!-- EN: The guild strikes it from the map in {TIME} unless a party goes in. -->
+	<IsekaiDungeons.MultiFloor.Inspect.Lapse>Гильдия вычеркнет это с карты через {TIME}, если группа не войдёт внутрь.</IsekaiDungeons.MultiFloor.Inspect.Lapse>
+	<!-- EN: Reached floor {DEEPEST} of {TOTAL}. -->
+	<IsekaiDungeons.MultiFloor.Inspect.Progress>Достигнут этаж {DEEPEST} из {TOTAL}.</IsekaiDungeons.MultiFloor.Inspect.Progress>
+	<!-- EN: The guild keeps a survey open for {DAYS} days with no party inside. Each time a party goes in, the count starts again from zero. -->
+	<IsekaiDungeons.MultiFloor.Keeps.Days>Гильдия держит обследование открытым {DAYS} дн. без группы внутри. Каждый раз, когда группа входит, отсчёт начинается снова с нуля.</IsekaiDungeons.MultiFloor.Keeps.Days>
+	<!-- EN: There is no deadline: the guild keeps the survey open until the bottom floor is cleared. -->
+	<IsekaiDungeons.MultiFloor.Keeps.Forever>Срока нет: гильдия держит обследование открытым, пока нижний этаж не будет зачищен.</IsekaiDungeons.MultiFloor.Keeps.Forever>
+	<!-- EN: Survey lapsing: {PLACE} -->
+	<IsekaiDungeons.MultiFloor.LapseWarning.Label>Обследование истекает: {PLACE}</IsekaiDungeons.MultiFloor.LapseWarning.Label>
+	<!-- EN: Nobody from your colony has been inside {PLACE} for a long time. The guild will stop watching it and strike it from your world map in {TIME}.  Send a party in before then and the count starts again from zero. If you let it go, the guild can report another dungeon in its place. -->
+	<IsekaiDungeons.MultiFloor.LapseWarning.Text>Никто из вашей колонии давно не был внутри {PLACE}. Гильдия перестанет за ним наблюдать и вычеркнет его с вашей мировой карты через {TIME}. Отправьте группу внутрь до тех пор — и отсчёт начнётся снова с нуля. Если вы его отпустите, гильдия сможет сообщить о другом подземелье на его месте.</IsekaiDungeons.MultiFloor.LapseWarning.Text>
+	<!-- EN: Nobody went into {PLACE} for too long. The guild has struck it from the map. -->
+	<IsekaiDungeons.MultiFloor.Lapsed>Никто не входил в {PLACE} слишком долго. Гильдия вычеркнула его с карты.</IsekaiDungeons.MultiFloor.Lapsed>
+	<!-- EN: Leave {PLACE} -->
+	<IsekaiDungeons.MultiFloor.Leave>Покинуть {PLACE}</IsekaiDungeons.MultiFloor.Leave>
+	<!-- EN: Forms a caravan on the ground above: choose in the caravan window who goes and what loot they carry out. Once nobody able is left the floor closes and what stays on it is lost, but the downed and the fallen are brought out with the caravan. Floors you have cleared stay cleared. -->
+	<IsekaiDungeons.MultiFloor.LeaveDesc>Формирует караван на земле наверху: выберите в окне каравана, кто идёт и какую добычу выносит. Как только не останется никого способного, этаж закроется, и то, что останется на нём, потеряно, но раненых и павших выносят с караваном. Зачищенные вами этажи остаются зачищенными.</IsekaiDungeons.MultiFloor.LeaveDesc>
+	<!-- EN: {COUNT} left {PLACE}. -->
+	<IsekaiDungeons.MultiFloor.LeftDungeon>{COUNT} покинуло {PLACE}.</IsekaiDungeons.MultiFloor.LeftDungeon>
+	<!-- EN: Nobody walked out of {PLACE}. Whatever they were carrying is still down there. -->
+	<IsekaiDungeons.MultiFloor.NothingWalkedOut>Никто не вышел из {PLACE}. Что бы они ни несли, всё ещё там внизу.</IsekaiDungeons.MultiFloor.NothingWalkedOut>
+	<!-- EN: Move the whole party on. Anything downed or dead comes with you. -->
+	<IsekaiDungeons.MultiFloor.OnwardDesc>Переместить всю группу дальше. Раненые или мёртвые идут с вами.</IsekaiDungeons.MultiFloor.OnwardDesc>
+	<!-- EN: The way on will not open. -->
+	<IsekaiDungeons.MultiFloor.OnwardFailed>Путь дальше не откроется.</IsekaiDungeons.MultiFloor.OnwardFailed>
+	<!-- EN: Guild survey: {PLACE} -->
+	<IsekaiDungeons.MultiFloor.Report.Label>Обследование гильдии: {PLACE}</IsekaiDungeons.MultiFloor.Report.Label>
+	<!-- EN: The guild's scouts have finished mapping {PLACE} and marked it on your world map.  {WHAT}  They put it at {FLOORS} floors. The mouth reads {TOPRANK}; the bottom reads {DEEPRANK}, and the scouts did not go that far.  There is no gate on it and nothing counting down inside. Take a caravan when you are ready. Whatever is down there is yours, and the guild will pay {SILVER} silver to whoever clears the bottom floor. -->
+	<IsekaiDungeons.MultiFloor.Report.Text>Разведчики гильдии закончили картографировать {PLACE} и отметили это на вашей мировой карте. {WHAT} Они ставят {FLOORS} этажей. Пасть читается как {TOPRANK}; низ читается как {DEEPRANK}, и разведчики так далеко не ходили. Врат на нём нет, и внутри ничего не отсчитывается. Отправьте караван, когда будете готовы. Что бы ни было там внизу — ваше, и гильдия заплатит {SILVER} серебра тому, кто зачистит нижний этаж.</IsekaiDungeons.MultiFloor.Report.Text>
+	<!-- EN: {PLACE} has gone quiet. The guild has struck it from the map. -->
+	<IsekaiDungeons.MultiFloor.Spent>{PLACE} замолк. Гильдия вычеркнула его с карты.</IsekaiDungeons.MultiFloor.Spent>
+	<!-- EN: Something on this floor still objects. -->
+	<IsekaiDungeons.MultiFloor.StairSealed>Что-то на этом этаже всё ещё возражает.</IsekaiDungeons.MultiFloor.StairSealed>
+	<!-- EN: Steps climbing to the landing above. It will not open while anything on this level still objects to you being here. -->
+	<IsekaiDungeons.MultiFloor.StairUpDescription>Ступени, поднимающиеся на площадку выше. Она не откроется, пока что-либо на этом уровне всё ещё возражает против вашего присутствия здесь.</IsekaiDungeons.MultiFloor.StairUpDescription>
+	<!-- EN: ascending stair -->
+	<IsekaiDungeons.MultiFloor.StairUpLabel>лестница вверх</IsekaiDungeons.MultiFloor.StairUpLabel>
+	<!-- EN: down -->
+	<IsekaiDungeons.MultiFloor.WayDown>вниз</IsekaiDungeons.MultiFloor.WayDown>
+	<!-- EN: up -->
+	<IsekaiDungeons.MultiFloor.WayUp>вверх</IsekaiDungeons.MultiFloor.WayUp>
+	<!-- EN: The gate breaks in {TIME} — the exit behind you stays open until then. -->
+	<IsekaiDungeons.Narrative.Countdown>Врата прорвутся через {TIME}: выход позади вас остаётся открытым до тех пор.</IsekaiDungeons.Narrative.Countdown>
+	<!-- EN: The pressure here is heavier than anything your colony has fielded. Everyone who walks deeper is betting they are better than the record says. -->
+	<IsekaiDungeons.Narrative.Danger.Above>Давление здесь тяжелее всего, что ваша колония когда-либо выставляла. Каждый, кто идёт глубже, ставит на то, что он лучше, чем говорит послужной список.</IsekaiDungeons.Narrative.Danger.Above>
+	<!-- EN: The pressure barely registers. Your strongest have stood in worse and walked out bored — this is a training run. -->
+	<IsekaiDungeons.Narrative.Danger.Beneath>Давление едва регистрируется. Ваши сильнейшие стояли в худшем и вышли, скучая: это тренировочный забег.</IsekaiDungeons.Narrative.Danger.Beneath>
+	<!-- EN: The mana pressure sits about where your best fighters do. Fought properly, this is winnable. Fought carelessly, it is not. -->
+	<IsekaiDungeons.Narrative.Danger.Even>Давление маны находится примерно там же, где ваши лучшие бойцы. При правильном бое это выигрываемо. При небрежном — нет.</IsekaiDungeons.Narrative.Danger.Even>
+	<!-- EN: &lt;color=#FF4444&gt;This is a red gate. The pressure is a full rank past your best, and it is not pretending otherwise. Leaving is still an option.&lt;/color&gt; -->
+	<IsekaiDungeons.Narrative.Danger.Red>&lt;color=#FF4444&gt;Это красные врата. Давление на полный ранг выше вашего лучшего, и оно не притворяется иначе. Уход всё ещё вариант.&lt;/color&gt;</IsekaiDungeons.Narrative.Danger.Red>
+	<!-- EN: chambers -->
+	<IsekaiDungeons.Narrative.Noun.Rooms>покоев</IsekaiDungeons.Narrative.Noun.Rooms>
+	<!-- EN: hunting grounds -->
+	<IsekaiDungeons.Narrative.Noun.Zones>охотничьих угодий</IsekaiDungeons.Narrative.Noun.Zones>
+	<!-- EN: Find whatever rules this place and kill it; the gate dies with its master. -->
+	<IsekaiDungeons.Narrative.Objective.Boss>Найдите то, что правит этим местом, и убейте его; врата умрут вместе с хозяином.</IsekaiDungeons.Narrative.Objective.Boss>
+	<!-- EN: This is an open-field dungeon: it has no rooms, no walls and no doors. The groups holding the ground between you and the boss are the dungeon. -->
+	<IsekaiDungeons.Narrative.OpenField>Это подземелье открытого поля: у него нет комнат, нет стен и нет дверей. Группы, удерживающие землю между вами и боссом, и есть подземелье.</IsekaiDungeons.Narrative.OpenField>
+	<!-- EN: Scouts count {COUNT} {ROOMS} between here and whatever holds the far end. -->
+	<IsekaiDungeons.Narrative.Scale>Разведчики насчитали {COUNT} {ROOMS} между здесь и тем, что удерживает дальний конец.</IsekaiDungeons.Narrative.Scale>
+	<!-- EN: Your people step through into standing structure. Something built this {RANK}-rank place, walled it, and then stopped coming back. -->
+	<IsekaiDungeons.Narrative.Where.Built>Ваши люди шагают внутрь в стоящее сооружение. Что-то построило это место ранга {RANK}, обнесло стенами, а затем перестало возвращаться.</IsekaiDungeons.Narrative.Where.Built>
+	<!-- EN: Your people step through into stale, still air. The {RANK}-rank dungeon is a warren cut from the living rock, and the dark ahead does not echo back. -->
+	<IsekaiDungeons.Narrative.Where.Carve>Ваши люди шагают внутрь в затхлый неподвижный воздух. Подземелье ранга {RANK} — это лабиринт, вырезанный из живой породы, и тьма впереди не отзывается эхом.</IsekaiDungeons.Narrative.Where.Carve>
+	<!-- EN: Your people step through and the ground opens out around them. There are no walls here — the {RANK}-rank dungeon is a whole country under a sky the wrong colour, and whatever lives in it is already out there. -->
+	<IsekaiDungeons.Narrative.Where.Open>Ваши люди шагают внутрь, и земля открывается вокруг них. Здесь нет стен: подземелье ранга {RANK} — целая страна под небом неправильного цвета, и что бы ни жило в ней, оно уже там снаружи.</IsekaiDungeons.Narrative.Where.Open>
+	<!-- EN: The guild has surveyed {PLACE} and marked it on your world map.  {WHAT}  {TOTAL} floors. The mouth reads {TOPRANK}; the bottom reads {DEEPRANK}.  Reward for clearing the bottom floor: {SILVER} silver from the guild, a bonus treasure chest, and everything found on the way down. -->
+	<IsekaiDungeons.Quest.Deep.Description>Гильдия обследовала {PLACE} и отметила это на вашей мировой карте. {WHAT} {TOTAL} этажей. Пасть читается как {TOPRANK}; низ читается как {DEEPRANK}. Награда за зачистку нижнего этажа: {SILVER} серебра от гильдии, бонусный сундук с сокровищем и всё найденное по пути вниз.</IsekaiDungeons.Quest.Deep.Description>
+	<!-- EN: Survey: {PLACE} -->
+	<IsekaiDungeons.Quest.Deep.Name>Обследование: {PLACE}</IsekaiDungeons.Quest.Deep.Name>
+	<!-- EN: Floors cleared: {CLEARED} of {TOTAL}. Deepest reached: floor {DEEPEST}. -->
+	<IsekaiDungeons.Quest.Deep.Progress>Зачищено этажей: {CLEARED} из {TOTAL}. Глубочайший достигнутый: этаж {DEEPEST}.</IsekaiDungeons.Quest.Deep.Progress>
+	<!-- EN: Nobody from your colony has been inside yet. -->
+	<IsekaiDungeons.Quest.Deep.Unvisited>Никто из вашей колонии ещё не был внутри.</IsekaiDungeons.Quest.Deep.Unvisited>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ SURVEY CONTRACT ━━━&lt;/color&gt;  Target: The Tower of Gods (&lt;color=#FF3333&gt;Unidentified class&lt;/color&gt;)  &lt;color=#FFD700&gt;Objective:&lt;/color&gt; &lt;b&gt;Reach floor 100 and defeat its guardian.&lt;/b&gt;  &lt;color=#FFD700&gt;Reward:&lt;/color&gt; &lt;b&gt;GODHOOD&lt;/b&gt;, which grants a godlike body.  How it works: • Each floor is a separate dungeon. Clear it to open the stairs up. • Floor 1 is F-rank. The ranks go up as you climb, all the way to SSS. • No time limit. Leave whenever you want and come back to any floor you've reached. • Every floor has loot and gives experience.  &lt;color=#888888&gt;Briefing: the tower went up overnight and nothing has come out of it, so the Guild can't rank it the usual way. The only record of it is an archive entry older than the Guild, and nobody has ever checked it.&lt;/color&gt;  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<IsekaiDungeons.Quest.Tower.Description>&lt;color=#FFD700&gt;━━━ КОНТРАКТ НА ИССЛЕДОВАНИЕ ━━━&lt;/color&gt; Цель: Башня Богов (&lt;color=#FF3333&gt;Неопределённый класс&lt;/color&gt;) &lt;color=#FFD700&gt;Задача:&lt;/color&gt; &lt;b&gt;Достичь этажа 100 и победить его стража.&lt;/b&gt; &lt;color=#FFD700&gt;Награда:&lt;/color&gt; &lt;b&gt;БОЖЕСТВЕННОСТЬ&lt;/b&gt;, которая дарует божественное тело. Как это работает: • Каждый этаж — отдельное подземелье. Зачистите его, чтобы открыть лестницы вверх. • Этаж 1 — ранга F. Ранги растут по мере подъёма до самого SSS. • Нет лимита времени. Уходите, когда хотите, и возвращайтесь на любой достигнутый вами этаж. • Каждый этаж даёт добычу и опыт. &lt;color=#888888&gt;Брифинг: башня выросла за ночь, и из неё ничего не вышло, так что Гильдия не может ранжировать её обычным способом. Единственная запись о ней — архивная запись старше Гильдии, и никто никогда её не проверял.&lt;/color&gt; &lt;color=#666666&gt;— Гильдия Авантюристов&lt;/color&gt;</IsekaiDungeons.Quest.Tower.Description>
+	<!-- EN: [Guild] Unidentified Class: The Tower of Gods -->
+	<IsekaiDungeons.Quest.Tower.Name>[Гильдия] Неопределённый класс: Башня Богов</IsekaiDungeons.Quest.Tower.Name>
+	<!-- EN: Reinforcements at full alert -->
+	<IsekaiDungeons.Settings.AlertMaxShare>Подкрепления при полной тревоге</IsekaiDungeons.Settings.AlertMaxShare>
+	<!-- EN: Extra creatures a floor gets at full alert, as a share of its normal population. -->
+	<IsekaiDungeons.Settings.AlertMaxShare.Desc>Лишние существа, которые этаж получает при полной тревоге, как доля его обычного населения.</IsekaiDungeons.Settings.AlertMaxShare.Desc>
+	<!-- EN: Alert per day -->
+	<IsekaiDungeons.Settings.AlertPerDay>Тревога за день</IsekaiDungeons.Settings.AlertPerDay>
+	<!-- EN: Alert gained for each day spent on a floor. -->
+	<IsekaiDungeons.Settings.AlertPerDay.Desc>Тревога, получаемая за каждый день на этаже.</IsekaiDungeons.Settings.AlertPerDay.Desc>
+	<!-- EN: Alert per floor -->
+	<IsekaiDungeons.Settings.AlertPerFloor>Тревога за этаж</IsekaiDungeons.Settings.AlertPerFloor>
+	<!-- EN: Alert gained for each new floor you reach. -->
+	<IsekaiDungeons.Settings.AlertPerFloor.Desc>Тревога, получаемая за каждый новый достигнутый этаж.</IsekaiDungeons.Settings.AlertPerFloor.Desc>
+	<!-- EN: Exactly at your rank -->
+	<IsekaiDungeons.Settings.AtCeilingShare>Ровно на вашем ранге</IsekaiDungeons.Settings.AtCeilingShare>
+	<!-- EN: When a contract reaches up, how often it lands exactly on your best rank rather than somewhere between. -->
+	<IsekaiDungeons.Settings.AtCeilingShare.Desc>Когда контракт дотягивается вверх, как часто он попадает ровно на ваш лучший ранг, а не куда-то между.</IsekaiDungeons.Settings.AtCeilingShare.Desc>
+	<!-- EN: Wait for other orders -->
+	<IsekaiDungeons.Settings.AutopilotDeferSeconds>Ждать другие приказы</IsekaiDungeons.Settings.AutopilotDeferSeconds>
+	<!-- EN: How long the autopilot stands aside for an order it did not give, from you or from another mod, before it takes over again. -->
+	<IsekaiDungeons.Settings.AutopilotDeferSeconds.Desc>Сколько автопилот отступает ради приказа, которого он не отдавал, от вас или от другого мода, прежде чем снова возьмёт управление.</IsekaiDungeons.Settings.AutopilotDeferSeconds.Desc>
+	<!-- EN: Stop to eat below -->
+	<IsekaiDungeons.Settings.AutopilotFoodPauseBelow>Остановиться поесть ниже</IsekaiDungeons.Settings.AutopilotFoodPauseBelow>
+	<!-- EN: Food level at which an autopilot pawn stops to eat, when nothing hostile is awake. -->
+	<IsekaiDungeons.Settings.AutopilotFoodPauseBelow.Desc>Уровень еды, при котором пешка автопилота останавливается поесть, когда ничего враждебного не бодрствует.</IsekaiDungeons.Settings.AutopilotFoodPauseBelow.Desc>
+	<!-- EN: Back to work after eating at -->
+	<IsekaiDungeons.Settings.AutopilotFoodResumeAt>Вернуться к работе после еды при</IsekaiDungeons.Settings.AutopilotFoodResumeAt>
+	<!-- EN: Food level that sends a paused pawn back to work. Always kept above the stopping level. -->
+	<IsekaiDungeons.Settings.AutopilotFoodResumeAt.Desc>Уровень еды, который отправляет приостановленную пешку обратно к работе. Всегда держится выше уровня остановки.</IsekaiDungeons.Settings.AutopilotFoodResumeAt.Desc>
+	<!-- EN: Give up waiting after -->
+	<IsekaiDungeons.Settings.AutopilotIdleTimeoutHours>Сдаться ждать после</IsekaiDungeons.Settings.AutopilotIdleTimeoutHours>
+	<!-- EN: A paused pawn who is awake and not eating goes back to work after this long, so empty packs never stall the grind. -->
+	<IsekaiDungeons.Settings.AutopilotIdleTimeoutHours.Desc>Приостановленная пешка, которая бодрствует и не ест, возвращается к работе через это время, чтобы пустые рюкзаки никогда не тормозили гринд.</IsekaiDungeons.Settings.AutopilotIdleTimeoutHours.Desc>
+	<!-- EN: Ranged holding distance -->
+	<IsekaiDungeons.Settings.AutopilotRangedHoldFraction>Дистанция удержания стрелков</IsekaiDungeons.Settings.AutopilotRangedHoldFraction>
+	<!-- EN: How far into their weapon's range ranged pawns walk before they hold position and fire. -->
+	<IsekaiDungeons.Settings.AutopilotRangedHoldFraction.Desc>Насколько далеко в диапазон своего оружия стрелки идут, прежде чем занять позицию и открыть огонь.</IsekaiDungeons.Settings.AutopilotRangedHoldFraction.Desc>
+	<!-- EN: Stop to sleep below -->
+	<IsekaiDungeons.Settings.AutopilotRestPauseBelow>Остановиться поспать ниже</IsekaiDungeons.Settings.AutopilotRestPauseBelow>
+	<!-- EN: Rest level at which an autopilot pawn stops to sleep. -->
+	<IsekaiDungeons.Settings.AutopilotRestPauseBelow.Desc>Уровень отдыха, при котором пешка автопилота останавливается поспать.</IsekaiDungeons.Settings.AutopilotRestPauseBelow.Desc>
+	<!-- EN: Back to work after sleeping at -->
+	<IsekaiDungeons.Settings.AutopilotRestResumeAt>Вернуться к работе после сна при</IsekaiDungeons.Settings.AutopilotRestResumeAt>
+	<!-- EN: Rest level that sends a paused pawn back to work. Always kept above the stopping level. -->
+	<IsekaiDungeons.Settings.AutopilotRestResumeAt.Desc>Уровень отдыха, который отправляет приостановленную пешку обратно к работе. Всегда держится выше уровня остановки.</IsekaiDungeons.Settings.AutopilotRestResumeAt.Desc>
+	<!-- EN: No new stop for -->
+	<IsekaiDungeons.Settings.AutopilotSnoozeHours>Без новой остановки на</IsekaiDungeons.Settings.AutopilotSnoozeHours>
+	<!-- EN: After a stop ends, the pawn cannot stop again for this long. -->
+	<IsekaiDungeons.Settings.AutopilotSnoozeHours.Desc>После окончания остановки пешка не может останавливаться снова это время.</IsekaiDungeons.Settings.AutopilotSnoozeHours.Desc>
+	<!-- EN: Vanilla creature dungeons -->
+	<IsekaiDungeons.Settings.BackboneWeightFactor>Ванильные существа-подземелья</IsekaiDungeons.Settings.BackboneWeightFactor>
+	<!-- EN: How often a dungeon of vanilla creatures is picked when themed dungeons exist at the same rank. -->
+	<IsekaiDungeons.Settings.BackboneWeightFactor.Desc>Как часто подземелье ванильных существ выбирают, когда тематические подземелья существуют на том же ранге.</IsekaiDungeons.Settings.BackboneWeightFactor.Desc>
+	<!-- EN: Beast vault chance (Nation) -->
+	<IsekaiDungeons.Settings.BeastVaultChanceAtMaxRank>Шанс звериного хранилища (страна)</IsekaiDungeons.Settings.BeastVaultChanceAtMaxRank>
+	<!-- EN: The chance at Nation rank. Ranks between are interpolated. -->
+	<IsekaiDungeons.Settings.BeastVaultChanceAtMaxRank.Desc>Шанс на ранге страны. Ранги между интерполируются.</IsekaiDungeons.Settings.BeastVaultChanceAtMaxRank.Desc>
+	<!-- EN: Beast vault chance (lowest rank) -->
+	<IsekaiDungeons.Settings.BeastVaultChanceAtMinRank>Шанс звериного хранилища (низший ранг)</IsekaiDungeons.Settings.BeastVaultChanceAtMinRank>
+	<!-- EN: Chance a treasure room holds a beast at the lowest rank that allows one. -->
+	<IsekaiDungeons.Settings.BeastVaultChanceAtMinRank.Desc>Шанс, что комната с сокровищем удержит зверя на низшем ранге, который его разрешает.</IsekaiDungeons.Settings.BeastVaultChanceAtMinRank.Desc>
+	<!-- EN: Beast vaults from -->
+	<IsekaiDungeons.Settings.BeastVaultMinRank>Звериные хранилища с ранга</IsekaiDungeons.Settings.BeastVaultMinRank>
+	<!-- EN: Lowest gate rank whose treasure rooms can hold a beast. -->
+	<IsekaiDungeons.Settings.BeastVaultMinRank.Desc>Низший ранг врат, чьи комнаты с сокровищами могут содержать зверя.</IsekaiDungeons.Settings.BeastVaultMinRank.Desc>
+	<!-- EN: Beast vault picks -->
+	<IsekaiDungeons.Settings.BeastVaultPickAttempts>Выборы звериного хранилища</IsekaiDungeons.Settings.BeastVaultPickAttempts>
+	<!-- EN: Tries to find a tameable creature for a beast vault before giving up on it. -->
+	<IsekaiDungeons.Settings.BeastVaultPickAttempts.Desc>Попыток найти приручаемое существо для звериного хранилища, прежде чем от него отказаться.</IsekaiDungeons.Settings.BeastVaultPickAttempts.Desc>
+	<!-- EN: Boss guards (most) -->
+	<IsekaiDungeons.Settings.BossMinionsMax>Стража босса (максимум)</IsekaiDungeons.Settings.BossMinionsMax>
+	<!-- EN: Most creatures that guard the boss. -->
+	<IsekaiDungeons.Settings.BossMinionsMax.Desc>Максимум существ, охраняющих босса.</IsekaiDungeons.Settings.BossMinionsMax.Desc>
+	<!-- EN: Boss guards (fewest) -->
+	<IsekaiDungeons.Settings.BossMinionsMin>Стража босса (минимум)</IsekaiDungeons.Settings.BossMinionsMin>
+	<!-- EN: Fewest creatures that guard the boss. -->
+	<IsekaiDungeons.Settings.BossMinionsMin.Desc>Минимум существ, охраняющих босса.</IsekaiDungeons.Settings.BossMinionsMin.Desc>
+	<!-- EN: Time between breach waves -->
+	<IsekaiDungeons.Settings.BreachWaveIntervalHours>Время между волнами прорыва</IsekaiDungeons.Settings.BreachWaveIntervalHours>
+	<!-- EN: Hours between each wave of creatures leaving a breached gate. -->
+	<IsekaiDungeons.Settings.BreachWaveIntervalHours.Desc>Часы между каждой волной существ, покидающих прорванные врата.</IsekaiDungeons.Settings.BreachWaveIntervalHours.Desc>
+	<!-- EN: Letter for each wave -->
+	<IsekaiDungeons.Settings.BreachWaveLetters>Письмо для каждой волны</IsekaiDungeons.Settings.BreachWaveLetters>
+	<!-- EN: Send a letter for every breach wave. The final wave, which brings the boss out, always sends one. -->
+	<IsekaiDungeons.Settings.BreachWaveLetters.Desc>Отправлять письмо для каждой волны прорыва. Финальная волна, которая выносит босса, всегда отправляет одно.</IsekaiDungeons.Settings.BreachWaveLetters.Desc>
+	<!-- EN: Breach wave shares -->
+	<IsekaiDungeons.Settings.BreachWaveShares>Доли волн прорыва</IsekaiDungeons.Settings.BreachWaveShares>
+	<!-- EN: Share of the creatures still inside that each wave takes, in order. The number of values is the number of waves. -->
+	<IsekaiDungeons.Settings.BreachWaveShares.Desc>Доля существ, всё ещё внутри, которую каждая волна берёт по порядку. Количество значений — количество волн.</IsekaiDungeons.Settings.BreachWaveShares.Desc>
+	<!-- EN: Escaped boss experience radius -->
+	<IsekaiDungeons.Settings.BreachXpRadius>Радиус опыта за сбежавшего босса</IsekaiDungeons.Settings.BreachXpRadius>
+	<!-- EN: Colonists this close to an escaped boss when it dies get the clear experience. If nobody is that close, the whole colony is paid. -->
+	<IsekaiDungeons.Settings.BreachXpRadius.Desc>Колонисты так близко к сбежавшему боссу в момент его смерти получают опыт за зачистку. Если никто не так близок, платится всей колонии.</IsekaiDungeons.Settings.BreachXpRadius.Desc>
+	<!-- EN: Countdown length -->
+	<IsekaiDungeons.Settings.BreakTimerMultiplier>Длина обратного отсчёта</IsekaiDungeons.Settings.BreakTimerMultiplier>
+	<!-- EN: Scales how long a gate counts down before it breaches. Each dungeon type sets its own base time by rank. -->
+	<IsekaiDungeons.Settings.BreakTimerMultiplier.Desc>Масштабирует, сколько врата отсчитывают перед прорывом. Каждый тип подземелья устанавливает своё базовое время по рангу.</IsekaiDungeons.Settings.BreakTimerMultiplier.Desc>
+	<!-- EN: Broken site bonus -->
+	<IsekaiDungeons.Settings.BrokenFeeMultiplier>Бонус за сломанное место</IsekaiDungeons.Settings.BrokenFeeMultiplier>
+	<!-- EN: Extra fee multiplier for clearing a broken or rescue site. -->
+	<IsekaiDungeons.Settings.BrokenFeeMultiplier.Desc>Дополнительный множитель платы за зачистку сломанного или спасательного места.</IsekaiDungeons.Settings.BrokenFeeMultiplier.Desc>
+	<!-- EN: Scatter radius -->
+	<IsekaiDungeons.Settings.BrokenScatterRadius>Радиус разброса</IsekaiDungeons.Settings.BrokenScatterRadius>
+	<!-- EN: How far from the torn gate the loose creatures are spread. -->
+	<IsekaiDungeons.Settings.BrokenScatterRadius.Desc>Насколько далеко от разорванных врат разбросаны свободные существа.</IsekaiDungeons.Settings.BrokenScatterRadius.Desc>
+	<!-- EN: Days a broken site stays -->
+	<IsekaiDungeons.Settings.BrokenSiteDays>Дни, сколько держится сломанное место</IsekaiDungeons.Settings.BrokenSiteDays>
+	<!-- EN: How long a broken site stays on the world map before the guild writes it off. -->
+	<IsekaiDungeons.Settings.BrokenSiteDays.Desc>Сколько сломанное место остаётся на мировой карте, прежде чем гильдия спишет его.</IsekaiDungeons.Settings.BrokenSiteDays.Desc>
+	<!-- EN: Loose at a broken site -->
+	<IsekaiDungeons.Settings.BrokenSurfaceShare>Свободно на сломанном месте</IsekaiDungeons.Settings.BrokenSurfaceShare>
+	<!-- EN: Share of the dungeon's creatures already on the surface when you arrive at a broken site. -->
+	<IsekaiDungeons.Settings.BrokenSurfaceShare.Desc>Доля существ подземелья, уже на поверхности, когда вы прибываете к сломанному месту.</IsekaiDungeons.Settings.BrokenSurfaceShare.Desc>
+	<!-- EN: Work at your rank (deep bench) -->
+	<IsekaiDungeons.Settings.CeilingChanceDeep>Работа на вашем ранге (глубокая скамейка)</IsekaiDungeons.Settings.CeilingChanceDeep>
+	<!-- EN: The same chance for a colony with a full expedition roster near the top. -->
+	<IsekaiDungeons.Settings.CeilingChanceDeep.Desc>Тот же шанс для колонии с полным экспедиционным составом рядом с верхом.</IsekaiDungeons.Settings.CeilingChanceDeep.Desc>
+	<!-- EN: Work at your rank (ordinary roster) -->
+	<IsekaiDungeons.Settings.CeilingChanceNormal>Работа на вашем ранге (обычный состав)</IsekaiDungeons.Settings.CeilingChanceNormal>
+	<!-- EN: The same chance for a colony with a few colonists near the top. -->
+	<IsekaiDungeons.Settings.CeilingChanceNormal.Desc>Тот же шанс для колонии с несколькими колонистами рядом с верхом.</IsekaiDungeons.Settings.CeilingChanceNormal.Desc>
+	<!-- EN: Work at your rank (lone champion) -->
+	<IsekaiDungeons.Settings.CeilingChanceSolo>Работа на вашем ранге (одинокий чемпион)</IsekaiDungeons.Settings.CeilingChanceSolo>
+	<!-- EN: Chance a contract reaches up to your best colonist's rank when nobody else is close to that rank. -->
+	<IsekaiDungeons.Settings.CeilingChanceSolo.Desc>Шанс, что контракт дотягивается до ранга вашего лучшего колониста, когда рядом с этим рангом никто больше не близок.</IsekaiDungeons.Settings.CeilingChanceSolo.Desc>
+	<!-- EN: Wing guard budget -->
+	<IsekaiDungeons.Settings.ChampionBudgetFactor>Бюджет стража крыла</IsekaiDungeons.Settings.ChampionBudgetFactor>
+	<!-- EN: Budget multiplier for the room guarding a wing's treasure. -->
+	<IsekaiDungeons.Settings.ChampionBudgetFactor.Desc>Множитель бюджета комнаты, охраняющей сокровище крыла.</IsekaiDungeons.Settings.ChampionBudgetFactor.Desc>
+	<!-- EN: Already broken -->
+	<IsekaiDungeons.Settings.ChancePostedBroken>Уже прорваны</IsekaiDungeons.Settings.ChancePostedBroken>
+	<!-- EN: Chance a new contract is a gate that has already broken open, with creatures loose around it. -->
+	<IsekaiDungeons.Settings.ChancePostedBroken.Desc>Шанс, что новый контракт — врата, которые уже прорвались, с существами вокруг них свободно.</IsekaiDungeons.Settings.ChancePostedBroken.Desc>
+	<!-- EN: Survey chance -->
+	<IsekaiDungeons.Settings.ChancePostedDeepReport>Шанс обследования</IsekaiDungeons.Settings.ChancePostedDeepReport>
+	<!-- EN: Chance a guild cycle reports a deep dungeon instead of posting a contract. With contracts off, every cycle tries a survey. -->
+	<IsekaiDungeons.Settings.ChancePostedDeepReport.Desc>Шанс, что цикл гильдии сообщит о глубоком подземелье вместо вывешивания контракта. При выключенных контрактах каждый цикл пробует обследование.</IsekaiDungeons.Settings.ChancePostedDeepReport.Desc>
+	<!-- EN: Rescue -->
+	<IsekaiDungeons.Settings.ChancePostedRescue>Спасение</IsekaiDungeons.Settings.ChancePostedRescue>
+	<!-- EN: Chance a new contract is a break on another faction's land, with their defenders holding the line. -->
+	<IsekaiDungeons.Settings.ChancePostedRescue.Desc>Шанс, что новый контракт — прорыв на земле другой фракции, с их защитниками, удерживающими линию.</IsekaiDungeons.Settings.ChancePostedRescue.Desc>
+	<!-- EN: Common prizes -->
+	<IsekaiDungeons.Settings.ChestCommonWeight>Обычные призы</IsekaiDungeons.Settings.ChestCommonWeight>
+	<!-- EN: How likely a chest is to open on a common prize. -->
+	<IsekaiDungeons.Settings.ChestCommonWeight.Desc>Насколько вероятно, что сундук откроется обычным призом.</IsekaiDungeons.Settings.ChestCommonWeight.Desc>
+	<!-- EN: Epic prizes -->
+	<IsekaiDungeons.Settings.ChestEpicWeight>Эпические призы</IsekaiDungeons.Settings.ChestEpicWeight>
+	<!-- EN: How likely a chest is to open on an epic prize. -->
+	<IsekaiDungeons.Settings.ChestEpicWeight.Desc>Насколько вероятно, что сундук откроется эпическим призом.</IsekaiDungeons.Settings.ChestEpicWeight.Desc>
+	<!-- EN: Chest haul message -->
+	<IsekaiDungeons.Settings.ChestHaulMessage>Сообщение о добыче сундуков</IsekaiDungeons.Settings.ChestHaulMessage>
+	<!-- EN: Name the chests a clear paid when it pays more than one. -->
+	<IsekaiDungeons.Settings.ChestHaulMessage.Desc>Называть сундуки, которые зачистка заплатила, когда платит больше одного.</IsekaiDungeons.Settings.ChestHaulMessage.Desc>
+	<!-- EN: Legendary prizes -->
+	<IsekaiDungeons.Settings.ChestLegendaryWeight>Легендарные призы</IsekaiDungeons.Settings.ChestLegendaryWeight>
+	<!-- EN: How likely a chest is to open on a legendary prize. Rarity also sets the prize's quality, refinement and rune chance. -->
+	<IsekaiDungeons.Settings.ChestLegendaryWeight.Desc>Насколько вероятно, что сундук откроется легендарным призом. Редкость также задаёт качество приза, доработку и шанс руны.</IsekaiDungeons.Settings.ChestLegendaryWeight.Desc>
+	<!-- EN: Rare prizes -->
+	<IsekaiDungeons.Settings.ChestRareWeight>Редкие призы</IsekaiDungeons.Settings.ChestRareWeight>
+	<!-- EN: How likely a chest is to open on a rare prize. -->
+	<IsekaiDungeons.Settings.ChestRareWeight.Desc>Насколько вероятно, что сундук откроется редким призом.</IsekaiDungeons.Settings.ChestRareWeight.Desc>
+	<!-- EN: Clear experience base -->
+	<IsekaiDungeons.Settings.ClearXpBaseByRank>Базовый опыт за зачистку</IsekaiDungeons.Settings.ClearXpBaseByRank>
+	<!-- EN: Base experience at each rank, before the clear experience premium. -->
+	<IsekaiDungeons.Settings.ClearXpBaseByRank.Desc>Базовый опыт на каждом ранге, до премии опыта за зачистку.</IsekaiDungeons.Settings.ClearXpBaseByRank.Desc>
+	<!-- EN: Clear experience premium -->
+	<IsekaiDungeons.Settings.ClearXpMultiplier>Премия опыта за зачистку</IsekaiDungeons.Settings.ClearXpMultiplier>
+	<!-- EN: Dungeon clear experience as a multiple of the quest experience for the same rank. Every colonist inside gets it in full. -->
+	<IsekaiDungeons.Settings.ClearXpMultiplier.Desc>Опыт за зачистку подземелья как кратное опыту задания того же ранга. Каждый колонист внутри получает его полностью.</IsekaiDungeons.Settings.ClearXpMultiplier.Desc>
+	<!-- EN: Collapse after leaving -->
+	<IsekaiDungeons.Settings.ClearedCollapseHours>Рушение после ухода</IsekaiDungeons.Settings.ClearedCollapseHours>
+	<!-- EN: How long a cleared dungeon must stay empty of your pawns before its gate closes. -->
+	<IsekaiDungeons.Settings.ClearedCollapseHours.Desc>Сколько зачищенное подземелье должно оставаться пустым от ваших пешек, прежде чем его врата закроются.</IsekaiDungeons.Settings.ClearedCollapseHours.Desc>
+	<!-- EN: Coin -->
+	<IsekaiDungeons.Settings.CoinShare>Монеты</IsekaiDungeons.Settings.CoinShare>
+	<!-- EN: Share of the hoard paid as loose coin. -->
+	<IsekaiDungeons.Settings.CoinShare.Desc>Доля сокровищницы, выплачиваемая свободными монетами.</IsekaiDungeons.Settings.CoinShare.Desc>
+	<!-- EN: Deep cold: deepest floor -->
+	<IsekaiDungeons.Settings.ColdDeepestTemp>Глубокий холод: глубочайший этаж</IsekaiDungeons.Settings.ColdDeepestTemp>
+	<!-- EN: Temperature on its deepest floor. Floors between are interpolated. -->
+	<IsekaiDungeons.Settings.ColdDeepestTemp.Desc>Температура на его глубочайшем этаже. Этажи между интерполируются.</IsekaiDungeons.Settings.ColdDeepestTemp.Desc>
+	<!-- EN: Deep cold: first floor -->
+	<IsekaiDungeons.Settings.ColdFirstFloorTemp>Глубокий холод: первый этаж</IsekaiDungeons.Settings.ColdFirstFloorTemp>
+	<!-- EN: Temperature on the first floor of a cold dungeon. -->
+	<IsekaiDungeons.Settings.ColdFirstFloorTemp.Desc>Температура на первом этаже холодного подземелья.</IsekaiDungeons.Settings.ColdFirstFloorTemp.Desc>
+	<!-- EN: + bronze -->
+	<IsekaiDungeons.Settings.Column.Grade.1>+ бронза</IsekaiDungeons.Settings.Column.Grade.1>
+	<!-- EN: + silver -->
+	<IsekaiDungeons.Settings.Column.Grade.2>+ серебро</IsekaiDungeons.Settings.Column.Grade.2>
+	<!-- EN: + gold -->
+	<IsekaiDungeons.Settings.Column.Grade.3>+ золото</IsekaiDungeons.Settings.Column.Grade.3>
+	<!-- EN: + jade -->
+	<IsekaiDungeons.Settings.Column.Grade.4>+ нефрит</IsekaiDungeons.Settings.Column.Grade.4>
+	<!-- EN: Hole -->
+	<IsekaiDungeons.Settings.Column.Register.Hole>Яма</IsekaiDungeons.Settings.Column.Register.Hole>
+	<!-- EN: Lair -->
+	<IsekaiDungeons.Settings.Column.Register.Lair>Логово</IsekaiDungeons.Settings.Column.Register.Lair>
+	<!-- EN: Stronghold -->
+	<IsekaiDungeons.Settings.Column.Register.Stronghold>Твердыня</IsekaiDungeons.Settings.Column.Register.Stronghold>
+	<!-- EN: Temple -->
+	<IsekaiDungeons.Settings.Column.Register.Temple>Храм</IsekaiDungeons.Settings.Column.Register.Temple>
+	<!-- EN: Wonder -->
+	<IsekaiDungeons.Settings.Column.Register.Wonder>Чудо</IsekaiDungeons.Settings.Column.Register.Wonder>
+	<!-- EN: Wave {VALUE} -->
+	<IsekaiDungeons.Settings.Column.Wave>Волна {VALUE}</IsekaiDungeons.Settings.Column.Wave>
+	<!-- EN: Contract ranks below your best -->
+	<IsekaiDungeons.Settings.ContractCentreOffsetByBestRank>Ранги контрактов ниже вашего лучшего</IsekaiDungeons.Settings.ContractCentreOffsetByBestRank>
+	<!-- EN: How many ranks below your best colonist contracts centre on, by that colonist's rank. -->
+	<IsekaiDungeons.Settings.ContractCentreOffsetByBestRank.Desc>Насколько ниже вашего лучшего колониста центрируются контракты, по рангу этого колониста.</IsekaiDungeons.Settings.ContractCentreOffsetByBestRank.Desc>
+	<!-- EN: Travel distance -->
+	<IsekaiDungeons.Settings.ContractDistanceMultiplier>Дистанция путешествия</IsekaiDungeons.Settings.ContractDistanceMultiplier>
+	<!-- EN: Scales how far away contracts are posted. Higher ranks are always sent farther. -->
+	<IsekaiDungeons.Settings.ContractDistanceMultiplier.Desc>Масштабирует, как далеко вывешиваются контракты. Высокие ранги всегда отправляются дальше.</IsekaiDungeons.Settings.ContractDistanceMultiplier.Desc>
+	<!-- EN: Finder's fee -->
+	<IsekaiDungeons.Settings.ContractFeeMultiplier>Плата за находку</IsekaiDungeons.Settings.ContractFeeMultiplier>
+	<!-- EN: Scales the silver the guild pays for a completed contract. -->
+	<IsekaiDungeons.Settings.ContractFeeMultiplier.Desc>Масштабирует серебро, которое гильдия платит за завершённый контракт.</IsekaiDungeons.Settings.ContractFeeMultiplier.Desc>
+	<!-- EN: Guild goodwill -->
+	<IsekaiDungeons.Settings.ContractGuildGoodwillByRank>Доброжелательность Гильдии</IsekaiDungeons.Settings.ContractGuildGoodwillByRank>
+	<!-- EN: Goodwill with the Adventurers' Guild for completing a contract at each rank. Needs the Guild Faction add-on. -->
+	<IsekaiDungeons.Settings.ContractGuildGoodwillByRank.Desc>Доброжелательность с Гильдией Авантюристов за завершение контракта на каждом ранге. Нужен аддон «Фракция Гильдии».</IsekaiDungeons.Settings.ContractGuildGoodwillByRank.Desc>
+	<!-- EN: Contract farthest distance -->
+	<IsekaiDungeons.Settings.ContractMaxTilesByRank>Дальнейшая дистанция контракта</IsekaiDungeons.Settings.ContractMaxTilesByRank>
+	<!-- EN: Most world tiles away, before the travel distance setting. -->
+	<IsekaiDungeons.Settings.ContractMaxTilesByRank.Desc>Максимум мировых клеток, до настройки дистанции путешествия.</IsekaiDungeons.Settings.ContractMaxTilesByRank.Desc>
+	<!-- EN: Contract nearest distance -->
+	<IsekaiDungeons.Settings.ContractMinTilesByRank>Ближайшая дистанция контракта</IsekaiDungeons.Settings.ContractMinTilesByRank>
+	<!-- EN: Fewest world tiles away a contract of each rank is posted, before the travel distance setting. -->
+	<IsekaiDungeons.Settings.ContractMinTilesByRank.Desc>Минимум мировых клеток, на расстоянии которых вывешивается контракт каждого ранга, до настройки дистанции путешествия.</IsekaiDungeons.Settings.ContractMinTilesByRank.Desc>
+	<!-- EN: Rank shift -->
+	<IsekaiDungeons.Settings.ContractRankShift>Сдвиг ранга</IsekaiDungeons.Settings.ContractRankShift>
+	<!-- EN: Moves the rank contracts centre on up or down. They still never go above your best colonist. -->
+	<IsekaiDungeons.Settings.ContractRankShift.Desc>Сдвигает центр рангов контрактов вверх или вниз. Они всё ещё никогда не поднимаются выше вашего лучшего колониста.</IsekaiDungeons.Settings.ContractRankShift.Desc>
+	<!-- EN: Finder's fee silver -->
+	<IsekaiDungeons.Settings.ContractSilverByRank>Серебро платы за находку</IsekaiDungeons.Settings.ContractSilverByRank>
+	<!-- EN: Silver the guild pays at each rank, before the finder's fee setting. -->
+	<IsekaiDungeons.Settings.ContractSilverByRank.Desc>Серебро, которое гильдия платит на каждом ранге, до настройки платы за находку.</IsekaiDungeons.Settings.ContractSilverByRank.Desc>
+	<!-- EN: Corridor torch spacing -->
+	<IsekaiDungeons.Settings.CorridorTorchSpacingByRegister>Расстояние между коридорными факелами</IsekaiDungeons.Settings.CorridorTorchSpacingByRegister>
+	<!-- EN: Cells between corridor torches at each decor level, from the lowest ranks to the highest. Zero means no torches. -->
+	<IsekaiDungeons.Settings.CorridorTorchSpacingByRegister.Desc>Клеток между коридорными факелами на каждом уровне декора от низших рангов к высшим. Ноль значит без факелов.</IsekaiDungeons.Settings.CorridorTorchSpacingByRegister.Desc>
+	<!-- EN: Torch spacing -->
+	<IsekaiDungeons.Settings.CorridorTorchSpacingMultiplier>Расстояние между факелами</IsekaiDungeons.Settings.CorridorTorchSpacingMultiplier>
+	<!-- EN: Scales the distance between corridor torches. Higher means fewer torches. -->
+	<IsekaiDungeons.Settings.CorridorTorchSpacingMultiplier.Desc>Масштабирует расстояние между коридорными факелами. Выше значит меньше факелов.</IsekaiDungeons.Settings.CorridorTorchSpacingMultiplier.Desc>
+	<!-- EN: Days before a contract breaks -->
+	<IsekaiDungeons.Settings.DaysBeforeBreak>Дни до прорыва контракта</IsekaiDungeons.Settings.DaysBeforeBreak>
+	<!-- EN: How long a posted gate waits before it tears open by itself. It then turns into a broken contract instead of disappearing. -->
+	<IsekaiDungeons.Settings.DaysBeforeBreak.Desc>Сколько вывешенные врата ждут, прежде чем разорваться сами. Затем они превращаются в сломанный контракт вместо исчезновения.</IsekaiDungeons.Settings.DaysBeforeBreak.Desc>
+	<!-- EN: Large room decor ceiling -->
+	<IsekaiDungeons.Settings.DecorAreaFactorMax>Потолок декора большой комнаты</IsekaiDungeons.Settings.DecorAreaFactorMax>
+	<!-- EN: Most decor multiplier a large room gets for its size. -->
+	<IsekaiDungeons.Settings.DecorAreaFactorMax.Desc>Наибольший множитель декора, который большая комната получает за свой размер.</IsekaiDungeons.Settings.DecorAreaFactorMax.Desc>
+	<!-- EN: Small room decor floor -->
+	<IsekaiDungeons.Settings.DecorAreaFactorMin>Пол декора маленькой комнаты</IsekaiDungeons.Settings.DecorAreaFactorMin>
+	<!-- EN: Least decor multiplier a small room gets for its size. -->
+	<IsekaiDungeons.Settings.DecorAreaFactorMin.Desc>Наименьший множитель декора, который маленькая комната получает за свой размер.</IsekaiDungeons.Settings.DecorAreaFactorMin.Desc>
+	<!-- EN: Decor attempts per room -->
+	<IsekaiDungeons.Settings.DecorAttemptsPerRoom>Попыток декора на комнату</IsekaiDungeons.Settings.DecorAttemptsPerRoom>
+	<!-- EN: Placement tries per room before it gives up. More tries fill crowded rooms better and generate a little slower. -->
+	<IsekaiDungeons.Settings.DecorAttemptsPerRoom.Desc>Попыток размещения на комнату, прежде чем она сдаётся. Больше попыток лучше заполняют тесные комнаты и чуть медленнее генерируют.</IsekaiDungeons.Settings.DecorAttemptsPerRoom.Desc>
+	<!-- EN: Boss room decor -->
+	<IsekaiDungeons.Settings.DecorBossFactor>Декор комнаты босса</IsekaiDungeons.Settings.DecorBossFactor>
+	<!-- EN: Decor multiplier for the boss room. -->
+	<IsekaiDungeons.Settings.DecorBossFactor.Desc>Множитель декора для комнаты босса.</IsekaiDungeons.Settings.DecorBossFactor.Desc>
+	<!-- EN: Combat room decor -->
+	<IsekaiDungeons.Settings.DecorCombatFactor>Декор боевых комнат</IsekaiDungeons.Settings.DecorCombatFactor>
+	<!-- EN: Decor multiplier for ordinary rooms. -->
+	<IsekaiDungeons.Settings.DecorCombatFactor.Desc>Множитель декора для обычных комнат.</IsekaiDungeons.Settings.DecorCombatFactor.Desc>
+	<!-- EN: Corridor torches -->
+	<IsekaiDungeons.Settings.DecorCorridorTorches>Факелы в коридорах</IsekaiDungeons.Settings.DecorCorridorTorches>
+	<!-- EN: Light the corridors of higher-rank dungeons with torches. -->
+	<IsekaiDungeons.Settings.DecorCorridorTorches.Desc>Освещать коридоры подземелий более высокого ранга факелами.</IsekaiDungeons.Settings.DecorCorridorTorches.Desc>
+	<!-- EN: Decor density -->
+	<IsekaiDungeons.Settings.DecorDensityMultiplier>Плотность декора</IsekaiDungeons.Settings.DecorDensityMultiplier>
+	<!-- EN: Scales how much decor every room gets. -->
+	<IsekaiDungeons.Settings.DecorDensityMultiplier.Desc>Масштабирует, сколько декора получает каждая комната.</IsekaiDungeons.Settings.DecorDensityMultiplier.Desc>
+	<!-- EN: Decor at the far end -->
+	<IsekaiDungeons.Settings.DecorDepthEnd>Декор в дальнем конце</IsekaiDungeons.Settings.DecorDepthEnd>
+	<!-- EN: Decor multiplier in the deepest rooms. Rooms between are interpolated. -->
+	<IsekaiDungeons.Settings.DecorDepthEnd.Desc>Множитель декора в глубочайших комнатах. Комнаты между интерполируются.</IsekaiDungeons.Settings.DecorDepthEnd.Desc>
+	<!-- EN: Decor near the entrance -->
+	<IsekaiDungeons.Settings.DecorDepthStart>Декор у входа</IsekaiDungeons.Settings.DecorDepthStart>
+	<!-- EN: Decor multiplier at the start of the dungeon. -->
+	<IsekaiDungeons.Settings.DecorDepthStart.Desc>Множитель декора в начале подземелья.</IsekaiDungeons.Settings.DecorDepthStart.Desc>
+	<!-- EN: Decor -->
+	<IsekaiDungeons.Settings.DecorEnabled>Декор</IsekaiDungeons.Settings.DecorEnabled>
+	<!-- EN: Dress dungeons with torches, statues, furniture and worked stone that grow richer with rank. -->
+	<IsekaiDungeons.Settings.DecorEnabled.Desc>Одевайте подземелья факелами, статуями, мебелью и обработанным камнем, которые богатеют с рангом.</IsekaiDungeons.Settings.DecorEnabled.Desc>
+	<!-- EN: Entry room decor -->
+	<IsekaiDungeons.Settings.DecorEntryFactor>Декор входной комнаты</IsekaiDungeons.Settings.DecorEntryFactor>
+	<!-- EN: Decor multiplier for the room you arrive in. -->
+	<IsekaiDungeons.Settings.DecorEntryFactor.Desc>Множитель декора для комнаты, куда вы прибываете.</IsekaiDungeons.Settings.DecorEntryFactor.Desc>
+	<!-- EN: Space between fire lights -->
+	<IsekaiDungeons.Settings.DecorFireSpacing>Расстояние между огнями</IsekaiDungeons.Settings.DecorFireSpacing>
+	<!-- EN: Least distance between two fire lights in the same room. -->
+	<IsekaiDungeons.Settings.DecorFireSpacing.Desc>Наименьшее расстояние между двумя огнями в одной комнате.</IsekaiDungeons.Settings.DecorFireSpacing.Desc>
+	<!-- EN: Cave plants kept from fire -->
+	<IsekaiDungeons.Settings.DecorPlantFireDistance>Пещерные растения подальше от огня</IsekaiDungeons.Settings.DecorPlantFireDistance>
+	<!-- EN: Least distance between glowing cave plants and fire. Cave plants die in any other light. -->
+	<IsekaiDungeons.Settings.DecorPlantFireDistance.Desc>Наименьшее расстояние между светящимися пещерными растениями и огнём. Пещерные растения умирают в любом другом свете.</IsekaiDungeons.Settings.DecorPlantFireDistance.Desc>
+	<!-- EN: Decor points -->
+	<IsekaiDungeons.Settings.DecorPointsByRank>Очки декора</IsekaiDungeons.Settings.DecorPointsByRank>
+	<!-- EN: Decor budget of a reference room at each rank. -->
+	<IsekaiDungeons.Settings.DecorPointsByRank.Desc>Бюджет декора эталонной комнаты на каждом ранге.</IsekaiDungeons.Settings.DecorPointsByRank.Desc>
+	<!-- EN: Decor reference area -->
+	<IsekaiDungeons.Settings.DecorReferenceArea>Эталонная площадь декора</IsekaiDungeons.Settings.DecorReferenceArea>
+	<!-- EN: Room size in cells that gets exactly the rank's decor points. Bigger rooms get more, smaller ones less. -->
+	<IsekaiDungeons.Settings.DecorReferenceArea.Desc>Размер комнаты в клетках, который получает ровно очки декора ранга. Большие комнаты получают больше, маленькие — меньше.</IsekaiDungeons.Settings.DecorReferenceArea.Desc>
+	<!-- EN: Worked rock floors -->
+	<IsekaiDungeons.Settings.DecorRefineFloors>Обработанные каменные полы</IsekaiDungeons.Settings.DecorRefineFloors>
+	<!-- EN: Carved dungeons get rough-hewn and then smooth stone floors as rank rises. -->
+	<IsekaiDungeons.Settings.DecorRefineFloors.Desc>Вырезанные подземелья получают грубо отсечённые, а затем гладкие каменные полы по мере роста ранга.</IsekaiDungeons.Settings.DecorRefineFloors.Desc>
+	<!-- EN: Smoothed walls -->
+	<IsekaiDungeons.Settings.DecorSmoothWalls>Сглаженные стены</IsekaiDungeons.Settings.DecorSmoothWalls>
+	<!-- EN: Carved dungeons get smoothed rock walls at higher ranks. -->
+	<IsekaiDungeons.Settings.DecorSmoothWalls.Desc>Вырезанные подземелья получают сглаженные каменные стены на более высоких рангах.</IsekaiDungeons.Settings.DecorSmoothWalls.Desc>
+	<!-- EN: Treasure room decor -->
+	<IsekaiDungeons.Settings.DecorTreasureFactor>Декор комнат с сокровищами</IsekaiDungeons.Settings.DecorTreasureFactor>
+	<!-- EN: Decor multiplier for treasure rooms. -->
+	<IsekaiDungeons.Settings.DecorTreasureFactor.Desc>Множитель декора для комнат с сокровищами.</IsekaiDungeons.Settings.DecorTreasureFactor.Desc>
+	<!-- EN: Deep bench size -->
+	<IsekaiDungeons.Settings.DeepBenchCount>Размер глубокой скамейки</IsekaiDungeons.Settings.DeepBenchCount>
+	<!-- EN: Colonists within one rank of your best that count as a full expedition roster. -->
+	<IsekaiDungeons.Settings.DeepBenchCount.Desc>Колонисты в пределах одного ранга от вашего лучшего, которые считаются полным экспедиционным составом.</IsekaiDungeons.Settings.DeepBenchCount.Desc>
+	<!-- EN: Survey lifetime -->
+	<IsekaiDungeons.Settings.DeepDungeonLifetimeDays>Срок жизни обследования</IsekaiDungeons.Settings.DeepDungeonLifetimeDays>
+	<!-- EN: Days a deep dungeon stays on the world map with no party inside. The count starts again each time a party goes in, and the guild warns you before it strikes one. Off: a deep dungeon stays until it is cleared. -->
+	<IsekaiDungeons.Settings.DeepDungeonLifetimeDays.Desc>Дни, сколько глубокое подземелье остаётся на мировой карте без группы внутри. Отсчёт начинается снова каждый раз, когда группа входит, и гильдия предупреждает вас, прежде чем вычёркивать одно. Выкл.: глубокое подземелье остаётся, пока не будет зачищено.</IsekaiDungeons.Settings.DeepDungeonLifetimeDays.Desc>
+	<!-- EN: Deep dungeon surveys -->
+	<IsekaiDungeons.Settings.DeepDungeonsEnabled>Обследования глубоких подземелий</IsekaiDungeons.Settings.DeepDungeonsEnabled>
+	<!-- EN: The guild reports multi-floor dungeons it has surveyed. Deep dungeons already on the planet stay. -->
+	<IsekaiDungeons.Settings.DeepDungeonsEnabled.Desc>Гильдия сообщает о многоэтажных подземельях, которые она обследовала. Глубокие подземелья, уже на планете, остаются.</IsekaiDungeons.Settings.DeepDungeonsEnabled.Desc>
+	<!-- EN: Deep encounters -->
+	<IsekaiDungeons.Settings.DeepEncounterMultiplier>Столкновения глубоких подземелий</IsekaiDungeons.Settings.DeepEncounterMultiplier>
+	<!-- EN: Encounter strength on deep dungeon floors, on top of the global setting. -->
+	<IsekaiDungeons.Settings.DeepEncounterMultiplier.Desc>Сила столкновений на этажах глубоких подземелий поверх глобальной настройки.</IsekaiDungeons.Settings.DeepEncounterMultiplier.Desc>
+	<!-- EN: Deep loot -->
+	<IsekaiDungeons.Settings.DeepLootMultiplier>Добыча глубоких подземелий</IsekaiDungeons.Settings.DeepLootMultiplier>
+	<!-- EN: Loot value on deep dungeon floors, on top of the global setting. -->
+	<IsekaiDungeons.Settings.DeepLootMultiplier.Desc>Ценность добычи на этажах глубоких подземелий поверх глобальной настройки.</IsekaiDungeons.Settings.DeepLootMultiplier.Desc>
+	<!-- EN: Deep experience -->
+	<IsekaiDungeons.Settings.DeepXpMultiplier>Опыт глубоких подземелий</IsekaiDungeons.Settings.DeepXpMultiplier>
+	<!-- EN: Clear experience on deep dungeon floors, on top of the global setting. -->
+	<IsekaiDungeons.Settings.DeepXpMultiplier.Desc>Опыт за зачистку на этажах глубоких подземелий поверх глобальной настройки.</IsekaiDungeons.Settings.DeepXpMultiplier.Desc>
+	<!-- EN: Defender ring -->
+	<IsekaiDungeons.Settings.DefenderRingRadius>Кольцо защитников</IsekaiDungeons.Settings.DefenderRingRadius>
+	<!-- EN: How far from the gate a rescued faction's defenders hold. -->
+	<IsekaiDungeons.Settings.DefenderRingRadius.Desc>Насколько далеко от врат удерживают защитники спасаемой фракции.</IsekaiDungeons.Settings.DefenderRingRadius.Desc>
+	<!-- EN: Dungeon dread -->
+	<IsekaiDungeons.Settings.DungeonDreadEnabled>Ужас подземелья</IsekaiDungeons.Settings.DungeonDreadEnabled>
+	<!-- EN: Colonists inside a dungeon that is still alive get a mood penalty that grows with its rank. The other dungeon moods follow Isekai Leveling's mood setting. -->
+	<IsekaiDungeons.Settings.DungeonDreadEnabled.Desc>Колонисты внутри ещё живого подземелья получают штраф настроения, растущий с его рангом. Другие настроения подземелий следуют настройке настроений Isekai Leveling.</IsekaiDungeons.Settings.DungeonDreadEnabled.Desc>
+	<!-- EN: Dungeon music -->
+	<IsekaiDungeons.Settings.DungeonMusicEnabled>Музыка подземелий</IsekaiDungeons.Settings.DungeonMusicEnabled>
+	<!-- EN: Play the dungeon themes while you are looking at a dungeon or tower floor. -->
+	<IsekaiDungeons.Settings.DungeonMusicEnabled.Desc>Играть темы подземелий, пока вы смотрите на подземелье или этаж башни.</IsekaiDungeons.Settings.DungeonMusicEnabled.Desc>
+	<!-- EN: Ejection stun -->
+	<IsekaiDungeons.Settings.EjectStunSeconds>Оглушение при выбросе</IsekaiDungeons.Settings.EjectStunSeconds>
+	<!-- EN: How long pawns are stunned when a collapsing or breaching dungeon throws them out. -->
+	<IsekaiDungeons.Settings.EjectStunSeconds.Desc>Сколько пешки оглушены, когда рушащееся или прорывающееся подземелье выбрасывает их.</IsekaiDungeons.Settings.EjectStunSeconds.Desc>
+	<!-- EN: Elijah's mirrors per colonist -->
+	<IsekaiDungeons.Settings.ElijahMirrorsPerMember>Зеркала Илии на колониста</IsekaiDungeons.Settings.ElijahMirrorsPerMember>
+	<!-- EN: Each time Elijah loses another quarter of her health (at 75%, 50% and 25%), she calls up this many mirror copies of every colonist on her floor. A copy's gear vanishes when it falls. 0 turns her mirror phases off. -->
+	<IsekaiDungeons.Settings.ElijahMirrorsPerMember.Desc>Каждый раз, когда Илия теряет ещё четверть здоровья (на 75%, 50% и 25%), она призывает столько зеркальных копий каждого колониста на её этаже. Снаряжение копии исчезает, когда она падает. 0 выключает её зеркальные фазы.</IsekaiDungeons.Settings.ElijahMirrorsPerMember.Desc>
+	<!-- EN: Elixirs -->
+	<IsekaiDungeons.Settings.ElixirChance>Эликсиры</IsekaiDungeons.Settings.ElixirChance>
+	<!-- EN: Chance an A-rank or better hoard includes elixirs. -->
+	<IsekaiDungeons.Settings.ElixirChance.Desc>Шанс, что сокровищница ранга A или лучше включает эликсиры.</IsekaiDungeons.Settings.ElixirChance.Desc>
+	<!-- EN: Event rooms -->
+	<IsekaiDungeons.Settings.EventRoomFraction>Событийные комнаты</IsekaiDungeons.Settings.EventRoomFraction>
+	<!-- EN: Share of a dungeon's main-path rooms that can become room events such as ambushes, traps or guarded hoards. -->
+	<IsekaiDungeons.Settings.EventRoomFraction.Desc>Доля комнат главного пути подземелья, которые могут стать комнатными событиями, такими как засады, ловушки или охраняемые сокровища.</IsekaiDungeons.Settings.EventRoomFraction.Desc>
+	<!-- EN: Extra chests -->
+	<IsekaiDungeons.Settings.ExtraChestChanceMultiplier>Лишние сундуки</IsekaiDungeons.Settings.ExtraChestChanceMultiplier>
+	<!-- EN: Scales the chance of extra lower-grade chests on top of the one every clear pays. -->
+	<IsekaiDungeons.Settings.ExtraChestChanceMultiplier.Desc>Масштабирует шанс лишних сундуков более низкого ранга поверх того одного, что платит каждая зачистка.</IsekaiDungeons.Settings.ExtraChestChanceMultiplier.Desc>
+	<!-- EN: Extra chests on a bronze clear -->
+	<IsekaiDungeons.Settings.ExtraChestChancesBronze>Лишние сундуки при бронзовой зачистке</IsekaiDungeons.Settings.ExtraChestChancesBronze>
+	<!-- EN: Chances of extra chests when a clear pays bronze (F to C). Nothing is below bronze, so its rolls repeat bronze. -->
+	<IsekaiDungeons.Settings.ExtraChestChancesBronze.Desc>Шансы лишних сундуков, когда зачистка платит бронзу (F до C). Ниже бронзы ничего нет, так что её броски повторяют бронзу.</IsekaiDungeons.Settings.ExtraChestChancesBronze.Desc>
+	<!-- EN: Extra chests on a gold clear -->
+	<IsekaiDungeons.Settings.ExtraChestChancesGold>Лишние сундуки при золотой зачистке</IsekaiDungeons.Settings.ExtraChestChancesGold>
+	<!-- EN: Chances of extra chests when a clear pays gold (S and SS). -->
+	<IsekaiDungeons.Settings.ExtraChestChancesGold.Desc>Шансы лишних сундуков, когда зачистка платит золото (S и SS).</IsekaiDungeons.Settings.ExtraChestChancesGold.Desc>
+	<!-- EN: Extra chests on a jade clear -->
+	<IsekaiDungeons.Settings.ExtraChestChancesJade>Лишние сундуки при нефритовой зачистке</IsekaiDungeons.Settings.ExtraChestChancesJade>
+	<!-- EN: Chances of extra chests when a clear pays jade (SSS and Nation). -->
+	<IsekaiDungeons.Settings.ExtraChestChancesJade.Desc>Шансы лишних сундуков, когда зачистка платит нефрит (SSS и страна).</IsekaiDungeons.Settings.ExtraChestChancesJade.Desc>
+	<!-- EN: Extra chests on a silver clear -->
+	<IsekaiDungeons.Settings.ExtraChestChancesSilver>Лишние сундуки при серебряной зачистке</IsekaiDungeons.Settings.ExtraChestChancesSilver>
+	<!-- EN: Chances of extra chests when a clear pays silver (B and A). -->
+	<IsekaiDungeons.Settings.ExtraChestChancesSilver.Desc>Шансы лишних сундуков, когда зачистка платит серебро (B и A).</IsekaiDungeons.Settings.ExtraChestChancesSilver.Desc>
+	<!-- EN: Final warning -->
+	<IsekaiDungeons.Settings.FinalWarningHours>Финальное предупреждение</IsekaiDungeons.Settings.FinalWarningHours>
+	<!-- EN: Hours before the breach that the last warning letter arrives. Off sends no final warning. -->
+	<IsekaiDungeons.Settings.FinalWarningHours.Desc>Часы до прорыва, когда приходит последнее предупреждающее письмо. Выкл. не отправляет финальное предупреждение.</IsekaiDungeons.Settings.FinalWarningHours.Desc>
+	<!-- EN: First gate -->
+	<IsekaiDungeons.Settings.FirstGateDay>Первые врата</IsekaiDungeons.Settings.FirstGateDay>
+	<!-- EN: No scheduled gate opens before this day of the playthrough. -->
+	<IsekaiDungeons.Settings.FirstGateDay.Desc>Никакие запланированные врата не открываются раньше этого дня прохождения.</IsekaiDungeons.Settings.FirstGateDay.Desc>
+	<!-- EN: First contract -->
+	<IsekaiDungeons.Settings.FirstQuestDay>Первый контракт</IsekaiDungeons.Settings.FirstQuestDay>
+	<!-- EN: The guild posts no dungeon work before this day. -->
+	<IsekaiDungeons.Settings.FirstQuestDay.Desc>Гильдия не вывешивает работу подземелий раньше этого дня.</IsekaiDungeons.Settings.FirstQuestDay.Desc>
+	<!-- EN: First room budget -->
+	<IsekaiDungeons.Settings.FirstRoomBudgetFactor>Бюджет первой комнаты</IsekaiDungeons.Settings.FirstRoomBudgetFactor>
+	<!-- EN: Creature budget of the first combat room, as a multiple of the rank's room budget. -->
+	<IsekaiDungeons.Settings.FirstRoomBudgetFactor.Desc>Бюджет существ первой боевой комнаты как кратное бюджету комнаты ранга.</IsekaiDungeons.Settings.FirstRoomBudgetFactor.Desc>
+	<!-- EN: Countdown letters -->
+	<IsekaiDungeons.Settings.GateCountdownLetters>Письма обратного отсчёта</IsekaiDungeons.Settings.GateCountdownLetters>
+	<!-- EN: Send the half-way and final warning letters. The breach itself is always announced. -->
+	<IsekaiDungeons.Settings.GateCountdownLetters.Desc>Отправлять письма предупреждения на полпути и финального. Сам прорыв всегда объявляется.</IsekaiDungeons.Settings.GateCountdownLetters.Desc>
+	<!-- EN: Gate glow strength -->
+	<IsekaiDungeons.Settings.GateEffectsStrength>Сила свечения врат</IsekaiDungeons.Settings.GateEffectsStrength>
+	<!-- EN: Strength of the white light layered over gate portals. -->
+	<IsekaiDungeons.Settings.GateEffectsStrength.Desc>Сила белого света, наложенного поверх порталов врат.</IsekaiDungeons.Settings.GateEffectsStrength.Desc>
+	<!-- EN: Interval spread -->
+	<IsekaiDungeons.Settings.GateIntervalJitter>Разброс интервалов</IsekaiDungeons.Settings.GateIntervalJitter>
+	<!-- EN: How much the time between gates varies around the average, so they do not arrive like clockwork. -->
+	<IsekaiDungeons.Settings.GateIntervalJitter.Desc>Насколько время между вратами варьируется вокруг среднего, чтобы они приходили не как часы.</IsekaiDungeons.Settings.GateIntervalJitter.Desc>
+	<!-- EN: Gate label size -->
+	<IsekaiDungeons.Settings.GateLabelScale>Размер подписи врат</IsekaiDungeons.Settings.GateLabelScale>
+	<!-- EN: Scales the hover label. -->
+	<IsekaiDungeons.Settings.GateLabelScale.Desc>Масштабирует подпись при наведении.</IsekaiDungeons.Settings.GateLabelScale.Desc>
+	<!-- EN: Gate name labels -->
+	<IsekaiDungeons.Settings.GateLabelsEnabled>Подписи имён врат</IsekaiDungeons.Settings.GateLabelsEnabled>
+	<!-- EN: Show a gate's name and rank when you hover over it. -->
+	<IsekaiDungeons.Settings.GateLabelsEnabled.Desc>Показывать имя врат и их ранг при наведении на них.</IsekaiDungeons.Settings.GateLabelsEnabled.Desc>
+	<!-- EN: Gate scroll in the hoard -->
+	<IsekaiDungeons.Settings.GateScrollClearChance>Свиток врат в сокровищнице</IsekaiDungeons.Settings.GateScrollClearChance>
+	<!-- EN: Chance a cleared dungeon's hoard includes a gate summoning scroll of the dungeon's rank. -->
+	<IsekaiDungeons.Settings.GateScrollClearChance.Desc>Шанс, что сокровищница зачищенного подземелья включает свиток призыва врат ранга подземелья.</IsekaiDungeons.Settings.GateScrollClearChance.Desc>
+	<!-- EN: Gate scroll as quest reward -->
+	<IsekaiDungeons.Settings.GateScrollQuestChance>Свиток врат как награда задания</IsekaiDungeons.Settings.GateScrollQuestChance>
+	<!-- EN: Chance an Isekai hunt, bounty or creature quest adds a gate summoning scroll of the quest's rank to its reward. -->
+	<IsekaiDungeons.Settings.GateScrollQuestChance.Desc>Шанс, что охота, награду за голову или существо-задание Isekai добавит свиток призыва врат ранга задания к его награде.</IsekaiDungeons.Settings.GateScrollQuestChance.Desc>
+	<!-- EN: Gate scroll in treasure rooms -->
+	<IsekaiDungeons.Settings.GateScrollTreasureChance>Свиток врат в комнатах с сокровищами</IsekaiDungeons.Settings.GateScrollTreasureChance>
+	<!-- EN: Chance a treasure room holds a gate summoning scroll of the dungeon's rank. -->
+	<IsekaiDungeons.Settings.GateScrollTreasureChance.Desc>Шанс, что комната с сокровищем содержит свиток призыва врат ранга подземелья.</IsekaiDungeons.Settings.GateScrollTreasureChance.Desc>
+	<!-- EN: Gate poll interval (ticks) -->
+	<IsekaiDungeons.Settings.GateStateIntervalTicks>Интервал опроса врат (тики)</IsekaiDungeons.Settings.GateStateIntervalTicks>
+	<!-- EN: How often gates check their countdown and breach state. 60 ticks is one second at normal speed. -->
+	<IsekaiDungeons.Settings.GateStateIntervalTicks.Desc>Как часто врата проверяют свой обратный отсчёт и состояние прорыва. 60 тиков — одна секунда на обычной скорости.</IsekaiDungeons.Settings.GateStateIntervalTicks.Desc>
+	<!-- EN: Gates per season -->
+	<IsekaiDungeons.Settings.GatesPerSeason>Врат за сезон</IsekaiDungeons.Settings.GatesPerSeason>
+	<!-- EN: A season is 15 days. Gates keep their own schedule instead of competing with raids, so this number means what it says. At zero no gate opens on a schedule. -->
+	<IsekaiDungeons.Settings.GatesPerSeason.Desc>Сезон — 15 дней. Врата держат своё расписание вместо конкуренции с рейдами, так что это число значит то, что говорит. При нуле никакие врата не открываются по расписанию.</IsekaiDungeons.Settings.GatesPerSeason.Desc>
+	<!-- EN: Gear -->
+	<IsekaiDungeons.Settings.GearShare>Снаряжение</IsekaiDungeons.Settings.GearShare>
+	<!-- EN: Share of the hoard's value spent on weapons and armour. Two pieces are always included. -->
+	<IsekaiDungeons.Settings.GearShare.Desc>Доля ценности сокровищницы, тратимая на оружие и броню. Два предмета всегда включены.</IsekaiDungeons.Settings.GearShare.Desc>
+	<!-- EN: Genes per genepack -->
+	<IsekaiDungeons.Settings.GeneCountByRank>Гены на генопак</IsekaiDungeons.Settings.GeneCountByRank>
+	<!-- EN: Genes packed into a relic genepack at each rank. -->
+	<IsekaiDungeons.Settings.GeneCountByRank.Desc>Гены, упакованные в реликвийный генопак на каждом ранге.</IsekaiDungeons.Settings.GeneCountByRank.Desc>
+	<!-- EN: Encounter strength -->
+	<IsekaiDungeons.Settings.GlobalEncounterMultiplier>Сила столкновений</IsekaiDungeons.Settings.GlobalEncounterMultiplier>
+	<!-- EN: Scales the creature budget of every dungeon room, breach, broken site, tower floor and deep floor. Higher means more and stronger creatures. -->
+	<IsekaiDungeons.Settings.GlobalEncounterMultiplier.Desc>Масштабирует бюджет существ каждой комнаты подземелья, прорыва, сломанного места, этажа башни и глубокого этажа. Выше значит больше и сильнее существ.</IsekaiDungeons.Settings.GlobalEncounterMultiplier.Desc>
+	<!-- EN: Loot value -->
+	<IsekaiDungeons.Settings.GlobalLootMultiplier>Ценность добычи</IsekaiDungeons.Settings.GlobalLootMultiplier>
+	<!-- EN: Scales the market value of every boss hoard and treasure room. Guaranteed mana cores are not affected. -->
+	<IsekaiDungeons.Settings.GlobalLootMultiplier.Desc>Масштабирует рыночную ценность каждой сокровищницы босса и комнаты с сокровищами. Гарантированные ядра маны не затрагиваются.</IsekaiDungeons.Settings.GlobalLootMultiplier.Desc>
+	<!-- EN: Clear experience -->
+	<IsekaiDungeons.Settings.GlobalXpMultiplier>Опыт за зачистку</IsekaiDungeons.Settings.GlobalXpMultiplier>
+	<!-- EN: Scales the experience colonists get for clearing a dungeon or killing a boss that escaped one. -->
+	<IsekaiDungeons.Settings.GlobalXpMultiplier.Desc>Масштабирует опыт, который колонисты получают за зачистку подземелья или убийство сбежавшего из него босса.</IsekaiDungeons.Settings.GlobalXpMultiplier.Desc>
+	<!-- EN: Godhood changes appearance -->
+	<IsekaiDungeons.Settings.GodhoodChangesAppearance>Божественность меняет внешность</IsekaiDungeons.Settings.GodhoodChangesAppearance>
+	<!-- EN: Ascending turns the hair white. Turning this off gives every ascended colonist their own hair colour back within seconds. Skin is never changed. -->
+	<IsekaiDungeons.Settings.GodhoodChangesAppearance.Desc>Вознесение делает волосы белыми. Выключение этого возвращает каждому вознесённому колонисту его собственный цвет волос в течение секунд. Кожа никогда не меняется.</IsekaiDungeons.Settings.GodhoodChangesAppearance.Desc>
+	<!-- EN: Godhood halo -->
+	<IsekaiDungeons.Settings.GodhoodHaloEnabled>Нимб божественности</IsekaiDungeons.Settings.GodhoodHaloEnabled>
+	<!-- EN: Draw the halo over pawns who carry Godhood. -->
+	<IsekaiDungeons.Settings.GodhoodHaloEnabled.Desc>Рисовать нимб над пешками, несущими Божественность.</IsekaiDungeons.Settings.GodhoodHaloEnabled.Desc>
+	<!-- EN: Guild contracts -->
+	<IsekaiDungeons.Settings.GuildContractsEnabled>Контракты гильдии</IsekaiDungeons.Settings.GuildContractsEnabled>
+	<!-- EN: The guild posts dungeon contracts on the world map. Contracts already posted run their course. -->
+	<IsekaiDungeons.Settings.GuildContractsEnabled.Desc>Гильдия вывешивает контракты подземелий на мировой карте. Уже вывешенные контракты проходят свой курс.</IsekaiDungeons.Settings.GuildContractsEnabled.Desc>
+	<!-- EN: Deep heat: deepest floor -->
+	<IsekaiDungeons.Settings.HeatDeepestTemp>Глубокий жар: глубочайший этаж</IsekaiDungeons.Settings.HeatDeepestTemp>
+	<!-- EN: Temperature on its deepest floor. Floors between are interpolated. -->
+	<IsekaiDungeons.Settings.HeatDeepestTemp.Desc>Температура на его глубочайшем этаже. Этажи между интерполируются.</IsekaiDungeons.Settings.HeatDeepestTemp.Desc>
+	<!-- EN: Deep heat: first floor -->
+	<IsekaiDungeons.Settings.HeatFirstFloorTemp>Глубокий жар: первый этаж</IsekaiDungeons.Settings.HeatFirstFloorTemp>
+	<!-- EN: Temperature on the first floor of a hot dungeon. -->
+	<IsekaiDungeons.Settings.HeatFirstFloorTemp.Desc>Температура на первом этаже горячего подземелья.</IsekaiDungeons.Settings.HeatFirstFloorTemp.Desc>
+	<!-- EN: Last room budget -->
+	<IsekaiDungeons.Settings.LastRoomBudgetFactor>Бюджет последней комнаты</IsekaiDungeons.Settings.LastRoomBudgetFactor>
+	<!-- EN: Creature budget of the deepest combat room. Rooms between ramp from first to last, and no side room goes above this. -->
+	<IsekaiDungeons.Settings.LastRoomBudgetFactor.Desc>Бюджет существ самой глубокой боевой комнаты. Комнаты между нарастают от первой к последней, и никакая боковая комната не превышает это.</IsekaiDungeons.Settings.LastRoomBudgetFactor.Desc>
+	<!-- EN: Leash slack -->
+	<IsekaiDungeons.Settings.LeashSlackCells>Запас поводка</IsekaiDungeons.Settings.LeashSlackCells>
+	<!-- EN: How far an idle creature in an open-field dungeon may wander from its zone before it walks back. -->
+	<IsekaiDungeons.Settings.LeashSlackCells.Desc>Насколько далеко праздное существо в подземелье открытого поля может бродить от своей зоны, прежде чем вернётся.</IsekaiDungeons.Settings.LeashSlackCells.Desc>
+	<!-- EN: Local gates -->
+	<IsekaiDungeons.Settings.LocalGatesEnabled>Локальные врата</IsekaiDungeons.Settings.LocalGatesEnabled>
+	<!-- EN: Gates open on your colony map on their own schedule. Off stops new ones opening. Gates already open run their course. -->
+	<IsekaiDungeons.Settings.LocalGatesEnabled.Desc>Врата открываются на карте вашей колонии по своему расписанию. Выкл. останавливает открытие новых. Уже открытые врата проходят свой курс.</IsekaiDungeons.Settings.LocalGatesEnabled.Desc>
+	<!-- EN: Rank shift -->
+	<IsekaiDungeons.Settings.LocalRankShift>Сдвиг ранга</IsekaiDungeons.Settings.LocalRankShift>
+	<!-- EN: Moves the rank window of local gates up or down. A local gate still never goes above SSS. -->
+	<IsekaiDungeons.Settings.LocalRankShift.Desc>Сдвигает окно рангов локальных врат вверх или вниз. Локальные врата всё ещё никогда не поднимаются выше SSS.</IsekaiDungeons.Settings.LocalRankShift.Desc>
+	<!-- EN: Local gate window top -->
+	<IsekaiDungeons.Settings.LocalRankTopByColonyRank>Верх окна локальных врат</IsekaiDungeons.Settings.LocalRankTopByColonyRank>
+	<!-- EN: The highest rank a local gate can roll, by your best colonist's rank. Capped at 8 (SSS). -->
+	<IsekaiDungeons.Settings.LocalRankTopByColonyRank.Desc>Высший ранг, который локальные врата могут бросить, по рангу вашего лучшего колониста. Предел 8 (SSS).</IsekaiDungeons.Settings.LocalRankTopByColonyRank.Desc>
+	<!-- EN: Rank window width -->
+	<IsekaiDungeons.Settings.LocalRankWindowSpan>Ширина окна рангов</IsekaiDungeons.Settings.LocalRankWindowSpan>
+	<!-- EN: How many ranks below the top of the window a local gate can roll. The top of the window is the most common result. -->
+	<IsekaiDungeons.Settings.LocalRankWindowSpan.Desc>Сколько рангов ниже верха окна могут выпасть локальным вратам. Верх окна — самый частый результат.</IsekaiDungeons.Settings.LocalRankWindowSpan.Desc>
+	<!-- EN: Log generation summaries -->
+	<IsekaiDungeons.Settings.LogGenerationSummaries>Журнал сводок генерации</IsekaiDungeons.Settings.LogGenerationSummaries>
+	<!-- EN: Write one line to the log for each generated layout and decor pass. Useful when reporting a bug. -->
+	<IsekaiDungeons.Settings.LogGenerationSummaries.Desc>Писать одну строку в журнал для каждой сгенерированной планировки и прохода декора. Полезно при сообщении об ошибке.</IsekaiDungeons.Settings.LogGenerationSummaries.Desc>
+	<!-- EN: Fallback loot multiplier -->
+	<IsekaiDungeons.Settings.LootFallbackMultiplier>Запасной множитель добычи</IsekaiDungeons.Settings.LootFallbackMultiplier>
+	<!-- EN: Only used by a dungeon type that has no loot curve of its own, such as one from another mod. -->
+	<IsekaiDungeons.Settings.LootFallbackMultiplier.Desc>Используется только типом подземелья без собственной кривой добычи, например, из другого мода.</IsekaiDungeons.Settings.LootFallbackMultiplier.Desc>
+	<!-- EN: Tech limit for tribal and medieval starts -->
+	<IsekaiDungeons.Settings.LootFollowsPlayerTech>Технологический предел для племенных и средневековых стартов</IsekaiDungeons.Settings.LootFollowsPlayerTech>
+	<!-- EN: Off: any chest or relic can hold a gun, even before you could make one. On: a tribal or medieval start only finds what its tech allows, and that rises as you research. The Isekai mods' own artifacts always stay in. Colonies that start industrial or later are never limited. -->
+	<IsekaiDungeons.Settings.LootFollowsPlayerTech.Desc>Выкл.: любой сундук или реликвия могут содержать ружьё, даже до того, как вы могли бы его сделать. Вкл.: племенной или средневековый старт находит только то, что позволяет его технология, и это растёт по мере исследований. Артефакты самих модов Isekai всегда остаются внутри. Колонии, начинающие с индустриального или позже, никогда не ограничены.</IsekaiDungeons.Settings.LootFollowsPlayerTech.Desc>
+	<!-- EN: Loot from other mods -->
+	<IsekaiDungeons.Settings.LootFromOtherMods>Добыча из других модов</IsekaiDungeons.Settings.LootFromOtherMods>
+	<!-- EN: Let chests, hoards and treasure rooms hand out weapons, armour and materials that other mods add, and their genes in genepacks. Off keeps loot to the base game, its expansions and the Isekai mods. Applies to loot rolled from now on. -->
+	<IsekaiDungeons.Settings.LootFromOtherMods.Desc>Позвольте сундукам, сокровищницам и комнатам с сокровищами выдавать оружие, броню и материалы, которые добавляют другие моды, и их гены в генопакетах. Выкл. держит добычу в базовой игре, её расширениях и модах Isekai. Применяется к добыче, брошенной с этого момента.</IsekaiDungeons.Settings.LootFromOtherMods.Desc>
+	<!-- EN: Map size -->
+	<IsekaiDungeons.Settings.MapSizeMultiplier>Размер карты</IsekaiDungeons.Settings.MapSizeMultiplier>
+	<!-- EN: Scales every dungeon, tower floor and deep floor map. Bigger maps cost more performance. -->
+	<IsekaiDungeons.Settings.MapSizeMultiplier.Desc>Масштабирует каждую карту подземелья, этажа башни и глубокого этажа. Большие карты стоят дороже производительности.</IsekaiDungeons.Settings.MapSizeMultiplier.Desc>
+	<!-- EN: Dungeon poll interval (ticks) -->
+	<IsekaiDungeons.Settings.MapStateIntervalTicks>Интервал опроса подземелий (тики)</IsekaiDungeons.Settings.MapStateIntervalTicks>
+	<!-- EN: How often a dungeon checks room aggro and whether it has been cleared. -->
+	<IsekaiDungeons.Settings.MapStateIntervalTicks.Desc>Как часто подземелье проверяет агрессию комнат и было ли оно зачищено.</IsekaiDungeons.Settings.MapStateIntervalTicks.Desc>
+	<!-- EN: Most gates at once -->
+	<IsekaiDungeons.Settings.MaxActiveGatesPerMap>Максимум врат разом</IsekaiDungeons.Settings.MaxActiveGatesPerMap>
+	<!-- EN: Open or breaching gates one colony map can hold. When the map is full, the next gate waits. -->
+	<IsekaiDungeons.Settings.MaxActiveGatesPerMap.Desc>Открытые или прорывающиеся врата, которые одна карта колонии может удерживать. Когда карта полна, следующие врата ждут.</IsekaiDungeons.Settings.MaxActiveGatesPerMap.Desc>
+	<!-- EN: Most contracts at once -->
+	<IsekaiDungeons.Settings.MaxActiveQuests>Максимум контрактов разом</IsekaiDungeons.Settings.MaxActiveQuests>
+	<!-- EN: Contracts the world map can hold at once. Beyond this the guild waits. -->
+	<IsekaiDungeons.Settings.MaxActiveQuests.Desc>Контракты, которые мировая карта может удерживать разом. Сверх этого гильдия ждёт.</IsekaiDungeons.Settings.MaxActiveQuests.Desc>
+	<!-- EN: Most creatures per room -->
+	<IsekaiDungeons.Settings.MaxCreaturesPerRoom>Максимум существ в комнате</IsekaiDungeons.Settings.MaxCreaturesPerRoom>
+	<!-- EN: A hard cap on creatures in one room, whatever the budget allows. Keeps high ranks readable and the game fast. -->
+	<IsekaiDungeons.Settings.MaxCreaturesPerRoom.Desc>Жёсткий предел существ в одной комнате, что бы бюджет ни позволял. Держит высокие ранги читаемыми, а игру быстрой.</IsekaiDungeons.Settings.MaxCreaturesPerRoom.Desc>
+	<!-- EN: Surveyed dungeons on the planet -->
+	<IsekaiDungeons.Settings.MaxDeepDungeonsOnPlanet>Обследованных подземелий на планете</IsekaiDungeons.Settings.MaxDeepDungeonsOnPlanet>
+	<!-- EN: Most deep dungeons that can be on the world map at once. -->
+	<IsekaiDungeons.Settings.MaxDeepDungeonsOnPlanet.Desc>Максимум глубоких подземелий, которые могут быть на мировой карте разом.</IsekaiDungeons.Settings.MaxDeepDungeonsOnPlanet.Desc>
+	<!-- EN: Most one relic may cost -->
+	<IsekaiDungeons.Settings.MaxRelicShare>Максимум одной реликвии</IsekaiDungeons.Settings.MaxRelicShare>
+	<!-- EN: The priciest single relic, as a share of the hoard's value. -->
+	<IsekaiDungeons.Settings.MaxRelicShare.Desc>Самая дорогая одиночная реликвия как доля ценности сокровищницы.</IsekaiDungeons.Settings.MaxRelicShare.Desc>
+	<!-- EN: Rooms a shortcut may skip -->
+	<IsekaiDungeons.Settings.MaxShortcutSkip>Комнат, которые короткий коридор может пропустить</IsekaiDungeons.Settings.MaxShortcutSkip>
+	<!-- EN: Most main-path rooms one shortcut may bypass below S rank. -->
+	<IsekaiDungeons.Settings.MaxShortcutSkip.Desc>Максимум комнат главного пути, которые один короткий коридор может обойти ниже ранга S.</IsekaiDungeons.Settings.MaxShortcutSkip.Desc>
+	<!-- EN: Rooms a shortcut may skip (S and up) -->
+	<IsekaiDungeons.Settings.MaxShortcutSkipHighRank>Комнат, которые короткий коридор может пропустить (S и выше)</IsekaiDungeons.Settings.MaxShortcutSkipHighRank>
+	<!-- EN: The same, at S rank and above. -->
+	<IsekaiDungeons.Settings.MaxShortcutSkipHighRank.Desc>То же на ранге S и выше.</IsekaiDungeons.Settings.MaxShortcutSkipHighRank.Desc>
+	<!-- EN: Longest wing by rank -->
+	<IsekaiDungeons.Settings.MaxWingLengthByRank>Длиннейшее крыло по рангам</IsekaiDungeons.Settings.MaxWingLengthByRank>
+	<!-- EN: Longest optional branch at each rank, before the side wing setting. -->
+	<IsekaiDungeons.Settings.MaxWingLengthByRank.Desc>Длиннейшая необязательная ветка на каждом ранге, до настройки боковых крыльев.</IsekaiDungeons.Settings.MaxWingLengthByRank.Desc>
+	<!-- EN: Most side wing rooms -->
+	<IsekaiDungeons.Settings.MaxWingRoomsPerDungeon>Максимум комнат в боковых крыльях</IsekaiDungeons.Settings.MaxWingRoomsPerDungeon>
+	<!-- EN: Total rooms all the optional branches of one dungeon may use. -->
+	<IsekaiDungeons.Settings.MaxWingRoomsPerDungeon.Desc>Всего комнат, которые все необязательные ветки одного подземелья могут использовать.</IsekaiDungeons.Settings.MaxWingRoomsPerDungeon.Desc>
+	<!-- EN: Plain rooms kept -->
+	<IsekaiDungeons.Settings.MinPlainRooms>Обычных комнат сохраняется</IsekaiDungeons.Settings.MinPlainRooms>
+	<!-- EN: Rooms that always stay ordinary fights, however many events are allowed. -->
+	<IsekaiDungeons.Settings.MinPlainRooms.Desc>Комнаты, которые всегда остаются обычными боями, сколько бы событий ни разрешалось.</IsekaiDungeons.Settings.MinPlainRooms.Desc>
+	<!-- EN: Fade in -->
+	<IsekaiDungeons.Settings.MusicFadeInSeconds>Нарастание</IsekaiDungeons.Settings.MusicFadeInSeconds>
+	<!-- EN: Seconds the new track takes to fade in. -->
+	<IsekaiDungeons.Settings.MusicFadeInSeconds.Desc>Секунды, за которые новый трек нарастает.</IsekaiDungeons.Settings.MusicFadeInSeconds.Desc>
+	<!-- EN: Fade out -->
+	<IsekaiDungeons.Settings.MusicFadeOutSeconds>Затухание</IsekaiDungeons.Settings.MusicFadeOutSeconds>
+	<!-- EN: Seconds the old track takes to fade away when a dungeon theme starts or ends. -->
+	<IsekaiDungeons.Settings.MusicFadeOutSeconds.Desc>Секунды, за которые старый трек затихает, когда тема подземелья начинается или заканчивается.</IsekaiDungeons.Settings.MusicFadeOutSeconds.Desc>
+	<!-- EN: Silence between tracks -->
+	<IsekaiDungeons.Settings.MusicGapSeconds>Тишина между треками</IsekaiDungeons.Settings.MusicGapSeconds>
+	<!-- EN: Quiet between the old track and the new one. -->
+	<IsekaiDungeons.Settings.MusicGapSeconds.Desc>Тихо между старым треком и новым.</IsekaiDungeons.Settings.MusicGapSeconds.Desc>
+	<!-- EN: No setting matches "{QUERY}". -->
+	<IsekaiDungeons.Settings.NoMatches>Настройка не соответствует «{QUERY}».</IsekaiDungeons.Settings.NoMatches>
+	<!-- EN: Off -->
+	<IsekaiDungeons.Settings.Off>Выкл.</IsekaiDungeons.Settings.Off>
+	<!-- EN: Optional room budget -->
+	<IsekaiDungeons.Settings.OffPathBudgetFactor>Бюджет необязательной комнаты</IsekaiDungeons.Settings.OffPathBudgetFactor>
+	<!-- EN: Budget multiplier for fights on side wings the party can walk past. -->
+	<IsekaiDungeons.Settings.OffPathBudgetFactor.Desc>Множитель бюджета боёв на боковых крыльях, мимо которых группа может пройти.</IsekaiDungeons.Settings.OffPathBudgetFactor.Desc>
+	<!-- EN: On -->
+	<IsekaiDungeons.Settings.On>Вкл.</IsekaiDungeons.Settings.On>
+	<!-- EN: Open field packing -->
+	<IsekaiDungeons.Settings.OpenPackingEfficiency>Упаковка открытого поля</IsekaiDungeons.Settings.OpenPackingEfficiency>
+	<!-- EN: Share of an open field's area its encounter zones may cover. -->
+	<IsekaiDungeons.Settings.OpenPackingEfficiency.Desc>Доля площади открытого поля, которую могут покрыть его зоны столкновений.</IsekaiDungeons.Settings.OpenPackingEfficiency.Desc>
+	<!-- EN: Value limit on other mods' loot -->
+	<IsekaiDungeons.Settings.OtherModValueCeiling>Предел ценности добычи других модов</IsekaiDungeons.Settings.OtherModValueCeiling>
+	<!-- EN: Another mod's item or material can be worth at most this many times the most expensive base-game or Isekai item that could drop in the same place. Stops modded gear worth tens of thousands turning up in a low chest. Base-game and Isekai items are never limited. -->
+	<IsekaiDungeons.Settings.OtherModValueCeiling.Desc>Предмет или материал другого мода может стоить не более этого числа раз дороже самого дорогого предмета базовой игры или Isekai, который мог бы выпасть в том же месте. Останавливает появление модового снаряжения стоимостью в десятки тысяч в дешёвом сундуке. Предметы базовой игры и Isekai никогда не ограничиваются.</IsekaiDungeons.Settings.OtherModValueCeiling.Desc>
+	<!-- EN: Brutal -->
+	<IsekaiDungeons.Settings.Preset.Brutal>Жёсткий</IsekaiDungeons.Settings.Preset.Brutal>
+	<!-- EN: Gates every few days, breaches every 12 hours, packed rooms, higher local ranks and better pay. -->
+	<IsekaiDungeons.Settings.Preset.Brutal.Desc>Врата каждые несколько дней, прорывы каждые 12 часов, забитые комнаты, более высокие локальные ранги и лучше оплата.</IsekaiDungeons.Settings.Preset.Brutal.Desc>
+	<!-- EN: Challenging -->
+	<IsekaiDungeons.Settings.Preset.Challenging>Испытательный</IsekaiDungeons.Settings.Preset.Challenging>
+	<!-- EN: More gates and contracts, shorter countdowns, stronger and busier rooms. -->
+	<IsekaiDungeons.Settings.Preset.Challenging.Desc>Больше врат и контрактов, короче обратные отсчёты, сильнее и занятее комнаты.</IsekaiDungeons.Settings.Preset.Challenging.Desc>
+	<!-- EN: Apply the {PRESET} preset?  Every setting goes back to its default first, then these change:  {CHANGES} -->
+	<IsekaiDungeons.Settings.Preset.Confirm>Применить пресет {PRESET}? Каждая настройка сначала возвращается к умолчаниям, затем меняются эти: {CHANGES}</IsekaiDungeons.Settings.Preset.Confirm>
+	<!-- EN: Default -->
+	<IsekaiDungeons.Settings.Preset.Default>Умолчание</IsekaiDungeons.Settings.Preset.Default>
+	<!-- EN: Every setting as the mod ships. -->
+	<IsekaiDungeons.Settings.Preset.Default.Desc>Каждая настройка такой, какой мод поставляется.</IsekaiDungeons.Settings.Preset.Default.Desc>
+	<!-- EN: Relaxed -->
+	<IsekaiDungeons.Settings.Preset.Relaxed>Расслабленный</IsekaiDungeons.Settings.Preset.Relaxed>
+	<!-- EN: Fewer gates, longer countdowns, weaker rooms and slightly better loot. -->
+	<IsekaiDungeons.Settings.Preset.Relaxed.Desc>Меньше врат, дольше обратные отсчёты, слабее комнаты и чуть лучше добыча.</IsekaiDungeons.Settings.Preset.Relaxed.Desc>
+	<!-- EN: Tower only -->
+	<IsekaiDungeons.Settings.Preset.TowerOnly>Только башня</IsekaiDungeons.Settings.Preset.TowerOnly>
+	<!-- EN: Local gates, guild contracts and deep dungeon surveys all off. Just the climb. -->
+	<IsekaiDungeons.Settings.Preset.TowerOnly.Desc>Локальные врата, контракты гильдии и обследования глубоких подземелий выключены. Только подъём.</IsekaiDungeons.Settings.Preset.TowerOnly.Desc>
+	<!-- EN: Treasure hunter -->
+	<IsekaiDungeons.Settings.Preset.TreasureHunter>Охотник за сокровищами</IsekaiDungeons.Settings.Preset.TreasureHunter>
+	<!-- EN: Much richer hoards, more chests and rarer prizes, with slightly tougher rooms. -->
+	<IsekaiDungeons.Settings.Preset.TreasureHunter.Desc>Гораздо богаче сокровищницы, больше сундуков и реже призы, с чуть более жёсткими комнатами.</IsekaiDungeons.Settings.Preset.TreasureHunter.Desc>
+	<!-- EN: Interval spread -->
+	<IsekaiDungeons.Settings.QuestIntervalJitter>Разброс интервалов</IsekaiDungeons.Settings.QuestIntervalJitter>
+	<!-- EN: How much the time between contracts varies around the average. -->
+	<IsekaiDungeons.Settings.QuestIntervalJitter.Desc>Насколько время между контрактами варьируется вокруг среднего.</IsekaiDungeons.Settings.QuestIntervalJitter.Desc>
+	<!-- EN: Contracts per season -->
+	<IsekaiDungeons.Settings.QuestsPerSeason>Контрактов за сезон</IsekaiDungeons.Settings.QuestsPerSeason>
+	<!-- EN: How many times per season (15 days) the guild posts work. Deep dungeon surveys come out of the same cycles. At zero the guild posts nothing. -->
+	<IsekaiDungeons.Settings.QuestsPerSeason.Desc>Сколько раз за сезон (15 дней) гильдия вывешивает работу. Обследования глубоких подземелий выходят из тех же циклов. При нуле гильдия не вывешивает ничего.</IsekaiDungeons.Settings.QuestsPerSeason.Desc>
+	<!-- EN: Bronze chest rarity -->
+	<IsekaiDungeons.Settings.RarityWeightsBronze>Редкость бронзового сундука</IsekaiDungeons.Settings.RarityWeightsBronze>
+	<!-- EN: Relative weight of each rarity in a bronze chest. -->
+	<IsekaiDungeons.Settings.RarityWeightsBronze.Desc>Относительный вес каждой редкости в бронзовом сундуке.</IsekaiDungeons.Settings.RarityWeightsBronze.Desc>
+	<!-- EN: Gold chest rarity -->
+	<IsekaiDungeons.Settings.RarityWeightsGold>Редкость золотого сундука</IsekaiDungeons.Settings.RarityWeightsGold>
+	<!-- EN: Relative weight of each rarity in a gold chest. -->
+	<IsekaiDungeons.Settings.RarityWeightsGold.Desc>Относительный вес каждой редкости в золотом сундуке.</IsekaiDungeons.Settings.RarityWeightsGold.Desc>
+	<!-- EN: Jade chest rarity -->
+	<IsekaiDungeons.Settings.RarityWeightsJade>Редкость нефритового сундука</IsekaiDungeons.Settings.RarityWeightsJade>
+	<!-- EN: Relative weight of each rarity in a jade chest. -->
+	<IsekaiDungeons.Settings.RarityWeightsJade.Desc>Относительный вес каждой редкости в нефритовом сундуке.</IsekaiDungeons.Settings.RarityWeightsJade.Desc>
+	<!-- EN: Silver chest rarity -->
+	<IsekaiDungeons.Settings.RarityWeightsSilver>Редкость серебряного сундука</IsekaiDungeons.Settings.RarityWeightsSilver>
+	<!-- EN: Relative weight of each rarity in a silver chest. -->
+	<IsekaiDungeons.Settings.RarityWeightsSilver.Desc>Относительный вес каждой редкости в серебряном сундуке.</IsekaiDungeons.Settings.RarityWeightsSilver.Desc>
+	<!-- EN: Treasure reel spin -->
+	<IsekaiDungeons.Settings.ReelSpinSeconds>Вращение барабана сокровищ</IsekaiDungeons.Settings.ReelSpinSeconds>
+	<!-- EN: How long the chest reel spins before it lands. The prize is decided before it starts, so closing the window early loses nothing. -->
+	<IsekaiDungeons.Settings.ReelSpinSeconds.Desc>Сколько барабан сундука вращается, прежде чем остановиться. Приз решается до начала, так что раннее закрытие окна ничего не теряет.</IsekaiDungeons.Settings.ReelSpinSeconds.Desc>
+	<!-- EN: Full regrowth after (floors) -->
+	<IsekaiDungeons.Settings.RegrowthFullAtDepth>Полное отрастание после (этажей)</IsekaiDungeons.Settings.RegrowthFullAtDepth>
+	<!-- EN: How many floors past a floor you must go before it grows back fully. -->
+	<IsekaiDungeons.Settings.RegrowthFullAtDepth.Desc>Сколько этажей мимо этажа нужно пройти, прежде чем он отрастёт полностью.</IsekaiDungeons.Settings.RegrowthFullAtDepth.Desc>
+	<!-- EN: Regrowth (most) -->
+	<IsekaiDungeons.Settings.RegrowthMaxShare>Отрастание (максимум)</IsekaiDungeons.Settings.RegrowthMaxShare>
+	<!-- EN: Share that grows back once you went far enough past it. -->
+	<IsekaiDungeons.Settings.RegrowthMaxShare.Desc>Доля, которая отрастает, когда вы прошли достаточно далеко мимо него.</IsekaiDungeons.Settings.RegrowthMaxShare.Desc>
+	<!-- EN: Regrowth (least) -->
+	<IsekaiDungeons.Settings.RegrowthMinShare>Отрастание (минимум)</IsekaiDungeons.Settings.RegrowthMinShare>
+	<!-- EN: Share of a floor's creatures that grows back when you went only one floor past it. -->
+	<IsekaiDungeons.Settings.RegrowthMinShare.Desc>Доля существ этажа, которая отрастает, когда вы прошли только один этаж мимо него.</IsekaiDungeons.Settings.RegrowthMinShare.Desc>
+	<!-- EN: Relics by rank -->
+	<IsekaiDungeons.Settings.RelicDrawsByRank>Реликвии по рангам</IsekaiDungeons.Settings.RelicDrawsByRank>
+	<!-- EN: Expected relics per hoard. The whole part is guaranteed and the rest is a chance. F and E are zero on purpose: the only relic cheap enough there is one nobody can use yet. -->
+	<IsekaiDungeons.Settings.RelicDrawsByRank.Desc>Ожидаемое количество реликвий на сокровищницу. Целая часть гарантирована, а остаток — шанс. F и E намеренно нулевые: единственная реликвия такой дешёвой там — та, которой ещё никто не может пользоваться.</IsekaiDungeons.Settings.RelicDrawsByRank.Desc>
+	<!-- EN: Relics -->
+	<IsekaiDungeons.Settings.RelicShare>Реликвии</IsekaiDungeons.Settings.RelicShare>
+	<!-- EN: Share of the hoard spent on relics, from D rank up. -->
+	<IsekaiDungeons.Settings.RelicShare.Desc>Доля сокровищницы, тратимая на реликвии, с ранга D и выше.</IsekaiDungeons.Settings.RelicShare.Desc>
+	<!-- EN: Cheap relic cutoff -->
+	<IsekaiDungeons.Settings.RelicSoftFloorShare>Отсечка дешёвых реликвий</IsekaiDungeons.Settings.RelicSoftFloorShare>
+	<!-- EN: Relics worth less than this share of the hoard become less likely, so high ranks stop paying out trinkets. -->
+	<IsekaiDungeons.Settings.RelicSoftFloorShare.Desc>Реликвии дешевле этой доли сокровищницы становятся менее вероятны, так что высокие ранги перестают платить безделушками.</IsekaiDungeons.Settings.RelicSoftFloorShare.Desc>
+	<!-- EN: Failed rescue goodwill -->
+	<IsekaiDungeons.Settings.RescueFailureGoodwill>Доброжелательность за неудавшееся спасение</IsekaiDungeons.Settings.RescueFailureGoodwill>
+	<!-- EN: Goodwill lost when a break on a faction's land is left to run its course. -->
+	<IsekaiDungeons.Settings.RescueFailureGoodwill.Desc>Доброжелательность, теряемая, когда прорыву на земле фракции позволяют пройти свой курс.</IsekaiDungeons.Settings.RescueFailureGoodwill.Desc>
+	<!-- EN: Rescue goodwill -->
+	<IsekaiDungeons.Settings.RescueGoodwill>Доброжелательность за спасение</IsekaiDungeons.Settings.RescueGoodwill>
+	<!-- EN: Goodwill gained with the faction whose land you cleared. -->
+	<IsekaiDungeons.Settings.RescueGoodwill.Desc>Доброжелательность, получаемая с фракцией, чью землю вы зачистили.</IsekaiDungeons.Settings.RescueGoodwill.Desc>
+	<!-- EN: Reset everything -->
+	<IsekaiDungeons.Settings.ResetAll>Сбросить всё</IsekaiDungeons.Settings.ResetAll>
+	<!-- EN: Put every Isekai Dungeons setting back to its default? -->
+	<IsekaiDungeons.Settings.ResetAll.Confirm>Вернуть каждую настройку Isekai Dungeons к умолчаниям?</IsekaiDungeons.Settings.ResetAll.Confirm>
+	<!-- EN: Back to default -->
+	<IsekaiDungeons.Settings.ResetOne>Назад к умолчаниям</IsekaiDungeons.Settings.ResetOne>
+	<!-- EN: Reset this tab -->
+	<IsekaiDungeons.Settings.ResetTab>Сбросить эту вкладку</IsekaiDungeons.Settings.ResetTab>
+	<!-- EN: Most fled creatures -->
+	<IsekaiDungeons.Settings.RetreatMax>Максимум сбежавших существ</IsekaiDungeons.Settings.RetreatMax>
+	<!-- EN: Most creatures that flee down to the next floor and wait for you there. -->
+	<IsekaiDungeons.Settings.RetreatMax.Desc>Максимум существ, убегающих на следующий этаж и ждущих вас там.</IsekaiDungeons.Settings.RetreatMax.Desc>
+	<!-- EN: Most risen dead -->
+	<IsekaiDungeons.Settings.RisingDeadMax>Максимум восставших мёртвых</IsekaiDungeons.Settings.RisingDeadMax>
+	<!-- EN: Most corpses that rise and follow you down to the next floor. -->
+	<IsekaiDungeons.Settings.RisingDeadMax.Desc>Максимум трупов, которые встают и следуют за вами на следующий этаж.</IsekaiDungeons.Settings.RisingDeadMax.Desc>
+	<!-- EN: Room count -->
+	<IsekaiDungeons.Settings.RoomCountMultiplier>Количество комнат</IsekaiDungeons.Settings.RoomCountMultiplier>
+	<!-- EN: Scales how many combat rooms a dungeon has, up to 16. -->
+	<IsekaiDungeons.Settings.RoomCountMultiplier.Desc>Масштабирует, сколько боевых комнат у подземелья, до 16.</IsekaiDungeons.Settings.RoomCountMultiplier.Desc>
+	<!-- EN: Rank ramp -->
+	<IsekaiDungeons.Settings.RoomTierRampDepth>Наклон рангов комнат</IsekaiDungeons.Settings.RoomTierRampDepth>
+	<!-- EN: How many ranks below the gate the first room's creatures sit. The last room is always at the gate's own rank. -->
+	<IsekaiDungeons.Settings.RoomTierRampDepth.Desc>На сколько рангов ниже врат сидят существа первой комнаты. Последняя комната всегда на собственном ранге врат.</IsekaiDungeons.Settings.RoomTierRampDepth.Desc>
+	<!-- EN: Creatures below the dungeon -->
+	<IsekaiDungeons.Settings.RosterRankFloorMargin>Существа ниже подземелья</IsekaiDungeons.Settings.RosterRankFloorMargin>
+	<!-- EN: How many ranks below the dungeon a ranked creature may be. -->
+	<IsekaiDungeons.Settings.RosterRankFloorMargin.Desc>На сколько рангов ниже подземелья ранжированное существо может быть.</IsekaiDungeons.Settings.RosterRankFloorMargin.Desc>
+	<!-- EN: Creatures above the dungeon -->
+	<IsekaiDungeons.Settings.RosterRankMargin>Существа выше подземелья</IsekaiDungeons.Settings.RosterRankMargin>
+	<!-- EN: How many ranks above the dungeon a themed creature or boss may be. -->
+	<IsekaiDungeons.Settings.RosterRankMargin.Desc>На сколько рангов выше подземелья тематическое существо или босс может быть.</IsekaiDungeons.Settings.RosterRankMargin.Desc>
+	<!-- EN: Search every setting... -->
+	<IsekaiDungeons.Settings.SearchHint>Искать каждую настройку...</IsekaiDungeons.Settings.SearchHint>
+	<!-- EN: Breach waves -->
+	<IsekaiDungeons.Settings.Section.Advanced.Breach>Волны прорыва</IsekaiDungeons.Settings.Section.Advanced.Breach>
+	<!-- EN: Each wave takes this share of whatever is still inside. The last wave always takes everything, the boss included. -->
+	<IsekaiDungeons.Settings.Section.Advanced.Breach.Note>Каждая волна берёт эту долю того, что всё ещё внутри. Последняя волна всегда берёт всё, включая босса.</IsekaiDungeons.Settings.Section.Advanced.Breach.Note>
+	<!-- EN: Chest tables -->
+	<IsekaiDungeons.Settings.Section.Advanced.Chests>Таблицы сундуков</IsekaiDungeons.Settings.Section.Advanced.Chests>
+	<!-- EN: Extra chests: each column is its own chance of one more chest, one grade lower each time. Use + and - to add or remove rolls. Rarity: relative weights, before the Rewards tab multipliers. -->
+	<IsekaiDungeons.Settings.Section.Advanced.Chests.Note>Лишние сундуки: каждая колонка — собственный шанс одного лишнего сундука, каждый раз на ранг ниже. Используйте + и −, чтобы добавлять или убирать броски. Редкость: относительные веса, до множителей вкладки «Награды».</IsekaiDungeons.Settings.Section.Advanced.Chests.Note>
+	<!-- EN: Curves -->
+	<IsekaiDungeons.Settings.Section.Advanced.Curves>Кривые</IsekaiDungeons.Settings.Section.Advanced.Curves>
+	<!-- EN: Values between the listed points are interpolated. -->
+	<IsekaiDungeons.Settings.Section.Advanced.Curves.Note>Значения между перечисленными точками интерполируются.</IsekaiDungeons.Settings.Section.Advanced.Curves.Note>
+	<!-- EN: Diagnostics -->
+	<IsekaiDungeons.Settings.Section.Advanced.Diagnostics>Диагностика</IsekaiDungeons.Settings.Section.Advanced.Diagnostics>
+	<!-- EN: Internals -->
+	<IsekaiDungeons.Settings.Section.Advanced.Internals>Внутренности</IsekaiDungeons.Settings.Section.Advanced.Internals>
+	<!-- EN: Performance -->
+	<IsekaiDungeons.Settings.Section.Advanced.Performance>Производительность</IsekaiDungeons.Settings.Section.Advanced.Performance>
+	<!-- EN: Shorter poll intervals react faster and cost more. -->
+	<IsekaiDungeons.Settings.Section.Advanced.Performance.Note>Более короткие интервалы опроса реагируют быстрее и стоят дороже.</IsekaiDungeons.Settings.Section.Advanced.Performance.Note>
+	<!-- EN: Rank tables -->
+	<IsekaiDungeons.Settings.Section.Advanced.RankTables>Таблицы рангов</IsekaiDungeons.Settings.Section.Advanced.RankTables>
+	<!-- EN: One column per rank. Where a value is itself a rank, it is a number from 0 (F) to 9 (Nation). -->
+	<IsekaiDungeons.Settings.Section.Advanced.RankTables.Note>Одна колонка на ранг. Где значение само является рангом, оно числом от 0 (F) до 9 (страна).</IsekaiDungeons.Settings.Section.Advanced.RankTables.Note>
+	<!-- EN: Broken sites -->
+	<IsekaiDungeons.Settings.Section.Contracts.BrokenSites>Сломанные места</IsekaiDungeons.Settings.Section.Contracts.BrokenSites>
+	<!-- EN: How often -->
+	<IsekaiDungeons.Settings.Section.Contracts.Cadence>Как часто</IsekaiDungeons.Settings.Section.Contracts.Cadence>
+	<!-- EN: Lifetime -->
+	<IsekaiDungeons.Settings.Section.Contracts.Lifetime>Срок жизни</IsekaiDungeons.Settings.Section.Contracts.Lifetime>
+	<!-- EN: What gets posted -->
+	<IsekaiDungeons.Settings.Section.Contracts.Mix>Что вывешивается</IsekaiDungeons.Settings.Section.Contracts.Mix>
+	<!-- EN: Whatever is left over is an ordinary contract: a gate found before it opens, with a countdown to beat. -->
+	<IsekaiDungeons.Settings.Section.Contracts.Mix.Note>Что останется — обычный контракт: врата, найденные до открытия, с обратным отсчётом, который нужно побить.</IsekaiDungeons.Settings.Section.Contracts.Mix.Note>
+	<!-- EN: Rank -->
+	<IsekaiDungeons.Settings.Section.Contracts.Rank>Ранг</IsekaiDungeons.Settings.Section.Contracts.Rank>
+	<!-- EN: A contract is never pitched above your best colonist, whatever these say. -->
+	<IsekaiDungeons.Settings.Section.Contracts.Rank.Note>Контракт никогда не предлагается выше вашего лучшего колониста, что бы здесь ни было сказано.</IsekaiDungeons.Settings.Section.Contracts.Rank.Note>
+	<!-- EN: Rewards -->
+	<IsekaiDungeons.Settings.Section.Contracts.Rewards>Награды</IsekaiDungeons.Settings.Section.Contracts.Rewards>
+	<!-- EN: The finder's fee is paid on top of whatever the dungeon itself holds. -->
+	<IsekaiDungeons.Settings.Section.Contracts.Rewards.Note>Плата за находку выплачивается поверх того, что само подземелье содержит.</IsekaiDungeons.Settings.Section.Contracts.Rewards.Note>
+	<!-- EN: Travel -->
+	<IsekaiDungeons.Settings.Section.Contracts.Travel>Путешествие</IsekaiDungeons.Settings.Section.Contracts.Travel>
+	<!-- EN: What carries between floors -->
+	<IsekaiDungeons.Settings.Section.Deep.Behaviours>Что переносится между этажами</IsekaiDungeons.Settings.Section.Deep.Behaviours>
+	<!-- EN: Each deep dungeon has one of these: the dead rise and follow you, creatures flee downward, the hive grows back, the depths go on alert, or the cold or the heat builds floor by floor. -->
+	<IsekaiDungeons.Settings.Section.Deep.Behaviours.Note>У каждого глубокого подземелья одно из этих: мёртвые встают и следуют за вами, существа убегают вниз, улей отрастает, глубины входят в тревогу, или холод или жар нарастают этаж за этажом.</IsekaiDungeons.Settings.Section.Deep.Behaviours.Note>
+	<!-- EN: Scaling -->
+	<IsekaiDungeons.Settings.Section.Deep.Scaling>Масштабирование</IsekaiDungeons.Settings.Section.Deep.Scaling>
+	<!-- EN: Surveys -->
+	<IsekaiDungeons.Settings.Section.Deep.Surveys>Обследования</IsekaiDungeons.Settings.Section.Deep.Surveys>
+	<!-- EN: Beast vaults -->
+	<IsekaiDungeons.Settings.Section.Dungeons.BeastVaults>Звериные хранилища</IsekaiDungeons.Settings.Section.Dungeons.BeastVaults>
+	<!-- EN: A treasure room with a live, rank-matched creature standing over the pile. Take it, tame it, or leave it alone. -->
+	<IsekaiDungeons.Settings.Section.Dungeons.BeastVaults.Note>Комната с сокровищем с живым существом, подобранным по рангу, стоящим над кучей. Возьмите его, приручите или оставьте в покое.</IsekaiDungeons.Settings.Section.Dungeons.BeastVaults.Note>
+	<!-- EN: Decor -->
+	<IsekaiDungeons.Settings.Section.Dungeons.Decor>Декор</IsekaiDungeons.Settings.Section.Dungeons.Decor>
+	<!-- EN: Encounters -->
+	<IsekaiDungeons.Settings.Section.Dungeons.Encounters>Столкновения</IsekaiDungeons.Settings.Section.Dungeons.Encounters>
+	<!-- EN: Room events -->
+	<IsekaiDungeons.Settings.Section.Dungeons.Events>Комнатные события</IsekaiDungeons.Settings.Section.Dungeons.Events>
+	<!-- EN: Layout -->
+	<IsekaiDungeons.Settings.Section.Dungeons.Layout>Планировка</IsekaiDungeons.Settings.Section.Dungeons.Layout>
+	<!-- EN: Tower and deep dungeon floors are rebuilt on every visit, so these also reshape floors you have already seen. -->
+	<IsekaiDungeons.Settings.Section.Dungeons.Layout.Note>Этажи башни и глубоких подземелий перестраиваются при каждом визите, так что это также меняет уже виденные вами этажи.</IsekaiDungeons.Settings.Section.Dungeons.Layout.Note>
+	<!-- EN: Moods -->
+	<IsekaiDungeons.Settings.Section.Dungeons.Moods>Настроения</IsekaiDungeons.Settings.Section.Dungeons.Moods>
+	<!-- EN: After the clear -->
+	<IsekaiDungeons.Settings.Section.Gates.AfterClear>После зачистки</IsekaiDungeons.Settings.Section.Gates.AfterClear>
+	<!-- EN: Breach -->
+	<IsekaiDungeons.Settings.Section.Gates.Breach>Прорыв</IsekaiDungeons.Settings.Section.Gates.Breach>
+	<!-- EN: When the countdown runs out the dungeon empties onto your map in waves, and the gate stays open the whole time. The wave shares are on the Advanced tab. -->
+	<IsekaiDungeons.Settings.Section.Gates.Breach.Note>Когда обратный отсчёт истекает, подземелье выплёскивается на вашу карту волнами, и врата остаются открытыми всё это время. Доли волн — во вкладке «Расширенные».</IsekaiDungeons.Settings.Section.Gates.Breach.Note>
+	<!-- EN: How often -->
+	<IsekaiDungeons.Settings.Section.Gates.Cadence>Как часто</IsekaiDungeons.Settings.Section.Gates.Cadence>
+	<!-- EN: Countdown -->
+	<IsekaiDungeons.Settings.Section.Gates.Countdown>Обратный отсчёт</IsekaiDungeons.Settings.Section.Gates.Countdown>
+	<!-- EN: Rank -->
+	<IsekaiDungeons.Settings.Section.Gates.Rank>Ранг</IsekaiDungeons.Settings.Section.Gates.Rank>
+	<!-- EN: The top of the window comes from a table on the Advanced tab, looked up by your best colonist's rank. -->
+	<IsekaiDungeons.Settings.Section.Gates.Rank.Note>Верх окна берётся из таблицы во вкладке «Расширенные» по рангу вашего лучшего колониста.</IsekaiDungeons.Settings.Section.Gates.Rank.Note>
+	<!-- EN: Features -->
+	<IsekaiDungeons.Settings.Section.General.Features>Функции</IsekaiDungeons.Settings.Section.General.Features>
+	<!-- EN: Presets -->
+	<IsekaiDungeons.Settings.Section.General.Presets>Пресеты</IsekaiDungeons.Settings.Section.General.Presets>
+	<!-- EN: A preset puts every setting back to default, then changes a few. Nothing happens until you confirm. -->
+	<IsekaiDungeons.Settings.Section.General.Presets.Note>Пресет возвращает каждую настройку к умолчаниям, затем меняет несколько. Ничего не происходит, пока вы не подтвердите.</IsekaiDungeons.Settings.Section.General.Presets.Note>
+	<!-- EN: Global scaling -->
+	<IsekaiDungeons.Settings.Section.General.Scaling>Глобальное масштабирование</IsekaiDungeons.Settings.Section.General.Scaling>
+	<!-- EN: These apply everywhere and stack with the tower and deep dungeon multipliers. -->
+	<IsekaiDungeons.Settings.Section.General.Scaling.Note>Они применяются везде и суммируются с множителями башни и глубоких подземелий.</IsekaiDungeons.Settings.Section.General.Scaling.Note>
+	<!-- EN: Arrival -->
+	<IsekaiDungeons.Settings.Section.Interface.Arrival>Прибытие</IsekaiDungeons.Settings.Section.Interface.Arrival>
+	<!-- EN: Gates on the map -->
+	<IsekaiDungeons.Settings.Section.Interface.Gates>Врата на карте</IsekaiDungeons.Settings.Section.Interface.Gates>
+	<!-- EN: Music -->
+	<IsekaiDungeons.Settings.Section.Interface.Music>Музыка</IsekaiDungeons.Settings.Section.Interface.Music>
+	<!-- EN: Isekai Leveling's soundtrack switch and volume still apply. -->
+	<IsekaiDungeons.Settings.Section.Interface.Music.Note>Переключатель саундтрека и громкость Isekai Leveling всё ещё применяются.</IsekaiDungeons.Settings.Section.Interface.Music.Note>
+	<!-- EN: Treasure -->
+	<IsekaiDungeons.Settings.Section.Interface.Treasure>Сокровище</IsekaiDungeons.Settings.Section.Interface.Treasure>
+	<!-- EN: Treasure chests -->
+	<IsekaiDungeons.Settings.Section.Rewards.Chests>Сундуки с сокровищами</IsekaiDungeons.Settings.Section.Rewards.Chests>
+	<!-- EN: Every clear pays one chest of its rank's grade. The extra chests and the rarity weights per grade are on the Advanced tab. -->
+	<IsekaiDungeons.Settings.Section.Rewards.Chests.Note>Каждая зачистка платит один сундук ранга её ранга. Лишние сундуки и веса редкости по рангам — во вкладке «Расширенные».</IsekaiDungeons.Settings.Section.Rewards.Chests.Note>
+	<!-- EN: What a hoard is made of -->
+	<IsekaiDungeons.Settings.Section.Rewards.Composition>Из чего состоит сокровищница</IsekaiDungeons.Settings.Section.Rewards.Composition>
+	<!-- EN: Spent in order: gear, runes, coin, relics, elixirs. Whatever is left becomes gold and mana cores. -->
+	<IsekaiDungeons.Settings.Section.Rewards.Composition.Note>Тратится по порядку: снаряжение, руны, монеты, реликвии, эликсиры. Что останется, становится золотом и ядрами маны.</IsekaiDungeons.Settings.Section.Rewards.Composition.Note>
+	<!-- EN: Experience -->
+	<IsekaiDungeons.Settings.Section.Rewards.Experience>Опыт</IsekaiDungeons.Settings.Section.Rewards.Experience>
+	<!-- EN: Treasure value -->
+	<IsekaiDungeons.Settings.Section.Rewards.Value>Ценность сокровищ</IsekaiDungeons.Settings.Section.Rewards.Value>
+	<!-- EN: Autopilot -->
+	<IsekaiDungeons.Settings.Section.Tower.Autopilot>Автопилот</IsekaiDungeons.Settings.Section.Tower.Autopilot>
+	<!-- EN: Used by the auto-grind toggle on tower floors and the auto-clear toggle in gate dungeons. -->
+	<IsekaiDungeons.Settings.Section.Tower.Autopilot.Note>Используется переключателем автогринда на этажах башни и переключателем автозачистки в подземельях врат.</IsekaiDungeons.Settings.Section.Tower.Autopilot.Note>
+	<!-- EN: Summit and godhood -->
+	<IsekaiDungeons.Settings.Section.Tower.Summit>Вершина и божественность</IsekaiDungeons.Settings.Section.Tower.Summit>
+	<!-- EN: The tower -->
+	<IsekaiDungeons.Settings.Section.Tower.Tower>Башня</IsekaiDungeons.Settings.Section.Tower.Tower>
+	<!-- EN: A floor's rank and size are fixed the first time anyone reaches it. The tower's rank and size curves are on the Advanced tab. -->
+	<IsekaiDungeons.Settings.Section.Tower.Tower.Note>Ранг и размер этажа фиксируются в первый раз, когда кто-либо его достигает. Кривые ранга и размера башни — во вкладке «Расширенные».</IsekaiDungeons.Settings.Section.Tower.Tower.Note>
+	<!-- EN: Shortcut corridors by rank -->
+	<IsekaiDungeons.Settings.ShortcutBudgetByRank>Короткие коридоры по рангам</IsekaiDungeons.Settings.ShortcutBudgetByRank>
+	<!-- EN: Extra corridors a dungeon of each rank may add, before the shortcut setting. -->
+	<IsekaiDungeons.Settings.ShortcutBudgetByRank.Desc>Лишние коридоры, которые подземелье каждого ранга может добавить, до настройки коротких коридоров.</IsekaiDungeons.Settings.ShortcutBudgetByRank.Desc>
+	<!-- EN: Shortcut corridors -->
+	<IsekaiDungeons.Settings.ShortcutMultiplier>Короткие коридоры</IsekaiDungeons.Settings.ShortcutMultiplier>
+	<!-- EN: Scales the extra corridors that link rooms out of order and give high-rank dungeons loops to flank and fall back through. -->
+	<IsekaiDungeons.Settings.ShortcutMultiplier.Desc>Масштабирует лишние коридоры, которые связывают комнаты не по порядку и дают высокоуровневым подземельям петли для обхода с фланга и отступления.</IsekaiDungeons.Settings.ShortcutMultiplier.Desc>
+	<!-- EN: Show descriptions -->
+	<IsekaiDungeons.Settings.ShowDescriptions>Показывать описания</IsekaiDungeons.Settings.ShowDescriptions>
+	<!-- EN: No wildlife in dungeons -->
+	<IsekaiDungeons.Settings.SuppressDungeonWildlife>Без дикой природы в подземельях</IsekaiDungeons.Settings.SuppressDungeonWildlife>
+	<!-- EN: Stop the biome's wild animals wandering into dungeon maps. Turning this off lets them in, and every animal is another pawn to simulate. -->
+	<IsekaiDungeons.Settings.SuppressDungeonWildlife.Desc>Останавливать диких животных биома, бродящих на карты подземелий. Выключение этого впускает их, а каждое животное — ещё одна пешка для симуляции.</IsekaiDungeons.Settings.SuppressDungeonWildlife.Desc>
+	<!-- EN: Advanced -->
+	<IsekaiDungeons.Settings.Tab.Advanced>Расширенные</IsekaiDungeons.Settings.Tab.Advanced>
+	<!-- EN: The raw tables and internals the balance was built on. Changing these can throw off the pacing of the whole mod. Every value has a reset button. -->
+	<IsekaiDungeons.Settings.Tab.Advanced.Intro>Сырые таблицы и внутренности, на которых построен баланс. Изменение их может сбить темп всего мода. У каждого значения есть кнопка сброса.</IsekaiDungeons.Settings.Tab.Advanced.Intro>
+	<!-- EN: Guild contracts -->
+	<IsekaiDungeons.Settings.Tab.Contracts>Контракты гильдии</IsekaiDungeons.Settings.Tab.Contracts>
+	<!-- EN: Dungeon work the guild posts out in the world: gates found before they open, breaks that already happened, and rescues on other factions' land. -->
+	<IsekaiDungeons.Settings.Tab.Contracts.Intro>Работа подземелий, которую гильдия вывешивает в мире: врата, найденные до открытия, уже случившиеся прорывы и спасения на земле других фракций.</IsekaiDungeons.Settings.Tab.Contracts.Intro>
+	<!-- EN: Deep dungeons -->
+	<IsekaiDungeons.Settings.Tab.Deep>Глубокие подземелья</IsekaiDungeons.Settings.Tab.Deep>
+	<!-- EN: Multi-floor dungeons the guild surveys, and what carries from one floor to the next inside them. -->
+	<IsekaiDungeons.Settings.Tab.Deep.Intro>Многоэтажные подземелья, которые обследует гильдия, и что переносится с этажа на этаж внутри них.</IsekaiDungeons.Settings.Tab.Deep.Intro>
+	<!-- EN: Dungeons -->
+	<IsekaiDungeons.Settings.Tab.Dungeons>Подземелья</IsekaiDungeons.Settings.Tab.Dungeons>
+	<!-- EN: How every dungeon is built and filled: its layout, its fights, its room events and its decor. These apply to dungeons generated after the change. -->
+	<IsekaiDungeons.Settings.Tab.Dungeons.Intro>Как построено и заполнено каждое подземелье: его планировка, его бои, его комнатных события и его декор. Они применяются к подземельям, сгенерированным после изменения.</IsekaiDungeons.Settings.Tab.Dungeons.Intro>
+	<!-- EN: Local gates -->
+	<IsekaiDungeons.Settings.Tab.Gates>Локальные врата</IsekaiDungeons.Settings.Tab.Gates>
+	<!-- EN: Gates that tear open on your own colony map, unasked. They stay below your colony's rank. The guild's contracts are where the big expeditions come from. -->
+	<IsekaiDungeons.Settings.Tab.Gates.Intro>Врата, которые разрываются на вашей собственной карте колонии без спроса. Они остаются ниже ранга вашей колонии. Контракты гильдии — оттуда берутся большие экспедиции.</IsekaiDungeons.Settings.Tab.Gates.Intro>
+	<!-- EN: General -->
+	<IsekaiDungeons.Settings.Tab.General>Общее</IsekaiDungeons.Settings.Tab.General>
+	<!-- EN: Switch whole features on or off, scale everything at once, or start from a preset. -->
+	<IsekaiDungeons.Settings.Tab.General.Intro>Включайте или выключайте целые функции, масштабируйте всё разом или начинайте с пресета.</IsekaiDungeons.Settings.Tab.General.Intro>
+	<!-- EN: Interface -->
+	<IsekaiDungeons.Settings.Tab.Interface>Интерфейс</IsekaiDungeons.Settings.Tab.Interface>
+	<!-- EN: Presentation only. Nothing here changes difficulty or rewards. -->
+	<IsekaiDungeons.Settings.Tab.Interface.Intro>Только подача. Ничто здесь не меняет сложность или награды.</IsekaiDungeons.Settings.Tab.Interface.Intro>
+	<!-- EN: Rewards -->
+	<IsekaiDungeons.Settings.Tab.Rewards>Награды</IsekaiDungeons.Settings.Tab.Rewards>
+	<!-- EN: What a dungeon pays: the boss hoard, treasure rooms, chests and experience. The overall loot and experience multipliers are on the General tab. -->
+	<IsekaiDungeons.Settings.Tab.Rewards.Intro>Что подземелье платит: сокровищницу босса, комнаты с сокровищами, сундуки и опыт. Общие множители добычи и опыта — во вкладке «Общее».</IsekaiDungeons.Settings.Tab.Rewards.Intro>
+	<!-- EN: Tower -->
+	<IsekaiDungeons.Settings.Tab.Tower>Башня</IsekaiDungeons.Settings.Tab.Tower>
+	<!-- EN: The Tower of Gods, its summit, and the autopilot that grinds tower floors and clears gate dungeons. -->
+	<IsekaiDungeons.Settings.Tab.Tower.Intro>Башня Богов, её вершина и автопилот, который гриндит этажи башни и зачищает подземелья врат.</IsekaiDungeons.Settings.Tab.Tower.Intro>
+	<!-- EN: No extra rolls -->
+	<IsekaiDungeons.Settings.Table.Empty>Нет лишних бросков</IsekaiDungeons.Settings.Table.Empty>
+	<!-- EN: Default: {VALUE} -->
+	<IsekaiDungeons.Settings.Tip.Default>Умолчание: {VALUE}</IsekaiDungeons.Settings.Tip.Default>
+	<!-- EN: Range: {MIN} to {MAX} -->
+	<IsekaiDungeons.Settings.Tip.Range>Диапазон: от {MIN} до {MAX}</IsekaiDungeons.Settings.Tip.Range>
+	<!-- EN: Arrival title card -->
+	<IsekaiDungeons.Settings.TitleCardEnabled>Титульная карточка прибытия</IsekaiDungeons.Settings.TitleCardEnabled>
+	<!-- EN: Show the dungeon's name and rank when you arrive. -->
+	<IsekaiDungeons.Settings.TitleCardEnabled.Desc>Показывать название подземелья и его ранг при прибытии.</IsekaiDungeons.Settings.TitleCardEnabled.Desc>
+	<!-- EN: The Tower of Gods -->
+	<IsekaiDungeons.Settings.TowerEnabled>Башня Богов</IsekaiDungeons.Settings.TowerEnabled>
+	<!-- EN: The tower rises early in the playthrough. Off stops it rising. A tower that already stands is never removed. -->
+	<IsekaiDungeons.Settings.TowerEnabled.Desc>Башня встаёт рано в прохождении. Выкл. останавливает её вставание. Башню, которая уже стоит, никогда не убирают.</IsekaiDungeons.Settings.TowerEnabled.Desc>
+	<!-- EN: Tower encounters -->
+	<IsekaiDungeons.Settings.TowerEncounterMultiplier>Столкновения башни</IsekaiDungeons.Settings.TowerEncounterMultiplier>
+	<!-- EN: Encounter strength on tower floors, on top of the global setting. -->
+	<IsekaiDungeons.Settings.TowerEncounterMultiplier.Desc>Сила столкновений на этажах башни поверх глобальной настройки.</IsekaiDungeons.Settings.TowerEncounterMultiplier.Desc>
+	<!-- EN: Tower loot -->
+	<IsekaiDungeons.Settings.TowerLootMultiplier>Добыча башни</IsekaiDungeons.Settings.TowerLootMultiplier>
+	<!-- EN: Loot value on tower floors, on top of the global setting. -->
+	<IsekaiDungeons.Settings.TowerLootMultiplier.Desc>Ценность добычи на этажах башни поверх глобальной настройки.</IsekaiDungeons.Settings.TowerLootMultiplier.Desc>
+	<!-- EN: Tower map size by floor -->
+	<IsekaiDungeons.Settings.TowerMapSizeByFloor>Размер карты башни по этажам</IsekaiDungeons.Settings.TowerMapSizeByFloor>
+	<!-- EN: Map edge length at each floor, before the map size setting. Only floors nobody has reached yet are affected. -->
+	<IsekaiDungeons.Settings.TowerMapSizeByFloor.Desc>Длина края карты на каждом этаже до настройки размера карты. Затрагивает только этажи, которых никто ещё не достиг.</IsekaiDungeons.Settings.TowerMapSizeByFloor.Desc>
+	<!-- EN: Tower theme changes after -->
+	<IsekaiDungeons.Settings.TowerMusicSplitFloor>Тема башни меняется после</IsekaiDungeons.Settings.TowerMusicSplitFloor>
+	<!-- EN: The last floor that plays the lower tower theme. -->
+	<IsekaiDungeons.Settings.TowerMusicSplitFloor.Desc>Последний этаж, играющий нижнюю тему башни.</IsekaiDungeons.Settings.TowerMusicSplitFloor.Desc>
+	<!-- EN: The tower rises after -->
+	<IsekaiDungeons.Settings.TowerRaiseAfterSeconds>Башня встаёт через</IsekaiDungeons.Settings.TowerRaiseAfterSeconds>
+	<!-- EN: Seconds of unpaused play after starting or loading a game before the tower appears. Also applies to existing saves that have no tower yet. -->
+	<IsekaiDungeons.Settings.TowerRaiseAfterSeconds.Desc>Секунды непаузовой игры после старта или загрузки игры, прежде чем башня появится. Также применяется к существующим сохранениям без башни.</IsekaiDungeons.Settings.TowerRaiseAfterSeconds.Desc>
+	<!-- EN: Tower rank by floor -->
+	<IsekaiDungeons.Settings.TowerRankByFloor>Ранг башни по этажам</IsekaiDungeons.Settings.TowerRankByFloor>
+	<!-- EN: Rank number at each floor, from 0 (F) to 8 (SSS). Only floors nobody has reached yet are affected. -->
+	<IsekaiDungeons.Settings.TowerRankByFloor.Desc>Номер ранга на каждом этаже от 0 (F) до 8 (SSS). Затрагивает только этажи, которых никто ещё не достиг.</IsekaiDungeons.Settings.TowerRankByFloor.Desc>
+	<!-- EN: Villagers (most) -->
+	<IsekaiDungeons.Settings.TowerVillagersMax>Жители (максимум)</IsekaiDungeons.Settings.TowerVillagersMax>
+	<!-- EN: Most villagers living on a market floor. -->
+	<IsekaiDungeons.Settings.TowerVillagersMax.Desc>Максимум жителей, живущих на рыночном этаже.</IsekaiDungeons.Settings.TowerVillagersMax.Desc>
+	<!-- EN: Villagers (fewest) -->
+	<IsekaiDungeons.Settings.TowerVillagersMin>Жители (минимум)</IsekaiDungeons.Settings.TowerVillagersMin>
+	<!-- EN: Fewest villagers living on a market floor. -->
+	<IsekaiDungeons.Settings.TowerVillagersMin.Desc>Минимум жителей, живущих на рыночном этаже.</IsekaiDungeons.Settings.TowerVillagersMin.Desc>
+	<!-- EN: Tower experience -->
+	<IsekaiDungeons.Settings.TowerXpMultiplier>Опыт башни</IsekaiDungeons.Settings.TowerXpMultiplier>
+	<!-- EN: Clear experience on tower floors, on top of the global setting. -->
+	<IsekaiDungeons.Settings.TowerXpMultiplier.Desc>Опыт за зачистку на этажах башни поверх глобальной настройки.</IsekaiDungeons.Settings.TowerXpMultiplier.Desc>
+	<!-- EN: Gear in treasure rooms -->
+	<IsekaiDungeons.Settings.TreasureGearChance>Снаряжение в комнатах с сокровищами</IsekaiDungeons.Settings.TreasureGearChance>
+	<!-- EN: Chance a treasure room holds a weapon or piece of armour. -->
+	<IsekaiDungeons.Settings.TreasureGearChance.Desc>Шанс, что комната с сокровищем содержит оружие или часть брони.</IsekaiDungeons.Settings.TreasureGearChance.Desc>
+	<!-- EN: Treasure room value -->
+	<IsekaiDungeons.Settings.TreasureLootFraction>Ценность комнаты с сокровищем</IsekaiDungeons.Settings.TreasureLootFraction>
+	<!-- EN: A treasure room's value as a share of the boss hoard's value. -->
+	<IsekaiDungeons.Settings.TreasureLootFraction.Desc>Ценность комнаты с сокровищем как доля ценности сокровищницы босса.</IsekaiDungeons.Settings.TreasureLootFraction.Desc>
+	<!-- EN: Treasure rooms -->
+	<IsekaiDungeons.Settings.TreasureRoomsShift>Комнаты с сокровищами</IsekaiDungeons.Settings.TreasureRoomsShift>
+	<!-- EN: Adds or removes treasure side rooms from each dungeon's own roll. Tower floors that set their own treasure count keep it. -->
+	<IsekaiDungeons.Settings.TreasureRoomsShift.Desc>Добавляет или убирает боковые комнаты с сокровищами из собственного броска каждого подземелья. Этажи башни, задающие своё количество сокровищ, его сохраняют.</IsekaiDungeons.Settings.TreasureRoomsShift.Desc>
+	<!-- EN: {VALUE} cells -->
+	<IsekaiDungeons.Settings.Unit.Cells>{VALUE} клеток</IsekaiDungeons.Settings.Unit.Cells>
+	<!-- EN: day {VALUE} -->
+	<IsekaiDungeons.Settings.Unit.Day>день {VALUE}</IsekaiDungeons.Settings.Unit.Day>
+	<!-- EN: {VALUE} days -->
+	<IsekaiDungeons.Settings.Unit.Days>{VALUE} дн.</IsekaiDungeons.Settings.Unit.Days>
+	<!-- EN: floor {VALUE} -->
+	<IsekaiDungeons.Settings.Unit.Floor>этаж {VALUE}</IsekaiDungeons.Settings.Unit.Floor>
+	<!-- EN: {VALUE} h -->
+	<IsekaiDungeons.Settings.Unit.Hours>{VALUE} ч</IsekaiDungeons.Settings.Unit.Hours>
+	<!-- EN: 1 cell -->
+	<IsekaiDungeons.Settings.Unit.OneCell>1 клетка</IsekaiDungeons.Settings.Unit.OneCell>
+	<!-- EN: 1 day -->
+	<IsekaiDungeons.Settings.Unit.OneDay>1 день</IsekaiDungeons.Settings.Unit.OneDay>
+	<!-- EN: {COUNT} per season (every {DAYS} days) -->
+	<IsekaiDungeons.Settings.Unit.PerSeason>{COUNT} за сезон (каждые {DAYS} дн.)</IsekaiDungeons.Settings.Unit.PerSeason>
+	<!-- EN: {VALUE} s -->
+	<IsekaiDungeons.Settings.Unit.Seconds>{VALUE} с</IsekaiDungeons.Settings.Unit.Seconds>
+	<!-- EN: Half-way letter -->
+	<IsekaiDungeons.Settings.WarnHalfFraction>Письмо на полпути</IsekaiDungeons.Settings.WarnHalfFraction>
+	<!-- EN: How far through the countdown the first warning letter arrives. -->
+	<IsekaiDungeons.Settings.WarnHalfFraction.Desc>Насколько далеко по обратному отсчёту приходит первое предупреждающее письмо.</IsekaiDungeons.Settings.WarnHalfFraction.Desc>
+	<!-- EN: Wing depth step -->
+	<IsekaiDungeons.Settings.WingDepthStepFrac>Шаг глубины крыла</IsekaiDungeons.Settings.WingDepthStepFrac>
+	<!-- EN: How much deeper each wing room counts, as a share of one main-path step. Deeper rooms get stronger creatures. -->
+	<IsekaiDungeons.Settings.WingDepthStepFrac.Desc>Насколько глубже считается каждая комната крыла как доля одного шага главного пути. Глубокие комнаты получают более сильных существ.</IsekaiDungeons.Settings.WingDepthStepFrac.Desc>
+	<!-- EN: Side wing length -->
+	<IsekaiDungeons.Settings.WingLengthShift>Длина бокового крыла</IsekaiDungeons.Settings.WingLengthShift>
+	<!-- EN: Lengthens or shortens the longest optional branch a dungeon can grow. A wing always has at least one room. -->
+	<IsekaiDungeons.Settings.WingLengthShift.Desc>Удлиняет или укорачивает самую длинную необязательную ветку, которую подземелье может вырастить. У крыла всегда минимум одна комната.</IsekaiDungeons.Settings.WingLengthShift.Desc>
+	<!-- EN: Longer wing bonus -->
+	<IsekaiDungeons.Settings.WingLootBonusPerRoom>Бонус за длинное крыло</IsekaiDungeons.Settings.WingLootBonusPerRoom>
+	<!-- EN: Extra treasure value for each additional room in the wing that leads to it. -->
+	<IsekaiDungeons.Settings.WingLootBonusPerRoom.Desc>Лишняя ценность сокровища за каждую дополнительную комнату в крыле, ведущем к нему.</IsekaiDungeons.Settings.WingLootBonusPerRoom.Desc>
+	<!-- EN: Dungeon gate ({RANK}-Rank) - BROKEN OPEN -->
+	<IsekaiDungeons.Site.Inspect.Broken>Врата подземелья (ранга {RANK}) — ПРОРВАНЫ ОТКРЫТЫ</IsekaiDungeons.Site.Inspect.Broken>
+	<!-- EN: Dungeon gate ({RANK}-Rank) - intact, counting down -->
+	<IsekaiDungeons.Site.Inspect.Located>Врата подземелья (ранга {RANK}) — целы, обратный отсчёт идёт</IsekaiDungeons.Site.Inspect.Located>
+	<!-- EN: Dungeon gate ({RANK}-Rank) - broken open on {FACTION} land -->
+	<IsekaiDungeons.Site.Inspect.Rescue>Врата подземелья (ранга {RANK}) — прорваны на земле {FACTION}</IsekaiDungeons.Site.Inspect.Rescue>
+	<!-- EN: The stack is awake -->
+	<IsekaiDungeons.Spine.Alert.Label>Структура бодрствует</IsekaiDungeons.Spine.Alert.Label>
+	<!-- EN: Alert level {PCT}. -->
+	<IsekaiDungeons.Spine.Alert.Level>Уровень тревоги {PCT}.</IsekaiDungeons.Spine.Alert.Level>
+	<!-- EN: Alert level {PCT}. The plant has routed {COUNT} extra units onto this floor ahead of you.  Every floor you enter raises it, and every day you spend on one raises it faster. Nothing resets it. Move. -->
+	<IsekaiDungeons.Spine.Alert.Text>Уровень тревоги {PCT}. Предприятие направило {COUNT} лишних единиц на этот этаж перед вами. Каждый этаж, куда вы входите, повышает его, и каждый день на этаже повышает его быстрее. Ничто его не сбрасывает. Двигайтесь.</IsekaiDungeons.Spine.Alert.Text>
+	<!-- EN: Auto-clear stopped: the next floor reads {TEMP}C and {PAWN} is not dressed for it. -->
+	<IsekaiDungeons.Spine.Climate.Refused>Автозачистка остановилась: следующий этаж читается как {TEMP}°C, а {PAWN} к этому не одет.</IsekaiDungeons.Spine.Climate.Refused>
+	<!-- EN: The cold here is {TEMP}C. -->
+	<IsekaiDungeons.Spine.Cold.Entered>Холод здесь {TEMP}°C.</IsekaiDungeons.Spine.Cold.Entered>
+	<!-- EN: The heat here is {TEMP}C. -->
+	<IsekaiDungeons.Spine.Heat.Entered>Жар здесь {TEMP}°C.</IsekaiDungeons.Spine.Heat.Entered>
+	<!-- EN: Floor {FLOOR} has grown back -->
+	<IsekaiDungeons.Spine.Regrowth.Label>Этаж {FLOOR} вырос обратно</IsekaiDungeons.Spine.Regrowth.Label>
+	<!-- EN: You cleared this floor. It did not stay cleared.  {COUNT} have filled the rooms behind you while you were below. The hive does not wait, and the way out is up through here.  It grows back once. Cross it now and it stays crossed. -->
+	<IsekaiDungeons.Spine.Regrowth.Text>Вы зачистили этот этаж. Он не остался зачищенным. {COUNT} заполнили комнаты позади вас, пока вы были внизу. Улей не ждёт, а путь наружу идёт обратно через него. Он отрастает один раз. Пересеките его сейчас — и он останется пересечённым.</IsekaiDungeons.Spine.Regrowth.Text>
+	<!-- EN: The stragglers ran ahead -->
+	<IsekaiDungeons.Spine.Retreat.Label>Отставшие убежали вперёд</IsekaiDungeons.Spine.Retreat.Label>
+	<!-- EN: {COUNT} that you left alive upstairs did not stay there. They came down first and told somebody.  Whatever you do not finish on a floor is waiting on the next one, and it brings friends. -->
+	<IsekaiDungeons.Spine.Retreat.Text>{COUNT} живых, оставленных вами этажом выше, там не остались. Они спустились раньше и кому-то сказали. Что бы вы ни недобили на этаже, ждёт вас на следующем, и приводит друзей.</IsekaiDungeons.Spine.Retreat.Text>
+	<!-- EN: They came down with you -->
+	<IsekaiDungeons.Spine.RisingDead.Label>Они спустились с вами</IsekaiDungeons.Spine.RisingDead.Label>
+	<!-- EN: {COUNT} of the things you killed on the floor above are standing at the mouth of this one.  They are not fresh, and they are not what they were. But they are between you and the way back.  The ossuary counts what you leave behind. Burn the bodies, or keep meeting them. -->
+	<IsekaiDungeons.Spine.RisingDead.Text>{COUNT} из убитых вами на этаже выше стоят у пасти этого. Они не свежие, и они не то, чем были. Но они между вами и путём назад. Костница считает то, что вы оставляете позади. Сжигайте тела, или продолжайте встречать их.</IsekaiDungeons.Spine.RisingDead.Text>
+	<!-- EN: {RANK} Rank -->
+	<IsekaiDungeons.Title.RankLine>Ранг {RANK}</IsekaiDungeons.Title.RankLine>
+	<!-- EN: entering the tower at floor {FLOOR} -->
+	<IsekaiDungeons.Tower.Approaching>входит в башню на этаже {FLOOR}</IsekaiDungeons.Tower.Approaching>
+	<!-- EN: Floor {FLOOR} -->
+	<IsekaiDungeons.Tower.Ascended.Label>Этаж {FLOOR}</IsekaiDungeons.Tower.Ascended.Label>
+	<!-- EN: The stair closes behind you. {NAME}. -->
+	<IsekaiDungeons.Tower.Ascended.Text>Лестница закрывается за вами. {NAME}.</IsekaiDungeons.Tower.Ascended.Text>
+	<!-- EN: Let this colonist grind the tower on their own.  While toggled on, they will hunt down every creature on the floor, walk into each den to wake it, and — once the floor is beaten — lead the party up the stair and start the next one.  Melee fighters charge; shooters walk to a firing position and shoot on their own. When food or rest runs low and nothing is awake, they stand down to eat from their inventory or sleep on the ground, then pick the grind back up. Any order you give them yourself takes priority until it is finished.  The climb takes the whole party, exactly as the stair always does. -->
+	<IsekaiDungeons.Tower.Autopilot.Desc>Позвольте этому колонисту гриндить башню самому. Пока включено, он будет выслеживать каждое существо на этаже, входить в каждое логово, чтобы его разбудить, и — когда этаж будет бит — вести группу по лестнице вверх и начинать следующий. Бойцы ближнего боя атакуют; стрелки идут на огневую позицию и стреляют сами. Когда еда или отдых подходят к концу, а никто не бодрствует, они останавливаются поесть из инвентаря или поспать на земле, затем возобновляют гринд. Любой ваш приказ им самим имеет приоритет, пока не завершён. Подъём берёт всю группу, ровно как всегда лестница.</IsekaiDungeons.Tower.Autopilot.Desc>
+	<!-- EN: auto-grind -->
+	<IsekaiDungeons.Tower.Autopilot.Label>автогринд</IsekaiDungeons.Tower.Autopilot.Label>
+	<!-- EN: The tower has no more floors to grind. Auto-grind has switched itself off. -->
+	<IsekaiDungeons.Tower.Autopilot.SummitOff>У башни больше нет этажей для гринда. Автогринд выключился сам.</IsekaiDungeons.Tower.Autopilot.SummitOff>
+	<!-- EN: Choose floor -->
+	<IsekaiDungeons.Tower.ChooseFloor>Выбрать этаж</IsekaiDungeons.Tower.ChooseFloor>
+	<!-- EN: Travel to a floor you have already climbed to. The floor currently open will be left behind — anything you dropped on it is lost, though your people and your dead always come home. -->
+	<IsekaiDungeons.Tower.ChooseFloorDesc>Путешествовать на этаж, куда вы уже поднимались. Нынешний открытый этаж будет оставлен позади: всё, что вы на нём бросили, потеряно, хотя ваши люди и ваши мёртвые всегда возвращаются домой.</IsekaiDungeons.Tower.ChooseFloorDesc>
+	<!-- EN: (cleared) -->
+	<IsekaiDungeons.Tower.ClearedTag>(зачищен)</IsekaiDungeons.Tower.ClearedTag>
+	<!-- EN: Climb to floor {FLOOR} -->
+	<IsekaiDungeons.Tower.Climb>Подняться на этаж {FLOOR}</IsekaiDungeons.Tower.Climb>
+	<!-- EN: (Dev) Jump to ANY floor… -->
+	<IsekaiDungeons.Tower.ClimbAnyDev>(Разраб.) Прыгнуть на ЛЮБОЙ этаж…</IsekaiDungeons.Tower.ClimbAnyDev>
+	<!-- EN: Take everyone on this floor up. The floor below is left behind. -->
+	<IsekaiDungeons.Tower.ClimbDesc>Взять всех на этом этаже наверх. Этаж ниже остаётся позади.</IsekaiDungeons.Tower.ClimbDesc>
+	<!-- EN: The stair leads nowhere. The floor above is not finished being made. -->
+	<IsekaiDungeons.Tower.ClimbFailed>Лестница ведёт в никуда. Этаж выше ещё не закончен создаваться.</IsekaiDungeons.Tower.ClimbFailed>
+	<!-- EN: Coming down. It holds only until the last of yours is out of it. -->
+	<IsekaiDungeons.Tower.CollapsingInspect>Рушится. Она удержится только до последнего из ваших снаружи.</IsekaiDungeons.Tower.CollapsingInspect>
+	<!-- EN: open -->
+	<IsekaiDungeons.Tower.CurrentFloor>открыт</IsekaiDungeons.Tower.CurrentFloor>
+	<!-- EN: Enter the tower — floor {FLOOR} ({NAME}) -->
+	<IsekaiDungeons.Tower.Enter>Войти в башню — этаж {FLOOR} ({NAME})</IsekaiDungeons.Tower.Enter>
+	<!-- EN: Enter the tower (someone is already inside) -->
+	<IsekaiDungeons.Tower.Enter.Busy>Войти в башню (кто-то уже внутри)</IsekaiDungeons.Tower.Enter.Busy>
+	<!-- EN: The tower is coming down. Nobody is going back in. -->
+	<IsekaiDungeons.Tower.Enter.Collapsing>Башня рушится. Никто не возвращается внутрь.</IsekaiDungeons.Tower.Enter.Collapsing>
+	<!-- EN: (Dev) Enter the tower at ANY floor… -->
+	<IsekaiDungeons.Tower.EnterAnyDev>(Разраб.) Войти в башню на ЛЮБОМ этаже…</IsekaiDungeons.Tower.EnterAnyDev>
+	<!-- EN: The tower would not open. Whatever is on that floor is not finished being made. -->
+	<IsekaiDungeons.Tower.EnterFailed>Башня не открылась. Что бы ни было на том этаже, оно ещё не закончено создаваться.</IsekaiDungeons.Tower.EnterFailed>
+	<!-- EN: Enter floor {FLOOR} -->
+	<IsekaiDungeons.Tower.EnterFloor>Войти на этаж {FLOOR}</IsekaiDungeons.Tower.EnterFloor>
+	<!-- EN: Enter the tower at a floor… -->
+	<IsekaiDungeons.Tower.EnterPick>Войти в башню на этаже…</IsekaiDungeons.Tower.EnterPick>
+	<!-- EN: The way out. Floor {FLOOR}. -->
+	<IsekaiDungeons.Tower.ExitDesc>Выход. Этаж {FLOOR}.</IsekaiDungeons.Tower.ExitDesc>
+	<!-- EN: Nobody of the colony is left in the tower: the floor has closed behind them. -->
+	<IsekaiDungeons.Tower.FloorAbandoned>Никого из колонии в башне не осталось: этаж закрылся за ними.</IsekaiDungeons.Tower.FloorAbandoned>
+	<!-- EN: Floor {FLOOR} of the Tower of Gods, {WHAT}, classified {RANK}.  The tower was not built so much as stacked, and the registers agree only on the order: every course was laid on top of the one before it, a hundred times, and whatever stands on the last of them holds the whole thing together. Nobody has ever found a quarry, a mason, or a reason.  A floor is not a room in a building. It is a place the tower has decided to keep, and the way up is always at the far end of it. Climbers who turn back report the stair behind them exactly where they left it. Climbers who do not turn back are the reason the upper registers are so short.  What stands at the hundredth is spoken of in the past tense by people who have never seen it. -->
+	<IsekaiDungeons.Tower.FloorDesc>Этаж {FLOOR} Башни Богов, {WHAT}, классифицирован как {RANK}. Башня не столько построена, сколько сложена, и реестры согласны лишь в порядке: каждый ярус уложили поверх предыдущего сто раз, а что бы ни стояло на последнем из них, держит всё вместе. Никто никогда не нашёл каменоломни, каменщика или причины. Этаж — это не комната в строении. Это место, которое башня решила сохранить, а путь вверх всегда в его дальнем конце. Поднимающиеся, кто поворачивает обратно, сообщают, что лестница за ними ровно там, где они её оставили. Поднимающиеся, кто не поворачивает обратно, — причина, почему верхние реестры так коротки. О том, что стоит на сотом, говорят в прошедшем времени люди, которые никогда его не видели.</IsekaiDungeons.Tower.FloorDesc>
+	<!-- EN: Floor {FLOOR} refused to take shape. The tower is unchanged. -->
+	<IsekaiDungeons.Tower.FloorFailed>Этаж {FLOOR} отказался принять форму. Башня неизменна.</IsekaiDungeons.Tower.FloorFailed>
+	<!-- EN: Floor {FLOOR} — {WHAT} -->
+	<IsekaiDungeons.Tower.FloorName>Этаж {FLOOR} — {WHAT}</IsekaiDungeons.Tower.FloorName>
+	<!-- EN: Tower of Gods • Floor {FLOOR} -->
+	<IsekaiDungeons.Tower.FloorTileName>Башня Богов • Этаж {FLOOR}</IsekaiDungeons.Tower.FloorTileName>
+	<!-- EN: Highest reached: {HIGHEST} Open: floor {CURRENT} -->
+	<IsekaiDungeons.Tower.Inspect>Высший достигнутый: {HIGHEST} Открыт: этаж {CURRENT}</IsekaiDungeons.Tower.Inspect>
+	<!-- EN: Leave the tower -->
+	<IsekaiDungeons.Tower.Leave>Покинуть башню</IsekaiDungeons.Tower.Leave>
+	<!-- EN: Forms a caravan on the open ground the tower stands on: choose in the caravan window who goes and what loot they carry out. Once nobody able is left the floor closes and what stays on it is lost, but the downed and the fallen are brought out with the caravan. -->
+	<IsekaiDungeons.Tower.LeaveDesc>Формирует караван на открытой земле, на которой стоит башня: выберите в окне каравана, кто идёт и какую добычу выносит. Как только не останется никого способного, этаж закроется, и то, что останется на нём, потеряно, но раненых и павших выносят с караваном.</IsekaiDungeons.Tower.LeaveDesc>
+	<!-- EN: {COUNT} left the tower. -->
+	<IsekaiDungeons.Tower.LeftTower>{COUNT} покинуло башню.</IsekaiDungeons.Tower.LeftTower>
+	<!-- EN: Highest floor reached: {FLOOR} Floors cleared: {CLEARED} -->
+	<IsekaiDungeons.Tower.MarkerDesc>Высший достигнутый этаж: {FLOOR} Зачищено этажей: {CLEARED}</IsekaiDungeons.Tower.MarkerDesc>
+	<!-- EN: Tower of Gods -->
+	<IsekaiDungeons.Tower.MarkerLabel>Башня Богов</IsekaiDungeons.Tower.MarkerLabel>
+	<!-- EN: Tower of Gods • Floor {FLOOR} -->
+	<IsekaiDungeons.Tower.MarkerLabelProgress>Башня Богов • Этаж {FLOOR}</IsekaiDungeons.Tower.MarkerLabelProgress>
+	<!-- EN: The tower's foot is gone. There is nothing to climb. -->
+	<IsekaiDungeons.Tower.NoGate>Подножия башни нет. Подниматься не на что.</IsekaiDungeons.Tower.NoGate>
+	<!-- EN: No tower stands. -->
+	<IsekaiDungeons.Tower.NoTower>Башни нет.</IsekaiDungeons.Tower.NoTower>
+	<!-- EN: You have climbed nothing yet. Walk in and take the first floor. -->
+	<IsekaiDungeons.Tower.NothingDiscovered>Вы ещё ничего не поднялись. Войдите и возьмите первый этаж.</IsekaiDungeons.Tower.NothingDiscovered>
+	<!-- EN: Nobody walked out of the tower. Whatever they were carrying is still in there. -->
+	<IsekaiDungeons.Tower.NothingWalkedOut>Никто не вышел из башни. Что бы они ни несли, всё ещё там внутри.</IsekaiDungeons.Tower.NothingWalkedOut>
+	<!-- EN: cleared -->
+	<IsekaiDungeons.Tower.PickerCleared>зачищен</IsekaiDungeons.Tower.PickerCleared>
+	<!-- EN: Search by floor number, name, rank or dungeon. -->
+	<IsekaiDungeons.Tower.PickerHint>Искать по номеру этажа, имени, рангу или подземелью.</IsekaiDungeons.Tower.PickerHint>
+	<!-- EN: reached -->
+	<IsekaiDungeons.Tower.PickerSeen>достигнут</IsekaiDungeons.Tower.PickerSeen>
+	<!-- EN: The Tower -->
+	<IsekaiDungeons.Tower.PickerTitle>Башня</IsekaiDungeons.Tower.PickerTitle>
+	<!-- EN: Travel to any floor (dev) -->
+	<IsekaiDungeons.Tower.PickerTitleDev>Путешествовать на любой этаж (разраб.)</IsekaiDungeons.Tower.PickerTitleDev>
+	<!-- EN: unexplored -->
+	<IsekaiDungeons.Tower.PickerUnseen>неисследован</IsekaiDungeons.Tower.PickerUnseen>
+	<!-- EN: {COUNT} of yours came back down with the floor. -->
+	<IsekaiDungeons.Tower.Recovered>{COUNT} ваших спустилось обратно вместе с этажом.</IsekaiDungeons.Tower.Recovered>
+	<!-- EN: THE TOWER FELL -->
+	<IsekaiDungeons.Tower.Sank.Label>БАШНЯ ПАЛА</IsekaiDungeons.Tower.Sank.Label>
+	<!-- EN: The last of them was clear of it when it started.  It came down from the top. The summit went first, folding onto the floor beneath it, and that floor onto the one below, course after course, until {FLOORS} floors had crumbled into the ground they stood on. There was dust for most of an hour and a sound like a quarry at work, and then nothing at all.  When the dust settled there was no rubble to pick through. The ground had taken every stone of it. Where the tower stood there is a wide ring of turned earth, and in a season there will be grass on that too.  Nothing is left standing on that tile, and nothing will be. The Guild will close the file with the survey attached: every floor walked, the summit included.  &lt;color=#666666&gt;The old registers ended on a page with a space left ready at the bottom. There is no tower left for anyone to fill it.&lt;/color&gt;  &lt;color=#999999&gt;Archive note, final: the entry has been amended twice. Where it read CITED, it now reads WALKED, and beneath that, in a newer hand, FALLEN.&lt;/color&gt; -->
+	<IsekaiDungeons.Tower.Sank.Text>Последний из них оказался вне её, когда это началось. Она рушилась сверху. Вершина пошла первой, сложившись на этаж под ней, а тот этаж — на нижний, ярус за ярусом, пока {FLOORS} этажей не рассыпались в землю, на которой стояли. Пыли было почти час, и звук, как у работающей каменоломни, а затем — вообще ничего. Когда пыль осела, завалов для разбора не было. Земля забрала каждый её камень. Там, где стояла башня, широкое кольцо вспаханной земли, а через сезон на нём будет трава. Ничто не стоит на этой клетке, и ничто не будет. Гильдия закроет дело с приложенным обследованием: каждый этаж пройден, включая вершину. &lt;color=#666666&gt;Старые реестры закончились страницей с местом, оставленным готовым внизу. Башни не осталось, чтобы кто-то его заполнил.&lt;/color&gt; &lt;color=#999999&gt;Архивная заметка, финальная: запись исправляли дважды. Где читалось УПОМЯНУТО, теперь читается ПРОЙДЕНО, а под этим, более новой рукой, ПАЛО.&lt;/color&gt;</IsekaiDungeons.Tower.Sank.Text>
+	<!-- EN: Nobody has been inside yet. -->
+	<IsekaiDungeons.Tower.SiteInspect>Никто ещё не был внутри.</IsekaiDungeons.Tower.SiteInspect>
+	<!-- EN: Open — leads to floor {FLOOR}. -->
+	<IsekaiDungeons.Tower.StairOpen>Открыто — ведёт на этаж {FLOOR}.</IsekaiDungeons.Tower.StairOpen>
+	<!-- EN: Sealed — something on this floor still objects. -->
+	<IsekaiDungeons.Tower.StairSealed>Запечатано — что-то на этом этаже всё ещё возражает.</IsekaiDungeons.Tower.StairSealed>
+	<!-- EN: This is the top. There is no floor above it. -->
+	<IsekaiDungeons.Tower.Summit>Это верх. Выше этажа нет.</IsekaiDungeons.Tower.Summit>
+	<!-- EN: THE SUMMIT -->
+	<IsekaiDungeons.Tower.Summit.Label>ВЕРШИНА</IsekaiDungeons.Tower.Summit.Label>
+	<!-- EN: Someone in this colony has already stood on the {FLOORS}th floor and walked back out of it, and nothing was ever settled for that.  The record of who struck the hardest up there is gone, so it has gone to {PAWN} instead, the one with the furthest to fall. The registers would not have cared either. They only ever recorded that the post was filled.  With nothing left standing at the top, the tower has started to come apart. It will hold until the last of yours is out of it, and it will take no one back in.  {PAWN} has GODHOOD. -->
+	<IsekaiDungeons.Tower.Summit.Late>Кто-то в этой колонии уже стоял на этаже {FLOORS} и вышел из него обратно, и для этого никогда ничего не улаживалось. Запись о том, кто ударил там сильнее всех, потеряна, так что она досталась {PAWN}, тому, кому дальше всех падать. Реестры о том тоже не заботились бы. Они лишь всегда записывали, что пост занят. Когда на вершине ничего не осталось стоять, башня начала разваливаться. Она продержится, пока последний из ваших не выйдет из неё, и никого обратно не возьмёт. У {PAWN} БОЖЕСТВЕННОСТЬ.</IsekaiDungeons.Tower.Summit.Late>
+	<!-- EN: {FLOORS} floors, and nothing above this one. No stair, no ceiling, no more tower. She is dead on open ground under a sky that is not yours, and she was the last thing holding the roof on.  She was the hundredth. There is a page in the old registers with ninety-nine names on it and a space left ready at the bottom, and now you know what the space was for: the state that settles on {PAWN} is the same one they granted her, and it was never a prize. It is the condition a body has to be in before it can be set into a ceiling.  {PAWN} did the most to put her down, so {PAWN} is who it settled on. There was never going to be a second one.  The ground under your feet has started to shift. Somewhere below, a hundred courses of masonry are giving way now that nothing stands on top of them. The tower will not fall while any of yours are still inside it, and it will let no one back in. Take everyone out.  {PAWN} has GODHOOD.  &lt;color=#999999&gt;Archive note: the Register's last page is a list of names in a hand that grows worse toward the bottom. Beneath the ninety-ninth there is a space left ready, and nothing written in it. The keepers ruled that line before they knew who would fill it. They always did.&lt;/color&gt; -->
+	<IsekaiDungeons.Tower.Summit.Text>{FLOORS} этажей, и ничего выше этого. Нет лестницы, нет потолка, больше нет башни. Она мертва на открытой земле под небом, которое не ваше, и она была последней вещью, державшей крышу. Она была сотой. В старых реестрах есть страница с девяноста девятью именами и местом, оставленным готовым внизу, и теперь вы знаете, для чего это место было: состояние, которое оседает на {PAWN}, то же, что они даровали ей, и оно никогда не было призом. Это условие, в котором тело должно быть, прежде чем его можно вставить в потолок. {PAWN} больше всех сделал, чтобы её уложить, так что {PAWN} — тот, на кого оно осело. Второй никогда не собирался быть. Земля под вашими ногами начала сдвигаться. Где-то ниже сто ярусов кладки начинают рушиться теперь, когда ничто не стоит на них сверху. Башня не упадёт, пока кто-либо из ваших всё ещё внутри, и никого обратно она не впустит. Выведите всех. У {PAWN} БОЖЕСТВЕННОСТЬ. &lt;color=#999999&gt;Архивная заметка: последняя страница Реестра — список имён рукой, которая ухудшается к низу. Под девяносто девятым есть место, оставленное готовым, и ничего в нём не написано. Хранители расчертили эту строку прежде, чем знали, кто её заполнит. Они всегда так делали.&lt;/color&gt;</IsekaiDungeons.Tower.Summit.Text>
+	<!-- EN: Travel -->
+	<IsekaiDungeons.Tower.Travel>Путешествовать</IsekaiDungeons.Tower.Travel>
+	<!-- EN: Leaving floor {FROM} for floor {TO} abandons it. Your people and your dead come home; anything left on the ground does not.  Go anyway? -->
+	<IsekaiDungeons.Tower.TravelConfirm>Покидание этажа {FROM} ради этажа {TO} бросает его. Ваши люди и ваши мёртвые возвращаются домой; всё, оставленное на земле, — нет. Идти всё равно?</IsekaiDungeons.Tower.TravelConfirm>
+	<!-- EN: The chest held {ITEM}. -->
+	<IsekaiDungeons.Treasure.Awarded>В сундуке был {ITEM}.</IsekaiDungeons.Treasure.Awarded>
+	<!-- EN: Bronze Chest -->
+	<IsekaiDungeons.Treasure.ChestBronze>Бронзовый сундук</IsekaiDungeons.Treasure.ChestBronze>
+	<!-- EN: Gold Chest -->
+	<IsekaiDungeons.Treasure.ChestGold>Золотой сундук</IsekaiDungeons.Treasure.ChestGold>
+	<!-- EN: Jade Chest -->
+	<IsekaiDungeons.Treasure.ChestJade>Нефритовый сундук</IsekaiDungeons.Treasure.ChestJade>
+	<!-- EN: Silver Chest -->
+	<IsekaiDungeons.Treasure.ChestSilver>Серебряный сундук</IsekaiDungeons.Treasure.ChestSilver>
+	<!-- EN: The clear leaves behind {CHESTS}. -->
+	<IsekaiDungeons.Treasure.Haul>Зачистка оставляет {CHESTS}.</IsekaiDungeons.Treasure.Haul>
+	<!-- EN: Sealed. Right-click with a colonist selected to open. -->
+	<IsekaiDungeons.Treasure.Inspect>Запечатано. Щёлкните правой кнопкой при выбранном колонисте, чтобы открыть.</IsekaiDungeons.Treasure.Inspect>
+	<!-- EN: Open {CHEST} -->
+	<IsekaiDungeons.Treasure.Open>Открыть {CHEST}</IsekaiDungeons.Treasure.Open>
+	<!-- EN: Cannot reach {CHEST} -->
+	<IsekaiDungeons.Treasure.OpenNoPath>Нельзя добраться до {CHEST}</IsekaiDungeons.Treasure.OpenNoPath>
+	<!-- EN: Common -->
+	<IsekaiDungeons.Treasure.Rarity.Common>Обычная</IsekaiDungeons.Treasure.Rarity.Common>
+	<!-- EN: Epic -->
+	<IsekaiDungeons.Treasure.Rarity.Epic>Эпическая</IsekaiDungeons.Treasure.Rarity.Epic>
+	<!-- EN: Legendary -->
+	<IsekaiDungeons.Treasure.Rarity.Legendary>Легендарная</IsekaiDungeons.Treasure.Rarity.Legendary>
+	<!-- EN: Rare -->
+	<IsekaiDungeons.Treasure.Rarity.Rare>Редкая</IsekaiDungeons.Treasure.Rarity.Rare>
+	<!-- EN: Take it -->
+	<IsekaiDungeons.Treasure.Take>Взять это</IsekaiDungeons.Treasure.Take>
+</LanguageData>

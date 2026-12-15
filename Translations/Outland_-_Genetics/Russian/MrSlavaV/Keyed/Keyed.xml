@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: This pawn is already pregnant, one at a time is enough. -->
+	<Outland.AlreadyPregnantReason>Эта пешка уже беременна, одного за раз достаточно.</Outland.AlreadyPregnantReason>
+	<!-- EN: Begin Pregnancy -->
+	<Outland.BeginPregnancy>Начать беременность</Outland.BeginPregnancy>
+	<!-- EN: This pawn is capable of asexual reproduction and can begin pregnancy (or however they reproduce) at will. -->
+	<Outland.BeginPregnancyDesc>Эта пешка способна к бесполому размножению и может начинать беременность (или как у неё принято размножаться) по своему желанию.</Outland.BeginPregnancyDesc>
+	<!-- EN: egg layer -->
+	<Outland.CannotEggLayer>яйцекладущий</Outland.CannotEggLayer>
+	<!-- EN: This pawn is fatigued from laying an egg too recently to do so again right now. -->
+	<Outland.EggFatigueReason>Эта пешка слишком устала от недавней кладки яйца, чтобы делать это снова прямо сейчас.</Outland.EggFatigueReason>
+	<!-- EN: {0}'s egg has hatched successfully, adding a new baby to the colony! Remember to take care of them and ensure they grow up healthy. -->
+	<Outland.EggHatchedDesc>Яйцо {0} успешно вылупилось, пополнив колонию новым малышом! Не забудьте о нём позаботиться и обеспечить здоровое взросление.</Outland.EggHatchedDesc>
+	<!-- EN: {0}'s egg hatched! -->
+	<Outland.EggHatchedLabel>Яйцо {0} вылупилось!</Outland.EggHatchedLabel>
+	<!-- EN: {0} has laid an egg due to being oviparous. Make sure to keep the egg in a safe environment, under the roof and between 0C - 50C. After some time the egg will hatch into a child. {0} will be unable to lay another egg until their body recovers from this process. -->
+	<Outland.EggLaidDesc>{0} отложил(а) яйцо, потому что он(а) яйцеродный(ая). Обязательно держите яйцо в безопасной среде, под крышей и при температуре от 0C до 50C. Через некоторое время из яйца вылупится ребёнок. {0} не сможет отложить ещё одно яйцо, пока его(её) тело не восстановится после этого процесса.</Outland.EggLaidDesc>
+	<!-- EN: {0} laid an egg! -->
+	<Outland.EggLaidLabel>{0} отложил(а) яйцо!</Outland.EggLaidLabel>
+	<!-- EN: This pawn is sterile and cannot lay an egg. -->
+	<Outland.EggSterileReason>Эта пешка бесплодна и не может отложить яйцо.</Outland.EggSterileReason>
+	<!-- EN: Instruct this pawn to seek out the best Egg Box they can and produce an egg that'll hatch into a {0} colonist. -->
+	<Outland.GoLayEggDesc>Поручить этой пешке найти лучший яичный ящик, какой только сможет, и произвести яйцо, из которого вылупится колонист {0}.</Outland.GoLayEggDesc>
+	<!-- EN: Lay {0} Egg -->
+	<Outland.GoLayEggLabel>Отложить яйцо {0}</Outland.GoLayEggLabel>
+	<!-- EN: No unreserved accessible egg box available, laying on the spot instead. -->
+	<Outland.NoEggBox>Нет доступного незанятого яичного ящика, вместо этого откладывает на месте.</Outland.NoEggBox>
+	<!-- EN: An abnormally large egg that will eventually hatch into a {0} colonist. -->
+	<Outland.XenotypeEggDesc>Аномально большое яйцо, из которого в конце концов вылупится колонист {0}.</Outland.XenotypeEggDesc>
+	<!-- EN: {0} egg hatched -->
+	<Outland.XenotypeEggHatchLabel>Яйцо {0} вылупилось</Outland.XenotypeEggHatchLabel>
+	<!-- EN: A {0} egg has hatched successfully, adding a new baby to the colony! Remember to take care of them and ensure they grow up healthy. -->
+	<Outland.XenotypeEggHatchLetter>Яйцо {0} успешно вылупилось, пополнив колонию новым малышом! Не забудьте о нём позаботиться и обеспечить здоровое взросление.</Outland.XenotypeEggHatchLetter>
+	<!-- EN: {0} egg -->
+	<Outland.XenotypeEggLabel>яйцо {0}</Outland.XenotypeEggLabel>
+	<!-- EN: Genes reimplanted -->
+	<OutlandGenes.LetterLabelXenotypeImplanted>Гены имплантированы заново</OutlandGenes.LetterLabelXenotypeImplanted>
+	<!-- EN: {CASTER_nameDef} has implanted a copy of {CASTER_possessive} xenogerm into {TARGET_nameDef}, passing all xenogenes onto {TARGET_objective}.  {TARGET_nameDef} will be in a xenogermination coma for the next {COMADURATION} while {TARGET_possessive} body adjusts to the changes.  {CASTER_nameDef} will suffer from gene loss shock for the next {SHOCKDURATION}. {CASTER_possessive} genes will also need to regrow. This process takes time. If {CASTER_nameDef} implants {CASTER_possessive} xenogerm again before {CASTER_possessive} genes have regrown, {CASTER_pronoun} will die. -->
+	<OutlandGenes.LetterTextXenotypeImplanted>{CASTER_nameDef} имплантировал(а) копию своего {CASTER_possessive} ксенозародыша в {TARGET_nameDef}, передав все ксеногены {TARGET_objective}. {TARGET_nameDef} будет находиться в коме ксеногерминации в течение {COMADURATION}, пока тело {TARGET_possessive} приспосабливается к изменениям. {CASTER_nameDef} будет страдать от шока потери генов в течение {SHOCKDURATION}. Гены {CASTER_possessive} также должны будут отрасти заново. Этот процесс занимает время. Если {CASTER_nameDef} снова имплантирует свой {CASTER_possessive} ксенозародыш до того, как гены {CASTER_possessive} отрастут заново, {CASTER_pronoun} умрёт.</OutlandGenes.LetterTextXenotypeImplanted>
+	<!-- EN: The parasite implanted into {0} has emerged violently, turning {0} into a fine mist. -->
+	<OutlandGenes.ParasiteBirthDesc>Паразит, имплантированный в {0}, насильственно вышел наружу, превратив {0} в мелкодисперсный туман.</OutlandGenes.ParasiteBirthDesc>
+	<!-- EN: Parasite Born! -->
+	<OutlandGenes.ParasiteBirthLabel>Паразит родился!</OutlandGenes.ParasiteBirthLabel>
+	<!-- EN: Ready To Ascend! -->
+	<OutlandGenes.ReadyToAscend>Готов(а) к вознесению!</OutlandGenes.ReadyToAscend>
+	<!-- EN: Select Target Xenotype... -->
+	<OutlandGenes.SelectXenotype>Выбрать целевой ксенотип...</OutlandGenes.SelectXenotype>
+	<!-- EN: Target Xenotype: {0} -->
+	<OutlandGenes.SelectedXenotype>Целевой ксенотип: {0}</OutlandGenes.SelectedXenotype>
+	<!-- EN: The symbiote implanted into {0} has emerged and {0} has awoken from their coma unharmed by the process. -->
+	<OutlandGenes.SymbioteBirthDesc>Симбионт, имплантированный в {0}, вышел наружу, и {0} проснулся(ась) из комы, не пострадав в процессе.</OutlandGenes.SymbioteBirthDesc>
+	<!-- EN: Symbiote Born! -->
+	<OutlandGenes.SymbioteBirthLabel>Симбионт родился!</OutlandGenes.SymbioteBirthLabel>
+</LanguageData>
