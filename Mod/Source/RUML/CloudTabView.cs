@@ -38,7 +38,21 @@ namespace RUML
             GUI.color = prevAllCol;
             TooltipHandler.TipRegion(b4, (string)"RUML_TipUpdateActiveNewer".Translate());
 
-            Rect b2 = new Rect(b4.xMax + 10f, inRect.y, b3W, btnH);
+            Rect b5 = new Rect(b4.xMax + 10f, inRect.y, b2W, btnH);
+            Color prevDlCol = GUI.color;
+            GUI.color = RUMLUI.ColorButtonGreen;
+            string dlAllText = (string)"RUML_DownloadAllFiltered".Translate();
+            if (Widgets.ButtonText(b5, dlAllText))
+            {
+                string topLang = RUMLFolderManager.GetTargetLanguageFolder();
+                string effFilterLangTop = (state.cloudLanguageFilter == "auto") ? topLang : state.cloudLanguageFilter;
+                RUMLCloudManager.DownloadAllFilteredAsync(state.Content, state.Settings,
+                    state.cloudAuthorFilter, state.cloudSearchFilter, effFilterLangTop, state.cloudStatusFilter);
+            }
+            GUI.color = prevDlCol;
+            TooltipHandler.TipRegion(b5, (string)"RUML_TipDownloadAllFiltered".Translate());
+
+            Rect b2 = new Rect(b5.xMax + 10f, inRect.y, b3W, btnH);
             string openTransDir = (string)"RUML_OpenTranslationsFolder".Translate();
             if (Widgets.ButtonText(b2, openTransDir))
             {

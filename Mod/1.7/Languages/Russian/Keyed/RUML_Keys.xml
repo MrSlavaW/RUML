@@ -33,6 +33,7 @@
   <RUML_CheckUpdates>Проверить обновления</RUML_CheckUpdates>
   <RUML_UpdateOutdated>Обновить устаревшие</RUML_UpdateOutdated>
   <RUML_UpdateAllActive>Обновить все активные</RUML_UpdateAllActive>
+  <RUML_DownloadAllFiltered>Скачать по фильтру</RUML_DownloadAllFiltered>
   <RUML_StatusUpToDate>✓ Актуально</RUML_StatusUpToDate>
   <RUML_StatusUpdateAvailable>Обновить!</RUML_StatusUpdateAvailable>
   <RUML_Update>Обновить</RUML_Update>
@@ -155,6 +156,10 @@
   <RUML_StatusPreparingUpdate>Подготовка к обновлению {0} переводов...</RUML_StatusPreparingUpdate>
   <RUML_StatusUpdatingItem>Обновление ({0}/{1}): {2}...</RUML_StatusUpdatingItem>
   <RUML_StatusUpdatedCount>Успешно обновлено переводов: {0}/{1}</RUML_StatusUpdatedCount>
+  <RUML_StatusPreparingDownloadAll>Подготовка к скачиванию {0} переводов...</RUML_StatusPreparingDownloadAll>
+  <RUML_StatusDownloadingItem>Скачивание ({0}/{1}): {2}...</RUML_StatusDownloadingItem>
+  <RUML_StatusDownloadedCount>Скачано переводов: {0}/{1} (пропущено актуальных: {2})</RUML_StatusDownloadedCount>
+  <RUML_StatusNothingToDownload>Нечего скачивать по текущему фильтру (всё уже актуально или список пуст).</RUML_StatusNothingToDownload>
   <RUML_StatusDownloadedPending>Перевод {0} скачан. Нажмите 'Применить настройки' внизу.</RUML_StatusDownloadedPending>
   <RUML_StatusDownloadedApplied>Перевод {0} от {1} успешно сохранён в AppData и активирован!</RUML_StatusDownloadedApplied>
   <RUML_StatusUninstalled>Перевод {0} ({1}) удалён из AppData.</RUML_StatusUninstalled>
@@ -166,6 +171,9 @@
   <RUML_MsgNoActiveTranslations>RUML: Нет активных переводов для обновления.</RUML_MsgNoActiveTranslations>
   <RUML_MsgUpdatedPending>RUML: Обновлено {0} активных переводов. Нажмите 'Применить настройки' для активации в игре.</RUML_MsgUpdatedPending>
   <RUML_MsgUpdatedApplied>RUML: Успешно обновлено {0} активных переводов!</RUML_MsgUpdatedApplied>
+  <RUML_MsgNothingToDownload>RUML: Нечего скачивать по текущему фильтру (всё уже актуально или список пуст).</RUML_MsgNothingToDownload>
+  <RUML_MsgDownloadedAllPending>RUML: Скачано переводов: {0}, пропущено актуальных: {1}. Нажмите 'Применить настройки' для активации в игре.</RUML_MsgDownloadedAllPending>
+  <RUML_MsgDownloadedAllApplied>RUML: Успешно скачано переводов: {0} (пропущено актуальных: {1})!</RUML_MsgDownloadedAllApplied>
   <RUML_MsgAuthorDeletedPending>RUML: Перевод для {0} ({1}) удалён с диска. Нажмите 'Применить настройки' для обновления в игре.</RUML_MsgAuthorDeletedPending>
   <RUML_MsgAuthorDeleted>RUML: Перевод для {0} ({1}) успешно удалён!</RUML_MsgAuthorDeleted>
   <RUML_MsgModDeletedPending>RUML: Все переводы для {0} удалены с диска. Нажмите 'Применить настройки' для обновления в игре.</RUML_MsgModDeletedPending>
@@ -184,6 +192,7 @@
   <RUML_AuthorActiveMark>[Активен]</RUML_AuthorActiveMark>
   <RUML_TipRefreshCatalog>Загрузить свежий список доступных переводов из GitHub-каталога.</RUML_TipRefreshCatalog>
   <RUML_TipUpdateActiveNewer>Автоматически скачать и обновить все активные переводы, для которых вышли новые версии.</RUML_TipUpdateActiveNewer>
+  <RUML_TipDownloadAllFiltered>Скачать недостающие и устаревшие переводы по текущим фильтрам (автор / поиск / язык / статус). Актуальные установленные паки пропускаются.</RUML_TipDownloadAllFiltered>
   <RUML_TipCatalogSettings>Перейти во вкладку настроек (выбор источника manifest.json, экспорт шаблона и др.)</RUML_TipCatalogSettings>
   <RUML_TipResetManifestUrl>Восстановить исходный официальный адрес каталога переводов: {0}</RUML_TipResetManifestUrl>
   <RUML_TipExportManifestTemplate>Создать пример файла manifest.json на рабочем столе для создания собственного репозитория переводов.</RUML_TipExportManifestTemplate>

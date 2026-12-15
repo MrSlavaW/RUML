@@ -753,7 +753,9 @@ namespace RUML
                 return;
             }
 
-            ExecuteBatchUpdate(toUpdate, content, settings, onComplete);
+            ExecuteBatchInstall(toUpdate, content, settings, onComplete,
+                "RUML_StatusPreparingUpdate", "RUML_StatusUpdatingItem", "RUML_StatusUpdatedCount",
+                "RUML_MsgUpdatedPending", "RUML_MsgUpdatedApplied", false, 0);
         }
 
         public static void UpdateAllActiveAsync(ModContentPack content, RUMLSettings settings, Action onComplete = null)
@@ -779,14 +781,98 @@ namespace RUML
                 return;
             }
 
-            ExecuteBatchUpdate(toUpdate, content, settings, onComplete);
+            ExecuteBatchInstall(toUpdate, content, settings, onComplete,
+                "RUML_StatusPreparingUpdate", "RUML_StatusUpdatingItem", "RUML_StatusUpdatedCount",
+                "RUML_MsgUpdatedPending", "RUML_MsgUpdatedApplied", false, 0);
         }
 
-        private static void ExecuteBatchUpdate(List<CloudTranslationItem> toUpdate, ModContentPack content, RUMLSettings settings, Action onComplete)
+        // One version per group: selected author in settings wins, then the installed
+        // version (refresh), then the first catalog version. Groups whose picked
+        // version is installed and up to date are skipped (counted).
+        private static List<CloudTranslationItem> SelectForDownloadAll(List<CloudModGroup> groups, RUMLSettings settings, out int skippedUpToDate)
+        {
+            skippedUpToDate = 0;
+            List<CloudTranslationItem> toDownload = new List<CloudTranslationItem>();
+            for (int g = 0; g < groups.Count; g++)
+            {
+                List<CloudTranslationItem> versions = groups[g].Versions;
+                if (versions == null || versions.Count == 0) continue;
+
+                CloudTranslationItem picked = null;
+                string selAuthor = settings.GetSelectedAuthor(versions[0].ModFolder);
+                if (!string.IsNullOrEmpty(selAuthor))
+                {
+                    for (int v = 0; v < versions.Count; v++)
+                    {
+                        if (string.Equals(versions[v].AuthorFolder, selAuthor, StringComparison.OrdinalIgnoreCase))
+                        {
+                            picked = versions[v];
+                            break;
+                        }
+                    }
+                }
+                if (picked == null)
+                {
+                    for (int v = 0; v < versions.Count; v++)
+                    {
+                        if (versions[v].IsInstalled)
+                        {
+                            picked = versions[v];
+                            break;
+                        }
+                    }
+                }
+                if (picked == null) picked = versions[0];
+
+                if (picked.IsInstalled && !picked.HasUpdate)
+                {
+                    skippedUpToDate++;
+                    continue;
+                }
+                toDownload.Add(picked);
+            }
+            return toDownload;
+        }
+
+        public static void DownloadAllFilteredAsync(ModContentPack content, RUMLSettings settings, string authorFilter, string searchFilter, string languageFilter, int statusFilter, Action onComplete = null)
+        {
+            if (IsBusy || content == null || settings == null) return;
+
+            if (Items.Count == 0)
+            {
+                StatusMessage = (string)"RUML_StatusLoadingCatalogBeforeUpdate".Translate();
+                FetchManifestAsync(settings.cloudManifestUrl, content, delegate()
+                {
+                    DownloadAllFilteredAsync(content, settings, authorFilter, searchFilter, languageFilter, statusFilter, onComplete);
+                });
+                return;
+            }
+
+            List<CloudModGroup> groups = GetGroupedItems(authorFilter, searchFilter, languageFilter, statusFilter);
+            int skipped = 0;
+            List<CloudTranslationItem> toDownload = SelectForDownloadAll(groups, settings, out skipped);
+
+            if (toDownload.Count == 0)
+            {
+                StatusMessage = (string)"RUML_StatusNothingToDownload".Translate();
+                Messages.Message((string)"RUML_MsgNothingToDownload".Translate(), MessageTypeDefOf.NeutralEvent, false);
+                return;
+            }
+
+            ExecuteBatchInstall(toDownload, content, settings, onComplete,
+                "RUML_StatusPreparingDownloadAll", "RUML_StatusDownloadingItem", "RUML_StatusDownloadedCount",
+                "RUML_MsgDownloadedAllPending", "RUML_MsgDownloadedAllApplied", true, skipped);
+        }
+
+        // Shared batch installer for update flows and bulk download. Message keys are
+        // passed in; the done/msg keys receive (success, totalPlanned, skipped) and
+        // (success, skipped) respectively — update keys only use the first args.
+        private static void ExecuteBatchInstall(List<CloudTranslationItem> toUpdate, ModContentPack content, RUMLSettings settings, Action onComplete,
+            string preparingStatusKey, string itemStatusKey, string doneStatusKey, string msgPendingKey, string msgAppliedKey, bool enableDownloaded, int skippedCount)
         {
             IsBusy = true;
             DownloadPercent = 0f;
-            StatusMessage = (string)"RUML_StatusPreparingUpdate".Translate(toUpdate.Count);
+            StatusMessage = (string)preparingStatusKey.Translate(toUpdate.Count);
 
             ThreadPool.QueueUserWorkItem(delegate(object state)
             {
@@ -796,9 +882,10 @@ namespace RUML
                 for (int i = 0; i < toUpdate.Count; i++)
                 {
                     CloudTranslationItem item = toUpdate[i];
+                    bool wasInstalled = item.IsInstalled;
                     CurrentActionItem = item.Id;
                     DownloadPercent = (float)i / toUpdate.Count * 100f;
-                    StatusMessage = (string)"RUML_StatusUpdatingItem".Translate(i + 1, toUpdate.Count, item.ModName);
+                    StatusMessage = (string)itemStatusKey.Translate(i + 1, toUpdate.Count, item.ModName);
 
                     string safeName = (item.ModFolder + "_" + item.AuthorFolder).Replace("/", "_").Replace("\\", "_");
                     string tempZip = Path.Combine(Path.GetTempPath(), "RUML_upd_" + safeName + "_" + Guid.NewGuid().ToString("N") + ".zip");
@@ -820,6 +907,11 @@ namespace RUML
                         item.LocalVersion = item.Version;
                         item.LocalHash = item.Hash;
                         item.HasUpdate = false;
+                        if (enableDownloaded && !wasInstalled)
+                        {
+                            settings.SetModEnabled(item.ModFolder, true);
+                            settings.SetSelectedAuthor(item.ModFolder, item.AuthorFolder);
+                        }
                         successCount++;
                     }
                     catch (Exception ex)
@@ -835,7 +927,7 @@ namespace RUML
                 DownloadPercent = 100f;
                 CurrentActionItem = "";
                 IsBusy = false;
-                StatusMessage = (string)"RUML_StatusUpdatedCount".Translate(successCount, toUpdate.Count);
+                StatusMessage = (string)doneStatusKey.Translate(successCount, toUpdate.Count, skippedCount);
                 RUMLFolderManager.InvalidateCache();
 
                 LongEventHandler.ExecuteWhenFinished(delegate()
@@ -843,8 +935,8 @@ namespace RUML
                     bool pending = RUMLFolderManager.ApplyAndMarkPending(content, settings);
                     RefreshLocalState(content);
                     Messages.Message(pending
-                        ? (string)"RUML_MsgUpdatedPending".Translate(successCount)
-                        : (string)"RUML_MsgUpdatedApplied".Translate(successCount),
+                        ? (string)msgPendingKey.Translate(successCount, skippedCount)
+                        : (string)msgAppliedKey.Translate(successCount, skippedCount),
                         MessageTypeDefOf.PositiveEvent, false);
                     if (onComplete != null)
                     {

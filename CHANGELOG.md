@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.4.0] - 2026-12-15
+
+### Added
+- Cloud tab: "Download by Filter" button downloads all missing and outdated translations matching the current filters (author / search / language / status). One version per mod is picked (selected author in settings wins, then the installed version, then the first catalog version); installed up-to-date packs are skipped and counted in the final message. Freshly downloaded packs are enabled and their author selected, like single installs. The batch installer was generalized (shared by update flows and bulk download) with per-flow status/message keys.
+
 ## [2.3.1] - 2026-12-15
 
 ### Fixed

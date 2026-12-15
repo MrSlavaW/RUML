@@ -33,6 +33,7 @@
   <RUML_CheckUpdates>Check Updates</RUML_CheckUpdates>
   <RUML_UpdateOutdated>Update Outdated</RUML_UpdateOutdated>
   <RUML_UpdateAllActive>Update All Active</RUML_UpdateAllActive>
+  <RUML_DownloadAllFiltered>Download by Filter</RUML_DownloadAllFiltered>
   <RUML_StatusUpToDate>✓ Up to date</RUML_StatusUpToDate>
   <RUML_StatusUpdateAvailable>Update!</RUML_StatusUpdateAvailable>
   <RUML_Update>Update</RUML_Update>
@@ -155,6 +156,10 @@
   <RUML_StatusPreparingUpdate>Preparing update of {0} translations...</RUML_StatusPreparingUpdate>
   <RUML_StatusUpdatingItem>Updating ({0}/{1}): {2}...</RUML_StatusUpdatingItem>
   <RUML_StatusUpdatedCount>Successfully updated translations: {0}/{1}</RUML_StatusUpdatedCount>
+  <RUML_StatusPreparingDownloadAll>Preparing to download {0} translations...</RUML_StatusPreparingDownloadAll>
+  <RUML_StatusDownloadingItem>Downloading ({0}/{1}): {2}...</RUML_StatusDownloadingItem>
+  <RUML_StatusDownloadedCount>Successfully downloaded translations: {0}/{1} (skipped up-to-date: {2})</RUML_StatusDownloadedCount>
+  <RUML_StatusNothingToDownload>Nothing to download for the current filter (everything is already up to date or the list is empty).</RUML_StatusNothingToDownload>
   <RUML_StatusDownloadedPending>Translation {0} downloaded. Press 'Apply Settings' below.</RUML_StatusDownloadedPending>
   <RUML_StatusDownloadedApplied>Translation {0} by {1} saved to AppData and activated!</RUML_StatusDownloadedApplied>
   <RUML_StatusUninstalled>Translation {0} ({1}) removed from AppData.</RUML_StatusUninstalled>
@@ -166,6 +171,9 @@
   <RUML_MsgNoActiveTranslations>RUML: No active translations to update.</RUML_MsgNoActiveTranslations>
   <RUML_MsgUpdatedPending>RUML: Updated {0} active translations. Press 'Apply Settings' to activate them in game.</RUML_MsgUpdatedPending>
   <RUML_MsgUpdatedApplied>RUML: Successfully updated {0} active translations!</RUML_MsgUpdatedApplied>
+  <RUML_MsgNothingToDownload>RUML: Nothing to download for the current filter (everything is already up to date or the list is empty).</RUML_MsgNothingToDownload>
+  <RUML_MsgDownloadedAllPending>RUML: Downloaded {0} translations, skipped {1} up-to-date. Press 'Apply Settings' to activate them in game.</RUML_MsgDownloadedAllPending>
+  <RUML_MsgDownloadedAllApplied>RUML: Successfully downloaded {0} translations ({1} up-to-date skipped)!</RUML_MsgDownloadedAllApplied>
   <RUML_MsgAuthorDeletedPending>RUML: Translation for {0} ({1}) deleted from disk. Press 'Apply Settings' to refresh it in game.</RUML_MsgAuthorDeletedPending>
   <RUML_MsgAuthorDeleted>RUML: Translation for {0} ({1}) deleted successfully!</RUML_MsgAuthorDeleted>
   <RUML_MsgModDeletedPending>RUML: All translations for {0} deleted from disk. Press 'Apply Settings' to refresh them in game.</RUML_MsgModDeletedPending>
@@ -184,6 +192,7 @@
   <RUML_AuthorActiveMark>[Active]</RUML_AuthorActiveMark>
   <RUML_TipRefreshCatalog>Load a fresh list of available translations from the GitHub catalog.</RUML_TipRefreshCatalog>
   <RUML_TipUpdateActiveNewer>Automatically download and update all active translations that have newer versions available.</RUML_TipUpdateActiveNewer>
+  <RUML_TipDownloadAllFiltered>Download missing and outdated translations matching the current filters (author / search / language / status). Up-to-date installed packs are skipped.</RUML_TipDownloadAllFiltered>
   <RUML_TipCatalogSettings>Go to the settings tab (manifest.json source, template export, etc.)</RUML_TipCatalogSettings>
   <RUML_TipResetManifestUrl>Restore the original official catalog address: {0}</RUML_TipResetManifestUrl>
   <RUML_TipExportManifestTemplate>Create an example manifest.json file on the Desktop to set up your own translations repository.</RUML_TipExportManifestTemplate>
