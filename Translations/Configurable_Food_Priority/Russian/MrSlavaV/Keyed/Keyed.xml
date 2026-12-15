@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Caravan -->
+	<FoodPri.CaravanHeader>Караван</FoodPri.CaravanHeader>
+	<!-- EN: Ticked: eaten last on the road.  Caravans ignore the score in this window. Travelling pawns pick by the food's own quality instead, so nothing you set here changes what they eat. This tick is the one thing that does: it drops the food to the bottom of that order, to be eaten only once everything better is gone.  The game itself only ticks this for kibble. Pemmican and packaged survival meals are not ticked, which is why a caravan will happily eat its way through them - tick them here if you would rather they were saved for when there is nothing else. -->
+	<FoodPri.CaravanTip>Отмечено: едят последним в пути.  Караваны игнорируют оценку в этом окне. Путешествующие пешки выбирают по собственному качеству еды, поэтому ничего заданного здесь не меняет, что они едят. Эта галочка — единственное, что меняет: роняет еду на дно этого порядка, чтобы её ели только когда всё лучшее кончится.  Сама игра отмечает так только крокеты. Пеммикан и упакованные сухпайки не отмечены, поэтому караван охотно проест их насквозь — отметьте здесь, если хотите их сохранить на случай, когда больше ничего нет.</FoodPri.CaravanTip>
+	<!-- EN: {0} changed -->
+	<FoodPri.ChangedCount>Изменено: {0}</FoodPri.ChangedCount>
+	<!-- EN: Corpses -->
+	<FoodPri.CorpsesLabel>Трупы</FoodPri.CorpsesLabel>
+	<!-- EN: All {0} kinds of corpse, from every mod that adds a creature, share this one value. -->
+	<FoodPri.CorpsesTip>Все {0} видов трупов из каждого мода, добавляющего существо, делят это одно значение.</FoodPri.CorpsesTip>
+	<!-- EN: Animals -->
+	<FoodPri.EaterAnimals>Животные</FoodPri.EaterAnimals>
+	<!-- EN: What tame animals reach for, whether they feed themselves or a handler feeds them. Animals read a separate value off every food, so changes here never affect colonists. They have no mood, so flavour plays no part in their score, and no rules apply here. -->
+	<FoodPri.EaterAnimalsTip>К чему тянутся приручённые животные, сами ли они едят или их кормит обработчик. Животные читают отдельное значение с каждой еды, поэтому изменения здесь никогда не влияют на колонистов. У них нет настроения, поэтому вкус не играет роли в их оценке, и здесь не применяются никакие правила.</FoodPri.EaterAnimalsTip>
+	<!-- EN: Colonists -->
+	<FoodPri.EaterColonists>Колонисты</FoodPri.EaterColonists>
+	<!-- EN: What colonists, prisoners and slaves reach for. The rules apply here. -->
+	<FoodPri.EaterColonistsTip>К чему тянутся колонисты, заключённые и рабы. Здесь применяются правила.</FoodPri.EaterColonistsTip>
+	<!-- EN: Eggs (fertilized) -->
+	<FoodPri.EggsFertilizedLabel>Яйца (оплодотворённые)</FoodPri.EggsFertilizedLabel>
+	<!-- EN: All {0} kinds of fertilized egg, from every mod that adds a creature, share this one value. -->
+	<FoodPri.EggsFertilizedTip>Все {0} видов оплодотворённых яиц из каждого мода, добавляющего существо, делят это одно значение.</FoodPri.EggsFertilizedTip>
+	<!-- EN: Eggs (unfertilized) -->
+	<FoodPri.EggsUnfertilizedLabel>Яйца (неоплодотворённые)</FoodPri.EggsUnfertilizedLabel>
+	<!-- EN: All {0} kinds of unfertilized egg, from every mod that adds a creature, share this one value. -->
+	<FoodPri.EggsUnfertilizedTip>Все {0} видов неоплодотворённых яиц из каждого мода, добавляющего существо, делят это одно значение.</FoodPri.EggsUnfertilizedTip>
+	<!-- EN: Everything -->
+	<FoodPri.FilterAll>Всё</FoodPri.FilterAll>
+	<!-- EN: Changed only -->
+	<FoodPri.FilterChanged>Только изменённое</FoodPri.FilterChanged>
+	<!-- EN: Drugs -->
+	<FoodPri.FilterDrugs>Наркотики</FoodPri.FilterDrugs>
+	<!-- EN: Meals -->
+	<FoodPri.FilterMeals>Блюда</FoodPri.FilterMeals>
+	<!-- EN: Other -->
+	<FoodPri.FilterOther>Прочее</FoodPri.FilterOther>
+	<!-- EN: Raw food -->
+	<FoodPri.FilterRaw>Сырая еда</FoodPri.FilterRaw>
+	<!-- EN: The score is what a food is worth before distance, and one point is worth one tile of walking: a food twenty points higher gets picked over one twenty tiles closer. Flavour is part of a colonist's score, which is why two meals at the same priority can still differ. Green: set by you. Blue: set by a rule. Changes apply immediately; click a food's name for its info card. -->
+	<FoodPri.Footer>Оценка — это то, сколько стоит еда до дистанции, и одно очко стоит одну клетку ходьбы: еда на двадцать очков выше будет выбрана вместо еды на двадцать клеток ближе. Вкус — часть оценки колониста, поэтому два блюда с одинаковым приоритетом всё же могут различаться. Зелёный: задано вами. Синий: задано правилом. Изменения применяются сразу; кликните по названию еды для её инфокарточки.</FoodPri.Footer>
+	<!-- EN: Score: {0} to {1}, depending on the kind -->
+	<FoodPri.GroupScoreRange>Оценка: от {0} до {1}, в зависимости от вида</FoodPri.GroupScoreRange>
+	<!-- EN: Animal score -->
+	<FoodPri.HeaderAnimalScore>Оценка животных</FoodPri.HeaderAnimalScore>
+	<!-- EN: Food -->
+	<FoodPri.HeaderFood>Еда</FoodPri.HeaderFood>
+	<!-- EN: Score -->
+	<FoodPri.HeaderScore>Оценка</FoodPri.HeaderScore>
+	<!-- EN: Configurable Food Priority -->
+	<FoodPri.ModTitle>Configurable Food Priority</FoodPri.ModTitle>
+	<!-- EN: No food matches this search. -->
+	<FoodPri.NothingMatches>Ни одна еда не подходит под этот поиск.</FoodPri.NothingMatches>
+	<!-- EN: Open the food priority editor -->
+	<FoodPri.OpenEditor>Открыть редактор приоритетов еды</FoodPri.OpenEditor>
+	<!-- EN: Recommended defaults -->
+	<FoodPri.RecommendedDefaults>Рекомендуемые значения по умолчанию</FoodPri.RecommendedDefaults>
+	<!-- EN: Put the rules back to their defaults and clear every colonist score you have set by hand? -->
+	<FoodPri.RecommendedDefaultsConfirm>Вернуть правила к значениям по умолчанию и очистить каждую оценку колониста, заданную вручную?</FoodPri.RecommendedDefaultsConfirm>
+	<!-- EN: What the mod starts with: the rules switched on at their defaults - freshly cooked meals at 5 and up, ranked by how good they are, baby food at 2, preserved food and rations at -50, raw ingredients at -100, and berries, milk and emergency food left where the game already keeps them - and nothing set by hand.  Caravan ticks and animal scores are left as they are. -->
+	<FoodPri.RecommendedDefaultsTip>С чего мод стартует: правила включены по умолчанию — свежеприготовленные блюда на 5 и выше, ранжируются по качеству, детское питание на 2, консервы и пайки на -50, сырые ингредиенты на -100, а ягоды, молоко и аварийная еда остаются на месте игры — и ничего не задано вручную.  Галочки караванов и оценки животных остаются как есть.</FoodPri.RecommendedDefaultsTip>
+	<!-- EN: Back to vanilla -->
+	<FoodPri.ResetEverything>Назад к ванили</FoodPri.ResetEverything>
+	<!-- EN: Put every food back to the value its own mod shipped with? -->
+	<FoodPri.ResetEverythingConfirm>Вернуть каждую еду к значению, с которым её отправил собственный мод?</FoodPri.ResetEverythingConfirm>
+	<!-- EN: Switch the rules off and drop everything set by hand - colonist scores, animal scores and caravan ticks - leaving each food exactly as its own mod shipped it. -->
+	<FoodPri.ResetEverythingTip>Выключить правила и сбросить всё заданное вручную — оценки колонистов, оценки животных и галочки караванов — оставив каждую еду точно как её отправил собственный мод.</FoodPri.ResetEverythingTip>
+	<!-- EN: Reset to {0} -->
+	<FoodPri.ResetToDefault>Сбросить к {0}</FoodPri.ResetToDefault>
+	<!-- EN: Plus the meal's flavour bonus -->
+	<FoodPri.RuleKeepsFlavour>Плюс бонус вкуса блюда</FoodPri.RuleKeepsFlavour>
+	<!-- EN: Ticked: fine and lavish meals keep what their flavour is worth on top, so a colonist still walks past a simple meal for a lavish one. Bad flavour is never subtracted, so even an awful fresh meal stays ahead of the rations. -->
+	<FoodPri.RuleKeepsFlavourTip>Отмечено: изысканные и роскошные блюда сохраняют то, чего стоит их вкус сверху, поэтому колонист всё ещё пройдёт мимо простого блюда ради роскошного. Плохой вкус никогда не вычитается, поэтому даже ужасное свежее блюдо остаётся впереди пайков.</FoodPri.RuleKeepsFlavourTip>
+	<!-- EN: Counts as a ration if it keeps for at least this many days -->
+	<FoodPri.RulePreservedDays>Считается пайком, если хранится не менее этого числа дней</FoodPri.RulePreservedDays>
+	<!-- EN: A meal that takes this long or longer to start rotting is treated as a ration, and so is anything that never rots. Pemmican keeps for 70 days and packaged survival meals never spoil; a fresh simple meal rots in 4. -->
+	<FoodPri.RulePreservedDaysTip>Блюдо, которое начинает портиться не раньше этого или дольше, считается пайком, как и всё, что никогда не портится. Пеммикан хранится 70 дней, а упакованные сухпайки никогда не портятся; свежее простое блюдо портится за 4.</FoodPri.RulePreservedDaysTip>
+	<!-- EN: {0} ({1} foods) -->
+	<FoodPri.RuleTier>{0} ({1} ед.)</FoodPri.RuleTier>
+	<!-- EN: Rules -->
+	<FoodPri.Rules>Правила</FoodPri.Rules>
+	<!-- EN: Every colonist food is sorted into a tier, and each tier gives the score below. A food you set by hand in the editor ignores its rule. Rules are worked out again every time the game starts, so foods from a mod you add later land in the right tier without you touching them. -->
+	<FoodPri.RulesBlurb>Каждая еда колонистов сортируется в ярус, и каждый ярус даёт оценку ниже. Еда, заданная вами вручную в редакторе, игнорирует своё правило. Правила пересчитываются каждый запуск игры, поэтому еда мода, добавленного позже, попадает в правильный ярус без вашего касания.</FoodPri.RulesBlurb>
+	<!-- EN: Use the rules -->
+	<FoodPri.RulesEnabled>Использовать правила</FoodPri.RulesEnabled>
+	<!-- EN: Off: every food you have not set by hand keeps the value its own mod shipped with. -->
+	<FoodPri.RulesEnabledTip>Выключено: каждая еда, не заданная вами вручную, сохраняет значение, с которым её отправил собственный мод.</FoodPri.RulesEnabledTip>
+	<!-- EN: Restore rule defaults -->
+	<FoodPri.RulesRestoreDefaults>Восстановить правила по умолчанию</FoodPri.RulesRestoreDefaults>
+	<!-- EN: The tiers every colonist food is sorted into, and the score each tier gets. They apply to every food you have not set by hand, including foods from mods you add later. -->
+	<FoodPri.RulesTip>Ярусы, в которые сортируется каждая еда колонистов, и оценка каждого яруса. Применяются к каждой еде, которую вы не задали вручную, включая еду модов, добавленных позже.</FoodPri.RulesTip>
+	<!-- EN: Food rules -->
+	<FoodPri.RulesTitle>Правила еды</FoodPri.RulesTitle>
+	<!-- EN: Drugs, emergency-only food such as corpses and hay, and anything never eaten for nutrition have no tier: they keep the value their mod shipped with unless you set them by hand. -->
+	<FoodPri.RulesUntouched>У наркотиков, аварийной еды только, такой как трупы и сено, и всего, никогда не едят ради питательности, нет яруса: они сохраняют значение своего мода, если вы не зададите вручную.</FoodPri.RulesUntouched>
+	<!-- EN: Search -->
+	<FoodPri.Search>Поиск</FoodPri.Search>
+	<!-- EN: Set how much every food is worth when a pawn decides what to eat. Values are written into the food definitions at startup, so nothing runs while you play. -->
+	<FoodPri.SettingsBlurb>Задайте, сколько стоит каждая еда, когда пешка решает, что съесть. Значения прописываются в определения еды при запуске, поэтому во время игры ничего не работает.</FoodPri.SettingsBlurb>
+	<!-- EN: Show: {0} -->
+	<FoodPri.Show>Показ: {0}</FoodPri.Show>
+	<!-- EN: Show the button along the bottom -->
+	<FoodPri.ShowButton>Показывать кнопку внизу</FoodPri.ShowButton>
+	<!-- EN: Puts a small bowl icon next to Architect and Animals that opens the editor. It takes half the width of a normal button, and it is drawn as part of a row the game draws anyway, so switching it off saves nothing. -->
+	<FoodPri.ShowButtonTip>Ставит небольшую иконку миски рядом с «Архитектором» и «Животными» для открытия редактора. Занимает половину ширины обычной кнопки и рисуется частью ряда, который игра рисует в любом случае, поэтому её отключение ничего не экономит.</FoodPri.ShowButtonTip>
+	<!-- EN: Show which mod each food comes from -->
+	<FoodPri.ShowModSource>Показывать, из какого мода каждая еда</FoodPri.ShowModSource>
+	<!-- EN: Adds the mod's name in grey after each food in the editor, lets the search match it, and adds sorting by mod. -->
+	<FoodPri.ShowModSourceTip>Добавляет название мода серым после каждой еды в редакторе, позволяет поиску его совпадение с ним и добавляет сортировку по моду.</FoodPri.ShowModSourceTip>
+	<!-- EN: Sort: {0} -->
+	<FoodPri.SortBy>Сорт.: {0}</FoodPri.SortBy>
+	<!-- EN: Kind -->
+	<FoodPri.SortCategory>Вид</FoodPri.SortCategory>
+	<!-- EN: Name -->
+	<FoodPri.SortName>Название</FoodPri.SortName>
+	<!-- EN: Score -->
+	<FoodPri.SortScore>Оценка</FoodPri.SortScore>
+	<!-- EN: Mod -->
+	<FoodPri.SortSource>Мод</FoodPri.SortSource>
+	<!-- EN: Baby food -->
+	<FoodPri.TierBabyFood>Детское питание</FoodPri.TierBabyFood>
+	<!-- EN: Anything babies can eat that tastes bad to everyone else, from any mod. Milk and insect jelly do not count. Babies have no mood, so a high score here means babies strongly prefer it. -->
+	<FoodPri.TierBabyFoodTip>Всё, что могут есть младенцы и что безвкусно всем остальным, из любого мода. Молоко и инсектжеле не считаются. У младенцев нет настроения, поэтому высокая оценка здесь значит, что младенцы сильно его предпочитают.</FoodPri.TierBabyFoodTip>
+	<!-- EN: Fresh meals -->
+	<FoodPri.TierFreshMeal>Свежие блюда</FoodPri.TierFreshMeal>
+	<!-- EN: Cooked food that spoils sooner than the ration threshold below. The one tier ranked within itself. -->
+	<FoodPri.TierFreshMealTip>Приготовленная еда, портящаяся раньше порога пайка ниже. Единственный ярус, ранжирующийся внутри себя.</FoodPri.TierFreshMealTip>
+	<!-- EN: No tier -->
+	<FoodPri.TierNone>Нет яруса</FoodPri.TierNone>
+	<!-- EN: Rations and preserved food -->
+	<FoodPri.TierPreserved>Пайки и консервы</FoodPri.TierPreserved>
+	<!-- EN: Meals that keep for a long time or never rot: pemmican, survival packs and any mod's equivalent. Flat on purpose, so a delicious ration cannot climb back above a fresh meal on taste. -->
+	<FoodPri.TierPreservedTip>Блюда, которые долго хранятся или никогда не портятся: пеммикан, сухпайки и эквиваленты любого мода. Намеренно ровные, чтобы вкусный паёк не мог подняться обратно выше свежего блюда на вкусе.</FoodPri.TierPreservedTip>
+	<!-- EN: Raw ingredients -->
+	<FoodPri.TierRaw>Сырые ингредиенты</FoodPri.TierRaw>
+	<!-- EN: Tasty raw food -->
+	<FoodPri.TierRawTasty>Вкусная сырая еда</FoodPri.TierRawTasty>
+	<!-- EN: Food that is fine eaten raw: berries, milk, and any mod's fruit. Off by default, so it keeps the game's own score of 0 - above the rations and below fresh meals. The game only lets a pawn eat raw food once it is urgently hungry, so this score only matters then: a merely hungry pawn eats any meal, insect jelly or pemmican first. Once urgently hungry, berries are eaten before the pemmican rather than left to rot. -->
+	<FoodPri.TierRawTastyTip>Еда, которую нормально есть сырой: ягоды, молоко и любые фрукты модов. По умолчанию выключено, поэтому сохраняет собственную оценку игры 0 — выше пайков и ниже свежих блюд. Игра позволяет пешке есть сырую еду, только когда та срочно голодна, поэтому эта оценка важна только тогда: просто голодная пешка сначала съест любое блюдо, инсектжеле или пеммикан. Срочно голодная съест ягоды раньше пеммикана, а не оставит гнить.</FoodPri.TierRawTastyTip>
+	<!-- EN: Food that is unpleasant eaten raw: potatoes, rice, corn, meat, eggs. Flat and above emergency food, so a starving pawn takes a potato before a corpse. The game only lets a pawn eat raw food once it is urgently hungry, so this score only matters then. -->
+	<FoodPri.TierRawTip>Еда, неприятная сырой: картофель, рис, кукуруза, мясо, яйца. Ровная и выше аварийной еды, чтобы голодающая пешка взяла картофелину раньше трупа. Игра позволяет пешке есть сырую еду, только когда та срочно голодна, поэтому эта оценка важна только тогда.</FoodPri.TierRawTip>
+	<!-- EN: Animal score: {0} -->
+	<FoodPri.TipAnimalScore>Оценка животных: {0}</FoodPri.TipAnimalScore>
+	<!-- EN: As its mod shipped it -->
+	<FoodPri.TipAsShipped>Как отправил свой мод</FoodPri.TipAsShipped>
+	<!-- EN: Never eaten for nutrition. The score has no effect on this one. -->
+	<FoodPri.TipNeverEaten>Никогда не едят ради питательности. Оценка на это не влияет.</FoodPri.TipNeverEaten>
+	<!-- EN: Never spoils -->
+	<FoodPri.TipNeverRots>Никогда не портится</FoodPri.TipNeverRots>
+	<!-- EN: Nutrition: {0} -->
+	<FoodPri.TipNutrition>Питательность: {0}</FoodPri.TipNutrition>
+	<!-- EN: Quality: {0} -->
+	<FoodPri.TipPreferability>Качество: {0}</FoodPri.TipPreferability>
+	<!-- EN: Score: {0} -->
+	<FoodPri.TipScore>Оценка: {0}</FoodPri.TipScore>
+	<!-- EN: emergency food {0} -->
+	<FoodPri.TipScoreEmergency>аварийная еда {0}</FoodPri.TipScoreEmergency>
+	<!-- EN: flavour {0} -->
+	<FoodPri.TipScoreFlavour>вкус {0}</FoodPri.TipScoreFlavour>
+	<!-- EN: priority {0} -->
+	<FoodPri.TipScorePriority>приоритет {0}</FoodPri.TipScorePriority>
+	<!-- EN: Set by you -->
+	<FoodPri.TipSetByHand>Задано вами</FoodPri.TipSetByHand>
+	<!-- EN: Set by rule: {0} -->
+	<FoodPri.TipSetByRule>Задано правилом: {0}</FoodPri.TipSetByRule>
+	<!-- EN: Keeps for {0} days -->
+	<FoodPri.TipShelfLife>Хранится {0} дн.</FoodPri.TipShelfLife>
+	<!-- EN: Without this mod: {0} -->
+	<FoodPri.TipShipped>Без этого мода: {0}</FoodPri.TipShipped>
+	<!-- EN: From: {0} -->
+	<FoodPri.TipSource>Из: {0}</FoodPri.TipSource>
+</LanguageData>

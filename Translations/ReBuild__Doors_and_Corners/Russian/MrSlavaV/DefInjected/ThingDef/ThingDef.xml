@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: An air-conditioning machine that fits into a floor tile. Emits either cool or warm air in the same direction, depending on the current temperature of the room. Unless unlinked from the network settings, it will aim to achieve the temperature specified in the AC control unit. Needs to be connected to the AC control unit via air ducts.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_ACUnitFloor.description>Машина кондиционирования воздуха, встраиваемая в напольную плитку. Излучает холодный или тёплый воздух в том же направлении в зависимости от текущей температуры комнаты. Если не отвязана от настроек сети, будет стремиться к температуре, заданной в блоке управления AC. Нужна воздуховодами к блоку управления AC.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_ACUnitFloor.description>
+	<!-- EN: floor AC unit -->
+	<RB_ACUnitFloor.label>напольный блок AC</RB_ACUnitFloor.label>
+	<!-- EN: Toughened, multi-layered transparent armor capable of withstanding bullets and explosions, crucial for protecting high-value targets and ensuring safety in hostile environments.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_BallisticGlass.description>Закалённая многослойная прозрачная броня, способная выдерживать пули и взрывы, ключевые для защиты ценных целей и обеспечения безопасности во враждебных средах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_BallisticGlass.description>
+	<!-- EN: ballistic glass -->
+	<RB_BallisticGlass.label>баллистическое стекло</RB_BallisticGlass.label>
+	<!-- EN: An impassable wall consisting of metal bars that allow water to pass through. Must be constructed in water.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_BarriersWall.description>Непроходимая стена из металлических прутьев, пропускающих воду. Нужно строить в воде.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_BarriersWall.description>
+	<!-- EN: barrier wall -->
+	<RB_BarriersWall.label>барьерная стена</RB_BarriersWall.label>
+	<!-- EN: A slow-moving door that separates two rooms.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_CellDoor.description>Медленно движущаяся дверь, разделяющая две комнаты.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_CellDoor.description>
+	<!-- EN: cell door -->
+	<RB_CellDoor.label>дверь камеры</RB_CellDoor.label>
+	<!-- EN: An impassable wall consisting of metal bars.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_CellWall.description>Непроходимая стена из металлических прутьев.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_CellWall.description>
+	<!-- EN: cell wall -->
+	<RB_CellWall.label>стена камеры</RB_CellWall.label>
+	<!-- EN: An impassable half-glass wall. Capable of holding up a roof, but more fragile than a normal wall. Does not block light, providing a growth bonus to nearby plants. Slowly satisfies people's need for the outdoors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_ClerestoryWall.description>Непроходимая наполовину стеклянная стена. Способна держать крышу, но более хрупка обычной стены. Не блокирует свет, даёт бонус роста ближайшим растениям. Медленно удовлетворяет потребность людей в улице.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_ClerestoryWall.description>
+	<!-- EN: clerestory wall -->
+	<RB_ClerestoryWall.label>половина-стеклянная стена</RB_ClerestoryWall.label>
+	<!-- EN: Divides rooms. Powered operation allows people to move through the door without slowing down.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_DoubleAutodoor.description>Разделяет комнаты. Запитанная работа позволяет людям проходить дверь без замедления.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_DoubleAutodoor.description>
+	<!-- EN: double autodoor -->
+	<RB_DoubleAutodoor.label>двойная автодверь</RB_DoubleAutodoor.label>
+	<!-- EN: Divides rooms. Simple doors must be manually opened, which slows people down. The amount of slowdown depends on what the door is made of.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_DoubleDoor.description>Разделяет комнаты. Простые двери нужно открывать вручную, что замедляет людей. Величина замедления зависит от материала двери.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_DoubleDoor.description>
+	<!-- EN: double door -->
+	<RB_DoubleDoor.label>двойная дверь</RB_DoubleDoor.label>
+	<!-- EN: glass shards -->
+	<RB_Filth_BallisticGlassShards.label>осколки стекла</RB_Filth_BallisticGlassShards.label>
+	<!-- EN: glass shards -->
+	<RB_Filth_GlassShards.label>осколки стекла</RB_Filth_GlassShards.label>
+	<!-- EN: A stone fireplace. As with all heat sources, it must be placed indoors so it has a closed space to heat. Refuelable with wood.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_Fireplace.description>Каменный камин. Как и все источники тепла, должен ставиться в помещении, чтобы было замкнутое пространство для обогрева. Заправляется дровами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_Fireplace.description>
+	<!-- EN: fireplace -->
+	<RB_Fireplace.label>камин</RB_Fireplace.label>
+	<!-- EN: A floor-mounted lamp that lights an area using electricity. It is less powerful than a standing lamp, but can be built on any floor.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_FloorLamp.description>Напольная лампа, освещающая область от электричества. Менее мощная, чем стоячая лампа, но может строиться на любом полу.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_FloorLamp.description>
+	<!-- EN: floor lamp -->
+	<RB_FloorLamp.label>напольная лампа</RB_FloorLamp.label>
+	<!-- EN: Transparent, brittle sheets of silica-based material, widely utilised for windows and various other applications where clarity and rigidity are essential.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_Glass.description>Прозрачные хрупкие листы материала на основе кремнезёма, широко используемые для окон и разных других применений, где важны прозрачность и жёсткость.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_Glass.description>
+	<!-- EN: glass -->
+	<RB_Glass.label>стекло</RB_Glass.label>
+	<!-- EN: Show or hide the additional door graphic. -->
+	<RB_GlassAutodoor.comps.CompAdditionalGraphic.toggleDesc>Показать или скрыть дополнительную графику двери.</RB_GlassAutodoor.comps.CompAdditionalGraphic.toggleDesc>
+	<!-- EN: Toggle graphic -->
+	<RB_GlassAutodoor.comps.CompAdditionalGraphic.toggleLabel>Переключить графику</RB_GlassAutodoor.comps.CompAdditionalGraphic.toggleLabel>
+	<!-- EN: Divides rooms. Powered operation allows people to move through the door without slowing down.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_GlassAutodoor.description>Разделяет комнаты. Запитанная работа позволяет людям проходить дверь без замедления.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_GlassAutodoor.description>
+	<!-- EN: glass autodoor -->
+	<RB_GlassAutodoor.label>стеклянная автодверь</RB_GlassAutodoor.label>
+	<!-- EN: An impassable glass wall. Capable of holding up a roof, but far more fragile than a normal wall. Does not block light, providing a growth bonus to nearby plants. Slowly satisfies people's need for the outdoors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_GlassWall.description>Непроходимая стеклянная стена. Способна держать крышу, но намного хрупче обычной стены. Не блокирует свет, даёт бонус роста ближайшим растениям. Медленно удовлетворяет потребность людей в улице.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_GlassWall.description>
+	<!-- EN: window wall -->
+	<RB_GlassWall.label>оконная стена</RB_GlassWall.label>
+	<!-- EN: A massive glass facade offers an uninterrupted view of space. Built as part of the gravship’s substructure, this airtight hull combines structural integrity with breathtaking visibility. Only constructible on a gravship.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_GravshipPanoramaHull.description>Массивный стеклянный фасад открывает непрерывный вид на космос. Построенный как часть подструктуры гравикорабля, этот герметичный корпус сочетает структурную целостность с захватывающей видимостью. Строить только на гравикорабле.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_GravshipPanoramaHull.description>
+	<!-- EN: gravship panorama hull -->
+	<RB_GravshipPanoramaHull.label>панорамный корпус гравикорабля</RB_GravshipPanoramaHull.label>
+	<!-- EN: An airtight wall fitted with pressure-resistant viewing windows. Designed for safe stargazing, this hull integrates directly into the gravship’s structural framework. Can only be constructed on a gravship.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_GravshipWindowHull.description>Герметичная стена с устойчивыми к давлению смотровыми окнами. Создана для безопасного наблюдения за звёздами, этот корпус интегрируется непосредственно в структурный каркас гравикорабля. Можно строить только на гравикорабле.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_GravshipWindowHull.description>
+	<!-- EN: gravship glass hull -->
+	<RB_GravshipWindowHull.label>стеклянный корпус гравикорабля</RB_GravshipWindowHull.label>
+	<!-- EN: Divides rooms. An intricately carved door, decorated with gold. This large, heavy door requires adjacent walls to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_LargeOrnateDoor.description>Разделяет комнаты. Сложно вырезанная дверь, украшенная золотом. Эта большая тяжёлая дверь требует соседних стен для работы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_LargeOrnateDoor.description>
+	<!-- EN: ornate door (1x3) -->
+	<RB_LargeOrnateDoor.label>узорная дверь (1x3)</RB_LargeOrnateDoor.label>
+	<!-- EN: A heavily reinforced door. It is slow to open and requires electricity, but is very strong. It's a good choice if you want to keep something dangerous out - or in. The door requires walls on either side to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_LargeSecurityDoor.description>Сильно усиленная дверь. Медленно открывается и требует электричества, но очень прочна. Хороший выбор, если хотите что-то опасное держать снаружи — или внутри. Для работы двери нужны стены с обеих сторон.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_LargeSecurityDoor.description>
+	<!-- EN: large security door -->
+	<RB_LargeSecurityDoor.label>большая защитная дверь</RB_LargeSecurityDoor.label>
+	<!-- EN: An intricate and impassable wall, decorated with gold. Capable of holding up a roof, but more fragile than a normal wall. Dignity-focused psycasters will receive a meditation bonus when meditating near this wall.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_OrnateWall.description>Сложная и непроходимая стена, украшенная золотом. Способна держать крышу, но более хрупка обычной стены. Псайкастеры, ценящие достоинство, получат бонус медитации при медитации у этой стены.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_OrnateWall.description>
+	<!-- EN: ornate wall -->
+	<RB_OrnateWall.label>узорная стена</RB_OrnateWall.label>
+	<!-- EN: Durable, reinforced armor that seamlessly integrates with existing walls. Provides enhanced protection against external threats while maintaining structural integrity. It will protect the wall under it from damage until destroyed. Must be constructed on an existing wall.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_OverwallArmor.description>Прочная усиленная броня, бесшовно интегрирующаяся с существующими стенами. Обеспечивает усиленную защиту от внешних угроз, сохраняя структурную целостность. Защитит стену под ней от урона до уничтожения. Нужно строить на существующей стене.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_OverwallArmor.description>
+	<!-- EN: wall armor -->
+	<RB_OverwallArmor.label>настенная броня</RB_OverwallArmor.label>
+	<!-- EN: A stone fireplace built into an existing wall. As with all heat sources, it must be placed indoors so it has a closed space to heat. Refuelable with wood.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_OverwallFireplace.description>Каменный камин, встроенный в существующую стену. Как и все источники тепла, должен ставиться в помещении, чтобы было замкнутое пространство для обогрева. Заправляется дровами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_OverwallFireplace.description>
+	<!-- EN: wall-mounted fireplace -->
+	<RB_OverwallFireplace.label>настенный камин</RB_OverwallFireplace.label>
+	<!-- EN: An impassable half-glass wall. Capable of holding up a roof. Does not block light, providing a growth bonus to nearby plants. Slowly satisfies people's need for the outdoors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_ReinforcedClerestoryWall.description>Непроходимая наполовину стеклянная стена. Способна держать крышу. Не блокирует свет, даёт бонус роста ближайшим растениям. Медленно удовлетворяет потребность людей в улице.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_ReinforcedClerestoryWall.description>
+	<!-- EN: reinforced clerestory wall -->
+	<RB_ReinforcedClerestoryWall.label>усиленная половина-стеклянная стена</RB_ReinforcedClerestoryWall.label>
+	<!-- EN: Divides rooms. Powered operation allows people to move through the door without slowing down.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_ReinforcedGlassAutodoor.description>Разделяет комнаты. Запитанная работа позволяет людям проходить дверь без замедления.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_ReinforcedGlassAutodoor.description>
+	<!-- EN: reinforced glass autodoor -->
+	<RB_ReinforcedGlassAutodoor.label>усиленная стеклянная автодверь</RB_ReinforcedGlassAutodoor.label>
+	<!-- EN: An impassable reinforced glass wall. Capable of holding up a roof. Does not block light, providing a growth bonus to nearby plants. Slowly satisfies people's need for the outdoors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_ReinforcedGlassWall.description>Непроходимая усиленная стеклянная стена. Способна держать крышу. Не блокирует свет, даёт бонус роста ближайшим растениям. Медленно удовлетворяет потребность людей в улице.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_ReinforcedGlassWall.description>
+	<!-- EN: reinforced window wall -->
+	<RB_ReinforcedGlassWall.label>усиленная оконная стена</RB_ReinforcedGlassWall.label>
+	<!-- EN: A simplistic, weak and impassable wall. Capable of holding up a roof.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_RusticWall.description>Упрощённая, слабая и непроходимая стена. Способна держать крышу.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_RusticWall.description>
+	<!-- EN: rustic wall -->
+	<RB_RusticWall.label>деревенская стена</RB_RusticWall.label>
+	<!-- EN: A weaker airtight wall that prevents oxygen leaks in the vacuum of space. The wall connects directly into the underlying substructure, meaning it can only be built on a gravship.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt; -->
+	<RB_SmoothGravshipHull.description>Более слабая герметичная стена, предотвращающая утечки кислорода в вакууме космоса. Стена соединяется напрямую с подлежащей подструктурой, поэтому можно строить только на гравикорабле.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ReBuild: Doors and Corners&lt;/color&gt;&lt;/i&gt;</RB_SmoothGravshipHull.description>
+	<!-- EN: gravship hull -->
+	<RB_SmoothGravshipHull.label>корпус гравикорабля</RB_SmoothGravshipHull.label>
+</LanguageData>

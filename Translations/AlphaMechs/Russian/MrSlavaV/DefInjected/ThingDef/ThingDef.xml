@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<AM_Apoptosis.description>Воплощение Злобы, Апоптоз — это продвинутый Апокритон, который действует как командир, предназначенный для координации и мотивации других роботов во время длительных кампаний по истреблению. Они менее искусны в воскрешении других механоидов, чем Апокритоны, но аура ненависти, которую они излучают, настолько мощна и интенсивна, что вызовет неконтролируемое отчаяние у тех, кто слишком близок к ней.\n\nАпоптоз вооружен двумя опасными видами оружия дальнего боя: кислотным извергателем, способным расплавить плоть из костей, и психически заряженным энергетическим импульсом, способным повредить саму душу цели.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Апоптоз — более сильная версия Апокритона, и к нему следует относиться соответственно. Его аура ненависти заставит всех вокруг кричать от отчаяния. Он нанесет две разрушительные дальние атаки против защитников, а также воскресит ближайших механоидов, хотя и не так часто, как это сделал бы Апокритон.</AM_Apoptosis.description>
+	<AM_Apoptosis.label>апоптоз</AM_Apoptosis.label>
+	<!-- EN: head -->
+	<AM_Apoptosis.tools.head.label>голова</AM_Apoptosis.tools.head.label>
+	<!-- EN: wing blade -->
+	<AM_Apoptosis.tools.wing_blade.label>крыло-клинок</AM_Apoptosis.tools.wing_blade.label>
+	<!-- EN: Summon apoptosis threat -->
+	<AM_ApoptosisMechlinkBooster.comps.CompUsable.useLabel>Призвать угрозу apoptosis</AM_ApoptosisMechlinkBooster.comps.CompUsable.useLabel>
+	<AM_ApoptosisMechlinkBooster.description>Механическое сигнальное устройство, которое использует принципы квантовой механики для передачи информации, используя не только двоичные состояния 0 и 1. Использование этих кубитов позволяет передавать сложные данные, инструкции или команды высокоэффективным и безопасным способом. Активация комплекса привлечёт Апоптоз вместе с его эскортом. Если вам удастся его победить, вы сможете извлечь особые технологии из его останков. Импульс сигнала выжигает комплекс, поэтому это здание можно использовать только один раз.</AM_ApoptosisMechlinkBooster.description>
+	<AM_ApoptosisMechlinkBooster.label>комплекс квантовой связи (уровень 6)</AM_ApoptosisMechlinkBooster.label>
+	<AM_Apparel_ExpandedHeavyShield.description>Механитовое усовершенствованное устройство для отталкивания снарядов. Пользователь может стрелять, но щит блокирует попадающие выстрелы. Этот щит защищает только пользователя, а не окружающих. Он ничего не делает против атак ближнего боя или тепла. Щит мгновенно сломается при попадании ЭМИ. Этот щит кажется больше и сильнее, чем обычно.</AM_Apparel_ExpandedHeavyShield.description>
+	<AM_Apparel_ExpandedHeavyShield.label>Блок механитового щита</AM_Apparel_ExpandedHeavyShield.label>
+	<AM_Aura.description>Аура, также известная как «Ангелы-мстители», представляет собой механоидов в форме ангелов, окруженных вращающимся облаком из шести левитирующих металлических лезвий. Они предпочитают ближний бой, приближаясь к своим жертвам и охватывая их потрошительным вихрем режущей смерти. У них также есть способность регенерировать свои раны с помощью быстродействующих механитов.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; У аур не так много здоровья, но они довольно быстро восстанавливают урон.\n\nРегенерация — это 0,1 урона случайной ране каждые 10 тактов, 1/6 секунды.\n\nЕсли с помощью опций мода отключено появление, они будут заменены косой.</AM_Aura.description>
+	<AM_Aura.label>аура</AM_Aura.label>
+	<!-- EN: head -->
+	<AM_Aura.tools.head.label>голова</AM_Aura.tools.head.label>
+	<!-- EN: wing blade -->
+	<AM_Aura.tools.wing_blade.label>крыло-клинок</AM_Aura.tools.wing_blade.label>
+	<AM_BeamGraserCannon.description>Гамма-лазерное оружие, использующее луч высокой энергии для уничтожения целей на огромных расстояниях. Его широкий луч способен пробить даже самую прочную броню, а невероятная мощность позволяет ему за секунды испарить целые отряды солдат.</AM_BeamGraserCannon.description>
+	<AM_BeamGraserCannon.label>гамма-лазерная пушка</AM_BeamGraserCannon.label>
+	<!-- EN: barrel -->
+	<AM_BeamGraserCannon.tools.barrel.label>ствол</AM_BeamGraserCannon.tools.barrel.label>
+	<!-- EN: graser cannon -->
+	<AM_BeamGraserCannon.verbs.Verb_ShootBeam.label>грасер-пушка</AM_BeamGraserCannon.verbs.Verb_ShootBeam.label>
+	<AM_BeamcasterBandNode.description>Усилитель сигнала механоидного диапазона. Такие узлы нужно настраивать под конкретного механитора. Каждый узел добавляет 2 единицы к общей пропускной способности механитора, позволяя ему управлять большим числом механоидов.\n\nПосле постройки узел можно быстро настроить на механитора, но перенастройка на другого механитора занимает заметно больше времени.</AM_BeamcasterBandNode.description>
+	<AM_BeamcasterBandNode.label>узел лучевой связи</AM_BeamcasterBandNode.label>
+	<AM_BeamcasterPack.description>Ранец с антенной лучевой связи, которая помогает устойчиво поддерживать связь со всеми подконтрольными механоидами. Он может заметно увеличить максимальную общую пропускную способность механитора.</AM_BeamcasterPack.description>
+	<AM_BeamcasterPack.label>ранец лучевой связи</AM_BeamcasterPack.label>
+	<AM_Blitzkrieg.description>Блицкриг — уникальный механоид, созданный для тактической войны и захвата территорий. По форме напоминающий гладкую и грозную металлическую мину, он способен самостоятельно перемещаться к намеченной цели, а затем взорваться разрушительным взрывом. Однако неизбирательный взрыв делает его палкой о двух концах, и требуется тщательная координация, чтобы гарантировать, что он не причинит вреда дружественным силам.</AM_Blitzkrieg.description>
+	<AM_Blitzkrieg.label>блицкриг</AM_Blitzkrieg.label>
+	<!-- EN: head -->
+	<AM_Blitzkrieg.tools.head-0.label>голова</AM_Blitzkrieg.tools.head-0.label>
+	<AM_Blitzkrieg.tools.head-1.label>голова</AM_Blitzkrieg.tools.head-1.label>
+	<AM_CryogenicGun.description>Оружие, стреляющее замороженными гранулами или жидким азотом, быстро понижающее температуру цели, чтобы заморозить или обездвижить ее. Урон от обморожения обходит броню.</AM_CryogenicGun.description>
+	<AM_CryogenicGun.label>криогенная пушка</AM_CryogenicGun.label>
+	<!-- EN: barrel -->
+	<AM_CryogenicGun.tools.barrel.label>ствол</AM_CryogenicGun.tools.barrel.label>
+	<!-- EN: cryogenic gun -->
+	<AM_CryogenicGun.verbs.Verb_Shoot.label>криогенная пушка</AM_CryogenicGun.verbs.Verb_Shoot.label>
+	<AM_CryptoPack.description>Ранец с набором дешифраторов механоидных протоколов. Он позволяет механитору получить дополнительную группу управления и заметно повышает его максимальную общую пропускную способность.</AM_CryptoPack.description>
+	<AM_CryptoPack.label>механический криптопакет</AM_CryptoPack.label>
+	<AM_Daggersnout.description>Кинжалорыл — быстрый насекомоподобный боевой механоид, вооруженный ужасным острым лезвием на голове. Он не так опасен, как другие механоиды ближнего боя, такие как косы, но обычно появляются в большем количестве.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Если с помощью опций мода отключено появление, они будут заменены косой.</AM_Daggersnout.description>
+	<AM_Daggersnout.label>кинжалорыл</AM_Daggersnout.label>
+	<!-- EN: head -->
+	<AM_Daggersnout.tools.head.label>голова</AM_Daggersnout.tools.head.label>
+	<!-- EN: snout blade -->
+	<AM_Daggersnout.tools.snout_blade.label>морд-клинок</AM_Daggersnout.tools.snout_blade.label>
+	<AM_Demolisher.description>Странный механоид-разрушитель выглядит как странная смесь глубоководного краба, звездоносого крота и боевой бронированной машины. Разрушители вооружены очень опасной турелью ближнего действия, стреляющей зарядами-разрушителями, способными взорвать даже самые крепкие стены за два-три попадания. Как только они прорвут внешнюю оборону колонии, их огромные усиленные пластали когти могут быстро расправиться с любым глупцом, который встанет у них на пути.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Разрушители будут появляться только в рейдах на проломы, как альтернатива Термитам. Если с помощью опций мода отключить спавн, они будут заменены термитами.</AM_Demolisher.description>
+	<AM_Demolisher.label>разрушитель</AM_Demolisher.label>
+	<!-- EN: mechanoid claws -->
+	<AM_Demolisher.tools.mechanoid_claws.label>когти механоида</AM_Demolisher.tools.mechanoid_claws.label>
+	<AM_DemolisherChargeBase.description>Огромная турель, установленная на механоиде, запускающая фугасные разрушительные заряды, способные уничтожить даже тяжелобронированные укрепления. Очевидно, также опасен против живых существ.</AM_DemolisherChargeBase.description>
+	<AM_DemolisherChargeBase.label>обвинения в разрушении</AM_DemolisherChargeBase.label>
+	<!-- EN: demolisher charges -->
+	<AM_DemolisherChargeBase.verbs.Verb_Shoot.label>заряды demolisher</AM_DemolisherChargeBase.verbs.Verb_Shoot.label>
+	<AM_Fireworm.description>Огромный механический червь, вооружённый опасным огнемётом на химическом топливе. Его оружие бьёт на очень короткую дистанцию, так что не подпускайте огнечервя к своим укреплениям.\n\nВнешне огнечервь напоминает морозного чудовища. Совпадение? А может, механоиды действительно берут живых существ за образец при создании своих боевых единиц. Если так, то лучше не представлять, как выглядела бы биологическая коса.\n\n&lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt; При смерти взрывается, нанося 15 ед. бомбового урона в радиусе 1,9 клетки.\n\nЕсли отключить его появление в настройках мода, вместо него будут появляться пикинеры.</AM_Fireworm.description>
+	<AM_Fireworm.label>огнечервь</AM_Fireworm.label>
+	<!-- EN: head -->
+	<AM_Fireworm.tools.head.label>голова</AM_Fireworm.tools.head.label>
+	<AM_Flamethrower.description>Химический огнемет. Небольшое расстояние, но если вы позволите огненным червям приблизиться, это вызовет неконтролируемые пожары.</AM_Flamethrower.description>
+	<AM_Flamethrower.label>огнемет</AM_Flamethrower.label>
+	<!-- EN: barrel -->
+	<AM_Flamethrower.tools.barrel.label>ствол</AM_Flamethrower.tools.barrel.label>
+	<!-- EN: flamethrower -->
+	<AM_Flamethrower.verbs.Verb_Shoot.label>огнемёт</AM_Flamethrower.verbs.Verb_Shoot.label>
+	<AM_FrostPuff.label>морозный воздух</AM_FrostPuff.label>
+	<AM_Goliath.description>Голиаф — тяжелый боевой механоид с гуманоидным строением тела. Они быстрее многоножек и обычно вооружены тяжелым механоидным оружием или игольчатыми пистолетами.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Быстрее многоножки, но слабее из-за более слабого оружия. Если он построен игроком, у него будет возможность «Сменить оружие», позволяющая выбирать между зарядным бластером и игольчатым пистолетом. Если с помощью опций мода отключено появление, они будут заменены многоножками-стрелками.</AM_Goliath.description>
+	<AM_Goliath.label>голиаф</AM_Goliath.label>
+	<!-- EN: head -->
+	<AM_Goliath.tools.head.label>голова</AM_Goliath.tools.head.label>
+	<AM_GreaterBandNode.description>Узел пустотной связи. Такие узлы нужно настраивать под конкретного механитора. Каждый узел добавляет 5 единиц к общей пропускной способности механитора, позволяя ему управлять большим числом механоидов.\n\nПосле постройки узел можно быстро настроить на механитора, но перенастройка на другого механитора занимает заметно больше времени.</AM_GreaterBandNode.description>
+	<AM_GreaterBandNode.label>узел пустотной связи</AM_GreaterBandNode.label>
+	<AM_GreaterMechBooster.description>Устройство дистанционного улучшения энергии и вычислений. Любые дружественные механоиды в радиусе действия будут двигаться и работать быстрее. Это усиление будет заменено, если механоид войдёт в зону действия стандартного усилителя механоидов. Эффект постоянного усилителя сохраняется ещё 3 часа после выхода из его зоны действия.</AM_GreaterMechBooster.description>
+	<AM_GreaterMechBooster.label>постоянный усилитель механоидов</AM_GreaterMechBooster.label>
+	<AM_GreaterRecharger.description>Большое механическое перезарядное устройство, которое действует как ретранслятор для механоидной сети пустотной связи, вращающейся вокруг Солнца этой планеты. Эта сеть загружает необходимые данные для правильной перезарядки сверхсложных механоидов, таких как Инфернус, Апоптоз, Военная императрица или Старфайр. Он также может перезаряжать сверхтяжелые мехи. Во время перезарядки это зарядное устройство производит пакеты с токсичными отходами и сохраняет их внутри. Грузчики должны время от времени выносить отходы.</AM_GreaterRecharger.description>
+	<AM_GreaterRecharger.label>зарядная станция пустотной связи</AM_GreaterRecharger.label>
+	<AM_Gun_AcidSpewer.description>Разрушительное оружие, предназначенное для обрушивания на цель потока кислотной грязи. Оснащенный усовершенствованными резервуарами для химикатов и механизмами распыления, он способен распылять на большую площадь мощную кислоту, которая растворяет даже самые прочные материалы.</AM_Gun_AcidSpewer.description>
+	<AM_Gun_AcidSpewer.label>кислотный выброс</AM_Gun_AcidSpewer.label>
+	<!-- EN: barrel -->
+	<AM_Gun_AcidSpewer.tools.barrel.label>ствол</AM_Gun_AcidSpewer.tools.barrel.label>
+	<!-- EN: acid spewer -->
+	<AM_Gun_AcidSpewer.verbs.Verb_Shoot.label>кислотный извергатель</AM_Gun_AcidSpewer.verbs.Verb_Shoot.label>
+	<AM_Gun_CoilLance.description>Механоидное копье, которое электромагнитным способом ускоряет пронзающие металлические осколки до огромной скорости.</AM_Gun_CoilLance.description>
+	<AM_Gun_CoilLance.label>электромагнитное копьё</AM_Gun_CoilLance.label>
+	<!-- EN: barrel -->
+	<AM_Gun_CoilLance.tools.barrel.label>ствол</AM_Gun_CoilLance.tools.barrel.label>
+	<!-- EN: stock -->
+	<AM_Gun_CoilLance.tools.stock.label>приклад</AM_Gun_CoilLance.tools.stock.label>
+	<!-- EN: coil lance -->
+	<AM_Gun_CoilLance.verbs.Verb_Shoot.label>катушечная пушка</AM_Gun_CoilLance.verbs.Verb_Shoot.label>
+	<AM_Gun_GoliathChargeBlaster.description>Импульсный скорострельный бластер для подавления огня по площади. Сильное охлаждение позволяет совершать длинные смертоносные всплески.</AM_Gun_GoliathChargeBlaster.description>
+	<AM_Gun_GoliathChargeBlaster.label>зарядный бластер голиаф</AM_Gun_GoliathChargeBlaster.label>
+	<!-- EN: barrel -->
+	<AM_Gun_GoliathChargeBlaster.tools.barrel.label>ствол</AM_Gun_GoliathChargeBlaster.tools.barrel.label>
+	<!-- EN: goliath charge blaster -->
+	<AM_Gun_GoliathChargeBlaster.verbs.Verb_Shoot.label>голиафов зарядовый бластер</AM_Gun_GoliathChargeBlaster.verbs.Verb_Shoot.label>
+	<AM_Gun_GoliathNeedle.description>Дальнобойное оружие механоидов. Оно названо в честь игольчатых снарядов и стреляет одиночными, очень точными выстрелами. По урону уступает зарядному оружию, но бьёт на значительно большую дистанцию.</AM_Gun_GoliathNeedle.description>
+	<AM_Gun_GoliathNeedle.label>игольчатый пистолет голиаф</AM_Gun_GoliathNeedle.label>
+	<!-- EN: barrel -->
+	<AM_Gun_GoliathNeedle.tools.barrel.label>ствол</AM_Gun_GoliathNeedle.tools.barrel.label>
+	<!-- EN: goliath needle gun -->
+	<AM_Gun_GoliathNeedle.verbs.Verb_Shoot.label>голиафов игольчатый ствол</AM_Gun_GoliathNeedle.verbs.Verb_Shoot.label>
+	<AM_Gun_HeavyLaser.description>Мощное энергетическое оружие, предназначенное для обрушивания на цель обжигающего луча сфокусированного света, способного пробить даже самую прочную броню.</AM_Gun_HeavyLaser.description>
+	<AM_Gun_HeavyLaser.label>тяжелый лазер</AM_Gun_HeavyLaser.label>
+	<!-- EN: barrel -->
+	<AM_Gun_HeavyLaser.tools.barrel.label>ствол</AM_Gun_HeavyLaser.tools.barrel.label>
+	<!-- EN: grip -->
+	<AM_Gun_HeavyLaser.tools.grip.label>рукоять</AM_Gun_HeavyLaser.tools.grip.label>
+	<!-- EN: Standard -->
+	<AM_Gun_HeavyLaser.verbs.Standard.label>Стандартное</AM_Gun_HeavyLaser.verbs.Standard.label>
+	<AM_Gun_HellsphereOrbital.description>Луч наведения, который выберет определенную позицию на земле для удара с орбитальной ракетной платформы. Очень, очень медленно выбирает цели, но со значительной областью действия.</AM_Gun_HellsphereOrbital.description>
+	<AM_Gun_HellsphereOrbital.label>целеуказатель орбитального удара</AM_Gun_HellsphereOrbital.label>
+	<!-- EN: barrel -->
+	<AM_Gun_HellsphereOrbital.tools.barrel.label>ствол</AM_Gun_HellsphereOrbital.tools.barrel.label>
+	<!-- EN: orbital strike targeter -->
+	<AM_Gun_HellsphereOrbital.verbs.Verb_Shoot.label>указатель орбитального удара</AM_Gun_HellsphereOrbital.verbs.Verb_Shoot.label>
+	<AM_Gun_MiniNeedle.description>Дальнобойное оружие, используемое артиллеронами. Стреляет с большой точностью на очень большие расстояния, но наносит очень небольшой урон.</AM_Gun_MiniNeedle.description>
+	<AM_Gun_MiniNeedle.label>мини-игломёт</AM_Gun_MiniNeedle.label>
+	<!-- EN: barrel -->
+	<AM_Gun_MiniNeedle.tools.barrel.label>ствол</AM_Gun_MiniNeedle.tools.barrel.label>
+	<!-- EN: mini needle gun -->
+	<AM_Gun_MiniNeedle.verbs.Verb_Shoot.label>мини-игольная пушка</AM_Gun_MiniNeedle.verbs.Verb_Shoot.label>
+	<AM_Gun_SniperTurret.description>Мощный защитный механизм дальнего действия, предназначенный для уничтожения вражеских целей на расстоянии. Стреляет снарядами из обеднённого урана с огромной скоростью, способными пробить даже самую прочную броню.</AM_Gun_SniperTurret.description>
+	<AM_Gun_SniperTurret.label>снайперская турель</AM_Gun_SniperTurret.label>
+	<!-- EN: sniper turret -->
+	<AM_Gun_SniperTurret.verbs.Verb_Shoot.label>снайперская турель</AM_Gun_SniperTurret.verbs.Verb_Shoot.label>
+	<AM_Gun_SoulDrainTurret.description>Ужасающее оружие, предназначенное для истощения душ своих целей. Оснащенный технологией высасывания душ, он способен выкачивать жизненную силу органических существ, делая их ослабленными и уязвимыми.</AM_Gun_SoulDrainTurret.description>
+	<AM_Gun_SoulDrainTurret.label>турель апоптоза</AM_Gun_SoulDrainTurret.label>
+	<!-- EN: apoptosis turret -->
+	<AM_Gun_SoulDrainTurret.verbs.Verb_Shoot.label>турель апоптоза</AM_Gun_SoulDrainTurret.verbs.Verb_Shoot.label>
+	<AM_Gun_SuperHeavyChargeBlaster.description>Более мощная и опасная версия зарядного бластера. Выпускает больше очередей и наносит немного больше урона.</AM_Gun_SuperHeavyChargeBlaster.description>
+	<AM_Gun_SuperHeavyChargeBlaster.label>сверхтяжелый бластер</AM_Gun_SuperHeavyChargeBlaster.label>
+	<!-- EN: barrel -->
+	<AM_Gun_SuperHeavyChargeBlaster.tools.barrel.label>ствол</AM_Gun_SuperHeavyChargeBlaster.tools.barrel.label>
+	<!-- EN: super heavy charge blaster -->
+	<AM_Gun_SuperHeavyChargeBlaster.verbs.Verb_Shoot.label>сверхтяжёлый зарядовый бластер</AM_Gun_SuperHeavyChargeBlaster.verbs.Verb_Shoot.label>
+	<AM_Gun_TacticalShotgun.description>Скорострельный дробовик ближнего действия, предназначенный для установки на легкий боевой механоид.</AM_Gun_TacticalShotgun.description>
+	<AM_Gun_TacticalShotgun.label>тактический дробовик</AM_Gun_TacticalShotgun.label>
+	<!-- EN: barrel -->
+	<AM_Gun_TacticalShotgun.tools.barrel.label>ствол</AM_Gun_TacticalShotgun.tools.barrel.label>
+	<!-- EN: tactical shotgun -->
+	<AM_Gun_TacticalShotgun.verbs.Verb_Shoot.label>тактический дробовик</AM_Gun_TacticalShotgun.verbs.Verb_Shoot.label>
+	<AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.activateDescString>Изучить чип гипер-связи.</AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+	<AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.activateLabelString>Изучить...</AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
+	<AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.completedLetter>Изучив чип гипер-связи, {PAWN_labelShort} получает озарение, необходимое для исследования {RESEARCH}.</AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+	<AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Чип изучен: открыто исследование {RESEARCH}</AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+	<AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Выберите, кто должен исследовать чип</AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
+	<AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.inspectString>Может быть исследован колонистом.</AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.inspectString>
+	<AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.jobString>Изучение чипа гипер-связи</AM_HyperLinkageChip.comps.CompAnalyzableUnlockResearch.jobString>
+	<AM_HyperLinkageChip.description>Механоидный микроорган синхронизации лучевой связи. Необходимо производить определенные современные виды механоидов и оборудования.\n\nМеханитор может изучить этот чип, чтобы разблокировать более высокие уровни исследований в области мехтехнологий. Выпадает с Инфернуса.</AM_HyperLinkageChip.description>
+	<AM_HyperLinkageChip.label>чип гиперсвязи (уровень 4)</AM_HyperLinkageChip.label>
+	<AM_Infernus.description>Сверхтяжелый механоид с невероятно опасным целеуказателем орбитального удара. Сам целеуказатель не наносит урона, но разрушительный орбитальный удар будет нанесен через несколько секунд после того, как он завершит наведение на цель. Эта атака требует много времени для зарядки и имеет большую минимальную дальность действия. Из-за своего огромного размера Инфернус постоянно накапливает тепло и может выделять его, чтобы поджечь легковоспламеняющиеся объекты поблизости.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Серьёзно, не давайте этой штуке открыть огонь...</AM_Infernus.description>
+	<AM_Infernus.label>инфернус</AM_Infernus.label>
+	<!-- EN: head -->
+	<AM_Infernus.tools.head.label>голова</AM_Infernus.tools.head.label>
+	<!-- EN: Summon infernus threat -->
+	<AM_InfernusMechlinkBooster.comps.CompUsable.useLabel>Призвать угрозу infernus</AM_InfernusMechlinkBooster.comps.CompUsable.useLabel>
+	<AM_InfernusMechlinkBooster.description>Сигнальное устройство мехбанда, превосходящее по мощности обычную тарелку мехбанда. При активации оно испускает мощный импульс, который привлекает Инфернуса вместе с его эскортом. Если вам удастся его победить, вы сможете извлечь особые технологии из его останков. Импульс выжигает ретранслятор, поэтому здание можно использовать только один раз.</AM_InfernusMechlinkBooster.description>
+	<AM_InfernusMechlinkBooster.label>ретранслятор лучевой связи (уровень 4)</AM_InfernusMechlinkBooster.label>
+	<AM_MechArmorBooster.description>Устройство дистанционного усиления брони. Любые дружественные механоиды в радиусе действия будут иметь большую защиту от атак.</AM_MechArmorBooster.description>
+	<AM_MechArmorBooster.label>усилитель брони механоидов</AM_MechArmorBooster.label>
+	<AM_MechBreakerArmor.description>Модифицированный комплект осадной брони, ещё сильнее расширяющий возможности механитора.</AM_MechBreakerArmor.description>
+	<AM_MechBreakerArmor.label>броня разрушителя мехов</AM_MechBreakerArmor.label>
+	<AM_MechBreakerHelm.description>Модифицированный осадный шлем, ещё сильнее расширяющий возможности механитора.</AM_MechBreakerHelm.description>
+	<AM_MechBreakerHelm.label>шлем разрушителя мехов</AM_MechBreakerHelm.label>
+	<AM_MechCommanderHelm.description>Тяжёлый шлем силовой брони, оснащённый вспомогательным оборудованием механитора. Шлем мастера мехов заметно увеличивает его пропускную способность, сохраняя уровень защиты морского шлема.</AM_MechCommanderHelm.description>
+	<AM_MechCommanderHelm.label>шлем мастера мехов</AM_MechCommanderHelm.label>
+	<AM_MechCommanderSuit.description>Бронекостюм с электроприводом, оснащённый вспомогательным оборудованием механитора. Он заметно усиливает возможности механитора и при этом защищает чуть лучше брони морпеха.</AM_MechCommanderSuit.description>
+	<AM_MechCommanderSuit.label>костюм мастера мехов</AM_MechCommanderSuit.label>
+	<AM_MechDisruptor.description>Устройство дистанционного подавления механоидов. Любые вражеские механоиды в радиусе действия будут иметь пониженную ловкость, передвижение и навыки прицеливания.</AM_MechDisruptor.description>
+	<AM_MechDisruptor.label>подавитель механоидов</AM_MechDisruptor.label>
+	<AM_MechEfficiencyBooster.description>Устройство дистанционного повышения энергоэффективности. Любые дружественные механоиды в радиусе действия будут использовать меньше энергии в день.</AM_MechEfficiencyBooster.description>
+	<AM_MechEfficiencyBooster.label>усилитель эффективности механоидов</AM_MechEfficiencyBooster.label>
+	<AM_MechTargettingBooster.description>Устройство дистанционного улучшения прицеливания. У любых дружественных механоидов в радиусе действия будет уменьшено время восстановления оружия.</AM_MechTargettingBooster.description>
+	<AM_MechTargettingBooster.label>усилитель наведения механоидов</AM_MechTargettingBooster.label>
+	<AM_Mech_Artilleron.description>Артиллерон — разновидность милитора и белликора ростом около пяти футов, вооружённая мощным миномётом, который с высокой точностью выпускает канистры со взрывчаткой. Из-за сниженной прочности артиллероны плохо переносят тяжёлые схватки, поэтому их обычно держат в тылу, где они поражают приоритетные цели и поддерживают бой с расстояния. Он также может переключаться между миномётом и микроигольчатым орудием с невысоким уроном, но высокой точностью, чтобы не задевать союзников собственной взрывчаткой.</AM_Mech_Artilleron.description>
+	<AM_Mech_Artilleron.label>артиллерон</AM_Mech_Artilleron.label>
+	<!-- EN: head -->
+	<AM_Mech_Artilleron.tools.head.label>голова</AM_Mech_Artilleron.tools.head.label>
+	<AM_Mech_Bellicor.description>Продвинутый боевой механоид, созданный для самых опасных столкновений. Ростом около пяти футов, он вооружён скорострельным тактическим дробовиком механоидов. В отличие от своего предшественника, милитора, белликор гораздо прочнее и способен выдерживать затяжные бои. Его часто выпускают на передовую для уничтожения приоритетных целей и удержания важных позиций. Из-за своих возможностей белликор дороже в производстве и обслуживании, но остаётся ценным активом для тех, кто хочет доминировать на поле боя.</AM_Mech_Bellicor.description>
+	<AM_Mech_Bellicor.label>белликор</AM_Mech_Bellicor.label>
+	<!-- EN: head -->
+	<AM_Mech_Bellicor.tools.head.label>голова</AM_Mech_Bellicor.tools.head.label>
+	<AM_Mech_Guttersnipe.description>Небольшой развёртываемый боевой механоид, обычно собираемый внутри сверхтяжёлой «Императрицы войны». В отличие от боевых ежей, гаттерснайп — боец ближнего боя, который бросается на цель с помощью смертоносных циркулярных пил. Источник питания у него одноразовый и не подлежит перезарядке.</AM_Mech_Guttersnipe.description>
+	<AM_Mech_Guttersnipe.label>гаттерснайп</AM_Mech_Guttersnipe.label>
+	<!-- EN: head -->
+	<AM_Mech_Guttersnipe.tools.head-0.label>голова</AM_Mech_Guttersnipe.tools.head-0.label>
+	<AM_Mech_Guttersnipe.tools.head-1.label>голова</AM_Mech_Guttersnipe.tools.head-1.label>
+	<AM_Mech_Legate.description>Сверхтяжёлый мех со встроенным улучшенным генератором защитного купола. У легата нет турели точечной обороны, как у центурионов, зато он вооружён сверхтяжёлым зарядным бластером, намного опаснее стандартных моделей.</AM_Mech_Legate.description>
+	<AM_Mech_Legate.label>легат</AM_Mech_Legate.label>
+	<!-- EN: head -->
+	<AM_Mech_Legate.tools.head.label>голова</AM_Mech_Legate.tools.head.label>
+	<AM_Mech_Lux.description>Люкс — это изящный и маневренный человекоподобный механоид, созданный для быстрых боевых действий. Оснащенный мощным тяжелым лазерным оружием, он способен с высокой точностью наносить разрушительный урон как наземным, так и воздушным целям. За маневренность Люкса приходится платить его живучестью, и чтобы выжить на поле боя, ему приходится полагаться на свою скорость и уклонение.</AM_Mech_Lux.description>
+	<AM_Mech_Lux.label>Люкс</AM_Mech_Lux.label>
+	<!-- EN: head -->
+	<AM_Mech_Lux.tools.head.label>голова</AM_Mech_Lux.tools.head.label>
+	<!-- EN: left fist -->
+	<AM_Mech_Lux.tools.left_fist.label>левый кулак</AM_Mech_Lux.tools.left_fist.label>
+	<!-- EN: right fist -->
+	<AM_Mech_Lux.tools.right_fist.label>правый кулак</AM_Mech_Lux.tools.right_fist.label>
+	<AM_Mech_MasterChef.description>Созданный для кулинарного искусства, Culinarius может анализировать ингредиенты и создавать вкусные блюда с исключительной точностью и постоянством. Culinarius может получить доступ к обширной базе данных рецептов, кулинарных приемов и вкусовых характеристик, что позволяет ему адаптировать и настраивать свой стиль приготовления в соответствии с любой кухней или диетическими требованиями. Прочный металлический каркас и прочная конструкция делают его устойчивым к теплу, влаге и другим опасностям, распространенным на кухне. Гораздо лучше готовит, чем фабрикант, но очень неэффективен в бою.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Может выполнять кулинарные задачи с кулинарным навыком 15, а также скоростью работы 150%.</AM_Mech_MasterChef.description>
+	<AM_Mech_MasterChef.label>шеф-повар</AM_Mech_MasterChef.label>
+	<!-- EN: head -->
+	<AM_Mech_MasterChef.tools.head.label>голова</AM_Mech_MasterChef.tools.head.label>
+	<AM_Mech_Munifex.description>Мунифекс — грозный боевой механоид размером с человека, созданный специально для дальнего боя. Он вооружён усовершенствованным катушечным копьём — масс-драйвером, разгоняющим снаряды электромагнитным импульсом до огромной скорости. Такие выстрелы пробивают почти любую защиту, включая толстую броню и железобетон.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Да, этот механоид может задеть своих. Да, так и задумано. Будьте осторожны.</AM_Mech_Munifex.description>
+	<AM_Mech_Munifex.label>Мунифекс</AM_Mech_Munifex.label>
+	<!-- EN: head -->
+	<AM_Mech_Munifex.tools.head.label>голова</AM_Mech_Munifex.tools.head.label>
+	<!-- EN: left fist -->
+	<AM_Mech_Munifex.tools.left_fist.label>левый кулак</AM_Mech_Munifex.tools.left_fist.label>
+	<!-- EN: right fist -->
+	<AM_Mech_Munifex.tools.right_fist.label>правый кулак</AM_Mech_Munifex.tools.right_fist.label>
+	<AM_Mech_Optio.description>Элитный механоид боевой поддержки, вооружённый вращающейся игольчатой установкой. Его броня рассчитана на тяжёлый огонь, а мощный энергетический щит помогает прикрывать ближайших союзников. Оптио быстро подстраивается к обстановке и оказывает другим механоидам решающую поддержку.</AM_Mech_Optio.description>
+	<AM_Mech_Optio.label>оптио</AM_Mech_Optio.label>
+	<AM_Mech_Optio.tools.head.label>голова</AM_Mech_Optio.tools.head.label>
+	<AM_Mech_Optio.tools.left_fist.label>левый кулак</AM_Mech_Optio.tools.left_fist.label>
+	<AM_Mech_Optio.tools.left_fist.labelNoLocation>кулак</AM_Mech_Optio.tools.left_fist.labelNoLocation>
+	<AM_Mech_Optio.tools.right_fist.label>правый кулак</AM_Mech_Optio.tools.right_fist.label>
+	<AM_Mech_Optio.tools.right_fist.labelNoLocation>кулак</AM_Mech_Optio.tools.right_fist.labelNoLocation>
+	<AM_Mech_Polychoron.description>Тяжёлый боевой механоид с грейзерной пушкой, способной наносить огромный урон бронированным целям. Он не отличается манёвренностью, зато его оружие выпускает сфокусированные энергетические лучи, которые пробивают большую часть щитов и оставляют врагов без защиты.</AM_Mech_Polychoron.description>
+	<AM_Mech_Polychoron.label>полихорон</AM_Mech_Polychoron.label>
+	<AM_Mech_Polychoron.tools.head.label>голова</AM_Mech_Polychoron.tools.head.label>
+	<AM_Mech_Polychoron.tools.left_fist.label>левый кулак</AM_Mech_Polychoron.tools.left_fist.label>
+	<AM_Mech_Polychoron.tools.left_fist.labelNoLocation>кулак</AM_Mech_Polychoron.tools.left_fist.labelNoLocation>
+	<AM_Mech_Polychoron.tools.right_fist.label>правый кулак</AM_Mech_Polychoron.tools.right_fist.label>
+	<AM_Mech_Polychoron.tools.right_fist.labelNoLocation>кулак</AM_Mech_Polychoron.tools.right_fist.labelNoLocation>
+	<AM_Mech_PristineAssembler.description>Автоматизированная мобильная механоидная фабрика. Ассемблер предназначен для эффективного преобразования энергии в материю. Используя свою усовершенствованную систему молекулярной сборки, он может с поразительной точностью преобразовывать различные формы энергии в пригодные для использования материалы. Этот конкретный ассемблер не требует потребления органических веществ для облегчения преобразования, поскольку он совместим со стандартными перезарядными устройствами для мехов.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Случайным образом каждые 24 часа Ассемблер будет производить 10 единиц: сталь, золото, уран, пласталь, серебро, го-сок, чешуйки, яйо, шоколад, синтетическую нить, ткань, нефрит, ткань Девилстранда, шерсть Муффало, толстую кожу, взрывчатые снаряды, промышленную медицину, нейтроамин, химическое топливо или компоненты.</AM_Mech_PristineAssembler.description>
+	<AM_Mech_PristineAssembler.label>чистый ассемблер</AM_Mech_PristineAssembler.label>
+	<!-- EN: head -->
+	<AM_Mech_PristineAssembler.tools.head.label>голова</AM_Mech_PristineAssembler.tools.head.label>
+	<AM_Mech_PristineSlurrypede.description>Хотя такое случается редко, механоиды порой захватывают пленников, и слиррипед служит им средством снабжения пищей. Этот модифицированный биомеханоид извлекает энергию из обычных зарядных устройств для механоидов и перерабатывает неорганическое вещество в однородную органическую жижу. Она пригодна в пищу плотоядным и всеядным животным, но почти не усваивается травоядными.</AM_Mech_PristineSlurrypede.description>
+	<AM_Mech_PristineSlurrypede.label>безупречный слиррипед</AM_Mech_PristineSlurrypede.label>
+	<!-- EN: head -->
+	<AM_Mech_PristineSlurrypede.tools.head.label>голова</AM_Mech_PristineSlurrypede.tools.head.label>
+	<AM_Mech_Sagittarius.description>Стрелец — гуманоидный механоид, оснащенный мощной пушкой Тесла, грозным энергетическим оружием, предназначенным для обрушивания на цели каскада электромагнитной энергии. Способен генерировать взрыв энергии ЭМИ, который может оглушить и вывести из строя механоидов одним выстрелом. В то же время он высвобождает обжигающую стрелу электрической энергии, которая может прожечь органические цели, оставив их тлеющими и уязвимыми.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Если оружие Стрельца контролируется игроком, оно не будет автоматически нацеливаться на врагов, поскольку игра не считает, что урон от ЭМИ действителен против мясистых целей. Обязательно составьте их и выберите их цели.</AM_Mech_Sagittarius.description>
+	<AM_Mech_Sagittarius.label>Стрелец</AM_Mech_Sagittarius.label>
+	<!-- EN: head -->
+	<AM_Mech_Sagittarius.tools.head.label>голова</AM_Mech_Sagittarius.tools.head.label>
+	<!-- EN: left fist -->
+	<AM_Mech_Sagittarius.tools.left_fist.label>левый кулак</AM_Mech_Sagittarius.tools.left_fist.label>
+	<!-- EN: right fist -->
+	<AM_Mech_Sagittarius.tools.right_fist.label>правый кулак</AM_Mech_Sagittarius.tools.right_fist.label>
+	<AM_Mech_TurboCleaner.description>По сути, это очиститель, установленный на двух небольших турбинных двигателях с гиростабилизацией. Турбоочиститель парит над местностью, используя вакуумную насадку для всасывания грязи и другого мусора. Абсолютно бесполезен в бою.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Парит над местностью, игнорируя затраты на перемещение по местности.</AM_Mech_TurboCleaner.description>
+	<AM_Mech_TurboCleaner.label>турбоклинер</AM_Mech_TurboCleaner.label>
+	<!-- EN: head -->
+	<AM_Mech_TurboCleaner.tools.head-0.label>голова</AM_Mech_TurboCleaner.tools.head-0.label>
+	<AM_Mech_TurboCleaner.tools.head-1.label>голова</AM_Mech_TurboCleaner.tools.head-1.label>
+	<AM_MechanoidGunRotaryNeedle.description>Универсальное оружие, способное стрелять непрерывным потоком игольчатых снарядов. Его вращающийся ствол позволяет вести непрерывный огонь, что делает его эффективным против толп врагов. Несмотря на то, что роторному игольчатому пистолету не хватает точной точности, как у его однозарядного аналога, он с лихвой компенсирует это высокой скорострельностью и способностью подавлять большие площади.</AM_MechanoidGunRotaryNeedle.description>
+	<AM_MechanoidGunRotaryNeedle.label>вращающийся игольчатый пусковой механизм</AM_MechanoidGunRotaryNeedle.label>
+	<!-- EN: barrel -->
+	<AM_MechanoidGunRotaryNeedle.tools.barrel.label>ствол</AM_MechanoidGunRotaryNeedle.tools.barrel.label>
+	<!-- EN: rotary needle launcher -->
+	<AM_MechanoidGunRotaryNeedle.verbs.Verb_Shoot.label>роторный игольчатый пускатель</AM_MechanoidGunRotaryNeedle.verbs.Verb_Shoot.label>
+	<AM_MechanoidMortar.description>Небольшой механический миномет, стреляющий канистрами со взрывчаткой.</AM_MechanoidMortar.description>
+	<AM_MechanoidMortar.label>миномёт</AM_MechanoidMortar.label>
+	<!-- EN: barrel -->
+	<AM_MechanoidMortar.tools.barrel.label>ствол</AM_MechanoidMortar.tools.barrel.label>
+	<!-- EN: mortar -->
+	<AM_MechanoidMortar.verbs.Verb_Shoot.label>миномёт</AM_MechanoidMortar.verbs.Verb_Shoot.label>
+	<AM_Phalanx.description>Огромный механоид, основанный на строении тела жука-носорога. За пласталевым панцирем «Фаланги» скрывается очень мощный криогенный двигатель, способный постоянно производить уплотненные гранулы переохлажденного газа. Они стреляют из отверстия в голове механоида.\n\nЭто криооружие имеет очень малую дальность действия, но оно может быть очень опасным для существ, подверженных обморожению.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Взорвется в случае смерти, нанеся 10 ед. урона от обморожения в радиусе 2,9 плитки.\n\nЕсли с помощью опций мода отключить спавн, они будут заменены пикинерами.</AM_Phalanx.description>
+	<AM_Phalanx.label>фаланга</AM_Phalanx.label>
+	<!-- EN: head -->
+	<AM_Phalanx.tools.head.label>голова</AM_Phalanx.tools.head.label>
+	<AM_PristineStrider.description>Безупречный страйдер — более совершенная, выращенная механитами версия автострайдера. Он отличается большой грузоподъёмностью, поэтому отлично подходит для долгих караванных переходов. Поселенцы также могут ездить на нём верхом, чтобы быстрее перемещаться.</AM_PristineStrider.description>
+	<AM_PristineStrider.label>безупречный страйдер</AM_PristineStrider.label>
+	<!-- EN: head -->
+	<AM_PristineStrider.tools.head.label>голова</AM_PristineStrider.tools.head.label>
+	<AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.activateDescString>Изучить чип квантовой матрицы.</AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+	<AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.activateLabelString>Изучить...</AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
+	<AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.completedLetter>Изучив чип квантовой матрицы, {PAWN_labelShort} получает озарение, необходимое для исследования {RESEARCH}.</AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+	<AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Чип изучен: открыто исследование {RESEARCH}</AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+	<AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Выберите, кто должен исследовать чип</AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
+	<AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.inspectString>Может быть исследован колонистом.</AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.inspectString>
+	<AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.jobString>Изучение чипа квантовой матрицы</AM_QuantumMatrixChip.comps.CompAnalyzableUnlockResearch.jobString>
+	<AM_QuantumMatrixChip.description>Механоидный микроорган квантовой перестройки. Необходимо производить определенные продвинутые механоиды и оборудование.\n\nМеханитор может изучить этот чип, чтобы разблокировать более высокие уровни исследований в области мехтехнологий. Выпадает с Апоптоза.</AM_QuantumMatrixChip.description>
+	<AM_QuantumMatrixChip.label>квантовый матричный чип (уровень 6)</AM_QuantumMatrixChip.label>
+	<AM_Siegebreaker.description>Осадный разрушитель — особенно опасный механоид в форме танка. Вооруженные осадной пушкой, стреляющей разрывными снарядами, они могут обнаружить присутствие противника на расстоянии сотен метров, действуя как безжалостное осадное оружие, способное уничтожить даже самую сильную оборону. Их движение невероятно медленное, а перезарядка их пушек занимает очень много времени, но в большинстве случаев их следует рассматривать как приоритетные цели.\n\n&lt;color=#E5E54C&gt;Эффект игрового процесса:&lt;/color&gt; Осадные разрушители ведут огонь с чрезвычайно большого расстояния, но им нужна прямая видимость, чтобы их можно было обмануть в ближнем бою, где их пушки по большей части бесполезны. Если с помощью опций мода отключено появление, они будут заменены многоножками-стрелками.</AM_Siegebreaker.description>
+	<AM_Siegebreaker.label>осадный разрушитель</AM_Siegebreaker.label>
+	<!-- EN: head -->
+	<AM_Siegebreaker.tools.head.label>голова</AM_Siegebreaker.tools.head.label>
+	<AM_SiegebreakerTurret.description>Огромная турель, стреляющая взрывными боеголовками.</AM_SiegebreakerTurret.description>
+	<AM_SiegebreakerTurret.label>осадная башня</AM_SiegebreakerTurret.label>
+	<!-- EN: barrel -->
+	<AM_SiegebreakerTurret.tools.barrel.label>ствол</AM_SiegebreakerTurret.tools.barrel.label>
+	<!-- EN: siege turret -->
+	<AM_SiegebreakerTurret.verbs.Verb_Shoot.label>осадная турель</AM_SiegebreakerTurret.verbs.Verb_Shoot.label>
+	<AM_Siegemelter.description>Осадный плавитель — модификация осадного разрушителя, вооружённая мощным огнемётом. Он движется очень медленно, но его дальнобойная осадная турель делает его приоритетной целью почти в любой стычке.</AM_Siegemelter.description>
+	<AM_Siegemelter.label>осадный плавитель</AM_Siegemelter.label>
+	<!-- EN: head -->
+	<AM_Siegemelter.tools.head.label>голова</AM_Siegemelter.tools.head.label>
+	<AM_SiegemelterTurret.description>Гигантский огнемет, установленный на шасси осадного разрушителя. Его огонь достигает невероятно высоких температур.</AM_SiegemelterTurret.description>
+	<AM_SiegemelterTurret.label>осадный огнемет</AM_SiegemelterTurret.label>
+	<!-- EN: barrel -->
+	<AM_SiegemelterTurret.tools.barrel.label>ствол</AM_SiegemelterTurret.tools.barrel.label>
+	<!-- EN: siegemelter flamethrower -->
+	<AM_SiegemelterTurret.verbs.Verb_Shoot.label>осадный огнемёт</AM_SiegemelterTurret.verbs.Verb_Shoot.label>
+	<AM_Starfire.description>Механоид «Старфайр» — это массивная машина, похожая на танк, оснащенная мощной пушкой, стреляющей очень медленно движущимися нестабильными сингулярностями. Эти сингулярности генерируются сложным термоядерным реактором в сердце машины, который направляет и усиливает энергию близлежащих звезд через микроскопические шлюзы. При выстреле сингулярности высвобождают разрушительное количество энергии, способной уничтожить целые строения одним взрывом, а также создавать вторичные энергетические разряды, которые направляются к ближайшим целям. Старфайр тяжело бронирован и оснащён усовершенствованными системами наведения, которые позволяют ему нести разрушение с большого расстояния. Однако из-за высоких энергетических потребностей сингулярностей «Старфайр» используется только в самых экстремальных ситуациях, когда его разрушительная сила необходима, чтобы переломить ход битвы.</AM_Starfire.description>
+	<AM_Starfire.label>старфайр</AM_Starfire.label>
+	<!-- EN: head -->
+	<AM_Starfire.tools.head.label>голова</AM_Starfire.tools.head.label>
+	<AM_StarfireTurret.description>Гигантская пушка, установленная на шасси осадного разрушителя. Он выпускает медленно движущуюся нестабильную сингулярность, которая при ударе уничтожает все, к чему прикасается.</AM_StarfireTurret.description>
+	<AM_StarfireTurret.label>пушка «Старфайр»</AM_StarfireTurret.label>
+	<!-- EN: barrel -->
+	<AM_StarfireTurret.tools.barrel.label>ствол</AM_StarfireTurret.tools.barrel.label>
+	<!-- EN: starfire cannon -->
+	<AM_StarfireTurret.verbs.Verb_Shoot.label>звёздная пушка</AM_StarfireTurret.verbs.Verb_Shoot.label>
+	<AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.activateDescString>Изучить чип звездной обработки.</AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+	<AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.activateLabelString>Изучить...</AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
+	<AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.completedLetter>Изучив чип звездной обработки, {PAWN_labelShort} получает озарение, необходимое для исследования {RESEARCH}.</AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+	<AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Чип изучен: открыто исследование {RESEARCH}</AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+	<AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Выберите, кто должен исследовать чип</AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
+	<AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.inspectString>Может быть исследован колонистом.</AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.inspectString>
+	<AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.jobString>Изучение чипа звездной обработки</AM_StellarProcessingChip.comps.CompAnalyzableUnlockResearch.jobString>
+	<AM_StellarProcessingChip.description>Механоидный микроорган, фокусирующий каналы пустотной связи. Необходимо производить определенные современные виды механоидов и оборудования.\n\nМеханитор может изучить этот чип, чтобы разблокировать более высокие уровни исследований в области мехтехнологий. Выпадает из Военной Императрицы.</AM_StellarProcessingChip.description>
+	<AM_StellarProcessingChip.label>чип звёздной обработки (уровень 5)</AM_StellarProcessingChip.label>
+	<AM_TeslaGun.description>Устрашающее энергетическое оружие, предназначенное для обрушивания на цель каскада электромагнитной энергии. Способен генерировать взрыв энергии ЭМИ, который может оглушить и вывести из строя механоидов одним выстрелом. В то же время он высвобождает обжигающую стрелу электрической энергии, которая может прожечь органические цели, оставив их тлеющими и уязвимыми.</AM_TeslaGun.description>
+	<AM_TeslaGun.label>цепная тесла-пушка</AM_TeslaGun.label>
+	<!-- EN: barrel -->
+	<AM_TeslaGun.tools.barrel.label>ствол</AM_TeslaGun.tools.barrel.label>
+	<!-- EN: chain tesla gun -->
+	<AM_TeslaGun.verbs.Verb_Shoot.label>цепная тесла-пушка</AM_TeslaGun.verbs.Verb_Shoot.label>
+	<AM_VoidlinkPack.description>Ранец с ретранслятором пустотной связи, открывающим доступ к огромным массивам данных в механоидной сети пустотной связи этой системы. Он может значительно увеличить максимальную общую пропускную способность механитора.</AM_VoidlinkPack.description>
+	<AM_VoidlinkPack.label>ранец пустотной связи</AM_VoidlinkPack.label>
+	<AM_WarEmpress.description>Сверхтяжёлый мех со встроенным гестатором. Получив достаточно ресурсов, Императрица войны выращивает внутри своего массивного панциря стаи небольших штурмовых мехов и выпускает их прямо в бой. Императрица вооружена крайне опасной дальнобойной снайперской турелью, но ещё страшнее её острые рвущие когти, которыми она яростно разрывает цели вблизи.</AM_WarEmpress.description>
+	<AM_WarEmpress.label>военная императрица</AM_WarEmpress.label>
+	<!-- EN: head -->
+	<AM_WarEmpress.tools.head.label>голова</AM_WarEmpress.tools.head.label>
+	<!-- EN: left rending claws -->
+	<AM_WarEmpress.tools.left_rending_claws.label>левые рвущие когти</AM_WarEmpress.tools.left_rending_claws.label>
+	<!-- EN: right rending claws -->
+	<AM_WarEmpress.tools.right_rending_claws.label>правые рвущие когти</AM_WarEmpress.tools.right_rending_claws.label>
+	<!-- EN: Summon war empress threat -->
+	<AM_WarEmpressMechlinkBooster.comps.CompUsable.useLabel>Призвать угрозу war empress</AM_WarEmpressMechlinkBooster.comps.CompUsable.useLabel>
+	<AM_WarEmpressMechlinkBooster.description>Сигнальное устройство мехбанда, подключающееся к сети ретрансляционных станций по всей системе. Эти станции, известные как ретрансляторы пустотной связи, используют подпространственную связь для передачи сообщений почти со скоростью света, что позволяет поддерживать контакт на огромных расстояниях. Активация устройства привлекает Военную императрицу вместе с её эскортом. Если вам удастся её победить, вы сможете извлечь особые технологии из её останков. Импульс выжигает ретранслятор, поэтому здание можно использовать только один раз.</AM_WarEmpressMechlinkBooster.description>
+	<AM_WarEmpressMechlinkBooster.label>ретранслятор пустотной связи (уровень 5)</AM_WarEmpressMechlinkBooster.label>
+</LanguageData>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Automatically add refill buildings to scenarios -->
+	<PA_AddRefillBuildingsToScenarios>Автоматически добавлять перезарядные здания в сценарии</PA_AddRefillBuildingsToScenarios>
+	<!-- EN: Scenarios that start you with ranged weapons also give you one uninstalled refill building for each ammo type those weapons use. -->
+	<PA_AddRefillBuildingsToScenariosDesc>Сценарии, с которых вы начинаете с дальнобойным оружием, также дают одно неустановленное перезарядное здание на каждый тип боеприпасов этого оружия.</PA_AddRefillBuildingsToScenariosDesc>
+	<!-- EN: Cannot refill: ammunition is already full. -->
+	<PA_AmmoAlreadyFull>Нельзя перезаправить: боеприпасы уже полны.</PA_AmmoAlreadyFull>
+	<!-- EN: Cannot refill: refill building is out of refills. -->
+	<PA_AmmoBoxOutOfAmmo>Нельзя перезаправить: у перезарядного здания нет перезаправок.</PA_AmmoBoxOutOfAmmo>
+	<!-- EN: {0} / {1} -->
+	<PA_AmmoFraction>{0} / {1}</PA_AmmoFraction>
+	<!-- EN: Ammo: {0} / {1} Auto reload threshold: {2}% -->
+	<PA_AmmoGizmoTooltip>Боеприпасы: {0} / {1} Порог автоперезарядки: {2}%</PA_AmmoGizmoTooltip>
+	<!-- EN: Ammo: {0} / {1} -->
+	<PA_AmmoRemaining>Боеприпасы: {0} / {1}</PA_AmmoRemaining>
+	<!-- EN: ammo -->
+	<PA_AmmoType_Ammo>боеприпасы</PA_AmmoType_Ammo>
+	<!-- EN: arrow -->
+	<PA_AmmoType_Arrow>стрелы</PA_AmmoType_Arrow>
+	<!-- EN: charge -->
+	<PA_AmmoType_Charge>заряды</PA_AmmoType_Charge>
+	<!-- EN: Chance for animal NPCs to spawn with an arrow refill: {0}% -->
+	<PA_AnimalRefillChance>Шанс, что животные NPC заспавнятся с перезаправкой стрел: {0}%</PA_AnimalRefillChance>
+	<!-- EN: Chance for archotech faction NPCs to spawn with a charge refill: {0}% -->
+	<PA_ArchotechRefillChance>Шанс, что NPC архотех-фракций заспавнятся с перезаправкой зарядов: {0}%</PA_ArchotechRefillChance>
+	<!-- EN: Automatically use refill packs -->
+	<PA_AutoRefillWithConsumable>Автоматически использовать упаковки перезаправок</PA_AutoRefillWithConsumable>
+	<!-- EN: Automatically reload inventory weapons -->
+	<PA_AutoReloadInventoryWeapons>Автоматически перезаряжать оружие в инвентаре</PA_AutoReloadInventoryWeapons>
+	<!-- EN: When enabled, pawns will automatically reload weapons in their inventory when their ammo falls below the weapon's reload threshold. -->
+	<PA_AutoReloadInventoryWeaponsDesc>Когда включено, пешки будут автоматически перезаряжать оружие в инвентаре, когда боеприпасов станет ниже порога перезарядки оружия.</PA_AutoReloadInventoryWeaponsDesc>
+	<!-- EN: Baseline maximum ammunition carry: {0} -->
+	<PA_BaselineMaxAmmo>Базовый максимум носимых боеприпасов: {0}</PA_BaselineMaxAmmo>
+	<!-- EN: Ranged AI pawns can bring backup weapons -->
+	<PA_CanAIPawnsBringBackupWeapons>Дальнобойные AI-пешки могут приносить запасное оружие</PA_CanAIPawnsBringBackupWeapons>
+	<!-- EN: Ranged AI pawns that run out of ammo can scavenge for weapons nearby -->
+	<PA_CanAIPawnsScavengeForWeapons>Дальнобойные AI-пешки, оставшиеся без боеприпасов, могут обыскивать оружие рядом</PA_CanAIPawnsScavengeForWeapons>
+	<!-- EN: Enable mod -->
+	<PA_EnableMod>Включить мод</PA_EnableMod>
+	<!-- EN: When off, the ammunition system is switched off: weapons fire without using ammo, the ammo gizmo and Assign tab column are hidden, NPCs stop spawning with refills, traders stop stocking them, and the recharger buildings and refill recipes disappear. Existing refill items and built rechargers are left in place. -->
+	<PA_EnableModDesc>Когда выключено, система боеприпасов отключается: оружие стреляет без расхода боеприпасов, гизмо боеприпасов и колонка вкладки «Назначения» скрыты, NPC перестают спавниться с перезаправками, торговцы перестают их везти, а здания перезарядки и рецепты перезаправок исчезают. Существующие предметы перезаправок и построенные перезарядники остаются на месте.</PA_EnableModDesc>
+	<!-- EN: Order colonist to reload ammunition at the nearest recharger building. -->
+	<PA_ForceReloadDesc>Приказать колонисту перезарядить боеприпасы у ближайшего перезарядного здания.</PA_ForceReloadDesc>
+	<!-- EN: Cannot refill: incompatible weapon type. -->
+	<PA_IncompatibleWeapon>Нельзя перезаправить: несовместимый тип оружия.</PA_IncompatibleWeapon>
+	<!-- EN: Chance for industrial faction NPCs to spawn with an ammo refill: {0}% -->
+	<PA_IndustrialRefillChance>Шанс, что NPC индустриальных фракций заспавнятся с перезаправкой боеприпасов: {0}%</PA_IndustrialRefillChance>
+	<!-- EN: Chance for medieval faction NPCs to spawn with an arrow refill: {0}% -->
+	<PA_MedievalRefillChance>Шанс, что NPC средневековых фракций заспавнятся с перезаправкой стрел: {0}%</PA_MedievalRefillChance>
+	<!-- EN: out of ammo -->
+	<PA_MoteOutOfAmmo>нет боеприпасов</PA_MoteOutOfAmmo>
+	<!-- EN: Chance for neolithic faction NPCs to spawn with an arrow refill: {0}% -->
+	<PA_NeolithicRefillChance>Шанс, что NPC неолитических фракций заспавнятся с перезаправкой стрел: {0}%</PA_NeolithicRefillChance>
+	<!-- EN: Cannot refill: no unreserved {0} refill building found. -->
+	<PA_NoRechargerAvailable>Нельзя перезаправить: не найдено незарезервированное перезарядное здание {0}.</PA_NoRechargerAvailable>
+	<!-- EN: Only colonists use ammo -->
+	<PA_OnlyColonistsUseAmmo>Только колонисты используют боеприпасы</PA_OnlyColonistsUseAmmo>
+	<!-- EN: If enabled, non-colonists will not need ammunition to shoot. -->
+	<PA_OnlyColonistsUseAmmoDesc>Если включено, не-колонистам не понадобятся боеприпасы для стрельбы.</PA_OnlyColonistsUseAmmoDesc>
+	<!-- EN: Cannot refill: refill building is already in use. -->
+	<PA_RechargerInUse>Нельзя перезаправить: перезарядное здание уже используется.</PA_RechargerInUse>
+	<!-- EN: Cannot refill: recharger is not powered. -->
+	<PA_RechargerUnpowered>Нельзя перезаправить: перезарядник не запитан.</PA_RechargerUnpowered>
+	<!-- EN: Refill buildings have infinite refills -->
+	<PA_RefillBuildingsAreInfinite>У перезарядных зданий бесконечные перезаправки</PA_RefillBuildingsAreInfinite>
+	<!-- EN: If disabled, refill buildings have limited amount of refills, and need to be restocked using craftable refill packs of the corresponding ammo type. -->
+	<PA_RefillBuildingsAreInfiniteDesc>Если отключено, у перезарядных зданий ограниченное количество перезаправок, и их нужно пополнять крафтящимися упаковками перезаправок соответствующего типа боеприпасов.</PA_RefillBuildingsAreInfiniteDesc>
+	<!-- EN: Refill ammo -->
+	<PA_RefillWithConsumable>Перезаправить боеприпасы</PA_RefillWithConsumable>
+	<!-- EN: Consume 1 {0} to instantly refill ammunition to maximum. -->
+	<PA_RefillWithConsumableDesc>Потребть 1 {0}, чтобы мгновенно перезаправить боеприпасы до максимума.</PA_RefillWithConsumableDesc>
+	<!-- EN: Refill {0} -->
+	<PA_ReloadWeaponAtBuilding>Перезаправить {0}</PA_ReloadWeaponAtBuilding>
+	<!-- EN: scavenging corpse of {0}. -->
+	<PA_ReportEquipFromCorpse>обыскивает труп {0}.</PA_ReportEquipFromCorpse>
+	<!-- EN: refilling at {0}. -->
+	<PA_ReportReloadingAtBuilding>перезаправляет у {0}.</PA_ReportReloadingAtBuilding>
+	<!-- EN: Automatically scale ammo maximum by burstShotCount -->
+	<PA_ScaleMaxAmmoByBurstShotCount>Автоматически масштабировать максимум боеприпасов по burstShotCount</PA_ScaleMaxAmmoByBurstShotCount>
+	<!-- EN: Weapons that fire bursts get extra maximum ammo: one extra baseline amount per shot beyond the first, counting up to 10 shots. Weapons with a set maxAmmo are not affected. -->
+	<PA_ScaleMaxAmmoByBurstShotCountDesc>Оружие с очередями получает дополнительный максимум боеприпасов: одна дополнительная базовая порция за выстрел сверх первого, считая до 10 выстрелов. Оружие с заданным maxAmmo не затрагивается.</PA_ScaleMaxAmmoByBurstShotCountDesc>
+	<!-- EN: Show ammunition gizmo only while drafted -->
+	<PA_ShowOnlyDrafted>Показывать гизмо боеприпасов только при призыве</PA_ShowOnlyDrafted>
+	<!-- EN: Chance for spacer faction NPCs to spawn with a charge refill: {0}% -->
+	<PA_SpacerRefillChance>Шанс, что NPC космических фракций заспавнятся с перезаправкой зарядов: {0}%</PA_SpacerRefillChance>
+	<!-- EN: Refills carried by spawned non-player pawns -->
+	<PA_SpawnRefillHeader>Перезаправки у заспавненных неигровых пешек</PA_SpawnRefillHeader>
+	<!-- EN: Chance for ultra faction NPCs to spawn with a charge refill: {0}% -->
+	<PA_UltraRefillChance>Шанс, что NPC ультра-фракций заспавнятся с перезаправкой зарядов: {0}%</PA_UltraRefillChance>
+	<!-- EN: Weapon chargers have infinite refills -->
+	<PA_WeaponChargersAreInfinite>У зарядников оружия бесконечные перезаправки</PA_WeaponChargersAreInfinite>
+</LanguageData>

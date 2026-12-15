@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: The saved parking position is on a different map. -->
+	<ParkingController_DifferentMap>Сохранённая позиция парковки на другой карте.</ParkingController_DifferentMap>
+	<!-- EN: No boarding vehicle found for parking destination. -->
+	<ParkingController_NoBoardingVehicle>Не найден подъезжающий транспорт для пункта парковки.</ParkingController_NoBoardingVehicle>
+	<!-- EN: No vehicle enter spot found. -->
+	<ParkingController_NoEnterSpot>Не найдено места посадки в транспорт.</ParkingController_NoEnterSpot>
+	<!-- EN: No parking position has been saved. -->
+	<ParkingController_NoSaved>Позиция парковки не сохранена.</ParkingController_NoSaved>
+	<!-- EN: The vehicle must be drafted to use the parking feature. -->
+	<ParkingController_NotDrafted>Транспорт должен быть призван, чтобы использовать функцию парковки.</ParkingController_NotDrafted>
+	<!-- EN: The saved parking position is blocked. -->
+	<ParkingController_PositionBlocked>Сохранённая позиция парковки заблокирована.</ParkingController_PositionBlocked>
+	<!-- EN: The parking position has been clear. -->
+	<ParkingController_Reset>Позиция парковки очищена.</ParkingController_Reset>
+	<!-- EN: Parking position saved. -->
+	<ParkingController_Saved>Позиция парковки сохранена.</ParkingController_Saved>
+	<!-- EN: Cannot park while turrets are deployed. -->
+	<ParkingController_TurretsDeployed>Нельзя парковать при развёрнутых турелях.</ParkingController_TurretsDeployed>
+	<!-- EN: Parking is disabled for this vehicle type. -->
+	<ParkingController_UnsupportedVehicle>Парковка для этого типа транспорта отключена.</ParkingController_UnsupportedVehicle>
+	<!-- EN: VehicleMapFramework is not loaded. -->
+	<ParkingController_VMFNotLoaded>VehicleMapFramework не загружен.</ParkingController_VMFNotLoaded>
+	<!-- EN: Move the vehicle to the saved parking position. -->
+	<ParkingGizmo_MoveDesc>Переместить транспорт к сохранённой позиции парковки.</ParkingGizmo_MoveDesc>
+	<!-- EN: Go Park -->
+	<ParkingGizmo_MoveLabel>Ехать парковаться</ParkingGizmo_MoveLabel>
+	<!-- EN: Parking options -->
+	<ParkingGizmo_OptionsTooltip>Опции парковки</ParkingGizmo_OptionsTooltip>
+	<!-- EN: Clear saved parking position. -->
+	<ParkingGizmo_ResetOption>Очистить сохранённую позицию парковки.</ParkingGizmo_ResetOption>
+	<!-- EN: Save the current position as the parking position. -->
+	<ParkingGizmo_SaveDesc>Сохранить текущую позицию как позицию парковки.</ParkingGizmo_SaveDesc>
+	<!-- EN: Set Park -->
+	<ParkingGizmo_SaveLabel>Задать парковку</ParkingGizmo_SaveLabel>
+	<!-- EN: Save parking position. -->
+	<ParkingGizmo_SaveOption>Сохранить позицию парковки.</ParkingGizmo_SaveOption>
+	<!-- EN: The vehicle is already auto-parking. -->
+	<VAP_API_AlreadyParking>Транспорт уже автопаркуется.</VAP_API_AlreadyParking>
+	<!-- EN: The Vehicle Auto Parking controller is unavailable. -->
+	<VAP_API_ControllerUnavailable>Контроллер автопарковки транспорта недоступен.</VAP_API_ControllerUnavailable>
+	<!-- EN: The vehicle did not accept the auto-parking job. -->
+	<VAP_API_JobRejected>Транспорт не принял работу автопарковки.</VAP_API_JobRejected>
+	<!-- EN: No vehicle was provided. -->
+	<VAP_API_VehicleNull>Транспорт не предоставлен.</VAP_API_VehicleNull>
+	<!-- EN: The aircraft already has a runway reservation. -->
+	<VAP_AircraftAPI_AlreadyInProgress>У самолёта уже есть резервирование полосы.</VAP_AircraftAPI_AlreadyInProgress>
+	<!-- EN: The aircraft's engine cannot be started. -->
+	<VAP_AircraftAPI_CannotStartEngine>Двигатель самолёта не может запуститься.</VAP_AircraftAPI_CannotStartEngine>
+	<!-- EN: The aircraft cannot taxi. -->
+	<VAP_AircraftAPI_CannotTaxi>Самолёт не может рулить.</VAP_AircraftAPI_CannotTaxi>
+	<!-- EN: The destination map is unavailable for landing. -->
+	<VAP_AircraftAPI_DestinationUnavailable>Карта назначения недоступна для посадки.</VAP_AircraftAPI_DestinationUnavailable>
+	<!-- EN: The arrival action is missing or does not match this flight. -->
+	<VAP_AircraftAPI_InvalidArrivalAction>Действие прибытия отсутствует или не совпадает с этим полётом.</VAP_AircraftAPI_InvalidArrivalAction>
+	<!-- EN: The flight path contains an invalid or unreachable destination. -->
+	<VAP_AircraftAPI_InvalidDestination>Путь полёта содержит недопустимый или недостижимый пункт назначения.</VAP_AircraftAPI_InvalidDestination>
+	<!-- EN: The aircraft did not accept the runway departure job. -->
+	<VAP_AircraftAPI_JobRejected>Самолёт не принял работу вылета с полосы.</VAP_AircraftAPI_JobRejected>
+	<!-- EN: Not enough crew -->
+	<VAP_AircraftAPI_NotEnoughOperators>Недостаточно экипажа</VAP_AircraftAPI_NotEnoughOperators>
+	<!-- EN: The aircraft must be on a map to take off. -->
+	<VAP_AircraftAPI_VehicleNotSpawned>Самолёт должен быть на карте, чтобы взлететь.</VAP_AircraftAPI_VehicleNotSpawned>
+	<!-- EN: All parking information has been reset. -->
+	<VAP_AllParkingReset>Вся информация о парковке сброшена.</VAP_AllParkingReset>
+	<!-- EN: Automatically reloads the vehicle's turrets upon parking. -->
+	<VAP_AutoReloadTurrets_Description>Автоматически перезаряжает турели транспорта при парковке.</VAP_AutoReloadTurrets_Description>
+	<!-- EN: Auto Reload Turrets -->
+	<VAP_AutoReloadTurrets_Label>Автоперезарядка турелей</VAP_AutoReloadTurrets_Label>
+	<!-- EN: Automatically resets the turret's angles upon parking. -->
+	<VAP_AutoResetTurretAngles_Description>Автоматически сбрасывает углы турелей при парковке.</VAP_AutoResetTurretAngles_Description>
+	<!-- EN: Auto Reset Turret Angles -->
+	<VAP_AutoResetTurretAngles_Label>Автосброс углов турелей</VAP_AutoResetTurretAngles_Label>
+	<!-- EN: Automatically turns off the vehicle's engine after parking. -->
+	<VAP_AutoTurnOffEngine_Description>Автоматически выключает двигатель транспорта после парковки.</VAP_AutoTurnOffEngine_Description>
+	<!-- EN: Auto Turn Off Engine After Parking -->
+	<VAP_AutoTurnOffEngine_Label>Автовыключение двигателя после парковки</VAP_AutoTurnOffEngine_Label>
+	<!-- EN: Automatically unloads all cargo after parking is completed when returning from a caravan. -->
+	<VAP_AutoUnloadCargo_Description>Автоматически выгружает весь груз после завершения парковки при возвращении из каравана.</VAP_AutoUnloadCargo_Description>
+	<!-- EN: Auto Unload Cargo After Parking -->
+	<VAP_AutoUnloadCargo_Label>Автовыгрузка груза после парковки</VAP_AutoUnloadCargo_Label>
+	<!-- EN: Automatically unloads all boarded pawns after parking. -->
+	<VAP_AutoUnloadPawns_Description>Автоматически выгружает всех севших пешек после парковки.</VAP_AutoUnloadPawns_Description>
+	<!-- EN: Auto Unload Pawns After Parking -->
+	<VAP_AutoUnloadPawns_Label>Автовыгрузка пешек после парковки</VAP_AutoUnloadPawns_Label>
+	<!-- EN: Caravan Settings -->
+	<VAP_CaravanSettings_Label>Настройки каравана</VAP_CaravanSettings_Label>
+	<!-- EN: Override -->
+	<VAP_Column_Override>Переопределение</VAP_Column_Override>
+	<!-- EN: Result -->
+	<VAP_Column_Result>Результат</VAP_Column_Result>
+	<!-- EN: Speed -->
+	<VAP_Column_Speed>Скорость</VAP_Column_Speed>
+	<!-- EN: Vehicle -->
+	<VAP_Column_Vehicle>Транспорт</VAP_Column_Vehicle>
+	<!-- EN: Automatically starts parking when the VehicleCaravan returns to the colony's local map. -->
+	<VAP_EnableAutoParkingOnCaravanArrival_Description>Автоматически начинает парковку, когда VehicleCaravan возвращается на локальную карту колонии.</VAP_EnableAutoParkingOnCaravanArrival_Description>
+	<!-- EN: Enable Automatic Parking on Caravan Arrival -->
+	<VAP_EnableAutoParkingOnCaravanArrival_Label>Включить автопарковку по прибытии каравана</VAP_EnableAutoParkingOnCaravanArrival_Label>
+	<!-- EN: Aligns the trailer's orientation with the tractor upon parking. -->
+	<VAP_EnableTrailerAlignment_Description>Выравнивает ориентацию прицепа с тягачом при парковке.</VAP_EnableTrailerAlignment_Description>
+	<!-- EN: Enable Trailer Alignment with Tractor -->
+	<VAP_EnableTrailerAlignment_Label>Включить выравнивание прицепа с тягачом</VAP_EnableTrailerAlignment_Label>
+	<!-- EN: Land on runway and park -->
+	<VAP_Land>Сесть на полосу и запарковаться</VAP_Land>
+	<!-- EN: Q / E: Switch landing approach -->
+	<VAP_LandingModeHint>Q / E: Сменить заход на посадку</VAP_LandingModeHint>
+	<!-- EN: Take off from runway -->
+	<VAP_Launch>Взлететь с полосы</VAP_Launch>
+	<!-- EN: Choose a destination and taxi to an available runway for departure. -->
+	<VAP_LaunchDesc>Выберите пункт и рулите к доступной полосе для вылета.</VAP_LaunchDesc>
+	<!-- EN: Reset All Parking Info -->
+	<VAP_ManualInitialization>Сбросить всю информацию о парковке</VAP_ManualInitialization>
+	<!-- EN: Are you sure you want to reset all parking information? This action cannot be undone. -->
+	<VAP_ManualInitializationConfirm>Вы уверены, что хотите сбросить всю информацию о парковке? Это действие нельзя отменить.</VAP_ManualInitializationConfirm>
+	<!-- EN: Vehicles below this speed are disabled while their override is set to Auto. -->
+	<VAP_MinimumMoveSpeed_Description>Транспорт ниже этой скорости отключается, когда его переопределение задано как Авто.</VAP_MinimumMoveSpeed_Description>
+	<!-- EN: Minimum automatic move speed: {0} c/s -->
+	<VAP_MinimumMoveSpeed_Label>Минимальная скорость авто-движения: {0} кл./с</VAP_MinimumMoveSpeed_Label>
+	<!-- EN: No usable runway -->
+	<VAP_NoRunway>Нет пригодной полосы</VAP_NoRunway>
+	<!-- EN: No saved parking position -->
+	<VAP_NoStand>Нет сохранённой позиции парковки</VAP_NoStand>
+	<!-- EN: Auto -->
+	<VAP_Override_Auto>Авто</VAP_Override_Auto>
+	<!-- EN: Off -->
+	<VAP_Override_Off>Выкл.</VAP_Override_Off>
+	<!-- EN: On -->
+	<VAP_Override_On>Вкл.</VAP_Override_On>
+	<!-- EN: Click a runway marker to remove it, or drag a rectangle to remove all markers inside. -->
+	<VAP_RemoveRunwayDesc>Кликните маркер полосы, чтобы убрать его, или перетащите прямоугольник, чтобы убрать все маркеры внутри.</VAP_RemoveRunwayDesc>
+	<!-- EN: Remove runway -->
+	<VAP_RemoveRunwayLabel>Убрать полосу</VAP_RemoveRunwayLabel>
+	<!-- EN: Reset all vehicle overrides -->
+	<VAP_ResetVehicleOverrides>Сбросить все переопределения транспорта</VAP_ResetVehicleOverrides>
+	<!-- EN: Disabled -->
+	<VAP_Result_Disabled>Отключено</VAP_Result_Disabled>
+	<!-- EN: Enabled -->
+	<VAP_Result_Enabled>Включено</VAP_Result_Enabled>
+	<!-- EN: Additional options when RimThunder Core is active. -->
+	<VAP_RimThunderCoreIntegration_Description>Дополнительные опции, когда активен RimThunder Core.</VAP_RimThunderCoreIntegration_Description>
+	<!-- EN: RimThunder Integration -->
+	<VAP_RimThunderCoreIntegration_Label>Интеграция RimThunder</VAP_RimThunderCoreIntegration_Label>
+	<!-- EN: Aircraft take off and land facing the arrow. Taxi points along the landing centerline serve as exits. Hover over the marker and press Q or E to reverse the approach and stop at the marker. -->
+	<VAP_RunwayBothDesc>Самолёты взлетают и садятся лицом по стрелке. Рулирные точки вдоль посадочной центральной линии служат выходами. Наведите маркер и нажмите Q или E, чтобы развернуть заход и остановиться у маркера.</VAP_RunwayBothDesc>
+	<!-- EN: Runway -->
+	<VAP_RunwayBothLabel>Взлётно-посадочная полоса</VAP_RunwayBothLabel>
+	<!-- EN: Aircraft touch down here and roll in the arrow's direction. Taxi points along the landing centerline serve as exits. -->
+	<VAP_RunwayLandingDesc>Самолёты садятся здесь и катятся по направлению стрелки. Рулирные точки вдоль посадочной центральной линии служат выходами.</VAP_RunwayLandingDesc>
+	<!-- EN: Landing -->
+	<VAP_RunwayLandingLabel>Посадка</VAP_RunwayLandingLabel>
+	<!-- EN: Aircraft take off in the arrow's direction. -->
+	<VAP_RunwayTakeoffDesc>Самолёты взлетают по направлению стрелки.</VAP_RunwayTakeoffDesc>
+	<!-- EN: Takeoff -->
+	<VAP_RunwayTakeoffLabel>Взлёт</VAP_RunwayTakeoffLabel>
+	<!-- EN: Automatic Parking -->
+	<VAP_Settings_Category>Automatic Parking</VAP_Settings_Category>
+	<!-- EN: Automatic Parking Settings -->
+	<VAP_Settings_Label>Настройки Automatic Parking</VAP_Settings_Label>
+	<!-- EN: {0} c/s -->
+	<VAP_SpeedValue>{0} кл./с</VAP_SpeedValue>
+	<!-- EN: General -->
+	<VAP_Tab_General>Общее</VAP_Tab_General>
+	<!-- EN: Vehicle Support -->
+	<VAP_Tab_VehicleSupport>Поддержка транспорта</VAP_Tab_VehicleSupport>
+	<!-- EN: Right-click: Cancel -->
+	<VAP_TaxiCancelHint>Правый клик: Отмена</VAP_TaxiCancelHint>
+	<!-- EN: Drag: Delete area -->
+	<VAP_TaxiDeleteAreaHint>Перетаскивание: удалить область</VAP_TaxiDeleteAreaHint>
+	<!-- EN: Click: Delete -->
+	<VAP_TaxiDeleteClickHint>Клик: Удалить</VAP_TaxiDeleteClickHint>
+	<!-- EN: Ctrl: Delete -->
+	<VAP_TaxiDeleteHint>Ctrl: Удаление</VAP_TaxiDeleteHint>
+	<!-- EN: Q / E: Change direction -->
+	<VAP_TaxiDirectionHint>Q / E: Сменить направление</VAP_TaxiDirectionHint>
+	<!-- EN: Click: Disconnect -->
+	<VAP_TaxiDisconnectHint>Клик: Отсоединить</VAP_TaxiDisconnectHint>
+	<!-- EN: A preferred route for taxiing aircraft. -->
+	<VAP_TaxiDrawDesc>Предпочитаемый маршрут руления самолётов.</VAP_TaxiDrawDesc>
+	<!-- EN: Taxi path -->
+	<VAP_TaxiDrawLabel>Путь руления</VAP_TaxiDrawLabel>
+	<!-- EN: Shift: Move -->
+	<VAP_TaxiMoveHint>Shift: Движение</VAP_TaxiMoveHint>
+	<!-- EN: Click: Reconnect -->
+	<VAP_TaxiReconnectHint>Клик: Соединить заново</VAP_TaxiReconnectHint>
+	<!-- EN: Shift: Snap to 45° -->
+	<VAP_TaxiSnapHint>Shift: Привязка к 45°</VAP_TaxiSnapHint>
+	<!-- EN: Search -->
+	<VAP_VehicleSearch_Label>Поиск</VAP_VehicleSearch_Label>
+	<!-- EN: Vehicle Support -->
+	<VAP_VehicleSupport_Label>Поддержка транспорта</VAP_VehicleSupport_Label>
+</LanguageData>

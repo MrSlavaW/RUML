@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Apply settings -->
+	<PF_ApplySettings>Применить настройки</PF_ApplySettings>
+	<!-- EN: Capacity: {0} / {1} {INGREDIENTS} -->
+	<PF_ContainsIngredient>Ёмкость: {0} / {1} {INGREDIENTS}</PF_ContainsIngredient>
+	<!-- EN: Capacity: {0} / {1} -->
+	<PF_ContainsIngredientsGeneric>Ёмкость: {0} / {1}</PF_ContainsIngredientsGeneric>
+	<!-- EN: Capacity: {0} / {1} {PRODUCT_label} ({QUALITY}) -->
+	<PF_ContainsProduct>Ёмкость: {0} / {1} {PRODUCT_label} ({QUALITY})</PF_ContainsProduct>
+	<!-- EN: Creating {PRODUCT}{QUALITY} from {INGREDIENT}. -->
+	<PF_CreatingTooltip1>Создаётся {PRODUCT}{QUALITY} из {INGREDIENT}.</PF_CreatingTooltip1>
+	<!-- EN: Processing time: {TIME}. -->
+	<PF_CreatingTooltip2_NoQuality>Время обработки: {TIME}.</PF_CreatingTooltip2_NoQuality>
+	<!-- EN: Processing time to Awful quality: {TOAWFUL}. -->
+	<PF_CreatingTooltip2_Quality>Время обработки до качества Awful: {TOAWFUL}.</PF_CreatingTooltip2_Quality>
+	<!-- EN: Ideal running temperature: {MIN}~{MAX}. -->
+	<PF_CreatingTooltip3>Идеальная рабочая температура: {MIN}~{MAX}.</PF_CreatingTooltip3>
+	<!-- EN: Safe temperature: {MIN}~{MAX}. Spoilage rate: {PERHOUR} / degree / hr -->
+	<PF_CreatingTooltip4>Безопасная температура: {MIN}~{MAX}. Скорость порчи: {PERHOUR} / градус / ч</PF_CreatingTooltip4>
+	<!-- EN: Product is {0} spoiled. -->
+	<PF_CreatingTooltip5>Продукт испорчен на {0}.</PF_CreatingTooltip5>
+	<!-- EN: Spoiling now! Temperature is {0}! -->
+	<PF_CreatingTooltip6>Портится сейчас! Температура {0}!</PF_CreatingTooltip6>
+	<!-- EN: Reset to default -->
+	<PF_DefaultSettings>Сбросить по умолчанию</PF_DefaultSettings>
+	<!-- EN: Reset settings to default values -->
+	<PF_DefaultSettingsTooltip>Сбросить настройки к значениям по умолчанию</PF_DefaultSettingsTooltip>
+	<!-- EN: Chance processor will be destroyed when this product is retrieved -->
+	<PF_DestroyChanceTooltip>Шанс, что переработчик будет уничтожен при извлечении этого продукта</PF_DestroyChanceTooltip>
+	<!-- EN: Amount of ingredient needed for one product -->
+	<PF_EfficiencyTooltip>Количество ингредиента, нужное для одного продукта</PF_EfficiencyTooltip>
+	<!-- EN: Ingredients -->
+	<PF_FermentingItems>Ингредиенты</PF_FermentingItems>
+	<!-- EN: Finished -->
+	<PF_Finished>Готово</PF_Finished>
+	<!-- EN: Processes -->
+	<PF_ITab_ItemSelection>Процессы</PF_ITab_ItemSelection>
+	<!-- EN: Ideal -->
+	<PF_Ideal>Идеально</PF_Ideal>
+	<!-- EN: Ideal (safe) production temp -->
+	<PF_IdealSafeProductionTemperature>Идеальная (безопасная) температура производства</PF_IdealSafeProductionTemperature>
+	<!-- EN: Show ingredient icon -->
+	<PF_IngredientIcon>Показывать значок ингредиента</PF_IngredientIcon>
+	<!-- EN: Displays icons next to ingredients in the process selection inspector tab -->
+	<PF_IngredientIconTooltip>Показывает значки рядом с ингредиентами во вкладке выбора процесса инспектора</PF_IngredientIconTooltip>
+	<!-- EN: Produce {0} from {1}. -->
+	<PF_NextDesc>Произвести {0} из {1}.</PF_NextDesc>
+	<!-- EN: No ingredients -->
+	<PF_NoIngredient>Нет ингредиентов</PF_NoIngredient>
+	<!-- EN: Non-ideal {0} -->
+	<PF_NonIdealInfluences>Неидеальное {0}</PF_NonIdealInfluences>
+	<!-- EN: Speed: {0} -->
+	<PF_NonIdealSpeedFactor>Скорость: {0}</PF_NonIdealSpeedFactor>
+	<!-- EN: None -->
+	<PF_None>Нет</PF_None>
+	<!-- EN: {0} {STACKS} processing -->
+	<PF_NumProcessing>Обрабатывается: {0} {STACKS}</PF_NumProcessing>
+	<!-- EN: Old vanilla barrel, install it anywhere to replace it for universal fermenter -->
+	<PF_OldBarrelInspectString>Старая ванильная бочка, установите её где угодно, чтобы заменить на универсальный ферментёр</PF_OldBarrelInspectString>
+	<!-- EN: Process icon size -->
+	<PF_ProcessIconSize>Размер значка процесса</PF_ProcessIconSize>
+	<!-- EN: Sets the size for the process icon that is shown on some processing buildings (default: 60%) -->
+	<PF_ProcessIconSizeTooltip>Задаёт размер значка процесса, показываемого на некоторых перерабатывающих зданиях (по умолчанию: 60%)</PF_ProcessIconSizeTooltip>
+	<!-- EN: Product -->
+	<PF_Product>Продукт</PF_Product>
+	<!-- EN: Show product icon -->
+	<PF_ProductIcon>Показывать значок продукта</PF_ProductIcon>
+	<!-- EN: Displays icons next to products in the process selection inspector tab -->
+	<PF_ProductIconTooltip>Показывает значки рядом с продуктами во вкладке выбора процесса инспектора</PF_ProductIconTooltip>
+	<!-- EN: Progress: {0} ({1}) -->
+	<PF_Progress>Прогресс: {0} ({1})</PF_Progress>
+	<!-- EN: Target quality: {TARGET} Current quality: {CURRENT} -->
+	<PF_QualityTooltip1>Целевое качество: {TARGET} Текущее качество: {CURRENT}</PF_QualityTooltip1>
+	<!-- EN: Processing time left for Awful: {AWFUL} Poor: {POOR} Normal: {NORMAL} Good: {GOOD} Excellent: {EXCELLENT} Masterwork: {MASTERWORK} Legendary: {LEGENDARY} -->
+	<PF_QualityTooltip2>Осталось времени обработки до Awful: {AWFUL} Poor: {POOR} Normal: {NORMAL} Good: {GOOD} Excellent: {EXCELLENT} Masterwork: {MASTERWORK} Legendary: {LEGENDARY}</PF_QualityTooltip2>
+	<!-- EN: {PRODUCT_label} is always the same quality. -->
+	<PF_QualityTooltipNA>{PRODUCT_label} всегда одного качества.</PF_QualityTooltipNA>
+	<!-- EN: Replace vanilla barrels -->
+	<PF_ReplaceVanillaBarrels>Заменять ванильные бочки</PF_ReplaceVanillaBarrels>
+	<!-- EN: Replaces all vanilla fermenting barrels for the PF ones, intended to be used after adding PF to an existing game, not multiplayer safe -->
+	<PF_ReplaceVanillaBarrelsTooltip>Заменяет все ванильные ферментационные бочки на PF-шные, предназначено для использования после добавления PF в существующую игру, небезопасно для мультиплеера</PF_ReplaceVanillaBarrelsTooltip>
+	<!-- EN: Ruined -->
+	<PF_Ruined>Испорчено</PF_Ruined>
+	<!-- EN: ({0} finished) -->
+	<PF_RunningCountFinished>({0} готово)</PF_RunningCountFinished>
+	<!-- EN: ({0} ruined) -->
+	<PF_RunningCountRuined>({0} испорчено)</PF_RunningCountRuined>
+	<!-- EN: ({0} slow) -->
+	<PF_RunningCountSlow>({0} медленно)</PF_RunningCountSlow>
+	<!-- EN: Running ({0} complete) -->
+	<PF_RunningInfo>Работает ({0} завершено)</PF_RunningInfo>
+	<!-- EN: Running slowly: {SPEED} speed ({COMPLETE} complete) -->
+	<PF_RunningSlow>Работает медленно: скорость {SPEED} ({COMPLETE} завершено)</PF_RunningSlow>
+	<!-- EN: stack -->
+	<PF_RunningStacksNoun>стак</PF_RunningStacksNoun>
+	<!-- EN: Safe -->
+	<PF_Safe>Безопасно</PF_Safe>
+	<!-- EN: Set the target quality for the process. -->
+	<PF_SetQualityDesc>Задать целевое качество процесса.</PF_SetQualityDesc>
+	<!-- EN: Processor Framework -->
+	<PF_SettingsCategory>Processor Framework</PF_SettingsCategory>
+	<!-- EN: Show current quality icon -->
+	<PF_ShowCurrentQualityIcon>Показывать значок текущего качества</PF_ShowCurrentQualityIcon>
+	<!-- EN: Shows an icon next to the progress bar that indicates the current quality of the product (default: true) -->
+	<PF_ShowCurrentQualityIconTooltip>Показывает значок рядом с полосой прогресса, указывающий текущее качество продукта (по умолчанию: true)</PF_ShowCurrentQualityIconTooltip>
+	<!-- EN: Show progress bar -->
+	<PF_ShowProcessBar>Показывать полосу прогресса</PF_ShowProcessBar>
+	<!-- EN: Displays progress bar of the active process -->
+	<PF_ShowProcessBarTooltip>Показывает полосу прогресса активного процесса</PF_ShowProcessBarTooltip>
+	<!-- EN: Show process icon -->
+	<PF_ShowProcessIcon>Показывать значок процесса</PF_ShowProcessIcon>
+	<!-- EN: If enabled allows showing of process icon on buildings that have it enabled, otherwise will never show icons on buildings (default: true) -->
+	<PF_ShowProcessIconTooltip>Если включено, позволяет показывать значок процесса на зданиях, у которых он включён, иначе значки на зданиях никогда не показываются (по умолчанию: true)</PF_ShowProcessIconTooltip>
+	<!-- EN: Show target quality icon -->
+	<PF_ShowTargetQualityIcon>Показывать значок целевого качества</PF_ShowTargetQualityIcon>
+	<!-- EN: Shows an icon next to the process icon that indicates the target quality set, only works if 'show process icon' is true (default: false) -->
+	<PF_ShowTargetQualityIconTooltip>Показывает значок рядом со значком процесса, указывающий заданное целевое качество, работает только если «показывать значок процесса» истинно (по умолчанию: false)</PF_ShowTargetQualityIconTooltip>
+	<!-- EN: Single item icons -->
+	<PF_SingleItemIcon>Значки одиночных предметов</PF_SingleItemIcon>
+	<!-- EN: If enabled will use icons that resemble a single item, otherwise will use icons that resemble a full stack (default: true) -->
+	<PF_SingleItemIconTooltip>Если включено, использует значки, похожие на одиночный предмет, иначе — на полный стак (по умолчанию: true)</PF_SingleItemIconTooltip>
+	<!-- EN: {COMPLETEPERCENT} complete Speed: {SPEED} -->
+	<PF_SpeedTooltip1>Завершено {COMPLETEPERCENT} Скорость: {SPEED}</PF_SpeedTooltip1>
+	<!-- EN: Speed factors: Temperature: {TEMPERATURE} Wind: {WIND} Sun: {SUN} Rain: {RAIN} Snow: {SNOW} -->
+	<PF_SpeedTooltip2>Факторы скорости: Температура: {TEMPERATURE} Ветер: {WIND} Солнце: {SUN} Дождь: {RAIN} Снег: {SNOW}</PF_SpeedTooltip2>
+	<!-- EN: Estimated completion in: {ESTIMATED} -->
+	<PF_SpeedTooltip3>Оценочное завершение через: {ESTIMATED}</PF_SpeedTooltip3>
+	<!-- EN: Contents -->
+	<PF_TabContents>Содержимое</PF_TabContents>
+	<!-- EN: Filter -->
+	<PF_TabIngredientFilter>Фильтр</PF_TabIngredientFilter>
+	<!-- EN: Product -->
+	<PF_TabProductFilter>Продукт</PF_TabProductFilter>
+	<!-- EN: Target -->
+	<PF_TargetQuality>Цель</PF_TargetQuality>
+	<!-- EN: rain -->
+	<PF_WeatherRain>дождь</PF_WeatherRain>
+	<!-- EN: snow -->
+	<PF_WeatherSnow>снег</PF_WeatherSnow>
+	<!-- EN: sunshine -->
+	<PF_WeatherSunshine>солнечный свет</PF_WeatherSunshine>
+	<!-- EN: temperature -->
+	<PF_WeatherTemperature>температура</PF_WeatherTemperature>
+	<!-- EN: wind -->
+	<PF_WeatherWind>ветер</PF_WeatherWind>
+	<!-- EN: Disabled -->
+	<PF_allDisabled>Отключено</PF_allDisabled>
+	<!-- EN: All processes on newly built processors are disabled -->
+	<PF_allDisabledTooltip>Все процессы у вновь построенных переработчиков отключены</PF_allDisabledTooltip>
+	<!-- EN: Enabled -->
+	<PF_allEnabled>Включено</PF_allEnabled>
+	<!-- EN: All processes on newly built processors are enabled -->
+	<PF_allEnabledTooltip>Все процессы у вновь построенных переработчиков включены</PF_allEnabledTooltip>
+	<!-- EN: Default target quality -->
+	<PF_defaultQuality>Целевое качество по умолчанию</PF_defaultQuality>
+	<!-- EN: Which target quality is set by default for processes that use quality -->
+	<PF_defaultQualityTooltip>Какое целевое качество задаётся по умолчанию для процессов, использующих качество</PF_defaultQualityTooltip>
+	<!-- EN: Cancel empty designation -->
+	<PF_dontEmpty>Отменить назначение опустошения</PF_dontEmpty>
+	<!-- EN: Cancels the designation for this processor to be emptied -->
+	<PF_dontEmptyDescription>Отменяет назначение этого переработчика к опустошению</PF_dontEmptyDescription>
+	<!-- EN: Designates this processor to be emptied -->
+	<PF_emptyNow>Назначить этот переработчик к опустошению</PF_emptyNow>
+	<!-- EN: Designates this processor to be emptied by colonists, no matter what quality has been reached -->
+	<PF_emptyNowDescription>Назначает этот переработчик к опустошению колонистами, независимо от достигнутого качества</PF_emptyNowDescription>
+	<!-- EN: First only -->
+	<PF_firstOnly>Только первый</PF_firstOnly>
+	<!-- EN: Only the first process on newly built processors is enabled -->
+	<PF_firstOnlyTooltip>У вновь построенных переработчиков включён только первый процесс</PF_firstOnlyTooltip>
+	<!-- EN: Default configuration of processes -->
+	<PF_initialProcessState>Конфигурация процессов по умолчанию</PF_initialProcessState>
+	<!-- EN: This setting controls how newly built processors have their processes toggled -->
+	<PF_initialProcessStateTooltip>Эта настройка управляет тем, как у вновь построенных переработчиков переключаются процессы</PF_initialProcessStateTooltip>
+	<!-- EN: Replace destroyed processors -->
+	<PF_replaceDestroyedProcessors>Заменять уничтоженные переработчики</PF_replaceDestroyedProcessors>
+	<!-- EN: Some processes destroy the processor, enabling this option will place a blueprint if that happens -->
+	<PF_replaceDestroyedProcessorsTooltip>Некоторые процессы уничтожают переработчик, включение этой опции поставит чертёж, если это случится</PF_replaceDestroyedProcessorsTooltip>
+</LanguageData>

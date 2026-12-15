@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Batteries low -->
+	<MoreNotifications_BatteriesLow>Низкий заряд батарей</MoreNotifications_BatteriesLow>
+	<!-- EN: These power grids are running low on stored power:  {0} -->
+	<MoreNotifications_BatteriesLowDesc>У этих энергосетей заканчивается накопленная энергия:  {0}</MoreNotifications_BatteriesLowDesc>
+	<!-- EN: {0}% charge, {1} left -->
+	<MoreNotifications_BatteriesLowLine>Заряд {0}%, осталось {1}</MoreNotifications_BatteriesLowLine>
+	<!-- EN: Alert when a power grid is draining its batteries and is below the charge or time threshold, or has run them flat and cut power to its devices. Grids that are charging are ignored. Click to jump to a battery. -->
+	<MoreNotifications_BatteriesLowTip>Оповещение, когда энергосеть разряжает батареи и ниже порога заряда или времени, или разрядила их полностью и отрезала энергию от устройств. Заряжающиеся сети игнорируются. Клик — прыгнуть к батарее.</MoreNotifications_BatteriesLowTip>
+	<!-- EN: {0}% charge, out of power -->
+	<MoreNotifications_BatteriesOutLine>Заряд {0}%, энергия кончилась</MoreNotifications_BatteriesOutLine>
+	<!-- EN: Warn below charge -->
+	<MoreNotifications_BatteryLowChargeName>Предупреждать ниже заряда</MoreNotifications_BatteryLowChargeName>
+	<!-- EN: Warn below time left: {0}h -->
+	<MoreNotifications_BatteryLowHours>Предупреждать ниже оставшегося времени: {0} ч</MoreNotifications_BatteryLowHours>
+	<!-- EN: Warn when a draining grid has less than this many in-game hours of charge left at its current rate. Either threshold triggers the alert. -->
+	<MoreNotifications_BatteryLowHoursTip>Предупреждать, когда у разряжающейся сети осталось меньше этих игровых часов заряда при текущей скорости. Любой порог запускает оповещение.</MoreNotifications_BatteryLowHoursTip>
+	<!-- EN: Warn below charge: {0}% -->
+	<MoreNotifications_BatteryLowPercent>Предупреждать ниже заряда: {0}%</MoreNotifications_BatteryLowPercent>
+	<!-- EN: Warn when a draining grid holds less than this share of its total battery capacity. -->
+	<MoreNotifications_BatteryLowPercentTip>Предупреждать, когда разряжающаяся сеть держит меньше этой доли суммарной ёмкости батарей.</MoreNotifications_BatteryLowPercentTip>
+	<!-- EN: Warn below time left -->
+	<MoreNotifications_BatteryLowTimeName>Предупреждать ниже оставшегося времени</MoreNotifications_BatteryLowTimeName>
+	<!-- EN: Bleeding out -->
+	<MoreNotifications_BleedingOut>Истекает кровью</MoreNotifications_BleedingOut>
+	<!-- EN: These people will die from blood loss if they keep bleeding:  {0} -->
+	<MoreNotifications_BleedingOutDesc>Эти люди умрут от кровопотери, если продолжат кровоточить:  {0}</MoreNotifications_BleedingOutDesc>
+	<!-- EN: Critical alert when a colonist or prisoner will die from blood loss within about 18 hours at their current bleed rate. Hover it to see how long each one has. -->
+	<MoreNotifications_BleedingOutTip>Критическое оповещение, когда колонист или заключённый умрёт от кровопотери примерно за 18 часов при текущей скорости кровотечения. Наведите, чтобы увидеть, сколько у каждого осталось.</MoreNotifications_BleedingOutTip>
+	<!-- EN: Wealth {0} -->
+	<MoreNotifications_ColonyWealth>Богатство {0}</MoreNotifications_ColonyWealth>
+	<!-- EN: Colony wealth: {0} Items: {1} Buildings: {2} Pawns: {3} -->
+	<MoreNotifications_ColonyWealthTip>Богатство колонии: {0} Предметы: {1} Здания: {2} Пешки: {3}</MoreNotifications_ColonyWealthTip>
+	<!-- EN: Gravship ready -->
+	<MoreNotifications_GravshipReady>Гравикорабль готов</MoreNotifications_GravshipReady>
+	<!-- EN: Gravship ready -->
+	<MoreNotifications_GravshipReadyLabel>Гравикорабль готов</MoreNotifications_GravshipReadyLabel>
+	<!-- EN: {0} has finished its cooldown. The gravship is ready to launch. -->
+	<MoreNotifications_GravshipReadyText>{0} завершил откат. Гравикорабль готов к запуску.</MoreNotifications_GravshipReadyText>
+	<!-- EN: Letter when a grav engine's launch cooldown ends, including one that ended in flight. Vanilla only shows a short message. -->
+	<MoreNotifications_GravshipReadyTip>Письмо, когда откат запуска гравидвигателя заканчивается, включая закончившийся в полёте. Ваниль показывает только короткое сообщение.</MoreNotifications_GravshipReadyTip>
+	<!-- EN: Hide battery alert until unlocked -->
+	<MoreNotifications_HideLockedBatteries>Скрывать оповещение о батареях до разблокировки</MoreNotifications_HideLockedBatteries>
+	<!-- EN: Keeps the vanilla "Need batteries" alert hidden until research has made a battery buildable. -->
+	<MoreNotifications_HideLockedBatteriesTip>Держит ванильное оповещение «Нужны батареи» скрытым, пока исследования не сделают батарею строимым.</MoreNotifications_HideLockedBatteriesTip>
+	<!-- EN: Hide research bench alert until unlocked -->
+	<MoreNotifications_HideLockedResearchBench>Скрывать оповещение о исследовательском столе до разблокировки</MoreNotifications_HideLockedResearchBench>
+	<!-- EN: Vanilla warns that you need a research bench even when research hasn't made one buildable yet. This hides that alert until at least one research bench is unlocked. Without mods that lock the bench behind research, this changes nothing. -->
+	<MoreNotifications_HideLockedResearchBenchTip>Ваниль предупреждает, что нужен исследовательский стол, даже когда исследования ещё не сделали его строимым. Это скрывает оповещение, пока хотя бы один исследовательский стол не разблокирован. Без модов, запирающих стол за исследованиями, ничего не меняет.</MoreNotifications_HideLockedResearchBenchTip>
+	<!-- EN: Hostiles present -->
+	<MoreNotifications_HostilesPresent>Присутствуют враждебные</MoreNotifications_HostilesPresent>
+	<!-- EN: These hostiles are on a map with your people:  {0} -->
+	<MoreNotifications_HostilesPresentDesc>Эти враждебные находятся на карте с вашими людьми:  {0}</MoreNotifications_HostilesPresentDesc>
+	<!-- EN: Critical alert while hostiles that are an active threat are on a map with your colonists. Click to jump to them. -->
+	<MoreNotifications_HostilesPresentTip>Критическое оповещение, пока активные враждебные находятся на карте с вашими колонистами. Клик — прыгнуть к ним.</MoreNotifications_HostilesPresentTip>
+	<!-- EN: {0}h -->
+	<MoreNotifications_HoursValue>{0} ч</MoreNotifications_HoursValue>
+	<!-- EN: Colony animals -->
+	<MoreNotifications_InjuryAnimals>Животные колонии</MoreNotifications_InjuryAnimals>
+	<!-- EN: Animals that belong to the colony. -->
+	<MoreNotifications_InjuryAnimalsTip>Животные, принадлежащие колонии.</MoreNotifications_InjuryAnimalsTip>
+	<!-- EN: Body parts -->
+	<MoreNotifications_InjuryBodyParts>Части тела</MoreNotifications_InjuryBodyParts>
+	<!-- EN: Brain -->
+	<MoreNotifications_InjuryBrain>Мозг</MoreNotifications_InjuryBrain>
+	<!-- EN: Injuries to the brain. -->
+	<MoreNotifications_InjuryBrainTip>Травмы мозга.</MoreNotifications_InjuryBrainTip>
+	<!-- EN: Colonists -->
+	<MoreNotifications_InjuryColonists>Колонисты</MoreNotifications_InjuryColonists>
+	<!-- EN: Your colonists, slaves included. -->
+	<MoreNotifications_InjuryColonistsTip>Ваши колонисты, включая рабов.</MoreNotifications_InjuryColonistsTip>
+	<!-- EN: Fingers and toes -->
+	<MoreNotifications_InjuryDigits>Пальцы рук и ног</MoreNotifications_InjuryDigits>
+	<!-- EN: Injuries to fingers and toes. -->
+	<MoreNotifications_InjuryDigitsTip>Травмы пальцев рук и ног.</MoreNotifications_InjuryDigitsTip>
+	<!-- EN: Injuries during surgery -->
+	<MoreNotifications_InjuryDuringSurgery>Травмы во время операции</MoreNotifications_InjuryDuringSurgery>
+	<!-- EN: Also send a letter for a permanent injury or lost body part found while the pawn is under anesthesia, such as one from a failed operation. The game already sends its own letter when an operation fails. -->
+	<MoreNotifications_InjuryDuringSurgeryTip>Также шлёт письмо о постоянной травме или потерянной части тела, найденной под наркозом, например от проваленной операции. Игра уже шлёт собственное письмо при провале операции.</MoreNotifications_InjuryDuringSurgeryTip>
+	<!-- EN: Ears -->
+	<MoreNotifications_InjuryEars>Уши</MoreNotifications_InjuryEars>
+	<!-- EN: Injuries to the ears. -->
+	<MoreNotifications_InjuryEarsTip>Травмы ушей.</MoreNotifications_InjuryEarsTip>
+	<!-- EN: Eyes -->
+	<MoreNotifications_InjuryEyes>Глаза</MoreNotifications_InjuryEyes>
+	<!-- EN: Injuries to the eyes. -->
+	<MoreNotifications_InjuryEyesTip>Травмы глаз.</MoreNotifications_InjuryEyesTip>
+	<!-- EN: Arms and legs -->
+	<MoreNotifications_InjuryLimbs>Руки и ноги</MoreNotifications_InjuryLimbs>
+	<!-- EN: Injuries to shoulders, arms, hands, legs and feet. -->
+	<MoreNotifications_InjuryLimbsTip>Травмы плеч, рук, кистей, ног и ступней.</MoreNotifications_InjuryLimbsTip>
+	<!-- EN: Lost body parts -->
+	<MoreNotifications_InjuryLostParts>Потерянные части тела</MoreNotifications_InjuryLostParts>
+	<!-- EN: Also send the letter when a body part is destroyed, shot off or cut off. Parts removed by a planned operation are left out. -->
+	<MoreNotifications_InjuryLostPartsTip>Также шлёт письмо, когда часть тела уничтожена, отстрелена или отрезана. Части, удалённые запланированной операцией, исключены.</MoreNotifications_InjuryLostPartsTip>
+	<!-- EN: Internal organs -->
+	<MoreNotifications_InjuryOrgans>Внутренние органы</MoreNotifications_InjuryOrgans>
+	<!-- EN: Injuries to organs inside the body, such as the heart, lungs, kidneys, liver and stomach. -->
+	<MoreNotifications_InjuryOrgansTip>Травмы органов внутри тела, такие как сердце, лёгкие, почки, печень и желудок.</MoreNotifications_InjuryOrgansTip>
+	<!-- EN: Everything else -->
+	<MoreNotifications_InjuryOther>Всё остальное</MoreNotifications_InjuryOther>
+	<!-- EN: Injuries to any other part, such as the torso, head, skull, ribs, jaw or nose. -->
+	<MoreNotifications_InjuryOtherTip>Травмы любых других частей, таких как торс, голова, череп, рёбра, челюсть или нос.</MoreNotifications_InjuryOtherTip>
+	<!-- EN: Prisoners -->
+	<MoreNotifications_InjuryPrisoners>Заключённые</MoreNotifications_InjuryPrisoners>
+	<!-- EN: Prisoners of the colony. -->
+	<MoreNotifications_InjuryPrisonersTip>Заключённые колонии.</MoreNotifications_InjuryPrisonersTip>
+	<!-- EN: Needs the Batteries low alert. -->
+	<MoreNotifications_NeedsBatteriesLow>Требуется оповещение «Низкий заряд батарей».</MoreNotifications_NeedsBatteriesLow>
+	<!-- EN: Needs the Odyssey DLC. -->
+	<MoreNotifications_NeedsOdyssey>Требуется DLC Odyssey.</MoreNotifications_NeedsOdyssey>
+	<!-- EN: Needs the Permanent injury letter. -->
+	<MoreNotifications_NeedsPermanentInjury>Требуется письмо о постоянных травмах.</MoreNotifications_NeedsPermanentInjury>
+	<!-- EN: Permanent injury -->
+	<MoreNotifications_PermanentInjury>Постоянная травма</MoreNotifications_PermanentInjury>
+	<!-- EN: Permanent injury: {0} -->
+	<MoreNotifications_PermanentInjuryLabel>Постоянная травма: {0}</MoreNotifications_PermanentInjuryLabel>
+	<!-- EN: {PAWN_nameDef} has been permanently injured:  {1} -->
+	<MoreNotifications_PermanentInjuryText>{PAWN_nameDef} получил постоянную травму:  {1}</MoreNotifications_PermanentInjuryText>
+	<!-- EN: Letter when a pawn gets a permanent injury, such as a scar, an old wound or a lost body part, on one of the body parts ticked below. Scarification is ignored. -->
+	<MoreNotifications_PermanentInjuryTip>Письмо, когда пешка получает постоянную травму, такую как шрам, старая рана или потерянная часть тела, на одной из отмеченных ниже частей тела. Шрамивание игнорируется.</MoreNotifications_PermanentInjuryTip>
+	<!-- EN: Alerts -->
+	<MoreNotifications_SectionAlerts>Оповещения</MoreNotifications_SectionAlerts>
+	<!-- EN: Readouts -->
+	<MoreNotifications_SectionHud>Сводки</MoreNotifications_SectionHud>
+	<!-- EN: Letters -->
+	<MoreNotifications_SectionLetters>Письма</MoreNotifications_SectionLetters>
+	<!-- EN: Surgery succeeded -->
+	<MoreNotifications_SurgerySucceeded>Операция успешна</MoreNotifications_SurgerySucceeded>
+	<!-- EN: Surgery succeeded on {PATIENT_labelShort} -->
+	<MoreNotifications_SurgerySucceededLabel>Операция успешна у {PATIENT_labelShort}</MoreNotifications_SurgerySucceededLabel>
+	<!-- EN: {SURGEON_labelShort} has successfully operated on {PATIENT_labelShort} ({RECIPE_label}). -->
+	<MoreNotifications_SurgerySucceededText>{SURGEON_labelShort} успешно прооперировал {PATIENT_labelShort} ({RECIPE_label}).</MoreNotifications_SurgerySucceededText>
+	<!-- EN: Letter when an operation that could have failed succeeds. The game only sends a letter when one fails. -->
+	<MoreNotifications_SurgerySucceededTip>Письмо, когда операция, которая могла провалиться, успешна. Игра шлёт письмо только при провале.</MoreNotifications_SurgerySucceededTip>
+	<!-- EN: Trader available -->
+	<MoreNotifications_TraderPresent>Доступен торговец</MoreNotifications_TraderPresent>
+	<!-- EN: These traders are here now and will leave in time:  {0} -->
+	<MoreNotifications_TraderPresentDesc>Эти торговцы здесь сейчас и со временем уедут:  {0}</MoreNotifications_TraderPresentDesc>
+	<!-- EN: {0}, in orbit (trade using the comms console) -->
+	<MoreNotifications_TraderPresentOrbital>{0}, на орбите (торговать через станцию связи)</MoreNotifications_TraderPresentOrbital>
+	<!-- EN: Alert while a trade caravan, or an orbital trade ship you can reach with a working comms console, is still available. Vanilla only sends a letter on arrival. Click to jump to the trader or the comms console. -->
+	<MoreNotifications_TraderPresentTip>Оповещение, пока торговый караван или орбитальный торговый корабль, до которого можно дотянуться рабочей станцией связи, всё ещё доступен. Ваниль шлёт письмо только по прибытии. Клик — прыгнуть к торговцу или станции связи.</MoreNotifications_TraderPresentTip>
+	<!-- EN: Colony wealth -->
+	<MoreNotifications_WealthReadout>Богатство колонии</MoreNotifications_WealthReadout>
+	<!-- EN: Shows the colony's wealth above the date, or in the Events list with UI Rethemed - Notifications. Hover it for items, buildings and pawns, the threat points and raid types that wealth brings, colonist expectations and visitor gifts. -->
+	<MoreNotifications_WealthReadoutTip>Показывает богатство колонии над датой или в списке событий с UI Rethemed - Notifications. Наведите для предметов, зданий и пешек, очков угрозы и типов рейдов, которые приносит богатство, ожиданий колонистов и подарков посетителей.</MoreNotifications_WealthReadoutTip>
+	<!-- EN: Archonexus quest from {0}: {1} (all colonies {2}) -->
+	<MoreNotifications_WealthTipArchonexus>Задание архонексуса из {0}: {1} (все колонии {2})</MoreNotifications_WealthTipArchonexus>
+	<!-- EN: Breachers -->
+	<MoreNotifications_WealthTipBreachers>Проломщики</MoreNotifications_WealthTipBreachers>
+	<!-- EN: Expectations: {0} -->
+	<MoreNotifications_WealthTipExpectations>Ожидания: {0}</MoreNotifications_WealthTipExpectations>
+	<!-- EN: {0} from {1} points: {2} -->
+	<MoreNotifications_WealthTipFromPoints>{0} из {1} очков: {2}</MoreNotifications_WealthTipFromPoints>
+	<!-- EN: Already at the highest level -->
+	<MoreNotifications_WealthTipHighestExpectation>Уже на высшем уровне</MoreNotifications_WealthTipHighestExpectation>
+	<!-- EN: Mech clusters -->
+	<MoreNotifications_WealthTipMechClusters>Механоидные кластеры</MoreNotifications_WealthTipMechClusters>
+	<!-- EN: Rises to {0} at {1} -->
+	<MoreNotifications_WealthTipNextExpectation>Поднимется до {0} при {1}</MoreNotifications_WealthTipNextExpectation>
+	<!-- EN: not yet -->
+	<MoreNotifications_WealthTipNotYet>ещё нет</MoreNotifications_WealthTipNotYet>
+	<!-- EN: Visitors and quests -->
+	<MoreNotifications_WealthTipOther>Посетители и задания</MoreNotifications_WealthTipOther>
+	<!-- EN: Wealth counted for raids: {0} (buildings at half value) -->
+	<MoreNotifications_WealthTipRaidWealth>Богатство, считаемое для рейдов: {0} (здания по половинной стоимости)</MoreNotifications_WealthTipRaidWealth>
+	<!-- EN: Wealth counted for raids: {0} (fixed wealth mode, set by colony age) -->
+	<MoreNotifications_WealthTipRaidWealthFixed>Богатство, считаемое для рейдов: {0} (режим фиксированного богатства, задан возрастом колонии)</MoreNotifications_WealthTipRaidWealthFixed>
+	<!-- EN: Raids -->
+	<MoreNotifications_WealthTipRaids>Рейды</MoreNotifications_WealthTipRaids>
+	<!-- EN: reached -->
+	<MoreNotifications_WealthTipReached>достигнуто</MoreNotifications_WealthTipReached>
+	<!-- EN: Sappers -->
+	<MoreNotifications_WealthTipSappers>Сапёры</MoreNotifications_WealthTipSappers>
+	<!-- EN: Sieges -->
+	<MoreNotifications_WealthTipSieges>Осады</MoreNotifications_WealthTipSieges>
+	<!-- EN: Threat points now: {0} -->
+	<MoreNotifications_WealthTipThreatPoints>Очки угрозы сейчас: {0}</MoreNotifications_WealthTipThreatPoints>
+	<!-- EN: Tribute collectors from {0}: {1} -->
+	<MoreNotifications_WealthTipTribute>Сборщики дани из {0}: {1}</MoreNotifications_WealthTipTribute>
+	<!-- EN: Visitor gifts: {0} chance, {1} value -->
+	<MoreNotifications_WealthTipVisitorGifts>Подарки посетителей: шанс {0}, ценность {1}</MoreNotifications_WealthTipVisitorGifts>
+</LanguageData>
