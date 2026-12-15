@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.6.0] - 2026-12-15
+
+### Added
+- Hardcoded-string patching extended: sink prefixes on `Widgets.Label`/`LabelMultiline`/`ButtonText` and `TooltipHandler.TipRegion` (catches draw calls from methods the transpiler can't patch), transpiler over `ForgeWindow` (Combo Forge / Martial Schools window) and `StyleArts` (technique names), and a postfix on ManaOdyssey `Affinities.Label` that returns the pack injection for the variant directly (grimoire names/effects are drawn from a catalog built before language injection). Dictionary grew from 65 to ~1265 literals (ForgeWindow UI, technique names, ManaOdyssey variant labels/effects aligned from defs↔pack).
+
+### Fixed
+- MANA_ODYSSEY pack grammar: `MO_Grimoire_Of` template no longer produces case errors («из ОБЛАКО» -> bare parent name in apposition); «щитит» wording in Grimoire lines for Earth/Light replaced with «защищает».
+
 ## [2.5.1] - 2026-12-15
 
 ### Fixed
