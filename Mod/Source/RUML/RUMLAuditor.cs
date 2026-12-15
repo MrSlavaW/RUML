@@ -280,7 +280,7 @@ namespace RUML
                             // in tag names) — their visible text comes from the turret's own def
                             // label, which is translated separately. Counting them produced
                             // phantom missing strings (and malformed template files on export).
-                            if (suggestedPath != null && suggestedPath.Contains("k__BackingField")) return;
+                            if (suggestedPath != null && (suggestedPath.Contains("k__BackingField") || suggestedPath.Contains("<") || suggestedPath.Contains(">"))) return;
 
                             ThingDef td = currentDef as ThingDef;
                             if (td != null)

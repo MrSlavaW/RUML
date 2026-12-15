@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.4.5] - 2026-12-15
+
+### Fixed
+- Auditor backing-field skip (2.4.4) widened: any suggested injection path containing `<` or `>` is skipped, not only the current `k__BackingField` compiler convention — such paths can never be DefInjected XML element names regardless of compiler/language-version naming.
+
 ## [2.4.4] - 2026-12-15
 
 ### Fixed
