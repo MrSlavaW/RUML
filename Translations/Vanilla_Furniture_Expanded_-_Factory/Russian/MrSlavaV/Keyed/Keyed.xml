@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Allow inserting -->
+	<VFEFactory_AllowInserting>Разрешить загрузку</VFEFactory_AllowInserting>
+	<!-- EN: Allow colonists to manually insert items into this factory hopper. -->
+	<VFEFactory_AllowInsertingDesc>Разрешить колонистам вручную загружать предметы в этот заводской бункер.</VFEFactory_AllowInsertingDesc>
+	<!-- EN: Allow taking -->
+	<VFEFactory_AllowTaking>Разрешить забор</VFEFactory_AllowTaking>
+	<!-- EN: Allow colonists to take items from this factory hopper. -->
+	<VFEFactory_AllowTakingDesc>Разрешить колонистам забирать предметы из этого заводского бункера.</VFEFactory_AllowTakingDesc>
+	<!-- EN: Can't link: Already linked. -->
+	<VFEFactory_AlreadyLinked>Нельзя связать: уже связано.</VFEFactory_AlreadyLinked>
+	<!-- EN: Autocycle when grown -->
+	<VFEFactory_AutocycleWhenGrown>Автоцикл по созревании</VFEFactory_AutocycleWhenGrown>
+	<!-- EN: Enable or disable an automatic harvesting/sowing cycle when crops in the zone reach 100% maturity. -->
+	<VFEFactory_AutocycleWhenGrownDesc>Включить или отключить автоматический цикл сбора и посева, когда культуры в зоне достигнут 100% зрелости.</VFEFactory_AutocycleWhenGrownDesc>
+	<!-- EN: Autofarmer cannot initiate due to a large object obstructing its path. -->
+	<VFEFactory_AutofarmerObstructed>Автоматизированный фермер не может начать из-за крупного объекта, преграждающего ему путь.</VFEFactory_AutofarmerObstructed>
+	<!-- EN: Autoharvesting -->
+	<VFEFactory_Autoharvesting>Автоматический сбор урожая</VFEFactory_Autoharvesting>
+	<!-- EN: Enable or disable automatic harvesting and plant cutting in the designated zone. -->
+	<VFEFactory_AutoharvestingDesc>Включить или отключить автоматический сбор урожая и срезку растений в назначенной зоне.</VFEFactory_AutoharvestingDesc>
+	<!-- EN: Autosowing -->
+	<VFEFactory_Autosowing>Автоматический посев</VFEFactory_Autosowing>
+	<!-- EN: Enable or disable automatic sowing of the selected crop. -->
+	<VFEFactory_AutosowingDesc>Включить или отключить автоматический посев выбранной культуры.</VFEFactory_AutosowingDesc>
+	<!-- EN: 10 baby food per 0.25 nutrition -->
+	<VFEFactory_BabyFoodOutput>10 детского питания за 0,25 питания</VFEFactory_BabyFoodOutput>
+	<!-- EN: Meat of the corpse in the form of processed mince -->
+	<VFEFactory_Butchery>Мясо трупа в виде обработанного фарша</VFEFactory_Butchery>
+	<!-- EN: Meat of the corpse in the form of twisted meat -->
+	<VFEFactory_ButcheryEntity>Мясо трупа в виде искажённого мяса</VFEFactory_ButcheryEntity>
+	<!-- EN: Meat of the corpse in the form of human meat -->
+	<VFEFactory_ButcheryHuman>Мясо трупа в виде человеческого мяса</VFEFactory_ButcheryHuman>
+	<!-- EN: Meat of the corpse in the form of insect meat -->
+	<VFEFactory_ButcheryInsect>Мясо трупа в виде мяса насекомых</VFEFactory_ButcheryInsect>
+	<!-- EN: Cancel -->
+	<VFEFactory_CancelAutofarmer>Отмена</VFEFactory_CancelAutofarmer>
+	<!-- EN: Cancel the process and have the autofarmer return to the platform. -->
+	<VFEFactory_CancelAutofarmerDesc>Отменить процесс и вернуть автоматизированного фермера на платформу.</VFEFactory_CancelAutofarmerDesc>
+	<!-- EN: Cannot haul from conveyor -->
+	<VFEFactory_CannotHaulFromConveyor>Нельзя переносить с конвейера</VFEFactory_CannotHaulFromConveyor>
+	<!-- EN: 20 cans per 1 nutrition -->
+	<VFEFactory_Cans>20 банок за 1 питания</VFEFactory_Cans>
+	<!-- EN: Can't link: Cannot link to self. -->
+	<VFEFactory_CantLinkSelf>Нельзя связать: нельзя связать с самим собой.</VFEFactory_CantLinkSelf>
+	<!-- EN: Change direction -->
+	<VFEFactory_ChangeDirection>Сменить направление</VFEFactory_ChangeDirection>
+	<!-- EN: Change the direction of this conveyor belt. -->
+	<VFEFactory_ChangeDirectionDesc>Сменить направление этой конвейерной ленты.</VFEFactory_ChangeDirectionDesc>
+	<!-- EN: 1 chemfuel per 0.1 nutrition -->
+	<VFEFactory_ChemfuelPerNutrition>1 химтопливо за 0,1 питания</VFEFactory_ChemfuelPerNutrition>
+	<!-- EN: Break link -->
+	<VFEFactory_CommandBreakLink>Разорвать связь</VFEFactory_CommandBreakLink>
+	<!-- EN: Unlink an underground conveyor entrance and exit, allowing for new links to be established. -->
+	<VFEFactory_CommandBreakLinkDesc>Развязать вход и выход подземного конвейера, чтобы можно было устанавливать новые связи.</VFEFactory_CommandBreakLinkDesc>
+	<!-- EN: Create link -->
+	<VFEFactory_CommandCreateLink>Создать связь</VFEFactory_CommandCreateLink>
+	<!-- EN: Link an underground conveyor entrance and exit together to allow items to pass. -->
+	<VFEFactory_CommandCreateLinkDesc>Связать вход и выход подземного конвейера вместе, чтобы предметы могли проходить.</VFEFactory_CommandCreateLinkDesc>
+	<!-- EN: Select linked -->
+	<VFEFactory_CommandSelectLinked>Выбрать связанное</VFEFactory_CommandSelectLinked>
+	<!-- EN: Show and select the linked structure. -->
+	<VFEFactory_CommandSelectLinkedDesc>Показать и выбрать связанную структуру.</VFEFactory_CommandSelectLinkedDesc>
+	<!-- EN: Doesn't work due to missing link to an underground conveyor exit. -->
+	<VFEFactory_ConnectionMissing>Не работает из-за отсутствия связи с выходом подземного конвейера.</VFEFactory_ConnectionMissing>
+	<!-- EN: Decrease zone -->
+	<VFEFactory_DecreaseZone>Уменьшить зону</VFEFactory_DecreaseZone>
+	<!-- EN: Contract the zone in which autofarmer will harvest and sow crops. -->
+	<VFEFactory_DecreaseZoneDesc>Сузить зону, в которой автоматизированный фермер будет собирать урожай и сеять культуры.</VFEFactory_DecreaseZoneDesc>
+	<!-- EN: East -->
+	<VFEFactory_DirectionEast>Восток</VFEFactory_DirectionEast>
+	<!-- EN: North -->
+	<VFEFactory_DirectionNorth>Север</VFEFactory_DirectionNorth>
+	<!-- EN: South -->
+	<VFEFactory_DirectionSouth>Юг</VFEFactory_DirectionSouth>
+	<!-- EN: West -->
+	<VFEFactory_DirectionWest>Запад</VFEFactory_DirectionWest>
+	<!-- EN: This factory is not working at the moment. -->
+	<VFEFactory_FactoryNotWorking>Сейчас этот завод не работает.</VFEFactory_FactoryNotWorking>
+	<!-- EN: filter belt -->
+	<VFEFactory_FilterBelt>фильтровальная лента</VFEFactory_FilterBelt>
+	<!-- EN: Force haul -->
+	<VFEFactory_ForceHaul>Принудительный перенос</VFEFactory_ForceHaul>
+	<!-- EN: Haul from conveyor -->
+	<VFEFactory_HaulFromConveyor>Переносить с конвейера</VFEFactory_HaulFromConveyor>
+	<!-- EN: Increase zone -->
+	<VFEFactory_IncreaseZone>Увеличить зону</VFEFactory_IncreaseZone>
+	<!-- EN: Extend the zone in which autofarmer will harvest and sow crops. -->
+	<VFEFactory_IncreaseZoneDesc>Расширить зону, в которой автоматизированный фермер будет собирать урожай и сеять культуры.</VFEFactory_IncreaseZoneDesc>
+	<!-- EN: Invalid conveyor configuration: A conveyor cannot have 2 or more inputs and 2 or more outputs. -->
+	<VFEFactory_InvalidConveyorConfiguration>Недопустимая конфигурация конвейера: конвейер не может иметь 2 и более входов и 2 и более выходов.</VFEFactory_InvalidConveyorConfiguration>
+	<!-- EN: Items underground: {0} -->
+	<VFEFactory_ItemsUnderground>Предметов под землёй: {0}</VFEFactory_ItemsUnderground>
+	<!-- EN: 24 kibble per 1 nutrition -->
+	<VFEFactory_KibbleOutput>24 комбикорма за 1 питания</VFEFactory_KibbleOutput>
+	<!-- EN: 20 blocks of the same stone as the chunk used -->
+	<VFEFactory_MasonryBlocks>20 блоков из того же камня, что и использованный осколок</VFEFactory_MasonryBlocks>
+	<!-- EN: 4 meals per 2 nutrition -->
+	<VFEFactory_MassProducedMealOutput>4 блюда за 2 питания</VFEFactory_MassProducedMealOutput>
+	<!-- EN: merger belt -->
+	<VFEFactory_MergerBelt>сливающая лента</VFEFactory_MergerBelt>
+	<!-- EN: Random metals -->
+	<VFEFactory_Metals>Случайные металлы</VFEFactory_Metals>
+	<!-- EN: Needs to be built on water that supports fish -->
+	<VFEFactory_NeedsFish>Нужно строить на воде, поддерживающей рыбу</VFEFactory_NeedsFish>
+	<!-- EN: Needs to be built on water -->
+	<VFEFactory_NeedsWater>Нужно строить на воде</VFEFactory_NeedsWater>
+	<!-- EN: Can't link: {0} is not a valid link target. -->
+	<VFEFactory_NotValidTarget>Нельзя связать: {0} не является допустимой целью связи.</VFEFactory_NotValidTarget>
+	<!-- EN: Fish farm output needs to be on land -->
+	<VFEFactory_OutputOnLand>Выход рыбной фермы должен быть на суше</VFEFactory_OutputOnLand>
+	<!-- EN: Overclock: {0} -->
+	<VFEFactory_Overclock>Разгон: {0}</VFEFactory_Overclock>
+	<!-- EN: Increase energy usage to operate at a faster rate. {0} -->
+	<VFEFactory_OverclockDesc>Увеличить потребление энергии для работы на большей скорости. {0}</VFEFactory_OverclockDesc>
+	<!-- EN: Overclock production -->
+	<VFEFactory_OverclockWindowLabel>Разгон производства</VFEFactory_OverclockWindowLabel>
+	<!-- EN: 32 pemmican per 1 nutrition -->
+	<VFEFactory_PemmicanOutput>32 пеммикана за 1 питания</VFEFactory_PemmicanOutput>
+	<!-- EN: 1 to 3 fish -->
+	<VFEFactory_RandomFishAmount>от 1 до 3 рыб</VFEFactory_RandomFishAmount>
+	<!-- EN: refueling port -->
+	<VFEFactory_RefuelingPort>порт заправки</VFEFactory_RefuelingPort>
+	<!-- EN: splitter belt -->
+	<VFEFactory_SplitterBelt>разделительная лента</VFEFactory_SplitterBelt>
+	<!-- EN: Start -->
+	<VFEFactory_StartAutofarmer>Старт</VFEFactory_StartAutofarmer>
+	<!-- EN: Initiate the autofarmer now. It will move through the designated zone, harvesting and sowing crops. It will return back to the autofarmer platform when done. -->
+	<VFEFactory_StartAutofarmerDesc>Сейчас запустить автоматизированного фермера. Он пройдёт по назначенной зоне, собирая урожай и сея культуры. Закончив, он вернётся на платформу автоматизированного фермера.</VFEFactory_StartAutofarmerDesc>
+	<!-- EN: 10 steel per body size -->
+	<VFEFactory_SteelPerBodySize>10 стали за единицу размера тела</VFEFactory_SteelPerBodySize>
+	<!-- EN: 4 meals per 2.4 nutrition -->
+	<VFEFactory_SurvivalMealOutput>4 пайка за 2,4 питания</VFEFactory_SurvivalMealOutput>
+	<!-- EN: Filter -->
+	<VFEFactory_TabSplitterFilter>Фильтр</VFEFactory_TabSplitterFilter>
+	<!-- EN: Variable output -->
+	<VFEFactory_VariableOutput>Переменный выход</VFEFactory_VariableOutput>
+</LanguageData>

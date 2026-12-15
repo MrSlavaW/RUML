@@ -1,0 +1,801 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: - Automatically save startup impact report -->
+	<LoadingProgress.AutoSaveStartupImpactReport>— Автоматически сохранять отчёт о влиянии на запуск</LoadingProgress.AutoSaveStartupImpactReport>
+	<!-- EN: When enabled, the startup impact report is automatically saved to StartupImpactData.xml in your RimWorld save data folder after every game startup, without having to open the startup impact window and press Save.  This lets external tools, such as the RimSort mod manager, show each mod's startup load time. -->
+	<LoadingProgress.AutoSaveStartupImpactReport.Tip>Если включено, отчёт о влиянии на запуск автоматически сохраняется в StartupImpactData.xml в папке данных сохранений RimWorld после каждого запуска игры, без необходимости открывать окно влияния на запуск и нажимать «Сохранить». Это позволяет внешним инструментам, таким как менеджер модов RimSort, показывать время загрузки каждого мода при запуске.</LoadingProgress.AutoSaveStartupImpactReport.Tip>
+	<!-- EN: Bottom -->
+	<LoadingProgress.Bottom>Внизу</LoadingProgress.Bottom>
+	<!-- EN: This game launch may take longer as the game is caching new textures. Subsequent launches will be faster. -->
+	<LoadingProgress.CachingTextures>Этот запуск игры может занять больше времени, поскольку игра кэширует новые текстуры. Последующие запуски будут быстрее.</LoadingProgress.CachingTextures>
+	<!-- EN: Loading progress: Calling all static constructors -->
+	<LoadingProgress.CallAll>Ход загрузки: вызов всех статических конструкторов</LoadingProgress.CallAll>
+	<!-- EN: Clear estimates when mod list changes -->
+	<LoadingProgress.ClearEstimatesOnModListChange>Очищать оценки при изменении списка модов</LoadingProgress.ClearEstimatesOnModListChange>
+	<!-- EN: When enabled, the stored load time history is cleared whenever the mod list changes. This ensures that the estimate always reflects your current mod setup.  Disable this if you want the estimate to persist across mod list changes, for example if you frequently add or remove mods and still want a rough baseline. -->
+	<LoadingProgress.ClearEstimatesOnModListChange.Tip>Если включено, сохранённая история времён загрузки очищается при каждом изменении списка модов. Это гарантирует, что оценка всегда отражает вашу текущую конфигурацию модов. Отключите, если хотите, чтобы оценка сохранялась между изменениями списка модов, например если вы часто добавляете или удаляете моды и всё равно хотите грубую базовую линию.</LoadingProgress.ClearEstimatesOnModListChange.Tip>
+	<!-- EN: Custom -->
+	<LoadingProgress.Custom>Своё</LoadingProgress.Custom>
+	<!-- EN: Drag this window to where you want the loading window to appear, then close it. It can't be dragged off-screen, and its position is kept relative to your screen size, so it stays in the same relative spot if you change resolution. -->
+	<LoadingProgress.CustomPlacementPreview.Tip>Перетащите это окно туда, где должно появляться окно загрузки, затем закройте его. Его нельзя перетащить за пределы экрана, а его позиция сохраняется относительно размера экрана, поэтому при смене разрешения оно останется в том же относительном месте.</LoadingProgress.CustomPlacementPreview.Tip>
+	<!-- EN: Set custom position... -->
+	<LoadingProgress.EditCustomPlacement>Задать свою позицию...</LoadingProgress.EditCustomPlacement>
+	<!-- EN: estimate based on {0} previous game launches -->
+	<LoadingProgress.EstimateBasedOn>оценка по {0} предыдущим запускам игры</LoadingProgress.EstimateBasedOn>
+	<!-- EN: estimate based on previous game launch -->
+	<LoadingProgress.EstimateBasedOnSingle>оценка по предыдущему запуску игры</LoadingProgress.EstimateBasedOnSingle>
+	<!-- EN: Loading progress: Executing delayed initialization tasks -->
+	<LoadingProgress.ExecuteToExecuteWhenFinished>Ход загрузки: выполнение отложенных задач инициализации</LoadingProgress.ExecuteToExecuteWhenFinished>
+	<!-- EN: Loading progress — Faster Game Loading Early Mod Content Loading -->
+	<LoadingProgress.FasterGameLoadingEarlyModContentLoading>Ход загрузки — ранняя загрузка контента модов Faster Game Loading</LoadingProgress.FasterGameLoadingEarlyModContentLoading>
+	<!-- EN: Faster Game Loading is early loading content for &lt;i&gt;{0}&lt;/i&gt;... -->
+	<LoadingProgress.FasterGameLoadingEarlyModContentLoading.ForMod>Faster Game Loading заранее загружает контент для &lt;i&gt;{0}&lt;/i&gt;...</LoadingProgress.FasterGameLoadingEarlyModContentLoading.ForMod>
+	<!-- EN: Finishing up -->
+	<LoadingProgress.FinishingUp>Завершение</LoadingProgress.FinishingUp>
+	<!-- EN: Repaint the loading window immediately on stage changes and content reload steps -->
+	<LoadingProgress.ForceImmediateRepaints>Немедленно перерисовывать окно загрузки при смене этапов и шагах перезагрузки контента</LoadingProgress.ForceImmediateRepaints>
+	<!-- EN: When enabled, the loading window is repainted as soon as the loading stage changes and before each step of reloading a mod's content, so the label shown always matches the step that is actually running, even when that step is slow.  This can slow down loading, since it makes the screen repaint a lot more often while assets are being loaded.  Requires a restart to take effect. -->
+	<LoadingProgress.ForceImmediateRepaints.Tip>Если включено, окно загрузки перерисовывается сразу после смены этапа загрузки и перед каждым шагом перезагрузки контента мода, чтобы подпись всегда соответствовала фактически выполняемому шагу, даже если шаг медленный. Это может замедлить загрузку, поскольку экран перерисовывается гораздо чаще во время загрузки ресурсов. Требуется перезапуск, чтобы изменение вступило в силу.</LoadingProgress.ForceImmediateRepaints.Tip>
+	<!-- EN: Generating map -->
+	<LoadingProgress.InGame.EncounterMapGeneration>Генерация карты</LoadingProgress.InGame.EncounterMapGeneration>
+	<!-- EN: Generating map -->
+	<LoadingProgress.InGame.EncounterMapGenerationStatic>Генерация карты</LoadingProgress.InGame.EncounterMapGenerationStatic>
+	<!-- EN: Applying special map features -->
+	<LoadingProgress.InGame.Label.ApplyingMapFeatures>Применение особых особенностей карты</LoadingProgress.InGame.Label.ApplyingMapFeatures>
+	<!-- EN: Applying scenario settings -->
+	<LoadingProgress.InGame.Label.ApplyingScenarioSettings>Применение настроек сценария</LoadingProgress.InGame.Label.ApplyingScenarioSettings>
+	<!-- EN: Calculating colony wealth -->
+	<LoadingProgress.InGame.Label.CalculatingWealth>Расчёт богатства колонии</LoadingProgress.InGame.Label.CalculatingWealth>
+	<!-- EN: Checking for mess in home area -->
+	<LoadingProgress.InGame.Label.CheckingHomeAreaMess>Проверка беспорядка в домашней зоне</LoadingProgress.InGame.Label.CheckingHomeAreaMess>
+	<!-- EN: Choosing your starting spot -->
+	<LoadingProgress.InGame.Label.ChoosingStartingSpot>Выбор стартовой точки</LoadingProgress.InGame.Label.ChoosingStartingSpot>
+	<!-- EN: Combining loaded items -->
+	<LoadingProgress.InGame.Label.CombiningItems>Объединение загруженных предметов</LoadingProgress.InGame.Label.CombiningItems>
+	<!-- EN: Counting resources -->
+	<LoadingProgress.InGame.Label.CountingResources>Подсчёт ресурсов</LoadingProgress.InGame.Label.CountingResources>
+	<!-- EN: Drawing clouds -->
+	<LoadingProgress.InGame.Label.DrawingClouds>Отрисовка облаков</LoadingProgress.InGame.Label.DrawingClouds>
+	<!-- EN: Drawing hills -->
+	<LoadingProgress.InGame.Label.DrawingHills>Отрисовка холмов</LoadingProgress.InGame.Label.DrawingHills>
+	<!-- EN: Drawing landmarks -->
+	<LoadingProgress.InGame.Label.DrawingLandmarks>Отрисовка ориентиров</LoadingProgress.InGame.Label.DrawingLandmarks>
+	<!-- EN: Drawing planet glow -->
+	<LoadingProgress.InGame.Label.DrawingPlanetGlow>Отрисовка свечения планеты</LoadingProgress.InGame.Label.DrawingPlanetGlow>
+	<!-- EN: Drawing pollution -->
+	<LoadingProgress.InGame.Label.DrawingPollution>Отрисовка загрязнения</LoadingProgress.InGame.Label.DrawingPollution>
+	<!-- EN: Drawing rivers -->
+	<LoadingProgress.InGame.Label.DrawingRivers>Отрисовка рек</LoadingProgress.InGame.Label.DrawingRivers>
+	<!-- EN: Drawing roads -->
+	<LoadingProgress.InGame.Label.DrawingRoads>Отрисовка дорог</LoadingProgress.InGame.Label.DrawingRoads>
+	<!-- EN: Drawing stars -->
+	<LoadingProgress.InGame.Label.DrawingStars>Отрисовка звёзд</LoadingProgress.InGame.Label.DrawingStars>
+	<!-- EN: Drawing sunlight -->
+	<LoadingProgress.InGame.Label.DrawingSunlight>Отрисовка солнечного света</LoadingProgress.InGame.Label.DrawingSunlight>
+	<!-- EN: Drawing terrain -->
+	<LoadingProgress.InGame.Label.DrawingTerrain>Отрисовка рельефа</LoadingProgress.InGame.Label.DrawingTerrain>
+	<!-- EN: Drawing unexplored areas -->
+	<LoadingProgress.InGame.Label.DrawingUnexploredAreas>Отрисовка неизведанных областей</LoadingProgress.InGame.Label.DrawingUnexploredAreas>
+	<!-- EN: Drawing world objects -->
+	<LoadingProgress.InGame.Label.DrawingWorldObjects>Отрисовка мировых объектов</LoadingProgress.InGame.Label.DrawingWorldObjects>
+	<!-- EN: Finalizing map layout -->
+	<LoadingProgress.InGame.Label.FinalizingMapLayout>Завершение планировки карты</LoadingProgress.InGame.Label.FinalizingMapLayout>
+	<!-- EN: Finalizing maps -->
+	<LoadingProgress.InGame.Label.FinalizingMaps>Завершение карт</LoadingProgress.InGame.Label.FinalizingMaps>
+	<!-- EN: Finishing up save data -->
+	<LoadingProgress.InGame.Label.FinishingSaveData>Завершение данных сохранения</LoadingProgress.InGame.Label.FinishingSaveData>
+	<!-- EN: Finishing up -->
+	<LoadingProgress.InGame.Label.FinishingUp>Завершение</LoadingProgress.InGame.Label.FinishingUp>
+	<!-- EN: Generating world -->
+	<LoadingProgress.InGame.Label.GeneratingWorld>Генерация мира</LoadingProgress.InGame.Label.GeneratingWorld>
+	<!-- EN: Growing polux trees -->
+	<LoadingProgress.InGame.Label.GrowingPoluxTrees>Выращивание деревьев полукс</LoadingProgress.InGame.Label.GrowingPoluxTrees>
+	<!-- EN: Initializing map objects -->
+	<LoadingProgress.InGame.Label.InitializingMapObjects>Инициализация объектов карты</LoadingProgress.InGame.Label.InitializingMapObjects>
+	<!-- EN: Initializing loaded objects -->
+	<LoadingProgress.InGame.Label.InitializingObjects>Инициализация загруженных объектов</LoadingProgress.InGame.Label.InitializingObjects>
+	<!-- EN: Loading items -->
+	<LoadingProgress.InGame.Label.LoadingItems>Загрузка предметов</LoadingProgress.InGame.Label.LoadingItems>
+	<!-- EN: Mapping out rooms -->
+	<LoadingProgress.InGame.Label.MappingOutRooms>Планирование помещений</LoadingProgress.InGame.Label.MappingOutRooms>
+	<!-- EN: Marking your current tile -->
+	<LoadingProgress.InGame.Label.MarkingCurrentTile>Отметка вашей текущей клетки</LoadingProgress.InGame.Label.MarkingCurrentTile>
+	<!-- EN: Marking the nearest tile -->
+	<LoadingProgress.InGame.Label.MarkingNearestTile>Отметка ближайшей клетки</LoadingProgress.InGame.Label.MarkingNearestTile>
+	<!-- EN: Marking the selected tile -->
+	<LoadingProgress.InGame.Label.MarkingSelectedTile>Отметка выбранной клетки</LoadingProgress.InGame.Label.MarkingSelectedTile>
+	<!-- EN: Marking the settlement tile -->
+	<LoadingProgress.InGame.Label.MarkingSettlementTile>Отметка клетки поселения</LoadingProgress.InGame.Label.MarkingSettlementTile>
+	<!-- EN: Marking the tile under your cursor -->
+	<LoadingProgress.InGame.Label.MarkingTileUnderCursor>Отметка клетки под курсором</LoadingProgress.InGame.Label.MarkingTileUnderCursor>
+	<!-- EN: Placing ancient buildings -->
+	<LoadingProgress.InGame.Label.PlacingAncientBuildings>Размещение древних построек</LoadingProgress.InGame.Label.PlacingAncientBuildings>
+	<!-- EN: Placing ancient fences -->
+	<LoadingProgress.InGame.Label.PlacingAncientFences>Размещение древних заборов</LoadingProgress.InGame.Label.PlacingAncientFences>
+	<!-- EN: Placing an ancient landing pad -->
+	<LoadingProgress.InGame.Label.PlacingAncientLandingPad>Размещение древней посадочной площадки</LoadingProgress.InGame.Label.PlacingAncientLandingPad>
+	<!-- EN: Placing ancient mechanoids -->
+	<LoadingProgress.InGame.Label.PlacingAncientMechanoids>Размещение древних механоидов</LoadingProgress.InGame.Label.PlacingAncientMechanoids>
+	<!-- EN: Placing ancient pipelines -->
+	<LoadingProgress.InGame.Label.PlacingAncientPipelines>Размещение древних трубопроводов</LoadingProgress.InGame.Label.PlacingAncientPipelines>
+	<!-- EN: Placing ancient roads -->
+	<LoadingProgress.InGame.Label.PlacingAncientRoads>Размещение древних дорог</LoadingProgress.InGame.Label.PlacingAncientRoads>
+	<!-- EN: Placing ancient sites -->
+	<LoadingProgress.InGame.Label.PlacingAncientSites>Размещение древних объектов</LoadingProgress.InGame.Label.PlacingAncientSites>
+	<!-- EN: Placing ancient turrets -->
+	<LoadingProgress.InGame.Label.PlacingAncientTurrets>Размещение древних турелей</LoadingProgress.InGame.Label.PlacingAncientTurrets>
+	<!-- EN: Placing anima trees -->
+	<LoadingProgress.InGame.Label.PlacingAnimaTrees>Размещение анимовых деревьев</LoadingProgress.InGame.Label.PlacingAnimaTrees>
+	<!-- EN: Placing ancient exostrider remains -->
+	<LoadingProgress.InGame.Label.PlacingExostriderRemains>Размещение останков древнего экзоскелетного страйдера</LoadingProgress.InGame.Label.PlacingExostriderRemains>
+	<!-- EN: Placing insect hives -->
+	<LoadingProgress.InGame.Label.PlacingInsectHives>Размещение ульев насекомых</LoadingProgress.InGame.Label.PlacingInsectHives>
+	<!-- EN: Placing mechanoid remains -->
+	<LoadingProgress.InGame.Label.PlacingMechanoidRemains>Размещение останков механоидов</LoadingProgress.InGame.Label.PlacingMechanoidRemains>
+	<!-- EN: Placing rock chunks -->
+	<LoadingProgress.InGame.Label.PlacingRockChunks>Размещение каменных осколков</LoadingProgress.InGame.Label.PlacingRockChunks>
+	<!-- EN: Placing rock formations -->
+	<LoadingProgress.InGame.Label.PlacingRockFormations>Размещение скальных образований</LoadingProgress.InGame.Label.PlacingRockFormations>
+	<!-- EN: Placing ruins -->
+	<LoadingProgress.InGame.Label.PlacingRuins>Размещение руин</LoadingProgress.InGame.Label.PlacingRuins>
+	<!-- EN: Placing shrines -->
+	<LoadingProgress.InGame.Label.PlacingShrines>Размещение святилищ</LoadingProgress.InGame.Label.PlacingShrines>
+	<!-- EN: Placing steam geysers -->
+	<LoadingProgress.InGame.Label.PlacingSteamGeysers>Размещение паровых гейзеров</LoadingProgress.InGame.Label.PlacingSteamGeysers>
+	<!-- EN: Placing the void monolith -->
+	<LoadingProgress.InGame.Label.PlacingVoidMonolith>Размещение монолита пустоты</LoadingProgress.InGame.Label.PlacingVoidMonolith>
+	<!-- EN: Reading save file -->
+	<LoadingProgress.InGame.Label.ReadingSaveFile>Чтение файла сохранения</LoadingProgress.InGame.Label.ReadingSaveFile>
+	<!-- EN: Redrawing map (chunk {0} of {1}) -->
+	<LoadingProgress.InGame.Label.RedrawingMapChunk>Перерисовка карты (фрагмент {0} из {1})</LoadingProgress.InGame.Label.RedrawingMapChunk>
+	<!-- EN: Resolving references -->
+	<LoadingProgress.InGame.Label.ResolvingReferences>Разрешение ссылок</LoadingProgress.InGame.Label.ResolvingReferences>
+	<!-- EN: Running final map setup -->
+	<LoadingProgress.InGame.Label.RunningMapComponents>Выполнение финальной настройки карты</LoadingProgress.InGame.Label.RunningMapComponents>
+	<!-- EN: Scattering ancient junk -->
+	<LoadingProgress.InGame.Label.ScatteringAncientJunk>Разбрасывание древнего хлама</LoadingProgress.InGame.Label.ScatteringAncientJunk>
+	<!-- EN: Scattering cave debris -->
+	<LoadingProgress.InGame.Label.ScatteringCaveDebris>Разбрасывание пещерного мусора</LoadingProgress.InGame.Label.ScatteringCaveDebris>
+	<!-- EN: Scattering polluted junk -->
+	<LoadingProgress.InGame.Label.ScatteringPollutedJunk>Разбрасывание загрязнённого хлама</LoadingProgress.InGame.Label.ScatteringPollutedJunk>
+	<!-- EN: Scattering road debris -->
+	<LoadingProgress.InGame.Label.ScatteringRoadDebris>Разбрасывание дорожного мусора</LoadingProgress.InGame.Label.ScatteringRoadDebris>
+	<!-- EN: Setting up fog of war -->
+	<LoadingProgress.InGame.Label.SettingUpFogOfWar>Настройка тумана войны</LoadingProgress.InGame.Label.SettingUpFogOfWar>
+	<!-- EN: Setting up map generation -->
+	<LoadingProgress.InGame.Label.SettingUpMapGeneration>Настройка генерации карты</LoadingProgress.InGame.Label.SettingUpMapGeneration>
+	<!-- EN: Setting up world -->
+	<LoadingProgress.InGame.Label.SettingUpWorld>Настройка мира</LoadingProgress.InGame.Label.SettingUpWorld>
+	<!-- EN: Shaping the terrain -->
+	<LoadingProgress.InGame.Label.ShapingTerrain>Формирование рельефа</LoadingProgress.InGame.Label.ShapingTerrain>
+	<!-- EN: Generating map -->
+	<LoadingProgress.InGame.NewGameMapGeneration>Генерация карты</LoadingProgress.InGame.NewGameMapGeneration>
+	<!-- EN: Generating map -->
+	<LoadingProgress.InGame.Phase.EncounterMapGenerationStatic_Generating>Генерация карты</LoadingProgress.InGame.Phase.EncounterMapGenerationStatic_Generating>
+	<!-- EN: Regenerating renderer -->
+	<LoadingProgress.InGame.Phase.EncounterMapGeneration_Deferred>Перегенерация рендерера</LoadingProgress.InGame.Phase.EncounterMapGeneration_Deferred>
+	<!-- EN: Finalizing map -->
+	<LoadingProgress.InGame.Phase.EncounterMapGeneration_Finalize>Завершение карты</LoadingProgress.InGame.Phase.EncounterMapGeneration_Finalize>
+	<!-- EN: Generating map -->
+	<LoadingProgress.InGame.Phase.EncounterMapGeneration_GenSteps>Генерация карты</LoadingProgress.InGame.Phase.EncounterMapGeneration_GenSteps>
+	<!-- EN: Finishing up -->
+	<LoadingProgress.InGame.Phase.EncounterMapGeneration_PostInit>Завершение</LoadingProgress.InGame.Phase.EncounterMapGeneration_PostInit>
+	<!-- EN: Setting up map -->
+	<LoadingProgress.InGame.Phase.EncounterMapGeneration_SetUp>Настройка карты</LoadingProgress.InGame.Phase.EncounterMapGeneration_SetUp>
+	<!-- EN: Spawning colonists -->
+	<LoadingProgress.InGame.Phase.EncounterMapGeneration_SpawningColonists>Создание колонистов</LoadingProgress.InGame.Phase.EncounterMapGeneration_SpawningColonists>
+	<!-- EN: Regenerating renderer -->
+	<LoadingProgress.InGame.Phase.NewGameMapGeneration_Deferred>Перегенерация рендерера</LoadingProgress.InGame.Phase.NewGameMapGeneration_Deferred>
+	<!-- EN: Finalizing map -->
+	<LoadingProgress.InGame.Phase.NewGameMapGeneration_Finalize>Завершение карты</LoadingProgress.InGame.Phase.NewGameMapGeneration_Finalize>
+	<!-- EN: Generating map -->
+	<LoadingProgress.InGame.Phase.NewGameMapGeneration_GenSteps>Генерация карты</LoadingProgress.InGame.Phase.NewGameMapGeneration_GenSteps>
+	<!-- EN: Loading assets -->
+	<LoadingProgress.InGame.Phase.NewGameMapGeneration_LoadingScene>Загрузка ресурсов</LoadingProgress.InGame.Phase.NewGameMapGeneration_LoadingScene>
+	<!-- EN: Finishing up -->
+	<LoadingProgress.InGame.Phase.NewGameMapGeneration_PostInit>Завершение</LoadingProgress.InGame.Phase.NewGameMapGeneration_PostInit>
+	<!-- EN: Setting up map -->
+	<LoadingProgress.InGame.Phase.NewGameMapGeneration_SetUp>Настройка карты</LoadingProgress.InGame.Phase.NewGameMapGeneration_SetUp>
+	<!-- EN: Regenerating layers -->
+	<LoadingProgress.InGame.Phase.PlanetRegeneration_RegeneratingLayers>Перегенерация слоёв</LoadingProgress.InGame.Phase.PlanetRegeneration_RegeneratingLayers>
+	<!-- EN: Regenerating renderer -->
+	<LoadingProgress.InGame.Phase.SaveLoading_Deferred>Перегенерация рендерера</LoadingProgress.InGame.Phase.SaveLoading_Deferred>
+	<!-- EN: Finishing up -->
+	<LoadingProgress.InGame.Phase.SaveLoading_Finishing>Завершение</LoadingProgress.InGame.Phase.SaveLoading_Finishing>
+	<!-- EN: Loading assets -->
+	<LoadingProgress.InGame.Phase.SaveLoading_LoadingScene>Загрузка ресурсов</LoadingProgress.InGame.Phase.SaveLoading_LoadingScene>
+	<!-- EN: Loading maps -->
+	<LoadingProgress.InGame.Phase.SaveLoading_Maps>Загрузка карт</LoadingProgress.InGame.Phase.SaveLoading_Maps>
+	<!-- EN: Initializing game -->
+	<LoadingProgress.InGame.Phase.SaveLoading_PostLoadInits>Инициализация игры</LoadingProgress.InGame.Phase.SaveLoading_PostLoadInits>
+	<!-- EN: Reading file -->
+	<LoadingProgress.InGame.Phase.SaveLoading_ReadingFile>Чтение файла</LoadingProgress.InGame.Phase.SaveLoading_ReadingFile>
+	<!-- EN: Resolving references -->
+	<LoadingProgress.InGame.Phase.SaveLoading_ResolvingCrossReferences>Разрешение ссылок</LoadingProgress.InGame.Phase.SaveLoading_ResolvingCrossReferences>
+	<!-- EN: Spawning things -->
+	<LoadingProgress.InGame.Phase.SaveLoading_Spawning>Создание объектов</LoadingProgress.InGame.Phase.SaveLoading_Spawning>
+	<!-- EN: Loading world -->
+	<LoadingProgress.InGame.Phase.SaveLoading_World>Загрузка мира</LoadingProgress.InGame.Phase.SaveLoading_World>
+	<!-- EN: Regenerating renderer -->
+	<LoadingProgress.InGame.Phase.WorldGeneration_Deferred>Перегенерация рендерера</LoadingProgress.InGame.Phase.WorldGeneration_Deferred>
+	<!-- EN: Generating layers -->
+	<LoadingProgress.InGame.Phase.WorldGeneration_LayerSteps>Генерация слоёв</LoadingProgress.InGame.Phase.WorldGeneration_LayerSteps>
+	<!-- EN: Setting up -->
+	<LoadingProgress.InGame.Phase.WorldGeneration_SetupSteps>Настройка</LoadingProgress.InGame.Phase.WorldGeneration_SetupSteps>
+	<!-- EN: Regenerating planet -->
+	<LoadingProgress.InGame.PlanetRegeneration>Перегенерация планеты</LoadingProgress.InGame.PlanetRegeneration>
+	<!-- EN: Loading game -->
+	<LoadingProgress.InGame.SaveLoading>Загрузка игры</LoadingProgress.InGame.SaveLoading>
+	<!-- EN: Generating world -->
+	<LoadingProgress.InGame.WorldGeneration>Генерация мира</LoadingProgress.InGame.WorldGeneration>
+	<!-- EN: Loading progress: Regenerating renderer -->
+	<LoadingProgress.InGameExecuteToExecuteWhenFinished>Ход загрузки: перегенерация рендерера</LoadingProgress.InGameExecuteToExecuteWhenFinished>
+	<!-- EN: - Keep pinned sessions past that limit -->
+	<LoadingProgress.KeepPinnedSessions>— Сохранять закреплённые сессии сверх этого предела</LoadingProgress.KeepPinnedSessions>
+	<!-- EN: When enabled, a pinned session is never the one dropped when the limit is reached, and does not occupy one of the slots.  Turn this off to have pinned sessions age out like any other, with the pin affecting only where they appear in the list. -->
+	<LoadingProgress.KeepPinnedSessions.Tip>Если включено, закреплённая сессия никогда не отпадает при достижении предела и не занимает один из слотов. Отключите, чтобы закреплённые сессии устаревали как любые другие, а закрепление влияло только на их место в списке.</LoadingProgress.KeepPinnedSessions.Tip>
+	<!-- EN: - Keep sessions from startups that never finished -->
+	<LoadingProgress.KeepUnfinishedBoots>— Сохранять сессии незавершённых запусков</LoadingProgress.KeepUnfinishedBoots>
+	<!-- EN: A startup that hangs or crashes partway through writes no report at all today, which loses the runs with the most diagnostic value.  When enabled, a small marker is kept while the game loads and removed once it finishes. One still present at the next startup becomes a history entry recording when that startup began and which loading stage it reached. There is no per-mod breakdown for such a run, because the game stopped before there was one. -->
+	<LoadingProgress.KeepUnfinishedBoots.Tip>Запуск, который зависает или вылетает на полпути, сегодня вообще не пишет отчёт, что теряет запуски с наибольшей диагностической ценностью. Если включено, во время загрузки игры сохраняется маленький маркер, который удаляется после её завершения. Маркер, всё ещё присутствующий при следующем запуске, становится записью в истории с указанием, когда начался тот запуск и до какого этапа загрузки он дошёл. Для такого запуска нет разбивки по модам, поскольку игра остановилась раньше.</LoadingProgress.KeepUnfinishedBoots.Tip>
+	<!-- EN: Show loading time -->
+	<LoadingProgress.LastLoadingTime>Показывать время загрузки</LoadingProgress.LastLoadingTime>
+	<!-- EN: When enabled, the mod will display the time elapsed so far. Once the game has loaded at least once, it will store it for next time, and use it as the estimated loading time for the next loading session. -->
+	<LoadingProgress.LastLoadingTime.Tip>Если включено, мод будет показывать прошедшее время. После хотя бы одной загрузки игры он сохранит его для следующего раза и будет использовать его как предполагаемое время загрузки для следующей сессии загрузки.</LoadingProgress.LastLoadingTime.Tip>
+	<!-- EN: Show loading time in bottom-right corner of the main menu -->
+	<LoadingProgress.LastLoadingTimeInCorner>Показывать время загрузки в правом нижнем углу главного меню</LoadingProgress.LastLoadingTimeInCorner>
+	<!-- EN: When enabled, the mod will show the time it took to load the game in the bottom-right corner of the main menu. -->
+	<LoadingProgress.LastLoadingTimeInCorner.Tip>Если включено, мод будет показывать время, занявшее загрузку игры, в правом нижнем углу главного меню.</LoadingProgress.LastLoadingTimeInCorner.Tip>
+	<!-- EN: - Show loading time progress bar -->
+	<LoadingProgress.LastLoadingTimeProgressBar>— Показывать полосу хода загрузки по времени</LoadingProgress.LastLoadingTimeProgressBar>
+	<!-- EN: When enabled, the mod will show a progress bar during loading that indicates how much time has passed since the game started loading compared to the expected time. -->
+	<LoadingProgress.LastLoadingTimeProgressBar.Tip>Если включено, мод будет показывать полосу хода во время загрузки, указывающую, сколько времени прошло с начала загрузки игры по сравнению с ожидаемым временем.</LoadingProgress.LastLoadingTimeProgressBar.Tip>
+	<!-- EN: Game took {0} to load -->
+	<LoadingProgress.LoadingTime>Игра загружалась {0}</LoadingProgress.LoadingTime>
+	<!-- EN: Click to see loading time broken down in detail. -->
+	<LoadingProgress.LoadingTime.Tip>Нажмите, чтобы увидеть подробную разбивку времени загрузки.</LoadingProgress.LoadingTime.Tip>
+	<!-- EN: Show loading time as countdown -->
+	<LoadingProgress.LoadingTimeAsCountDown>Показывать время загрузки как обратный отсчёт</LoadingProgress.LoadingTimeAsCountDown>
+	<!-- EN: When enabled, the mod will display the loading time as a countdown, starting from the estimated loading time. This is useful to see how much time is left until the game is fully loaded. -->
+	<LoadingProgress.LoadingTimeAsCountDown.Tip>Если включено, мод будет показывать время загрузки как обратный отсчёт, начиная с предполагаемого времени загрузки. Это полезно, чтобы видеть, сколько времени осталось до полной загрузки игры.</LoadingProgress.LoadingTimeAsCountDown.Tip>
+	<!-- EN: Loading time -->
+	<LoadingProgress.LoadingTimeLabel>Время загрузки</LoadingProgress.LoadingTimeLabel>
+	<!-- EN: Loading time not recorded -->
+	<LoadingProgress.LoadingTimeNotRecorded>Время загрузки не записано</LoadingProgress.LoadingTimeNotRecorded>
+	<!-- EN: Estimates to store: {0} -->
+	<LoadingProgress.LoadingTimesCapacity>Оценок для хранения: {0}</LoadingProgress.LoadingTimesCapacity>
+	<!-- EN: How many previous load times to remember when calculating the estimated loading time.  The estimate is a weighted average that gives the 10 most recent launches progressively more influence (from 1× for the 10th-most-recent up to 10× for the most recent). Any launches beyond those 10 all receive equal weight (1×), so they are never completely ignored no matter how many you store.  A higher value produces a more stable estimate by smoothing out one-off slow or fast loads. -->
+	<LoadingProgress.LoadingTimesCapacity.Tip>Сколько времён предыдущих загрузок запоминать при расчёте предполагаемого времени загрузки. Оценка — это взвешенное среднее, в котором 10 самых недавних запусков имеют постепенно убывающее влияние (от 1× для десятого по давности до 10× для самого недавнего). Все запуски за пределами этих 10 получают одинаковый вес (1×), поэтому они никогда полностью не игнорируются, сколько бы вы их ни хранили. Большее значение даёт более стабильную оценку, сглаживая разовые медленные или быстрые загрузки.</LoadingProgress.LoadingTimesCapacity.Tip>
+	<!-- EN: Loading window placement -->
+	<LoadingProgress.LoadingWindowPlacement>Расположение окна загрузки</LoadingProgress.LoadingWindowPlacement>
+	<!-- EN: Manage saved sessions... -->
+	<LoadingProgress.ManageSessions>Управлять сохранёнными сессиями...</LoadingProgress.ManageSessions>
+	<!-- EN: Heap: {0}  ·  Process: {1} -->
+	<LoadingProgress.MemoryUsage>Куча: {0}  ·  Процесс: {1}</LoadingProgress.MemoryUsage>
+	<!-- EN: Middle -->
+	<LoadingProgress.Middle>По центру</LoadingProgress.Middle>
+	<!-- EN: Middle (inverted) -->
+	<LoadingProgress.MiddleInverted>По центру (инвертированно)</LoadingProgress.MiddleInverted>
+	<!-- EN: (Mod list has changed since last game start; estimate may be inaccurate.) -->
+	<LoadingProgress.ModHashChanged>(Список модов изменился с прошлого запуска игры; оценка может быть неточной.)</LoadingProgress.ModHashChanged>
+	<!-- EN: Patch in-game renderer regeneration to keep the loading window responsive -->
+	<LoadingProgress.PatchInGameDeferredRepaint>Патчить перегенерацию внутриигрового рендерера, чтобы окно загрузки оставалось отзывчивым</LoadingProgress.PatchInGameDeferredRepaint>
+	<!-- EN: When enabled, the mod also makes the map/world renderer regeneration that happens after generating or loading finishes (part of the process that otherwise freezes the loading window for its whole duration) run in smaller pieces with repaints in between, so the window keeps updating instead of appearing to hang. This applies to new games, loaded saves, settling or generating maps in-play, and world generation.  If you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue. -->
+	<LoadingProgress.PatchInGameDeferredRepaint.Tip>Если включено, мод также делает перегенерацию рендерера карты и мира после завершения генерации или загрузки (часть процесса, которая иначе замораживает окно загрузки на всю его длительность) небольшими порциями с перерисовками между ними, чтобы окно продолжало обновляться, а не казалось зависшим. Это относится к новым играм, загруженным сохранениям, расселению и генерации карт во время игры и генерации мира. Если у вас возникнут проблемы с Loading Progress, попробуйте отключить эту настройку и посмотреть, решит ли это проблему.</LoadingProgress.PatchInGameDeferredRepaint.Tip>
+	<!-- EN: Patch late-loading initialization code to show loading progress -->
+	<LoadingProgress.PatchInitialization>Патчить код поздней инициализации, чтобы показывать ход загрузки</LoadingProgress.PatchInitialization>
+	<!-- EN: When enabled, the mod will patch the part during RimWorld's startup process where the game typically hangs to make it more responsive. This allows the mod to track and display loading progress for each static constructor. This should not cause any problems unless you are running mods that very specifically have targeted this code and is very timing sensitive.  If you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue. -->
+	<LoadingProgress.PatchInitialization.Tip>Если включено, мод патчит ту часть процесса запуска RimWorld, где игра обычно зависает, чтобы сделать её более отзывчивой. Это позволяет моду отслеживать и показывать ход загрузки для каждого статического конструктора. Проблем быть не должно, если только вы не используете моды, специально нацеленные на этот код и очень чувствительные к таймингу. Если у вас возникнут проблемы с Loading Progress, попробуйте отключить эту настройку и посмотреть, решит ли это проблему.</LoadingProgress.PatchInitialization.Tip>
+	<!-- EN: Patch content loading code to show loading progress -->
+	<LoadingProgress.PatchReloadContent>Патчить код загрузки контента, чтобы показывать ход загрузки</LoadingProgress.PatchReloadContent>
+	<!-- EN: When enabled, the mod will replace the method that loads mod content to track and display loading progress for each content pack being reloaded. This should not cause any problems unless you are running mods that very specifically have targeted this code. The mod will log a warning if it detects any other mods patching this code.  If you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue. Feel free to report any problems you encounter with mods that triggered the warning message. -->
+	<LoadingProgress.PatchReloadContent.Tip>Если включено, мод заменяет метод, загружающий контент модов, чтобы отслеживать и показывать ход загрузки для каждого перезагружаемого контент-пака. Проблем быть не должно, если только вы не используете моды, специально нацеленные на этот код. Мод запишет предупреждение в журнал, если обнаружит, что другой мод патчит этот код. Если у вас возникнут проблемы с Loading Progress, попробуйте отключить эту настройку и посмотреть, решит ли это проблему. Не стесняйтесь сообщать о любых проблемах с модами, вызвавшими это предупреждение.</LoadingProgress.PatchReloadContent.Tip>
+	<!-- EN: Progress bar color -->
+	<LoadingProgress.ProgressBarColor>Цвет полосы хода</LoadingProgress.ProgressBarColor>
+	<!-- EN: The color of the main progress bar in the loading progress window. -->
+	<LoadingProgress.ProgressBarColor.Tip>Цвет основной полосы хода в окне хода загрузки.</LoadingProgress.ProgressBarColor.Tip>
+	<!-- EN: Reset -->
+	<LoadingProgress.Reset>Сбросить</LoadingProgress.Reset>
+	<!-- EN: - Sessions to keep: {0} -->
+	<LoadingProgress.SessionsToKeep>— Сессий для хранения: {0}</LoadingProgress.SessionsToKeep>
+	<!-- EN: How many past startup impact sessions to keep on disk.  A session costs roughly 950 bytes per mod, so on a 230-mod list each one is around 220 KB. The oldest session drops off once the limit is reached.  This is separate from 'Estimates to store' above, which counts loading time samples feeding the estimate rather than sessions on disk. -->
+	<LoadingProgress.SessionsToKeep.Tip>Сколько прошлых сессий влияния на запуск хранить на диске. Сессия стоит примерно 950 байт на мод, поэтому при списке из 230 модов каждая занимает около 220 КБ. Самая старая сессия отпадает при достижении предела. Это отдельно от «Оценок для хранения» выше, которые считают образцы времени загрузки для оценки, а не сессии на диске.</LoadingProgress.SessionsToKeep.Tip>
+	<!-- EN: - Show base game's background-thread startup impact -->
+	<LoadingProgress.ShowBaseGameOffThreadImpact>— Показывать влияние базовой игры на запуск в фоновых потоках</LoadingProgress.ShowBaseGameOffThreadImpact>
+	<!-- EN: When enabled, the startup impact window shows a second bar under the base game's impact bar, breaking down the time the base game spent doing work on background threads during startup, separately from its main thread work.  This is off by default because most people won't find it particularly informative, but it's here if you want the extra detail. -->
+	<LoadingProgress.ShowBaseGameOffThreadImpact.Tip>Если включено, окно влияния на запуск показывает вторую полосу под полосой влияния базовой игры с разбивкой времени, которое базовая игра потратила на работу в фоновых потоках во время запуска, отдельно от работы в главном потоке. По умолчанию выключено, потому что большинству людей это не особенно информативно, но оно здесь, если нужна дополнительная детализация.</LoadingProgress.ShowBaseGameOffThreadImpact.Tip>
+	<!-- EN: Show Faster Game Loading's early mod content loading progress -->
+	<LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading>Показывать раннюю загрузку контента модов Faster Game Loading</LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading>
+	<!-- EN: When enabled, and Faster Game Loading is active, the mod will show an additional loading indicator for mod content that is loaded early during the game startup process. -->
+	<LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading.Tip>Если включено и Faster Game Loading активна, мод будет показывать дополнительный индикатор загрузки контента модов, который загружается рано в процессе запуска игры.</LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading.Tip>
+	<!-- EN: Show loading progress during in-game generation/loading -->
+	<LoadingProgress.ShowInGameLoadingProgress>Показывать ход загрузки во время внутриигровой генерации и загрузки</LoadingProgress.ShowInGameLoadingProgress>
+	<!-- EN: When enabled, the mod shows a loading window during in-game long operations too, such as generating a new world, generating the map for a new game, and loading a save. -->
+	<LoadingProgress.ShowInGameLoadingProgress.Tip>Если включено, мод также показывает окно загрузки во время длительных внутриигровых операций, например генерации нового мира, генерации карты новой игры и загрузки сохранения.</LoadingProgress.ShowInGameLoadingProgress.Tip>
+	<!-- EN: Show memory usage -->
+	<LoadingProgress.ShowMemoryUsage>Показывать использование памяти</LoadingProgress.ShowMemoryUsage>
+	<!-- EN: When enabled, the loading window shows the current managed (Mono) heap size and the game process's total memory usage (working set).  The process figure is the more useful one for judging overall RAM pressure; the heap figure is a narrower measure of only the .NET-managed portion of memory. -->
+	<LoadingProgress.ShowMemoryUsage.Tip>Если включено, окно загрузки показывает текущий размер управляемой (Mono) кучи и общее использование памяти процессом игры (рабочий набор). Показатель процесса полезнее для оценки общего давления на оперативную память; показатель кучи — это более узкая мера только управляемой части памяти .NET.</LoadingProgress.ShowMemoryUsage.Tip>
+	<!-- EN: - Show startup impact times in seconds and milliseconds only -->
+	<LoadingProgress.ShowStartupImpactTimesInSecondsOnly>— Показывать время влияния на запуск только в секундах и миллисекундах</LoadingProgress.ShowStartupImpactTimesInSecondsOnly>
+	<!-- EN: When enabled, the startup impact window and exported reports show every time in seconds or milliseconds, such as 324.3 s.  When disabled, times of a minute or longer also include minutes, and hours from an hour up, such as 5:24.3 or 1:02:05.4. -->
+	<LoadingProgress.ShowStartupImpactTimesInSecondsOnly.Tip>Если включено, окно влияния на запуск и экспортируемые отчёты показывают каждое время в секундах или миллисекундах, например 324,3 с. Если отключено, времена от минуты и длиннее также включают минуты, а от часа — часы, например 5:24,3 или 1:02:05,4.</LoadingProgress.ShowStartupImpactTimesInSecondsOnly.Tip>
+	<!-- EN: Progress bar sub-stage color -->
+	<LoadingProgress.SmallBarColor>Цвет подэтапа полосы хода</LoadingProgress.SmallBarColor>
+	<!-- EN: The color of the sub-stage indicator on the main progress bar in the loading progress window. -->
+	<LoadingProgress.SmallBarColor.Tip>Цвет индикатора подэтапа на основной полосе хода в окне хода загрузки.</LoadingProgress.SmallBarColor.Tip>
+	<!-- EN: Applying XML patches... (&lt;i&gt;{0}&lt;/i&gt;) -->
+	<LoadingProgress.Stage.ApplyPatches>Применение XML-патчей... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.ApplyPatches>
+	<!-- EN: Baking static atlases... -->
+	<LoadingProgress.Stage.AtlasBaking>Запекание статических атласов...</LoadingProgress.Stage.AtlasBaking>
+	<!-- EN: Clearing cached patches... -->
+	<LoadingProgress.Stage.ClearCachedPatches>Очистка кэшированных патчей...</LoadingProgress.Stage.ClearCachedPatches>
+	<!-- EN: Combining XML... -->
+	<LoadingProgress.Stage.CombineIntoUnifiedXml>Объединение XML...</LoadingProgress.Stage.CombineIntoUnifiedXml>
+	<!-- EN: Copying all Defs from mods to global databases... -->
+	<LoadingProgress.Stage.CopyAllDefsToGlobalDatabases>Копирование всех дефов из модов в глобальные базы данных...</LoadingProgress.Stage.CopyAllDefsToGlobalDatabases>
+	<!-- EN: Checking all defs for errors... -->
+	<LoadingProgress.Stage.ErrorCheckAllDefs>Проверка всех дефов на ошибки...</LoadingProgress.Stage.ErrorCheckAllDefs>
+	<!-- EN: Checking XML patches for errors... -->
+	<LoadingProgress.Stage.ErrorCheckPatches>Проверка XML-патчей на ошибки...</LoadingProgress.Stage.ErrorCheckPatches>
+	<!-- EN: Checking XML patches for errors.. (&lt;i&gt;{0}&lt;/i&gt;) -->
+	<LoadingProgress.Stage.ErrorCheckPatches.ForMod>Проверка XML-патчей на ошибки.. (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.ErrorCheckPatches.ForMod>
+	<!-- EN: Running delayed initialization tasks... (&lt;i&gt;{0}&lt;/i&gt;) -->
+	<LoadingProgress.Stage.ExecuteToExecuteWhenFinished>Выполнение отложенных задач инициализации... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.ExecuteToExecuteWhenFinished>
+	<!-- EN: Loading asset bundles for &lt;i&gt;{0}&lt;/i&gt; -->
+	<LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.asset_bundles>Загрузка пакетов ресурсов для &lt;i&gt;{0}&lt;/i&gt;</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.asset_bundles>
+	<!-- EN: Loading audio clips for &lt;i&gt;{0}&lt;/i&gt; -->
+	<LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.audio_clips>Загрузка аудиоклипов для &lt;i&gt;{0}&lt;/i&gt;</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.audio_clips>
+	<!-- EN: Loading strings for &lt;i&gt;{0}&lt;/i&gt; -->
+	<LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.strings>Загрузка строк для &lt;i&gt;{0}&lt;/i&gt;</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.strings>
+	<!-- EN: Loading textures for &lt;i&gt;{0}&lt;/i&gt; -->
+	<LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.textures>Загрузка текстур для &lt;i&gt;{0}&lt;/i&gt;</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.textures>
+	<!-- EN: Finished! -->
+	<LoadingProgress.Stage.Finished>Готово!</LoadingProgress.Stage.Finished>
+	<!-- EN: Running garbage collection... -->
+	<LoadingProgress.Stage.GarbageCollection>Выполнение сборки мусора...</LoadingProgress.Stage.GarbageCollection>
+	<!-- EN: Generating implied Defs (pre-resolve)... -->
+	<LoadingProgress.Stage.GenerateImpliedDefs>Генерация неявных дефов (до разрешения)...</LoadingProgress.Stage.GenerateImpliedDefs>
+	<!-- EN: Running global operations (early pass)... -->
+	<LoadingProgress.Stage.GlobalOperationsEarly>Выполнение глобальных операций (ранний проход)...</LoadingProgress.Stage.GlobalOperationsEarly>
+	<!-- EN: Initializing... -->
+	<LoadingProgress.Stage.Initializing>Инициализация...</LoadingProgress.Stage.Initializing>
+	<!-- EN: Injecting selected language data into game data (early pass)... -->
+	<LoadingProgress.Stage.InjectSelectedLanguageDataEarly>Внедрение выбранных языковых данных в данные игры (ранний проход)...</LoadingProgress.Stage.InjectSelectedLanguageDataEarly>
+	<!-- EN: Injecting selected language data into game data... -->
+	<LoadingProgress.Stage.InjectSelectedLanguageDataIntoGameData>Внедрение выбранных языковых данных в данные игры...</LoadingProgress.Stage.InjectSelectedLanguageDataIntoGameData>
+	<!-- EN: Loading legacy backstory translations... -->
+	<LoadingProgress.Stage.LegacyBackstoryTranslations>Загрузка устаревших переводов предысторий...</LoadingProgress.Stage.LegacyBackstoryTranslations>
+	<!-- EN: Loading language data... (&lt;i&gt;{0}&lt;/i&gt;) -->
+	<LoadingProgress.Stage.LoadLanguage>Загрузка языковых данных... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.LoadLanguage>
+	<!-- EN: Loading language metadata... -->
+	<LoadingProgress.Stage.LoadLanguageMetadata>Загрузка метаданных языка...</LoadingProgress.Stage.LoadLanguageMetadata>
+	<!-- EN: Loading mod XML... (&lt;i&gt;{0}&lt;/i&gt;) -->
+	<LoadingProgress.Stage.LoadModXml>Загрузка XML модов... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.LoadModXml>
+	<!-- EN: Loading all bios... -->
+	<LoadingProgress.Stage.LoadingAllBios>Загрузка всех биографий...</LoadingProgress.Stage.LoadingAllBios>
+	<!-- EN: Loading defs... (&lt;i&gt;{0}&lt;/i&gt;) -->
+	<LoadingProgress.Stage.LoadingDefs>Загрузка дефов... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.LoadingDefs>
+	<!-- EN: Loading defs... (&lt;i&gt;{0} — {1} ({2})&lt;/i&gt;) -->
+	<LoadingProgress.Stage.LoadingDefs.WithDef>Загрузка дефов... (&lt;i&gt;{0} — {1} ({2})&lt;/i&gt;)</LoadingProgress.Stage.LoadingDefs.WithDef>
+	<!-- EN: Loading mod classes... (&lt;i&gt;{0}&lt;/i&gt;) -->
+	<LoadingProgress.Stage.LoadingModClasses>Загрузка классов модов... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.LoadingModClasses>
+	<!-- EN: Running other global operations (post-resolve)... -->
+	<LoadingProgress.Stage.OtherOperationsPostResolve>Выполнение других глобальных операций (после разрешения)...</LoadingProgress.Stage.OtherOperationsPostResolve>
+	<!-- EN: Running other global operations (pre-resolve)... -->
+	<LoadingProgress.Stage.OtherOperationsPreResolve>Выполнение других глобальных операций (до разрешения)...</LoadingProgress.Stage.OtherOperationsPreResolve>
+	<!-- EN: Parsing and processing XML... -->
+	<LoadingProgress.Stage.ParseAndProcessXml>Разбор и обработка XML...</LoadingProgress.Stage.ParseAndProcessXml>
+	<!-- EN: Parsing and processing XML... (&lt;i&gt;{0}&lt;/i&gt;) -->
+	<LoadingProgress.Stage.ParseAndProcessXml.ForMod>Разбор и обработка XML... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.ParseAndProcessXml.ForMod>
+	<!-- EN: Rebinding DefOfs (early)... -->
+	<LoadingProgress.Stage.RebindDefOfsEarly>Перепривязка DefOfs (ранняя)...</LoadingProgress.Stage.RebindDefOfsEarly>
+	<!-- EN: Rebinding DefOfs (final)... -->
+	<LoadingProgress.Stage.RebindDefOfsFinal>Перепривязка DefOfs (финальная)...</LoadingProgress.Stage.RebindDefOfsFinal>
+	<!-- EN: Resolving cross-references between Defs made by the implied defs... -->
+	<LoadingProgress.Stage.ResolveCrossReferencesBetweenImpliedDefs>Разрешение перекрёстных ссылок между дефами, созданными неявными дефами...</LoadingProgress.Stage.ResolveCrossReferencesBetweenImpliedDefs>
+	<!-- EN: Resolving cross-references between non-implied Defs (stage 1)... -->
+	<LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage1>Разрешение перекрёстных ссылок между неявными дефами (этап 1)...</LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage1>
+	<!-- EN: Resolving cross-references between non-implied Defs (stage 2)... -->
+	<LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage2>Разрешение перекрёстных ссылок между неявными дефами (этап 2)...</LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage2>
+	<!-- EN: Resolving references... (&lt;i&gt;{0}&lt;/i&gt;) -->
+	<LoadingProgress.Stage.ResolveReferences>Разрешение ссылок... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.ResolveReferences>
+	<!-- EN: Giving short hashes to defs... -->
+	<LoadingProgress.Stage.ShortHashGiving>Присвоение коротких хэшей дефам...</LoadingProgress.Stage.ShortHashGiving>
+	<!-- EN: Calling all static constructors... (&lt;i&gt;{0}&lt;/i&gt;) -->
+	<LoadingProgress.Stage.StaticConstructorOnStartupCallAll>Вызов всех статических конструкторов... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.StaticConstructorOnStartupCallAll>
+	<!-- EN: Building Translation Key system mappings... -->
+	<LoadingProgress.Stage.TKeySystemBuildMappings>Построение соответствий системы ключей перевода...</LoadingProgress.Stage.TKeySystemBuildMappings>
+	<!-- EN: Parsing Translation Key system... -->
+	<LoadingProgress.Stage.TKeySystemParse>Разбор системы ключей перевода...</LoadingProgress.Stage.TKeySystemParse>
+	<!-- EN: Clearing XML inheritance... -->
+	<LoadingProgress.Stage.XmlInheritanceClear>Очистка наследования XML...</LoadingProgress.Stage.XmlInheritanceClear>
+	<!-- EN: Resolving XML inheritance... -->
+	<LoadingProgress.Stage.XmlInheritanceResolve>Разрешение наследования XML...</LoadingProgress.Stage.XmlInheritanceResolve>
+	<!-- EN: Clearing filesystem cache -->
+	<LoadingProgress.StartupImpact.AbstractFilesystemClearAllCache>Очистка кэша файловой системы</LoadingProgress.StartupImpact.AbstractFilesystemClearAllCache>
+	<!-- EN: Applying patches -->
+	<LoadingProgress.StartupImpact.ApplyPatches>Применение патчей</LoadingProgress.StartupImpact.ApplyPatches>
+	<!-- EN: Loading and injecting legacy backstory translations -->
+	<LoadingProgress.StartupImpact.BackStoryTranslationUtilityLoadAndInjectBackstoryData>Загрузка и внедрение устаревших переводов предысторий</LoadingProgress.StartupImpact.BackStoryTranslationUtilityLoadAndInjectBackstoryData>
+	<!-- EN: And {0} more -->
+	<LoadingProgress.StartupImpact.Breakdown.More>И ещё {0}</LoadingProgress.StartupImpact.Breakdown.More>
+	<!-- EN: Clearing cached patches -->
+	<LoadingProgress.StartupImpact.ClearCachedPatches>Очистка кэшированных патчей</LoadingProgress.StartupImpact.ClearCachedPatches>
+	<!-- EN: Clearing cached XML inheritance -->
+	<LoadingProgress.StartupImpact.ClearCachedXmlInheritance>Очистка кэшированного наследования XML</LoadingProgress.StartupImpact.ClearCachedXmlInheritance>
+	<!-- EN: Running global operations (early pass) -->
+	<LoadingProgress.StartupImpact.ColoredTextResetStaticData>Выполнение глобальных операций (ранний проход)</LoadingProgress.StartupImpact.ColoredTextResetStaticData>
+	<!-- EN: Impact -->
+	<LoadingProgress.StartupImpact.ColumnImpact>Влияние</LoadingProgress.StartupImpact.ColumnImpact>
+	<!-- EN: Mod -->
+	<LoadingProgress.StartupImpact.ColumnName>Мод</LoadingProgress.StartupImpact.ColumnName>
+	<!-- EN: Loading phase -->
+	<LoadingProgress.StartupImpact.ColumnPhase>Фаза загрузки</LoadingProgress.StartupImpact.ColumnPhase>
+	<!-- EN: Combining XML into a single XML document -->
+	<LoadingProgress.StartupImpact.CombineXml>Объединение XML в единый XML-документ</LoadingProgress.StartupImpact.CombineXml>
+	<!-- EN: Mods only in the compared session -->
+	<LoadingProgress.StartupImpact.Compare.AddedMods>Моды только в сравниваемой сессии</LoadingProgress.StartupImpact.Compare.AddedMods>
+	<!-- EN: {0} (baseline) -->
+	<LoadingProgress.StartupImpact.Compare.BaselineSession>{0} (базовая)</LoadingProgress.StartupImpact.Compare.BaselineSession>
+	<!-- EN: Compare -->
+	<LoadingProgress.StartupImpact.Compare.Button>Сравнить</LoadingProgress.StartupImpact.Compare.Button>
+	<!-- EN: Change -->
+	<LoadingProgress.StartupImpact.Compare.Change>Изменение</LoadingProgress.StartupImpact.Compare.Change>
+	<!-- EN: changed -->
+	<LoadingProgress.StartupImpact.Compare.Changed>изменилось</LoadingProgress.StartupImpact.Compare.Changed>
+	<!-- EN: Compared -->
+	<LoadingProgress.StartupImpact.Compare.Compared>Сравниваемая</LoadingProgress.StartupImpact.Compare.Compared>
+	<!-- EN: Defs parsed -->
+	<LoadingProgress.StartupImpact.Compare.DefsParsed>Разобрано дефов</LoadingProgress.StartupImpact.Compare.DefsParsed>
+	<!-- EN: different -->
+	<LoadingProgress.StartupImpact.Compare.Different>различно</LoadingProgress.StartupImpact.Compare.Different>
+	<!-- EN: Harmony patches timed separately -->
+	<LoadingProgress.StartupImpact.Compare.HarmonyHooks>Патчи Harmony замеряются отдельно</LoadingProgress.StartupImpact.Compare.HarmonyHooks>
+	<!-- EN: Loading time: {0} → {1} ({2}) -->
+	<LoadingProgress.StartupImpact.Compare.Headline>Время загрузки: {0} → {1} ({2})</LoadingProgress.StartupImpact.Compare.Headline>
+	<!-- EN: These sessions ran with different mod lists, so their times are not directly comparable. -->
+	<LoadingProgress.StartupImpact.Compare.Issue.DifferentModList>Эти сессии запускались с разными списками модов, поэтому их времена напрямую несравнимы.</LoadingProgress.StartupImpact.Compare.Issue.DifferentModList>
+	<!-- EN: 'Time other mods' Harmony patches separately' differs between these sessions. It moves time out of the steps the patches ran in and onto the mods they belong to, so per-mod and per-step changes can be moves rather than costs. -->
+	<LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingDiffers>Настройка «Замерять патчи Harmony других модов отдельно» различается между этими сессиями. Она перекладывает время из шагов, где выполнялись патчи, на моды, которым они принадлежат, поэтому изменения по модам и по шагам могут быть перекладываниями, а не затратами.</LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingDiffers>
+	<!-- EN: At least one of these sessions was saved before Loading Progress recorded whether Harmony patches were timed separately. -->
+	<LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingUnknown>Как минимум одна из этих сессий была сохранена до того, как Loading Progress начала записывать, замеряются ли патчи Harmony отдельно.</LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingUnknown>
+	<!-- EN: The mods were loaded in a different order. -->
+	<LoadingProgress.StartupImpact.Compare.Issue.ModOrderChanged>Моды загружались в другом порядке.</LoadingProgress.StartupImpact.Compare.Issue.ModOrderChanged>
+	<!-- EN: Only one of these sessions was timed to the main menu, so their startup times cover different spans. Compare their loading times instead. -->
+	<LoadingProgress.StartupImpact.Compare.Issue.NotBothTimedToMenu>Только одна из этих сессий замерялась до главного меню, поэтому их времена запуска охватывают разные интервалы. Сравнивайте вместо этого их времена загрузки.</LoadingProgress.StartupImpact.Compare.Issue.NotBothTimedToMenu>
+	<!-- EN: Loading time -->
+	<LoadingProgress.StartupImpact.Compare.LoadingTime>Время загрузки</LoadingProgress.StartupImpact.Compare.LoadingTime>
+	<!-- EN: Largest changes: -->
+	<LoadingProgress.StartupImpact.Compare.ModDetails>Крупнейшие изменения:</LoadingProgress.StartupImpact.Compare.ModDetails>
+	<!-- EN: Mod list -->
+	<LoadingProgress.StartupImpact.Compare.ModList>Список модов</LoadingProgress.StartupImpact.Compare.ModList>
+	<!-- EN: Mod load order -->
+	<LoadingProgress.StartupImpact.Compare.ModOrder>Порядок загрузки модов</LoadingProgress.StartupImpact.Compare.ModOrder>
+	<!-- EN: Mods loaded -->
+	<LoadingProgress.StartupImpact.Compare.ModsLoaded>Загружено модов</LoadingProgress.StartupImpact.Compare.ModsLoaded>
+	<!-- EN: Times vary from run to run, sometimes by seconds. A change is only likely to be real when it shows up every time you compare runs with and without it. -->
+	<LoadingProgress.StartupImpact.Compare.NoiseHint>Времена колеблются от запуска к запуску, иногда на секунды. Изменение вероятно реально лишь тогда, когда оно проявляется каждый раз при сравнении запусков с ним и без него.</LoadingProgress.StartupImpact.Compare.NoiseHint>
+	<!-- EN: varies -->
+	<LoadingProgress.StartupImpact.Compare.Noisy>колеблется</LoadingProgress.StartupImpact.Compare.Noisy>
+	<!-- EN: Most of this mod's change is in steps known to vary a lot between runs even when nothing has changed, so it may be noise. -->
+	<LoadingProgress.StartupImpact.Compare.Noisy.ModTip>Большая часть изменения этого мода приходится на шаги, известные своей сильной изменчивостью между запусками даже без изменений, поэтому это может быть шум.</LoadingProgress.StartupImpact.Compare.Noisy.ModTip>
+	<!-- EN: This is known to vary a lot between runs even when nothing has changed, so a change here may be noise. -->
+	<LoadingProgress.StartupImpact.Compare.Noisy.Tip>Известно, что это сильно колеблется между запусками даже без изменений, поэтому изменение здесь может быть шумом.</LoadingProgress.StartupImpact.Compare.Noisy.Tip>
+	<!-- EN: not loaded -->
+	<LoadingProgress.StartupImpact.Compare.NotLoaded>не загружено</LoadingProgress.StartupImpact.Compare.NotLoaded>
+	<!-- EN: There is no other saved session with a breakdown to compare this one with. -->
+	<LoadingProgress.StartupImpact.Compare.NothingToCompare>Нет другой сохранённой сессии с разбивкой, с которой можно сравнить эту.</LoadingProgress.StartupImpact.Compare.NothingToCompare>
+	<!-- EN: off -->
+	<LoadingProgress.StartupImpact.Compare.Off>выключено</LoadingProgress.StartupImpact.Compare.Off>
+	<!-- EN: on -->
+	<LoadingProgress.StartupImpact.Compare.On>включено</LoadingProgress.StartupImpact.Compare.On>
+	<!-- EN: Patch operations applied -->
+	<LoadingProgress.StartupImpact.Compare.PatchOperations>Применено операций патчей</LoadingProgress.StartupImpact.Compare.PatchOperations>
+	<!-- EN: Reference -->
+	<LoadingProgress.StartupImpact.Compare.Reference>Опорная</LoadingProgress.StartupImpact.Compare.Reference>
+	<!-- EN: Mods only in the reference session -->
+	<LoadingProgress.StartupImpact.Compare.RemovedMods>Моды только в опорной сессии</LoadingProgress.StartupImpact.Compare.RemovedMods>
+	<!-- EN: same -->
+	<LoadingProgress.StartupImpact.Compare.Same>одинаково</LoadingProgress.StartupImpact.Compare.Same>
+	<!-- EN: Startup time -->
+	<LoadingProgress.StartupImpact.Compare.StartupTime>Время запуска</LoadingProgress.StartupImpact.Compare.StartupTime>
+	<!-- EN: Each mod's time. A setting that changes what time is credited to whom can move time from one mod to another, so use these to explain a stage's change rather than as a result on their own. -->
+	<LoadingProgress.StartupImpact.Compare.Summary.Mods>Время каждого мода. Настройка, меняющая, кому засчитывается время, может переложить время с одного мода на другой, поэтому используйте это, чтобы объяснить изменение этапа, а не как самостоятельный результат.</LoadingProgress.StartupImpact.Compare.Summary.Mods>
+	<!-- EN: The stages make up the loading time, and are not affected by how time is split between mods. Their changes add up to {0}. -->
+	<LoadingProgress.StartupImpact.Compare.Summary.Stages>Этапы составляют время загрузки и не зависят от того, как время делится между модами. Их изменения суммируются в {0}.</LoadingProgress.StartupImpact.Compare.Summary.Stages>
+	<!-- EN: Time per step, the base game's and all mods' together. A setting that changes what time is credited to whom can move time from one step to another, so use these to explain a stage's change rather than as a result on their own. -->
+	<LoadingProgress.StartupImpact.Compare.Summary.Steps>Время по шагам, базовой игры и всех модов вместе. Настройка, меняющая, кому засчитывается время, может переложить время с одного шага на другой, поэтому используйте это, чтобы объяснить изменение этапа, а не как самостоятельный результат.</LoadingProgress.StartupImpact.Compare.Summary.Steps>
+	<!-- EN: Swap -->
+	<LoadingProgress.StartupImpact.Compare.Swap>Поменять местами</LoadingProgress.StartupImpact.Compare.Swap>
+	<!-- EN: Swap the reference and the compared session. -->
+	<LoadingProgress.StartupImpact.Compare.Swap.Tip>Поменять местами опорную и сравниваемую сессии.</LoadingProgress.StartupImpact.Compare.Swap.Tip>
+	<!-- EN: Mods -->
+	<LoadingProgress.StartupImpact.Compare.Tab.Mods>Моды</LoadingProgress.StartupImpact.Compare.Tab.Mods>
+	<!-- EN: Overview -->
+	<LoadingProgress.StartupImpact.Compare.Tab.Overview>Обзор</LoadingProgress.StartupImpact.Compare.Tab.Overview>
+	<!-- EN: Stages -->
+	<LoadingProgress.StartupImpact.Compare.Tab.Stages>Этапы</LoadingProgress.StartupImpact.Compare.Tab.Stages>
+	<!-- EN: Steps -->
+	<LoadingProgress.StartupImpact.Compare.Tab.Steps>Шаги</LoadingProgress.StartupImpact.Compare.Tab.Steps>
+	<!-- EN: Time to the main menu -->
+	<LoadingProgress.StartupImpact.Compare.TimeToMenu>Время до главного меню</LoadingProgress.StartupImpact.Compare.TimeToMenu>
+	<!-- EN: Compare startups -->
+	<LoadingProgress.StartupImpact.Compare.Title>Сравнение запусков</LoadingProgress.StartupImpact.Compare.Title>
+	<!-- EN: unknown -->
+	<LoadingProgress.StartupImpact.Compare.Unknown>неизвестно</LoadingProgress.StartupImpact.Compare.Unknown>
+	<!-- EN: Compare with... -->
+	<LoadingProgress.StartupImpact.Compare.With>Сравнить с...</LoadingProgress.StartupImpact.Compare.With>
+	<!-- EN: Copying all Defs from mods to global databases -->
+	<LoadingProgress.StartupImpact.DefDatabaseAddAllInMods>Копирование всех дефов из модов в глобальные базы данных</LoadingProgress.StartupImpact.DefDatabaseAddAllInMods>
+	<!-- EN: Generating implied Defs (post-resolve) -->
+	<LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPostResolve>Генерация неявных дефов (после разрешения)</LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPostResolve>
+	<!-- EN: Generating implied Defs (pre-resolve) -->
+	<LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPreResolve>Генерация неявных дефов (до разрешения)</LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPreResolve>
+	<!-- EN: Rebinding DefOfs (early) -->
+	<LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Early>Перепривязка DefOfs (ранняя)</LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Early>
+	<!-- EN: Rebinding DefOfs (final) -->
+	<LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Final>Перепривязка DefOfs (финальная)</LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Final>
+	<!-- EN: Startup loading impact tracking was off when the game started, so there's no data to show for this session. -->
+	<LoadingProgress.StartupImpact.DisabledAtStartup>Отслеживание влияния загрузки при запуске было выключено при старте игры, поэтому данных для этой сессии нет.</LoadingProgress.StartupImpact.DisabledAtStartup>
+	<!-- EN: Enable startup loading impact tracking -->
+	<LoadingProgress.StartupImpact.EnableTracking>Включить отслеживание влияния загрузки при запуске</LoadingProgress.StartupImpact.EnableTracking>
+	<!-- EN: Enable it below to track it the next time the game starts. -->
+	<LoadingProgress.StartupImpact.EnableTrackingHint>Включите ниже, чтобы отслеживать его при следующем запуске игры.</LoadingProgress.StartupImpact.EnableTrackingHint>
+	<!-- EN: Error checking all defs -->
+	<LoadingProgress.StartupImpact.ErrorCheckAllDefs>Проверка всех дефов на ошибки</LoadingProgress.StartupImpact.ErrorCheckAllDefs>
+	<!-- EN: Error checking patches -->
+	<LoadingProgress.StartupImpact.ErrorCheckPatches>Проверка патчей на ошибки</LoadingProgress.StartupImpact.ErrorCheckPatches>
+	<!-- EN: Running delayed initialization task {0} -->
+	<LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished>Выполнение отложенной задачи инициализации {0}</LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished>
+	<!-- EN: Running delayed initialization tasks -->
+	<LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished.Grouped>Выполнение отложенных задач инициализации</LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished.Grouped>
+	<!-- EN: Export failed: {0} -->
+	<LoadingProgress.StartupImpact.ExportFailed>Ошибка экспорта: {0}</LoadingProgress.StartupImpact.ExportFailed>
+	<!-- EN: Export HTML -->
+	<LoadingProgress.StartupImpact.ExportHtml>Экспорт HTML</LoadingProgress.StartupImpact.ExportHtml>
+	<!-- EN: Export this session's startup impact data as a self-contained HTML report you can open in a browser or share with others, without needing this game running. -->
+	<LoadingProgress.StartupImpact.ExportHtml.Tip>Экспортировать данные влияния этой сессии на запуск в виде автономного HTML-отчёта, который можно открыть в браузере или передать другим без запущенной игры.</LoadingProgress.StartupImpact.ExportHtml.Tip>
+	<!-- EN: Exported successfully -->
+	<LoadingProgress.StartupImpact.Exported>Успешно экспортировано</LoadingProgress.StartupImpact.Exported>
+	<!-- EN: Saved to {0} -->
+	<LoadingProgress.StartupImpact.Exported.Tip>Сохранено в {0}</LoadingProgress.StartupImpact.Exported.Tip>
+	<!-- EN: Filter: -->
+	<LoadingProgress.StartupImpact.FilterMods>Фильтр:</LoadingProgress.StartupImpact.FilterMods>
+	<!-- EN: Filter by mod name or package ID -->
+	<LoadingProgress.StartupImpact.FilterMods.Placeholder>Фильтр по имени мода или идентификатору пакета</LoadingProgress.StartupImpact.FilterMods.Placeholder>
+	<!-- EN: Initializing float menu maker map -->
+	<LoadingProgress.StartupImpact.FloatMenuMakerMapInit>Инициализация карты создателя всплывающих меню</LoadingProgress.StartupImpact.FloatMenuMakerMapInit>
+	<!-- EN: Garbage collection and asset unload -->
+	<LoadingProgress.StartupImpact.GarbageCollection>Сборка мусора и выгрузка ресурсов</LoadingProgress.StartupImpact.GarbageCollection>
+	<!-- EN: Texture atlas baking -->
+	<LoadingProgress.StartupImpact.GlobalTextureAtlasManagerBakeStaticAtlases>Запекание текстурных атласов</LoadingProgress.StartupImpact.GlobalTextureAtlasManagerBakeStaticAtlases>
+	<!-- EN: Grouping: by mod -->
+	<LoadingProgress.StartupImpact.GroupByMod>Группировка: по модам</LoadingProgress.StartupImpact.GroupByMod>
+	<!-- EN: Grouping: by loading phase -->
+	<LoadingProgress.StartupImpact.GroupByPhase>Группировка: по фазам загрузки</LoadingProgress.StartupImpact.GroupByPhase>
+	<!-- EN: Switch between showing each mod's impact, and showing the total time all mods together spent in each loading phase. -->
+	<LoadingProgress.StartupImpact.Grouping.Tip>Переключаться между показом влияния каждого мода и показом общего времени всех модов вместе в каждой фазе загрузки.</LoadingProgress.StartupImpact.Grouping.Tip>
+	<!-- EN: Harmony hooks on {0} -->
+	<LoadingProgress.StartupImpact.HarmonyHook>Хуки Harmony в {0}</LoadingProgress.StartupImpact.HarmonyHook>
+	<!-- EN: Harmony hooks -->
+	<LoadingProgress.StartupImpact.HarmonyHook.Grouped>Хуки Harmony</LoadingProgress.StartupImpact.HarmonyHook.Grouped>
+	<!-- EN: History -->
+	<LoadingProgress.StartupImpact.History>История</LoadingProgress.StartupImpact.History>
+	<!-- EN: Choose a baseline -->
+	<LoadingProgress.StartupImpact.History.ChooseBaseline>Выбрать базовую</LoadingProgress.StartupImpact.History.ChooseBaseline>
+	<!-- EN: Clear -->
+	<LoadingProgress.StartupImpact.History.ClearBaseline>Очистить</LoadingProgress.StartupImpact.History.ClearBaseline>
+	<!-- EN: List -->
+	<LoadingProgress.StartupImpact.History.Column.List>Список</LoadingProgress.StartupImpact.History.Column.List>
+	<!-- EN: Time -->
+	<LoadingProgress.StartupImpact.History.Column.Load>Время</LoadingProgress.StartupImpact.History.Column.Load>
+	<!-- EN: Mods -->
+	<LoadingProgress.StartupImpact.History.Column.Mods>Моды</LoadingProgress.StartupImpact.History.Column.Mods>
+	<!-- EN: Notes -->
+	<LoadingProgress.StartupImpact.History.Column.Notes>Заметки</LoadingProgress.StartupImpact.History.Column.Notes>
+	<!-- EN: When -->
+	<LoadingProgress.StartupImpact.History.Column.When>Когда</LoadingProgress.StartupImpact.History.Column.When>
+	<!-- EN: This is the baseline. Deleting it leaves no baseline until you choose another. -->
+	<LoadingProgress.StartupImpact.History.Confirm.Baseline>Это базовая сессия. Её удаление оставит без базовой, пока вы не выберете другую.</LoadingProgress.StartupImpact.History.Confirm.Baseline>
+	<!-- EN: Delete the saved session from {0}? -->
+	<LoadingProgress.StartupImpact.History.Confirm.Delete>Удалить сохранённую сессию от {0}?</LoadingProgress.StartupImpact.History.Confirm.Delete>
+	<!-- EN: Delete -->
+	<LoadingProgress.StartupImpact.History.Delete>Удалить</LoadingProgress.StartupImpact.History.Delete>
+	<!-- EN: No baseline chosen. A baseline is kept whatever the limit is set to. -->
+	<LoadingProgress.StartupImpact.History.Empty.Baseline>Базовая не выбрана. Базовая сессия сохраняется независимо от установленного предела.</LoadingProgress.StartupImpact.History.Empty.Baseline>
+	<!-- EN: Nothing pinned. A pinned session is kept even once it falls outside the limit. -->
+	<LoadingProgress.StartupImpact.History.Empty.Pinned>Ничего не закреплено. Закреплённая сессия сохраняется, даже выйдя за предел.</LoadingProgress.StartupImpact.History.Empty.Pinned>
+	<!-- EN: No sessions saved yet. -->
+	<LoadingProgress.StartupImpact.History.Empty.Recent>Сохранённых сессий пока нет.</LoadingProgress.StartupImpact.History.Empty.Recent>
+	<!-- EN: Baseline -->
+	<LoadingProgress.StartupImpact.History.Group.Baseline>Базовая</LoadingProgress.StartupImpact.History.Group.Baseline>
+	<!-- EN: Pinned -->
+	<LoadingProgress.StartupImpact.History.Group.Pinned>Закреплённые</LoadingProgress.StartupImpact.History.Group.Pinned>
+	<!-- EN: Recent -->
+	<LoadingProgress.StartupImpact.History.Group.Recent>Недавние</LoadingProgress.StartupImpact.History.Group.Recent>
+	<!-- EN: Load -->
+	<LoadingProgress.StartupImpact.History.Load>Загрузить</LoadingProgress.StartupImpact.History.Load>
+	<!-- EN: This startup never finished, so there is no per-mod breakdown to show. -->
+	<LoadingProgress.StartupImpact.History.NoBreakdown>Этот запуск не завершился, поэтому разбивки по модам нет.</LoadingProgress.StartupImpact.History.NoBreakdown>
+	<!-- EN: none -->
+	<LoadingProgress.StartupImpact.History.NoLoadTime>нет</LoadingProgress.StartupImpact.History.NoLoadTime>
+	<!-- EN: Different mod list, not comparable -->
+	<LoadingProgress.StartupImpact.History.Note.DifferentList>Другой список модов, несравнимо</LoadingProgress.StartupImpact.History.Note.DifferentList>
+	<!-- EN: Not timed to the main menu -->
+	<LoadingProgress.StartupImpact.History.Note.ToEndOfLoading>Без замера до главного меню</LoadingProgress.StartupImpact.History.Note.ToEndOfLoading>
+	<!-- EN: Never finished -->
+	<LoadingProgress.StartupImpact.History.Note.Unfinished>Не завершился</LoadingProgress.StartupImpact.History.Note.Unfinished>
+	<!-- EN: Stopped after loading, before the main menu was usable -->
+	<LoadingProgress.StartupImpact.History.Note.UnfinishedAfterLoading>Остановился после загрузки, до готовности главного меню</LoadingProgress.StartupImpact.History.Note.UnfinishedAfterLoading>
+	<!-- EN: Stopped at {0} -->
+	<LoadingProgress.StartupImpact.History.Note.UnfinishedAt>Остановился на {0}</LoadingProgress.StartupImpact.History.Note.UnfinishedAt>
+	<!-- EN: Pin -->
+	<LoadingProgress.StartupImpact.History.Pin>Закрепить</LoadingProgress.StartupImpact.History.Pin>
+	<!-- EN: Set as baseline -->
+	<LoadingProgress.StartupImpact.History.SetBaseline>Сделать базовой</LoadingProgress.StartupImpact.History.SetBaseline>
+	<!-- EN: Baseline cleared. No session holds the role until you choose another. -->
+	<LoadingProgress.StartupImpact.History.Status.BaselineCleared>Базовая очищена. Ни одна сессия не занимает эту роль, пока вы не выберете другую.</LoadingProgress.StartupImpact.History.Status.BaselineCleared>
+	<!-- EN: Baseline set. -->
+	<LoadingProgress.StartupImpact.History.Status.BaselineSet>Базовая установлена.</LoadingProgress.StartupImpact.History.Status.BaselineSet>
+	<!-- EN: Session deleted. -->
+	<LoadingProgress.StartupImpact.History.Status.Deleted>Сессия удалена.</LoadingProgress.StartupImpact.History.Status.Deleted>
+	<!-- EN: That session's data could not be read. -->
+	<LoadingProgress.StartupImpact.History.Status.LoadFailed>Данные этой сессии не удалось прочитать.</LoadingProgress.StartupImpact.History.Status.LoadFailed>
+	<!-- EN: Showing the run from {0}. -->
+	<LoadingProgress.StartupImpact.History.Status.Loaded>Показан запуск от {0}.</LoadingProgress.StartupImpact.History.Status.Loaded>
+	<!-- EN: Pinned. -->
+	<LoadingProgress.StartupImpact.History.Status.Pinned>Закреплено.</LoadingProgress.StartupImpact.History.Status.Pinned>
+	<!-- EN: Unpinned. -->
+	<LoadingProgress.StartupImpact.History.Status.Unpinned>Откреплено.</LoadingProgress.StartupImpact.History.Status.Unpinned>
+	<!-- EN: {0} saved, keeping up to {1} -->
+	<LoadingProgress.StartupImpact.History.Summary>Сохранено: {0}, хранится до {1}</LoadingProgress.StartupImpact.History.Summary>
+	<!-- EN: Startup impact history -->
+	<LoadingProgress.StartupImpact.History.Title>История влияния на запуск</LoadingProgress.StartupImpact.History.Title>
+	<!-- EN: Unpin -->
+	<LoadingProgress.StartupImpact.History.Unpin>Открепить</LoadingProgress.StartupImpact.History.Unpin>
+	<!-- EN: Generated by Loading Progress on {0}. -->
+	<LoadingProgress.StartupImpact.HtmlReport.Footer>Создано Loading Progress {0}.</LoadingProgress.StartupImpact.HtmlReport.Footer>
+	<!-- EN: Startup Impact Report -->
+	<LoadingProgress.StartupImpact.HtmlReport.Title>Отчёт о влиянии на запуск</LoadingProgress.StartupImpact.HtmlReport.Title>
+	<!-- EN: Loading keyboard preferences -->
+	<LoadingProgress.StartupImpact.KeyPrefsInit>Загрузка настроек клавиатуры</LoadingProgress.StartupImpact.KeyPrefsInit>
+	<!-- EN: Loading language metadata -->
+	<LoadingProgress.StartupImpact.LanguageDatabaseInitAllMetadata>Загрузка метаданных языка</LoadingProgress.StartupImpact.LanguageDatabaseInitAllMetadata>
+	<!-- EN: Loading defs -->
+	<LoadingProgress.StartupImpact.LoadDefs>Загрузка дефов</LoadingProgress.StartupImpact.LoadDefs>
+	<!-- EN: Loading patches -->
+	<LoadingProgress.StartupImpact.LoadPatches>Загрузка патчей</LoadingProgress.StartupImpact.LoadPatches>
+	<!-- EN: Injecting selected language data into game data -->
+	<LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataAfterImpliedDefs>Внедрение выбранных языковых данных в данные игры</LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataAfterImpliedDefs>
+	<!-- EN: Injecting selected language data into game data (early pass) -->
+	<LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataBeforeImpliedDefs>Внедрение выбранных языковых данных в данные игры (ранний проход)</LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataBeforeImpliedDefs>
+	<!-- EN: Parsing and processing XML -->
+	<LoadingProgress.StartupImpact.LoadedModManagerParseAndProcessXML>Разбор и обработка XML</LoadingProgress.StartupImpact.LoadedModManagerParseAndProcessXML>
+	<!-- EN: Use logarithmic scale -->
+	<LoadingProgress.StartupImpact.LogarithmicScale>Использовать логарифмическую шкалу</LoadingProgress.StartupImpact.LogarithmicScale>
+	<!-- EN: When this is enabled, the startup impact values will be displayed on a logarithmic scale, compressing large differences in impact so they are easier to compare. Use the Detail slider that appears next to this option to fine-tune how strong the compression is. -->
+	<LoadingProgress.StartupImpact.LogarithmicScale.Tip>Если включено, значения влияния на запуск будут показаны по логарифмической шкале, сжимая большие различия во влиянии, чтобы их было легче сравнивать. Используйте ползунок детализации рядом с этой опцией, чтобы точно настроить силу сжатия.</LoadingProgress.StartupImpact.LogarithmicScale.Tip>
+	<!-- EN: {0} ms -->
+	<LoadingProgress.StartupImpact.Milliseconds>{0} мс</LoadingProgress.StartupImpact.Milliseconds>
+	<!-- EN: Running mod constructor -->
+	<LoadingProgress.StartupImpact.ModConstructor>Выполнение конструктора мода</LoadingProgress.StartupImpact.ModConstructor>
+	<!-- EN: Loading asset bundles -->
+	<LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AssetBundles>Загрузка пакетов ресурсов</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AssetBundles>
+	<!-- EN: Loading audio clips -->
+	<LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AudioClips>Загрузка аудиоклипов</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AudioClips>
+	<!-- EN: Loading strings -->
+	<LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Strings>Загрузка строк</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Strings>
+	<!-- EN: Loading textures -->
+	<LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Textures>Загрузка текстур</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Textures>
+	<!-- EN: Not directly related to mods, largest steps first: -->
+	<LoadingProgress.StartupImpact.Nonmods.BySteps>Не связано напрямую с модами, от крупнейших шагов к меньшим:</LoadingProgress.StartupImpact.Nonmods.BySteps>
+	<!-- EN: On other threads, summed across them -->
+	<LoadingProgress.StartupImpact.OnOtherThreads.Tip>В других потоках, суммировано по ним</LoadingProgress.StartupImpact.OnOtherThreads.Tip>
+	<!-- EN: Other def binding, resetting and global operations (post-resolve) -->
+	<LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPost>Другая привязка дефов, сброс и глобальные операции (после разрешения)</LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPost>
+	<!-- EN: Other def binding, resetting and global operations (pre-resolve) -->
+	<LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPre>Другая привязка дефов, сброс и глобальные операции (до разрешения)</LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPre>
+	<!-- EN: After loading: {0} -->
+	<LoadingProgress.StartupImpact.PostLoadLongEvent>После загрузки: {0}</LoadingProgress.StartupImpact.PostLoadLongEvent>
+	<!-- EN: After loading -->
+	<LoadingProgress.StartupImpact.PostLoadLongEvent.Grouped>После загрузки</LoadingProgress.StartupImpact.PostLoadLongEvent.Grouped>
+	<!-- EN: Registering XML inheritance -->
+	<LoadingProgress.StartupImpact.RegisterXmlInheritance>Регистрация наследования XML</LoadingProgress.StartupImpact.RegisterXmlInheritance>
+	<!-- EN: After loading, until the main menu was usable -->
+	<LoadingProgress.StartupImpact.Remaining.AfterLoading>После загрузки, до готовности главного меню к использованию</LoadingProgress.StartupImpact.Remaining.AfterLoading>
+	<!-- EN: Remaining time by loading stage, largest first: -->
+	<LoadingProgress.StartupImpact.Remaining.ByStage>Оставшееся время по этапам загрузки, от большего к меньшему:</LoadingProgress.StartupImpact.Remaining.ByStage>
+	<!-- EN: Setting up and removing the timing of hooks on the static constructor pass -->
+	<LoadingProgress.StartupImpact.Remaining.CallAllHookTiming>Настройка и снятие замера хуков на проходе статических конструкторов</LoadingProgress.StartupImpact.Remaining.CallAllHookTiming>
+	<!-- EN: {0} (second pass) -->
+	<LoadingProgress.StartupImpact.Remaining.SecondPass>{0} (второй проход)</LoadingProgress.StartupImpact.Remaining.SecondPass>
+	<!-- EN: {0} (replaced by {1}) -->
+	<LoadingProgress.StartupImpact.ReplacedBy>{0} (заменено на {1})</LoadingProgress.StartupImpact.ReplacedBy>
+	<!-- EN: Checking for missing StaticConstructorOnStartup attributes (development mode) -->
+	<LoadingProgress.StartupImpact.ReportProbablyMissingAttributes>Проверка отсутствующих атрибутов StaticConstructorOnStartup (режим разработчика)</LoadingProgress.StartupImpact.ReportProbablyMissingAttributes>
+	<!-- EN: Resolving cross-references between Defs made by the implied defs -->
+	<LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.Implied>Разрешение перекрёстных ссылок между дефами, созданными неявными дефами</LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.Implied>
+	<!-- EN: Resolving cross-references between non-implied Defs -->
+	<LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.NonImplied>Разрешение перекрёстных ссылок между неявными дефами</LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.NonImplied>
+	<!-- EN: Resolving references -->
+	<LoadingProgress.StartupImpact.ResolveReferences>Разрешение ссылок</LoadingProgress.StartupImpact.ResolveReferences>
+	<!-- EN: Resolving XML inheritance -->
+	<LoadingProgress.StartupImpact.ResolveXmlInheritance>Разрешение наследования XML</LoadingProgress.StartupImpact.ResolveXmlInheritance>
+	<!-- EN: Saving failed: {0} -->
+	<LoadingProgress.StartupImpact.SaveFailed>Ошибка сохранения: {0}</LoadingProgress.StartupImpact.SaveFailed>
+	<!-- EN: Saved successfully -->
+	<LoadingProgress.StartupImpact.Saved>Успешно сохранено</LoadingProgress.StartupImpact.Saved>
+	<!-- EN: Detail: {0} -->
+	<LoadingProgress.StartupImpact.ScaleDetail>Детализация: {0}</LoadingProgress.StartupImpact.ScaleDetail>
+	<!-- EN: Impact values below this amount of time are shown close to their true proportions; values above it get compressed more heavily so a single very slow mod does not drown out the rest of the bar. Lower this to make small differences between fast mods easier to see; raise it to keep large impacts looking proportionally larger. -->
+	<LoadingProgress.StartupImpact.ScaleDetail.Tip>Значения влияния ниже этого времени показаны близко к их истинным пропорциям; значения выше сжимаются сильнее, чтобы один очень медленный мод не затмевал остаток полосы. Уменьшите, чтобы легче было различать мелкие различия между быстрыми модами; увеличьте, чтобы большие влияния выглядели пропорционально больше.</LoadingProgress.StartupImpact.ScaleDetail.Tip>
+	<!-- EN: {0} s -->
+	<LoadingProgress.StartupImpact.Seconds>{0} с</LoadingProgress.StartupImpact.Seconds>
+	<!-- EN: {0} on other threads -->
+	<LoadingProgress.StartupImpact.Section.OnOtherThreads>{0} в других потоках</LoadingProgress.StartupImpact.Section.OnOtherThreads>
+	<!-- EN: Click to open or close this section. -->
+	<LoadingProgress.StartupImpact.Section.Tip>Нажмите, чтобы открыть или закрыть этот раздел.</LoadingProgress.StartupImpact.Section.Tip>
+	<!-- EN: {0} defs parsed, {1} patch operations applied, {2} mods loaded -->
+	<LoadingProgress.StartupImpact.SessionStats>Разобрано дефов: {0}, применено операций патчей: {1}, загружено модов: {2}</LoadingProgress.StartupImpact.SessionStats>
+	<!-- EN: Short hash giving -->
+	<LoadingProgress.StartupImpact.ShortHashGiverGiveAllShortHashes>Присвоение коротких хэшей</LoadingProgress.StartupImpact.ShortHashGiverGiveAllShortHashes>
+	<!-- EN: Saved run from {0} -->
+	<LoadingProgress.StartupImpact.ShowingSaved>Сохранённый запуск от {0}</LoadingProgress.StartupImpact.ShowingSaved>
+	<!-- EN: Loading all bios -->
+	<LoadingProgress.StartupImpact.SolidBioDatabaseLoadAllBios>Загрузка всех биографий</LoadingProgress.StartupImpact.SolidBioDatabaseLoadAllBios>
+	<!-- EN: Mods startup impact: {0} -->
+	<LoadingProgress.StartupImpact.StartupMods>Влияние модов на запуск: {0}</LoadingProgress.StartupImpact.StartupMods>
+	<!-- EN: Not directly related to mods: {0} -->
+	<LoadingProgress.StartupImpact.StartupNonmods>Не связано напрямую с модами: {0}</LoadingProgress.StartupImpact.StartupNonmods>
+	<!-- EN: Remaining time: {0} -->
+	<LoadingProgress.StartupImpact.StartupRemaining>Оставшееся время: {0}</LoadingProgress.StartupImpact.StartupRemaining>
+	<!-- EN: Startup time: {0} -->
+	<LoadingProgress.StartupImpact.StartupTime>Время запуска: {0}</LoadingProgress.StartupImpact.StartupTime>
+	<!-- EN: Running static constructors -->
+	<LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAll>Выполнение статических конструкторов</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAll>
+	<!-- EN: Hook on the static constructor pass: {0} -->
+	<LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook>Хук на проходе статических конструкторов: {0}</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook>
+	<!-- EN: Hooks on the static constructor pass -->
+	<LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook.Grouped>Хуки на проходе статических конструкторов</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook.Grouped>
+	<!-- EN: Static constructor pass for other mods' hooks -->
+	<LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPass>Проход статических конструкторов для хуков других модов</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPass>
+	<!-- EN: Static constructor pass for other mods' hooks, with hooks not timed on their own: {0} -->
+	<LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPassWithUntimedHooks>Проход статических конструкторов для хуков других модов, с хуками без отдельного замера: {0}</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPassWithUntimedHooks>
+	<!-- EN: Translation key system mapping -->
+	<LoadingProgress.StartupImpact.TKeySystemBuildMappings>Построение соответствий системы ключей перевода</LoadingProgress.StartupImpact.TKeySystemBuildMappings>
+	<!-- EN: Translation key system parsing -->
+	<LoadingProgress.StartupImpact.TKeySystemParse>Разбор системы ключей перевода</LoadingProgress.StartupImpact.TKeySystemParse>
+	<!-- EN: Toggle the visibility of this mod's impact on startup performance. If this is currently the mod with the highest impact, its impact will no longer be used as a reference point for other mods, but instead the next highest impact mod will be used. -->
+	<LoadingProgress.StartupImpact.ToggleModVisibility.Tip>Переключить видимость влияния этого мода на производительность запуска. Если сейчас это мод с наибольшим влиянием, его влияние больше не будет использоваться как точка отсчёта для других модов, а вместо него будет использован мод со следующим наибольшим влиянием.</LoadingProgress.StartupImpact.ToggleModVisibility.Tip>
+	<!-- EN: Not directly related to mods -->
+	<LoadingProgress.StartupImpact.Total.BaseGame>Не связано напрямую с модами</LoadingProgress.StartupImpact.Total.BaseGame>
+	<!-- EN: Early game launch -->
+	<LoadingProgress.StartupImpact.Total.EarlyLaunch>Ранний запуск игры</LoadingProgress.StartupImpact.Total.EarlyLaunch>
+	<!-- EN: From the moment the game was started until Loading Progress began timing: starting the engine, reading the mod list, loading the mods' code, and running the constructors of mods loaded before Loading Progress. -->
+	<LoadingProgress.StartupImpact.Total.EarlyLaunch.Tip>С момента запуска игры до начала замеров Loading Progress: старт движка, чтение списка модов, загрузка кода модов и выполнение конструкторов модов, загруженных до Loading Progress.</LoadingProgress.StartupImpact.Total.EarlyLaunch.Tip>
+	<!-- EN: Mods -->
+	<LoadingProgress.StartupImpact.Total.Mods>Моды</LoadingProgress.StartupImpact.Total.Mods>
+	<!-- EN: Hidden mods -->
+	<LoadingProgress.StartupImpact.Total.ModsHidden>Скрытые моды</LoadingProgress.StartupImpact.Total.ModsHidden>
+	<!-- EN: Remaining -->
+	<LoadingProgress.StartupImpact.Total.Others>Остальное</LoadingProgress.StartupImpact.Total.Others>
+	<!-- EN: It's now enabled, so it'll be tracked the next time the game starts. -->
+	<LoadingProgress.StartupImpact.WillTrackNextStartup>Теперь включено, поэтому при следующем запуске игры оно будет отслеживаться.</LoadingProgress.StartupImpact.WillTrackNextStartup>
+	<!-- EN: - Time other mods' Harmony patches separately -->
+	<LoadingProgress.TimeHarmonyHooks>— Замерять патчи Harmony других модов отдельно</LoadingProgress.TimeHarmonyHooks>
+	<!-- EN: When enabled, the time each Harmony patch takes while the game loads is credited to the mod the patch belongs to, under 'Harmony hooks on' and the patched method's name. When disabled, a patch's time goes to whatever step was running when it ran.  On some setups, having this on has kept saved games from loading, so it is off by default. If your saves don't load with it on, turn it off and leave it off. It takes effect at the next startup. -->
+	<LoadingProgress.TimeHarmonyHooks.Tip>Если включено, время каждого патча Harmony во время загрузки игры засчитывается моду, которому принадлежит патч, в раздел «Хуки Harmony в» и под именем пропатченного метода. Если отключено, время патча уходит тому шагу, который выполнялся, когда он сработал. На некоторых конфигурациях включённая опция мешала загружаться сохранениям, поэтому по умолчанию она выключена. Если с ней сохранения не загружаются, выключите её и оставьте выключенной. Изменение вступит в силу при следующем запуске.</LoadingProgress.TimeHarmonyHooks.Tip>
+	<!-- EN: {0} over {1} -->
+	<LoadingProgress.TimeOverEstimate>{0} сверх {1}</LoadingProgress.TimeOverEstimate>
+	<!-- EN: {0} left of {1} -->
+	<LoadingProgress.TimeRemaining>Осталось {0} из {1}</LoadingProgress.TimeRemaining>
+	<!-- EN: Loading progress -->
+	<LoadingProgress.Title>Ход загрузки</LoadingProgress.Title>
+	<!-- EN: Top -->
+	<LoadingProgress.Top>Вверху</LoadingProgress.Top>
+	<!-- EN: Track startup loading impact -->
+	<LoadingProgress.TrackStartupLoadingImpact>Отслеживать влияние загрузки при запуске</LoadingProgress.TrackStartupLoadingImpact>
+	<!-- EN: When enabled, the mod will track the impact of startup loading impact from mods and the base game allowing you to see a detailed breakdown of what is causing the biggest delays during the loading process. -->
+	<LoadingProgress.TrackStartupLoadingImpact.Tip>Если включено, мод будет отслеживать влияние модов и базовой игры на загрузку при запуске, позволяя видеть подробную разбивку того, что вызывает наибольшие задержки в процессе загрузки.</LoadingProgress.TrackStartupLoadingImpact.Tip>
+</LanguageData>

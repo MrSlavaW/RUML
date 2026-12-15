@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: ARC upgrade fuel multiplier (lower means less fuel needed) -->
+	<VQEG_ARCFuelMultiplier>Множитель топлива для улучшения ARC (меньше — меньше топлива)</VQEG_ARCFuelMultiplier>
+	<!-- EN: When upgrading the ARC, there are some times when the player needs to burn a given amount of fuel before being allowed to do the upgrades (eg "the ARC needs to burn X wood before being upgraded"). This setting will apply a multiplier to those amount. Bear in mind a lower number means less fuel is needed. A higher number will mean more fuel. -->
+	<VQEG_ARCFuelMultiplierTooltip>При улучшении ARC иногда игроку нужно сжечь определённое количество топлива, прежде чем ему разрешат улучшения (например: «ARC должен сжечь X древесины перед улучшением»). Эта настройка применяет множитель к этим количествам. Помните: меньшее число означает, что нужно меньше топлива. Большее число означает, что нужно больше топлива.</VQEG_ARCFuelMultiplierTooltip>
+	<!-- EN: ARC power output multiplier -->
+	<VQEG_ARCOutputMultiplier>Множитель выходной мощности ARC</VQEG_ARCOutputMultiplier>
+	<!-- EN: This will scale the amount of power produced by the ARC reactors. -->
+	<VQEG_ARCOutputMultiplierTooltip>Это будет масштабировать количество энергии, производимой реакторами ARC.</VQEG_ARCOutputMultiplierTooltip>
+	<!-- EN: ARC upgrade timer multiplier (lower means faster) -->
+	<VQEG_ARCTimersMultiplier>Множитель таймеров улучшения ARC (меньше — быстрее)</VQEG_ARCTimersMultiplier>
+	<!-- EN: When upgrading the ARC, there are a series of time periods the player needs to respect before being allowed to do the upgrades (eg "the ARC needs to run for X days in this mode before being upgraded"). This setting will apply a multiplier to those periods. Bear in mind a lower number means things will go faster. A higher number will mean the ARC will take longer. -->
+	<VQEG_ARCTimersMultiplierTooltip>При улучшении ARC существуют периоды времени, которые игрок должен выдержать, прежде чем ему разрешат улучшения (например: «ARC должен работать X дней в этом режиме перед улучшением»). Эта настройка применяет множитель к этим периодам. Помните: меньшее число означает, что всё пойдёт быстрее. Большее число означает, что ARC будет дольше.</VQEG_ARCTimersMultiplierTooltip>
+	<!-- EN: Disable the need of a steam vent to build an ARC -->
+	<VQEG_DisableNeedForSteamVent>Отключить потребность в паровом источнике для строительства ARC</VQEG_DisableNeedForSteamVent>
+	<!-- EN: By default, you will need a steam vent present in the map to build your ARC. With this mod option active, you can build them anywhere. Useful for gravships, for example. -->
+	<VQEG_DisableNeedForSteamVentTooltip>По умолчанию для строительства ARC вам понадобится паровой источник на карте. С включённой опцией мода их можно строить где угодно. Полезно, например, для гравикораблей.</VQEG_DisableNeedForSteamVentTooltip>
+	<!-- EN: Reset -->
+	<VQEG_Reset>Сбросить</VQEG_Reset>
+	<!-- EN: This ability needs to target an advanced component. -->
+	<VQE_AbilityNeedsComponent>Эта способность должна нацеливаться на продвинутый компонент.</VQE_AbilityNeedsComponent>
+	<!-- EN: ARC maintenance critical -->
+	<VQE_Alert_CriticalMaintenance>Критическое обслуживание ARC</VQE_Alert_CriticalMaintenance>
+	<!-- EN: ARC requires urgent maintenance. If no maintenance is performed, the ARC will critically break down. -->
+	<VQE_Alert_CriticalMaintenance_Desc>ARC требует срочного обслуживания. Если обслуживание не будет выполнено, ARC критически сломается.</VQE_Alert_CriticalMaintenance_Desc>
+	<!-- EN: ARC maintenance low -->
+	<VQE_Alert_LowMaintenance>Низкое обслуживание ARC</VQE_Alert_LowMaintenance>
+	<!-- EN: ARC requires maintenance. If no maintenance is performed, the ARC will critically break down. -->
+	<VQE_Alert_LowMaintenance_Desc>ARC требует обслуживания. Если обслуживание не будет выполнено, ARC критически сломается.</VQE_Alert_LowMaintenance_Desc>
+	<!-- EN: ARC low on uranium -->
+	<VQE_Alert_LowUranium>Мало урана в ARC</VQE_Alert_LowUranium>
+	<!-- EN: ARC is about to run out of uranium. When it does, it will become disabled until the restart procedures are initiated. -->
+	<VQE_Alert_LowUranium_Desc>У ARC скоро закончится уран. Когда это произойдёт, он будет отключён, пока не начнутся процедуры перезапуска.</VQE_Alert_LowUranium_Desc>
+	<!-- EN: calibrate components -->
+	<VQE_CalibrateComponents>калибровать компоненты</VQE_CalibrateComponents>
+	<!-- EN: Force a soft breakdown of the ARC, requiring parts of the core to be refurbished, in order to upgrade the internal workings of the core and improve the longevity of the components by 10%. -->
+	<VQE_CalibrateComponentsDesc>Принудительно вызвать мягкую поломку ARC, требующую восстановления деталей ядра, чтобы улучшить внутреннюю работу ядра и повысить долговечность компонентов на 10%.</VQE_CalibrateComponentsDesc>
+	<!-- EN: Calibrate components has a {0} cooldown. It will be ready again in {1} -->
+	<VQE_CalibrateComponentsDescExtended>Перезарядка калибровки компонентов {0}. Она будет снова готова через {1}</VQE_CalibrateComponentsDescExtended>
+	<!-- EN: calibrate efficiency -->
+	<VQE_CalibrateEfficiency>калибровать эффективность</VQE_CalibrateEfficiency>
+	<!-- EN: Set the ARC into a low-power mode to calibrate its efficiency. While the fuel consumption will not change in the low-power mode, upon completion of the calibration, the power output will permanently increase by 1%. -->
+	<VQE_CalibrateEfficiencyDesc>Перевести ARC в режим низкой мощности для калибровки его эффективности. Хотя расход топлива в режиме низкой мощности не изменится, по завершении калибровки выходная мощность навсегда увеличится на 1%.</VQE_CalibrateEfficiencyDesc>
+	<!-- EN: The efficiency calibration has a {0} cooldown. It will be ready again in {1} -->
+	<VQE_CalibrateEfficiencyDescExtended>Перезарядка калибровки эффективности {0}. Она будет снова готова через {1}</VQE_CalibrateEfficiencyDescExtended>
+	<!-- EN: calibrate fuel rods -->
+	<VQE_CalibrateFuelRods>калибровать топливные стержни</VQE_CalibrateFuelRods>
+	<!-- EN: Temporarily shut down the reactor to calibrate the fuel consumption, allowing each unit of uranium to provide power for a longer time. Each calibration of fuel rods will reduce the fuel consumption rate by 10% of the remaining value. -->
+	<VQE_CalibrateFuelRodsDesc>Временно выключить реактор для калибровки расхода топлива, позволяя каждой единице урана давать энергию дольше. Каждая калибровка топливных стержней снизит скорость расхода топлива на 10% от оставшегося значения.</VQE_CalibrateFuelRodsDesc>
+	<!-- EN: Calibrate fuel rods has a {0} cooldown. It will be ready again in {1} -->
+	<VQE_CalibrateFuelRodsDescExtended>Перезарядка калибровки топливных стержней {0}. Она будет снова готова через {1}</VQE_CalibrateFuelRodsDescExtended>
+	<!-- EN: Critical breakdown -->
+	<VQE_CriticalBreakdown>Критическая поломка</VQE_CriticalBreakdown>
+	<!-- EN: ARC maintenance: {0} -->
+	<VQE_CurrentMaintenance>Обслуживание ARC: {0}</VQE_CurrentMaintenance>
+	<!-- EN: Downgrade to {0} -->
+	<VQE_DowngradeGenetron>Понизить до {0}</VQE_DowngradeGenetron>
+	<!-- EN: Downgrade the ARC to an earlier stage of construction. -->
+	<VQE_DowngradeGenetronDesc>Понизить ARC до более ранней стадии строительства.</VQE_DowngradeGenetronDesc>
+	<!-- EN: Warning, this will downgrade the ARC to {0}. All materials used to upgrade it to the current stage will be lost. Are you sure you want to proceed? -->
+	<VQE_DowngradeGenetronDialog>Внимание: это понизит ARC до {0}. Все материалы, использованные для его улучшения до текущей стадии, будут потеряны. Вы уверены, что хотите продолжить?</VQE_DowngradeGenetronDialog>
+	<!-- EN: It's not possible to downgrade the ARC during a meltdown. -->
+	<VQE_DowngradeGenetronMeltdown>Нельзя понизить ARC во время расплавления.</VQE_DowngradeGenetronMeltdown>
+	<!-- EN: emergency shut-down -->
+	<VQE_EmergencyShutDown>аварийная остановка</VQE_EmergencyShutDown>
+	<!-- EN: Shut down the ARC. It will stop burning uranium, thus stopping the maintenance loss. It will also stop generating power until restart procedures are initiated. -->
+	<VQE_EmergencyShutDownDesc>Выключить ARC. Он перестанет сжигать уран, тем самым остановив потери на обслуживание. Он также перестанет вырабатывать энергию, пока не начнутся процедуры перезапуска.</VQE_EmergencyShutDownDesc>
+	<!-- EN: Reactor is off now. -->
+	<VQE_EmergencyShutDownDescExtended>Реактор сейчас выключен.</VQE_EmergencyShutDownDescExtended>
+	<!-- EN: You've stayed in the village too long. The people of {FACTION_name} are attacking! -->
+	<VQE_FactionBecameHostileTimed>Вы слишком долго пробыли в деревне. Люди из {FACTION_name} атакуют!</VQE_FactionBecameHostileTimed>
+	<!-- EN: Projected fuel burn rate: {0} per day -->
+	<VQE_FuelConsumptionProjected>Расчётная скорость расхода топлива: {0} в день</VQE_FuelConsumptionProjected>
+	<!-- EN: Current fuel burn rate: {0} per day -->
+	<VQE_FuelRateAtTheMoment>Текущая скорость расхода топлива: {0} в день</VQE_FuelRateAtTheMoment>
+	<!-- EN: ARC fine-tuning -->
+	<VQE_GenetronFineTuning>Точная настройка ARC</VQE_GenetronFineTuning>
+	<!-- EN: Alter the fuel consumption to increase or decrease the power generated by the ARC, and adjust generator maintenance wear to boost the power output. -->
+	<VQE_GenetronFineTuningDesc>Изменить расход топлива, чтобы увеличить или уменьшить выработку энергии ARC, и отрегулировать износ генератора от обслуживания, чтобы повысить выработку энергии.</VQE_GenetronFineTuningDesc>
+	<!-- EN: ARC maintenance ARC needs to be maintained by colonists. If maintenance reaches 0%, ARC will break down. -->
+	<VQE_GenetronMaintenanceTooltip>Обслуживание ARC. ARC должен обслуживаться колонистами. Если обслуживание достигнет 0%, ARC сломается.</VQE_GenetronMaintenanceTooltip>
+	<!-- EN: ARC overdrive -->
+	<VQE_GenetronOverdrive>Форсаж ARC</VQE_GenetronOverdrive>
+	<!-- EN: Put the ARC in a temporary {0} overdrive mode. It will rapidly burn through fuel, generating significantly more energy. If at any point during the overdrive the fuel runs out, the generator will break down and require refurbishing with ARC components. -->
+	<VQE_GenetronOverdriveDesc>Перевести ARC во временный {0} форсированный режим. Он будет быстро сжигать топливо, вырабатывая значительно больше энергии. Если в любой момент форсажа топливо закончится, генератор сломается и потребует восстановления компонентами ARC.</VQE_GenetronOverdriveDesc>
+	<!-- EN: Overdrive has a {0} cooldown. It will be ready again in {1} -->
+	<VQE_GenetronOverdriveDescExtended>Перезарядка форсажа {0}. Он будет снова готов через {1}</VQE_GenetronOverdriveDescExtended>
+	<!-- EN: ARC pressure -->
+	<VQE_GenetronPressureLabel>Давление ARC</VQE_GenetronPressureLabel>
+	<!-- EN: pressure tuning -->
+	<VQE_GenetronSteamTuning>настройка давления</VQE_GenetronSteamTuning>
+	<!-- EN: Alter the pressure of the ARC, affecting the wear and tear of components and the power output. -->
+	<VQE_GenetronSteamTuningDesc>Изменить давление ARC, влияющее на износ компонентов и выработку энергии.</VQE_GenetronSteamTuningDesc>
+	<!-- EN: set maintenance loss per day to: {0}% -->
+	<VQE_GenetronSteamTuningMaintenance>задать потери на обслуживание в день: {0}%</VQE_GenetronSteamTuningMaintenance>
+	<!-- EN: ARC tuning -->
+	<VQE_GenetronTuning>Настройка ARC</VQE_GenetronTuning>
+	<!-- EN: Alter the fuel consumption to increase or decrease the power generated by the ARC. -->
+	<VQE_GenetronTuningDesc>Изменить расход топлива, чтобы увеличить или уменьшить выработку энергии ARC.</VQE_GenetronTuningDesc>
+	<!-- EN: Projected power output: {0} Wd -->
+	<VQE_GenetronTuningProjected>Расчётная выходная мощность: {0} Вт·дн.</VQE_GenetronTuningProjected>
+	<!-- EN: set ARC output to: {0}% -->
+	<VQE_GenetronTuningSet>задать выход ARC: {0}%</VQE_GenetronTuningSet>
+	<!-- EN: {0} has thoroughly studied the {1} -->
+	<VQE_HasStudied>{0} тщательно изучил(а) {1}</VQE_HasStudied>
+	<!-- EN: hazard mode -->
+	<VQE_HazardMode>аварийный режим</VQE_HazardMode>
+	<!-- EN: The ARC operates in hazard mode. Burning uranium emits an unhealthy amount of radiation in radius, generating toxic buildup to everyone caught in it without toxic-resistant gear. The radius depends on the amount of uranium in the ARC. Maintenance of the ARC does not decrease. Activating this ability will change the ARC to operate in safe mode. -->
+	<VQE_HazardModeDesc>ARC работает в аварийном режиме. Сжигание урана испускает нездоровое количество радиации по радиусу, создавая токсичные отложения у всех, кто попал в неё без устойчивого к токсинам снаряжения. Радиус зависит от количества урана в ARC. Обслуживание ARC не снижается. Активация этой способности переключит ARC на безопасный режим.</VQE_HazardModeDesc>
+	<!-- EN: Operating in hazard mode. -->
+	<VQE_HazardModeInfo>Работает в аварийном режиме.</VQE_HazardModeInfo>
+	<!-- EN: install emergency shut-off systems -->
+	<VQE_InstallAtomicGenetron>установить системы аварийной остановки</VQE_InstallAtomicGenetron>
+	<!-- EN: Install a system that instantly shuts down the reactor in dangerous situations, avoiding catastrophic failures and giving time for repairs. Additional safety mechanisms also allow anyone to maintain the atomic ARC, not just those who studied the ancient variants. -->
+	<VQE_InstallAtomicGenetronDesc>Установить систему, мгновенно отключающую реактор в опасных ситуациях, избегая катастрофических отказов и давая время на ремонт. Дополнительные механизмы безопасности также позволяют любому обслуживать атомный ARC, а не только изучавшим древние варианты.</VQE_InstallAtomicGenetronDesc>
+	<!-- EN: ARC needs to operate uninterrupted in hazard mode for {0} (time at the moment: {1}) -->
+	<VQE_InstallAtomicGenetronDescExpanded>ARC должен непрерывно работать в аварийном режиме {0} (время сейчас: {1})</VQE_InstallAtomicGenetronDescExpanded>
+	<!-- EN: install hyperburn chamber -->
+	<VQE_InstallChemfuelBoostedGenetron>установить камеру гиперсгорания</VQE_InstallChemfuelBoostedGenetron>
+	<!-- EN: Install a hyperburn chamber to superheat the combustion process and extract maximum energy from each unit of fuel. -->
+	<VQE_InstallChemfuelBoostedGenetronDesc>Установить камеру гиперсгорания для перегрева процесса горения и извлечения максимума энергии из каждой единицы топлива.</VQE_InstallChemfuelBoostedGenetronDesc>
+	<!-- EN: ARC overdrive needs to be active for {0} days. (time at the moment: {1}) -->
+	<VQE_InstallChemfuelBoostedGenetronDescExpanded>Форсаж ARC должен быть активен {0} дней. (время сейчас: {1})</VQE_InstallChemfuelBoostedGenetronDescExpanded>
+	<!-- EN: install adaptive fuel modulator -->
+	<VQE_InstallChemfuelChargedGenetron>установить адаптивный модулятор топлива</VQE_InstallChemfuelChargedGenetron>
+	<!-- EN: Install an adaptive fuel modulator to adjust fuel flow dynamically, matching power demands and optimizing fuel usage. This ensures extended runtime and peak efficiency without sacrificing energy output. -->
+	<VQE_InstallChemfuelChargedGenetronDesc>Установить адаптивный модулятор топлива для динамической регулировки подачи топлива в соответствии с потребностями мощности и оптимизацией расхода топлива. Это обеспечивает более длительное время работы и максимальную эффективность без потери выработки энергии.</VQE_InstallChemfuelChargedGenetronDesc>
+	<!-- EN: Power surge needs to be activated {0} times. (activations at the moment: {1}) -->
+	<VQE_InstallChemfuelChargedGenetronDescExpanded>Скачок мощности нужно активировать {0} раз. (активаций сейчас: {1})</VQE_InstallChemfuelChargedGenetronDescExpanded>
+	<!-- EN: install ignition stabilizer -->
+	<VQE_InstallChemfuelFortifiedGenetron>установить стабилизатор зажигания</VQE_InstallChemfuelFortifiedGenetron>
+	<!-- EN: Install an ignition stabilizer gizmo to ensure consistent and steady combustion, maintaining optimal power output and reducing fluctuations in fuel consumption. This upgrade enhances the generator's reliability and fuel efficiency. The stabilizer can be calibrated to permanently improve the power output. -->
+	<VQE_InstallChemfuelFortifiedGenetronDesc>Установить стабилизатор зажигания для стабильного и ровного горения, поддерживая оптимальную выработку энергии и снижая колебания расхода топлива. Это улучшение повышает надёжность генератора и топливную эффективность. Стабилизатор можно откалибровать, чтобы навсегда улучшить выработку энергии.</VQE_InstallChemfuelFortifiedGenetronDesc>
+	<!-- EN: ARC needs to burn {0} fuel (fuel burned at the moment: {1}) -->
+	<VQE_InstallChemfuelFortifiedGenetronDescExpanded>ARC должен сжечь {0} топлива (сожжено сейчас: {1})</VQE_InstallChemfuelFortifiedGenetronDescExpanded>
+	<!-- EN: install chemfuel-powered ARC core -->
+	<VQE_InstallChemfuelPoweredGenetron>установить ядро ARC на химтопливе</VQE_InstallChemfuelPoweredGenetron>
+	<!-- EN: Install a set of chemfuel-operated engines that power up the ARC core, providing large quantities of energy by burning chemfuel. The engines will need regular maintenance, and if they break down, will require ARC components to be replaced. -->
+	<VQE_InstallChemfuelPoweredGenetronDesc>Установить набор двигателей на химтопливе, запитывающих ядро ARC и дающих большое количество энергии при сжигании химтоплива. Двигателям потребуется регулярное обслуживание, и при поломке потребуются компоненты ARC на замену.</VQE_InstallChemfuelPoweredGenetronDesc>
+	<!-- EN: ARC needs to operate at 200% using ARC tuning uninterrupted for {0} days. (time at the moment: {1}) -->
+	<VQE_InstallChemfuelPoweredGenetronDescExpanded>ARC должен непрерывно работать при 200% с настройкой ARC в течение {0} дней. (время сейчас: {1})</VQE_InstallChemfuelPoweredGenetronDescExpanded>
+	<!-- EN: Requires Biofuel refining research to be completed. -->
+	<VQE_InstallChemfuelPoweredGenetronDescNoResearch>Требуется завершить исследование переработки биотоплива.</VQE_InstallChemfuelPoweredGenetronDescNoResearch>
+	<!-- EN: install geothermal ARC core -->
+	<VQE_InstallGeothermalGenetron>установить геотермальное ядро ARC</VQE_InstallGeothermalGenetron>
+	<!-- EN: Exchange the ARC core to utilise exclusively the steam energy produced by the geothermal vent. Doing so will decrease the power output significantly, but will also remove any fuel need completely. Geothermal ARC core will require regular maintenance, but can be maintained by everyone and not just the ARC specialists. -->
+	<VQE_InstallGeothermalGenetronDesc>Заменить ядро ARC так, чтобы оно использовало исключительно паровую энергию геотермального источника. Это значительно снизит выработку энергии, но полностью снимет потребность в топливе. Геотермальному ядру ARC потребуется регулярное обслуживание, но его сможет выполнять каждый, а не только специалисты по ARC.</VQE_InstallGeothermalGenetronDesc>
+	<!-- EN: Requires Geothermal power research to be completed. -->
+	<VQE_InstallGeothermalGenetronDescNoResearch>Требуется завершить исследование геотермальной энергии.</VQE_InstallGeothermalGenetronDescNoResearch>
+	<!-- EN: A colonist needs to study an ancient geothermal ARC somewhere in the world. -->
+	<VQE_InstallGeothermalGenetronDescNoStudied>Колонисту нужно изучить древний геотермальный ARC где-то в мире.</VQE_InstallGeothermalGenetronDescNoStudied>
+	<!-- EN: install flow regulators -->
+	<VQE_InstallHeatPoweredGenetron>установить регуляторы потока</VQE_InstallHeatPoweredGenetron>
+	<!-- EN: Install a number of internal steam flow regulators that balance steam intake to ensure consistent performance, reducing wear and tear on the generator's components. Flow regulators allow the generator to operate even during a solar flare. -->
+	<VQE_InstallHeatPoweredGenetronDesc>Установить ряд внутренних регуляторов парового потока, балансирующих подачу пара для стабильной работы и снижающих износ компонентов генератора. Регуляторы потока позволяют генератору работать даже во время солнечной вспышки.</VQE_InstallHeatPoweredGenetronDesc>
+	<!-- EN: ARC needs to operate uninterrupted for {0} (time at the moment: {1}) -->
+	<VQE_InstallHeatPoweredGenetronDescExpanded>ARC должен непрерывно работать {0} (время сейчас: {1})</VQE_InstallHeatPoweredGenetronDescExpanded>
+	<!-- EN: install radiation shielding -->
+	<VQE_InstallIsotopicGenetron>установить радиационную защиту</VQE_InstallIsotopicGenetron>
+	<!-- EN: Install advanced shielding to reduce radiation exposure in nearby areas, making it safer for colonists when the reactor operates in unsafe mode. -->
+	<VQE_InstallIsotopicGenetronDesc>Установить продвинутую защиту для снижения радиационного воздействия в соседних районах, делая работу реактора в небезопасном режиме безопаснее для колонистов.</VQE_InstallIsotopicGenetronDesc>
+	<!-- EN: ARC needs to burn {0} uranium (uranium burned at the moment: {1}) -->
+	<VQE_InstallIsotopicGenetronDescExpanded>ARC должен сжечь {0} урана (сожжено сейчас: {1})</VQE_InstallIsotopicGenetronDescExpanded>
+	<!-- EN: install uranium enrichment chamber -->
+	<VQE_InstallNuclearGenetron>установить камеру обогащения урана</VQE_InstallNuclearGenetron>
+	<!-- EN: Install a chamber that allows you to slow down the decay rate of uranium, allowing it to generate power for a longer time. -->
+	<VQE_InstallNuclearGenetronDesc>Установить камеру, позволяющую замедлить скорость распада урана, чтобы он дольше вырабатывал энергию.</VQE_InstallNuclearGenetronDesc>
+	<!-- EN: Uranium-powered ARC needs to be restarted. To do that, it needs to burn all uranium and shut down due to lack of fuel. -->
+	<VQE_InstallNuclearGenetronDescExpanded>ARC на уране нужно перезапустить. Для этого он должен сжечь весь уран и выключиться из-за нехватки топлива.</VQE_InstallNuclearGenetronDescExpanded>
+	<!-- EN: install vent booster -->
+	<VQE_InstallSteamPoweredGenetron>установить усилитель вентиляции</VQE_InstallSteamPoweredGenetron>
+	<!-- EN: Install a thermal vent booster to enhance steam flow from geothermal vents, boosting the ARC’s power output during peak energy demands. This upgrade ensures higher efficiency and performance when needed most. -->
+	<VQE_InstallSteamPoweredGenetronDesc>Установить усилитель термовентиляции для усиления потока пара из геотермальных источников, повышая выработку энергии ARC при пиковых потребностях. Это улучшение обеспечивает более высокую эффективность и производительность, когда это нужнее всего.</VQE_InstallSteamPoweredGenetronDesc>
+	<!-- EN: ARC needs to operate uninterrupted for {0} (time at the moment: {1}) -->
+	<VQE_InstallSteamPoweredGenetronDescExpanded>ARC должен непрерывно работать {0} (время сейчас: {1})</VQE_InstallSteamPoweredGenetronDescExpanded>
+	<!-- EN: install pressure surge protectors -->
+	<VQE_InstallThermalVentGenetron>установить предохранители от скачков давления</VQE_InstallThermalVentGenetron>
+	<!-- EN: Install a set of pressure surge protectors that will prevent the ARC from ever reaching a critical breaking point, while also increasing the power output. -->
+	<VQE_InstallThermalVentGenetronDesc>Установить набор предохранителей от скачков давления, которые не дадут ARC когда-либо достичь критической точки, а также увеличат выработку энергии.</VQE_InstallThermalVentGenetronDesc>
+	<!-- EN: Steam boost needs to be activated {0} times. (activations at the moment: {1}) -->
+	<VQE_InstallThermalVentGenetronDescExpanded>Паровое усиление нужно активировать {0} раз. (активаций сейчас: {1})</VQE_InstallThermalVentGenetronDescExpanded>
+	<!-- EN: install uranium-powered ARC core -->
+	<VQE_InstallUraniumPoweredGenetron>установить ядро ARC на уране</VQE_InstallUraniumPoweredGenetron>
+	<!-- EN: Install a large nuclear reactor in place of the old ARC core, utilising uranium to generate huge amounts of energy. The ARC will no longer be able to operate without fuel, and will shut down if it ever runs out of uranium. Maintenance and uranium supply will become essential in preventing devastating consequences. -->
+	<VQE_InstallUraniumPoweredGenetronDesc>Установить большой ядерный реактор вместо старого ядра ARC, использующий уран для выработки огромного количества энергии. ARC больше не сможет работать без топлива и выключится, если уран закончится. Обслуживание и поставки урана станут необходимы, чтобы предотвратить катастрофические последствия.</VQE_InstallUraniumPoweredGenetronDesc>
+	<!-- EN: Requires Starship reactor research to be completed. -->
+	<VQE_InstallUraniumPoweredGenetronDescNoResearch>Требуется завершить исследование звёздного реактора.</VQE_InstallUraniumPoweredGenetronDescNoResearch>
+	<!-- EN: A colonist needs to study a nuclear ARC husk somewhere in the world. -->
+	<VQE_InstallUraniumPoweredGenetronDescNoStudied>Колонисту нужно изучить оболочку ядерного ARC где-то в мире.</VQE_InstallUraniumPoweredGenetronDescNoStudied>
+	<!-- EN: install adjustable burn cylinders -->
+	<VQE_InstallWoodBlastingGenetron>установить регулируемые камеры сгорания</VQE_InstallWoodBlastingGenetron>
+	<!-- EN: Install large, adjustable internal cylinders that allow altering the burn rate of the core, adjusting the power generated to fit the needs of the colony. -->
+	<VQE_InstallWoodBlastingGenetronDesc>Установить большие регулируемые внутренние цилиндры, позволяющие менять скорость горения ядра, подстраивая выработку энергии под нужды колонии.</VQE_InstallWoodBlastingGenetronDesc>
+	<!-- EN: ARC needs to operate uninterrupted for {0} (time at the moment: {1}) -->
+	<VQE_InstallWoodBlastingGenetronDescExpanded>ARC должен непрерывно работать {0} (время сейчас: {1})</VQE_InstallWoodBlastingGenetronDescExpanded>
+	<!-- EN: install wood-fired ARC core -->
+	<VQE_InstallWoodFiredGenetron>установить ядро ARC на дровах</VQE_InstallWoodFiredGenetron>
+	<!-- EN: Install wood-fueled furnaces that greatly improve the power output of the ARC core, but will change the generator to require wood to operate. -->
+	<VQE_InstallWoodFiredGenetronDesc>Установить печи на древесном топливе, значительно улучшающие выработку энергии ядра ARC, но заставляющие генератор работать на древесине.</VQE_InstallWoodFiredGenetronDesc>
+	<!-- EN: ARC needs to operate uninterrupted for {0} (time at the moment: {1}) -->
+	<VQE_InstallWoodFiredGenetronDescExpanded>ARC должен непрерывно работать {0} (время сейчас: {1})</VQE_InstallWoodFiredGenetronDescExpanded>
+	<!-- EN: install automated stoker -->
+	<VQE_InstallWoodFueledGenetron>установить автоматический питатель</VQE_InstallWoodFueledGenetron>
+	<!-- EN: Install an automated system for feeding the fuel, keeping the furnace at optimal output with less frequent fueling. -->
+	<VQE_InstallWoodFueledGenetronDesc>Установить автоматическую систему подачи топлива, поддерживающую оптимальную мощность печи при менее частой заправке.</VQE_InstallWoodFueledGenetronDesc>
+	<!-- EN: ARC needs to burn {0} fuel (fuel burned at the moment: {1}) -->
+	<VQE_InstallWoodFueledGenetronDescExpanded>ARC должен сжечь {0} топлива (сожжено сейчас: {1})</VQE_InstallWoodFueledGenetronDescExpanded>
+	<!-- EN: install energy circulators -->
+	<VQE_InstallWoodPoweredGenetron>установить циркуляторы энергии</VQE_InstallWoodPoweredGenetron>
+	<!-- EN: Install energy circulators that redirect excess heat back into the ARC core, amplifying power output with only a slight rise in fuel consumption. -->
+	<VQE_InstallWoodPoweredGenetronDesc>Установить циркуляторы энергии, возвращающие избыточное тепло обратно в ядро ARC и усиливающие выработку энергии при лишь незначительном росте расхода топлива.</VQE_InstallWoodPoweredGenetronDesc>
+	<!-- EN: ARC needs to burn {0} fuel (fuel burned at the moment: {1}) -->
+	<VQE_InstallWoodPoweredGenetronDescExpanded>ARC должен сжечь {0} топлива (сожжено сейчас: {1})</VQE_InstallWoodPoweredGenetronDescExpanded>
+	<!-- EN: The {PAWN_title} named {PAWN_nameDef} has emerged from a cryptosleep casket and is joining the colony.  {PAWN_nameFull}, the brilliant mind behind the creation of the ARC generator, brings a wealth of knowledge and experience. Across this planet, {PAWN_nameDef} tirelessly developed countless ARC prototypes, though many succumbed to neglect or external catastrophes. Despite these setbacks, {PAWN_nameDef} possesses unparalleled expertise in constructing, repairing, maintaining, and upgrading all known ARC generator types, including the advanced nuclear and geothermal variants. Moreover, {PAWN_nameDef} can attempt to salvage critical ARC components from advanced components, a skill that could prove invaluable in building or enhancing your colony’s own ARC generator. -->
+	<VQE_InventorJoinsDesc>{PAWN_title} по имени {PAWN_nameDef} вышел(ла) из криокапсулы и присоединяется к колонии. {PAWN_nameFull}, блестящий ум, стоящий за созданием генератора ARC, привносит богатство знаний и опыта. По всей планете {PAWN_nameDef} неустанно разрабатывал(а) бесчисленные прототипы ARC, хотя многие погибли от запустения или внешних катастроф. Несмотря на эти неудачи, {PAWN_nameDef} обладает беспрецедентной экспертизой в строительстве, ремонте, обслуживании и улучшении всех известных типов генераторов ARC, включая продвинутые ядерные и геотермальные варианты. Более того, {PAWN_nameDef} может попытаться извлечь критически важные компоненты ARC из продвинутых компонентов — навык, который может оказаться неоценимым при строительстве или улучшении собственного генератора ARC вашей колонии.</VQE_InventorJoinsDesc>
+	<!-- EN: Low power mode. Remaining time: {0}. -->
+	<VQE_LowPowerMode>Режим низкой мощности. Осталось времени: {0}.</VQE_LowPowerMode>
+	<!-- EN: ARC Maintenance in map -->
+	<VQE_MaintenanceImpact>Обслуживание ARC на карте</VQE_MaintenanceImpact>
+	<!-- EN: {0} did not study an ancient ARC. -->
+	<VQE_NeedsStudy>{0} не изучил(а) древний ARC.</VQE_NeedsStudy>
+	<!-- EN: This colonist can't repair critical breakdowns, as they did not study an ancient ARC -->
+	<VQE_NeedsStudyGeneric>Этот колонист не может чинить критические поломки, поскольку не изучал древний ARC</VQE_NeedsStudyGeneric>
+	<!-- EN: {0} did not study an ancient geothermal ARC. -->
+	<VQE_NeedsStudyGeothermal>{0} не изучил(а) древний геотермальный ARC.</VQE_NeedsStudyGeothermal>
+	<!-- EN: {0} did not study a nuclear ARC husk. -->
+	<VQE_NeedsStudyNuclear>{0} не изучил(а) оболочку ядерного ARC.</VQE_NeedsStudyNuclear>
+	<!-- EN: Will not equip: Ideology prohibits -->
+	<VQE_NoTechnology>Не экипирует: идеология запрещает</VQE_NoTechnology>
+	<!-- EN: Fuel consumption per day: {0} -->
+	<VQE_NuclearFuelConsumption>Расход топлива в день: {0}</VQE_NuclearFuelConsumption>
+	<!-- EN: Power output: {0}W -->
+	<VQE_NuclearPowerOutput>Выходная мощность: {0} Вт</VQE_NuclearPowerOutput>
+	<!-- EN: Reactor overdrive -->
+	<VQE_Overdrive>Форсаж реактора</VQE_Overdrive>
+	<!-- EN: {0} has already studied this structure -->
+	<VQE_PawnAlreadyStudied>{0} уже изучил(а) эту структуру</VQE_PawnAlreadyStudied>
+	<!-- EN: power surge -->
+	<VQE_PowerSurge>скачок мощности</VQE_PowerSurge>
+	<!-- EN: Instantly vaporize half of the remaining fuel in the ARC to create a surge of power, refilling the batteries at the cost of a significant 25% maintenance reduction of the ARC. Power surge will temporarily disable nearby electronics. -->
+	<VQE_PowerSurgeDesc>Мгновенно испарить половину оставшегося топлива в ARC, создав скачок мощности, пополняющий аккумуляторы ценой значительного снижения обслуживания ARC на 25%. Скачок мощности временно отключит ближайшую электронику.</VQE_PowerSurgeDesc>
+	<!-- EN: Power Surge has a {0} cooldown. It will be ready again in {1} -->
+	<VQE_PowerSurgeDescExtended>Перезарядка скачка мощности {0}. Он будет снова готов через {1}</VQE_PowerSurgeDescExtended>
+	<!-- EN: Power surge cannot be activated: ARC maintenance is too low (below 30%). -->
+	<VQE_PowerSurgeDescNoMaintenance>Нельзя активировать скачок мощности: обслуживание ARC слишком низкое (ниже 30%).</VQE_PowerSurgeDescNoMaintenance>
+	<!-- EN: Reactor shut down -->
+	<VQE_ReactorShutdown>Реактор выключен</VQE_ReactorShutdown>
+	<!-- EN: restart ARC -->
+	<VQE_RestartGenetron>перезапустить ARC</VQE_RestartGenetron>
+	<!-- EN: Jumpstart the nuclear ARC that has shut down due to lack of uranium. This restart can only be done if the ARC is filled with at least {0} uranium. -->
+	<VQE_RestartGenetronDesc>Запустить ядерный ARC, выключившийся из-за нехватки урана. Этот перезапуск возможен, только если ARC заполнен как минимум {0} урана.</VQE_RestartGenetronDesc>
+	<!-- EN: There isn't enough uranium in this reactor to restart it. -->
+	<VQE_RestartGenetronDescExtended>В этом реакторе недостаточно урана для перезапуска.</VQE_RestartGenetronDescExtended>
+	<!-- EN: Genetron is running normally at the moment and doesn't require a restart. -->
+	<VQE_RestartGenetronDescNotNeeded>Генератор сейчас работает нормально и не требует перезапуска.</VQE_RestartGenetronDescNotNeeded>
+	<!-- EN: safe mode -->
+	<VQE_SafeMode>безопасный режим</VQE_SafeMode>
+	<!-- EN: The ARC operates in safe mode. Burning uranium affects the maintenance of the ARC core, but no radiation is leaking from it. Activating this ability will change the ARC to operate in hazard mode. -->
+	<VQE_SafeModeDesc>ARC работает в безопасном режиме. Сжигание урана влияет на обслуживание ядра ARC, но радиация из него не выходит. Активация этой способности переключит ARC на аварийный режим.</VQE_SafeModeDesc>
+	<!-- EN: Operating in safe mode. -->
+	<VQE_SafeModeInfo>Работает в безопасном режиме.</VQE_SafeModeInfo>
+	<!-- EN: set ARC wear to: {0}% -->
+	<VQE_SetGenetronWear>задать износ ARC: {0}%</VQE_SetGenetronWear>
+	<!-- EN: Set target uranium level -->
+	<VQE_SetTargetUraniumLevel>Задать целевой уровень урана</VQE_SetTargetUraniumLevel>
+	<!-- EN: Set desired uranium level in the ARC. Colonists will try to fill the ARC up to that level. -->
+	<VQE_SetTargetUraniumLevelDesc>Задать желаемый уровень урана в ARC. Колонисты будут пытаться заполнить ARC до этого уровня.</VQE_SetTargetUraniumLevelDesc>
+	<!-- EN: Set target uranium level to {0} -->
+	<VQE_SetTargetUraniumLevelTo>Задать целевой уровень урана: {0}</VQE_SetTargetUraniumLevelTo>
+	<!-- EN: Shut down for calibrations. Remaining time: {0}. -->
+	<VQE_ShutDownForCalibrations>Выключен для калибровок. Осталось времени: {0}.</VQE_ShutDownForCalibrations>
+	<!-- EN: steam boost -->
+	<VQE_SteamBoost>паровое усиление</VQE_SteamBoost>
+	<!-- EN: Temporarily enhance the steam flow by activating internal steam pumps, increasing the power output of the ARC for 5 days. The vent boosters will need to cool down for a period of time, preventing them from being used again until the temperature is optimal again. -->
+	<VQE_SteamBoostDesc>Временно усилить поток пара, активировав внутренние паровые насосы и увеличив выработку энергии ARC на 5 дней. Усилителям вентиляции потребуется остыть некоторое время, прежде чем их можно будет использовать снова, пока температура не станет оптимальной.</VQE_SteamBoostDesc>
+	<!-- EN: Steam boost has a {0} cooldown. It will be ready again in {1} -->
+	<VQE_SteamBoostDescExtended>Перезарядка парового усиления {0}. Оно будет снова готово через {1}</VQE_SteamBoostDescExtended>
+	<!-- EN: Study {0} -->
+	<VQE_StudyAncientGenetron>Изучить {0}</VQE_StudyAncientGenetron>
+	<!-- EN: Study the {0} to find out how to construct an operational one in your colony. -->
+	<VQE_StudyAncientGenetronDesc>Изучить {0}, чтобы узнать, как построить в вашей колонии исправный.</VQE_StudyAncientGenetronDesc>
+	<!-- EN: This {0} has already been studied or is in the process of being studied. -->
+	<VQE_StudyAncientGenetronDescExtended>Этот {0} уже изучен или находится в процессе изучения.</VQE_StudyAncientGenetronDescExtended>
+	<!-- EN: {0}'s {1} -->
+	<VQE_ThingWithInventorName>{0} — {1}</VQE_ThingWithInventorName>
+	<!-- EN: Traitor {PAWN_nameDef}! -->
+	<VQE_TraitorLabel>Предатель {PAWN_nameDef}!</VQE_TraitorLabel>
+	<!-- EN: {PAWN_nameDef}, known for creating the ARC, has turned against the colony. {PAWN_pronoun} admits that they plan to sabotage the ARC, believing the colony’s reliance on a single source of power is a fatal mistake.  {PAWN_nameDef} argues that trusting one machine with everyone’s survival is a path to disaster. Unable to change minds through reason, {PAWN_pronoun} chose to act instead.  You can choose to capture {PAWN_objective}, kill them or banish them. However, preventing the sabotage is the top priority. Do not let {PAWN_nameDef} get to the ARC. -->
+	<VQE_TraitorLetter>{PAWN_nameDef}, известный(ая) созданием ARC, выступил(а) против колонии. {PAWN_pronoun} признаёт, что планирует саботировать ARC, считая, что зависимость колонии от единого источника энергии — роковая ошибка. {PAWN_nameDef} утверждает, что доверить выживание каждого одной машине — путь к катастрофе. Не сумев переубедить разумом, {PAWN_pronoun} решил(а) действовать вместо этого. Вы можете захватить {PAWN_objective}, убить или изгнать. Однако главным приоритетом является предотвращение саботажа. Не позволяйте {PAWN_nameDef} добраться до ARC.</VQE_TraitorLetter>
+	<!-- EN: Traitor schism ({0}) -->
+	<VQE_TraitorSchism>Раскол предателя ({0})</VQE_TraitorSchism>
+	<!-- EN: The creator of the ARC has turned out to be a traitor: {0} has been spreading their beliefs, convincing others to embrace an ideology that rejects technology. They have formed a new ideology: {1}. They argue that dependence on the ARC is reckless and will doom the colony. Their growing following now views the ARC as a threat, and whispers of sabotage have begun to surface. Left unchecked, this movement could escalate into conflict, putting your colony’s survival at risk.  Following colonists have adopted {1}: {2}  Followers of {1} will refuse to do research. They will be unhappy if equipped with industrial-tech level or higher apparel and weapons, and will target technological items in their tantrums. Their priority will be destroying the ARC generator, and they will dislike anyone who holds the knowledge how to construct one of them.  You can consider exiling these colonists, or converting them back to their previous ideology. -->
+	<VQE_TraitorSchismDesc>Создатель ARC оказался предателем: {0} распространял(а) свои убеждения, убеждая других принять идеологию, отвергающую технологию. Они сформировали новую идеологию: {1}. Они утверждают, что зависимость от ARC безрассудна и погубит колонию. Их растущее число последователей теперь видит в ARC угрозу, и начали появляться шёпот о саботаже. Если не остановить, это движение может перерасти в конфликт, поставив выживание вашей колонии под риск. Следующие колонисты приняли {1}: {2} Последователи {1} откажутся проводить исследования. Они будут недовольны, если экипированы одеждой и оружием промышленного уровня технологии и выше, и будут целиться в технологические предметы в своих срывах. Их приоритетом будет уничтожение генератора ARC, и они будут недолюбливать всех, кто обладает знаниями, как построить такой. Вы можете рассмотреть изгнание этих колонистов или обращение их обратно в прежнюю идеологию.</VQE_TraitorSchismDesc>
+</LanguageData>
