@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Note: The "{0}" landform (which you have just enabled) conflicts with the {2} map feature "{1}" - therefore this {2} map feature has been automatically set to disabled. -->
+	<GeologicalLandforms.Settings.Landforms.ExclusionToLandform>Примечание: форма рельефа «{0}» (которую вы только что включили) конфликтует с особенностью карты «{1}» ({2}) — поэтому эта особенность карты ({2}) была автоматически отключена.</GeologicalLandforms.Settings.Landforms.ExclusionToLandform>
+	<!-- EN: Note: The {2} map feature "{1}" (which you have just enabled) conflicts with the "{0}" landform - therefore the "{0}" landform has been automatically set to disabled. -->
+	<GeologicalLandforms.Settings.Landforms.ExclusionToMutator>Примечание: особенность карты «{1}» ({2}, которую вы только что включили) конфликтует с формой рельефа «{0}» — поэтому форма рельефа «{0}» была автоматически отключена.</GeologicalLandforms.Settings.Landforms.ExclusionToMutator>
+	<!-- EN: obsolete due to the "{0}" map feature from {1} -->
+	<GeologicalLandforms.Settings.Landforms.MadeObsoleteByMutator>устарело из-за особенности карты «{0}» из {1}</GeologicalLandforms.Settings.Landforms.MadeObsoleteByMutator>
+	<!-- EN: replaces the {1} "{0}" map feature -->
+	<GeologicalLandforms.Settings.Landforms.ReplacesMutator>заменяет особенность карты «{0}» из {1}</GeologicalLandforms.Settings.Landforms.ReplacesMutator>
+	<!-- EN: Geological Landforms -->
+	<GeologicalLandforms.Settings.Landforms.Subheader.GeologicalLandforms>Geological Landforms</GeologicalLandforms.Settings.Landforms.Subheader.GeologicalLandforms>
+	<!-- EN: Show content source labels for map features -->
+	<GeologicalLandforms.Settings.ShowTileMutatorContentSourceLabel>Показывать источник контента для особенностей карты</GeologicalLandforms.Settings.ShowTileMutatorContentSourceLabel>
+	<!-- EN: Biomes from adjacent tiles cover some parts of this world tile. -->
+	<GeologicalLandforms.WorldMap.FeatureDescriptionBiomeTransition>Биомы соседних клеток частично покрывают эту клетку мира.</GeologicalLandforms.WorldMap.FeatureDescriptionBiomeTransition>
+	<!-- EN: A landform added by the {0} mod. -->
+	<GeologicalLandforms.WorldMap.FeatureDescriptionLandform>Форма рельефа, добавленная модом {0}.</GeologicalLandforms.WorldMap.FeatureDescriptionLandform>
+	<!-- EN: biome transition -->
+	<GeologicalLandforms.WorldMap.FeatureLabelBiomeTransition>переход биомов</GeologicalLandforms.WorldMap.FeatureLabelBiomeTransition>
+	<!-- EN: (Landform) -->
+	<GeologicalLandforms.WorldMap.FindLandformPrefix>(Рельеф)</GeologicalLandforms.WorldMap.FindLandformPrefix>
+</LanguageData>

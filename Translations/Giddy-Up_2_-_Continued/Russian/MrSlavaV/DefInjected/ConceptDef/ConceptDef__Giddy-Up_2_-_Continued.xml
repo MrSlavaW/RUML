@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Enemy pawns can also mount animals. The chance they use mounts, and where they get their mounts from (wild animals from your biome, wild animals from any biome, or non-wild animals) can be configured in the mod options. Enemy pawns with a high animal handling skill have a larger chance to use rare mounts -->
+	<BM_Enemy_Mounting.helpText>Вражеские пешки также могут ездить верхом на животных. Шанс использования верховых животных и их источник (дикие животные вашего биома, дикие животные любых биомов или приручённые животные) можно настроить в параметрах мода. Вражеские пешки с высоким уровнем животноводства имеют больший шанс использовать редких животных.</BM_Enemy_Mounting.helpText>
+	<!-- EN: Giddy-up!: Enemy mounts -->
+	<BM_Enemy_Mounting.label>Giddy-up!: Враги верхом</BM_Enemy_Mounting.label>
+	<!-- EN: To mount an animal for battling, draft a pawn and right click an animal with obedience training and click 'mount'. -->
+	<BM_Mounting.helpText>Чтобы оседлать животное для боя, призовите пешку, нажмите правой кнопкой мыши по животному, обученному послушанию, и выберите «Оседлать».</BM_Mounting.helpText>
+	<!-- EN: Giddy-up!: How to mount -->
+	<BM_Mounting.label>Giddy-up!: Как сесть верхом</BM_Mounting.label>
+	<!-- EN: The animal handling skill of a Pawn affects how effective it can use mounts. Per level that the skill is below the level needed to tame an animal, a penalty for movement (2%) and accuracy (0.5%) is applied for each level. If the skill level is above the needed level to tame the animal, an equal bonus is applied. The per-level bonuses/penalties can be configured in the mod settings. -->
+	<GUC_Animal_Handling.helpText>Навык животноводства пешки влияет на эффективность верховой езды. За каждый уровень навыка ниже необходимого для приручения животного накладывается штраф к скорости передвижения (2%) и точности (0,5%). Если уровень навыка выше необходимого для приручения, применяется аналогичный бонус. Бонусы и штрафы за уровень можно настроить в параметрах мода.</GUC_Animal_Handling.helpText>
+	<!-- EN: Giddy-up: Animal handling skill -->
+	<GUC_Animal_Handling.label>Giddy-up: Навык животноводства</GUC_Animal_Handling.label>
+</LanguageData>

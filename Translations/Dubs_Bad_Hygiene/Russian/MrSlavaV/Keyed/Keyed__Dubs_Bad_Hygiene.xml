@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Add area -->
+	<AddFertilizerArea>Добавить область</AddFertilizerArea>
+	<!-- EN: Missing water pump -->
+	<Alert_MissingPump>Нет водяного насоса</Alert_MissingPump>
+	<!-- EN: A water pump is required to pump the water from a well to a water tower. -->
+	<Alert_MissingPumpDesc>Для перекачки воды из скважины в водонапорную башню требуется водяной насос.</Alert_MissingPumpDesc>
+	<!-- EN: Missing water tower -->
+	<Alert_MissingTower>Нет водонапорной башни</Alert_MissingTower>
+	<!-- EN: A water tower or water butt is required to store water pumped from wells. -->
+	<Alert_MissingTowerDesc>Для хранения воды, выкачиваемой из скважин, требуется водонапорная башня или бочка для воды.</Alert_MissingTowerDesc>
+	<!-- EN: Missing well -->
+	<Alert_MissingWell>Нет скважины</Alert_MissingWell>
+	<!-- EN: Pumps require a piped well to access ground water. -->
+	<Alert_MissingWellDesc>Для доступа насосов к грунтовым водам требуется подключённая трубами скважина.</Alert_MissingWellDesc>
+	<!-- EN: Pack water bottles -->
+	<AllowDrinkPacking>Брать бутылки с водой</AllowDrinkPacking>
+	<!-- EN: Pawns will automatically pack water bottles into their inventory when they can.  May not work with some mods, for CE you will need to manually manage your loadout to include water bottles else they will keep dropping them. -->
+	<AllowDrinkPackingTip>Пешки будут автоматически брать бутылки с водой в инвентарь при возможности. Может не работать с некоторыми модами; для CE потребуется вручную добавить бутылки с водой в снаряжение, иначе пешки будут постоянно их выбрасывать.</AllowDrinkPackingTip>
+	<!-- EN: Allow modded drinks -->
+	<AllowModdedDrinks>Разрешить напитки из модов</AllowModdedDrinks>
+	<!-- EN: Pawns will also be allowed to drink and pack any modded drinks. VGP and RimCuisine drinks can be used default, others will require modding an extension to the def. -->
+	<AllowModdedDrinksTip>Пешки также смогут пить и брать с собой любые напитки из модов. Напитки из VGP и RimCuisine поддерживаются по умолчанию, для остальных потребуется добавить расширение в определение.</AllowModdedDrinksTip>
+	<!-- EN: Fertilizer area -->
+	<AreaPlaceFertilizer>Область удобрения</AreaPlaceFertilizer>
+	<!-- EN: Designate areas to fertilize with biosolids. -->
+	<AreaPlaceFertilizerDesc>Назначьте области для удобрения биогумусом.</AreaPlaceFertilizerDesc>
+	<!-- EN: Cannot use pool now: -->
+	<DBH.CantUsePool>Невозможно использовать бассейн сейчас:</DBH.CantUsePool>
+	<!-- EN: Pool is heated -->
+	<DBH.HeatedPool>Бассейн подогревается</DBH.HeatedPool>
+	<!-- EN: Raining -->
+	<DBH.PoolRaining>Идёт дождь</DBH.PoolRaining>
+	<!-- EN: Too cold {0} -->
+	<DBH.PoolTooCold>Слишком холодно {0}</DBH.PoolTooCold>
+	<!-- EN: Room is too large to heat! Maximum of 50 cells per heater Add more sauna heaters or shrink the room -->
+	<DBH.requiresSaunaRoom>Помещение слишком велико для обогрева! Максимум 50 клеток на нагреватель. Добавьте ещё каменок или уменьшите комнату.</DBH.requiresSaunaRoom>
+	<!-- EN: Equipment frozen: {0} -->
+	<DBHExtractorFrozen>Оборудование замёрзло: {0}</DBHExtractorFrozen>
+	<!-- EN: Fallout water contamination -->
+	<DBHFalloutWarning>Заражение воды осадками</DBHFalloutWarning>
+	<!-- EN: After 2 days of toxic fallout the buildup will contaminate any water storage tanks connected to water wells.  Prepare by creating a reserve of water and then using a valve to disconnect the wells to protect the water from contamination before it is too late.  You can also use a deep well to access uncontaminated water, or install a water treatment system which will eliminate all contamination from water reserves. -->
+	<DBHFalloutWarningEx>Через 2 дня токсичных осадков накопление токсинов загрязнит все резервуары воды, подключённые к скважинам. Подготовьтесь заранее: создайте запас воды и перекройте скважины вентилем, пока не стало слишком поздно. Вы также можете использовать глубокую скважину для добычи незагрязнённой воды или установить систему очистки воды, которая устранит любое загрязнение в водных резервах.</DBHFalloutWarningEx>
+	<!-- EN: Lite Mode (Simplifies the mod) -->
+	<DBHLiteMode>Облегчённый режим (упрощает мод)</DBHLiteMode>
+	<!-- EN: Switch the mod into a simplified mode which removes pipes, water and sewage management, and any buildings and jobs not directly related to hygiene and thirst.  This will prevent many defs from loading and requires a restart.  If you are trying to load a save with existing hygiene buildings you may need to save and reload it after activating -->
+	<DBHLiteModeTip>Переключает мод в упрощённый режим, убирающий трубы, управление водой и сточными водами, а также все постройки и работы, не связанные напрямую с гигиеной и жаждой. Это предотвратит загрузку многих определений и потребует перезапуска. Если вы пытаетесь загрузить сохранение с уже построенными объектами гигиены, после активации может потребоваться сохранить и перезагрузить игру.</DBHLiteModeTip>
+	<!-- EN: Prison needs water source -->
+	<DBHPrisonWater>Тюрьме нужен источник воды</DBHPrisonWater>
+	<!-- EN: A prison cell has no access to drinking water, build at least 1 drinking water source like a water tub or basin so that prisoners have free access to drinking water -->
+	<DBHPrisonWaterEx>В тюремной камере нет доступа к питьевой воде. Постройте хотя бы 1 источник питьевой воды, например бадью или раковину, чтобы у заключённых был свободный доступ к питью.</DBHPrisonWaterEx>
+	<!-- EN: Experimental features -->
+	<ExperimentalFeatures>Экспериментальные функции</ExperimentalFeatures>
+	<!-- EN: Growing zone sowing disabled -->
+	<GrowingZoneNotAllowed>Посев в зоне посадок отключён</GrowingZoneNotAllowed>
+	<!-- EN: Hydroponics -->
+	<HydroponicsLink>Гидропоника</HydroponicsLink>
+	<!-- EN: Powered growing buildings like hydroponics have water tanks that require filling from pipes. Plants die from lack of water instead of power, but water tanks only fill when the building is powered. -->
+	<HydroponicsLinkTip>Электрические грядки вроде гидропоники получают баки для воды, требующие заполнения от труб. Растения погибают от нехватки воды вместо нехватки энергии, но баки заполняются только тогда, когда постройка запитана.</HydroponicsLinkTip>
+	<!-- EN: Bad Hygiene Wiki -->
+	<HygieneWiki>Вики Dubs Bad Hygiene</HygieneWiki>
+	<!-- EN: Go to the Bad Hygiene Wiki -->
+	<HygieneWikiDesc>Перейти на вики Dubs Bad Hygiene</HygieneWikiDesc>
+	<!-- EN: You must restart the game to enable Lite mode  If you are trying to load a save with existing hygiene buildings you may need to save and reload it after activating to clear errors -->
+	<LiteRequiresRestart>Для включения облегчённого режима необходимо перезапустить игру. Если вы пытаетесь загрузить сохранение с уже построенными объектами гигиены, после активации может потребоваться сохранить и перезагрузить игру, чтобы очистить ошибки.</LiteRequiresRestart>
+	<!-- EN: Flow -50L -->
+	<LowerFillRate>Поток -50 л</LowerFillRate>
+	<!-- EN: Main features -->
+	<MainFeatures>Основные функции</MainFeatures>
+	<!-- EN: {0} has contracted {1} from drinking contaminated water -->
+	<MessageWaterDiseaseContaminated>{0} подхватывает {1} из-за питья загрязнённой воды</MessageWaterDiseaseContaminated>
+	<!-- EN: Needs filter -->
+	<NeedsFilter>Фильтр потребностей</NeedsFilter>
+	<!-- EN: No fertilizer found -->
+	<NoFertilizerFound>Удобрения не найдены</NoFertilizerFound>
+	<!-- EN: No unreserved water sources of the highest available quality. -->
+	<NoUnreservedSource>Нет свободных источников воды наивысшего доступного качества.</NoUnreservedSource>
+	<!-- EN: Requires water storage tower -->
+	<NoWaterTowers>Требуется водонапорная башня</NoWaterTowers>
+	<!-- EN: Overlaps with {0} wells -->
+	<OverlapsWells>Пересекается с другими скважинами ({0})</OverlapsWells>
+	<!-- EN: Passive coolers use water -->
+	<PassiveWaterCoolersLink>Испарительные охладители на воде</PassiveWaterCoolersLink>
+	<!-- EN: Passive coolers have their wood fueling removed and are instead filled with water, similar to water tubs. -->
+	<PassiveWaterCoolersLinkTip>У испарительных охладителей убирается заправка древесиной — вместо этого они заполняются водой, как бадьи с водой.</PassiveWaterCoolersLinkTip>
+	<!-- EN: Pet thirst -->
+	<PetsGetThirst>Жажда у питомцев</PetsGetThirst>
+	<!-- EN: Pets get the thirst need -->
+	<PetsGetThirstTip>Питомцы испытывают потребность в воде</PetsGetThirstTip>
+	<!-- EN: Rain irrigation -->
+	<RainIrrigation>Полив дождём</RainIrrigation>
+	<!-- EN: Rain will give the same boost as sprinklers. Might reduce game performance. -->
+	<RainIrrigationTip>Дождь даёт такой же бонус, как разбрызгиватели. Может снизить производительность игры.</RainIrrigationTip>
+	<!-- EN: Flow +50L -->
+	<RaiseFillRate>Поток +50 л</RaiseFillRate>
+	<!-- EN: Remove area -->
+	<RemoveFertilizerArea>Убрать область</RemoveFertilizerArea>
+	<!-- EN: Too cold -->
+	<SolarEfficiencyCold>Слишком холодно</SolarEfficiencyCold>
+	<!-- EN: Roofed -->
+	<SolarEfficiencyRoof>Под крышей</SolarEfficiencyRoof>
+	<!-- EN: Stockpile water x{0} -->
+	<StockpileWater>Запас воды x{0}</StockpileWater>
+	<!-- EN: Survival mode -->
+	<SurvivalMode>Режим выживания</SurvivalMode>
+	<!-- EN: Limits the default shallow water grid generation to very small patches. Terrain features no longer generate water, and the radius around surface water is reduced.  A new game is not required; works with existing saves. -->
+	<SurvivalModeTip>Ограничивает стандартную генерацию сетки неглубоких грунтовых вод очень маленькими участками. Элементы рельефа больше не создают воду, а радиус вокруг поверхностных вод уменьшается. Новая игра не требуется; работает с существующими сохранениями.</SurvivalModeTip>
+	<!-- EN: Thermostat overridden by hot water tanks. Set all connected hot water tanks to thermostat mode. -->
+	<ThermostatSetupWarning>Термостат перекрыт настройками баков горячей воды. Переведите все подключённые баки горячей воды в режим термостата.</ThermostatSetupWarning>
+	<!-- EN: Must be placed over a cell with subsurface ice deposits -->
+	<WellNeedsIce>Должно быть размещено на клетке с подповерхностными залежами льда</WellNeedsIce>
+	<!-- EN: Animals only -->
+	<dbh.Animalsonly>Только для животных</dbh.Animalsonly>
+	<!-- EN: Drink packing search range: {0} -->
+	<dbh.DrinkPackSearchRange>Дальность поиска напитков с собой: {0}</dbh.DrinkPackSearchRange>
+	<!-- EN: Drink packing: search at {0}, pack {1} -->
+	<dbh.DrinksToPack>Запас напитков: поиск на {0}, брать {1}</dbh.DrinksToPack>
+	<!-- EN: Environment: -->
+	<dbh.Environment>Окружение:</dbh.Environment>
+	<!-- EN: Extra features -->
+	<dbh.ExtraFeatures>Дополнительные функции</dbh.ExtraFeatures>
+	<!-- EN: Mod removal assist -->
+	<dbh.ModRemove>Помощь при удалении мода</dbh.ModRemove>
+	<!-- EN: Steps:  1: Save your game immediately after pressing confirm 2: Quit to the main menu and disable the mod and restart the game 3: Load your save game, ignore any exceptions and save it again Load the save game once more and there shouldn't be any exceptions related to missing bad hygiene defs or classes! -->
+	<dbh.ModRemoveDesc>Шаги: 1: Сохраните игру сразу после нажатия подтверждения. 2: Выйдите в главное меню, отключите мод и перезапустите игру. 3: Загрузите сохранение, игнорируйте любые ошибки и сохранитесь снова. Загрузите сохранение ещё раз — ошибок, связанных с отсутствующими определениями или классами мода, больше не должно быть!</dbh.ModRemoveDesc>
+	<!-- EN: Colonists restricted -->
+	<dbh.NoColonists>Колонисты запрещены</dbh.NoColonists>
+	<!-- EN: Guests restricted -->
+	<dbh.NoGuests>Гости запрещены</dbh.NoGuests>
+	<!-- EN: Slaves restricted -->
+	<dbh.NoSlaves>Рабы запрещены</dbh.NoSlaves>
+	<!-- EN: Pollution -->
+	<dbh.Pollution>Загрязнение</dbh.Pollution>
+	<!-- EN: Prioritize indoor cleaning -->
+	<dbh.PriorityIndoorCleaning>Приоритет уборки в помещениях</dbh.PriorityIndoorCleaning>
+	<!-- EN: Enables a higher priority cleaning job to clean indoors first -->
+	<dbh.PriorityIndoorCleaningTip>Включает повышенный приоритет уборки, чтобы сначала убирать внутри помещений</dbh.PriorityIndoorCleaningTip>
+	<!-- EN: Sewage {0} -->
+	<dbh.SewageReadout>Сточные воды: {0}</dbh.SewageReadout>
+	<!-- EN: Sewage contamination -->
+	<dbh.Sewagecontamination>Загрязнение сточными водами</dbh.Sewagecontamination>
+	<!-- EN: Terrain: -->
+	<dbh.Terrain>Почва:</dbh.Terrain>
+	<!-- EN: Things: -->
+	<dbh.Things>Предметы:</dbh.Things>
+	<!-- EN: Restart -->
+	<dbh.restartconfirm>Перезапуск</dbh.restartconfirm>
+	<!-- EN: Fixture quality and art -->
+	<fixtureQuality>Качество и искусство сантехники</fixtureQuality>
+	<!-- EN: A restart is required to add quality and art comps back in.   restart now? -->
+	<fixtureQualityRequiresRestart>Для возврата качества и искусства требуется перезапуск. Перезапустить сейчас?</fixtureQualityRequiresRestart>
+	<!-- EN: Enable quality and art comps for fixtures like toilets -->
+	<fixtureQualityTip>Включает параметры качества и художественного описания для сантехники вроде унитазов</fixtureQualityTip>
+	<!-- EN: SoS2 integration -->
+	<sos2int>Интеграция с SoS2</sos2int>
+	<!-- EN: Adds water and sewage processing to life support, and adds pipes to ship structures. -->
+	<sos2intTip>Добавляет переработку воды и сточных вод в систему жизнеобеспечения, а также трубы к конструкциям корабля.</sos2intTip>
+</LanguageData>

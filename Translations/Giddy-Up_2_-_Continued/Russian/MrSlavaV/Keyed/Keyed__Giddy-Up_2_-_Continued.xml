@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Enemy and guest pawns will not arrive upon a mount unless they have at least this much skill in animal handling. -->
+	<BM_MinHandlingLevel_Description>Вражеские и гостевые пешки не будут прибывать верхом, если их навык животноводства ниже этого значения.</BM_MinHandlingLevel_Description>
+	<!-- EN: Minimum handling level to spawn with mount (Min: {0} Max: {1} Default: {2} Current: {3}) -->
+	<BM_MinHandlingLevel_Title>Минимальный уровень животноводства для появления верхом (Мин.: {0} Макс.: {1} По умолч.: {2} Текущий: {3})</BM_MinHandlingLevel_Title>
+	<!-- EN: Battle Mounts -->
+	<GUC_BattleMounts_Tab>Боевые скакуны</GUC_BattleMounts_Tab>
+	<!-- EN: Cannot mount: -->
+	<GUC_CannotMount>Нельзя сесть верхом:</GUC_CannotMount>
+	<!-- EN: Caravans -->
+	<GUC_Caravans_Tab>Караваны</GUC_Caravans_Tab>
+	<!-- EN: Core -->
+	<GUC_Core_Tab>Основные</GUC_Core_Tab>
+	<!-- EN: Dismount without hitching -->
+	<GUC_DismountWithoutHitching>Спешиться без привязи</GUC_DismountWithoutHitching>
+	<!-- EN: Any checked animals will have their rendering behavior swapped (drawn in front of pawns). -->
+	<GUC_DrawBehavior_Description>Для отмеченных животных порядок отрисовки будет изменён (они будут отображаться поверх пешек).</GUC_DrawBehavior_Description>
+	<!-- EN: Draw behavior -->
+	<GUC_DrawBehavior_Tab>Порядок отрисовки</GUC_DrawBehavior_Tab>
+	<!-- EN: Ideology -->
+	<GUC_Ideology_Tab>Идеология</GUC_Ideology_Tab>
+	<!-- EN: Animal in poor condition -->
+	<GUC_IsPoorCondition>Животное в плохом состоянии</GUC_IsPoorCondition>
+	<!-- EN: Animal is roped -->
+	<GUC_IsRoped>Животное на привязи</GUC_IsRoped>
+	<!-- EN: Mount (god mode) -->
+	<GUC_Mount_GodMode>Оседлать (режим бога)</GUC_Mount_GodMode>
+	<!-- EN: Mountable animals -->
+	<GUC_Mountable_Tab>Верховые животные</GUC_Mountable_Tab>
+	<!-- EN: Ride and Roll -->
+	<GUC_RnR_Tab>Верхом по делам</GUC_RnR_Tab>
+	<!-- EN: Speed impact per level -->
+	<GUC_StatPart_HandlingMovementImpact>Влияние на скорость за уровень</GUC_StatPart_HandlingMovementImpact>
+	<!-- EN: Multiplier for handling skill of rider -->
+	<GUC_StatPart_HandlingMultiplier>Множитель за навык животноводства наездника</GUC_StatPart_HandlingMultiplier>
+	<!-- EN: Animal handling skill of rider -->
+	<GUC_StatPart_HandlingSkill>Навык животноводства наездника</GUC_StatPart_HandlingSkill>
+	<!-- EN: Levels above skill requirement -->
+	<GUC_StatPart_LevelsAbove>Уровней выше требования</GUC_StatPart_LevelsAbove>
+	<!-- EN: Mount move speed -->
+	<GUC_StatPart_MountMoveSpeed>Скорость передвижения скакуна</GUC_StatPart_MountMoveSpeed>
+	<!-- EN: Multiplier for mount type -->
+	<GUC_StatPart_MountTypeMultiplier>Множитель за тип скакуна</GUC_StatPart_MountTypeMultiplier>
+	<!-- EN: Mounted -->
+	<GUC_StatPart_Mounted>Верхом</GUC_StatPart_Mounted>
+	<!-- EN: Skill requirement for animal -->
+	<GUC_StatPart_SkillReq>Требуемый навык для животного</GUC_StatPart_SkillReq>
+	<!-- EN: Switch mount -->
+	<GUC_SwitchMount>Сменить скакуна</GUC_SwitchMount>
+	<!-- EN: Too heavy -->
+	<GUC_TooHeavy>Слишком большой вес</GUC_TooHeavy>
+	<!-- EN: Allowed Mechs -->
+	<GUM_AllowedMechs>Разрешённые механоиды</GUM_AllowedMechs>
+	<!-- EN: Disregard Carrying Capacity -->
+	<GUM_DisCarCap>Игнорировать грузоподъёмность</GUM_DisCarCap>
+	<!-- EN: If enabled, Carrying Capacity is no longer a factor for mounting. Default false. -->
+	<GUM_DisCarCapText>Если включено, грузоподъёмность больше не учитывается при посадке верхом. По умолчанию выключено.</GUM_DisCarCapText>
+	<!-- EN: Giddy-Up! Mechanoids -->
+	<GUM_ModName>Giddy-Up! Механоиды</GUM_ModName>
+	<!-- EN: Filter mountable mechanoids by body size -->
+	<GU_BME_BodySizeFilter_Description>Фильтровать доступных для езды механоидов по размеру тела.</GU_BME_BodySizeFilter_Description>
+	<!-- EN: Filter by body size -->
+	<GU_BME_BodySizeFilter_Title>Фильтр по размеру тела</GU_BME_BodySizeFilter_Title>
+	<!-- EN: Use the filter above to filter by body size, and click tiles to make exceptions -->
+	<GU_BME_Mechselection_Description>Используйте фильтр выше для отбора по размеру тела и нажимайте на плитки, чтобы задать исключения.</GU_BME_Mechselection_Description>
+	<!-- EN: Select mountable mechanoids -->
+	<GU_BME_Mechselection_Title>Выбор механоидов для езды</GU_BME_Mechselection_Title>
+	<!-- EN: The chance for each hacked mechanoid allowed to be mountable in the mod options that it's mounted by an enemy pawn. -->
+	<GU_BME_MountChance_Description>Шанс для каждого взломанного механоида, разрешённого для езды в настройках мода, что его оседлает вражеская пешка.</GU_BME_MountChance_Description>
+	<!-- EN: Chance enemies mount mechs (Min: {0}% Max: {1}% Default: {2}% Current: {3}%) -->
+	<GU_BME_MountChance_Title>Шанс, что враги оседлают механоидов (Мин.: {0}% Макс.: {1}% По умолч.: {2}% Текущий: {3}%)</GU_BME_MountChance_Title>
+	<!-- EN: Cannot mount, no mounting module installed -->
+	<GU_BME_Reason_NoModule>Нельзя сесть верхом: не установлен модуль для езды</GU_BME_Reason_NoModule>
+	<!-- EN: Cannot mount, mechanoid must be activated -->
+	<GU_BME_Reason_NotActivated>Нельзя сесть верхом: механоид должен быть активирован</GU_BME_Reason_NotActivated>
+	<!-- EN: not allowed in mod settings -->
+	<GU_BME_Reason_NotAllowed>запрещено в настройках мода</GU_BME_Reason_NotAllowed>
+	<!-- EN: Cannot mount, mechanoid not hacked -->
+	<GU_BME_Reason_NotHacked>Нельзя сесть верхом: механоид не взломан</GU_BME_Reason_NotHacked>
+	<!-- EN: Cannot mount, turret in the way -->
+	<GU_BME_Reason_Turret>Нельзя сесть верхом: мешает турель</GU_BME_Reason_Turret>
+	<!-- EN: Mod settings -->
+	<GU_BME_Tabs_Title>Настройки мода</GU_BME_Tabs_Title>
+	<!-- EN: Change mod settings.. -->
+	<GU_BME_tab1>Изменить настройки мода...</GU_BME_tab1>
+	<!-- EN: Rider incapable -->
+	<GU_CannotRide>Наездник не способен</GU_CannotRide>
+	<!-- EN: By default, the vanilla rules apply to which animals grant a caravan riding speed bonus. Use this toggle to bestow a riding speed bonus to any other animals that wouldn't normally be rideable. The bonus they are given depends on their size, speed, wildness and value. -->
+	<GU_Car_GiveCaravanSpeed_Description>По умолчанию действуют стандартные правила игры, определяющие, какие животные ускоряют караван при езде верхом. Включите этот параметр, чтобы дать бонус скорости каравана любым другим животным, на которых обычно нельзя ездить. Размер бонуса зависит от их размера, скорости, дикости и стоимости.</GU_Car_GiveCaravanSpeed_Description>
+	<!-- EN: Give caravan speed bonus to unusual mounts -->
+	<GU_Car_GiveCaravanSpeed_Title>Давать бонус скорости каравана необычным верховым животным</GU_Car_GiveCaravanSpeed_Title>
+	<!-- EN: Trade caravans may enter the map riding their pack animals. You can turn this behavior off in the event you encounter a mod conflict of some kind. -->
+	<GU_Car_RidePackAnimals_Description>Торговые караваны могут прибывать на карту верхом на своих вьючных животных. Вы можете отключить это поведение, если столкнётесь с каким-либо конфликтом модов.</GU_Car_RidePackAnimals_Description>
+	<!-- EN: Traders ride pack animals -->
+	<GU_Car_RidePackAnimals_Title>Торговцы ездят на вьючных животных</GU_Car_RidePackAnimals_Title>
+	<!-- EN: Too young -->
+	<GU_Car_TooYoung>Слишком молодое</GU_Car_TooYoung>
+	<!-- EN: Open the drawing offset editor for {0}. -->
+	<GU_DrawOffsetEditor_Gizmo_Description>Открыть редактор смещений отрисовки для {0}.</GU_DrawOffsetEditor_Gizmo_Description>
+	<!-- EN: Edit draw offsets -->
+	<GU_DrawOffsetEditor_Gizmo_Label>Настроить смещение отрисовки</GU_DrawOffsetEditor_Gizmo_Label>
+	<!-- EN: Reset -->
+	<GU_DrawOffsetEditor_Reset>Сбросить</GU_DrawOffsetEditor_Reset>
+	<!-- EN: Failed to save the drawing offset patch for {0}. Check the log for details. -->
+	<GU_DrawOffsetEditor_SaveFailed>Не удалось сохранить патч смещения отрисовки для {0}. Подробности смотрите в журнале.</GU_DrawOffsetEditor_SaveFailed>
+	<!-- EN: Export Patches -->
+	<GU_DrawOffsetEditor_SavePatch>Экспорт патчей</GU_DrawOffsetEditor_SavePatch>
+	<!-- EN: {0} :: {1} :: {2} -->
+	<GU_DrawOffsetEditor_Title>{0} :: {1} :: {2}</GU_DrawOffsetEditor_Title>
+	<!-- EN: Enable Battle Mounts module -->
+	<GU_Enable_BattleMounts>Включить модуль «Боевые скакуны»</GU_Enable_BattleMounts>
+	<!-- EN: Disabling this module will remove functionality related to pawns (both colonists and enemies) using animals as battle mounts. Changing this setting requires a restart. -->
+	<GU_Enable_BattleMounts_Description>Отключение этого модуля уберёт возможность пешек (как колонистов, так и врагов) использовать животных в бою. Изменение этого параметра требует перезапуска.</GU_Enable_BattleMounts_Description>
+	<!-- EN: Enable Caravans module -->
+	<GU_Enable_Caravans>Включить модуль «Караваны»</GU_Enable_Caravans>
+	<!-- EN: Disabling this module will remove functionality related to pawns (both colonists and friendlies) riding animals when they exit and enter the map. Changing this setting requires a restart. -->
+	<GU_Enable_Caravans_Description>Отключение этого модуля уберёт возможность пешек (как колонистов, так и союзников) ездить верхом при входе на карту и выходе с неё. Изменение этого параметра требует перезапуска.</GU_Enable_Caravans_Description>
+	<!-- EN: Enable Ideology module -->
+	<GU_Enable_Ideology>Включить модуль «Идеология»</GU_Enable_Ideology>
+	<!-- EN: Disabling this module will remove functionality related to Ideology DLC. Changing this setting requires a restart. -->
+	<GU_Enable_Ideology_Description>Отключение этого модуля уберёт функции, связанные с дополнением «Идеология». Изменение этого параметра требует перезапуска.</GU_Enable_Ideology_Description>
+	<!-- EN: Enable Mechanoids module -->
+	<GU_Enable_Mechanoids>Включить модуль «Механоиды»</GU_Enable_Mechanoids>
+	<!-- EN: Disabling this module will remove functionality related to pawns (both colonists and enemies) using mechanoids as mounts. Changing this setting requires a restart. -->
+	<GU_Enable_Mechanoids_Description>Отключение этого модуля уберёт возможность пешек (как колонистов, так и врагов) ездить верхом на механоидах. Изменение этого параметра требует перезапуска.</GU_Enable_Mechanoids_Description>
+	<!-- EN: Enable Ride and Roll module -->
+	<GU_Enable_RnR>Включить модуль «Верхом по делам»</GU_Enable_RnR>
+	<!-- EN: Disabling this module will remove functionality related to pawns using mounts to get around the map out of convenience or for jobs. Changing this setting requires a restart. -->
+	<GU_Enable_RnR_Description>Отключение этого модуля уберёт возможность пешек использовать верховых животных для передвижения по карте ради удобства или выполнения работ. Изменение этого параметра требует перезапуска.</GU_Enable_RnR_Description>
+	<!-- EN: Enable Saddle Up module -->
+	<GU_Enable_SaddleUp>Включить модуль «В седло»</GU_Enable_SaddleUp>
+	<!-- EN: Disabling this module will remove the gizmo to go and mount a nearby animal or mech. -->
+	<GU_Enable_SaddleUp_Description>Отключение этого модуля уберёт кнопку команды пойти и оседлать ближайшее животное или механоида.</GU_Enable_SaddleUp_Description>
+	<!-- EN: Incompatible equipment -->
+	<GU_IncompatibleEquipment>Несовместимое снаряжение</GU_IncompatibleEquipment>
+	<!-- EN: Mechanoids -->
+	<GU_Mechanoids_Tab>Механоиды</GU_Mechanoids_Tab>
+	<!-- EN: A pawn will try to drop a mount off at a designated spot first. If the closest one from their destination is farther than this threshold, they will autohitch their mount instead. -->
+	<GU_RR_AutoHitchDistance_Description>Пешка сначала постарается оставить скакуна на отведённом месте. Если ближайшее такое место находится дальше указанного порога от цели, пешка вместо этого автоматически привяжет скакуна.</GU_RR_AutoHitchDistance_Description>
+	<!-- EN: Autohitch threshold (Min: {0} Max: {1} Default: {2} Current: {3}) -->
+	<GU_RR_AutoHitchDistance_Title>Порог автопривязи (Мин.: {0} Макс.: {1} По умолч.: {2} Текущий: {3})</GU_RR_AutoHitchDistance_Title>
+	<!-- EN: Newly acquired animals' automount setting will be disabled. -->
+	<GU_RR_AutomountDisabledByDefault_Description>У новых животных настройка автоматической посадки верхом будет отключена.</GU_RR_AutomountDisabledByDefault_Description>
+	<!-- EN: Automount disabled by default -->
+	<GU_RR_AutomountDisabledByDefault_Title>Автопосадка отключена по умолчанию</GU_RR_AutomountDisabledByDefault_Title>
+	<!-- EN: Disables the column in the animal tab used to control whether or not slaves are allowed to automount. Will apply next game restart. -->
+	<GU_RR_DisableSlavePawnColumn_Description>Отключает столбец во вкладке «Животные», отвечающий за разрешение рабам садиться верхом автоматически. Вступит в силу после перезапуска игры.</GU_RR_DisableSlavePawnColumn_Description>
+	<!-- EN: No slave allowance column -->
+	<GU_RR_DisableSlavePawnColumn_Title>Скрыть столбец допуска рабов</GU_RR_DisableSlavePawnColumn_Title>
+	<!-- EN: Order the animal to stop waiting for the rider. -->
+	<GU_RR_Gizmo_LeaveRider_Description>Приказать животному прекратить ждать наездника.</GU_RR_Gizmo_LeaveRider_Description>
+	<!-- EN: Leave rider -->
+	<GU_RR_Gizmo_LeaveRider_Label>Покинуть наездника</GU_RR_Gizmo_LeaveRider_Label>
+	<!-- EN: An animal cannot mounted when their health falls below this threshold. -->
+	<GU_RR_InjuredThreshold_Description>На животное нельзя сесть верхом, если уровень его здоровья опускается ниже этого порога.</GU_RR_InjuredThreshold_Description>
+	<!-- EN: Too injured threshold (Default: {2}% Current: {3}%) -->
+	<GU_RR_InjuredThreshold_Title>Порог критических ранений (По умолч.: {2}% Текущий: {3}%)</GU_RR_InjuredThreshold_Title>
+	<!-- EN: If the distance between a pawn and a mount is less than this threshold, they will consider riding it. -->
+	<GU_RR_MinAutoMountDistanceFromAnimal_Description>Если расстояние между пешкой и скакуном меньше этого порога, пешка рассмотрит возможность поехать на нём верхом.</GU_RR_MinAutoMountDistanceFromAnimal_Description>
+	<!-- EN: Maximum distance from animal (Min: {0} Max: {1} Default: {2} Current: {3}) -->
+	<GU_RR_MinAutoMountDistanceFromAnimal_Title>Максимальное расстояние до животного (Мин.: {0} Макс.: {1} По умолч.: {2} Текущее: {3})</GU_RR_MinAutoMountDistanceFromAnimal_Title>
+	<!-- EN: Forbid mounted hunting, when using Combat Extended it is recommended to turn this on, as otherwise animals may get harmed while playing the game. -->
+	<GU_RR_NoMountedHunting_Description>Запретить охоту верхом. При использовании мода Combat Extended рекомендуется включить этот параметр, иначе животные могут пострадать во время игры.</GU_RR_NoMountedHunting_Description>
+	<!-- EN: No mounted hunting -->
+	<GU_RR_NoMountedHunting_Title>Запретить охоту верхом</GU_RR_NoMountedHunting_Title>
+	<!-- EN: When a rider dismounts, but may need the mount for the return ride back, this is how long the animal will wait. Note, an animal will prematurely leave for emergencies, such as starving. -->
+	<GU_RR_WaitForRiderTimer_Description>Время, в течение которого животное будет ждать наездника после спешивания на случай обратной поездки. Примечание: в экстренных ситуациях, например при голоде, животное уйдёт раньше.</GU_RR_WaitForRiderTimer_Description>
+	<!-- EN: Wait for rider timer (Min: {0} Max: {1} Default: {2} Current: {3} hours) -->
+	<GU_RR_WaitForRiderTimer_Title>Таймер ожидания наездника (Мин.: {0} Макс.: {1} По умолч.: {2} Текущий: {3} ч)</GU_RR_WaitForRiderTimer_Title>
+	<!-- EN: Reset offset cache -->
+	<GU_Reset_Cache>Сбросить кэш смещений</GU_Reset_Cache>
+	<!-- EN: Dismount current animal. -->
+	<QM_Dismount_Description>Спешиться с текущего животного.</QM_Dismount_Description>
+	<!-- EN: Go and mount the nearest animal. -->
+	<QM_Mount_Description>Подойти и оседлать ближайшее животное.</QM_Mount_Description>
+</LanguageData>

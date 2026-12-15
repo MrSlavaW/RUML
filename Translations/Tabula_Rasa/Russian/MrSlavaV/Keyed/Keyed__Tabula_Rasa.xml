@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Cancels current production recipe. -->
+	<DeleteAutoBillTip>Отменяет текущий производственный рецепт.</DeleteAutoBillTip>
+	<!-- EN: Hibernate {0} Here -->
+	<O21MachinelikeHibernate>Отправить {0} в гибернацию сюда</O21MachinelikeHibernate>
+	<!-- EN: Cannot Hibernate (unknown reason) -->
+	<O21MachinelikeHibernateFail>Гибернация невозможна (неизвестная причина)</O21MachinelikeHibernateFail>
+	<!-- EN: Cannot Hibernate (no power) -->
+	<O21MachinelikeHibernateFailNoPower>Гибернация невозможна (нет энергии)</O21MachinelikeHibernateFailNoPower>
+	<!-- EN: Cannot Hibernate (can't reach) -->
+	<O21MachinelikeHibernateFailReserveOrReach>Гибернация невозможна (недостижимо)</O21MachinelikeHibernateFailReserveOrReach>
+	<!-- EN: Set Graphic -->
+	<O21_ChangeGraphic>Выбрать графику</O21_ChangeGraphic>
+	<!-- EN: Provides a full list of all available alternative graphics to choose from. -->
+	<O21_ChangeGraphicDesc>Открывает полный список доступных альтернативных вариантов графики.</O21_ChangeGraphicDesc>
+	<!-- EN: Cycle Graphic -->
+	<O21_CycleGraphic>Сменить графику</O21_CycleGraphic>
+	<!-- EN: Cycles through the available graphics for this building in order. -->
+	<O21_CycleGraphicDesc>Поочерёдно переключает доступные варианты графики для этой постройки.</O21_CycleGraphicDesc>
+	<!-- EN: Repeats current production recipe. -->
+	<RepeatAutoBillTip>Повторяет текущий производственный рецепт.</RepeatAutoBillTip>
+	<!-- EN: Set Production -->
+	<SetAutoBill>Задать производство</SetAutoBill>
+	<!-- EN: Sets the colour of the shield. -->
+	<ShieldGenColorDescription>Задаёт цвет щита.</ShieldGenColorDescription>
+	<!-- EN: Set Colour -->
+	<ShieldGenColorLabel>Выбрать цвет</ShieldGenColorLabel>
+	<!-- EN: Color Setting -->
+	<ShieldGenColorTitle>Настройка цвета</ShieldGenColorTitle>
+	<!-- EN: Invalid Hex Code Input -->
+	<ShieldGenHexColorCodeIsIllFormed>Некорректный HEX-код</ShieldGenHexColorCodeIsIllFormed>
+	<!-- EN: Hex -->
+	<ShieldGenHexLabel>HEX</ShieldGenHexLabel>
+	<!-- EN: Set the shields east/west offset. -->
+	<ShieldGenOffsetXDescription>Задаёт смещение щита по оси восток-запад.</ShieldGenOffsetXDescription>
+	<!-- EN: Set Offset X -->
+	<ShieldGenOffsetXLabel>Смещение по X</ShieldGenOffsetXLabel>
+	<!-- EN: X Offset -->
+	<ShieldGenOffsetXTitle>Смещение X</ShieldGenOffsetXTitle>
+	<!-- EN: Set the shields north/south offset. -->
+	<ShieldGenOffsetYDescription>Задаёт смещение щита по оси север-юг.</ShieldGenOffsetYDescription>
+	<!-- EN: Set Offset Y -->
+	<ShieldGenOffsetYLabel>Смещение по Y</ShieldGenOffsetYLabel>
+	<!-- EN: Y Offset -->
+	<ShieldGenOffsetYTitle>Смещение Y</ShieldGenOffsetYTitle>
+	<!-- EN: Set the shields current radius. -->
+	<ShieldGenRadiusDescription>Задаёт текущий радиус щита.</ShieldGenRadiusDescription>
+	<!-- EN: Set Radius -->
+	<ShieldGenRadiusLabel>Задать радиус</ShieldGenRadiusLabel>
+	<!-- EN: Radius -->
+	<ShieldGenRadiusTitle>Радиус</ShieldGenRadiusTitle>
+	<!-- EN: Toggle Visibility -->
+	<ShieldGenToggleVisibility>Переключить видимость</ShieldGenToggleVisibility>
+	<!-- EN: Changes whether or not the shield is fully visible when not selected. -->
+	<ShieldGenToggleVisibilityDesc>Переключает, будет ли щит полностью видим, когда не выбран.</ShieldGenToggleVisibilityDesc>
+	<!-- EN: Production -->
+	<TabAutoProducer>Производство</TabAutoProducer>
+	<!-- EN: Mining -->
+	<TabMining>Добыча</TabMining>
+	<!-- EN: Disabled by cooldown, can use again in {0}. -->
+	<TabulaRasa.DisabledByCooldown>На перезарядке, можно использовать снова через {0}.</TabulaRasa.DisabledByCooldown>
+	<!-- EN: Faction does not accept gifts. -->
+	<TabulaRasa.FactionDoesNotAcceptGifts>Фракция не принимает подарки.</TabulaRasa.FactionDoesNotAcceptGifts>
+	<!-- EN: Faction goodwill must be between {0} and {1}to accept gifts. -->
+	<TabulaRasa.FactionDoesNotAcceptGiftsGoodwill>Отношения с фракцией должны быть от {0} до {1}, чтобы она принимала подарки.</TabulaRasa.FactionDoesNotAcceptGiftsGoodwill>
+	<!-- EN: Hologram -->
+	<TabulaRasa.ITab_Hologram>Голограмма</TabulaRasa.ITab_Hologram>
+	<!-- EN: Select hologram... -->
+	<TabulaRasa.ITab_HologramSelect>Выбрать голограмму...</TabulaRasa.ITab_HologramSelect>
+	<!-- EN: Max Pawns -->
+	<TabulaRasa.MaxPawns>Макс. пешек</TabulaRasa.MaxPawns>
+	<!-- EN: Teleports the pawn equipped with this item to the selected destination. -->
+	<TabulaRasa.RecallDesc>Телепортирует пешку с этим предметом к выбранной точке назначения.</TabulaRasa.RecallDesc>
+	<!-- EN: Recall: {0} -->
+	<TabulaRasa.RecallDest>Возврат: {0}</TabulaRasa.RecallDest>
+	<!-- EN: No Destination Set -->
+	<TabulaRasa.RecallLabel>Точка назначения не задана</TabulaRasa.RecallLabel>
+	<!-- EN: Selecting a subcategory will narrow down the buildable options to only those within the subcategory. -->
+	<TabulaRasa.SubCatDesc>Выбор подкатегории сузит список доступных для строительства объектов только до входящих в неё.</TabulaRasa.SubCatDesc>
+	<!-- EN: Subcategory... -->
+	<TabulaRasa.SubCatLabel>Подкатегория...</TabulaRasa.SubCatLabel>
+	<!-- EN: Pawn joins: {PAWN_nameDef} -->
+	<TabulaRasa_LetterLabel_PawnKindJoins>Пешка присоединяется: {PAWN_nameDef}</TabulaRasa_LetterLabel_PawnKindJoins>
+	<!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived as scheduled to join the colony.  You can choose to send {PAWN_objective} away. However, your colonists will be disturbed by your decision. -->
+	<TabulaRasa_LetterText_PawnKindJoins>В назначенное время к поселению прибывает {PAWN_title} по имени {PAWN_nameDef}, чтобы присоединиться к вам. Вы можете отказать {PAWN_objective} в приёме, однако ваше решение встревожит колонистов.</TabulaRasa_LetterText_PawnKindJoins>
+</LanguageData>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Aboard {0} -->
+	<AsuNib_Fleet_AboardShip>На борту {0}</AsuNib_Fleet_AboardShip>
+	<!-- EN: already ordered to launch -->
+	<AsuNib_Fleet_AlreadyOrdered>уже получен приказ на запуск</AsuNib_Fleet_AlreadyOrdered>
+	<!-- EN: blocked in by {0} -->
+	<AsuNib_Fleet_BlockedInBy>путь заблокирован: {0}</AsuNib_Fleet_BlockedInBy>
+	<!-- EN: Cancel docking -->
+	<AsuNib_Fleet_CancelDock>Отменить стыковку</AsuNib_Fleet_CancelDock>
+	<!-- EN: Carrying: {0} -->
+	<AsuNib_Fleet_Carrying>Перевозит: {0}</AsuNib_Fleet_Carrying>
+	<!-- EN: Land a gravship this ship is carrying. -->
+	<AsuNib_Fleet_DeployDesc>Посадить гравикорабль, который перевозит этот корабль.</AsuNib_Fleet_DeployDesc>
+	<!-- EN: Deploy -->
+	<AsuNib_Fleet_DeployLabel>Выпустить</AsuNib_Fleet_DeployLabel>
+	<!-- EN: Docking canceled. {0} can land anywhere on this map. -->
+	<AsuNib_Fleet_DockAborted>Стыковка отменена. {0} может приземлиться в любом месте этой карты.</AsuNib_Fleet_DockAborted>
+	<!-- EN: Already carrying a gravship. -->
+	<AsuNib_Fleet_DockCarrying>Уже перевозит гравикорабль.</AsuNib_Fleet_DockCarrying>
+	<!-- EN: Fly this gravship into another gravship's hangar on this map. While docked, it flies wherever that gravship flies. -->
+	<AsuNib_Fleet_DockDesc>Отправить этот гравикорабль в ангар другого гравикорабля на этой карте. Пока он пристыкован, он летит туда же, куда и корабль-носитель.</AsuNib_Fleet_DockDesc>
+	<!-- EN: Dock -->
+	<AsuNib_Fleet_DockLabel>Стыковать</AsuNib_Fleet_DockLabel>
+	<!-- EN: not enough room -->
+	<AsuNib_Fleet_DockNoRoom>недостаточно места</AsuNib_Fleet_DockNoRoom>
+	<!-- EN: Docked in {0} -->
+	<AsuNib_Fleet_DockedInspect>Пристыкован в {0}</AsuNib_Fleet_DockedInspect>
+	<!-- EN: No emitter opposite -->
+	<AsuNib_Fleet_FieldNoPartner>Нет ответного излучателя</AsuNib_Fleet_FieldNoPartner>
+	<!-- EN: Field width: {0} -->
+	<AsuNib_Fleet_FieldWidth>Ширина поля: {0}</AsuNib_Fleet_FieldWidth>
+	<!-- EN: Clear hangar -->
+	<AsuNib_Fleet_HangarClear>Убрать ангар</AsuNib_Fleet_HangarClear>
+	<!-- EN: Removes a hangar. Gravships can no longer dock here. -->
+	<AsuNib_Fleet_HangarClearDesc>Удаляет ангар. Гравикорабли больше не смогут здесь стыковаться.</AsuNib_Fleet_HangarClearDesc>
+	<!-- EN: Expand hangar -->
+	<AsuNib_Fleet_HangarExpand>Расширить ангар</AsuNib_Fleet_HangarExpand>
+	<!-- EN: Gravships can land in the hangar and dock with this gravship. A docked gravship flies wherever this one flies. -->
+	<AsuNib_Fleet_HangarExpandDesc>Гравикорабли могут садиться в ангар и стыковаться с этим гравикораблём. Пристыкованный гравикорабль летит туда же, куда и этот.</AsuNib_Fleet_HangarExpandDesc>
+	<!-- EN: Hangar: {0} / {1} cells free -->
+	<AsuNib_Fleet_HangarInspect>Ангар: свободно {0} / {1} кл.</AsuNib_Fleet_HangarInspect>
+	<!-- EN: No clear way into the hangar -->
+	<AsuNib_Fleet_HangarNoWayIn>Нет свободного пути в ангар</AsuNib_Fleet_HangarNoWayIn>
+	<!-- EN: Can't place outside {0}'s hangar -->
+	<AsuNib_Fleet_HangarOnly>Нельзя разместить вне ангара {0}</AsuNib_Fleet_HangarOnly>
+	<!-- EN: Blocked by {0} -->
+	<AsuNib_Fleet_HangarTaken>Заблокировано: {0}</AsuNib_Fleet_HangarTaken>
+	<!-- EN: Hunted by: {0} -->
+	<AsuNib_Fleet_HuntedBy>Преследователь: {0}</AsuNib_Fleet_HuntedBy>
+	<!-- EN: Needs two gravships ready to launch. -->
+	<AsuNib_Fleet_JumpNeedsTwo>Требуются два гравикорабля, готовых к запуску.</AsuNib_Fleet_JumpNeedsTwo>
+	<!-- EN: {0} draws the most attention. -->
+	<AsuNib_Fleet_MostAttention>{0} привлекает больше всего внимания.</AsuNib_Fleet_MostAttention>
+	<!-- EN: no hangar -->
+	<AsuNib_Fleet_NoHangar>нет ангара</AsuNib_Fleet_NoHangar>
+	<!-- EN: no clear way out of the hangar -->
+	<AsuNib_Fleet_NoWayOut>нет свободного выхода из ангара</AsuNib_Fleet_NoWayOut>
+	<!-- EN: gunfire -->
+	<AsuNib_Fleet_NoiseGunfire>перестрелка</AsuNib_Fleet_NoiseGunfire>
+	<!-- EN: a launch -->
+	<AsuNib_Fleet_NoiseLaunch>запуск</AsuNib_Fleet_NoiseLaunch>
+	<!-- EN: a pod launch -->
+	<AsuNib_Fleet_NoisePods>запуск капсул</AsuNib_Fleet_NoisePods>
+	<!-- EN: an orbital scan -->
+	<AsuNib_Fleet_NoiseScan>орбитальное сканирование</AsuNib_Fleet_NoiseScan>
+	<!-- EN: Pause during takeoff -->
+	<AsuNib_Fleet_PauseDuringTakeoff>Пауза при взлёте</AsuNib_Fleet_PauseDuringTakeoff>
+	<!-- EN: When on, the game pauses during takeoff from the map you are looking at, as it does without this mod. When off, the colony keeps running. -->
+	<AsuNib_Fleet_PauseDuringTakeoffDesc>Если включено, игра ставится на паузу во время взлёта с просматриваемой карты, как без этого мода. Если выключено, колония продолжает жить.</AsuNib_Fleet_PauseDuringTakeoffDesc>
+	<!-- EN: Target: {0} -->
+	<AsuNib_Fleet_PlatformTarget>Цель: {0}</AsuNib_Fleet_PlatformTarget>
+	<!-- EN: docked in {0} -->
+	<AsuNib_Fleet_StatusDocked>пристыкован в {0}</AsuNib_Fleet_StatusDocked>
+	<!-- EN: Last raised by {0} {1} ago -->
+	<AsuNib_Fleet_VisibilityRaised>Последнее повышение: {0}, {1} назад</AsuNib_Fleet_VisibilityRaised>
+	<!-- EN: Visibility: {0} of fleet -->
+	<AsuNib_Fleet_VisibilityShare>Заметность: {0} от флота</AsuNib_Fleet_VisibilityShare>
+</LanguageData>

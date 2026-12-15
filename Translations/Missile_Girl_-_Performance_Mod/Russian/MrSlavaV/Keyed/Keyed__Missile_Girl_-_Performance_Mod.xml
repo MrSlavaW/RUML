@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Disable this if you don't want the adaptive mode alert in your alert list. -->
+	<MissileGirl.AdaptiveAlert.Description>Отключите этот параметр, если не хотите видеть оповещение об адаптивном режиме в списке оповещений.</MissileGirl.AdaptiveAlert.Description>
+	<!-- EN: Enable adaptive mode alert -->
+	<MissileGirl.AdaptiveAlert.Label>Включить оповещение адаптивного режима</MissileGirl.AdaptiveAlert.Label>
+	<!-- EN: Adaptive mode has been active for {0} minutes! It is recommended to have         it running for {1} minutes per new save or when you change your mods. -->
+	<MissileGirl.Alert_StatsLearning.Explanation>Адаптивный режим активен уже {0} мин.! Рекомендуется оставлять его включённым на {1} мин. при каждом новом сохранении или после изменения списка модов.</MissileGirl.Alert_StatsLearning.Explanation>
+	<!-- EN: Adaptive mode is active -->
+	<MissileGirl.Alert_StatsLearning.Label>Активен адаптивный режим</MissileGirl.Alert_StatsLearning.Label>
+	<!-- EN: Building Repairable Check -->
+	<MissileGirl.BuildingRepairCheck>Проверка возможности починки построек</MissileGirl.BuildingRepairCheck>
+	<!-- EN: Short circuits check if building is not repairable or doesn't have hitpoints. -->
+	<MissileGirl.BuildingRepairCheck.Tip>Прерывает проверку раньше, если постройка не подлежит починке или не имеет запаса прочности.</MissileGirl.BuildingRepairCheck.Tip>
+	<!-- EN: Close -->
+	<MissileGirl.Close>Закрыть</MissileGirl.Close>
+	<!-- EN: [Expand] -->
+	<MissileGirl.Collapsible.Expand>[Развернуть]</MissileGirl.Collapsible.Expand>
+	<!-- EN: [Hide] -->
+	<MissileGirl.Collapsible.Hide>[Скрыть]</MissileGirl.Collapsible.Hide>
+	<!-- EN: Fix Deep Drill Lag -->
+	<MissileGirl.DeepDrillOptimize>Исправление лагов глубинного бура</MissileGirl.DeepDrillOptimize>
+	<!-- EN: Reduces lag from deep drill when not on resource -->
+	<MissileGirl.DeepDrillOptimize.Tip>Снижает лаги от глубинного бура, когда он установлен не на залежах ресурсов.</MissileGirl.DeepDrillOptimize.Tip>
+	<!-- EN: Disable forced slowdowns -->
+	<MissileGirl.DisableForcedSlowdowns>Отключить принудительные замедления</MissileGirl.DisableForcedSlowdowns>
+	<!-- EN: Disable forced slowdowns by game events. Disable this if you are         using SmartSpeed. -->
+	<MissileGirl.DisableForcedSlowdowns.Description>Отключает принудительные замедления при игровых событиях. Отключите этот параметр, если используете SmartSpeed.</MissileGirl.DisableForcedSlowdowns.Description>
+	<!-- EN: Enable load time reduction (Faster loading times) -->
+	<MissileGirl.EnableGagarin>Включить сокращение времени загрузки (ускоренная загрузка)</MissileGirl.EnableGagarin>
+	<!-- EN: MissileGirl will attempt to reduce your loading time by caching Xml patch operations. After you active this settings restart your game twice in order for MissileGirl to create the cache. Depending on how many mods you use and what mods you could see several minutes shaved off loading time. This is recommended to be used with Xml patch heavy mods such as Combat Extended. -->
+	<MissileGirl.EnableGagarin.Tip>MissileGirl попытается сократить время загрузки за счёт кэширования операций XML-патчей. После включения этого параметра перезапустите игру дважды, чтобы MissileGirl создал кэш. В зависимости от количества и состава модов время загрузки может сократиться на несколько минут. Рекомендуется использовать с модами, содержащими много XML-патчей, такими как Combat Extended.</MissileGirl.EnableGagarin.Tip>
+	<!-- EN: Experimental features -->
+	<MissileGirl.Experimental>Экспериментальные функции</MissileGirl.Experimental>
+	<!-- EN: Here you can opt in MissileGirl Beta features. Warning: do not do this if you         don't know what you're doing. -->
+	<MissileGirl.Experimental.Description>Здесь можно включить бета-функции MissileGirl. Предупреждение: не делайте этого, если не знаете, что делаете.</MissileGirl.Experimental.Description>
+	<!-- EN: Opt in MissileGirl beta features -->
+	<MissileGirl.Experimental.OptInBeta>Включить бета-функции MissileGirl</MissileGirl.Experimental.OptInBeta>
+	<!-- EN: Dynamic beauty scan radius -->
+	<MissileGirl.FixBeauty>Динамический радиус проверки красоты</MissileGirl.FixBeauty>
+	<!-- EN: Beauty scan radius will change depending on what the pawn is doing. Use at your own         risk. -->
+	<MissileGirl.FixBeauty.Tip>Радиус проверки красоты будет меняться в зависимости от того, чем занята пешка. Используйте на свой страх и риск.</MissileGirl.FixBeauty.Tip>
+	<!-- EN: Game speed settings -->
+	<MissileGirl.GameSpeed>Настройки скорости игры</MissileGirl.GameSpeed>
+	<!-- EN: Map Size Generation Override -->
+	<MissileGirl.GenMapSize>Переопределение размера генерируемой карты</MissileGirl.GenMapSize>
+	<!-- EN: Height -->
+	<MissileGirl.GenMapSize.Height>Высота</MissileGirl.GenMapSize.Height>
+	<!-- EN: Custom -->
+	<MissileGirl.GenMapSize.Mode.Custom>Пользовательский</MissileGirl.GenMapSize.Mode.Custom>
+	<!-- EN: Vanilla -->
+	<MissileGirl.GenMapSize.Mode.Vanilla>Ванильный</MissileGirl.GenMapSize.Mode.Vanilla>
+	<!-- EN: Please note that the new map will have a width/height that is dividable by region         height (this rounding process is automatic). -->
+	<MissileGirl.GenMapSize.Note>Обратите внимание, что ширина и высота новой карты будут кратны высоте региона (округление выполняется автоматически).</MissileGirl.GenMapSize.Note>
+	<!-- EN: Set the map size/shape for the next generated map. (after generating said map this         option will reset back to default) -->
+	<MissileGirl.GenMapSize.Text>Задайте размер и форму следующей сгенерированной карты (после генерации карты этот параметр сбросится к значению по умолчанию).</MissileGirl.GenMapSize.Text>
+	<!-- EN: Width -->
+	<MissileGirl.GenMapSize.Width>Ширина</MissileGirl.GenMapSize.Width>
+	<!-- EN: Yes, I understand! Continue! -->
+	<MissileGirl.IncompatibilityWindow.Continue>Да, я понимаю! Продолжить!</MissileGirl.IncompatibilityWindow.Continue>
+	<!-- EN: The MissileGirl team will provide no support if you choose to ignore         this message or continue! -->
+	<MissileGirl.IncompatibilityWindow.Disclaimer>Команда MissileGirl не окажет никакой поддержки, если вы решите проигнорировать это сообщение или продолжить!</MissileGirl.IncompatibilityWindow.Disclaimer>
+	<!-- EN: Open the mod manager -->
+	<MissileGirl.IncompatibilityWindow.OpenModManager>Открыть менеджер модов</MissileGirl.IncompatibilityWindow.OpenModManager>
+	<!-- EN: You are running incompatible mods -->
+	<MissileGirl.IncompatibilityWindow.Title>У вас запущены несовместимые моды</MissileGirl.IncompatibilityWindow.Title>
+	<!-- EN: Missile Girl -->
+	<MissileGirl.ModNameShort>Missile Girl</MissileGirl.ModNameShort>
+	<!-- EN: Notify Pawn Damage Tweak -->
+	<MissileGirl.NotifyPawnDamage>Оптимизация уведомлений об уроне пешки</MissileGirl.NotifyPawnDamage>
+	<!-- EN: Helps with stuttering by preventing pawn damage notification spam if current's         pawn LordToil is Assault or Sapper. -->
+	<MissileGirl.NotifyPawnDamage.Tip>Помогает при подтормаживаниях, предотвращая спам уведомлениями об уроне пешки, если её текущее состояние LordToil — штурм или подкоп.</MissileGirl.NotifyPawnDamage.Tip>
+	<!-- EN: Vanilla Optimizations -->
+	<MissileGirl.OptimizationSettings>Оптимизации ванили</MissileGirl.OptimizationSettings>
+	<!-- EN: Pause after warmup -->
+	<MissileGirl.ProgressBar.Pause>Пауза после прогрева</MissileGirl.ProgressBar.Pause>
+	<!-- EN: Reset to Default -->
+	<MissileGirl.ResetDefault>Сбросить по умолчанию</MissileGirl.ResetDefault>
+	<!-- EN: Selection: {0} -->
+	<MissileGirl.Selection>Выбор: {0}</MissileGirl.Selection>
+	<!-- EN: Settings -->
+	<MissileGirl.Settings>Настройки</MissileGirl.Settings>
+	<!-- EN: Debug Settings -->
+	<MissileGirl.Settings.Debugging>Настройки отладки</MissileGirl.Settings.Debugging>
+	<!-- EN: Cache Temperature Check -->
+	<MissileGirl.TemperatureTickCheck>Кэширование проверки температуры</MissileGirl.TemperatureTickCheck>
+	<!-- EN: Caches pawn temperature check to once per tick. -->
+	<MissileGirl.TemperatureTickCheck.Tip>Кэширует проверку температуры пешки до одного раза за тик.</MissileGirl.TemperatureTickCheck.Tip>
+	<!-- EN: Enable text size caching -->
+	<MissileGirl.TranslationCaching>Включить кэширование размера текста</MissileGirl.TranslationCaching>
+	<!-- EN: If you have Dub's performance analyzer installed MissileGirl will override its alert control         system. Use this one instead. -->
+	<Proton.DisalbeAllInfo>Если у вас установлен Dub's Performance Analyzer, MissileGirl переопределит его систему управления оповещениями. Используйте эту вместо неё.</Proton.DisalbeAllInfo>
+</LanguageData>

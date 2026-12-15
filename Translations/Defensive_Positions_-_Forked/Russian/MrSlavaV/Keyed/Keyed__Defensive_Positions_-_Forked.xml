@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Restore -->
+	<setting_restoreDefault_buttonlabel>Сбросить</setting_restoreDefault_buttonlabel>
+	<!-- EN: Set all the settings to its default value -->
+	<setting_restoreDefault_desc>Установить для всех настроек значения по умолчанию</setting_restoreDefault_desc>
+	<!-- EN: Restore Defaults -->
+	<setting_restoreDefault_label>Сбросить настройки</setting_restoreDefault_label>
+	<!-- EN: Affects what gets selected when jumping between members of a squad. Used when jumping between squad locations by pressing the squad key multiple times. When enabled, only other members close to the focused location are selected. Otherwise, always selects all squad members on the current map. -->
+	<settings_jumpingSelectsNearby_desc>Влияет на то, кто выделяется при переключении между членами отряда. Используется при переходе между позициями отряда повторным нажатием клавиши отряда. Если включено, выделяются только бойцы рядом с выбранной точкой. Иначе всегда выделяются все члены отряда на текущей карте.</settings_jumpingSelectsNearby_desc>
+	<!-- EN: Jumping selects only nearby members -->
+	<settings_jumpingSelectsNearby_label>Переход выделяет только ближайших бойцов</settings_jumpingSelectsNearby_label>
+	<!-- EN: How far from each other colonists can be to be considered as part of the same group. Used when jumping between squad locations by pressing the squad key multiple times. Set this to a low number (0+) to jump between squad members individually. Set this to a high number like 1000 to only jump between maps occupied by members of the same squad. -->
+	<settings_sameGroupDistance_desc>На каком расстоянии друг от друга могут находиться колонисты, чтобы считаться частью одной группы. Используется при переключении между позициями отряда повторным нажатием клавиши отряда. Укажите малое значение (0+), чтобы переключаться между бойцами по отдельности. Укажите большое значение, например 1000, чтобы переключаться только между картами, занятыми членами одного отряда.</settings_sameGroupDistance_desc>
+	<!-- EN: Minimum jump distance -->
+	<settings_sameGroupDistance_label>Минимальная дистанция перехода</settings_sameGroupDistance_label>
+</LanguageData>

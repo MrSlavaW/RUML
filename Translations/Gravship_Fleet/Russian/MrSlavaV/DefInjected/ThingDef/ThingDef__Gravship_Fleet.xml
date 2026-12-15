@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<AsuNib_Fleet_HangarFieldEmitter.label>излучатель поля ангара</AsuNib_Fleet_HangarFieldEmitter.label>
-	<AsuNib_Fleet_HangarFieldEmitter.description>Настенный излучатель, проецирующий вакуумный барьер поперёк входа в ангар. Установите два таких излучателя на противоположных стенах входа, чтобы создать поле между ними. Поле удерживает воздух внутри, пока люди свободно проходят через него. Гравикорабли могут въезжать и выезжать через него.
-
-Оба излучателя должны быть подключены к питанию, чтобы удерживать поле.
-
-&lt;i&gt;&lt;color=#66E0E4FF&gt;Gravship Fleet&lt;/color&gt;&lt;/i&gt;</AsuNib_Fleet_HangarFieldEmitter.description>
-	<AsuNib_Fleet_HangarField.label>поле ангара</AsuNib_Fleet_HangarField.label>
-	<AsuNib_Fleet_HangarField.description>Вакуумный барьер, проецируемый между двумя излучателями поля ангара. Он удерживает воздух внутри, пока люди и гравикорабли свободно проходят через него.
-
-&lt;i&gt;&lt;color=#66E0E4FF&gt;Gravship Fleet&lt;/color&gt;&lt;/i&gt;</AsuNib_Fleet_HangarField.description>
+	<!-- EN: A vac barrier projected between two hangar field emitters. It keeps air in while people and gravships pass freely through it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Gravship Fleet&lt;/color&gt;&lt;/i&gt; -->
+	<AsuNib_Fleet_HangarField.description>Вакуумный барьер, проецируемый между двумя излучателями ангарного поля. Удерживает воздух внутри, позволяя людям и гравикораблям свободно проходить сквозь него.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Gravship Fleet&lt;/color&gt;&lt;/i&gt;</AsuNib_Fleet_HangarField.description>
+	<!-- EN: hangar field -->
+	<AsuNib_Fleet_HangarField.label>ангарное поле</AsuNib_Fleet_HangarField.label>
+	<!-- EN: A wall-mounted emitter that projects a vac barrier across a hangar entrance. Mount two on opposite walls of the entrance to raise a field between them. The field keeps air in while people pass freely through it. Gravships can roll through it on their way in and out.  Both emitters must be powered to hold the field.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Gravship Fleet&lt;/color&gt;&lt;/i&gt; -->
+	<AsuNib_Fleet_HangarFieldEmitter.description>Настенный излучатель, проецирующий вакуумный барьер поперёк входа в ангар. Установите два на противоположных стенах входа, чтобы поднять между ними поле. Поле удерживает воздух внутри, позволяя людям свободно проходить сквозь него. Гравикорабли могут проходить сквозь него на входе и выходе. Оба излучателя должны быть подключены к питанию, чтобы удерживать поле.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Gravship Fleet&lt;/color&gt;&lt;/i&gt;</AsuNib_Fleet_HangarFieldEmitter.description>
+	<!-- EN: hangar field emitter -->
+	<AsuNib_Fleet_HangarFieldEmitter.label>излучатель ангарного поля</AsuNib_Fleet_HangarFieldEmitter.label>
 </LanguageData>

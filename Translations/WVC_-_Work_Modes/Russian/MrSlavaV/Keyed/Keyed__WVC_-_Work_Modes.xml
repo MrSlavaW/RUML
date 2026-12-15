@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Ambush -->
+	<WVC_Label_Ambush>Засада</WVC_Label_Ambush>
+	<!-- EN: Bonus -->
+	<WVC_Label_BonusModeLabelSetting>Бонусные</WVC_Label_BonusModeLabelSetting>
+	<!-- EN: Defend yourself -->
+	<WVC_Label_DefendYourself>Самооборона</WVC_Label_DefendYourself>
+	<!-- EN: Escort and recharge -->
+	<WVC_Label_EscaortAndRecharge>Сопровождение и зарядка</WVC_Label_EscaortAndRecharge>
+	<!-- EN: Escort if drafted or downed -->
+	<WVC_Label_EscortIfDraftedOrDowned>Сопровождение при призыве или выведении из строя</WVC_Label_EscortIfDraftedOrDowned>
+	<!-- EN: Escort if enemy -->
+	<WVC_Label_EscortIfEnemyOnMap>Сопровождение при врагах</WVC_Label_EscortIfEnemyOnMap>
+	<!-- EN: Escort if enemy, work and recharge -->
+	<WVC_Label_EscortIfEnemyWorkAndRecharge>Сопровождение при врагах, работа и зарядка</WVC_Label_EscortIfEnemyWorkAndRecharge>
+	<!-- EN: Find and destroy -->
+	<WVC_Label_FindAndDestroy>Найти и уничтожить</WVC_Label_FindAndDestroy>
+	<!-- EN: Hive mind researching -->
+	<WVC_Label_HiveMindResearching>Исследование коллективным разумом</WVC_Label_HiveMindResearching>
+	<!-- EN: Main -->
+	<WVC_Label_MainModeLabelSetting>Основные</WVC_Label_MainModeLabelSetting>
+	<!-- EN: Work if safe -->
+	<WVC_Label_SafeWorkAndRecharge>Безопасная работа</WVC_Label_SafeWorkAndRecharge>
+	<!-- EN: Scavenge zone min required cells: {0} -->
+	<WVC_Label_ScavenZoneCells>Мин. клеток для зоны сбора ресурсов: {0}</WVC_Label_ScavenZoneCells>
+	<!-- EN: Scavenging -->
+	<WVC_Label_Scavenging>Сбор ресурсов</WVC_Label_Scavenging>
+	<!-- EN: Wait enemy -->
+	<WVC_Label_WaitEnemy>Ожидание врага</WVC_Label_WaitEnemy>
+	<!-- EN: Work and recharge -->
+	<WVC_Label_WorkAndRecharge>Работа и зарядка</WVC_Label_WorkAndRecharge>
+	<!-- EN: Work and wait -->
+	<WVC_Label_WorkAndWaitEnemy>Работа и ожидание</WVC_Label_WorkAndWaitEnemy>
+	<!-- EN: Mechanics -->
+	<WVC_Label_WorkModeMechanicsLabelSetting>Механики</WVC_Label_WorkModeMechanicsLabelSetting>
+	<!-- EN: Work, recharge and escort -->
+	<WVC_Label_WorkRechargeEscort>Работа, зарядка и сопровождение</WVC_Label_WorkRechargeEscort>
+	<!-- EN: Dormant mode -->
+	<WVC_Label_enableDormantMode>Спящий режим</WVC_Label_enableDormantMode>
+	<!-- EN: Enable enemy searching -->
+	<WVC_Label_enableEnemySearching>Включить поиск врагов</WVC_Label_enableEnemySearching>
+	<!-- EN: Idle optimization for vanilla modes -->
+	<WVC_Label_enableShutdownForAllMechanoids>Оптимизация простоя для стандартных режимов</WVC_Label_enableShutdownForAllMechanoids>
+	<!-- EN: Enable mechanoid shutdown zones -->
+	<WVC_Label_enableShutdownSearching>Включить зоны отключения механоидов</WVC_Label_enableShutdownSearching>
+	<!-- EN: Smart charging for vanilla modes -->
+	<WVC_Label_enableSmartChargingForAllMechanoids>Умная зарядка для стандартных режимов</WVC_Label_enableSmartChargingForAllMechanoids>
+	<!-- EN: Smart escort -->
+	<WVC_Label_enableSmartEscort>Умное сопровождение</WVC_Label_enableSmartEscort>
+	<!-- EN: Dormant mode bandwidth cost factor x{0}% -->
+	<WVC_Label_mechBandwithCostInDormantMode>Множитель затрат пропускной способности в спящем режиме x{0}%</WVC_Label_mechBandwithCostInDormantMode>
+	<!-- EN: Shutdown mode: Zones or Spots -->
+	<WVC_Label_shutdownModeZonesOrSpots>Режим отключения: зоны или точки</WVC_Label_shutdownModeZonesOrSpots>
+	<!-- EN: Use custom shutdown behavior -->
+	<WVC_Label_useCustomShutdownBehavior>Использовать особое поведение отключения</WVC_Label_useCustomShutdownBehavior>
+	<!-- EN: Work Modes -->
+	<WVC_MMWM_Settings>Режимы работы</WVC_MMWM_Settings>
+	<!-- EN: Mechanoid scavenge zone -->
+	<WVC_MechanoidScavengeZone>Зона сбора ресурсов механоидами</WVC_MechanoidScavengeZone>
+	<!-- EN: In the "Scavenging" work mode, mechanoids will look for useful resources in this zone. -->
+	<WVC_MechanoidScavengeZoneDesc>В режиме работы «Сбор ресурсов» механоиды будут искать полезные ресурсы в этой зоне.</WVC_MechanoidScavengeZoneDesc>
+	<!-- EN: Cells: {0} | Minimum allowed: {1} -->
+	<WVC_MechanoidScavengeZone_CellsCount>Клеток: {0} | Допустимый минимум: {1}</WVC_MechanoidScavengeZone_CellsCount>
+	<!-- EN: Mechanoid shutdown zone -->
+	<WVC_MechanoidShutdownZone>Зона отключения механоидов</WVC_MechanoidShutdownZone>
+	<!-- EN: Mechanoids will return here before shutting down. -->
+	<WVC_MechanoidShutdownZoneDesc>Механоиды будут возвращаться сюда перед отключением.</WVC_MechanoidShutdownZoneDesc>
+	<!-- EN: Ambush type -->
+	<WVC_ShutdownZone_AllowAmbush>Засадный тип</WVC_ShutdownZone_AllowAmbush>
+	<!-- EN: Combat type -->
+	<WVC_ShutdownZone_AllowCombatants>Боевой тип</WVC_ShutdownZone_AllowCombatants>
+	<!-- EN: Safe type -->
+	<WVC_ShutdownZone_AllowSafe>Безопасный тип</WVC_ShutdownZone_AllowSafe>
+	<!-- EN: Work type -->
+	<WVC_ShutdownZone_AllowWorkers>Рабочий тип</WVC_ShutdownZone_AllowWorkers>
+	<!-- EN: Responsible for whether mechanoids with this type of work will be able to shutdown here. -->
+	<WVC_ShutdownZone_BasicDesc>Определяет, смогут ли механоиды с этим типом работы отключаться здесь.</WVC_ShutdownZone_BasicDesc>
+	<!-- EN: Bonus mode. It is disabled by default. Enabling is compatible with saves. -->
+	<WVC_ToolTip_BonusSetting>Бонусный режим. По умолчанию отключён. Включение безопасно для существующих сохранений.</WVC_ToolTip_BonusSetting>
+	<!-- EN: Before disabling, switch all mechanoid modes to vanilla. A restart is required to apply the settings. -->
+	<WVC_ToolTip_Setting>Перед отключением переключите режимы всех механоидов на стандартные. Для применения настроек требуется перезапуск.</WVC_ToolTip_Setting>
+	<!-- EN: Does not affect combat mechanoids, as their idle has been replaced with a simulated patrol. -->
+	<WVC_ToolTip_VanillaModeOptimizationWarning>Не влияет на боевых механоидов, так как их простой заменён имитацией патрулирования.</WVC_ToolTip_VanillaModeOptimizationWarning>
+	<!-- EN: If enabled, then when the mechanoid is in shutdown mode it does not consume bandwidth.  In case of performance problems, it is recommended to disable it.  Restart required! -->
+	<WVC_ToolTip_enableDormantMode>Если включено, в режиме отключения механоид не занимает пропускную способность.  При проблемах с производительностью рекомендуется отключить.  Требуется перезапуск!</WVC_ToolTip_enableDormantMode>
+	<!-- EN: If enabled, in safe modes, mechanoids will check the map for enemies. -->
+	<WVC_ToolTip_enableEnemySearching>Если включено, в безопасных режимах механоиды будут проверять карту на наличие врагов.</WVC_ToolTip_enableEnemySearching>
+	<!-- EN: If you don't understand what this option does, leave it enabled. -->
+	<WVC_ToolTip_enableSearchingWarning>Если вы не понимаете, что делает эта настройка, оставьте её включённой.</WVC_ToolTip_enableSearchingWarning>
+	<!-- EN: If enabled, idle optimization will also affect vanilla modes. -->
+	<WVC_ToolTip_enableShutdownForAllMechanoids>Если включено, оптимизация простоя также будет действовать на стандартные режимы.</WVC_ToolTip_enableShutdownForAllMechanoids>
+	<!-- EN: If enabled, mechanoids will search for a mechanoid shutdown zone before shutdown. -->
+	<WVC_ToolTip_enableShutdownSearching>Если включено, перед отключением механоиды будут искать зону отключения механоидов.</WVC_ToolTip_enableShutdownSearching>
+	<!-- EN: If enabled, then the mechanoids will go to charge when they are not busy with anything, and not only when the charge runs out. -->
+	<WVC_ToolTip_enableSmartChargingForAllMechanoids>Если включено, механоиды будут отправляться на зарядку, когда ничем не заняты, а не только при низком уровне заряда.</WVC_ToolTip_enableSmartChargingForAllMechanoids>
+	<!-- EN: If enabled, it allows you to select an escort target for mechanoids.  Restart required! -->
+	<WVC_ToolTip_enableSmartEscort>Если включено, позволяет выбирать цель сопровождения для механоидов.  Требуется перезапуск!</WVC_ToolTip_enableSmartEscort>
+	<!-- EN: If enabled, zones will be used. Alternatively, spots. It is recommended to enable it.  This option is for advanced users. If you don't know what spots are, then leave it enabled.  Restart required! -->
+	<WVC_ToolTip_shutdownModeZonesOrSpots>Если включено, будут использоваться зоны; в противном случае — точки. Рекомендуется оставить включённым.  Этот параметр для продвинутых пользователей. Если вы не знаете, что такое точки, оставьте его включённым.  Требуется перезапуск!</WVC_ToolTip_shutdownModeZonesOrSpots>
+	<!-- EN: Vanilla shutdown is too stupid, but reliable. If you encounter bugs related to mechanoid shutdown, disable this option. -->
+	<WVC_ToolTip_useCustomShutdownBehavior>Стандартное отключение примитивно, но надёжно. Если вы столкнётесь с ошибками, связанными с отключением механоидов, отключите этот параметр.</WVC_ToolTip_useCustomShutdownBehavior>
+	<!-- EN: {0} assigned to escort {1}. -->
+	<WVC_WorkModes_AssignToPawnEscortAssigned>{0} назначен сопровождать {1}.</WVC_WorkModes_AssignToPawnEscortAssigned>
+	<!-- EN: {0} assigned escort {1}  Allows you to specify to the mechanoid what colonist it will escort.  {0} cannot follow anyone other than an overseer in a caravan or on non-home maps. -->
+	<WVC_WorkModes_AssignToPawnEscortDesc>{0} назначен сопровождать {1}.  Позволяет указать механоиду, какого колониста ему следует сопровождать.  {0} не может следовать ни за кем, кроме механитора, в караване или за пределами домашней карты.</WVC_WorkModes_AssignToPawnEscortDesc>
+	<!-- EN: Assign to escort -->
+	<WVC_WorkModes_AssignToPawnEscortLabel>Назначить сопровождение</WVC_WorkModes_AssignToPawnEscortLabel>
+	<!-- EN: Reset escorted pawn -->
+	<WVC_WorkModes_AssignToPawnEscortLabelReset>Сбросить цель сопровождения</WVC_WorkModes_AssignToPawnEscortLabelReset>
+	<!-- EN: {0} no longer escort {1}. -->
+	<WVC_WorkModes_AssignToPawnEscortNoLongerEscort>{0} больше не сопровождает {1}.</WVC_WorkModes_AssignToPawnEscortNoLongerEscort>
+	<!-- EN: {0} is not researched. Mode changed to {1}. -->
+	<WVC_WorkModes_ChangeModDefaultMessage>Технология «{0}» не изучена. Режим изменён на «{1}».</WVC_WorkModes_ChangeModDefaultMessage>
+	<!-- EN: Allows you to designate a group of mechanoids that will return to this zone. -->
+	<WVC_WorkModes_ChosenGroupDesc>Позволяет указать группу механоидов, которые будут возвращаться в эту зону.</WVC_WorkModes_ChosenGroupDesc>
+	<!-- EN: Assign group -->
+	<WVC_WorkModes_ChosenGroupLabel>Назначить группу</WVC_WorkModes_ChosenGroupLabel>
+	<!-- EN: Allows you to assign a zone owner. -->
+	<WVC_WorkModes_ChosenMechanitorDesc>Позволяет назначить владельца зоны.</WVC_WorkModes_ChosenMechanitorDesc>
+	<!-- EN: Assign mechanitor -->
+	<WVC_WorkModes_ChosenMechanitorLabel>Назначить механитора</WVC_WorkModes_ChosenMechanitorLabel>
+	<!-- EN: Current group -->
+	<WVC_WorkModes_CurrentZoneGroup>Текущая группа</WVC_WorkModes_CurrentZoneGroup>
+	<!-- EN: Current owner -->
+	<WVC_WorkModes_CurrentZoneOwner>Текущий владелец</WVC_WorkModes_CurrentZoneOwner>
+	<!-- EN: In shutdown mode x{0}% -->
+	<WVC_WorkModes_DormantModeStatPart>В режиме отключения x{0}%</WVC_WorkModes_DormantModeStatPart>
+	<!-- EN: Assigned to escorts {0} -->
+	<WVC_WorkModes_EscortsAssignTargetLabel>Назначен сопровождать {0}</WVC_WorkModes_EscortsAssignTargetLabel>
+	<!-- EN: {0} assigned as owner of {1}. -->
+	<WVC_WorkModes_MechanitorIsChosen>{0} назначен владельцем {1}.</WVC_WorkModes_MechanitorIsChosen>
+	<!-- EN: Required technologies: -->
+	<WVC_WorkModes_ModeTechnologyRequirement>Требуемые технологии:</WVC_WorkModes_ModeTechnologyRequirement>
+	<!-- EN: Off -->
+	<WVC_WorkModes_Off>Выкл.</WVC_WorkModes_Off>
+	<!-- EN: On -->
+	<WVC_WorkModes_On>Вкл.</WVC_WorkModes_On>
+	<!-- EN: Reset -->
+	<WVC_WorkModes_ResetButton>Сбросить</WVC_WorkModes_ResetButton>
+	<!-- EN: The settings will be changed, are you sure? -->
+	<WVC_WorkModes_ResetButtonWarning>Настройки будут изменены, вы уверены?</WVC_WorkModes_ResetButtonWarning>
+	<!-- EN: The settings have been changed. -->
+	<WVC_WorkModes_ResetButton_SettingsChanged>Настройки были изменены.</WVC_WorkModes_ResetButton_SettingsChanged>
+	<!-- EN: Allows you to reset a zone owner. -->
+	<WVC_WorkModes_ResetOwnerDesc>Позволяет сбросить владельца зоны.</WVC_WorkModes_ResetOwnerDesc>
+	<!-- EN: Reset owner -->
+	<WVC_WorkModes_ResetOwnerLabel>Сбросить владельца</WVC_WorkModes_ResetOwnerLabel>
+	<!-- EN: {0} settings are reset to default. -->
+	<WVC_WorkModes_ResetOwnerMessage>Настройки {0} сброшены по умолчанию.</WVC_WorkModes_ResetOwnerMessage>
+	<!-- EN: Allows you to limit the mechanoid's choice of zones to those specifically assigned to its group. -->
+	<WVC_WorkModes_RestrictZoneByGroupDesc>Позволяет ограничить выбор зон для механоида только теми, которые назначены его группе.</WVC_WorkModes_RestrictZoneByGroupDesc>
+	<!-- EN: Uses only zones of its group -->
+	<WVC_WorkModes_RestrictZoneByGroupInspect>Использует только зоны своей группы</WVC_WorkModes_RestrictZoneByGroupInspect>
+	<!-- EN: Use only group zones -->
+	<WVC_WorkModes_RestrictZoneByGroupLabel>Только зоны своей группы</WVC_WorkModes_RestrictZoneByGroupLabel>
+	<!-- EN: Allows use new modes: -->
+	<WVC_WorkModes_TechnologyAllowsModes>Открывает новые режимы:</WVC_WorkModes_TechnologyAllowsModes>
+	<!-- EN: - &lt;color=#00cccc&gt;{0}&lt;/color&gt;: {1} -->
+	<WVC_WorkModes_TechnologyAllowsModes_Desc>- &lt;color=#00cccc&gt;{0}&lt;/color&gt;: {1}</WVC_WorkModes_TechnologyAllowsModes_Desc>
+	<!-- EN: All groups allowed -->
+	<WVC_WorkModes_allowAllGroups>Разрешены все группы</WVC_WorkModes_allowAllGroups>
+	<!-- EN: Responsible for whether all mechanoids, regardless of the group, can use this zone. -->
+	<WVC_WorkModes_allowAllGroupsDesc>Определяет, могут ли все механоиды, независимо от группы, использовать эту зону.</WVC_WorkModes_allowAllGroupsDesc>
+</LanguageData>

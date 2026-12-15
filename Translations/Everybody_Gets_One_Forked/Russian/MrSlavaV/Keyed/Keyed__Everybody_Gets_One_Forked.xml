@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Adults -->
+	<EGO_CountAdults>Взрослые</EGO_CountAdults>
+	<!-- EN: Count people on every map -->
+	<EGO_CountAllMaps>Учитывать на всех картах</EGO_CountAllMaps>
+	<!-- EN: Colony animals -->
+	<EGO_CountAnimals>Животные колонии</EGO_CountAnimals>
+	<!-- EN: Babies -->
+	<EGO_CountBabies>Младенцы</EGO_CountBabies>
+	<!-- EN: Children -->
+	<EGO_CountChildren>Дети</EGO_CountChildren>
+	<!-- EN: Colonists -->
+	<EGO_CountColonists>Колонисты</EGO_CountColonists>
+	<!-- EN: Colony mechanoids -->
+	<EGO_CountMechanoids>Механоиды колонии</EGO_CountMechanoids>
+	<!-- EN: Prisoners -->
+	<EGO_CountPrisoners>Пленники</EGO_CountPrisoners>
+	<!-- EN: Quest lodgers -->
+	<EGO_CountQuestLodgers>Гости по заданиям</EGO_CountQuestLodgers>
+	<!-- EN: Slaves -->
+	<EGO_CountSlaves>Рабы</EGO_CountSlaves>
+	<!-- EN: Count people on this bill's map -->
+	<EGO_CountThisMap>Учитывать на карте этого задания</EGO_CountThisMap>
+	<!-- EN: Counted now: {0} -->
+	<EGO_CountedNow>Учтено сейчас: {0}</EGO_CountedNow>
+	<!-- EN: Accept any -->
+	<EGO_FilterAcceptAny>Разрешить любой</EGO_FilterAcceptAny>
+	<!-- EN: Any -->
+	<EGO_FilterAny>Любой</EGO_FilterAny>
+	<!-- EN: Apparel policy -->
+	<EGO_FilterApparelPolicy>Гардероб</EGO_FilterApparelPolicy>
+	<!-- EN: Prisoners have no apparel policy, so they aren't counted while this is set. -->
+	<EGO_FilterApparelPolicyTip>У пленников нет настроек гардероба, поэтому при установке этого фильтра они не учитываются.</EGO_FilterApparelPolicyTip>
+	<!-- EN: Ideoligion -->
+	<EGO_FilterIdeo>Идеолигия</EGO_FilterIdeo>
+	<!-- EN: {0} selected -->
+	<EGO_FilterSelected>Выбрано: {0}</EGO_FilterSelected>
+	<!-- EN: Xenotype -->
+	<EGO_FilterXenotype>Ксенотип</EGO_FilterXenotype>
+	<!-- EN: Only count people who match: -->
+	<EGO_FiltersHeader>Учитывать только тех, кто подходит под:</EGO_FiltersHeader>
+	<!-- EN: Applies to colonists, slaves, prisoners and quest lodgers. Colony mechanoids and animals are not filtered. -->
+	<EGO_FiltersHeaderTip>Применяется к колонистам, рабам, пленникам и гостям по заданиям. Механоиды и животные колонии не фильтруются.</EGO_FiltersHeaderTip>
+	<!-- EN: Who counts as a person: {0} -->
+	<EGO_PersonCounterTitle>Кто считается человеком: {0}</EGO_PersonCounterTitle>
+	<!-- EN: Requires {0}. -->
+	<EGO_RequiresDlc>Требуется {0}.</EGO_RequiresDlc>
+	<!-- EN: Reset to default -->
+	<EGO_ResetCounter>Сбросить по умолчанию</EGO_ResetCounter>
+	<!-- EN: Set as default -->
+	<EGO_SetAsDefault>Задать по умолчанию</EGO_SetAsDefault>
+	<!-- EN: Bills that haven't been changed from the default count people this way. -->
+	<EGO_SetAsDefaultTip>Задания со стандартными настройками будут вести подсчёт именно так.</EGO_SetAsDefaultTip>
+	<!-- EN: Edit who counts as a person -->
+	<TD.EditWhoCountsAsAPerson>Настроить, кто считается человеком</TD.EditWhoCountsAsAPerson>
+</LanguageData>
