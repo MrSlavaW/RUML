@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Temporarily accelerate simulation -->
+	<BRM_AccelerateSimulation>Временно ускорить симуляцию</BRM_AccelerateSimulation>
+	<!-- EN: Active advanced research: {0} -->
+	<BRM_ActiveAdvancedResearch>Активное продвинутое исследование: {0}</BRM_ActiveAdvancedResearch>
+	<!-- EN: Active basic research: {0} -->
+	<BRM_ActiveBasicResearch>Активное базовое исследование: {0}</BRM_ActiveBasicResearch>
+	<!-- EN: Advance to {0} -->
+	<BRM_AdvanceTo>Продвинуться к {0}</BRM_AdvanceTo>
+	<!-- EN: Advanced to {0}! -->
+	<BRM_AdvancedTo>Продвинуто к {0}!</BRM_AdvancedTo>
+	<!-- EN: Advancement tied to: {0} -->
+	<BRM_AdvancementTiedTo>Продвижение привязано к: {0}</BRM_AdvancementTiedTo>
+	<!-- EN: All -->
+	<BRM_AllEras>Все</BRM_AllEras>
+	<!-- EN: To obtain research in the Animal era, select a project then perform a tribal gathering at a campfire. -->
+	<BRM_AnimalResearchTip>Чтобы получить исследования Животной эры, выберите проект, затем проведите племенное собрание у костра.</BRM_AnimalResearchTip>
+	<!-- EN: Auto-open menu on project completion -->
+	<BRM_AutoOpenMenuOnFinish>Автооткрытие меню при завершении проекта</BRM_AutoOpenMenuOnFinish>
+	<!-- EN: Auto open rate: {0} -->
+	<BRM_AutoOpenRate>Скорость автооткрытия: {0}</BRM_AutoOpenRate>
+	<!-- EN: Browse -->
+	<BRM_Browse>Обзор</BRM_Browse>
+	<!-- EN: Browse research by state, era and connectivity. -->
+	<BRM_BrowseDesc>Просматривать исследования по состоянию, эре и связности.</BRM_BrowseDesc>
+	<!-- EN: Era -->
+	<BRM_BrowseEra>Эра</BRM_BrowseEra>
+	<!-- EN: Any -->
+	<BRM_BrowseEraAny>Любая</BRM_BrowseEraAny>
+	<!-- EN: Foundations only -->
+	<BRM_BrowseFoundations>Только фундаменты</BRM_BrowseFoundations>
+	<!-- EN: Only foundation projects, the ones that count towards advancing to the next era. -->
+	<BRM_BrowseFoundationsDesc>Только фундаментные проекты — те, что считаются в продвижение к следующей эре.</BRM_BrowseFoundationsDesc>
+	<!-- EN: Locked -->
+	<BRM_BrowseLocked>Заблокировано</BRM_BrowseLocked>
+	<!-- EN: Nothing matches these filters. -->
+	<BRM_BrowseNoResults>Ничего не соответствует этим фильтрам.</BRM_BrowseNoResults>
+	<!-- EN: Orphaned only -->
+	<BRM_BrowseOrphans>Только бесхозные</BRM_BrowseOrphans>
+	<!-- EN: Only projects that nothing links into on the graph, because they have no prerequisites or because no prerequisite of theirs is drawn here. -->
+	<BRM_BrowseOrphansDesc>Только проекты, в которые на графе ничего не ссылается, потому что у них нет предпосылок или потому что ни одна их предпосылка здесь не рисуется.</BRM_BrowseOrphansDesc>
+	<!-- EN: Randomize order -->
+	<BRM_BrowseRandomize>Случайный порядок</BRM_BrowseRandomize>
+	<!-- EN: Shuffle the results instead of sorting them by era and cost. The shuffle is re-rolled each time you tick this on, and stays put while it is on. -->
+	<BRM_BrowseRandomizeDesc>Перемешивать результаты вместо сортировки по эре и стоимости. Перемешивание переролливается при включении и остаётся, пока включено.</BRM_BrowseRandomizeDesc>
+	<!-- EN: Ready -->
+	<BRM_BrowseReady>Готово</BRM_BrowseReady>
+	<!-- EN: {0} results -->
+	<BRM_BrowseResults>Результатов: {0}</BRM_BrowseResults>
+	<!-- EN: Snoozed -->
+	<BRM_BrowseSnoozed>Отложено</BRM_BrowseSnoozed>
+	<!-- EN: Source -->
+	<BRM_BrowseSource>Источник</BRM_BrowseSource>
+	<!-- EN: Any -->
+	<BRM_BrowseSourceAny>Любой</BRM_BrowseSourceAny>
+	<!-- EN: Only list projects that come from one mod or DLC. The source is whichever mod actually defines the project, which may not be the mod that later changes its cost or prerequisites. -->
+	<BRM_BrowseSourceDesc>Перечислять только проекты одного мода или DLC. Источник — мод, действительно определяющий проект, что может отличаться от мода, позже меняющего его стоимость или предпосылки.</BRM_BrowseSourceDesc>
+	<!-- EN: Unknown -->
+	<BRM_BrowseSourceUnknown>Неизвестен</BRM_BrowseSourceUnknown>
+	<!-- EN: You cannot access these eras yet. Complete foundations and advance to reach these trees. -->
+	<BRM_CannotAccessEra>Вы пока не можете получить доступ к этим эрам. Завершите фундаменты и продвигайтесь, чтобы достичь этих деревьев.</BRM_CannotAccessEra>
+	<!-- EN: Collapse node on research completion -->
+	<BRM_CollapseOnCompletion>Сворачивать узел при завершении исследования</BRM_CollapseOnCompletion>
+	<!-- EN: Colony is now {0} -->
+	<BRM_ColonyIsNowTech>Колония теперь {0}</BRM_ColonyIsNowTech>
+	<!-- EN: Continue -->
+	<BRM_Continue>Продолжить</BRM_Continue>
+	<!-- EN: Currently researching: {0} -->
+	<BRM_CurrentlyResearching>Сейчас исследуется: {0}</BRM_CurrentlyResearching>
+	<!-- EN: Dark study -->
+	<BRM_DarkStudy>Тёмное исследование</BRM_DarkStudy>
+	<!-- EN: Disable VFE Tribals tech advancement -->
+	<BRM_DisableVFETribalsAdvancement>Отключить продвижение технологий VFE Tribals</BRM_DisableVFETribalsAdvancement>
+	<!-- EN: Dynamic scaling mode -->
+	<BRM_DynamicScalingMode>Режим динамического масштабирования</BRM_DynamicScalingMode>
+	<!-- EN: Foundations keep the normal node size and are drawn as squares instead of circles, and every node grows with the number of research projects that branch off it. -->
+	<BRM_DynamicScalingModeDesc>Фундаменты сохраняют обычный размер узла и рисуются квадратами вместо кругов, и каждый узел растёт с числом ответвляющихся от него проектов исследований.</BRM_DynamicScalingModeDesc>
+	<!-- EN: EMERGENCE -->
+	<BRM_Emergence>ЭМЕРГЕНС</BRM_Emergence>
+	<!-- EN: Emergence cost (Archotech): -->
+	<BRM_EmergenceCostArchotech>Стоимость эмергенса (Архотех):</BRM_EmergenceCostArchotech>
+	<!-- EN: Emergence cost (Industrial): -->
+	<BRM_EmergenceCostIndustrial>Стоимость эмергенса (Индустриал):</BRM_EmergenceCostIndustrial>
+	<!-- EN: Emergence cost (Medieval) -->
+	<BRM_EmergenceCostMedieval>Стоимость эмергенса (Средневековье)</BRM_EmergenceCostMedieval>
+	<!-- EN: Emergence cost (Neolithic): -->
+	<BRM_EmergenceCostNeolithic>Стоимость эмергенса (Неолит):</BRM_EmergenceCostNeolithic>
+	<!-- EN: Emergence cost (Spacer): -->
+	<BRM_EmergenceCostSpacer>Стоимость эмергенса (Космос):</BRM_EmergenceCostSpacer>
+	<!-- EN: Emergence cost (Ultra): -->
+	<BRM_EmergenceCostUltra>Стоимость эмергенса (Ультра):</BRM_EmergenceCostUltra>
+	<!-- EN: Advance to the {0} era. -->
+	<BRM_EmergenceDesc>Продвинуться к эре {0}.</BRM_EmergenceDesc>
+	<!-- EN: Emerging into the next era will allow factions of one higher era above yours to begin seeing you as a threat. Be prepared for additional confrontation if you choose to advance forward now. -->
+	<BRM_EmergenceThreatWarning>Эмергенс в следующую эру позволит фракциям на одну эру выше вашего начать видеть вас как угрозу. Будьте готовы к дополнительному противостоянию, если решите продвигаться сейчас.</BRM_EmergenceThreatWarning>
+	<!-- EN: Enable animations -->
+	<BRM_EnableAnimations>Включить анимации</BRM_EnableAnimations>
+	<!-- EN: Light pulses along connections when you grab a node, node pop and hover effects, completion rings, and smooth camera movement. -->
+	<BRM_EnableAnimationsDesc>Световые импульсы вдоль соединений при захвате узла, всплеск и hover-эффекты узла, кольца завершения и плавное движение камеры.</BRM_EnableAnimationsDesc>
+	<!-- EN: Enable 'Emergence' advancing nodes -->
+	<BRM_EnableEmergence>Включить узлы продвижения «Эмергенс»</BRM_EnableEmergence>
+	<!-- EN: Group clouds (WIP) -->
+	<BRM_EnableGroupClouds>Групповые облака (WIP)</BRM_EnableGroupClouds>
+	<!-- EN: Off by default. Draws soft coloured clouds around related research on the All tab, with labels that fade in as you zoom out. Related projects are also gently pulled together. Costs some performance on large mod lists. -->
+	<BRM_EnableGroupCloudsDesc>По умолчанию выключено. Рисует мягкие цветные облака вокруг связанных исследований на вкладке Всех, с подписями, затухающими при отдалении. Связанные проекты также мягко стягиваются вместе. Стоит некоторой производительности на больших списках модов.</BRM_EnableGroupCloudsDesc>
+	<!-- EN: Enable tech advancement system -->
+	<BRM_EnableTechAdvancement>Включить систему продвижения технологий</BRM_EnableTechAdvancement>
+	<!-- EN: Era completion -->
+	<BRM_EraCompletion>Завершение эры</BRM_EraCompletion>
+	<!-- EN: Percentage of era research required: {0} -->
+	<BRM_EraCompletionPercentage>Требуемый процент исследований эры: {0}</BRM_EraCompletionPercentage>
+	<!-- EN: Exempt re-collapsed nodes from auto open -->
+	<BRM_ExemptRecollapsedNodesFromAutoOpen>Исключать повторно свёрнутые узлы из автооткрытия</BRM_ExemptRecollapsedNodesFromAutoOpen>
+	<!-- EN: Forbid access to vanilla research menu -->
+	<BRM_ForbidVanillaMenu>Запретить доступ к ванильному меню исследований</BRM_ForbidVanillaMenu>
+	<!-- EN: FOUNDATION -->
+	<BRM_Foundation>ФУНДАМЕНТ</BRM_Foundation>
+	<!-- EN: Foundations -->
+	<BRM_Foundations>Фундаменты</BRM_Foundations>
+	<!-- EN: Foundations always visible -->
+	<BRM_FoundationsAlwaysVisible>Фундаменты всегда видны</BRM_FoundationsAlwaysVisible>
+	<!-- EN: Off by default. Keeps foundation projects on the graph even when "Restrict viewing future projects" would hide them for having unfinished prerequisites. They are still hidden by the tech level restriction. -->
+	<BRM_FoundationsAlwaysVisibleDesc>По умолчанию выключено. Держит фундаментные проекты на графе, даже когда «Ограничить просмотр будущих проектов» скрыл бы их из-за незавершённых предпосылок. Всё ещё скрыты ограничением техноуровня.</BRM_FoundationsAlwaysVisibleDesc>
+	<!-- EN: {0}/{1} foundations complete -->
+	<BRM_FoundationsComplete>Фундаментов завершено: {0}/{1}</BRM_FoundationsComplete>
+	<!-- EN: Gathering research spilled over into the queue: {0} -->
+	<BRM_GatheringOverflow>Исследования собрания перелились в очередь: {0}</BRM_GatheringOverflow>
+	<!-- EN: Grav study -->
+	<BRM_GravStudy>Грав-исследование</BRM_GravStudy>
+	<!-- EN: Group cloud cohesion -->
+	<BRM_GroupCloudCohesion>Сплочённость групповых облаков</BRM_GroupCloudCohesion>
+	<!-- EN: How strongly projects in the same cloud pull toward each other. Set to 0 to draw the clouds without changing the layout. -->
+	<BRM_GroupCloudCohesionDesc>Насколько сильно проекты в одном облаке тянутся друг к другу. 0 рисует облака без изменения раскладки.</BRM_GroupCloudCohesionDesc>
+	<!-- EN: Hide nodes currently locked behind Discoveries -->
+	<BRM_HideDiscoveryLockedNodes>Скрывать узлы, сейчас заблокированные открытиями</BRM_HideDiscoveryLockedNodes>
+	<!-- EN: Emergence nodes disappear after researched -->
+	<BRM_HideFinishedEmergenceNodes>Эмергенс-узлы исчезают после исследования</BRM_HideFinishedEmergenceNodes>
+	<!-- EN: Once an emergence node is researched it is removed from the graph instead of sitting there completed. -->
+	<BRM_HideFinishedEmergenceNodesDesc>После исследования эмергенс-узел убирается с графа вместо того, чтобы остаться там завершённым.</BRM_HideFinishedEmergenceNodesDesc>
+	<!-- EN: Hide "Unlocked with another project" entries -->
+	<BRM_HideUnlockedWithSection>Скрывать записи «Разблокировано другим проектом»</BRM_HideUnlockedWithSection>
+	<!-- EN: Foundation discovered. -->
+	<BRM_HintFoundationDiscovered>Фундамент открыт.</BRM_HintFoundationDiscovered>
+	<!-- EN: Ready to emerge. -->
+	<BRM_HintReadyToEmerge>Готов к эмергенсу.</BRM_HintReadyToEmerge>
+	<!-- EN: Hint wiggling -->
+	<BRM_HintWiggling>Подёргивание подсказки</BRM_HintWiggling>
+	<!-- EN: Every so often, nodes on the way to an unfinished foundation give a small nudge away from their parent, as a hint that there is something worth opening behind them. Foundations themselves only nudge while collapsed or snoozed. -->
+	<BRM_HintWigglingDesc>Время от времени узлы на пути к незавершённому фундаменту дают небольшой толчок от родителя, намекая, что за ними есть что-то стоящее открыть. Сами фундаменты подёргиваются только свёрнутыми или отложенными.</BRM_HintWigglingDesc>
+	<!-- EN: Infinite -->
+	<BRM_Infinite>Бесконечно</BRM_Infinite>
+	<!-- EN: Nodes list their future children -->
+	<BRM_ListHiddenUnlocks>Узлы перечисляют своих будущих детей</BRM_ListHiddenUnlocks>
+	<!-- EN: Off by default. Adds a "Reveals research" section to the info panel naming the projects that finishing this one would bring into view. -->
+	<BRM_ListHiddenUnlocksDesc>По умолчанию выключено. Добавляет секцию «Открывает исследования» в панель информации, называющую проекты, которые завершение этого узла приведёт в вид.</BRM_ListHiddenUnlocksDesc>
+	<!-- EN: Make re-collapsed nodes red -->
+	<BRM_MakeRecollapsedNodesRed>Делать повторно свёрнутые узлы красными</BRM_MakeRecollapsedNodesRed>
+	<!-- EN: Max expanded nodes ({0}) -->
+	<BRM_MaxExpandedNodes>Макс. развёрнутых узлов ({0})</BRM_MaxExpandedNodes>
+	<!-- EN: Never auto-collapse foundation nodes -->
+	<BRM_NeverCollapseFoundations>Никогда не сворачивать фундаментные узлы автоматически</BRM_NeverCollapseFoundations>
+	<!-- EN: {0} ready, {1} snoozed, {2} locked -->
+	<BRM_NodeStateSummary>Готово: {0}, отложено: {1}, заблокировано: {2}</BRM_NodeStateSummary>
+	<!-- EN: Obscure details of nodes locked behind Discovery -->
+	<BRM_ObscureDiscoveryLockedNodeDetails>Скрывать детали узлов, заблокированных открытием</BRM_ObscureDiscoveryLockedNodeDetails>
+	<!-- EN: Open mod settings -->
+	<BRM_OpenSettings>Открыть настройки мода</BRM_OpenSettings>
+	<!-- EN: Open vanilla research menu -->
+	<BRM_OpenVanillaMenu>Открыть ванильное меню исследований</BRM_OpenVanillaMenu>
+	<!-- EN: Always show right panel -->
+	<BRM_PinRightPanel>Всегда показывать правую панель</BRM_PinRightPanel>
+	<!-- EN: Off by default. Keeps the research info panel on the right of the window open at all times, instead of only while a node is selected. Its close button is hidden while this is on. -->
+	<BRM_PinRightPanelDesc>По умолчанию выключено. Держит панель информации исследований справа от окна открытой всё время, а не только при выборе узла. Её кнопка закрытия скрыта, пока это включено.</BRM_PinRightPanelDesc>
+	<!-- EN: Select a research project to see its details. -->
+	<BRM_PinnedPanelEmpty>Выберите проект исследования, чтобы увидеть его детали.</BRM_PinnedPanelEmpty>
+	<!-- EN: {0} points -->
+	<BRM_Points>{0} очков</BRM_Points>
+	<!-- EN: {0}/{1} projects complete -->
+	<BRM_ProjectsComplete>Проектов завершено: {0}/{1}</BRM_ProjectsComplete>
+	<!-- EN: {0} projects unlocked -->
+	<BRM_ProjectsUnlocked>Разблокировано проектов: {0}</BRM_ProjectsUnlocked>
+	<!-- EN: {0} is already being researched. -->
+	<BRM_QueueAlreadyActive>{0} уже исследуется.</BRM_QueueAlreadyActive>
+	<!-- EN: {0} is already researched. -->
+	<BRM_QueueAlreadyFinished>{0} уже исследовано.</BRM_QueueAlreadyFinished>
+	<!-- EN: Would you like to queue all future children of {0} that are discovered? -->
+	<BRM_QueueFollowConfirm>Хотите поставить в очередь всех будущих открытых детей {0}?</BRM_QueueFollowConfirm>
+	<!-- EN: No longer following {0}. -->
+	<BRM_QueueFollowStopped>Больше не следует за {0}.</BRM_QueueFollowStopped>
+	<!-- EN: Anomaly knowledge projects cannot be queued. -->
+	<BRM_QueueNoAnomaly>Проекты знаний Anomaly нельзя ставить в очередь.</BRM_QueueNoAnomaly>
+	<!-- EN: Starting queued research: {0} -->
+	<BRM_QueueStarted>Начинается исследование из очереди: {0}</BRM_QueueStarted>
+	<!-- EN: {0} {1}  Queue position {2}.  Left-click: jump to this node Ctrl-click: research this now Right-click: remove from queue -->
+	<BRM_QueueTip>{0} {1}  Позиция в очереди {2}.  Левый клик: перейти к узлу Ctrl+клик: исследовать сейчас Правый клик: убрать из очереди</BRM_QueueTip>
+	<!-- EN: QUEUED -->
+	<BRM_QueuedFloat>В ОЧЕРЕДИ</BRM_QueuedFloat>
+	<!-- EN: This project has a significantly increased cost due to it being proprietary technology. An easier method of learning this technology would be visiting the republics in person on the world map. -->
+	<BRM_RepublicResearchTip>Этот проект имеет значительно увеличенную стоимость из-за запатентованной технологии. Более лёгкий способ изучить эту технологию — лично посетить республики на карте мира.</BRM_RepublicResearchTip>
+	<!-- EN: Require development mode for source filter in browser -->
+	<BRM_RequireDevModeForSourceFilter>Требовать режим разработчика для фильтра источника в браузере</BRM_RequireDevModeForSourceFilter>
+	<!-- EN: On by default. Hides the Source filter in the Browse panel unless development mode is active. Turn this off to keep the filter available during normal play. -->
+	<BRM_RequireDevModeForSourceFilterDesc>По умолчанию включено. Скрывает фильтр Источника в панели Обзора, если не активен режим разработчика. Выключите, чтобы фильтр был доступен в обычной игре.</BRM_RequireDevModeForSourceFilterDesc>
+	<!-- EN: Requires all foundations to be completed. -->
+	<BRM_RequiresAllFoundations>Требуется завершение всех фундаментов.</BRM_RequiresAllFoundations>
+	<!-- EN: This node requires discovery of something in the world. -->
+	<BRM_RequiresDiscovery>Этот узел требует открытия чего-то в мире.</BRM_RequiresDiscovery>
+	<!-- EN: Requires {0} of era projects to be completed. -->
+	<BRM_RequiresEraCompletion>Требуется завершение проектов эры: {0}.</BRM_RequiresEraCompletion>
+	<!-- EN: Research complete: {0}. -->
+	<BRM_ResearchFinishedMessage>Исследование завершено: {0}.</BRM_ResearchFinishedMessage>
+	<!-- EN: Now researching {0}. {1} moved to the front of the queue. -->
+	<BRM_ResearchNowRequeued>Теперь исследуется {0}. {1} перемещён в начало очереди.</BRM_ResearchNowRequeued>
+	<!-- EN: Researching... -->
+	<BRM_Researching>Исследуется…</BRM_Researching>
+	<!-- EN: Reset all settings -->
+	<BRM_ResetAll>Сбросить все настройки</BRM_ResetAll>
+	<!-- EN: Reset every Node Research setting back to its default value? -->
+	<BRM_ResetAllConfirm>Сбросить каждую настройку Node Research к значению по умолчанию?</BRM_ResetAllConfirm>
+	<!-- EN: Reset {0} tab -->
+	<BRM_ResetThisTab>Сбросить вкладку {0}</BRM_ResetThisTab>
+	<!-- EN: Reset to default... -->
+	<BRM_ResetToDefault>Сбросить по умолчанию…</BRM_ResetToDefault>
+	<!-- EN: Restrict research to current tech level -->
+	<BRM_RestrictResearchTechLevel>Ограничить исследования текущим техноуровнем</BRM_RestrictResearchTechLevel>
+	<!-- EN: Hide future research projects -->
+	<BRM_RestrictViewingFutureProjects>Скрывать будущие проекты исследований</BRM_RestrictViewingFutureProjects>
+	<!-- EN: Hide research from future tech levels -->
+	<BRM_RestrictViewingFutureTechLevels>Скрывать исследования будущих техноуровней</BRM_RestrictViewingFutureTechLevels>
+	<!-- EN: {0}  Left-click: jump to this node Shift-click: add or remove from the queue Ctrl-click: research this now -->
+	<BRM_ResultRowTip>{0}  Левый клик: перейти к этому узлу Shift+клик: добавить или убрать из очереди Ctrl+клик: исследовать сейчас</BRM_ResultRowTip>
+	<!-- EN: Reveal all nodes in God Mode -->
+	<BRM_RevealAllInGodMode>Показать все узлы в God Mode</BRM_RevealAllInGodMode>
+	<!-- EN: Nothing left to reveal. -->
+	<BRM_RevealAllNothing>Нечего больше показывать.</BRM_RevealAllNothing>
+	<!-- EN: Reveal all now -->
+	<BRM_RevealAllNow>Показать всё сейчас</BRM_RevealAllNow>
+	<!-- EN: Show details when hovering unknown nodes -->
+	<BRM_RevealMysteryNodeOnHover>Показывать детали при наведении на неизвестные узлы</BRM_RevealMysteryNodeOnHover>
+	<!-- EN: Reveals research -->
+	<BRM_RevealsResearch>Открывает исследования</BRM_RevealsResearch>
+	<!-- EN: Settling layout... -->
+	<BRM_SettlingLayout>Раскладка устаканивается…</BRM_SettlingLayout>
+	<!-- EN: Show historical prerequisites in era tabs -->
+	<BRM_ShowHistoricalPrerequisites>Показывать исторические предпосылки во вкладках эр</BRM_ShowHistoricalPrerequisites>
+	<!-- EN: Instead of branching every project straight off its era node, draw the actual prerequisite projects from earlier eras as darkened, non-interactive nodes in between. -->
+	<BRM_ShowHistoricalPrerequisitesDesc>Вместо того чтобы ответвлять каждый проект прямо от узла его эры, рисует действительные проекты-предпосылки более ранних эр как затемнённые неинтерактивные узлы между ними.</BRM_ShowHistoricalPrerequisitesDesc>
+	<!-- EN: Standard study -->
+	<BRM_StandardStudy>Стандартное исследование</BRM_StandardStudy>
+	<!-- EN: All research nodes unlocked via scenario start collapsed -->
+	<BRM_StartCollapsed>Все узлы исследований, разблокированные при старте сценария, свёрнуты</BRM_StartCollapsed>
+	<!-- EN: Emergence -->
+	<BRM_TabEmergence>Эмергенс</BRM_TabEmergence>
+	<!-- EN: General -->
+	<BRM_TabGeneral>Общее</BRM_TabGeneral>
+	<!-- EN: Graph -->
+	<BRM_TabGraph>Граф</BRM_TabGraph>
+	<!-- EN: Interface -->
+	<BRM_TabInterface>Интерфейс</BRM_TabInterface>
+	<!-- EN: Toggle auto-open of collapsed nodes over time -->
+	<BRM_ToggleAutoOpen>Переключить автооткрытие свёрнутых узлов со временем</BRM_ToggleAutoOpen>
+	<!-- EN: Toggle fullscreen mode -->
+	<BRM_ToggleFullscreen>Переключить полный экран</BRM_ToggleFullscreen>
+	<!-- EN: Toggle movement/physics -->
+	<BRM_TogglePhysics>Переключить движение/физику</BRM_TogglePhysics>
+	<!-- EN: Right-click to collapse nodes you are uninterested in. -->
+	<BRM_TutorialHintCollapse>Правый клик сворачивает неинтересные вам узлы.</BRM_TutorialHintCollapse>
+	<!-- EN: Shift-click to queue nodes for later. -->
+	<BRM_TutorialHintQueue>Shift+клик ставит узлы в очередь на потом.</BRM_TutorialHintQueue>
+	<!-- EN: Undiscovered -->
+	<BRM_Undiscovered>Неоткрыто</BRM_Undiscovered>
+	<!-- EN: Zoom toward the mouse cursor -->
+	<BRM_ZoomToCursor>Зум к курсору мыши</BRM_ZoomToCursor>
+	<!-- EN: Scrolling zooms in on whatever is under the cursor instead of the centre of the view. -->
+	<BRM_ZoomToCursorDesc>Прокрутка приближает то, что под курсором, а не центр вида.</BRM_ZoomToCursorDesc>
+</LanguageData>

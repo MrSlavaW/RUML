@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Cannot be place inside a wall. -->
+	<VFE.CannotPlaceOnWall>Нельзя ставить внутри стены.</VFE.CannotPlaceOnWall>
+	<!-- EN: Computer needs a chair -->
+	<VFE.ComputerNeedChairs>Компьютеру нужен стул</VFE.ComputerNeedChairs>
+	<!-- EN: One of your computers does not have any adjacent chair.  Build adjacent chair or stool to allow your colonists to use the computer. -->
+	<VFE.ComputerNeedChairsDesc>У одного из ваших компьютеров нет соседнего стула.  Постройте соседний стул или табурет, чтобы колонисты могли пользоваться компьютером.</VFE.ComputerNeedChairsDesc>
+	<!-- EN: Amount of filth stored: {0} Container filled: {1} -->
+	<VFE.FilthStored>Накоплено грязи: {0} Контейнер заполнен: {1}</VFE.FilthStored>
+	<!-- EN: Container filled ({1}): {0} -->
+	<VFE.FilthStoredBeauty>Контейнер заполнен ({1}): {0}</VFE.FilthStoredBeauty>
+	<!-- EN: Roulette needs space -->
+	<VFE.RouletteTableOnWall>Рулетке нужно место</VFE.RouletteTableOnWall>
+	<!-- EN: One of your roulette tables is adjacent to an obstruction that will prevent colonists from using it.  A roulette table needs clear space around it on all sides to be usable. -->
+	<VFE.RouletteTableOnWallDesc>Один из ваших рулеточных столов стоит рядом с препятствием, которое помешает колонистам использовать его.  Рулеточному столу нужно свободное пространство вокруг со всех сторон для пригодности.</VFE.RouletteTableOnWallDesc>
+	<!-- EN: Container cleanup threshold: {0} -->
+	<VFE.SetTargetCleanup>Порог очистки контейнера: {0}</VFE.SetTargetCleanup>
+	<!-- EN: Sunbathing not possible: -->
+	<VFE.SunbathingNotPossible>Загорать нельзя:</VFE.SunbathingNotPossible>
+	<!-- EN: bad weather -->
+	<VFE.SunbathingNotPossible.BadWeather>плохая погода</VFE.SunbathingNotPossible.BadWeather>
+	<!-- EN: not sunny enough -->
+	<VFE.SunbathingNotPossible.NotSunny>недостаточно солнечно</VFE.SunbathingNotPossible.NotSunny>
+	<!-- EN: not comfortable temperature for {PAWN_labelShort} -->
+	<VFE.SunbathingNotPossible.PawnComfortableTemperature>некомфортная температура для {PAWN_labelShort}</VFE.SunbathingNotPossible.PawnComfortableTemperature>
+	<!-- EN: {PAWN_labelShort} doesn't enjoy outdoors -->
+	<VFE.SunbathingNotPossible.PawnOutdoors>{PAWN_labelShort} не любит улицу</VFE.SunbathingNotPossible.PawnOutdoors>
+	<!-- EN: under a roof -->
+	<VFE.SunbathingNotPossible.UnderRoof>под крышей</VFE.SunbathingNotPossible.UnderRoof>
+	<!-- EN: Sunbathing possible for {PAWNLIST} -->
+	<VFE.SunbathingPossibleForPawn>Загорать могут: {PAWNLIST}</VFE.SunbathingPossibleForPawn>
+	<!-- EN: Sunbathing possible, assuming temperature is comfortable and colonists enjoy outdoor activities -->
+	<VFE.SunbathingPossibleGeneric>Загорать можно, если температура комфортна и колонисты любят улицу</VFE.SunbathingPossibleGeneric>
+</LanguageData>
