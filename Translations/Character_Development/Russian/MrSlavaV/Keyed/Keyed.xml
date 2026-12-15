@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Add quirks -->
+	<WQ_AddQuirks>Добавить особенности</WQ_AddQuirks>
+	<!-- EN: You can claim {0} character modifier(s). -->
+	<WQ_AvailableRewards>Вы можете получить модификатор персонажа: {0}.</WQ_AvailableRewards>
+	<!-- EN: Bestow reward -->
+	<WQ_BestowReward>Даровать награду</WQ_BestowReward>
+	<!-- EN: Select a character to receive {0}. -->
+	<WQ_BestowRewardDesc>Выберите персонажа, который получит {0}.</WQ_BestowRewardDesc>
+	<!-- EN: How many bubbles should generate per roll? ({0}) -->
+	<WQ_BubblesPerRoll>Сколько пузырей должно появляться при каждом броске? ({0})</WQ_BubblesPerRoll>
+	<!-- EN: Caused by mental break -->
+	<WQ_CausedByMentalBreak>Вызвано психическим срывом</WQ_CausedByMentalBreak>
+	<!-- EN: Character points -->
+	<WQ_CharacterPoints>Очки персонажа</WQ_CharacterPoints>
+	<!-- EN: +{0} character points -->
+	<WQ_CharacterPointsReward>+{0} очков персонажа</WQ_CharacterPointsReward>
+	<!-- EN: Characters with unfulfilled wants: -->
+	<WQ_CharactersWithWants>Персонажи с неисполненными желаниями:</WQ_CharactersWithWants>
+	<!-- EN: Click to claim and register to a character. More rewards will appear here when existing bubbles are claimed. -->
+	<WQ_ClaimInstruction>Нажмите, чтобы получить и назначить персонажу. Больше наград появится здесь, когда будут получены существующие пузыри.</WQ_ClaimInstruction>
+	<!-- EN: Commonality modifier: {0}% -->
+	<WQ_CommonalityModifier>Модификатор распространённости: {0}%</WQ_CommonalityModifier>
+	<!-- EN: Are you sure you want to remove the quirk {0}? -->
+	<WQ_ConfirmRemoveQuirk>Вы уверены, что хотите убрать особенность {0}?</WQ_ConfirmRemoveQuirk>
+	<!-- EN: Disable tech level restrictions on wants and rewards -->
+	<WQ_DisableTechLevelRestrictions>Отключить ограничения технологического уровня для желаний и наград</WQ_DisableTechLevelRestrictions>
+	<!-- EN: Enable characters menu -->
+	<WQ_EnableCharactersMenu>Включить меню персонажей</WQ_EnableCharactersMenu>
+	<!-- EN: Enable mental break wants -->
+	<WQ_EnableMentalBreakWants>Включить желания от психических срывов</WQ_EnableMentalBreakWants>
+	<!-- EN: Enable wants system -->
+	<WQ_EnableWantsSystem>Включить систему желаний</WQ_EnableWantsSystem>
+	<!-- EN: Maximum active wants: {0} -->
+	<WQ_MaxActiveWants>Максимум активных желаний: {0}</WQ_MaxActiveWants>
+	<!-- EN: {PAWN_labelShort} developed a traumatic want due to a mental break: {1}. -->
+	<WQ_MentalBreakWantAdded>{PAWN_labelShort} развил травмирующее желание из-за психического срыва: {1}.</WQ_MentalBreakWantAdded>
+	<!-- EN: {PAWN_labelShort} developed a traumatic want due to a mental break: {1} (replaced {PAWN_possessive} want: {2}). -->
+	<WQ_MentalBreakWantReplaced>{PAWN_labelShort} развил травмирующее желание из-за психического срыва: {1} (заменило желание {PAWN_possessive}: {2}).</WQ_MentalBreakWantReplaced>
+	<!-- EN: {0} has discovered a new want. -->
+	<WQ_NewWantGenerated>{0} обнаружил новое желание.</WQ_NewWantGenerated>
+	<!-- EN: New wants will appear here periodically. -->
+	<WQ_NoActiveWants>Новые желания будут появляться здесь периодически.</WQ_NoActiveWants>
+	<!-- EN: No pawns have unspent reward points. Complete wants to earn points. -->
+	<WQ_NoPawnRewardPoints>Нет пешек с непотраченными очками наград. Выполняйте желания, чтобы заработать очки.</WQ_NoPawnRewardPoints>
+	<!-- EN: There are no valid possible recipients for this reward. -->
+	<WQ_NoValidRecipients>Нет допустимых получателей этой награды.</WQ_NoValidRecipients>
+	<!-- EN: Not enough reward points. -->
+	<WQ_NotEnoughRewardPoints>Не хватает очков наград.</WQ_NotEnoughRewardPoints>
+	<!-- EN: On completion: -->
+	<WQ_OnCompletion>При завершении:</WQ_OnCompletion>
+	<!-- EN: {0}'s missing {1} was miraculously restored. -->
+	<WQ_PartRestored>У {0} отсутствующий {1} чудесным образом восстановлен.</WQ_PartRestored>
+	<!-- EN: {0} gained a new passion for {1}. -->
+	<WQ_PassionGained>{0} обрёл новую страсть к {1}.</WQ_PassionGained>
+	<!-- EN: {0} reward pts -->
+	<WQ_PawnRewardPoints>{0} очков наград</WQ_PawnRewardPoints>
+	<!-- EN: Restrict perk unlocks to the pawn that earned them -->
+	<WQ_PawnSpecificRewardPoints>Ограничить разблокировку преимуществ пешкой, которая их заработала</WQ_PawnSpecificRewardPoints>
+	<!-- EN: Unlocked character modifiers: {0} -->
+	<WQ_PawnUnlockedModifiers>Разблокированные модификаторы персонажа: {0}</WQ_PawnUnlockedModifiers>
+	<!-- EN: {0}'s wants -->
+	<WQ_PawnWants>Желания: {0}</WQ_PawnWants>
+	<!-- EN: Character points needed for reward: {0} -->
+	<WQ_PointsNeededForReward>Очков персонажа требуется для награды: {0}</WQ_PointsNeededForReward>
+	<!-- EN: Increase requirement by this much after each reward: {0} -->
+	<WQ_PointsNeededIncreasePerCompletion>Увеличивать требование на столько после каждой награды: {0}</WQ_PointsNeededIncreasePerCompletion>
+	<!-- EN: This bar will fill as you complete wants from characters. -->
+	<WQ_ProgressBarDesc>Эта полоса будет заполняться по мере выполнения желаний персонажей.</WQ_ProgressBarDesc>
+	<!-- EN: Quirks -->
+	<WQ_Quirks>Особенности</WQ_Quirks>
+	<!-- EN: Bigger bubbles are more rare, while smaller ones may appear often.  Quirks may be removed at any time through the wants menu on the effected character. -->
+	<WQ_QuirksInfoText>Большие пузыри встречаются реже, а маленькие могут появляться часто. Особенности можно убрать в любой момент через меню желаний у затронутого персонажа.</WQ_QuirksInfoText>
+	<!-- EN: Reroll all bubbles on selection -->
+	<WQ_RerollBubblesOnSelection>Перебросить все пузыри при выборе</WQ_RerollBubblesOnSelection>
+	<!-- EN: Reroll want  Rerolls left: {0} -->
+	<WQ_RerollWantWithCount>Перебросить желание. Осталось перебросов: {0}</WQ_RerollWantWithCount>
+	<!-- EN: Rerolls allowed per acquired want: {0} -->
+	<WQ_RerollsPerWant>Перебросов разрешено на каждое полученное желание: {0}</WQ_RerollsPerWant>
+	<!-- EN: {0} earned a reward point! -->
+	<WQ_RewardPointEarned>{0} заработал очко наград!</WQ_RewardPointEarned>
+	<!-- EN: Colony earned a reward point! (debug) -->
+	<WQ_RewardPointEarnedDebug>Колония заработала очко наград! (отладка)</WQ_RewardPointEarnedDebug>
+	<!-- EN: Reward points: {0} -->
+	<WQ_RewardPoints>Очки наград: {0}</WQ_RewardPoints>
+	<!-- EN: {0}'s scar was miraculously healed. -->
+	<WQ_ScarHealed>Шрам {0} чудесным образом исцелён.</WQ_ScarHealed>
+	<!-- EN: General -->
+	<WQ_SettingsTabGeneral>Общее</WQ_SettingsTabGeneral>
+	<!-- EN: Modifiers -->
+	<WQ_SettingsTabModifiers>Модификаторы</WQ_SettingsTabModifiers>
+	<!-- EN: Traumatic Wants -->
+	<WQ_SettingsTabTraumaticWants>Травмирующие желания</WQ_SettingsTabTraumaticWants>
+	<!-- EN: Wants -->
+	<WQ_SettingsTabWants>Желания</WQ_SettingsTabWants>
+	<!-- EN: {0}'s {1} was increased by 1. -->
+	<WQ_SkillIncreased>Навык {1} у {0} увеличен на 1.</WQ_SkillIncreased>
+	<!-- EN: Starting wants count: {0} -->
+	<WQ_StartingWantsCount>Начальное число желаний: {0}</WQ_StartingWantsCount>
+	<!-- EN: {0} gained the trait: {1}. -->
+	<WQ_TraitGained>{0} получил черту: {1}.</WQ_TraitGained>
+	<!-- EN: {0}'s trait was removed: {1}. -->
+	<WQ_TraitRemoved>Черта {1} у {0} удалена.</WQ_TraitRemoved>
+	<!-- EN: {0} fulfilled a want: {1} -->
+	<WQ_WantCompleted>{0} исполнил желание: {1}</WQ_WantCompleted>
+	<!-- EN: Want generation frequency: {0} - {1} days -->
+	<WQ_WantGenerationFrequency>Частота генерации желаний: {0} — {1} дней</WQ_WantGenerationFrequency>
+	<!-- EN: Wants -->
+	<WQ_Wants>Желания</WQ_Wants>
+	<!-- EN: {0} wants -->
+	<WQ_WantsCount>{0} желаний</WQ_WantsCount>
+	<!-- EN: These desires can be fulfilled at any time, and do not expire. -->
+	<WQ_WantsSubtitle>Эти желания можно исполнить в любой момент, они не истекают.</WQ_WantsSubtitle>
+</LanguageData>

@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: An aiming delay factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_AimingDelayFactorFactorMech.description>Множитель задержки прицеливания, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_AimingDelayFactorFactorMech.description>
+	<!-- EN: mech aiming delay factor -->
+	<EBSG_AimingDelayFactorFactorMech.label>множитель задержки прицеливания механоидов</EBSG_AimingDelayFactorFactorMech.label>
+	<!-- EN: An aiming delay factor offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_AimingDelayFactorOffsetMech.description>Смещение задержки прицеливания, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_AimingDelayFactorOffsetMech.description>
+	<!-- EN: mech aiming delay factor offset -->
+	<EBSG_AimingDelayFactorOffsetMech.label>смещение множителя задержки прицеливания механоидов</EBSG_AimingDelayFactorOffsetMech.label>
+	<!-- EN: A blunt armor factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_ArmorRating_BluntFactorMech.description>Множитель брони от тупого урона, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_ArmorRating_BluntFactorMech.description>
+	<!-- EN: mech blunt armor factor -->
+	<EBSG_ArmorRating_BluntFactorMech.label>множитель брони от тупого урона механоидов</EBSG_ArmorRating_BluntFactorMech.label>
+	<!-- EN: A blunt armor offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_ArmorRating_BluntOffsetMech.description>Смещение брони от тупого урона, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_ArmorRating_BluntOffsetMech.description>
+	<!-- EN: mech blunt armor offset -->
+	<EBSG_ArmorRating_BluntOffsetMech.label>смещение брони от тупого урона механоидов</EBSG_ArmorRating_BluntOffsetMech.label>
+	<!-- EN: A sharp armor factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_ArmorRating_SharpFactorMech.description>Множитель брони от острого урона, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_ArmorRating_SharpFactorMech.description>
+	<!-- EN: mech sharp armor factor -->
+	<EBSG_ArmorRating_SharpFactorMech.label>множитель брони от острого урона механоидов</EBSG_ArmorRating_SharpFactorMech.label>
+	<!-- EN: A sharp armor offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_ArmorRating_SharpOffsetMech.description>Смещение брони от острого урона, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_ArmorRating_SharpOffsetMech.description>
+	<!-- EN: mech sharp armor offset -->
+	<EBSG_ArmorRating_SharpOffsetMech.label>смещение брони от острого урона механоидов</EBSG_ArmorRating_SharpOffsetMech.label>
+	<!-- EN: A bandwidth cost factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_BandwidthCostFactorMech.description>Множитель стоимости пропускной способности, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_BandwidthCostFactorMech.description>
+	<!-- EN: mech bandwidth cost factor -->
+	<EBSG_BandwidthCostFactorMech.label>множитель стоимости пропускной способности механоидов</EBSG_BandwidthCostFactorMech.label>
+	<!-- EN: A bandwidth cost offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_BandwidthCostOffsetMech.description>Смещение стоимости пропускной способности, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_BandwidthCostOffsetMech.description>
+	<!-- EN: mech bandwidth cost offset -->
+	<EBSG_BandwidthCostOffsetMech.label>смещение стоимости пропускной способности механоидов</EBSG_BandwidthCostOffsetMech.label>
+	<!-- EN: Alters how long it takes for a pawn to reach their current beauty limit. This only takes effect if the current level is above the target level.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_BeautyFallRate.description>Изменяет время, за которое пешка достигает текущего предела красоты. Действует только если текущий уровень выше целевого.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_BeautyFallRate.description>
+	<!-- EN: beauty fall rate -->
+	<EBSG_BeautyFallRate.label>скорость падения красоты</EBSG_BeautyFallRate.label>
+	<!-- EN: Alters how long it takes for a pawn to reach their current beauty limit. This only takes effect if the current level is below the target level.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_BeautyRiseRate.description>Изменяет время, за которое пешка достигает текущего предела красоты. Действует только если текущий уровень ниже целевого.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_BeautyRiseRate.description>
+	<!-- EN: beauty rise rate -->
+	<EBSG_BeautyRiseRate.label>скорость подъёма красоты</EBSG_BeautyRiseRate.label>
+	<!-- EN: Alters how quickly pawns recover from bloodloss. At 0%, the pawn recovers blood at the normal rate, while at 100% the pawn recovers from bloodloss twice as fast as normal.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_BloodlossRecoveryBonus.description>Изменяет скорость восстановления пешек от кровопотери. При 0% пешка восстанавливает кровь с обычной скоростью, а при 100% восстанавливается от кровопотери вдвое быстрее обычного.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_BloodlossRecoveryBonus.description>
+	<!-- EN: bloodloss recovery bonus -->
+	<EBSG_BloodlossRecoveryBonus.label>бонус восстановления при кровопотере</EBSG_BloodlossRecoveryBonus.label>
+	<!-- EN: Alters how long it takes for a pawn to reach their current comfort limit. This only takes effect if the current level is above the target level.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_ComfortFallRate.description>Изменяет время, за которое пешка достигает текущего предела комфорта. Действует только если текущий уровень выше целевого.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_ComfortFallRate.description>
+	<!-- EN: comfort fall rate -->
+	<EBSG_ComfortFallRate.label>скорость падения комфорта</EBSG_ComfortFallRate.label>
+	<!-- EN: Alters how long it takes for a pawn to reach their current comfort limit. This only takes effect if the current level is below the target level.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_ComfortRiseRate.description>Изменяет время, за которое пешка достигает текущего предела комфорта. Действует только если текущий уровень ниже целевого.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_ComfortRiseRate.description>
+	<!-- EN: comfort rise rate -->
+	<EBSG_ComfortRiseRate.label>скорость подъёма комфорта</EBSG_ComfortRiseRate.label>
+	<!-- EN: A multiplier on damage against animal targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_DamageFactor_Animal.description>Множитель урона по животных.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_DamageFactor_Animal.description>
+	<!-- EN: damage factor (animal) -->
+	<EBSG_DamageFactor_Animal.label>множитель урона (животные)</EBSG_DamageFactor_Animal.label>
+	<!-- EN: A multiplier on damage against dryad targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_DamageFactor_Dryad.description>Множитель урона по дриад.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_DamageFactor_Dryad.description>
+	<!-- EN: damage factor (dryad) -->
+	<EBSG_DamageFactor_Dryad.label>множитель урона (дриады)</EBSG_DamageFactor_Dryad.label>
+	<!-- EN: A multiplier on damage against entity targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_DamageFactor_Entity.description>Множитель урона по сущностей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_DamageFactor_Entity.description>
+	<!-- EN: damage factor (entity) -->
+	<EBSG_DamageFactor_Entity.label>множитель урона (сущности)</EBSG_DamageFactor_Entity.label>
+	<!-- EN: A multiplier on damage against humanlike targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_DamageFactor_Humanlike.description>Множитель урона по гуманоподобных целей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_DamageFactor_Humanlike.description>
+	<!-- EN: damage factor (humanlike) -->
+	<EBSG_DamageFactor_Humanlike.label>множитель урона (гуманоподобные цели)</EBSG_DamageFactor_Humanlike.label>
+	<!-- EN: A multiplier on damage against insect targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_DamageFactor_Insect.description>Множитель урона по насекомых.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_DamageFactor_Insect.description>
+	<!-- EN: damage factor (insect) -->
+	<EBSG_DamageFactor_Insect.label>множитель урона (насекомые)</EBSG_DamageFactor_Insect.label>
+	<!-- EN: A multiplier on damage against mechanoid targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_DamageFactor_Mechanoid.description>Множитель урона по механоидов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_DamageFactor_Mechanoid.description>
+	<!-- EN: damage factor (mechanoid) -->
+	<EBSG_DamageFactor_Mechanoid.label>множитель урона (механоиды)</EBSG_DamageFactor_Mechanoid.label>
+	<!-- EN: Changes the rate that a pawn progresses through deathrest. Higher values mean the minimum time a pawn needs to deathrest to avoid a debuff is decreased.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_DeathrestEfficiency.description>Изменяет скорость прохождения пешкой посмертного отдыха. Более высокие значения означают уменьшение минимального времени, необходимого пешке для посмертного отдыха, чтобы избежать ухудшения состояния.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_DeathrestEfficiency.description>
+	<!-- EN: deathrest efficiency -->
+	<EBSG_DeathrestEfficiency.label>эффективность посмертного отдыха</EBSG_DeathrestEfficiency.label>
+	<!-- EN: Changes the rate that a pawn requires deathrest. The higher this value, the more often they need to deathrest.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_DeathrestFallRate.description>Изменяет скорость, с которой пешка нуждается в посмертном отдыхе. Чем выше значение, тем чаще ей нужно уходить в посмертный отдых.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_DeathrestFallRate.description>
+	<!-- EN: deathrest fall rate -->
+	<EBSG_DeathrestFallRate.label>скорость падения посмертного отдыха</EBSG_DeathrestFallRate.label>
+	<!-- EN: Changes the rate that a pawn's deathrest need recovers. The higher this value, faster it goes. This should stack with deathrest efficiency.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_DeathrestRiseRate.description>Изменяет скорость восстановления потребности пешки в посмертном отдыхе. Чем выше значение, тем быстрее она восстанавливается. Это должно складываться с эффективностью посмертного отдыха.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_DeathrestRiseRate.description>
+	<!-- EN: deathrest rise rate -->
+	<EBSG_DeathrestRiseRate.label>скорость подъёма посмертного отдыха</EBSG_DeathrestRiseRate.label>
+	<!-- EN: A EMP resistance factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_EMPResistanceFactorMech.description>Множитель сопротивления ЭМИ, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_EMPResistanceFactorMech.description>
+	<!-- EN: mech EMP resistance factor -->
+	<EBSG_EMPResistanceFactorMech.label>множитель сопротивления ЭМИ механоидов</EBSG_EMPResistanceFactorMech.label>
+	<!-- EN: An EMP resistance offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_EMPResistanceOffsetMech.description>Смещение сопротивления ЭМИ, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_EMPResistanceOffsetMech.description>
+	<!-- EN: mech EMP resistance offset -->
+	<EBSG_EMPResistanceOffsetMech.label>смещение сопротивления ЭМИ механоидов</EBSG_EMPResistanceOffsetMech.label>
+	<!-- EN: Multiplies how quickly this pawn gains growth points. The higher this multiplier is, the greater the effects of things like growth vats and high learning values.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_GrowthPointRate.description>Умножает скорость, с которой пешка получает очки роста. Чем выше этот множитель, тем сильнее эффекты таких вещей, как чаны роста и высокие значения обучения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_GrowthPointRate.description>
+	<!-- EN: growth point rate -->
+	<EBSG_GrowthPointRate.label>скорость накопления очков роста</EBSG_GrowthPointRate.label>
+	<!-- EN: A multiplier on maximum hemogen, with a value of 200% allowing pawns to store 200 hemogen instead of 100. This also multiplies the maximum hemogen offset when applicable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_HemogenMaxFactor.description>Множитель максимума гемогена: значение 200% позволяет пешкам хранить 200 гемогена вместо 100. Этот множитель также умножает смещение максимума гемогена, когда оно применимо.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_HemogenMaxFactor.description>
+	<!-- EN: maximum hemogen multiplier -->
+	<EBSG_HemogenMaxFactor.label>множитель максимума гемогена</EBSG_HemogenMaxFactor.label>
+	<!-- EN: An offset on maximum hemogen, with a value of 200% allowing pawns to store 300 hemogen instead of 100. This is added before the maximum hemogen multiplier takes effect.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_HemogenMaxOffset.description>Смещение максимума гемогена: значение 200% позволяет пешкам хранить 300 гемогена вместо 100. Оно добавляется до того, как подействует множитель максимума гемогена.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_HemogenMaxOffset.description>
+	<!-- EN: maximum hemogen offset -->
+	<EBSG_HemogenMaxOffset.label>смещение максимума гемогена</EBSG_HemogenMaxOffset.label>
+	<!-- EN: Changes the rate that a pawn's food need falls.  Due to how the food consumption stat display works, this will be reflected in the total, but cannot be listed as one of the causes in the breakdown.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_HungerRateFactor.description>Изменяет скорость падения потребности пешки в пище.  Из-за того, как работает отображение статистики потребления пищи, это отразится в общем значении, но не может быть указано как одна из причин в разбивке.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_HungerRateFactor.description>
+	<!-- EN: hunger rate factor -->
+	<EBSG_HungerRateFactor.label>множитель скорости голодания</EBSG_HungerRateFactor.label>
+	<!-- EN: An incoming damage factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_IncomingDamageFactorFactorMech.description>Множитель входящего урона, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_IncomingDamageFactorFactorMech.description>
+	<!-- EN: mech incoming damage factor -->
+	<EBSG_IncomingDamageFactorFactorMech.label>множитель входящего урона механоидов</EBSG_IncomingDamageFactorFactorMech.label>
+	<!-- EN: An incoming damage factor offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_IncomingDamageFactorOffsetMech.description>Смещение входящего урона, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_IncomingDamageFactorOffsetMech.description>
+	<!-- EN: mech incoming damage factor offset -->
+	<EBSG_IncomingDamageFactorOffsetMech.label>смещение множителя входящего урона механоидов</EBSG_IncomingDamageFactorOffsetMech.label>
+	<!-- EN: Alters how quickly a pawn misses being indoors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_IndoorsFallRate.description>Изменяет скорость, с которой пешка начинает скучать по помещению.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_IndoorsFallRate.description>
+	<!-- EN: indoors fall rate -->
+	<EBSG_IndoorsFallRate.label>скорость падения в помещении</EBSG_IndoorsFallRate.label>
+	<!-- EN: Alters how long this pawn takes to recover from being outdoors for a long time.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_IndoorsRiseRate.description>Изменяет время, которое требуется этой пешке, чтобы оправиться от долгого пребывания на улице.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_IndoorsRiseRate.description>
+	<!-- EN: indoors rise rate -->
+	<EBSG_IndoorsRiseRate.label>скорость подъёма в помещении</EBSG_IndoorsRiseRate.label>
+	<!-- EN: Alters how much this pawn gains from recreational activities.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_JoyRiseRate.description>Изменяет количество отдыха, которое пешка получает от развлекательных занятий.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_JoyRiseRate.description>
+	<!-- EN: recreation rise rate -->
+	<EBSG_JoyRiseRate.label>скорость подъёма отдыха</EBSG_JoyRiseRate.label>
+	<!-- EN: Alters how long it takes for a pawn to reach peak murderous tendencies. The higher this is, the more often the pawn must kill pawns to remain happy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_KillThirstRate.description>Изменяет время, за которое пешка достигает пика убийственных наклонностей. Чем это выше, тем чаще пешке приходится убивать пешек, чтобы оставаться счастливой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_KillThirstRate.description>
+	<!-- EN: kill satiety rate -->
+	<EBSG_KillThirstRate.label>скорость насыщения убийствами</EBSG_KillThirstRate.label>
+	<!-- EN: A repair energy cost factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MechEnergyLossPerHPFactorMech.description>Множитель стоимости энергии ремонта, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MechEnergyLossPerHPFactorMech.description>
+	<!-- EN: mech repair energy cost factor -->
+	<EBSG_MechEnergyLossPerHPFactorMech.label>множитель стоимости энергии ремонта механоидов</EBSG_MechEnergyLossPerHPFactorMech.label>
+	<!-- EN: A repair energy cost offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MechEnergyLossPerHPOffsetMech.description>Смещение стоимости энергии ремонта, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MechEnergyLossPerHPOffsetMech.description>
+	<!-- EN: mech repair energy cost offset -->
+	<EBSG_MechEnergyLossPerHPOffsetMech.label>смещение стоимости энергии ремонта механоидов</EBSG_MechEnergyLossPerHPOffsetMech.label>
+	<!-- EN: A melee damage factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MeleeDamageFactorFactorMech.description>Множитель урона в ближнем бою, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MeleeDamageFactorFactorMech.description>
+	<!-- EN: mech melee damage factor -->
+	<EBSG_MeleeDamageFactorFactorMech.label>множитель урона в ближнем бою механоидов</EBSG_MeleeDamageFactorFactorMech.label>
+	<!-- EN: A melee damage factor offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MeleeDamageFactorOffsetMech.description>Смещение урона в ближнем бою, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MeleeDamageFactorOffsetMech.description>
+	<!-- EN: mech melee damage factor offset -->
+	<EBSG_MeleeDamageFactorOffsetMech.label>смещение множителя урона в ближнем бою механоидов</EBSG_MeleeDamageFactorOffsetMech.label>
+	<!-- EN: A melee dodge chance factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MeleeDodgeChanceFactorMech.description>Множитель шанса уклонения в ближнем бою, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MeleeDodgeChanceFactorMech.description>
+	<!-- EN: mech melee dodge chance factor -->
+	<EBSG_MeleeDodgeChanceFactorMech.label>множитель шанса уклонения в ближнем бою механоидов</EBSG_MeleeDodgeChanceFactorMech.label>
+	<!-- EN: A melee dodge chance factor offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MeleeDodgeChanceOffsetMech.description>Смещение шанса уклонения в ближнем бою, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MeleeDodgeChanceOffsetMech.description>
+	<!-- EN: mech melee dodge chance factor offset -->
+	<EBSG_MeleeDodgeChanceOffsetMech.label>смещение множителя шанса уклонения в ближнем бою механоидов</EBSG_MeleeDodgeChanceOffsetMech.label>
+	<!-- EN: A melee hit chance factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MeleeHitChanceFactorMech.description>Множитель шанса попадания в ближнем бою, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MeleeHitChanceFactorMech.description>
+	<!-- EN: mech melee hit chance factor -->
+	<EBSG_MeleeHitChanceFactorMech.label>множитель шанса попадания в ближнем бою механоидов</EBSG_MeleeHitChanceFactorMech.label>
+	<!-- EN: A melee hit chance factor offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MeleeHitChanceOffsetMech.description>Смещение шанса попадания в ближнем бою, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MeleeHitChanceOffsetMech.description>
+	<!-- EN: mech melee hit chance factor offset -->
+	<EBSG_MeleeHitChanceOffsetMech.label>смещение множителя шанса попадания в ближнем бою механоидов</EBSG_MeleeHitChanceOffsetMech.label>
+	<!-- EN: Alters how long it takes for a pawn to reach their current mood limit. This only takes effect if the current level is above the target level.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MoodFallRate.description>Изменяет время, за которое пешка достигает текущего предела настроения. Действует только если текущий уровень выше целевого.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MoodFallRate.description>
+	<!-- EN: mood fall rate -->
+	<EBSG_MoodFallRate.label>скорость падения настроения</EBSG_MoodFallRate.label>
+	<!-- EN: Alters how long it takes for a pawn to reach their current mood limit. This only takes effect if the current level is below the target level.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MoodRiseRate.description>Изменяет время, за которое пешка достигает текущего предела настроения. Действует только если текущий уровень ниже целевого.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MoodRiseRate.description>
+	<!-- EN: mood rise rate -->
+	<EBSG_MoodRiseRate.label>скорость подъёма настроения</EBSG_MoodRiseRate.label>
+	<!-- EN: A move speed factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MoveSpeedFactorMech.description>Множитель скорости передвижения, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MoveSpeedFactorMech.description>
+	<!-- EN: mech move speed factor -->
+	<EBSG_MoveSpeedFactorMech.label>множитель скорости передвижения механоидов</EBSG_MoveSpeedFactorMech.label>
+	<!-- EN: A move speed offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_MoveSpeedOffsetMech.description>Смещение скорости передвижения, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_MoveSpeedOffsetMech.description>
+	<!-- EN: {0} c/s -->
+	<EBSG_MoveSpeedOffsetMech.formatString>{0} c/s</EBSG_MoveSpeedOffsetMech.formatString>
+	<!-- EN: mech move speed offset -->
+	<EBSG_MoveSpeedOffsetMech.label>смещение скорости передвижения механоидов</EBSG_MoveSpeedOffsetMech.label>
+	<!-- EN: Alters how quickly a pawn misses being outdoors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_OutdoorsFallRate.description>Изменяет скорость, с которой пешка начинает скучать по улице.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_OutdoorsFallRate.description>
+	<!-- EN: outdoors fall rate -->
+	<EBSG_OutdoorsFallRate.label>скорость падения на улице</EBSG_OutdoorsFallRate.label>
+	<!-- EN: Alters how long this pawn takes to recover from being indoors for a long time.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_OutdoorsRiseRate.description>Изменяет время, которое требуется этой пешке, чтобы оправиться от долгого пребывания в помещении.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_OutdoorsRiseRate.description>
+	<!-- EN: outdoors rise rate -->
+	<EBSG_OutdoorsRiseRate.label>скорость подъёма на улице</EBSG_OutdoorsRiseRate.label>
+	<!-- EN: A multiplier on all outgoing damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_OutgoingDamageFactor.description>Множитель всего исходящего урона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_OutgoingDamageFactor.description>
+	<!-- EN: outgoing damage factor -->
+	<EBSG_OutgoingDamageFactor.label>множитель исходящего урона</EBSG_OutgoingDamageFactor.label>
+	<!-- EN: Offset from mechanitor -->
+	<EBSG_OutgoingDamageFactor.parts.0.label>Смещение от механоитора</EBSG_OutgoingDamageFactor.parts.0.label>
+	<!-- EN: Factor from mechanitor -->
+	<EBSG_OutgoingDamageFactor.parts.1.label>Множитель от механоитора</EBSG_OutgoingDamageFactor.parts.1.label>
+	<!-- EN: An outgoing damage factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_OutgoingDamageFactorFactorMech.description>Множитель исходящего урона, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_OutgoingDamageFactorFactorMech.description>
+	<!-- EN: mech outgoing damage factor -->
+	<EBSG_OutgoingDamageFactorFactorMech.label>множитель исходящего урона механоидов</EBSG_OutgoingDamageFactorFactorMech.label>
+	<!-- EN: An outgoing damage factor offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_OutgoingDamageFactorOffsetMech.description>Смещение исходящего урона, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_OutgoingDamageFactorOffsetMech.description>
+	<!-- EN: mech outgoing damage factor offset -->
+	<EBSG_OutgoingDamageFactorOffsetMech.label>смещение множителя исходящего урона механоидов</EBSG_OutgoingDamageFactorOffsetMech.label>
+	<!-- EN: A multiplier on outgoing damage against animal targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_OutgoingDamageFactor_Animal.description>Множитель исходящего урона по животных.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_OutgoingDamageFactor_Animal.description>
+	<!-- EN: outgoing damage factor (animal) -->
+	<EBSG_OutgoingDamageFactor_Animal.label>множитель исходящего урона (животные)</EBSG_OutgoingDamageFactor_Animal.label>
+	<!-- EN: A multiplier on outgoing damage against dryad targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_OutgoingDamageFactor_Dryad.description>Множитель исходящего урона по дриад.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_OutgoingDamageFactor_Dryad.description>
+	<!-- EN: outgoing damage factor (dryad) -->
+	<EBSG_OutgoingDamageFactor_Dryad.label>множитель исходящего урона (дриады)</EBSG_OutgoingDamageFactor_Dryad.label>
+	<!-- EN: A multiplier on outgoing damage against entity targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_OutgoingDamageFactor_Entity.description>Множитель исходящего урона по сущностей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_OutgoingDamageFactor_Entity.description>
+	<!-- EN: outgoing damage factor (entity) -->
+	<EBSG_OutgoingDamageFactor_Entity.label>множитель исходящего урона (сущности)</EBSG_OutgoingDamageFactor_Entity.label>
+	<!-- EN: A multiplier on outgoing damage against humanlike targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_OutgoingDamageFactor_Humanlike.description>Множитель исходящего урона по гуманоподобных целей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_OutgoingDamageFactor_Humanlike.description>
+	<!-- EN: outgoing damage factor (humanlike) -->
+	<EBSG_OutgoingDamageFactor_Humanlike.label>множитель исходящего урона (гуманоподобные цели)</EBSG_OutgoingDamageFactor_Humanlike.label>
+	<!-- EN: A multiplier on outgoing damage against insect targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_OutgoingDamageFactor_Insect.description>Множитель исходящего урона по насекомых.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_OutgoingDamageFactor_Insect.description>
+	<!-- EN: outgoing damage factor (insect) -->
+	<EBSG_OutgoingDamageFactor_Insect.label>множитель исходящего урона (насекомые)</EBSG_OutgoingDamageFactor_Insect.label>
+	<!-- EN: A multiplier on outgoing damage against mechanoid targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_OutgoingDamageFactor_Mechanoid.description>Множитель исходящего урона по механоидов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_OutgoingDamageFactor_Mechanoid.description>
+	<!-- EN: outgoing damage factor (mechanoid) -->
+	<EBSG_OutgoingDamageFactor_Mechanoid.label>множитель исходящего урона (механоиды)</EBSG_OutgoingDamageFactor_Mechanoid.label>
+	<!-- EN: Changes how quickly a pawn's pregnancy progresses. The higher this value, the less time a pregnancy lasts. A pregnancy speed of 1 is normal speed, while a speed of 10 would cause the pregnancy to progress 10 times faster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_PawnGestationSpeed.description>Изменяет скорость протекания беременности пешки. Чем выше значение, тем меньше длится беременность. Скорость беременности 1 — обычная скорость, а скорость 10 вызовет протекание беременности в 10 раз быстрее.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_PawnGestationSpeed.description>
+	<!-- EN: pregnancy speed -->
+	<EBSG_PawnGestationSpeed.label>скорость беременности</EBSG_PawnGestationSpeed.label>
+	<!-- EN: A multiplier on the psyfocus change rate. This takes effect after psyfocus fall rate offset.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_PsyfocusFallRateFactor.description>Множитель скорости изменения псифокуса. Действует после смещения скорости падения псифокуса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_PsyfocusFallRateFactor.description>
+	<!-- EN: psyfocus fall rate factor -->
+	<EBSG_PsyfocusFallRateFactor.label>множитель скорости падения псифокуса</EBSG_PsyfocusFallRateFactor.label>
+	<!-- EN: An offset on the psyfocus change rate. This takes effect before psyfocus fall rate factor, and when negative it can cause the pawn to regenerate focus without meditating, assuming its value is low enough.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_PsyfocusFallRateOffset.description>Смещение скорости изменения псифокуса. Действует до множителя скорости падения псифокуса, а при отрицательном значении может заставить пешку восстанавливать фокус без медитации, если значение достаточно низкое.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_PsyfocusFallRateOffset.description>
+	<!-- EN: psyfocus fall rate offset -->
+	<EBSG_PsyfocusFallRateOffset.label>смещение скорости падения псифокуса</EBSG_PsyfocusFallRateOffset.label>
+	<!-- EN: A shooting accuracy factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_ShootingAccuracyPawnFactorMech.description>Множитель точности стрельбы, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_ShootingAccuracyPawnFactorMech.description>
+	<!-- EN: mech shooting accuracy factor -->
+	<EBSG_ShootingAccuracyPawnFactorMech.label>множитель точности стрельбы механоидов</EBSG_ShootingAccuracyPawnFactorMech.label>
+	<!-- EN: A shooting accuracy factor offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_ShootingAccuracyPawnOffsetMech.description>Смещение точности стрельбы, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_ShootingAccuracyPawnOffsetMech.description>
+	<!-- EN: mech shooting accuracy factor offset -->
+	<EBSG_ShootingAccuracyPawnOffsetMech.label>смещение множителя точности стрельбы механоидов</EBSG_ShootingAccuracyPawnOffsetMech.label>
+	<!-- EN: The rate at which the pawn loses their skill knowledge.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_SkillLossRate.description>Скорость, с которой пешка теряет знания навыков.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_SkillLossRate.description>
+	<!-- EN: skill loss rate -->
+	<EBSG_SkillLossRate.label>скорость потери навыка</EBSG_SkillLossRate.label>
+	<!-- EN: A wastepacks per recharge factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_WastepacksPerRechargeFactorMech.description>Множитель количества отработанных упаковок за перезарядку, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_WastepacksPerRechargeFactorMech.description>
+	<!-- EN: mech wastepacks per recharge factor -->
+	<EBSG_WastepacksPerRechargeFactorMech.label>множитель количества отработанных упаковок за перезарядку механоидов</EBSG_WastepacksPerRechargeFactorMech.label>
+	<!-- EN: A wastepacks per recharge offset applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_WastepacksPerRechargeOffsetMech.description>Смещение количества отработанных упаковок за перезарядку, применяемое к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_WastepacksPerRechargeOffsetMech.description>
+	<!-- EN: mech wastepacks per recharge offset -->
+	<EBSG_WastepacksPerRechargeOffsetMech.label>смещение количества отработанных упаковок за перезарядку механоидов</EBSG_WastepacksPerRechargeOffsetMech.label>
+	<!-- EN: A work speed factor applied to a mechanitor's mechs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_WorkSpeedGlobalFactorMech.description>Множитель скорости работы, применяемый к механоидам механоитора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_WorkSpeedGlobalFactorMech.description>
+	<!-- EN: mech work speed factor -->
+	<EBSG_WorkSpeedGlobalFactorMech.label>множитель скорости работы механоидов</EBSG_WorkSpeedGlobalFactorMech.label>
+</LanguageData>

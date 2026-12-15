@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: A fully automated assembly line capable of mass-producing various drone types. While requiring substantial power and cooling, it operates much faster than manual construction.  Factory buildings need factory hoppers for input and output. They produce significant heat and consume much power, but can be overclocked for higher efficiency, increasing both heat generation and power consumption.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VFEFactory_DroneAutofactory.description>Полностью автоматизированная сборочная линия, способная массово производить различные типы дронов. Требует много энергии и охлаждения, но работает намного быстрее ручной сборки.  Заводским зданиям нужны заводские бункеры на входе и выходе. Они выделяют много тепла и потребляют много энергии, но их можно разогнать для повышения эффективности, что увеличит и тепло, и энергопотребление.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VFEFactory_DroneAutofactory.description>
+	<!-- EN: automated drone assembler -->
+	<VFEFactory_DroneAutofactory.label>автоматический сборщик дронов</VFEFactory_DroneAutofactory.label>
+	<!-- EN: A short section of a mechanical transport system, designed to move materials and components across a factory floor without obstructing foot traffic.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_ConveyorBelt.description>Короткая секция механической транспортной системы, предназначенной для перемещения материалов и компонентов по цеху, не мешая движению людей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_ConveyorBelt.description>
+	<!-- EN: conveyor belt -->
+	<VQED_ConveyorBelt.label>конвейер</VQED_ConveyorBelt.label>
+	<!-- EN: The heavily damaged remains of an early aerial drone. Its casing is scarred and its small propellers are twisted, suggesting a violent crash. This model predates the advanced spacer-tech aerodrones, relying on bulkier, more primitive internal components. What little remains of its payload systems are defunct.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DefunctAerialDrone.description>Сильно повреждённые останки раннего летающего дрона. Корпус изранен, а маленькие пропеллеры погнуты, что говорит о жестоком падении. Эта модель старше продвинутых космических аэродронов и полагается на более громоздкие и примитивные внутренние компоненты. То немногое, что осталось от её полезной нагрузки, неисправно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DefunctAerialDrone.description>
+	<!-- EN: defunct aerial drone -->
+	<VQED_DefunctAerialDrone.label>неисправный летающий дрон</VQED_DefunctAerialDrone.label>
+	<!-- EN: The destroyed chassis of what was once a colossal drone. Its bulk suggests immense power, though it is now little more than a hulking scrap metal. All internal components and valuable parts were scavenged long ago, leaving only the stripped, heavily armored shell.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DestroyedColossusChassis.description>Разрушенное шасси когда-то колоссального дрона. Его масса говорит о огромной мощности, но теперь это лишь громада металлолома. Все внутренние компоненты и ценные детали давно выпотрошены, осталась только оголённая, сильно бронированная оболочка.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DestroyedColossusChassis.description>
+	<!-- EN: destroyed colossus chassis -->
+	<VQED_DestroyedColossusChassis.label>разрушенное шасси колосса</VQED_DestroyedColossusChassis.label>
+	<!-- EN: The massive, ruined differential gear assembly from a colossal drone. The intricate mechanical structure is twisted and rusted, with only the heavy, non-recyclable metal remaining.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DestroyedColossusDifferential.description>Массивный повреждённый узел дифференциала колоссального дрона. Сложная механика искривлена и проржавела, остался только тяжёлый металл, непригодный для переработки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DestroyedColossusDifferential.description>
+	<!-- EN: destroyed colossus differential -->
+	<VQED_DestroyedColossusDifferential.label>разрушенный дифференциал колосса</VQED_DestroyedColossusDifferential.label>
+	<!-- EN: The mangled remains of one of a colossal drone's massive leg assemblies. Only the bulky, non-recyclable metal is left.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DestroyedColossusLeg.description>Искалеченные останки одного из массивных шарниров ног колоссального дрона. Остался только громоздкий металл, непригодный для переработки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DestroyedColossusLeg.description>
+	<!-- EN: destroyed colossus leg -->
+	<VQED_DestroyedColossusLeg.label>разрушенная нога колосса</VQED_DestroyedColossusLeg.label>
+	<!-- EN: An immaculate, industrial-tech aerial drone, resting inertly docked to a charging bay. Undamaged but entirely non-functional due to critical components simply missing, the sensors are dark, and flight vanes are locked. It can still be deconstructed to yield whatever components are left.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DisabledAerialDrone.description>Безупречный промышленный летающий дрон, неподвижно стоящий в доке зарядного отсека. Он не повреждён, но полностью неработоспособен из-за отсутствующих критических компонентов, сенсоры мертвы, а лопасти полёта заблокированы. Его ещё можно разобрать, получив оставшиеся компоненты.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DisabledAerialDrone.description>
+	<!-- EN: disabled aerial drone -->
+	<VQED_DisabledAerialDrone.label>отключённый летающий дрон</VQED_DisabledAerialDrone.label>
+	<!-- EN: The hulk of a medium-sized, autonomous armored tank. Heavy service panels have been crudely removed, leaving gaping holes where complex targeting and drive systems once sat. Though completely gutted and disabled, its sheer armored bulk and combat profile still look menacing.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DisabledAutotank.description>Остов среднего автономного бронированного танка. Тяжёлые сервисные панели грубо сняты, оставив зияющие дыры там, где раньше стояли сложные системы наведения и привода. Хотя он полностью выпотрошен и выведен из строя, его бронированная масса и боевой силуэт всё ещё выглядят угрожающе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DisabledAutotank.description>
+	<!-- EN: disabled autotank -->
+	<VQED_DisabledAutotank.label>выведенный из строя автотанк</VQED_DisabledAutotank.label>
+	<!-- EN: The immense frame of a colossal industrial drone, resting inertly. Some vital access panels are open and empty, with key internal components and drive systems skillfully removed. It can still be deconstructed to yield whatever components are left.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DisabledColossusDrone.description>Огромная рама колоссального промышленного дрона, неподвижно лежащая на месте. Часть жизненно важных люков открыта и пуста, ключевые внутренние компоненты и системы привода умело сняты. Его ещё можно разобрать, получив оставшиеся компоненты.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DisabledColossusDrone.description>
+	<!-- EN: disabled colossus drone -->
+	<VQED_DisabledColossusDrone.label>отключённый колоссальный дрон</VQED_DisabledColossusDrone.label>
+	<!-- EN: An automated battle drone. It continuously patrols an area, looking for intruders. Once an intruder is found, it will relentlessly attack with a small stubgun.  This drone seems to be in a dormant state.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DormantBattleDrone.description>Автоматический боевой дрон. Он непрерывно патрулирует район в поисках нарушителей. Обнаружив нарушителя, он безжалостно атакует его из небольшого короткоствольного автомата.  Этот дрон, похоже, находится в спящем состоянии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DormantBattleDrone.description>
+	<!-- EN: dormant battle drone -->
+	<VQED_DormantBattleDrone.label>спящий боевой дрон</VQED_DormantBattleDrone.label>
+	<!-- EN: An automated battle drone. It continuously patrols an area, looking for intruders. Once an intruder is found, it will relentlessly attack with a small stubgun.  This drone seems to be in a dormant state.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DormantBattleDrone_Active.description>Автоматический боевой дрон. Он непрерывно патрулирует район в поисках нарушителей. Обнаружив нарушителя, он безжалостно атакует его из небольшого короткоствольного автомата.  Этот дрон, похоже, находится в спящем состоянии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DormantBattleDrone_Active.description>
+	<!-- EN: dormant battle drone -->
+	<VQED_DormantBattleDrone_Active.label>спящий боевой дрон</VQED_DormantBattleDrone_Active.label>
+	<!-- EN: An automated military drone for close-range defense and combat support. The drone is capable of piercing an enemy repeatedly with a long, hardened stinger. While it doesn’t carry the same paralytic as wasp drones, it’s capable of piercing heavy armor and dealing significant damage, while its heavy-duty armor plating allows it to withstand a lot of damage.  This drone seems to be in a dormant state.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DormantHornetDrone.description>Автоматический военный дрон для ближней обороны и поддержки в бою. Он способен многократно пронзать врага длинным закалённым жалом. Хотя у него нет того же паралитика, что у ос-дронов, он способен пробивать тяжёлую броню и наносить серьёзный урон, а его усиленная броня выдерживает много повреждений.  Этот дрон, похоже, находится в спящем состоянии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DormantHornetDrone.description>
+	<!-- EN: dormant hornet drone -->
+	<VQED_DormantHornetDrone.label>спящий дрон-шершень</VQED_DormantHornetDrone.label>
+	<!-- EN: An automated military drone for close-range defense and combat support. The drone is capable of piercing an enemy repeatedly with a long, hardened stinger. While it doesn’t carry the same paralytic as wasp drones, it’s capable of piercing heavy armor and dealing significant damage, while its heavy-duty armor plating allows it to withstand a lot of damage.  This drone seems to be in a dormant state.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DormantHornetDrone_Active.description>Автоматический военный дрон для ближней обороны и поддержки в бою. Он способен многократно пронзать врага длинным закалённым жалом. Хотя у него нет того же паралитика, что у ос-дронов, он способен пробивать тяжёлую броню и наносить серьёзный урон, а его усиленная броня выдерживает много повреждений.  Этот дрон, похоже, находится в спящем состоянии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DormantHornetDrone_Active.description>
+	<!-- EN: dormant hornet drone -->
+	<VQED_DormantHornetDrone_Active.label>спящий дрон-шершень</VQED_DormantHornetDrone_Active.label>
+	<!-- EN: An automated drone designed for close-quarters raiding and heavy suppression. Equipped with a high-capacity rattlegun, its slow, heavily armored frame allows it to stand its ground and saturate an area with continuous fire, suppressing enemy positions.  This drone seems to be in a dormant state.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DormantRaiderDrone.description>Автоматический дрон, предназначенный для ближнего боя и сильного подавления. Оснащённый вместительной трещоткой, его медленная сильно бронированная рама позволяет ему стоять насмерть и насыщать район непрерывным огнём, подавляя позиции врага.  Этот дрон, похоже, находится в спящем состоянии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DormantRaiderDrone.description>
+	<!-- EN: dormant raider drone -->
+	<VQED_DormantRaiderDrone.label>спящий рейдерский дрон</VQED_DormantRaiderDrone.label>
+	<!-- EN: An automated drone designed for close-quarters raiding and heavy suppression. Equipped with a high-capacity rattlegun, its slow, heavily armored frame allows it to stand its ground and saturate an area with continuous fire, suppressing enemy positions.  This drone seems to be in a dormant state.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DormantRaiderDrone_Active.description>Автоматический дрон, предназначенный для ближнего боя и сильного подавления. Оснащённый вместительной трещоткой, его медленная сильно бронированная рама позволяет ему стоять насмерть и насыщать район непрерывным огнём, подавляя позиции врага.  Этот дрон, похоже, находится в спящем состоянии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DormantRaiderDrone_Active.description>
+	<!-- EN: dormant raider drone -->
+	<VQED_DormantRaiderDrone_Active.label>спящий рейдерский дрон</VQED_DormantRaiderDrone_Active.label>
+	<!-- EN: A large, heavily damaged section of a colossal drone's frame. It appears to have been violently torn from the main unit, perhaps by a powerful explosion or extreme internal malfunction. Though the plating is warped, it still contains useful resources which you can acquire by deconstructing it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DroneChunk.description>Большая, сильно повреждённая секция рамы колоссального дрона. Похоже, её с силой оторвало от основного блока, возможно, мощным взрывом или тяжёлой внутренней неисправностью. Броня искривлена, но внутри ещё есть полезные ресурсы, которые можно получить, разобрав её.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DroneChunk.description>
+	<!-- EN: drone chunk -->
+	<VQED_DroneChunk.label>обломок дрона</VQED_DroneChunk.label>
+	<!-- EN: Palletized drone construction resources, including steel chassis plates, wiring harnesses, electronic components, and micro-actuators, prepared for transport. Can be deconstructed to yield valuable components.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DroneResourcePallet.description>Паллетизированные ресурсы для строительства дронов, включая стальные плиты шасси, жгуты проводки, электронные компоненты и микроактуаторы, подготовленные к перевозке. Можно разобрать, получив ценные компоненты.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DroneResourcePallet.description>
+	<!-- EN: drone resource pallet -->
+	<VQED_DroneResourcePallet.label>паллет с ресурсами для дронов</VQED_DroneResourcePallet.label>
+	<!-- EN: A shell from a smashed drone. It has been deteriorating for quite a while and the useful components have disintegrated.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DroneShell.description>Корпус разбитого дрона. Он давно разрушается, и все полезные компоненты рассыпались.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_DroneShell.description>
+	<!-- EN: drone shell -->
+	<VQED_DroneShell.label>корпус дрона</VQED_DroneShell.label>
+	<!-- EN: A dense, complex block of industrial equipment, likely used in the mass production or assembly of drone components. Its original function is unclear, but it hums with mechanical energy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_FactoryMachinery.description>Плотный сложный блок промышленного оборудования, вероятно, использовавшийся в массовом производстве или сборке компонентов дронов. Его исходная функция неясна, но он гудит от механической энергии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_FactoryMachinery.description>
+	<!-- EN: factory machinery -->
+	<VQED_FactoryMachinery.label>заводское оборудование</VQED_FactoryMachinery.label>
+	<!-- EN: An industrial robotic arm, used for high-precision manipulation on a drone factory's conveyor belt.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_FactoryRoboarm.description>Промышленная рука-манипулятор, используемая для высокоточных операций на конвейере завода дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_FactoryRoboarm.description>
+	<!-- EN: factory roboarm -->
+	<VQED_FactoryRoboarm.label>заводская рука-манипулятор</VQED_FactoryRoboarm.label>
+	<!-- EN: A huge, rusted digger. Its massive arm and shovel are seized with rust, likely caused by decades of disuse after all salvageable parts were stripped.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_JunkyardDigger.description>Огромный проржавевший экскаватор. Его массивная стрела и ковш заклинены ржавчиной, вероятно, после десятилетий простоя с выпотрошенными годными деталями.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_JunkyardDigger.description>
+	<!-- EN: junkyard digger -->
+	<VQED_JunkyardDigger.label>свалочный экскаватор</VQED_JunkyardDigger.label>
+	<!-- EN: This large, rusted skidloader. Any machinery that held any value was removed long ago.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_JunkyardSkidloader.description>Этот большой проржавевший погрузчик. Всё сколько-нибудь ценное оборудование было снято с него давным-давно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_JunkyardSkidloader.description>
+	<!-- EN: junkyard skidloader -->
+	<VQED_JunkyardSkidloader.label>свалочный погрузчик</VQED_JunkyardSkidloader.label>
+	<!-- EN: A section of a mechanical transport system, designed to move materials and components across a factory floor without obstructing foot traffic.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_LongConveyorBelt.description>Секция механической транспортной системы, предназначенной для перемещения материалов и компонентов по цеху, не мешая движению людей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_LongConveyorBelt.description>
+	<!-- EN: long conveyor belt -->
+	<VQED_LongConveyorBelt.label>длинный конвейер</VQED_LongConveyorBelt.label>
+	<!-- EN: An assortment of partially constructed drone components stacked neatly on a transport pallet. These modules are not yet finished drones, but they contain valuable raw materials that can be salvaged.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_UnfinishedDronePallet.description>Набор частично собранных компонентов дронов, аккуратно сложенных на транспортной паллете. Это ещё не готовые дроны, но они содержат ценное сырьё, которое можно спасти.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQED_UnfinishedDronePallet.description>
+	<!-- EN: unfinished drone pallet -->
+	<VQED_UnfinishedDronePallet.label>паллет с незаконченными дронами</VQED_UnfinishedDronePallet.label>
+	<!-- EN: An automated utility drone designed to support colony productivity and morale by broadcasting specific audio signals. It can switch between different modes to boost work speed, improve colonist mood, or even lower prisoner resistance within its effective radius.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_AutobroadcasterDrone.description>Автоматический служебный дрон, предназначенный для повышения производительности и морали колонии путём трансляции специальных аудиосигналов. Он может переключаться между режимами, чтобы ускорить работу, улучшить настроение колонистов или даже снизить сопротивление заключённых в радиусе действия.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. Для работы им требуется подключение к включённому передатчику дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_AutobroadcasterDrone.description>
+	<!-- EN: broadcaster drone -->
+	<VQE_AutobroadcasterDrone.label>вещательный дрон</VQE_AutobroadcasterDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_AutobroadcasterDrone.tools.shell_spike.label>шип корпуса</VQE_AutobroadcasterDrone.tools.shell_spike.label>
+	<!-- EN: A massive, heavily armored production line dedicated to the relentless, automated assembly of drones. Complex mechanical arms work in a continuous cycle, feeding components, welding seams, and running diagnostic checks. It will continue to churn out hostile drone units until destroyed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_AutomatedDroneAssembler.description>Массивная сильно бронированная производственная линия, предназначенная для беспрерывной автоматической сборки дронов. Сложные механические руки работают в непрерывном цикле, подавая компоненты, сваривая швы и проводя диагностику. Она будет продолжать выпускать враждебные дроны, пока не будет уничтожена.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_AutomatedDroneAssembler.description>
+	<!-- EN: automated drone assembler -->
+	<VQE_AutomatedDroneAssembler.label>автоматический сборщик дронов</VQE_AutomatedDroneAssembler.label>
+	<!-- EN: An automated battle drone. It continuously patrols an area, looking for intruders. Once an intruder is found, it will relentlessly attack with a small stubgun.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_BattleDrone.description>Автоматический боевой дрон. Он непрерывно патрулирует район в поисках нарушителей. Обнаружив нарушителя, он безжалостно атакует его из небольшого короткоствольного автомата.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. Для работы им требуется подключение к включённому передатчику дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_BattleDrone.description>
+	<!-- EN: battle drone -->
+	<VQE_BattleDrone.label>боевой дрон</VQE_BattleDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_BattleDrone.tools.shell_spike.label>шип корпуса</VQE_BattleDrone.tools.shell_spike.label>
+	<!-- EN: An automated utility drone. It continuously patrols an area, looking for dirty surfaces. Once filth is found, it will relentlessly clean the area with its internal scrubbing apparatus.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_CleanerDrone.description>Автоматический служебный дрон. Он непрерывно патрулирует район в поисках грязных поверхностей. Обнаружив грязь, он безжалостно убирает её своим внутренним чистящим аппаратом.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. Для работы им требуется подключение к включённому передатчику дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_CleanerDrone.description>
+	<!-- EN: cleaner drone -->
+	<VQE_CleanerDrone.label>дрон-уборщик</VQE_CleanerDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_CleanerDrone.tools.shell_spike.label>шип корпуса</VQE_CleanerDrone.tools.shell_spike.label>
+	<!-- EN: A dense cube of heavily pressed and salvaged drone components and scrap metal. The compaction process has fused the materials into a block that is difficult to break down, but still holds valuable metal.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_CompactedDroneScrap.description>Плотный куб из сильно спрессованных спасённых компонентов дронов и металлолома. Прессование сплавило материалы в блок, который трудно разобрать, но в нём ещё содержится ценный металл.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_CompactedDroneScrap.description>
+	<!-- EN: compacted drone scrap -->
+	<VQE_CompactedDroneScrap.label>спрессованный лом дронов</VQE_CompactedDroneScrap.label>
+	<!-- EN: An automated drone specialized in crafting. It periodically undergoes a special indexing operation, after which it produces a drone core that can be decoded to permanently unlock new drone schematics.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. Unlike other drones, crafting drones don’t require connection to drone transmitters.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_CraftingDrone.description>Автоматический дрон, специализирующийся на изготовлении. Он периодически проходит особую операцию индексации, после которой производит ядро дрона, которое можно расшифровать, чтобы навсегда открыть новые схемы дронов.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. В отличие от других дронов, ремесленным дронам не требуется подключение к передатчикам дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_CraftingDrone.description>
+	<!-- EN: crafting drone -->
+	<VQE_CraftingDrone.label>ремесленный дрон</VQE_CraftingDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_CraftingDrone.tools.shell_spike.label>шип корпуса</VQE_CraftingDrone.tools.shell_spike.label>
+	<!-- EN: The upper chassis of a destroyed drone, reduced to its bare, treaded frame. Despite being severely damaged and dragging its core components, it remains aggressive and attempts to ram targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_CrawlerDrone.description>Верхнее шасси уничтоженного дрона, сведённое к голой гусеничной раме. Несмотря на тяжёлые повреждения и волокущиеся ключевые компоненты, он остаётся агрессивным и пытается таранить цели.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_CrawlerDrone.description>
+	<!-- EN: crawler drone -->
+	<VQE_CrawlerDrone.label>ползущий дрон</VQE_CrawlerDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_CrawlerDrone.tools.shell_spike.label>шип корпуса</VQE_CrawlerDrone.tools.shell_spike.label>
+	<!-- EN: The lower chassis of a destroyed drone, reduced to its bare, treaded frame. Despite being severely damaged and dragging its core components, it remains aggressive and attempts to ram targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_DriverDrone.description>Нижнее шасси уничтоженного дрона, сведённое к голой гусеничной раме. Несмотря на тяжёлые повреждения и волокущиеся ключевые компоненты, он остаётся агрессивным и пытается таранить цели.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_DriverDrone.description>
+	<!-- EN: driver drone -->
+	<VQE_DriverDrone.label>дрон-таран</VQE_DriverDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_DriverDrone.tools.shell_spike.label>шип корпуса</VQE_DriverDrone.tools.shell_spike.label>
+	<!-- EN: A dense, self-contained fusion of computation and power storage, designed to serve as the central processing unit for a drone. It houses the drone's core logic, operational parameters, and a hidden library of factory-loaded schematics.  Decrypting the core's data logs at a research bench can unlock schematics for a new type of drone, allowing its construction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_DroneCore.description>Плотный автономный узел вычислений и накопления энергии, служащий центральным процессором дрона. В нём хранятся базовая логика дрона, рабочие параметры и скрытая библиотека заводских схем.  Расшифровка журналов данных ядра на исследовательском столе может открыть схемы нового типа дрона, разрешив его строительство.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_DroneCore.description>
+	<!-- EN: drone core -->
+	<VQE_DroneCore.label>ядро дрона</VQE_DroneCore.label>
+	<!-- EN: drone (standby) -->
+	<VQE_DroneStandby.label>дрон (ожидание)</VQE_DroneStandby.label>
+	<!-- EN: Hack to disable nearby dormant drones permanently. -->
+	<VQE_DroneStorageTerminal.comps.CompHackable.notHackedInspectString>Взломать, чтобы навсегда отключить ближайших спящих дронов.</VQE_DroneStorageTerminal.comps.CompHackable.notHackedInspectString>
+	<!-- EN: A drone storage computer terminal. It can be hacked to disable nearby dormant drones permanently.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_DroneStorageTerminal.description>Компьютерный терминал хранения дронов. Его можно взломать, чтобы навсегда отключить ближайших спящих дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_DroneStorageTerminal.description>
+	<!-- EN: drone storage terminal -->
+	<VQE_DroneStorageTerminal.label>терминал хранения дронов</VQE_DroneStorageTerminal.label>
+	<!-- EN: A workbench equipped with advanced machinery and tools for construction of various kinds of drones and drone-related equipment, as well as for disassembling spent drone husks back into primary resources.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_DroneTinkeringBench.description>Верстак с продвинутой техникой и инструментами для строительства различных дронов и сопутствующего оборудования, а также для разборки отработанных остовов дронов обратно в исходные ресурсы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_DroneTinkeringBench.description>
+	<!-- EN: drone tinkering bench -->
+	<VQE_DroneTinkeringBench.label>верстак для сборки дронов</VQE_DroneTinkeringBench.label>
+	<!-- EN: A small antenna mast that establishes a local drone network, enabling nearby drones to operate within its transmission radius.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_DroneTransmitter.description>Небольшая антенная мачта, создающая локальную сеть дронов, позволяя ближайшим дронам работать в радиусе её передачи.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_DroneTransmitter.description>
+	<!-- EN: drone transmitter -->
+	<VQE_DroneTransmitter.label>передатчик дронов</VQE_DroneTransmitter.label>
+	<!-- EN: An automated utility drone designed for agriculture. It patrols growing zones, capable of both harvesting mature crops and sowing new ones, provided the plants do not require a specific growing skill to plant.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_FarmingDrone.description>Автоматический служебный дрон для сельского хозяйства. Он патрулирует зоны выращивания, способный как собирать зрелые культуры, так и сеять новые, если растения не требуют специального навыка выращивания для посадки.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. Для работы им требуется подключение к включённому передатчику дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_FarmingDrone.description>
+	<!-- EN: farming drone -->
+	<VQE_FarmingDrone.label>агродрон</VQE_FarmingDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_FarmingDrone.tools.shell_spike.label>шип корпуса</VQE_FarmingDrone.tools.shell_spike.label>
+	<!-- EN: An automated utility drone equipped with fire suppression systems. It continuously patrols the area, automatically extinguishing small fires it encounters. If a fire escalates beyond its capability, the drone initiates a self-destruct sequence, detonating in a powerful burst of firefoam.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_FirefighterDrone.description>Автоматический служебный дрон с системами пожаротушения. Он непрерывно патрулирует район, автоматически туша встреченные небольшие пожары. Если пожар выходит за его возможности, дрон запускает самоуничтожение, взрываясь мощным выбросом огнегасящей пены.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. Для работы им требуется подключение к включённому передатчику дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_FirefighterDrone.description>
+	<!-- EN: firefighter drone -->
+	<VQE_FirefighterDrone.label>пожарный дрон</VQE_FirefighterDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_FirefighterDrone.tools.shell_spike.label>шип корпуса</VQE_FirefighterDrone.tools.shell_spike.label>
+	<!-- EN: A refined turret with military-grade stabilization, targeting routines, and hardened casing designed to be mounted on a battle drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_Gun_DroneTurret.description>Утончённая турель со стабилизацией военного уровня, процедурами наведения и усиленным корпусом, предназначенная для установки на боевого дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_Gun_DroneTurret.description>
+	<!-- EN: drone turret -->
+	<VQE_Gun_DroneTurret.label>турель дрона</VQE_Gun_DroneTurret.label>
+	<!-- EN: barrel -->
+	<VQE_Gun_DroneTurret.tools.barrel.label>ствол</VQE_Gun_DroneTurret.tools.barrel.label>
+	<!-- EN: drone turret -->
+	<VQE_Gun_DroneTurret.verbs.Verb_Shoot.label>турель дрона</VQE_Gun_DroneTurret.verbs.Verb_Shoot.label>
+	<!-- EN: A single-shot sniper weapon based on an ancient precision rifle design, featuring exceptional range and accuracy at the cost of poor close-range performance.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_Gun_Lance.description>Однозарядное снайперское оружие на основе древнего проекта точной винтовки, с исключительной дальностью и точностью ценой плохой работы на ближнем расстоянии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_Gun_Lance.description>
+	<!-- EN: lance -->
+	<VQE_Gun_Lance.label>копьё</VQE_Gun_Lance.label>
+	<!-- EN: barrel -->
+	<VQE_Gun_Lance.tools.barrel.label>ствол</VQE_Gun_Lance.tools.barrel.label>
+	<!-- EN: lance -->
+	<VQE_Gun_Lance.verbs.Verb_Shoot.label>копьё</VQE_Gun_Lance.verbs.Verb_Shoot.label>
+	<!-- EN: A drone-mounted light machine gun, designed for heavy suppression but with low accuracy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_Gun_Rattlegun.description>Устанавливаемый на дроны лёгкий пулемёт, предназначенный для сильного подавления, но с низкой точностью.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_Gun_Rattlegun.description>
+	<!-- EN: rattlegun -->
+	<VQE_Gun_Rattlegun.label>трещотка</VQE_Gun_Rattlegun.label>
+	<!-- EN: barrel -->
+	<VQE_Gun_Rattlegun.tools.barrel.label>ствол</VQE_Gun_Rattlegun.tools.barrel.label>
+	<!-- EN: rattlegun -->
+	<VQE_Gun_Rattlegun.verbs.Verb_Shoot.label>трещотка</VQE_Gun_Rattlegun.verbs.Verb_Shoot.label>
+	<!-- EN: A single-shot sniper weapon based on an ancient precision rifle design, featuring exceptional range and accuracy at the cost of poor close-range performance.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_Gun_StingrayCannon.description>Однозарядное снайперское оружие на основе древнего проекта точной винтовки, с исключительной дальностью и точностью ценой плохой работы на ближнем расстоянии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_Gun_StingrayCannon.description>
+	<!-- EN: stingray cannon -->
+	<VQE_Gun_StingrayCannon.label>пушка ската</VQE_Gun_StingrayCannon.label>
+	<!-- EN: barrel -->
+	<VQE_Gun_StingrayCannon.tools.barrel.label>ствол</VQE_Gun_StingrayCannon.tools.barrel.label>
+	<!-- EN: stingray cannon -->
+	<VQE_Gun_StingrayCannon.verbs.Verb_Shoot.label>пушка ската</VQE_Gun_StingrayCannon.verbs.Verb_Shoot.label>
+	<!-- EN: A compact medium range automatic gun designed to be mounted on a battle drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_Gun_Stubgun.description>Компактный автоматический ствол средней дальности, предназначенный для установки на боевого дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_Gun_Stubgun.description>
+	<!-- EN: stubgun -->
+	<VQE_Gun_Stubgun.label>короткоствольный автомат</VQE_Gun_Stubgun.label>
+	<!-- EN: barrel -->
+	<VQE_Gun_Stubgun.tools.barrel.label>ствол</VQE_Gun_Stubgun.tools.barrel.label>
+	<!-- EN: stubgun -->
+	<VQE_Gun_Stubgun.verbs.Verb_Shoot.label>короткоствольный автомат</VQE_Gun_Stubgun.verbs.Verb_Shoot.label>
+	<!-- EN: An automated utility drone. It continuously patrols an area, looking for items that need to be hauled to stockpiles. Once an item is found, it will diligently transport it to the designated storage location.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_HaulerDrone.description>Автоматический служебный дрон. Он непрерывно патрулирует район в поисках предметов, которые нужно отнести на склады. Обнаружив предмет, он усердно доставит его в указанное место хранения.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. Для работы им требуется подключение к включённому передатчику дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_HaulerDrone.description>
+	<!-- EN: hauler drone -->
+	<VQE_HaulerDrone.label>дрон-грузчик</VQE_HaulerDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_HaulerDrone.tools.shell_spike.label>шип корпуса</VQE_HaulerDrone.tools.shell_spike.label>
+	<!-- EN: An automated military drone for close-range defense and combat support. The drone is capable of piercing an enemy repeatedly with a long, hardened stinger. While it doesn’t carry the same paralytic as wasp drones, it’s capable of piercing heavy armor and dealing significant damage, while its heavy-duty armor plating allows it to withstand a lot of damage.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_HornetDrone.description>Автоматический военный дрон для ближней обороны и поддержки в бою. Он способен многократно пронзать врага длинным закалённым жалом. Хотя у него нет того же паралитика, что у ос-дронов, он способен пробивать тяжёлую броню и наносить серьёзный урон, а его усиленная броня выдерживает много повреждений.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. Для работы им требуется подключение к включённому передатчику дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_HornetDrone.description>
+	<!-- EN: hornet drone -->
+	<VQE_HornetDrone.label>дрон-шершень</VQE_HornetDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_HornetDrone.tools.shell_spike.label>шип корпуса</VQE_HornetDrone.tools.shell_spike.label>
+	<!-- EN: A broken down mobile turret. The old targeting mechanism still works.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_ImmobilizedTurret.description>Сломанная мобильная турель. Старый механизм наведения всё ещё работает.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_ImmobilizedTurret.description>
+	<!-- EN: immobilized turret -->
+	<VQE_ImmobilizedTurret.label>обездвиженная турель</VQE_ImmobilizedTurret.label>
+	<!-- EN: A broken down mobile turret. The old targeting mechanism still works.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_ImmobilizedTurret_Gun.description>Сломанная мобильная турель. Старый механизм наведения всё ещё работает.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_ImmobilizedTurret_Gun.description>
+	<!-- EN: immobilized turret -->
+	<VQE_ImmobilizedTurret_Gun.label>обездвиженная турель</VQE_ImmobilizedTurret_Gun.label>
+	<!-- EN: immobilized turret -->
+	<VQE_ImmobilizedTurret_Gun.verbs.Verb_Shoot.label>обездвиженная турель</VQE_ImmobilizedTurret_Gun.verbs.Verb_Shoot.label>
+	<!-- EN: Disabled -->
+	<VQE_LongRangeDroneTransmitter.comps.CompHackable.hackedInspectString>Отключён</VQE_LongRangeDroneTransmitter.comps.CompHackable.hackedInspectString>
+	<!-- EN: {HACKER_labelShort} has finished hacking the long range drone transmitter. -->
+	<VQE_LongRangeDroneTransmitter.comps.CompHackable.hackedMessage>{HACKER_labelShort} закончил взлом дальнобойного передатчика дронов.</VQE_LongRangeDroneTransmitter.comps.CompHackable.hackedMessage>
+	<!-- EN: Hack to disable the drone transmitter. -->
+	<VQE_LongRangeDroneTransmitter.comps.CompHackable.notHackedInspectString>Взломать и отключить передатчик дронов.</VQE_LongRangeDroneTransmitter.comps.CompHackable.notHackedInspectString>
+	<!-- EN: A bulky, multi-band antenna array designed to broadcast a drone control signal over an exceptional range. The unit is currently operating, providing operational bandwidth to all nearby drones. It can be temporarily hacked to overload its internal safeguards, rendering it inert and allowing access to its valuable core.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_LongRangeDroneTransmitter.description>Громоздкая многодиапазонная антенная решётка, предназначенная для передачи сигнала управления дронами на исключительное расстояние. Устройство сейчас работает, предоставляя канал связи всем ближайшим дронам. Его можно временно взломать, перегрузив внутренние предохранители, чтобы отключить его и получить доступ к ценному ядру.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_LongRangeDroneTransmitter.description>
+	<!-- EN: long range drone transmitter -->
+	<VQE_LongRangeDroneTransmitter.label>дальнобойный передатчик дронов</VQE_LongRangeDroneTransmitter.label>
+	<!-- EN: A smear of flammable machining fluid.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_MachiningFluid.description>Потёк легковоспламеняющейся машинной жидкости.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_MachiningFluid.description>
+	<!-- EN: machining fluid smear -->
+	<VQE_MachiningFluid.label>потёк машинной жидкости</VQE_MachiningFluid.label>
+	<!-- EN: An automated utility drone. It continuously patrols an area, looking for designated rock to mine. Once rock is found, it will relentlessly drill into it with its large drill.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_MinerDrone.description>Автоматический служебный дрон. Он непрерывно патрулирует район в поисках намеченной для добычи породы. Обнаружив породу, он безжалостно бурит её своим большим буром.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. Для работы им требуется подключение к включённому передатчику дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_MinerDrone.description>
+	<!-- EN: miner drone -->
+	<VQE_MinerDrone.label>горнодобывающий дрон</VQE_MinerDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_MinerDrone.tools.shell_spike.label>шип корпуса</VQE_MinerDrone.tools.shell_spike.label>
+	<!-- EN: An automated utility drone designed primarily for heavy hauling and caravan support. Its large frame and high carrying capacity allow it to transport bulk resources in a caravan.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. Unlike other drones, pack drones don’t require connection to drone transmitters.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_PackDrone.description>Автоматический служебный дрон, предназначенный главным образом для тяжёлой переноски и поддержки караванов. Его большая рама и высокая грузоподъёмность позволяют перевозить объёмные ресурсы в караване.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. В отличие от других дронов, вьючным дронам не требуется подключение к передатчикам дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_PackDrone.description>
+	<!-- EN: pack drone -->
+	<VQE_PackDrone.label>вьючный дрон</VQE_PackDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_PackDrone.tools.shell_spike.label>шип корпуса</VQE_PackDrone.tools.shell_spike.label>
+	<!-- EN: An automated sniper drone purpose-built for medium and long-range engagement. It utilizes a powerful, single-shot lance sniper weapon to dispose of enemies from afar. Its lightweight construction allows for quick repositioning but makes it highly vulnerable to close-range attacks and melee combat.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. Unlike other drones, protolancers don’t require connection to drone transmitters.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_Protolancer.description>Автоматический снайперский дрон, специально созданный для боя на средней и большой дистанции. Он использует мощное однозарядное снайперское копьё, чтобы расправляться с врагами издалека. Лёгкая конструкция позволяет быстро менять позицию, но делает его крайне уязвимым для ближних атак и рукопашного боя.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. В отличие от других дронов, протоланцерам не требуется подключение к передатчикам дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_Protolancer.description>
+	<!-- EN: protolancer -->
+	<VQE_Protolancer.label>протоланцер</VQE_Protolancer.label>
+	<!-- EN: shell spike -->
+	<VQE_Protolancer.tools.shell_spike.label>шип корпуса</VQE_Protolancer.tools.shell_spike.label>
+	<!-- EN: An automated drone designed for close-quarters raiding and heavy suppression. Equipped with a high-capacity rattlegun, its slow, heavily armored frame allows it to stand its ground and saturate an area with continuous fire, suppressing enemy positions.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. Unlike other drones, raider drones don’t require connection to drone transmitters.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_RaiderDrone.description>Автоматический дрон, предназначенный для ближнего боя и сильного подавления. Оснащённый вместительной трещоткой, его медленная сильно бронированная рама позволяет ему стоять насмерть и насыщать район непрерывным огнём, подавляя позиции врага.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. В отличие от других дронов, рейдерским дронам не требуется подключение к передатчикам дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_RaiderDrone.description>
+	<!-- EN: raider drone -->
+	<VQE_RaiderDrone.label>рейдерский дрон</VQE_RaiderDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_RaiderDrone.tools.shell_spike.label>шип корпуса</VQE_RaiderDrone.tools.shell_spike.label>
+	<!-- EN: A massive, battered section of a military drone with extreme combat damage. Though exposed wiring is visible, the valuable drone core remains sealed inside, likely intact and salvageable. If you could extract the drone core, you could decrypt it to unlock a new drone schematic. The drone's incendiary ammunition stash is intact but unstable, and will likely detonate after you do some damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_SalvageableDroneWreck.description>Массивная, избитая секция военного дрона с тяжёлыми боевыми повреждениями. Видна обнажённая проводка, но ценное ядро дрона по-прежнему запечатано внутри, вероятно, целое и пригодное для спасения. Если извлечь ядро дрона, его можно расшифровать и открыть новую схему дрона. Запас зажигательных боеприпасов дрона цел, но нестабилен и, вероятно, детонирует после некоторого повреждения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_SalvageableDroneWreck.description>
+	<!-- EN: salvageable drone wreck -->
+	<VQE_SalvageableDroneWreck.label>годный к спасению остов дрона</VQE_SalvageableDroneWreck.label>
+	<!-- EN: A broken, decommissioned sentry drone. Its fried sensors and failing components cause it to shuffle aimlessly. Despite its derelict state, it will attack any tagrets it sees. Upon taking severe damage, its chassis splits into two smaller, relentless attacking drone units.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_ShufflerDrone.description>Сломанный списанный сторожевой дрон. Его сгоревшие сенсоры и выходящие из строя компоненты заставляют его бесцельно шаркать. Несмотря на заброшенное состояние, он атакует любые цели, которые видит. Получив тяжёлые повреждения, его шасси разделяется на два меньших неутомимых атакующих дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_ShufflerDrone.description>
+	<!-- EN: shuffler drone -->
+	<VQE_ShufflerDrone.label>шаркающий дрон</VQE_ShufflerDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_ShufflerDrone.tools.shell_spike.label>шип корпуса</VQE_ShufflerDrone.tools.shell_spike.label>
+	<!-- EN: An automated heavy assault drone built on a large, armored aerial platform. It is equipped with a powerful, short-range incendiary cannon that fires a blast of superheated gel, causing area-of-effect flame damage.   Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. Unlike other drones, stingray drones don’t require connection to drone transmitters.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_StingrayDrone.description>Автоматический тяжёлый штурмовой дрон на большой бронированной летающей платформе. Он оснащён мощной короткодистанционной зажигательной пушкой, стреляющей перегретым гелем и наносящей урон огнём по площади.   У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. В отличие от других дронов, дронам-скатам не требуется подключение к передатчикам дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_StingrayDrone.description>
+	<!-- EN: stingray drone -->
+	<VQE_StingrayDrone.label>дрон-скат</VQE_StingrayDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_StingrayDrone.tools.shell_spike.label>шип корпуса</VQE_StingrayDrone.tools.shell_spike.label>
+	<!-- EN: Released -->
+	<VQE_TinkererHoldingPlatform.comps.CompHackable.hackedInspectString>Освобождён</VQE_TinkererHoldingPlatform.comps.CompHackable.hackedInspectString>
+	<!-- EN: {HACKER_labelShort} has finished hacking and released the tinkerer. -->
+	<VQE_TinkererHoldingPlatform.comps.CompHackable.hackedMessage>{HACKER_labelShort} закончил взлом и освободил изобретателя.</VQE_TinkererHoldingPlatform.comps.CompHackable.hackedMessage>
+	<!-- EN: Hack to release the tinkerer. -->
+	<VQE_TinkererHoldingPlatform.comps.CompHackable.notHackedInspectString>Взломать, чтобы освободить изобретателя.</VQE_TinkererHoldingPlatform.comps.CompHackable.notHackedInspectString>
+	<!-- EN: A specialized docking and recharge platform used for high-value, non-combat drone like the Tinkerer. Its durable construction is designed to secure and protect the drone. The platform can be destroyed to recover its resources, or it can be hacked to override its security protocols and release the Tinkerer, which will be reprogrammed to immediately join your colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_TinkererHoldingPlatform.description>Специализированная доковочная и зарядная платформа для ценных не боевых дронов, таких как Изобретатель. Прочная конструкция предназначена для фиксации и защиты дрона. Платформу можно уничтожить ради ресурсов либо взломать, чтобы обойти протоколы безопасности и освободить Изобретателя, который будет перепрограммирован и сразу присоединится к вашей колонии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_TinkererHoldingPlatform.description>
+	<!-- EN: tinkerer holding platform -->
+	<VQE_TinkererHoldingPlatform.label>платформа удержания изобретателя</VQE_TinkererHoldingPlatform.label>
+	<!-- EN: An automated military drone designed for static defense. It is equipped with a twin-barrel turret mounted on a heavily armored, treaded platform. Though slow, it can reposition itself when needed.  Drones have a limited lifespan and will begin malfunctioning as they near end-of-life, but can use standby mode to slow component degradation. They require connection to a powered drone transmitter to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_TurretDrone.description>Автоматический военный дрон для статичной обороны. Он оснащён двухствольной турелью на сильно бронированной гусеничной платформе. Хоть он и медлителен, при необходимости он может менять позицию.  У дронов ограниченный срок службы, и по мере приближения к его концу они начинают давать сбои, но режим ожидания помогает замедлить износ компонентов. Для работы им требуется подключение к включённому передатчику дронов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_TurretDrone.description>
+	<!-- EN: turret drone -->
+	<VQE_TurretDrone.label>турельный дрон</VQE_TurretDrone.label>
+	<!-- EN: shell spike -->
+	<VQE_TurretDrone.tools.shell_spike.label>шип корпуса</VQE_TurretDrone.tools.shell_spike.label>
+	<!-- EN: An unfinished drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDrone.description>Незаконченный дрон.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDrone.description>
+	<!-- EN: unfinished drone -->
+	<VQE_UnfinishedDrone.label>незаконченный дрон</VQE_UnfinishedDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_AutobroadcasterDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_AutobroadcasterDrone.description>
+	<!-- EN: deployed broadcaster drone -->
+	<VQE_UnfinishedDroneSpawner_AutobroadcasterDrone.label>развёрнутый вещательный дрон</VQE_UnfinishedDroneSpawner_AutobroadcasterDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_BattleDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_BattleDrone.description>
+	<!-- EN: battle drone -->
+	<VQE_UnfinishedDroneSpawner_BattleDrone.label>боевой дрон</VQE_UnfinishedDroneSpawner_BattleDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_CleanerDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_CleanerDrone.description>
+	<!-- EN: cleaner drone -->
+	<VQE_UnfinishedDroneSpawner_CleanerDrone.label>дрон-уборщик</VQE_UnfinishedDroneSpawner_CleanerDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_FarmingDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_FarmingDrone.description>
+	<!-- EN: farming drone -->
+	<VQE_UnfinishedDroneSpawner_FarmingDrone.label>агродрон</VQE_UnfinishedDroneSpawner_FarmingDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_FirefighterDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_FirefighterDrone.description>
+	<!-- EN: firefighter drone -->
+	<VQE_UnfinishedDroneSpawner_FirefighterDrone.label>пожарный дрон</VQE_UnfinishedDroneSpawner_FirefighterDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_HaulerDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_HaulerDrone.description>
+	<!-- EN: hauler drone -->
+	<VQE_UnfinishedDroneSpawner_HaulerDrone.label>дрон-грузчик</VQE_UnfinishedDroneSpawner_HaulerDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_HornetDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_HornetDrone.description>
+	<!-- EN: hornet drone -->
+	<VQE_UnfinishedDroneSpawner_HornetDrone.label>дрон-шершень</VQE_UnfinishedDroneSpawner_HornetDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_MinerDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_MinerDrone.description>
+	<!-- EN: miner drone -->
+	<VQE_UnfinishedDroneSpawner_MinerDrone.label>горнодобывающий дрон</VQE_UnfinishedDroneSpawner_MinerDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_PackDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_PackDrone.description>
+	<!-- EN: pack drone -->
+	<VQE_UnfinishedDroneSpawner_PackDrone.label>вьючный дрон</VQE_UnfinishedDroneSpawner_PackDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_Protolancer.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_Protolancer.description>
+	<!-- EN: protolancer drone -->
+	<VQE_UnfinishedDroneSpawner_Protolancer.label>протоланцер</VQE_UnfinishedDroneSpawner_Protolancer.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_RaiderDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_RaiderDrone.description>
+	<!-- EN: raider drone -->
+	<VQE_UnfinishedDroneSpawner_RaiderDrone.label>рейдерский дрон</VQE_UnfinishedDroneSpawner_RaiderDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_StingrayDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_StingrayDrone.description>
+	<!-- EN: stingray drone -->
+	<VQE_UnfinishedDroneSpawner_StingrayDrone.label>дрон-скат</VQE_UnfinishedDroneSpawner_StingrayDrone.label>
+	<!-- EN: An unfinished drone. This will deploy into a drone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_UnfinishedDroneSpawner_TurretDrone.description>Незаконченный дрон. Он развёрнётся в дрона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Drone Factory&lt;/color&gt;&lt;/i&gt;</VQE_UnfinishedDroneSpawner_TurretDrone.description>
+	<!-- EN: turret drone -->
+	<VQE_UnfinishedDroneSpawner_TurretDrone.label>турельный дрон</VQE_UnfinishedDroneSpawner_TurretDrone.label>
+</LanguageData>

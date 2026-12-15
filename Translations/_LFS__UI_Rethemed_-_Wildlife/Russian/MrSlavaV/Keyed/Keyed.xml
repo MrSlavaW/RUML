@@ -1,0 +1,895 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Life expectancy -->
+	<UIRethemedWildlife_Age_Expectancy>Ожидаемая продолжительность жизни</UIRethemedWildlife_Age_Expectancy>
+	<!-- EN: How long one of its kind can expect to live. Its age turns from green through yellow and orange to red as it nears and passes this, and each birthday past it is more likely to bring an age-related condition. -->
+	<UIRethemedWildlife_Age_ExpectancyTip>Как долго особь этого вида может прожить. Его возраст меняется от зелёного через жёлтый и оранжевый к красному по мере приближения и прохождения этого значения, и каждый день рождения после него чаще приносит возрастное заболевание.</UIRethemedWildlife_Age_ExpectancyTip>
+	<!-- EN: Oldest -->
+	<UIRethemedWildlife_Age_Oldest>Самый старый</UIRethemedWildlife_Age_Oldest>
+	<!-- EN: Age -->
+	<UIRethemedWildlife_Age_Row>Возраст</UIRethemedWildlife_Age_Row>
+	<!-- EN: {0} young -->
+	<UIRethemedWildlife_Age_YoungCount>{0} молодых</UIRethemedWildlife_Age_YoungCount>
+	<!-- EN: Youngest -->
+	<UIRethemedWildlife_Age_Youngest>Самый молодой</UIRethemedWildlife_Age_Youngest>
+	<!-- EN: {0} animals -->
+	<UIRethemedWildlife_AnimalCount>{0} животных</UIRethemedWildlife_AnimalCount>
+	<!-- EN: Click to clear the selection: Ctrl drops just this one, Shift adds a run. Double-click to go to it, right-click for more. -->
+	<UIRethemedWildlife_AnimalRowPickedTip>Щёлкните, чтобы снять выбор: Ctrl убирает только это, Shift добавляет диапазон. Двойной щелчок — перейти к нему, правый щелчок — больше действий.</UIRethemedWildlife_AnimalRowPickedTip>
+	<!-- EN: Click to select just it: Ctrl adds or drops one, Shift adds a run. Drag over others to select them too. Double-click to go to it, right-click for more. -->
+	<UIRethemedWildlife_AnimalRowTip>Щёлкните, чтобы выбрать только его: Ctrl добавляет или убирает одного, Shift добавляет диапазон. Проведите по другим, чтобы выбрать и их. Двойной щелчок — перейти к нему, правый щелчок — больше действий.</UIRethemedWildlife_AnimalRowTip>
+	<!-- EN: Animals -->
+	<UIRethemedWildlife_Animals>Животные</UIRethemedWildlife_Animals>
+	<!-- EN: None of those selected can be hunted. -->
+	<UIRethemedWildlife_BatchCantHunt>Никого из выбранных нельзя охотить.</UIRethemedWildlife_BatchCantHunt>
+	<!-- EN: None of those selected can be tamed. -->
+	<UIRethemedWildlife_BatchCantTame>Никого из выбранных нельзя приручить.</UIRethemedWildlife_BatchCantTame>
+	<!-- EN: Batch changes -->
+	<UIRethemedWildlife_BatchChanges>Массовые изменения</UIRethemedWildlife_BatchChanges>
+	<!-- EN: Click to open a row that sets the hunt and tame boxes for everyone selected. -->
+	<UIRethemedWildlife_BatchFoldedTip>Щёлкните, чтобы открыть строку, которая устанавливает рамки охоты и приручения для всех выбранных.</UIRethemedWildlife_BatchFoldedTip>
+	<!-- EN: {0} can't be hunted, so they stay as they are. -->
+	<UIRethemedWildlife_BatchHuntSome>{0} нельзя охотить, поэтому они остаются как есть.</UIRethemedWildlife_BatchHuntSome>
+	<!-- EN: {0} of the {1} selected that can be hunted are marked. Click to mark or unmark them all. -->
+	<UIRethemedWildlife_BatchHuntTip>Отмечено {0} из выбранных {1}, которых можно охотить. Щёлкните, чтобы отметить или снять отметку со всех.</UIRethemedWildlife_BatchHuntTip>
+	<!-- EN: Those selected differ here. -->
+	<UIRethemedWildlife_BatchMixedTip>Выбранные различаются здесь.</UIRethemedWildlife_BatchMixedTip>
+	<!-- EN: Select animals to change them together -->
+	<UIRethemedWildlife_BatchNonePicked>Выберите животных, чтобы изменить их вместе</UIRethemedWildlife_BatchNonePicked>
+	<!-- EN: Click to give each animal a checkbox and put Batch changes under the list, to mark many animals together. -->
+	<UIRethemedWildlife_BatchOffTip>Щёлкните, чтобы дать каждому животному флажок и поместить «Массовые изменения» под список, чтобы отмечать многих животных вместе.</UIRethemedWildlife_BatchOffTip>
+	<!-- EN: Each animal has a checkbox to select it, and Batch changes under the list marks those selected together. Click to turn it off. -->
+	<UIRethemedWildlife_BatchOnTip>У каждого животного есть флажок для выбора, а «Массовые изменения» под списком отмечают выбранных вместе. Щёлкните, чтобы выключить.</UIRethemedWildlife_BatchOnTip>
+	<!-- EN: Click to fold the row away. The buttons still change those selected. -->
+	<UIRethemedWildlife_BatchOpenTip>Щёлкните, чтобы свернуть строку. Кнопки всё ещё изменяют выбранных.</UIRethemedWildlife_BatchOpenTip>
+	<!-- EN: {0} selected -->
+	<UIRethemedWildlife_BatchPicked>Выбрано: {0}</UIRethemedWildlife_BatchPicked>
+	<!-- EN: Set for all {0} -->
+	<UIRethemedWildlife_BatchRow>Установить для всех {0}</UIRethemedWildlife_BatchRow>
+	<!-- EN: Click a hunt or tame box here to mark or unmark every animal selected. They're of several kinds, so the other cells show what they share, or a dash where they differ. -->
+	<UIRethemedWildlife_BatchRowKindsTip>Щёлкните по рамке охоты или приручения здесь, чтобы отметить или снять отметку со всех выбранных животных. Они нескольких видов, поэтому остальные ячейки показывают, что у них общее, или прочерк там, где они различаются.</UIRethemedWildlife_BatchRowKindsTip>
+	<!-- EN: Click a hunt or tame box here to mark or unmark every animal selected. The other cells show what their kind's card says of just them. -->
+	<UIRethemedWildlife_BatchRowTip>Щёлкните по рамке охоты или приручения здесь, чтобы отметить или снять отметку со всех выбранных животных. Остальные ячейки показывают, что говорит о них карточка их вида.</UIRethemedWildlife_BatchRowTip>
+	<!-- EN: {0} can't be tamed, so they stay as they are. -->
+	<UIRethemedWildlife_BatchTameSome>{0} нельзя приручить, поэтому они остаются как есть.</UIRethemedWildlife_BatchTameSome>
+	<!-- EN: {0} of the {1} selected that can be tamed are marked. Click to mark or unmark them all. -->
+	<UIRethemedWildlife_BatchTameTip>Отмечено {0} из выбранных {1}, которых можно приручить. Щёлкните, чтобы отметить или снять отметку со всех.</UIRethemedWildlife_BatchTameTip>
+	<!-- EN: Clear marks ({0}) -->
+	<UIRethemedWildlife_Batch_Clear>Снять отметки ({0})</UIRethemedWildlife_Batch_Clear>
+	<!-- EN: Clear the hunting and taming marks on {0} animals? The marks you set on them will be lost. -->
+	<UIRethemedWildlife_Batch_ClearConfirm>Снять отметки охоты и приручения у {0} животных? Установленные вами отметки будут потеряны.</UIRethemedWildlife_Batch_ClearConfirm>
+	<!-- EN: None of those selected are marked. -->
+	<UIRethemedWildlife_Batch_ClearNone>Никого из выбранных не отмечено.</UIRethemedWildlife_Batch_ClearNone>
+	<!-- EN: Stops hunting and taming those selected. Marked now: {0}. -->
+	<UIRethemedWildlife_Batch_ClearTip>Прекращает охоту и приручение выбранных. Сейчас отмечено: {0}.</UIRethemedWildlife_Batch_ClearTip>
+	<!-- EN: Hunt ({0}) -->
+	<UIRethemedWildlife_Batch_Hunt>Охота ({0})</UIRethemedWildlife_Batch_Hunt>
+	<!-- EN: Every animal selected that can be hunted is marked already. -->
+	<UIRethemedWildlife_Batch_HuntDone>Каждое выбранное животное, которое можно охотить, уже отмечено.</UIRethemedWildlife_Batch_HuntDone>
+	<!-- EN: Marks those selected for hunting. Not marked yet: {0}. -->
+	<UIRethemedWildlife_Batch_HuntTip>Отмечает выбранных для охоты. Ещё не отмечено: {0}.</UIRethemedWildlife_Batch_HuntTip>
+	<!-- EN: Tame ({0}) -->
+	<UIRethemedWildlife_Batch_Tame>Приручение ({0})</UIRethemedWildlife_Batch_Tame>
+	<!-- EN: Every animal selected that can be tamed is marked already. -->
+	<UIRethemedWildlife_Batch_TameDone>Каждое выбранное животное, которое можно приручить, уже отмечено.</UIRethemedWildlife_Batch_TameDone>
+	<!-- EN: Marks those selected for taming, where they can be tamed. Not marked yet: {0}. -->
+	<UIRethemedWildlife_Batch_TameTip>Отмечает выбранных для приручения, где их можно приручить. Ещё не отмечено: {0}.</UIRethemedWildlife_Batch_TameTip>
+	<!-- EN: Can't be hunted. -->
+	<UIRethemedWildlife_CantHunt>Нельзя охотить.</UIRethemedWildlife_CantHunt>
+	<!-- EN: Can't be tamed. -->
+	<UIRethemedWildlife_CantTame>Нельзя приручить.</UIRethemedWildlife_CantTame>
+	<!-- EN: Can't tame -->
+	<UIRethemedWildlife_CantTameShort>Нельзя приручить</UIRethemedWildlife_CantTameShort>
+	<!-- EN: Any -->
+	<UIRethemedWildlife_CardAny>Любое</UIRethemedWildlife_CardAny>
+	<!-- EN: Has at least one of these. -->
+	<UIRethemedWildlife_CardAnyTip>Имеет хотя бы одно из этих.</UIRethemedWildlife_CardAnyTip>
+	<!-- EN: +{0} -->
+	<UIRethemedWildlife_CardMore>+{0}</UIRethemedWildlife_CardMore>
+	<!-- EN: {0} more -->
+	<UIRethemedWildlife_CardMoreTitle>Ещё {0}</UIRethemedWildlife_CardMoreTitle>
+	<!-- EN: {0} of {1} -->
+	<UIRethemedWildlife_CardSummary>{0} из {1}</UIRethemedWildlife_CardSummary>
+	<!-- EN: Age -->
+	<UIRethemedWildlife_Card_Age>Возраст</UIRethemedWildlife_Card_Age>
+	<!-- EN: Butchered, each -->
+	<UIRethemedWildlife_Card_Butcher>При разделке, каждое</UIRethemedWildlife_Card_Butcher>
+	<!-- EN: Butchered, all -->
+	<UIRethemedWildlife_Card_ButcherAll>При разделке, все</UIRethemedWildlife_Card_ButcherAll>
+	<!-- EN: Danger -->
+	<UIRethemedWildlife_Card_Danger>Опасность</UIRethemedWildlife_Card_Danger>
+	<!-- EN: Selected -->
+	<UIRethemedWildlife_Card_Picked>Выбрано</UIRethemedWildlife_Card_Picked>
+	<!-- EN: Once tamed -->
+	<UIRethemedWildlife_Card_Tamed>После приручения</UIRethemedWildlife_Card_Tamed>
+	<!-- EN: Hunting and taming -->
+	<UIRethemedWildlife_Card_Who>Охота и приручение</UIRethemedWildlife_Card_Who>
+	<!-- EN: Clear selection -->
+	<UIRethemedWildlife_ClearPicked>Снять выбор</UIRethemedWildlife_ClearPicked>
+	<!-- EN: Select no animals. -->
+	<UIRethemedWildlife_ClearPickedTip>Не выбирать животных.</UIRethemedWildlife_ClearPickedTip>
+	<!-- EN: Age -->
+	<UIRethemedWildlife_Col_Age>Возраст</UIRethemedWildlife_Col_Age>
+	<!-- EN: {0}–{1} -->
+	<UIRethemedWildlife_Col_AgeRange>{0}–{1}</UIRethemedWildlife_Col_AgeRange>
+	<!-- EN: The youngest is {0}, the oldest {1}. -->
+	<UIRethemedWildlife_Col_AgeRangeTip>Самый молодой — {0}, самый старый — {1}.</UIRethemedWildlife_Col_AgeRangeTip>
+	<!-- EN: How old each animal is. The kind's card shows the youngest and the oldest. -->
+	<UIRethemedWildlife_Col_AgeTip>Сколько лет каждому животному. Карточка вида показывает самого молодого и самого старого.</UIRethemedWildlife_Col_AgeTip>
+	<!-- EN: Animal -->
+	<UIRethemedWildlife_Col_Animal>Животное</UIRethemedWildlife_Col_Animal>
+	<!-- EN: The kind of animal, how many are shown, and their sexes, young, pregnancies and whether they hunt. -->
+	<UIRethemedWildlife_Col_AnimalTip>Вид животного, сколько показано, а также их пол, молодняк, беременности и охотятся ли они.</UIRethemedWildlife_Col_AnimalTip>
+	<!-- EN: Body size -->
+	<UIRethemedWildlife_Col_BodySize>Размер тела</UIRethemedWildlife_Col_BodySize>
+	<!-- EN: How big a grown one is next to a human (1). A young animal shows its own size on its row. -->
+	<UIRethemedWildlife_Col_BodySizeTip>Насколько выросшее больше человека (1). Молодое животное показывает собственный размер в своей строке.</UIRethemedWildlife_Col_BodySizeTip>
+	<!-- EN: {0}, a tag for each one an animal has. Green helps and yellow hurts. The kind's card shows how many have each. -->
+	<UIRethemedWildlife_Col_CardTip>{0}, метка для каждого, что есть у животного. Зелёный помогает, жёлтый вредит. Карточка вида показывает, сколько имеют каждое.</UIRethemedWildlife_Col_CardTip>
+	<!-- EN: Combat power -->
+	<UIRethemedWildlife_Col_CombatPower>Боевая мощь</UIRethemedWildlife_Col_CombatPower>
+	<!-- EN: How strong it is in a fight: red from where an animal that fights back counts as Dangerous. -->
+	<UIRethemedWildlife_Col_CombatPowerTip>Насколько сильно оно в бою: красный цвет от места, где сопротивляющееся животное считается Опасным.</UIRethemedWildlife_Col_CombatPowerTip>
+	<!-- EN: Taming skill -->
+	<UIRethemedWildlife_Col_Handling>Навык приручения</UIRethemedWildlife_Col_Handling>
+	<!-- EN: Your best tamer on this map has Animals {0}. -->
+	<UIRethemedWildlife_Col_HandlingBest>Ваш лучший укротитель на этой карте имеет навык «Работа с животными» {0}.</UIRethemedWildlife_Col_HandlingBest>
+	<!-- EN: No colonist on this map does Handling work. -->
+	<UIRethemedWildlife_Col_HandlingNoTamer>Ни один колонист на этой карте не выполняет работу «Обращение с животными».</UIRethemedWildlife_Col_HandlingNoTamer>
+	<!-- EN: The Animals skill a colonist needs to tame or train it: green when your best tamer has it, yellow when they have it for only some of the kind, red when for none. -->
+	<UIRethemedWildlife_Col_HandlingTip>Навык «Работа с животными», нужный колонисту для приручения или обучения: зелёный, когда у вашего лучшего укротителя он есть, жёлтый, когда он есть только для некоторых из вида, красный — ни для кого.</UIRethemedWildlife_Col_HandlingTip>
+	<!-- EN: Health -->
+	<UIRethemedWildlife_Col_Health>Здоровье</UIRethemedWildlife_Col_Health>
+	<!-- EN: Their health on average. -->
+	<UIRethemedWildlife_Col_HealthAverageTip>Их здоровье в среднем.</UIRethemedWildlife_Col_HealthAverageTip>
+	<!-- EN: How healthy each animal is. The kind's card shows them on average. -->
+	<UIRethemedWildlife_Col_HealthTip>Насколько здорово каждое животное. Карточка вида показывает их в среднем.</UIRethemedWildlife_Col_HealthTip>
+	<!-- EN: Hunt. Click a kind's box to mark (or unmark) all of it shown. Hold and drag down the boxes to mark or unmark each one you pass. -->
+	<UIRethemedWildlife_Col_HuntTip>Охота. Щёлкните по рамке вида, чтобы отметить (или снять отметку) всех показанных. Удерживайте и ведите вниз по рамкам, чтобы отметить или снять отметку с каждого пройденного.</UIRethemedWildlife_Col_HuntTip>
+	<!-- EN: Leather -->
+	<UIRethemedWildlife_Col_Leather>Кожа</UIRethemedWildlife_Col_Leather>
+	<!-- EN: Leather from one, butchered (the total for all shown below). -->
+	<UIRethemedWildlife_Col_LeatherTip>Кожа от одного при разделке (общее для всех показанных ниже).</UIRethemedWildlife_Col_LeatherTip>
+	<!-- EN: Meat -->
+	<UIRethemedWildlife_Col_Meat>Мясо</UIRethemedWildlife_Col_Meat>
+	<!-- EN: Meat from one, butchered (the total for all shown below). -->
+	<UIRethemedWildlife_Col_MeatTip>Мясо от одного при разделке (общее для всех показанных ниже).</UIRethemedWildlife_Col_MeatTip>
+	<!-- EN: Products -->
+	<UIRethemedWildlife_Col_Products>Продукты</UIRethemedWildlife_Col_Products>
+	<!-- EN: What it gives alive once tamed (milk, wool, eggs and the like), and what that's all worth a day. -->
+	<UIRethemedWildlife_Col_ProductsTip>Что оно даёт живым после приручения (молоко, шерсть, яйца и подобное) и сколько всё это стоит в день.</UIRethemedWildlife_Col_ProductsTip>
+	<!-- EN: Sex -->
+	<UIRethemedWildlife_Col_Sex>Пол</UIRethemedWildlife_Col_Sex>
+	<!-- EN: {0} male, {1} female. -->
+	<UIRethemedWildlife_Col_SexCountTip>{0} самцов, {1} самок.</UIRethemedWildlife_Col_SexCountTip>
+	<!-- EN: Male or female. A kind's card counts each. -->
+	<UIRethemedWildlife_Col_SexTip>Самец или самка. Карточка вида подсчитывает каждого.</UIRethemedWildlife_Col_SexTip>
+	<!-- EN: Speed -->
+	<UIRethemedWildlife_Col_Speed>Скорость</UIRethemedWildlife_Col_Speed>
+	<!-- EN: How fast a grown one moves. An animal slower or faster than that (young, hurt) shows its own speed on its row. -->
+	<UIRethemedWildlife_Col_SpeedTip>Насколько быстро движется выросшее. Животное медленнее или быстрее этого (молодое, раненое) показывает собственную скорость в своей строке.</UIRethemedWildlife_Col_SpeedTip>
+	<!-- EN: Tame chance -->
+	<UIRethemedWildlife_Col_TameChance>Шанс приручения</UIRethemedWildlife_Col_TameChance>
+	<!-- EN: The chance each attempt to tame it succeeds, with your best tamer for it. It's that tamer's own chance, lowered for a wilder animal. -->
+	<UIRethemedWildlife_Col_TameChanceTip>Шанс успешной каждой попытки приручить его с вашим лучшим укротителем для него. Это собственный шанс этого укротителя, сниженный для более дикого животного.</UIRethemedWildlife_Col_TameChanceTip>
+	<!-- EN: Tame. Click a kind's box to mark (or unmark) all of it shown. Hold and drag down the boxes to mark or unmark each one you pass. -->
+	<UIRethemedWildlife_Col_TameTip>Приручение. Щёлкните по рамке вида, чтобы отметить (или снять отметку) всех показанных. Удерживайте и ведите вниз по рамкам, чтобы отметить или снять отметку с каждого пройденного.</UIRethemedWildlife_Col_TameTip>
+	<!-- EN: Threat -->
+	<UIRethemedWildlife_Col_Threat>Угроза</UIRethemedWildlife_Col_Threat>
+	<!-- EN: How much trouble it is to hunt: a green leaf for Passive, a yellow eye for Wary, an orange warning sign for Aggressive, a red skull for Dangerous. Beside it, the sword is the chance it turns on its hunter when harmed, and the hand the chance it turns on its tamer when a taming fails; each shows only when there is a chance. -->
+	<UIRethemedWildlife_Col_ThreatTip>Насколько трудно его охотить: зелёный лист — Пассивное, жёлтый глаз — Осторожное, оранжевый знак предупреждения — Агрессивное, красный череп — Опасное. Рядом меч — шанс наброситься на охотника при ранении, а рука — шанс наброситься на укротителя при неудачном приручении; каждый показывается только при наличии шанса.</UIRethemedWildlife_Col_ThreatTip>
+	<!-- EN: Training -->
+	<UIRethemedWildlife_Col_Trainability>Обучение</UIRethemedWildlife_Col_Trainability>
+	<!-- EN: How far it can be trained once tamed: none, intermediate or advanced, or a level a mod adds. -->
+	<UIRethemedWildlife_Col_TrainabilityTip>Насколько далеко его можно обучить после приручения: никак, средний или продвинутый уровень либо уровень, добавленный модом.</UIRethemedWildlife_Col_TrainabilityTip>
+	<!-- EN: Value -->
+	<UIRethemedWildlife_Col_Value>Ценность</UIRethemedWildlife_Col_Value>
+	<!-- EN: What one is worth butchered, in silver: its meat, leather and anything else it drops (the total for all shown on the right). The bar compares it with the best paying animal shown. -->
+	<UIRethemedWildlife_Col_ValueTip>Сколько одно стоит при разделке в серебре: его мясо, кожа и всё остальное, что оно даёт (общее для всех показанных справа). Полоса сравнивает его с самым прибыльным показанным животным.</UIRethemedWildlife_Col_ValueTip>
+	<!-- EN: Wildness -->
+	<UIRethemedWildlife_Col_Wildness>Дикость</UIRethemedWildlife_Col_Wildness>
+	<!-- EN: How hard it is to tame and train, green for easy through to red. Faint where it can't be tamed. -->
+	<UIRethemedWildlife_Col_WildnessTip>Насколько трудно приручить и обучить, от зелёного для лёгкого до красного. Бледно, где приручить нельзя.</UIRethemedWildlife_Col_WildnessTip>
+	<!-- EN: Columns -->
+	<UIRethemedWildlife_Columns>Столбцы</UIRethemedWildlife_Columns>
+	<!-- EN: The animal list's columns, left to right after the animal's name. Drag a row by its handle, or use the arrows, to move a column; the eye shows or hides it. The list starts with the columns it has always had, and the rest are here to add. Changes show in the tab at once. -->
+	<UIRethemedWildlife_ColumnsHint>Столбцы списка животных слева направо после имени животного. Перетащите строку за ручку или используйте стрелки, чтобы переместить столбец; глаз показывает или скрывает его. Список начинается со столбцов, которые у него всегда были, а остальные здесь можно добавить. Изменения сразу видны на вкладке.</UIRethemedWildlife_ColumnsHint>
+	<!-- EN: The animal list's columns: which show, and in what order. -->
+	<UIRethemedWildlife_ColumnsPageTip>Столбцы списка животных: какие показываются и в каком порядке.</UIRethemedWildlife_ColumnsPageTip>
+	<!-- EN: Details -->
+	<UIRethemedWildlife_Details>Детали</UIRethemedWildlife_Details>
+	<!-- EN: The details' parts, after the header with the kind's name and threat, which always shows: top to bottom in the column at the side, left to right in the strip at the top. Drag a row by its handle, or use the arrows, to move a part; the eye shows or hides it. In the strip the description sits in the header, under the picture, wherever it is here. Changes show in the tab at once. -->
+	<UIRethemedWildlife_DetailsLayoutHint>Части деталей после заголовка с именем и угрозой вида, который всегда показывается: сверху вниз в колонке сбоку, слева направо в полосе сверху. Перетащите строку за ручку или используйте стрелки, чтобы переместить часть; глаз показывает или скрывает её. В полосе описание находится в заголовке под картинкой, где бы оно ни было здесь. Изменения сразу видны на вкладке.</UIRethemedWildlife_DetailsLayoutHint>
+	<!-- EN: The details' parts: which show, and in what order. -->
+	<UIRethemedWildlife_DetailsPageTip>Части деталей: какие показываются и в каком порядке.</UIRethemedWildlife_DetailsPageTip>
+	<!-- EN: {0} x{1} -->
+	<UIRethemedWildlife_EntryCount>{0} ×{1}</UIRethemedWildlife_EntryCount>
+	<!-- EN: {0} of these {1} have it. -->
+	<UIRethemedWildlife_EntryHave>У {0} из этих {1} это есть.</UIRethemedWildlife_EntryHave>
+	<!-- EN: {0} every {1} days -->
+	<UIRethemedWildlife_Every>{0} каждые {1} дн.</UIRethemedWildlife_Every>
+	<!-- EN: {0} on -->
+	<UIRethemedWildlife_FilterGroupOn>Включено: {0}</UIRethemedWildlife_FilterGroupOn>
+	<!-- EN: {0} of its filters are on. -->
+	<UIRethemedWildlife_FilterGroupOnTip>Включено фильтров: {0}.</UIRethemedWildlife_FilterGroupOnTip>
+	<!-- EN: Click to fold or open. It stays that way. -->
+	<UIRethemedWildlife_FilterGroupTip>Щёлкните, чтобы свернуть или развернуть. Так и останется.</UIRethemedWildlife_FilterGroupTip>
+	<!-- EN: Filters -->
+	<UIRethemedWildlife_Filters>Фильтры</UIRethemedWildlife_Filters>
+	<!-- EN: {0} of {1} animals shown. Click to open -->
+	<UIRethemedWildlife_FoldedFiltersTip>Показано животных: {0} из {1}. Щёлкните, чтобы открыть</UIRethemedWildlife_FoldedFiltersTip>
+	<!-- EN: Revenge -->
+	<UIRethemedWildlife_Gauge_Revenge>Месть</UIRethemedWildlife_Gauge_Revenge>
+	<!-- EN: Tame fail -->
+	<UIRethemedWildlife_Gauge_TameRevenge>Неудачное приручение</UIRethemedWildlife_Gauge_TameRevenge>
+	<!-- EN: {0} ({1} each): {2} -->
+	<UIRethemedWildlife_GivesLine>{0} (по {1}): {2}</UIRethemedWildlife_GivesLine>
+	<!-- EN: No animal on this map gives any. -->
+	<UIRethemedWildlife_GivesNone>Ни одно животное на этой карте ничего из этого не даёт.</UIRethemedWildlife_GivesNone>
+	<!-- EN: Eggs -->
+	<UIRethemedWildlife_Gives_Eggs>Яйца</UIRethemedWildlife_Gives_Eggs>
+	<!-- EN: Lays eggs once tamed. -->
+	<UIRethemedWildlife_Gives_EggsTip>Несёт яйца после приручения.</UIRethemedWildlife_Gives_EggsTip>
+	<!-- EN: Tusks &amp; horns -->
+	<UIRethemedWildlife_Gives_Ivory>Бивни и рога</UIRethemedWildlife_Gives_Ivory>
+	<!-- EN: Drops something extra when butchered, such as tusks or a horn. -->
+	<UIRethemedWildlife_Gives_IvoryTip>Даёт что-то дополнительное при разделке, например бивни или рог.</UIRethemedWildlife_Gives_IvoryTip>
+	<!-- EN: Leather -->
+	<UIRethemedWildlife_Gives_Leather>Кожа</UIRethemedWildlife_Gives_Leather>
+	<!-- EN: Drops leather or fur when butchered. -->
+	<UIRethemedWildlife_Gives_LeatherTip>Даёт кожу или мех при разделке.</UIRethemedWildlife_Gives_LeatherTip>
+	<!-- EN: Milk -->
+	<UIRethemedWildlife_Gives_Milk>Молоко</UIRethemedWildlife_Gives_Milk>
+	<!-- EN: Can be milked once tamed. -->
+	<UIRethemedWildlife_Gives_MilkTip>Можно доить после приручения.</UIRethemedWildlife_Gives_MilkTip>
+	<!-- EN: Other -->
+	<UIRethemedWildlife_Gives_Other>Прочее</UIRethemedWildlife_Gives_Other>
+	<!-- EN: Gives something else once tamed, such as a boomalope's chemfuel. -->
+	<UIRethemedWildlife_Gives_OtherTip>Даёт что-то ещё после приручения, например химическое топливо бумалупа.</UIRethemedWildlife_Gives_OtherTip>
+	<!-- EN: Wool -->
+	<UIRethemedWildlife_Gives_Wool>Шерсть</UIRethemedWildlife_Gives_Wool>
+	<!-- EN: Can be shorn for wool once tamed. -->
+	<UIRethemedWildlife_Gives_WoolTip>Можно постричь ради шерсти после приручения.</UIRethemedWildlife_Gives_WoolTip>
+	<!-- EN: Yields -->
+	<UIRethemedWildlife_Group_Gives>Добыча</UIRethemedWildlife_Group_Gives>
+	<!-- EN: Marked -->
+	<UIRethemedWildlife_Group_Marked>Отмеченные</UIRethemedWildlife_Group_Marked>
+	<!-- EN: Sex -->
+	<UIRethemedWildlife_Group_Sex>Пол</UIRethemedWildlife_Group_Sex>
+	<!-- EN: Animals skill to tame -->
+	<UIRethemedWildlife_Group_TameSkill>Навык «Работа с животными» для приручения</UIRethemedWildlife_Group_TameSkill>
+	<!-- EN: Threat -->
+	<UIRethemedWildlife_Group_Threat>Угроза</UIRethemedWildlife_Group_Threat>
+	<!-- EN: Training -->
+	<UIRethemedWildlife_Group_Training>Обучение</UIRethemedWildlife_Group_Training>
+	<!-- EN: Traits -->
+	<UIRethemedWildlife_Group_Traits>Черты</UIRethemedWildlife_Group_Traits>
+	<!-- EN: Group by kind -->
+	<UIRethemedWildlife_Grouped>Группировать по виду</UIRethemedWildlife_Grouped>
+	<!-- EN: One long list of every animal. Click to group them under a card for each kind. -->
+	<UIRethemedWildlife_GroupedOffTip>Один длинный список всех животных. Щёлкните, чтобы сгруппировать их под карточкой каждого вида.</UIRethemedWildlife_GroupedOffTip>
+	<!-- EN: The animals sit under a card for each kind. Click for one long list of every animal. -->
+	<UIRethemedWildlife_GroupedOnTip>Животные находятся под карточкой каждого вида. Щёлкните для одного длинного списка всех животных.</UIRethemedWildlife_GroupedOnTip>
+	<!-- EN: At most -->
+	<UIRethemedWildlife_HandlingLimit>Не более</UIRethemedWildlife_HandlingLimit>
+	<!-- EN: Show only animals needing no more than this Animals skill to tame. Wilder animals need more. -->
+	<UIRethemedWildlife_HandlingLimitTip>Показывать только животных, которым для приручения требуется не более этого навыка «Работа с животными». Более диким нужно больше.</UIRethemedWildlife_HandlingLimitTip>
+	<!-- EN: Health: {0} -->
+	<UIRethemedWildlife_Health>Здоровье: {0}</UIRethemedWildlife_Health>
+	<!-- EN: Help -->
+	<UIRethemedWildlife_Help>Справка</UIRethemedWildlife_Help>
+	<!-- EN: Every click, key and mark in the tab, explained. -->
+	<UIRethemedWildlife_HelpTip>Каждый щелчок, клавиша и отметка на вкладке объяснены.</UIRethemedWildlife_HelpTip>
+	<!-- EN: Wildlife tab help -->
+	<UIRethemedWildlife_HelpTitle>Справка по вкладке «Дикая природа»</UIRethemedWildlife_HelpTitle>
+	<!-- EN: Age tag -->
+	<UIRethemedWildlife_Help_AgeTag>Метка возраста</UIRethemedWildlife_Help_AgeTag>
+	<!-- EN: Where it is in its life, from teal while young to red past its life expectancy. Hover for more. -->
+	<UIRethemedWildlife_Help_AgeTagDoes>Где оно в своей жизни, от бирюзовой в молодости до красной после ожидаемой продолжительности жизни. Наведите для подробностей.</UIRethemedWildlife_Help_AgeTagDoes>
+	<!-- EN: Clear marks for several -->
+	<UIRethemedWildlife_Help_BatchAsk>Снятие отметок для нескольких</UIRethemedWildlife_Help_BatchAsk>
+	<!-- EN: Asks first. -->
+	<UIRethemedWildlife_Help_BatchAskDoes>Сначала спрашивает.</UIRethemedWildlife_Help_BatchAskDoes>
+	<!-- EN: Reset button -->
+	<UIRethemedWildlife_Help_BatchClear>Кнопка сброса</UIRethemedWildlife_Help_BatchClear>
+	<!-- EN: Clears the selection. -->
+	<UIRethemedWildlife_Help_BatchClearDoes>Снимает выбор.</UIRethemedWildlife_Help_BatchClearDoes>
+	<!-- EN: Dash in its row -->
+	<UIRethemedWildlife_Help_BatchDash>Тире в его строке</UIRethemedWildlife_Help_BatchDash>
+	<!-- EN: Those selected differ there, as they're of several kinds. -->
+	<UIRethemedWildlife_Help_BatchDashDoes>Выбранные различаются здесь, поскольку они нескольких видов.</UIRethemedWildlife_Help_BatchDashDoes>
+	<!-- EN: Click its heading -->
+	<UIRethemedWildlife_Help_BatchFold>Щёлкните его заголовок</UIRethemedWildlife_Help_BatchFold>
+	<!-- EN: Folds the row away, or opens it. -->
+	<UIRethemedWildlife_Help_BatchFoldDoes>Сворачивает строку или открывает её.</UIRethemedWildlife_Help_BatchFoldDoes>
+	<!-- EN: Its heading's buttons -->
+	<UIRethemedWildlife_Help_BatchHeading>Кнопки его заголовка</UIRethemedWildlife_Help_BatchHeading>
+	<!-- EN: Choose who may tame or hunt those selected, mark them to hunt or tame, or clear their marks. -->
+	<UIRethemedWildlife_Help_BatchHeadingDoes>Выберите, кто может приручать или охотить выбранных, отметьте их для охоты или приручения или снимите их отметки.</UIRethemedWildlife_Help_BatchHeadingDoes>
+	<!-- EN: An animal's own boxes -->
+	<UIRethemedWildlife_Help_BatchOwn>Собственные рамки животного</UIRethemedWildlife_Help_BatchOwn>
+	<!-- EN: Only ever change that animal. -->
+	<UIRethemedWildlife_Help_BatchOwnDoes>Меняют только это животное.</UIRethemedWildlife_Help_BatchOwnDoes>
+	<!-- EN: Box partly lit -->
+	<UIRethemedWildlife_Help_BatchPartial>Рамка частично подсвечена</UIRethemedWildlife_Help_BatchPartial>
+	<!-- EN: Some of those selected are marked, but not all. -->
+	<UIRethemedWildlife_Help_BatchPartialDoes>Некоторые из выбранных отмечены, но не все.</UIRethemedWildlife_Help_BatchPartialDoes>
+	<!-- EN: Select all -->
+	<UIRethemedWildlife_Help_BatchPickAll>Выбрать всех</UIRethemedWildlife_Help_BatchPickAll>
+	<!-- EN: With none selected, selects every animal shown. Filter the list first to choose which. -->
+	<UIRethemedWildlife_Help_BatchPickAllDoes>Когда никто не выбран, выбирает каждое показанное животное. Сначала отфильтруйте список, чтобы выбрать, какие именно.</UIRethemedWildlife_Help_BatchPickAllDoes>
+	<!-- EN: Its row's boxes -->
+	<UIRethemedWildlife_Help_BatchRow>Рамки его строки</UIRethemedWildlife_Help_BatchRow>
+	<!-- EN: Mark or unmark every animal selected that can be hunted or tamed. -->
+	<UIRethemedWildlife_Help_BatchRowDoes>Отмечает или снимает отметку со всех выбранных животных, которых можно охотить или приручить.</UIRethemedWildlife_Help_BatchRowDoes>
+	<!-- EN: Switch by the list's name -->
+	<UIRethemedWildlife_Help_BatchSwitch>Переключатель у имени списка</UIRethemedWildlife_Help_BatchSwitch>
+	<!-- EN: Turns the checkboxes and Batch changes on or off. -->
+	<UIRethemedWildlife_Help_BatchSwitchDoes>Включает или выключает флажки и «Массовые изменения».</UIRethemedWildlife_Help_BatchSwitchDoes>
+	<!-- EN: Gallery card corners -->
+	<UIRethemedWildlife_Help_CardCorners>Углы карточек галереи</UIRethemedWildlife_Help_CardCorners>
+	<!-- EN: Its sex at the top left. Its threat and pregnancy at the top right. -->
+	<UIRethemedWildlife_Help_CardCornersDoes>Его пол в левом верхнем углу. Его угроза и беременность — в правом верхнем.</UIRethemedWildlife_Help_CardCornersDoes>
+	<!-- EN: Sword and hand by a threat -->
+	<UIRethemedWildlife_Help_Chances>Меч и рука у угрозы</UIRethemedWildlife_Help_Chances>
+	<!-- EN: The sword is the chance it turns on its hunter when harmed. The hand is the chance it turns on its tamer when a taming fails. -->
+	<UIRethemedWildlife_Help_ChancesDoes>Меч — шанс, что оно набросится на охотника при ранении. Рука — шанс, что оно набросится на укротителя при неудачном приручении.</UIRethemedWildlife_Help_ChancesDoes>
+	<!-- EN: Clicks and keys -->
+	<UIRethemedWildlife_Help_Controls>Щелчки и клавиши</UIRethemedWildlife_Help_Controls>
+	<!-- EN: Details -->
+	<UIRethemedWildlife_Help_Details>Детали</UIRethemedWildlife_Help_Details>
+	<!-- EN: Show the animals selected, else the kind clicked last. -->
+	<UIRethemedWildlife_Help_DetailsDoes>Показывает выбранных животных, иначе вид, щёлкнутый последним.</UIRethemedWildlife_Help_DetailsDoes>
+	<!-- EN: Click a filter group's heading -->
+	<UIRethemedWildlife_Help_FilterGroups>Щёлкните заголовок группы фильтров</UIRethemedWildlife_Help_FilterGroups>
+	<!-- EN: Folds it away, or opens it. A green count says how many of its filters are on. -->
+	<UIRethemedWildlife_Help_FilterGroupsDoes>Сворачивает её или разворачивает. Зелёный счётчик говорит, сколько её фильтров включено.</UIRethemedWildlife_Help_FilterGroupsDoes>
+	<!-- EN: Filter chips -->
+	<UIRethemedWildlife_Help_Filters>Плашки фильтров</UIRethemedWildlife_Help_Filters>
+	<!-- EN: Show only the animals that match. Any chip in a group lets an animal through, and it must get through every group. -->
+	<UIRethemedWildlife_Help_FiltersDoes>Показывает только животных, которые соответствуют. Любая плашка в группе пропускает животное, и оно должно пройти через каждую группу.</UIRethemedWildlife_Help_FiltersDoes>
+	<!-- EN: Arrow on a panel's title bar -->
+	<UIRethemedWildlife_Help_Fold>Стрелка в строке заголовка панели</UIRethemedWildlife_Help_Fold>
+	<!-- EN: Folds the filters or details to a strip, giving the list their width. -->
+	<UIRethemedWildlife_Help_FoldDoes>Сворачивает фильтры или детали в полосу, отдавая списку их ширину.</UIRethemedWildlife_Help_FoldDoes>
+	<!-- EN: Click to fold or open. -->
+	<UIRethemedWildlife_Help_FoldTip>Щёлкните, чтобы свернуть или развернуть.</UIRethemedWildlife_Help_FoldTip>
+	<!-- EN: Gear -->
+	<UIRethemedWildlife_Help_Gear>Шестерёнка</UIRethemedWildlife_Help_Gear>
+	<!-- EN: Opens the settings: size, Batch changes, the details and the columns. -->
+	<UIRethemedWildlife_Help_GearDoes>Открывает настройки: размер, «Массовые изменения», детали и столбцы.</UIRethemedWildlife_Help_GearDoes>
+	<!-- EN: Glow at the right end -->
+	<UIRethemedWildlife_Help_Glow>Свечение у правого конца</UIRethemedWildlife_Help_Glow>
+	<!-- EN: Red is marked for hunting, blue for taming. With both on a kind, it's split in two. -->
+	<UIRethemedWildlife_Help_GlowDoes>Красный — отмечено для охоты, синий — для приручения. При обоих на виде оно разделено надвое.</UIRethemedWildlife_Help_GlowDoes>
+	<!-- EN: Rows button by the list's name -->
+	<UIRethemedWildlife_Help_GroupSwitch>Кнопка строк у имени списка</UIRethemedWildlife_Help_GroupSwitch>
+	<!-- EN: Groups the animals under a card for each kind, or puts them in one long list. -->
+	<UIRethemedWildlife_Help_GroupSwitchDoes>Группирует животных под карточкой каждого вида или помещает их в один длинный список.</UIRethemedWildlife_Help_GroupSwitchDoes>
+	<!-- EN: Click a heading -->
+	<UIRethemedWildlife_Help_HeadClick>Щёлкните заголовок</UIRethemedWildlife_Help_HeadClick>
+	<!-- EN: Sorts the kinds by it, most first, or names from A. Click again to reverse it. -->
+	<UIRethemedWildlife_Help_HeadClickDoes>Сортирует виды по нему, сначала наибольшие, или по именам от А. Щёлкните ещё раз, чтобы изменить порядок на обратный.</UIRethemedWildlife_Help_HeadClickDoes>
+	<!-- EN: Hunt box -->
+	<UIRethemedWildlife_Help_HuntBox>Рамка охоты</UIRethemedWildlife_Help_HuntBox>
+	<!-- EN: Marks it to be hunted, or unmarks it. Drag down the boxes to do the same to each one you pass. -->
+	<UIRethemedWildlife_Help_HuntBoxDoes>Отмечает его для охоты или снимает отметку. Проведите вниз по рамкам, чтобы сделать то же с каждой пройденной.</UIRethemedWildlife_Help_HuntBoxDoes>
+	<!-- EN: i at the row's end -->
+	<UIRethemedWildlife_Help_InfoButton>i в конце строки</UIRethemedWildlife_Help_InfoButton>
+	<!-- EN: Opens its info card. -->
+	<UIRethemedWildlife_Help_InfoButtonDoes>Открывает его инфокарточку.</UIRethemedWildlife_Help_InfoButtonDoes>
+	<!-- EN: Hunt or tame box on a kind -->
+	<UIRethemedWildlife_Help_KindBoxes>Рамка охоты или приручения на виде</UIRethemedWildlife_Help_KindBoxes>
+	<!-- EN: Marks or unmarks every one of it shown. Drag down the boxes to do the same to each kind you pass. -->
+	<UIRethemedWildlife_Help_KindBoxesDoes>Отмечает или снимает отметку со всех показанных животных этого вида. Проведите вниз по рамкам, чтобы сделать то же с каждым пройденным видом.</UIRethemedWildlife_Help_KindBoxesDoes>
+	<!-- EN: Check at its name's end -->
+	<UIRethemedWildlife_Help_KindCheck>Флажок в конце его имени</UIRethemedWildlife_Help_KindCheck>
+	<!-- EN: Selects every one of it shown, or drops them if they all are. -->
+	<UIRethemedWildlife_Help_KindCheckDoes>Выбирает каждое показанное животное этого вида или снимает их выбор, если выбраны все.</UIRethemedWildlife_Help_KindCheckDoes>
+	<!-- EN: Click a kind -->
+	<UIRethemedWildlife_Help_KindClick>Щёлкните вид</UIRethemedWildlife_Help_KindClick>
+	<!-- EN: Lists its animals one by one, or folds them away. While no one's selected, the details show it. -->
+	<UIRethemedWildlife_Help_KindClickDoes>Перечисляет его животных по одному или сворачивает их. Пока никто не выбран, детали показывают его.</UIRethemedWildlife_Help_KindClickDoes>
+	<!-- EN: Number on its picture -->
+	<UIRethemedWildlife_Help_KindCount>Число на его картинке</UIRethemedWildlife_Help_KindCount>
+	<!-- EN: How many of it are shown. -->
+	<UIRethemedWildlife_Help_KindCountDoes>Сколько из него показано.</UIRethemedWildlife_Help_KindCountDoes>
+	<!-- EN: Lit card -->
+	<UIRethemedWildlife_Help_KindLit>Подсвеченная карточка</UIRethemedWildlife_Help_KindLit>
+	<!-- EN: Every one of it shown is selected. A green outline means some are. -->
+	<UIRethemedWildlife_Help_KindLitDoes>Каждое показанное животное этого вида выбрано. Зелёная рамка означает, что выбраны некоторые.</UIRethemedWildlife_Help_KindLitDoes>
+	<!-- EN: Red glow round its picture -->
+	<UIRethemedWildlife_Help_KindRedGlow>Красное свечение вокруг его картинки</UIRethemedWildlife_Help_KindRedGlow>
+	<!-- EN: Some of it is manhunting. -->
+	<UIRethemedWildlife_Help_KindRedGlowDoes>Некоторые из него охотятся на людей.</UIRethemedWildlife_Help_KindRedGlowDoes>
+	<!-- EN: Small icons under its name -->
+	<UIRethemedWildlife_Help_KindTally>Маленькие значки под его именем</UIRethemedWildlife_Help_KindTally>
+	<!-- EN: How many are young and pregnant, and what's on other mods' cards. A red mark means it's a predator. Male and female show here while the Sex column is hidden. -->
+	<UIRethemedWildlife_Help_KindTallyDoes>Сколько молодых и беременных и что находится на карточках других модов. Красная метка означает хищника. Самцы и самки показываются здесь, пока скрыт столбец «Пол».</UIRethemedWildlife_Help_KindTallyDoes>
+	<!-- EN: "all" under a number -->
+	<UIRethemedWildlife_Help_KindTotals>«все» под числом</UIRethemedWildlife_Help_KindTotals>
+	<!-- EN: The total for every one of it shown. -->
+	<UIRethemedWildlife_Help_KindTotalsDoes>Общее для каждого показанного животного этого вида.</UIRethemedWildlife_Help_KindTotalsDoes>
+	<!-- EN: Max revenge, Animals skill -->
+	<UIRethemedWildlife_Help_Limits>Макс. мести, навык «Работа с животными»</UIRethemedWildlife_Help_Limits>
+	<!-- EN: Show only animals up to that chance of turning on their hunter, or needing up to that skill to tame. -->
+	<UIRethemedWildlife_Help_LimitsDoes>Показывает только животных с вероятностью наброситься на охотника не выше этой или которым для приручения нужен навык не выше этого.</UIRethemedWildlife_Help_LimitsDoes>
+	<!-- EN: Red outline and MANHUNTING -->
+	<UIRethemedWildlife_Help_Manhunting>Красная рамка и ОХОТА НА ЛЮДЕЙ</UIRethemedWildlife_Help_Manhunting>
+	<!-- EN: It's hunting your colonists right now. -->
+	<UIRethemedWildlife_Help_ManhuntingDoes>Прямо сейчас оно охотится на ваших колонистов.</UIRethemedWildlife_Help_ManhuntingDoes>
+	<!-- EN: What you see -->
+	<UIRethemedWildlife_Help_Marks>Что вы видите</UIRethemedWildlife_Help_Marks>
+	<!-- EN: A number on an animal's row -->
+	<UIRethemedWildlife_Help_OwnValue>Число в строке животного</UIRethemedWildlife_Help_OwnValue>
+	<!-- EN: Only where it differs from its kind's, such as a young one's size. -->
+	<UIRethemedWildlife_Help_OwnValueDoes>Только там, где оно отличается от значения его вида, например размер молодого.</UIRethemedWildlife_Help_OwnValueDoes>
+	<!-- EN: Animals -->
+	<UIRethemedWildlife_Help_PageAnimals>Животные</UIRethemedWildlife_Help_PageAnimals>
+	<!-- EN: Batch changes -->
+	<UIRethemedWildlife_Help_PageBatch>Массовые изменения</UIRethemedWildlife_Help_PageBatch>
+	<!-- EN: General -->
+	<UIRethemedWildlife_Help_PageGeneral>Общее</UIRethemedWildlife_Help_PageGeneral>
+	<!-- EN: Kinds -->
+	<UIRethemedWildlife_Help_PageKinds>Виды</UIRethemedWildlife_Help_PageKinds>
+	<!-- EN: Panels -->
+	<UIRethemedWildlife_Help_Panels>Панели</UIRethemedWildlife_Help_Panels>
+	<!-- EN: Click an animal -->
+	<UIRethemedWildlife_Help_RowClick>Щёлкните животное</UIRethemedWildlife_Help_RowClick>
+	<!-- EN: Click an animal -->
+	<UIRethemedWildlife_Help_RowClickBatch>Щёлкните животное</UIRethemedWildlife_Help_RowClickBatch>
+	<!-- EN: Selects just it, and shows it in the details. Clicking a selected one clears the selection. -->
+	<UIRethemedWildlife_Help_RowClickBatchDoes>Выбирает только его и показывает его в деталях. Щелчок по выбранному снимает выбор.</UIRethemedWildlife_Help_RowClickBatchDoes>
+	<!-- EN: Selects just it, and shows it in the details. -->
+	<UIRethemedWildlife_Help_RowClickDoes>Выбирает только его и показывает его в деталях.</UIRethemedWildlife_Help_RowClickDoes>
+	<!-- EN: Ctrl + click -->
+	<UIRethemedWildlife_Help_RowCtrl>Ctrl + щелчок</UIRethemedWildlife_Help_RowCtrl>
+	<!-- EN: Adds it to the selection, or takes it out. -->
+	<UIRethemedWildlife_Help_RowCtrlDoes>Добавляет его в выбор или убирает из него.</UIRethemedWildlife_Help_RowCtrlDoes>
+	<!-- EN: Double-click -->
+	<UIRethemedWildlife_Help_RowDouble>Двойной щелчок</UIRethemedWildlife_Help_RowDouble>
+	<!-- EN: Goes to it on the map. -->
+	<UIRethemedWildlife_Help_RowDoubleDoes>Переходит к нему на карте.</UIRethemedWildlife_Help_RowDoubleDoes>
+	<!-- EN: Drag over animals -->
+	<UIRethemedWildlife_Help_RowDrag>Проведите по животным</UIRethemedWildlife_Help_RowDrag>
+	<!-- EN: Selects them all. Hold Ctrl to add them to the selection. Near the list's top or bottom, it scrolls. -->
+	<UIRethemedWildlife_Help_RowDragDoes>Выбирает их всех. Удерживайте Ctrl, чтобы добавить их в выбор. У верха или низа списка прокручивается.</UIRethemedWildlife_Help_RowDragDoes>
+	<!-- EN: Right-click -->
+	<UIRethemedWildlife_Help_RowRight>Правый щелчок</UIRethemedWildlife_Help_RowRight>
+	<!-- EN: Opens its menu: go to it, open its info card, or choose who tames or hunts it. -->
+	<UIRethemedWildlife_Help_RowRightDoes>Открывает его меню: перейти к нему, открыть его инфокарточку или выбрать, кто его приручает или охотит.</UIRethemedWildlife_Help_RowRightDoes>
+	<!-- EN: Shift + click -->
+	<UIRethemedWildlife_Help_RowShift>Shift + щелчок</UIRethemedWildlife_Help_RowShift>
+	<!-- EN: Selects every animal from the last one you clicked. A folded kind's animals are passed over. -->
+	<UIRethemedWildlife_Help_RowShiftDoes>Выбирает каждое животное от последнего, по которому вы щёлкнули. Животные свёрнутого вида пропускаются.</UIRethemedWildlife_Help_RowShiftDoes>
+	<!-- EN: Checkbox at the start -->
+	<UIRethemedWildlife_Help_RowTick>Флажок в начале</UIRethemedWildlife_Help_RowTick>
+	<!-- EN: Selects it. Drag down to select several, or use the heading's to select every animal shown. -->
+	<UIRethemedWildlife_Help_RowTickDoes>Выбирает его. Проведите вниз, чтобы выбрать нескольких, или используйте флажок заголовка, чтобы выбрать каждое показанное животное.</UIRethemedWildlife_Help_RowTickDoes>
+	<!-- EN: Search -->
+	<UIRethemedWildlife_Help_Search>Поиск</UIRethemedWildlife_Help_Search>
+	<!-- EN: Finds animals by kind, by what they give, such as leather or wool, and by what's on their cards. -->
+	<UIRethemedWildlife_Help_SearchDoes>Находит животных по виду, по тому, что они дают, например кожа или шерсть, и по тому, что находится на их карточках.</UIRethemedWildlife_Help_SearchDoes>
+	<!-- EN: Slot colour -->
+	<UIRethemedWildlife_Help_SlotColour>Цвет слота</UIRethemedWildlife_Help_SlotColour>
+	<!-- EN: How much trouble it is to hunt. As it comes, green is passive, yellow wary, orange aggressive and red dangerous. Wild people are purple. -->
+	<UIRethemedWildlife_Help_SlotColourDoes>Насколько трудно его охотить. По умолчанию зелёный — пассивное, жёлтый — осторожное, оранжевый — агрессивное, красный — опасное. Дикие люди фиолетовые.</UIRethemedWildlife_Help_SlotColourDoes>
+	<!-- EN: Sorting and search -->
+	<UIRethemedWildlife_Help_Sorting>Сортировка и поиск</UIRethemedWildlife_Help_Sorting>
+	<!-- EN: Tags after the name -->
+	<UIRethemedWildlife_Help_Tags>Метки после имени</UIRethemedWildlife_Help_Tags>
+	<!-- EN: Hurt, pregnant, sick, and who may tame or hunt it. Traits from other mods have a column of their own. Hover one to see more. -->
+	<UIRethemedWildlife_Help_TagsDoes>Ранено, беременна, больно и кто может его приручить или охотить. Черты от других модов имеют собственный столбец. Наведите, чтобы увидеть больше.</UIRethemedWildlife_Help_TagsDoes>
+	<!-- EN: Tame box -->
+	<UIRethemedWildlife_Help_TameBox>Рамка приручения</UIRethemedWildlife_Help_TameBox>
+	<!-- EN: Marks it to be tamed, or unmarks it. Marking it one way clears the other. -->
+	<UIRethemedWildlife_Help_TameBoxDoes>Отмечает его для приручения или снимает отметку. Отметка одним способом снимает другой.</UIRethemedWildlife_Help_TameBoxDoes>
+	<!-- EN: Tame chance column -->
+	<UIRethemedWildlife_Help_TameChance>Столбец шанса приручения</UIRethemedWildlife_Help_TameChance>
+	<!-- EN: Each attempt's chance with your best tamer for it. Hover to see who and why. -->
+	<UIRethemedWildlife_Help_TameChanceDoes>Шанс каждой попытки с вашим лучшим укротителем для него. Наведите, чтобы увидеть кто и почему.</UIRethemedWildlife_Help_TameChanceDoes>
+	<!-- EN: Trait and card chips -->
+	<UIRethemedWildlife_Help_TraitChips>Плашки черт и карточек</UIRethemedWildlife_Help_TraitChips>
+	<!-- EN: Click once for animals with it, again for those without it, and again to stop. -->
+	<UIRethemedWildlife_Help_TraitChipsDoes>Щёлкните один раз для животных с этим, ещё раз — для животных без этого и ещё раз — чтобы прекратить.</UIRethemedWildlife_Help_TraitChipsDoes>
+	<!-- EN: List and gallery buttons -->
+	<UIRethemedWildlife_Help_View>Кнопки списка и галереи</UIRethemedWildlife_Help_View>
+	<!-- EN: Show the animals as rows or as picture cards. -->
+	<UIRethemedWildlife_Help_ViewDoes>Показывает животных строками или картинками-карточками.</UIRethemedWildlife_Help_ViewDoes>
+	<!-- EN: Mark this animal to be hunted, or click again to unmark it. Hold and drag over other hunt boxes to do the same to each. -->
+	<UIRethemedWildlife_HuntBoxOneTip>Отметьте это животное для охоты или щёлкните ещё раз, чтобы снять отметку. Удерживайте и ведите по другим рамкам охоты, чтобы сделать то же с каждой.</UIRethemedWildlife_HuntBoxOneTip>
+	<!-- EN: {0} of {1} marked for hunting. Click to mark or unmark them all. Hold and drag over other hunt boxes to do the same to each. -->
+	<UIRethemedWildlife_HuntBoxTip>Отмечено {0} из {1} для охоты. Щёлкните, чтобы отметить или снять отметку со всех. Удерживайте и ведите по другим рамкам охоты, чтобы сделать то же с каждой.</UIRethemedWildlife_HuntBoxTip>
+	<!-- EN: Hurt {0} -->
+	<UIRethemedWildlife_Hurt>Ранено: {0}</UIRethemedWildlife_Hurt>
+	<!-- EN: Injured or ill. A hurt animal is easier to bring down, but its damaged parts can give less when butchered. -->
+	<UIRethemedWildlife_HurtTip>Ранено или больно. Раненое животное легче свалить, но его повреждённые части могут дать меньше при разделке.</UIRethemedWildlife_HurtTip>
+	<!-- EN: Info -->
+	<UIRethemedWildlife_InfoCard>Инфо</UIRethemedWildlife_InfoCard>
+	<!-- EN: Open the info card for {0}. -->
+	<UIRethemedWildlife_InfoCardTip>Открыть инфокарточку для {0}.</UIRethemedWildlife_InfoCardTip>
+	<!-- EN: Click to list {0} one by one, and to see their details while no one's selected. -->
+	<UIRethemedWildlife_KindRowTip>Щёлкните, чтобы перечислить {0} по одному и увидеть их детали, пока никто не выбран.</UIRethemedWildlife_KindRowTip>
+	<!-- EN: Go to on the map -->
+	<UIRethemedWildlife_Locate>Перейти на карте</UIRethemedWildlife_Locate>
+	<!-- EN: {0} manhunting -->
+	<UIRethemedWildlife_Manhunting>{0} охотится на людей</UIRethemedWildlife_Manhunting>
+	<!-- EN: MANHUNTING -->
+	<UIRethemedWildlife_ManhuntingTag>ОХОТА НА ЛЮДЕЙ</UIRethemedWildlife_ManhuntingTag>
+	<!-- EN: Hunting -->
+	<UIRethemedWildlife_Mark_Hunting>Охота</UIRethemedWildlife_Mark_Hunting>
+	<!-- EN: Marked for hunting. -->
+	<UIRethemedWildlife_Mark_HuntingTip>Отмечено для охоты.</UIRethemedWildlife_Mark_HuntingTip>
+	<!-- EN: Taming -->
+	<UIRethemedWildlife_Mark_Taming>Приручение</UIRethemedWildlife_Mark_Taming>
+	<!-- EN: Marked for taming. -->
+	<UIRethemedWildlife_Mark_TamingTip>Отмечено для приручения.</UIRethemedWildlife_Mark_TamingTip>
+	<!-- EN: Unmarked -->
+	<UIRethemedWildlife_Mark_Unmarked>Неотмеченные</UIRethemedWildlife_Mark_Unmarked>
+	<!-- EN: Not marked for hunting or taming. -->
+	<UIRethemedWildlife_Mark_UnmarkedTip>Не отмечено для охоты или приручения.</UIRethemedWildlife_Mark_UnmarkedTip>
+	<!-- EN: UI Rethemed - Wildlife -->
+	<UIRethemedWildlife_ModName>UI Rethemed - Wildlife</UIRethemedWildlife_ModName>
+	<!-- EN: {0}, {1} -->
+	<UIRethemedWildlife_NamedAnimal>{0}, {1}</UIRethemedWildlife_NamedAnimal>
+	<!-- EN: No wild animals in sight on this map. -->
+	<UIRethemedWildlife_NoAnimals>На этой карте диких животных не видно.</UIRethemedWildlife_NoAnimals>
+	<!-- EN: No animals match the filters. -->
+	<UIRethemedWildlife_NoneShown>Ни одно животное не соответствует фильтрам.</UIRethemedWildlife_NoneShown>
+	<!-- EN: The tab's size, Batch changes, the details and the columns. -->
+	<UIRethemedWildlife_OpenSettingsTip>Размер вкладки, «Массовые изменения», детали и столбцы.</UIRethemedWildlife_OpenSettingsTip>
+	<!-- EN: Age -->
+	<UIRethemedWildlife_Part_Age>Возраст</UIRethemedWildlife_Part_Age>
+	<!-- EN: How old they are, and how long one can expect to live. -->
+	<UIRethemedWildlife_Part_AgeTip>Сколько им лет и как долго можно ожидать, что они проживут.</UIRethemedWildlife_Part_AgeTip>
+	<!-- EN: Butchered -->
+	<UIRethemedWildlife_Part_Butcher>При разделке</UIRethemedWildlife_Part_Butcher>
+	<!-- EN: What one gives butchered and what it's worth, and all of them together. -->
+	<UIRethemedWildlife_Part_ButcherTip>Что одно даёт при разделке и сколько это стоит, а также все вместе.</UIRethemedWildlife_Part_ButcherTip>
+	<!-- EN: Cards from other mods -->
+	<UIRethemedWildlife_Part_Cards>Карточки от других модов</UIRethemedWildlife_Part_Cards>
+	<!-- EN: What the animals have on the cards other mods add (traits and the like), and how many have each. -->
+	<UIRethemedWildlife_Part_CardsTip>Что животные имеют на карточках других модов (черты и подобное) и сколько имеют каждое.</UIRethemedWildlife_Part_CardsTip>
+	<!-- EN: Danger -->
+	<UIRethemedWildlife_Part_Danger>Опасность</UIRethemedWildlife_Part_Danger>
+	<!-- EN: Its combat power, body size and speed, and whether it hunts. -->
+	<UIRethemedWildlife_Part_DangerTip>Его боевая мощь, размер тела и скорость, а также охотится ли оно.</UIRethemedWildlife_Part_DangerTip>
+	<!-- EN: Description -->
+	<UIRethemedWildlife_Part_Description>Описание</UIRethemedWildlife_Part_Description>
+	<!-- EN: The kind's description: on a card of its own in the column, under the picture in the strip. -->
+	<UIRethemedWildlife_Part_DescriptionTip>Описание вида: на отдельной карточке в колонке, под картинкой в полосе.</UIRethemedWildlife_Part_DescriptionTip>
+	<!-- EN: Revenge chances -->
+	<UIRethemedWildlife_Part_Revenge>Шансы мести</UIRethemedWildlife_Part_Revenge>
+	<!-- EN: How likely it is to turn on its hunter when harmed, and on its tamer when a taming fails, as two gauges. -->
+	<UIRethemedWildlife_Part_RevengeTip>Насколько вероятно оно набросится на охотника при ранении и на укротителя при неудачном приручении, в виде двух шкал.</UIRethemedWildlife_Part_RevengeTip>
+	<!-- EN: Once tamed -->
+	<UIRethemedWildlife_Part_Tamed>После приручения</UIRethemedWildlife_Part_Tamed>
+	<!-- EN: Its wildness, the Animals skill taming takes, how far it can be trained and what it gives alive. -->
+	<UIRethemedWildlife_Part_TamedTip>Его дикость, навык «Работа с животными» для приручения, насколько далеко его можно обучить и что оно даёт живым.</UIRethemedWildlife_Part_TamedTip>
+	<!-- EN: Hunting and taming -->
+	<UIRethemedWildlife_Part_Who>Охота и приручение</UIRethemedWildlife_Part_Who>
+	<!-- EN: Who may tame or hunt them. -->
+	<UIRethemedWildlife_Part_WhoTip>Кто может приручать или охотить их.</UIRethemedWildlife_Part_WhoTip>
+	<!-- EN: {0}/day -->
+	<UIRethemedWildlife_PerDay>{0}/день</UIRethemedWildlife_PerDay>
+	<!-- EN: Select all -->
+	<UIRethemedWildlife_PickAll>Выбрать всех</UIRethemedWildlife_PickAll>
+	<!-- EN: Select all {0} -->
+	<UIRethemedWildlife_PickAllShown>Выбрать всех {0}</UIRethemedWildlife_PickAllShown>
+	<!-- EN: Select every animal shown, to change them all at once. The filters choose which. -->
+	<UIRethemedWildlife_PickAllShownTip>Выбрать каждое показанное животное, чтобы изменить их все сразу. Фильтры выбирают, какие именно.</UIRethemedWildlife_PickAllShownTip>
+	<!-- EN: Select every animal shown -->
+	<UIRethemedWildlife_PickAllTick>Выбрать каждое показанное животное</UIRethemedWildlife_PickAllTick>
+	<!-- EN: Select every animal shown, or none if they all are. -->
+	<UIRethemedWildlife_PickAllTickTip>Выбрать каждое показанное животное или ни одного, если выбраны все.</UIRethemedWildlife_PickAllTickTip>
+	<!-- EN: Select every one of this kind shown, to change them in Batch changes. Click again to drop them. -->
+	<UIRethemedWildlife_PickAllTip>Выбрать каждое показанное животное этого вида, чтобы изменить их в «Массовых изменениях». Щёлкните ещё раз, чтобы снять выбор.</UIRethemedWildlife_PickAllTip>
+	<!-- EN: Click an animal or a kind in the list to see its details. -->
+	<UIRethemedWildlife_PickKind>Щёлкните животное или вид в списке, чтобы увидеть его детали.</UIRethemedWildlife_PickKind>
+	<!-- EN: Select -->
+	<UIRethemedWildlife_PickTick>Выбрать</UIRethemedWildlife_PickTick>
+	<!-- EN: Select to change with the others selected, in Batch changes under the list. Shift-click selects a run. Drag down the checkboxes to select many. -->
+	<UIRethemedWildlife_PickTickTip>Выбрать, чтобы изменить с другими выбранными в «Массовых изменениях» под списком. Shift и щелчок выбирает диапазон. Проведите вниз по флажкам, чтобы выбрать многих.</UIRethemedWildlife_PickTickTip>
+	<!-- EN: {0} selected -->
+	<UIRethemedWildlife_PickedCount>Выбрано: {0}</UIRethemedWildlife_PickedCount>
+	<!-- EN: {0} kinds -->
+	<UIRethemedWildlife_PickedKinds>Видов: {0}</UIRethemedWildlife_PickedKinds>
+	<!-- EN: {0}, worth {1} each harvest. -->
+	<UIRethemedWildlife_ProductLineTip>{0} стоимостью {1} за каждый сбор.</UIRethemedWildlife_ProductLineTip>
+	<!-- EN: Reset -->
+	<UIRethemedWildlife_Reset>Сбросить</UIRethemedWildlife_Reset>
+	<!-- EN: Reset columns -->
+	<UIRethemedWildlife_ResetColumns>Сбросить столбцы</UIRethemedWildlife_ResetColumns>
+	<!-- EN: Put the columns back as they come? The order you set and the columns you showed or hid will be lost. -->
+	<UIRethemedWildlife_ResetColumnsConfirm>Вернуть столбцы к исходным? Установленные вами порядок и показанные или скрытые столбцы будут потеряны.</UIRethemedWildlife_ResetColumnsConfirm>
+	<!-- EN: The columns are already as they come. -->
+	<UIRethemedWildlife_ResetColumnsNothing>Столбцы уже в исходном состоянии.</UIRethemedWildlife_ResetColumnsNothing>
+	<!-- EN: Puts the columns back in their usual order, with only the usual ones showing. -->
+	<UIRethemedWildlife_ResetColumnsTip>Возвращает столбцы в обычный порядок, показывая только обычные.</UIRethemedWildlife_ResetColumnsTip>
+	<!-- EN: Reset details -->
+	<UIRethemedWildlife_ResetDetails>Сбросить детали</UIRethemedWildlife_ResetDetails>
+	<!-- EN: Put the details' parts back as they come? The order you set and the parts you hid will be lost. -->
+	<UIRethemedWildlife_ResetDetailsConfirm>Вернуть части деталей к исходным? Установленные вами порядок и скрытые части будут потеряны.</UIRethemedWildlife_ResetDetailsConfirm>
+	<!-- EN: The details' parts are already as they come. -->
+	<UIRethemedWildlife_ResetDetailsNothing>Части деталей уже в исходном состоянии.</UIRethemedWildlife_ResetDetailsNothing>
+	<!-- EN: Puts the details' parts back as they come: in their usual order, with revenge, cards, danger, age and who hidden. -->
+	<UIRethemedWildlife_ResetDetailsTip>Возвращает части деталей к исходным: в обычном порядке, со скрытыми местью, карточками, опасностью, возрастом и «Кто».</UIRethemedWildlife_ResetDetailsTip>
+	<!-- EN: Clear the search and every filter. -->
+	<UIRethemedWildlife_ResetTip>Очистить поиск и все фильтры.</UIRethemedWildlife_ResetTip>
+	<!-- EN: Any -->
+	<UIRethemedWildlife_RevengeAny>Любой</UIRethemedWildlife_RevengeAny>
+	<!-- EN: Difficulty: {0} -->
+	<UIRethemedWildlife_RevengeDifficulty>Сложность: {0}</UIRethemedWildlife_RevengeDifficulty>
+	<!-- EN: Up to three times as likely when the attacker is close, and less likely against a stealthy hunter. Rolled each time it's hurt, so slow, hard-hitting weapons set it off less often. -->
+	<UIRethemedWildlife_RevengeHarmedNote>До трёх раз вероятнее, когда атакующий рядом, и менее вероятно против скрытного охотника. Бросается каждый раз при ранении, поэтому медленное, сильно бьющее оружие срабатывает реже.</UIRethemedWildlife_RevengeHarmedNote>
+	<!-- EN: Max revenge -->
+	<UIRethemedWildlife_RevengeLimit>Макс. мести</UIRethemedWildlife_RevengeLimit>
+	<!-- EN: Show only animals no more likely than this to turn on their hunter when harmed. Pick 25%, then Select all and Hunt in Batch changes, to hunt everything that rarely fights back. -->
+	<UIRethemedWildlife_RevengeLimitTip>Показывать только животных, чья вероятность наброситься на охотника при ранении не выше этой. Выберите 25%, затем «Выбрать всех» и «Охота» в «Массовых изменениях», чтобы охотиться на всё, что редко сопротивляется.</UIRethemedWildlife_RevengeLimitTip>
+	<!-- EN: Rolled each time a tamer tries and fails. -->
+	<UIRethemedWildlife_RevengeTamedNote>Бросается каждый раз, когда укротитель пробует и терпит неудачу.</UIRethemedWildlife_RevengeTamedNote>
+	<!-- EN: {0} found -->
+	<UIRethemedWildlife_SearchFound>Найдено: {0}</UIRethemedWildlife_SearchFound>
+	<!-- EN: Search animals, leather, wool... -->
+	<UIRethemedWildlife_SearchHint>Поиск животных, кожи, шерсти...</UIRethemedWildlife_SearchHint>
+	<!-- EN: A checkbox on each animal to select it, and the Batch changes section under the list, to mark those selected together. Turned off, both go. -->
+	<UIRethemedWildlife_Settings_BatchChangesTip>Флажок у каждого животного для выбора и раздел «Массовые изменения» под списком, чтобы отметить выбранных вместе. Если выключено, оба исчезают.</UIRethemedWildlife_Settings_BatchChangesTip>
+	<!-- EN: Details -->
+	<UIRethemedWildlife_Settings_Details>Детали</UIRethemedWildlife_Settings_Details>
+	<!-- EN: Details at the top -->
+	<UIRethemedWildlife_Settings_DetailsAbove>Детали сверху</UIRethemedWildlife_Settings_DetailsAbove>
+	<!-- EN: Shows the details as a strip along the top of the tab, laid out from left to right, in place of a column beside the list. The list gets its width. -->
+	<UIRethemedWildlife_Settings_DetailsAboveTip>Показывает детали полосой вдоль верхней части вкладки слева направо вместо колонки рядом со списком. Список получает свою ширину.</UIRethemedWildlife_Settings_DetailsAboveTip>
+	<!-- EN: Compact mode -->
+	<UIRethemedWildlife_Settings_DetailsCompact>Компактный режим</UIRethemedWildlife_Settings_DetailsCompact>
+	<!-- EN: Makes the title bar and the details one block, only as wide as the details need, standing on the filters and the list, so the map shows beside it. Off, the strip runs across the whole tab, its cards stretched to fill it. -->
+	<UIRethemedWildlife_Settings_DetailsCompactTip>Объединяет строку заголовка и детали в один блок шириной ровно по деталям над фильтрами и списком, чтобы рядом была видна карта. Если выключено, полоса проходит через всю вкладку, а её карточки растянуты по ней.</UIRethemedWildlife_Settings_DetailsCompactTip>
+	<!-- EN: Only while hovering or clicked -->
+	<UIRethemedWildlife_Settings_DetailsFold>Только при наведении или щелчке</UIRethemedWildlife_Settings_DetailsFold>
+	<!-- EN: {0}, on hover -->
+	<UIRethemedWildlife_Settings_DetailsFoldSummary>{0}, при наведении</UIRethemedWildlife_Settings_DetailsFoldSummary>
+	<!-- EN: The details show the kind or animal under the mouse. With nothing under it, they keep showing the kind whose card you clicked open, or the animals you selected. With nothing clicked, they close, and the tab gives up their room so more of the map shows. The list doesn't move as they come and go, and they stay while the mouse is on them. -->
+	<UIRethemedWildlife_Settings_DetailsFoldTip>Детали показывают вид или животное под курсором. Если под ним ничего нет, они продолжают показывать вид, чью карточку вы открыли щелчком, или выбранных животных. Если ничего не выбрано, они закрываются, и вкладка освобождает их место, чтобы было видно больше карты. Список не двигается при их появлении и исчезновении, и они остаются на месте, пока курсор находится над ними.</UIRethemedWildlife_Settings_DetailsFoldTip>
+	<!-- EN: Strip height -->
+	<UIRethemedWildlife_Settings_DetailsHeightName>Высота полосы</UIRethemedWildlife_Settings_DetailsHeightName>
+	<!-- EN: How tall the details strip is. It gives way where the window is too short to keep room for the list under it. -->
+	<UIRethemedWildlife_Settings_DetailsHeightTip>Насколько высока полоса деталей. Она уступает, когда окну не хватает высоты, чтобы оставить место для списка под ней.</UIRethemedWildlife_Settings_DetailsHeightTip>
+	<!-- EN: At the side -->
+	<UIRethemedWildlife_Settings_DetailsSide>Сбоку</UIRethemedWildlife_Settings_DetailsSide>
+	<!-- EN: At the top -->
+	<UIRethemedWildlife_Settings_DetailsTop>Сверху</UIRethemedWildlife_Settings_DetailsTop>
+	<!-- EN: At the top, compact -->
+	<UIRethemedWildlife_Settings_DetailsTopCompact>Сверху, компактно</UIRethemedWildlife_Settings_DetailsTopCompact>
+	<!-- EN: Height fits the animals -->
+	<UIRethemedWildlife_Settings_FitToAnimals>Высота по животным</UIRethemedWildlife_Settings_FitToAnimals>
+	<!-- EN: Make the Wildlife tab only as tall as its animals need. It sits on the bottom bar, grows upwards as animals come and shrinks as they go. The height above is the most it grows to, and past that the list scrolls.  Searching, filtering and folding kinds don't change its height, so nothing moves under the mouse. -->
+	<UIRethemedWildlife_Settings_FitToAnimalsTip>Делает вкладку «Дикая природа» настолько высокой, насколько нужно её животным. Она располагается на нижней панели, растёт вверх при появлении животных и уменьшается при их исчезновении. Высота выше — максимальная, выше неё список прокручивается. Поиск, фильтрация и сворачивание видов не меняют её высоту, поэтому ничего не двигается под курсором.</UIRethemedWildlife_Settings_FitToAnimalsTip>
+	<!-- EN: Put the animals under a card for each kind. Turned off, they're one long list, each row with its kind and its own values. -->
+	<UIRethemedWildlife_Settings_GroupedTip>Помещает животных под карточку каждого вида. Если выключено, они образуют один длинный список, каждая строка со своим видом и значениями.</UIRethemedWildlife_Settings_GroupedTip>
+	<!-- EN: List -->
+	<UIRethemedWildlife_Settings_List>Список</UIRethemedWildlife_Settings_List>
+	<!-- EN: {0} px -->
+	<UIRethemedWildlife_Settings_Pixels>{0} пикс.</UIRethemedWildlife_Settings_Pixels>
+	<!-- EN: Reset window size -->
+	<UIRethemedWildlife_Settings_ResetSize>Сбросить размер окна</UIRethemedWildlife_Settings_ResetSize>
+	<!-- EN: Put the Wildlife tab back to its size as it comes? The width and height you set will be lost. -->
+	<UIRethemedWildlife_Settings_ResetSizeConfirm>Вернуть вкладке «Дикая природа» исходный размер? Установленные вами ширина и высота будут потеряны.</UIRethemedWildlife_Settings_ResetSizeConfirm>
+	<!-- EN: The Wildlife tab is already its size as it comes. -->
+	<UIRethemedWildlife_Settings_ResetSizeNothing>Вкладка «Дикая природа» уже имеет исходный размер.</UIRethemedWildlife_Settings_ResetSizeNothing>
+	<!-- EN: Puts the Wildlife tab back as it comes: fit to the screen's width, at its usual height. -->
+	<UIRethemedWildlife_Settings_ResetSizeTip>Возвращает вкладку «Дикая природа» к исходному виду: по ширине экрана, обычной высоты.</UIRethemedWildlife_Settings_ResetSizeTip>
+	<!-- EN: Wildlife tab -->
+	<UIRethemedWildlife_Settings_WildlifeTab>Вкладка «Дикая природа»</UIRethemedWildlife_Settings_WildlifeTab>
+	<!-- EN: Replaces the Wildlife tab's table with a bigger themed window: filters, the animals grouped by kind with what each is worth and how dangerous it is, details on the kind or the animals selected, and Batch changes to mark many at once. Untick to get vanilla's table back. -->
+	<UIRethemedWildlife_Settings_WildlifeTabTip>Заменяет таблицу вкладки «Дикая природа» большим оформленным окном: фильтры, животные, сгруппированные по виду, с указанием их ценности и опасности, детали выбранного вида или выбранных животных и «Массовые изменения» для отметки многих сразу. Снимите отметку, чтобы вернуть ванильную таблицу.</UIRethemedWildlife_Settings_WildlifeTabTip>
+	<!-- EN: Window -->
+	<UIRethemedWildlife_Settings_Window>Окно</UIRethemedWildlife_Settings_Window>
+	<!-- EN: {0} × fits animals -->
+	<UIRethemedWildlife_Settings_WindowFitSummary>{0} × по животным</UIRethemedWildlife_Settings_WindowFitSummary>
+	<!-- EN: Female -->
+	<UIRethemedWildlife_Sex_Female>Самка</UIRethemedWildlife_Sex_Female>
+	<!-- EN: Show female animals. -->
+	<UIRethemedWildlife_Sex_FemaleTip>Показывать самок.</UIRethemedWildlife_Sex_FemaleTip>
+	<!-- EN: Male -->
+	<UIRethemedWildlife_Sex_Male>Самец</UIRethemedWildlife_Sex_Male>
+	<!-- EN: Show male animals. -->
+	<UIRethemedWildlife_Sex_MaleTip>Показывать самцов.</UIRethemedWildlife_Sex_MaleTip>
+	<!-- EN: {0} shown -->
+	<UIRethemedWildlife_ShownCount>Показано: {0}</UIRethemedWildlife_ShownCount>
+	<!-- EN: Showing {0} of {1} -->
+	<UIRethemedWildlife_ShownOf>Показано {0} из {1}</UIRethemedWildlife_ShownOf>
+	<!-- EN: Click to sort by this; click again to reverse. -->
+	<UIRethemedWildlife_SortTip>Щёлкните для сортировки по этому столбцу; щёлкните ещё раз, чтобы изменить порядок на обратный.</UIRethemedWildlife_SortTip>
+	<!-- EN: Body size -->
+	<UIRethemedWildlife_Stat_BodySize>Размер тела</UIRethemedWildlife_Stat_BodySize>
+	<!-- EN: How big it is next to a human (1). Bigger animals give more meat and leather, and take longer to bring down. -->
+	<UIRethemedWildlife_Stat_BodySizeTip>Насколько оно больше человека (1). Крупные животные дают больше мяса и кожи и дольше валятся.</UIRethemedWildlife_Stat_BodySizeTip>
+	<!-- EN: Combat power -->
+	<UIRethemedWildlife_Stat_CombatPower>Боевая мощь</UIRethemedWildlife_Stat_CombatPower>
+	<!-- EN: How strong it is in a fight. From {0} up, an animal that fights back counts as Dangerous. -->
+	<UIRethemedWildlife_Stat_CombatPowerTip>Насколько сильно оно в бою. Начиная с {0}, сопротивляющееся животное считается Опасным.</UIRethemedWildlife_Stat_CombatPowerTip>
+	<!-- EN: {0} from one | {1} from all {2} selected. -->
+	<UIRethemedWildlife_Stat_EachAllPickedTip>{0} от одного | {1} от всех {2} выбранных.</UIRethemedWildlife_Stat_EachAllPickedTip>
+	<!-- EN: {0} from one | {1} from all {2} shown. -->
+	<UIRethemedWildlife_Stat_EachAllShownTip>{0} от одного | {1} от всех {2} показанных.</UIRethemedWildlife_Stat_EachAllShownTip>
+	<!-- EN: Handling needed -->
+	<UIRethemedWildlife_Stat_Handling>Нужно обращение</UIRethemedWildlife_Stat_Handling>
+	<!-- EN: The Animals skill a colonist needs to tame or train it. -->
+	<UIRethemedWildlife_Stat_HandlingTip>Навык «Работа с животными», нужный колонисту для приручения или обучения этого животного.</UIRethemedWildlife_Stat_HandlingTip>
+	<!-- EN: What all of those selected would be worth butchered, if the butcher wastes nothing. -->
+	<UIRethemedWildlife_Stat_PickedValueTip>Сколько стоили бы все выбранные при разделке, если мясник ничего не испортит.</UIRethemedWildlife_Stat_PickedValueTip>
+	<!-- EN: All of it from the animals selected, added up whichever kind it is. -->
+	<UIRethemedWildlife_Stat_PickedYieldTip>Всё это от выбранных животных, суммировано независимо от вида.</UIRethemedWildlife_Stat_PickedYieldTip>
+	<!-- EN: Predator -->
+	<UIRethemedWildlife_Stat_Predator>Хищник</UIRethemedWildlife_Stat_Predator>
+	<!-- EN: Predators hunt other animals, and may hunt small or weak colonists when hungry. -->
+	<UIRethemedWildlife_Stat_PredatorTip>Хищники охотятся на других животных и могут охотиться на маленьких или слабых колонистов, когда голодны.</UIRethemedWildlife_Stat_PredatorTip>
+	<!-- EN: Revenge when harmed -->
+	<UIRethemedWildlife_Stat_Revenge>Месть при ранении</UIRethemedWildlife_Stat_Revenge>
+	<!-- EN: How fast it moves. A fast animal is hard to catch if it flees, and closes in quickly if it turns. -->
+	<UIRethemedWildlife_Stat_SpeedTip>Насколько быстро оно движется. Быстрое животное трудно поймать при бегстве, и оно быстро настигает, если обернётся.</UIRethemedWildlife_Stat_SpeedTip>
+	<!-- EN: Revenge on failed taming -->
+	<UIRethemedWildlife_Stat_TameRevenge>Месть при неудачном приручении</UIRethemedWildlife_Stat_TameRevenge>
+	<!-- EN: What it can be trained to do once tamed. -->
+	<UIRethemedWildlife_Stat_TrainabilityTip>Чему его можно обучить после приручения.</UIRethemedWildlife_Stat_TrainabilityTip>
+	<!-- EN: Wildlife tab -->
+	<UIRethemedWildlife_TabName>Вкладка «Дикая природа»</UIRethemedWildlife_TabName>
+	<!-- EN: The Wildlife tab -->
+	<UIRethemedWildlife_TabPart>Вкладка «Дикая природа»</UIRethemedWildlife_TabPart>
+	<!-- EN: Animals marked for hunting. -->
+	<UIRethemedWildlife_TagHuntingTip>Животные, отмеченные для охоты.</UIRethemedWildlife_TagHuntingTip>
+	<!-- EN: Leather the animals marked for hunting will give. -->
+	<UIRethemedWildlife_TagLeatherTip>Кожа, которую дадут животные, отмеченные для охоты.</UIRethemedWildlife_TagLeatherTip>
+	<!-- EN: Animals hunting your colonists right now. Tick "Manhunting" under Traits to see only them. -->
+	<UIRethemedWildlife_TagManhuntingTip>Животные, которые прямо сейчас охотятся на ваших колонистов. Отметьте «Охота на людей» в разделе черт, чтобы видеть только их.</UIRethemedWildlife_TagManhuntingTip>
+	<!-- EN: Meat the animals marked for hunting will give. -->
+	<UIRethemedWildlife_TagMeatTip>Мясо, которое дадут животные, отмеченные для охоты.</UIRethemedWildlife_TagMeatTip>
+	<!-- EN: What the animals marked for hunting are worth butchered, in silver. -->
+	<UIRethemedWildlife_TagSilverTip>Сколько стоят животные, отмеченные для охоты, при разделке, в серебре.</UIRethemedWildlife_TagSilverTip>
+	<!-- EN: Animals marked for taming. -->
+	<UIRethemedWildlife_TagTamingTip>Животные, отмеченные для приручения.</UIRethemedWildlife_TagTamingTip>
+	<!-- EN: Mark this animal to be tamed, or click again to unmark it. Hold and drag over other tame boxes to do the same to each. -->
+	<UIRethemedWildlife_TameBoxOneTip>Отметьте это животное для приручения или щёлкните ещё раз, чтобы снять отметку. Удерживайте и ведите по другим рамкам приручения, чтобы сделать то же с каждой.</UIRethemedWildlife_TameBoxOneTip>
+	<!-- EN: {0} of {1} marked for taming. Click to mark or unmark them all. Hold and drag over other tame boxes to do the same to each. -->
+	<UIRethemedWildlife_TameBoxTip>Отмечено {0} из {1} для приручения. Щёлкните, чтобы отметить или снять отметку со всех. Удерживайте и ведите по другим рамкам приручения, чтобы сделать то же с каждой.</UIRethemedWildlife_TameBoxTip>
+	<!-- EN: {0} ({1} {2}) is your best tamer for it. -->
+	<UIRethemedWildlife_Tame_Best>{0} ({1} {2}) — ваш лучший укротитель для него.</UIRethemedWildlife_Tame_Best>
+	<!-- EN: Bonded to {0}: {1} -->
+	<UIRethemedWildlife_Tame_Bonded>Связано с {0}: {1}</UIRethemedWildlife_Tame_Bonded>
+	<!-- EN: A failed attempt has a {0} chance it turns on them. -->
+	<UIRethemedWildlife_Tame_Fails>Неудачная попытка имеет шанс {0}, что оно набросится на них.</UIRethemedWildlife_Tame_Fails>
+	<!-- EN: {0} is inspired to tame, so it can't fail. -->
+	<UIRethemedWildlife_Tame_Inspired>{0} вдохновлён на приручение, поэтому неудача невозможна.</UIRethemedWildlife_Tame_Inspired>
+	<!-- EN: It needs {0} {1} to tame. None of your tamers has it. -->
+	<UIRethemedWildlife_Tame_NeedsSkill>Ему нужно {0} {1} для приручения. Ни у одного из ваших укротителей его нет.</UIRethemedWildlife_Tame_NeedsSkill>
+	<!-- EN: {0}'s own tame chance: {1} -->
+	<UIRethemedWildlife_Tame_Own>Собственный шанс приручения у {0}: {1}</UIRethemedWildlife_Tame_Own>
+	<!-- EN: In a prison cell: {0} -->
+	<UIRethemedWildlife_Tame_Prisoner>В тюремной камере: {0}</UIRethemedWildlife_Tame_Prisoner>
+	<!-- EN: From {0} to {1} each attempt, each with your best tamer for it. Hover an animal for who and why. -->
+	<UIRethemedWildlife_Tame_Range>От {0} до {1} за каждую попытку, каждая с вашим лучшим укротителем для него. Наведите животное, чтобы увидеть кто и почему.</UIRethemedWildlife_Tame_Range>
+	<!-- EN: Venerated by their ideoligion: {0} -->
+	<UIRethemedWildlife_Tame_Venerated>Почитается их идеологией: {0}</UIRethemedWildlife_Tame_Venerated>
+	<!-- EN: Who may tame it rules out every tamer who could. -->
+	<UIRethemedWildlife_Tame_WhoRules>Правило «Кто может приручить» исключает каждого укротителя, который мог бы.</UIRethemedWildlife_Tame_WhoRules>
+	<!-- EN: Wildness {0}: {1} -->
+	<UIRethemedWildlife_Tame_Wildness>Дикость {0}: {1}</UIRethemedWildlife_Tame_Wildness>
+	<!-- EN: Your tamers can (best {0}) -->
+	<UIRethemedWildlife_TamersCan>Ваши укротители могут (лучший — {0})</UIRethemedWildlife_TamersCan>
+	<!-- EN: Your tamers can (none) -->
+	<UIRethemedWildlife_TamersCanNone>Ваши укротители могут (никто)</UIRethemedWildlife_TamersCanNone>
+	<!-- EN: Show only animals your best tamer on this map has the Animals skill to tame: the colonists who do Handling work, and the highest Animals skill among them. -->
+	<UIRethemedWildlife_TamersCanTip>Показывать только животных, которых ваш лучший укротитель на этой карте может приручить по навыку «Работа с животными»: колонистов с работой «Обращение с животными» и наивысший навык «Работа с животными» среди них.</UIRethemedWildlife_TamersCanTip>
+	<!-- EN: Aggressive -->
+	<UIRethemedWildlife_Threat_Aggressive>Агрессивное</UIRethemedWildlife_Threat_Aggressive>
+	<!-- EN: Fights back more than {0} of the time when harmed, but isn't strong. Send armed hunters. -->
+	<UIRethemedWildlife_Threat_AggressiveTip>Сопротивляется более {0} времени при ранении, но не сильно. Отправьте вооружённых охотников.</UIRethemedWildlife_Threat_AggressiveTip>
+	<!-- EN: Dangerous -->
+	<UIRethemedWildlife_Threat_Dangerous>Опасное</UIRethemedWildlife_Threat_Dangerous>
+	<!-- EN: Can fight back and is strong (combat power {1} or more). It can maim or kill a hunter. -->
+	<UIRethemedWildlife_Threat_DangerousTip>Может сопротивляться и сильно (боевая мощь {1} или больше). Может искалечить или убить охотника.</UIRethemedWildlife_Threat_DangerousTip>
+	<!-- EN: Passive -->
+	<UIRethemedWildlife_Threat_Passive>Пассивное</UIRethemedWildlife_Threat_Passive>
+	<!-- EN: Never fights back when hunted and isn't a predator. Safe to hunt. -->
+	<UIRethemedWildlife_Threat_PassiveTip>Никогда не сопротивляется при охоте и не хищник. Безопасно охотиться.</UIRethemedWildlife_Threat_PassiveTip>
+	<!-- EN: Wary -->
+	<UIRethemedWildlife_Threat_Wary>Осторожное</UIRethemedWildlife_Threat_Wary>
+	<!-- EN: Fights back at most {0} of the time when harmed (or is a predator), and isn't strong. Usually safe to hunt. -->
+	<UIRethemedWildlife_Threat_WaryTip>Сопротивляется не более {0} времени при ранении (или является хищником) и не сильно. Обычно безопасно охотиться.</UIRethemedWildlife_Threat_WaryTip>
+	<!-- EN: Wild people -->
+	<UIRethemedWildlife_Threat_WildPerson>Дикие люди</UIRethemedWildlife_Threat_WildPerson>
+	<!-- EN: A person living wild, not an animal. Taming one invites them to join your colony; hunting one kills a person, and your colonists may not take that well. -->
+	<UIRethemedWildlife_Threat_WildPersonTip>Человек, живущий в дикой природе, не животное. Приручение такого приглашает его присоединиться к вашей колонии; охота на него убивает человека, и ваши колонисты могут воспринять это плохо.</UIRethemedWildlife_Threat_WildPersonTip>
+	<!-- EN: Wildlife -->
+	<UIRethemedWildlife_Title>Дикая природа</UIRethemedWildlife_Title>
+	<!-- EN: all {0} -->
+	<UIRethemedWildlife_Total>все {0}</UIRethemedWildlife_Total>
+	<!-- EN: Show only animals that can be trained up to {0} once tamed. Advanced training is what lets you release an animal to attack, for an animal combat squad. -->
+	<UIRethemedWildlife_TrainingTip>Показывать только животных, которых после приручения можно обучить до уровня не ниже {0}. Продвинутое обучение позволяет выпустить животное атаковать, для боевого отряда животных.</UIRethemedWildlife_TrainingTip>
+	<!-- EN: Click to show only animals with this, again to show only animals without it, and again to stop filtering. -->
+	<UIRethemedWildlife_TraitCycleTip>Щёлкните, чтобы показывать только животных с этим; ещё раз — только без этого; ещё раз — прекратить фильтрацию.</UIRethemedWildlife_TraitCycleTip>
+	<!-- EN: Manhunting -->
+	<UIRethemedWildlife_Trait_Manhunting>Охота на людей</UIRethemedWildlife_Trait_Manhunting>
+	<!-- EN: Attacking colonists right now. -->
+	<UIRethemedWildlife_Trait_ManhuntingTip>Прямо сейчас атакует колонистов.</UIRethemedWildlife_Trait_ManhuntingTip>
+	<!-- EN: Predator -->
+	<UIRethemedWildlife_Trait_Predator>Хищник</UIRethemedWildlife_Trait_Predator>
+	<!-- EN: Hunts other animals, and may hunt small or weak colonists when hungry. -->
+	<UIRethemedWildlife_Trait_PredatorTip>Охотится на других животных и может охотиться на маленьких или слабых колонистов, когда голоден.</UIRethemedWildlife_Trait_PredatorTip>
+	<!-- EN: Pregnant -->
+	<UIRethemedWildlife_Trait_Pregnant>Беременная</UIRethemedWildlife_Trait_Pregnant>
+	<!-- EN: Carrying young. -->
+	<UIRethemedWildlife_Trait_PregnantTip>Вынашивает детёнышей.</UIRethemedWildlife_Trait_PregnantTip>
+	<!-- EN: Sick -->
+	<UIRethemedWildlife_Trait_Sick>Больное</UIRethemedWildlife_Trait_Sick>
+	<!-- EN: Has an illness. -->
+	<UIRethemedWildlife_Trait_SickTip>Имеет болезнь.</UIRethemedWildlife_Trait_SickTip>
+	<!-- EN: Tameable -->
+	<UIRethemedWildlife_Trait_Tameable>Приручаемое</UIRethemedWildlife_Trait_Tameable>
+	<!-- EN: Can be marked for taming. -->
+	<UIRethemedWildlife_Trait_TameableTip>Можно отметить для приручения.</UIRethemedWildlife_Trait_TameableTip>
+	<!-- EN: Young -->
+	<UIRethemedWildlife_Trait_Young>Молодое</UIRethemedWildlife_Trait_Young>
+	<!-- EN: Not fully grown, so it gives less meat and leather. -->
+	<UIRethemedWildlife_Trait_YoungTip>Не полностью выросшее, поэтому даёт меньше мяса и кожи.</UIRethemedWildlife_Trait_YoungTip>
+	<!-- EN: About {0} when butchered, if the butcher wastes nothing. Hunting with guns and explosives can spoil some of it. -->
+	<UIRethemedWildlife_ValueTip>Около {0} при разделке, если мясник ничего не испортит. Охота с оружием и взрывчаткой может испортить часть.</UIRethemedWildlife_ValueTip>
+	<!-- EN: Gallery -->
+	<UIRethemedWildlife_View_Gallery>Галерея</UIRethemedWildlife_View_Gallery>
+	<!-- EN: Show the animals as a gallery of picture cards under their kind. The filters, sorting, details and marking many at once work the same. -->
+	<UIRethemedWildlife_View_GalleryTip>Показывать животных галереей картинок-карточек под их видом. Фильтры, сортировка, детали и отметка многих работают так же.</UIRethemedWildlife_View_GalleryTip>
+	<!-- EN: List -->
+	<UIRethemedWildlife_View_List>Список</UIRethemedWildlife_View_List>
+	<!-- EN: Show the animals as a list, a row each under their kind, with columns for their threat, what they give and what they're worth. -->
+	<UIRethemedWildlife_View_ListTip>Показывать животных списком, по строке под их видом, со столбцами их угрозы, того, что они дают, и сколько стоят.</UIRethemedWildlife_View_ListTip>
+	<!-- EN: Anyone -->
+	<UIRethemedWildlife_Who_Anyone>Любой</UIRethemedWildlife_Who_Anyone>
+	<!-- EN: Whoever is free -->
+	<UIRethemedWildlife_Who_AnyoneNote>Кто свободен</UIRethemedWildlife_Who_AnyoneNote>
+	<!-- EN: Any colonist who tames or hunts may do it, as the game does without this mod. -->
+	<UIRethemedWildlife_Who_AnyoneTip>Любой колонист, который приручает или охотит, может делать это, как в игре без этого мода.</UIRethemedWildlife_Who_AnyoneTip>
+	<!-- EN: Who: {0} -->
+	<UIRethemedWildlife_Who_Button>Кто: {0}</UIRethemedWildlife_Who_Button>
+	<!-- EN: Choose who may tame or hunt these animals: anyone, anyone with at least a skill, or one colonist, as a workbench bill's worker setting. Nobody else takes the job, even while the one chosen is downed or drafted; if they die or leave the colony, it goes back to anyone. -->
+	<UIRethemedWildlife_Who_ButtonTip>Выберите, кто может приручать или охотить этих животных: любой, любой с навыком не ниже указанного или один колонист, как настройка исполнителя в задании верстака. Никто другой не берётся за работу, даже пока выбранный выбыл из строя или призван; если он умрёт или покинет колонию, всё вернётся к «Любой».</UIRethemedWildlife_Who_ButtonTip>
+	<!-- EN: Who tames or hunts -->
+	<UIRethemedWildlife_Who_ButtonTitle>Кто приручает или охотит</UIRethemedWildlife_Who_ButtonTitle>
+	<!-- EN: {0} can't tame or hunt. -->
+	<UIRethemedWildlife_Who_ColonistCant>{0} не может приручать или охотить.</UIRethemedWildlife_Who_ColonistCant>
+	<!-- EN: Only {0} may tame or hunt these animals. Nobody else takes the job while {0} is downed or drafted; if {0} dies or leaves the colony, it goes back to anyone. -->
+	<UIRethemedWildlife_Who_ColonistTip>Только {0} может приручать или охотить этих животных. Никто другой не берётся за работу, пока {0} выбыл из строя или призван; если {0} умрёт или покинет колонию, всё вернётся к «Любой».</UIRethemedWildlife_Who_ColonistTip>
+	<!-- EN: Colonists -->
+	<UIRethemedWildlife_Who_Colonists>Колонисты</UIRethemedWildlife_Who_Colonists>
+	<!-- EN: Who for {0} animals -->
+	<UIRethemedWildlife_Who_ForMany>Кто для {0} животных</UIRethemedWildlife_Who_ForMany>
+	<!-- EN: Who for {0} -->
+	<UIRethemedWildlife_Who_ForOne>Кто для {0}</UIRethemedWildlife_Who_ForOne>
+	<!-- EN: Who tames or hunts... -->
+	<UIRethemedWildlife_Who_Menu>Кто приручает или охотит...</UIRethemedWildlife_Who_Menu>
+	<!-- EN: Mixed -->
+	<UIRethemedWildlife_Who_Mixed>Смешанно</UIRethemedWildlife_Who_Mixed>
+	<!-- EN: Needs {0} {1} (set in the Wildlife tab) -->
+	<UIRethemedWildlife_Who_NeedsSkill>Нужно {0} {1} (установлено на вкладке «Дикая природа»)</UIRethemedWildlife_Who_NeedsSkill>
+	<!-- EN: No colonists on this map. -->
+	<UIRethemedWildlife_Who_NoColonists>На этой карте нет колонистов.</UIRethemedWildlife_Who_NoColonists>
+	<!-- EN: Only {0} may (set in the Wildlife tab) -->
+	<UIRethemedWildlife_Who_OnlyWorker>Только {0} может (установлено на вкладке «Дикая природа»)</UIRethemedWildlife_Who_OnlyWorker>
+	<!-- EN: Who may -->
+	<UIRethemedWildlife_Who_Row>Кто может</UIRethemedWildlife_Who_Row>
+	<!-- EN: Who may tame or hunt these animals. Set it with Who in Batch changes, for the animals selected. -->
+	<UIRethemedWildlife_Who_RowTip>Кто может приручать или охотить этих животных. Установите через «Кто» в «Массовых изменениях» для выбранных животных.</UIRethemedWildlife_Who_RowTip>
+	<!-- EN: Skill {0} or more -->
+	<UIRethemedWildlife_Who_Skill>Навык {0} или выше</UIRethemedWildlife_Who_Skill>
+	<!-- EN: {0} can tame, {1} can hunt -->
+	<UIRethemedWildlife_Who_SkillNote>{0} могут приручать, {1} могут охотить</UIRethemedWildlife_Who_SkillNote>
+	<!-- EN: Skill {0}+ -->
+	<UIRethemedWildlife_Who_SkillShort>Навык {0}+</UIRethemedWildlife_Who_SkillShort>
+	<!-- EN: Only a colonist with at least {0} in the skill may do it: {1} to tame, {2} to hunt. -->
+	<UIRethemedWildlife_Who_SkillTip>Только колонист с навыком не ниже {0} может делать это: {1} для приручения, {2} для охоты.</UIRethemedWildlife_Who_SkillTip>
+	<!-- EN: At least this skill -->
+	<UIRethemedWildlife_Who_Skills>Хотя бы этот навык</UIRethemedWildlife_Who_Skills>
+	<!-- EN: Only {0} may tame or hunt it. Change it with Who in Batch changes, or right-click the row. -->
+	<UIRethemedWildlife_Who_TagTip>Только {0} может приручать или охотить его. Измените это через «Кто» в «Массовых изменениях» или правым щелчком по строке.</UIRethemedWildlife_Who_TagTip>
+	<!-- EN: {0}: about {1} when butchered, worth {2}. -->
+	<UIRethemedWildlife_YieldTip>{0}: около {1} при разделке, стоимостью {2}.</UIRethemedWildlife_YieldTip>
+</LanguageData>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: This pawn is very briefly sterile to avoid having Rimworld attempt to make them pregnant again so quickly.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_BriefSterility.description>Пешка очень кратко стерильна, чтобы избежать попыток игры снова забеременеть так быстро.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_BriefSterility.description>
+	<!-- EN: brief sterility -->
+	<EBSG_BriefSterility.label>кратковременная стерильность</EBSG_BriefSterility.label>
+	<!-- EN: permanent genetic damage -->
+	<EBSG_GeneticDamage.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>постоянное генетическое повреждение</EBSG_GeneticDamage.comps.HediffComp_GetsPermanent.instantlyPermanentLabel>
+	<!-- EN: permanent genetic damage -->
+	<EBSG_GeneticDamage.comps.HediffComp_GetsPermanent.permanentLabel>постоянное генетическое повреждение</EBSG_GeneticDamage.comps.HediffComp_GetsPermanent.permanentLabel>
+	<!-- EN: The genetic code for this part was damaged, causing it to no longer function properly.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_GeneticDamage.description>Генетический код этой части повреждён, из-за чего она больше не функционирует должным образом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_GeneticDamage.description>
+	<!-- EN: Genetically Damaged -->
+	<EBSG_GeneticDamage.injuryProps.destroyedLabel>Генетически повреждённая</EBSG_GeneticDamage.injuryProps.destroyedLabel>
+	<!-- EN: genetic damage -->
+	<EBSG_GeneticDamage.label>генетическое повреждение</EBSG_GeneticDamage.label>
+	<!-- EN: genetically damaged part -->
+	<EBSG_GeneticDamage.labelNoun>генетически повреждённая часть</EBSG_GeneticDamage.labelNoun>
+	<!-- EN: {0} in the {1} -->
+	<EBSG_GeneticDamage.labelNounPretty>{0} в {1}</EBSG_GeneticDamage.labelNounPretty>
+	<!-- EN: This person has a genetically-induced biochemical dependency on a specific drug. Without regular consumption of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.  Takes effect after age: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_GeneticDrugDependency.description>У этого человека генетически обусловленная биохимическая зависимость от конкретного препарата. Без регулярного употребления препарата его тело не может поддерживать здоровое состояние, и он будет страдать от ухудшающегося здоровья и настроения, пока не умрёт.  Действует после возраста: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_GeneticDrugDependency.description>
+	<!-- EN: chemical dependency -->
+	<EBSG_GeneticDrugDependency.label>химическая зависимость</EBSG_GeneticDrugDependency.label>
+	<!-- EN: a deficiency coma -->
+	<EBSG_GeneticDrugDependency.stages.2.overrideLabel>кома из-за недостатка</EBSG_GeneticDrugDependency.stages.2.overrideLabel>
+	<!-- EN: deficiency -->
+	<EBSG_GeneticDrugDependency.stages.deficiency.label>недостаток</EBSG_GeneticDrugDependency.stages.deficiency.label>
+	<!-- EN: This person has a genetically-induced biochemical reliance on a specific drug. Without frequent doses of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.  Takes effect after age: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_GeneticDrugReliance.description>У этого человека генетически обусловленная биохимическая потребность в конкретном препарате. Без частых доз препарата его тело не может поддерживать здоровое состояние, и он будет страдать от ухудшающегося здоровья и настроения, пока не умрёт.  Действует после возраста: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_GeneticDrugReliance.description>
+	<!-- EN: chemical reliance -->
+	<EBSG_GeneticDrugReliance.label>химическая потребность</EBSG_GeneticDrugReliance.label>
+	<!-- EN: a deficiency coma -->
+	<EBSG_GeneticDrugReliance.stages.2.overrideLabel>кома из-за недостатка</EBSG_GeneticDrugReliance.stages.2.overrideLabel>
+	<!-- EN: deficiency -->
+	<EBSG_GeneticDrugReliance.stages.deficiency.label>недостаток</EBSG_GeneticDrugReliance.stages.deficiency.label>
+	<!-- EN: This person has a genetically-induced biochemical dependency on a specific food. Without regular consumption of the foods, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.  Takes effect after age: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_GeneticFoodDependency.description>У этого человека генетически обусловленная биохимическая зависимость от конкретной пищи. Без регулярного употребления пищи его тело не может поддерживать здоровое состояние, и он будет страдать от ухудшающегося здоровья и настроения, пока не умрёт.  Действует после возраста: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_GeneticFoodDependency.description>
+	<!-- EN: food dependency -->
+	<EBSG_GeneticFoodDependency.label>пищевая зависимость</EBSG_GeneticFoodDependency.label>
+	<!-- EN: a deficiency coma -->
+	<EBSG_GeneticFoodDependency.stages.2.overrideLabel>кома из-за недостатка</EBSG_GeneticFoodDependency.stages.2.overrideLabel>
+	<!-- EN: deficiency -->
+	<EBSG_GeneticFoodDependency.stages.deficiency.label>недостаток</EBSG_GeneticFoodDependency.stages.deficiency.label>
+	<!-- EN: This person has a genetically-induced biochemical dependency on a specific food group. Without regular consumption of the foods, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.  Takes effect after age: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_GeneticFoodGroupDependency.description>У этого человека генетически обусловленная биохимическая зависимость от конкретной группы пищи. Без регулярного употребления пищи его тело не может поддерживать здоровое состояние, и он будет страдать от ухудшающегося здоровья и настроения, пока не умрёт.  Действует после возраста: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_GeneticFoodGroupDependency.description>
+	<!-- EN: food dependency -->
+	<EBSG_GeneticFoodGroupDependency.label>пищевая зависимость</EBSG_GeneticFoodGroupDependency.label>
+	<!-- EN: a deficiency coma -->
+	<EBSG_GeneticFoodGroupDependency.stages.2.overrideLabel>кома из-за недостатка</EBSG_GeneticFoodGroupDependency.stages.2.overrideLabel>
+	<!-- EN: deficiency -->
+	<EBSG_GeneticFoodGroupDependency.stages.deficiency.label>недостаток</EBSG_GeneticFoodGroupDependency.stages.deficiency.label>
+	<!-- EN: This person has a genetically-induced biochemical reliance on a specific food group. Without frequent doses of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.  Takes effect after age: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_GeneticFoodGroupReliance.description>У этого человека генетически обусловленная биохимическая потребность в конкретной группе пищи. Без частых доз пищи его тело не может поддерживать здоровое состояние, и он будет страдать от ухудшающегося здоровья и настроения, пока не умрёт.  Действует после возраста: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_GeneticFoodGroupReliance.description>
+	<!-- EN: food reliance -->
+	<EBSG_GeneticFoodGroupReliance.label>пищевая потребность</EBSG_GeneticFoodGroupReliance.label>
+	<!-- EN: a deficiency coma -->
+	<EBSG_GeneticFoodGroupReliance.stages.2.overrideLabel>кома из-за недостатка</EBSG_GeneticFoodGroupReliance.stages.2.overrideLabel>
+	<!-- EN: deficiency -->
+	<EBSG_GeneticFoodGroupReliance.stages.deficiency.label>недостаток</EBSG_GeneticFoodGroupReliance.stages.deficiency.label>
+	<!-- EN: This person has a genetically-induced biochemical reliance on a specific food/food group. Without frequent doses of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.  Takes effect after age: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt; -->
+	<EBSG_GeneticFoodReliance.description>У этого человека генетически обусловленная биохимическая потребность в конкретной пище или группе пищи. Без частых доз пищи его тело не может поддерживать здоровое состояние, и он будет страдать от ухудшающегося здоровья и настроения, пока не умрёт.  Действует после возраста: 13.  &lt;i&gt;&lt;color=#66E0E4FF&gt;EBSG Framework&lt;/color&gt;&lt;/i&gt;</EBSG_GeneticFoodReliance.description>
+	<!-- EN: food reliance -->
+	<EBSG_GeneticFoodReliance.label>пищевая потребность</EBSG_GeneticFoodReliance.label>
+	<!-- EN: a deficiency coma -->
+	<EBSG_GeneticFoodReliance.stages.2.overrideLabel>кома из-за недостатка</EBSG_GeneticFoodReliance.stages.2.overrideLabel>
+	<!-- EN: deficiency -->
+	<EBSG_GeneticFoodReliance.stages.deficiency.label>недостаток</EBSG_GeneticFoodReliance.stages.deficiency.label>
+</LanguageData>

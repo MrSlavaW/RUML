@@ -1,0 +1,623 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: {0_labelShort} is awake. -->
+	<AbilityCantApplyAwake>{0_labelShort} бодрствует.</AbilityCantApplyAwake>
+	<!-- EN: Caster must be {0} or older -->
+	<AbilityCasterAgeAbove>Заклинатель должен быть не моложе {0}</AbilityCasterAgeAbove>
+	<!-- EN: Caster must be {0} or younger -->
+	<AbilityCasterAgeBelow>Заклинатель должен быть не старше {0}</AbilityCasterAgeBelow>
+	<!-- EN: Caster must be between {0} and {1} years old -->
+	<AbilityCasterAgeBetween>Заклинатель должен быть возрастом от {0} до {1} лет</AbilityCasterAgeBetween>
+	<!-- EN: Caster cannot be between {0} and {1} years old -->
+	<AbilityCasterAgeNotBetween>Заклинатель не может быть возрастом от {0} до {1} лет</AbilityCasterAgeNotBetween>
+	<!-- EN: Caster not in the right faction -->
+	<AbilityCasterFaction>Заклинатель не в той фракции</AbilityCasterFaction>
+	<!-- EN: Caster not a part of the {0} faction -->
+	<AbilityCasterFactionOne>Заклинатель не состоит во фракции {0}</AbilityCasterFactionOne>
+	<!-- EN: Caster has certain hediff(s) -->
+	<AbilityCasterHediff>У заклинателя есть определённые патологии</AbilityCasterHediff>
+	<!-- EN: Caster has the {0} hediff -->
+	<AbilityCasterHediffOne>У заклинателя есть патология {0}</AbilityCasterHediffOne>
+	<!-- EN: Caster's {0} is too high -->
+	<AbilityCasterHighCheck>Показатель {0} заклинателя слишком высок</AbilityCasterHighCheck>
+	<!-- EN: The caster's inventory is missing required items. -->
+	<AbilityCasterInventory>В инвентаре заклинателя отсутствуют необходимые предметы.</AbilityCasterInventory>
+	<!-- EN: Caster must be in an area with brightness between {0} and {1} -->
+	<AbilityCasterLightLevel>Заклинатель должен находиться в области с яркостью между {0} и {1}</AbilityCasterLightLevel>
+	<!-- EN: Caster must be in an area with brightness below {0} and above {1} -->
+	<AbilityCasterLightLevelInvert>Заклинатель должен находиться в области с яркостью ниже {0} и выше {1}</AbilityCasterLightLevelInvert>
+	<!-- EN: Caster's {0} is too low -->
+	<AbilityCasterLowCheck>Показатель {0} заклинателя слишком низок</AbilityCasterLowCheck>
+	<!-- EN: Caster's needs are not in the correct ranges -->
+	<AbilityCasterNeedsCheck>Потребности заклинателя не в правильных диапазонах</AbilityCasterNeedsCheck>
+	<!-- EN: Caster cannot be in the {0} faction -->
+	<AbilityCasterNoFaction>Заклинатель не может состоять во фракции {0}</AbilityCasterNoFaction>
+	<!-- EN: Caster doesn't have a valid map to target. -->
+	<AbilityCasterNoMap>У заклинателя нет допустимой карты для выбора цели.</AbilityCasterNoMap>
+	<!-- EN: Caster cannot be under a roof -->
+	<AbilityCasterNoRoof>Заклинатель не может находиться под крышей</AbilityCasterNoRoof>
+	<!-- EN: Caster cannot be under a thick roof -->
+	<AbilityCasterNoThickRoof>Заклинатель не может находиться под толстой крышей</AbilityCasterNoThickRoof>
+	<!-- EN: Caster can't use {0} -->
+	<AbilityCasterNoneCheck>Заклинатель не может использовать {0}</AbilityCasterNoneCheck>
+	<!-- EN: Caster must be under a roof -->
+	<AbilityCasterRoof>Заклинатель должен находиться под крышей</AbilityCasterRoof>
+	<!-- EN: Caster must be under a thick roof -->
+	<AbilityCasterThickRoof>Заклинатель должен находиться под толстой крышей</AbilityCasterThickRoof>
+	<!-- EN: Caster has the {0} trait -->
+	<AbilityCasterTraitOne>У заклинателя есть черта {0}</AbilityCasterTraitOne>
+	<!-- EN: {0_labelShort} does not have enough {1}. -->
+	<AbilityDisabledNoResource>У {0_labelShort} недостаточно {1}.</AbilityDisabledNoResource>
+	<!-- EN: {0_labelShort} lacks the {1} gene. -->
+	<AbilityDisabledNoResourceGene>У {0_labelShort} нет гена {1}.</AbilityDisabledNoResourceGene>
+	<!-- EN: {0_labelShort} has too much {1}. -->
+	<AbilityDisabledTooMuchResource>У {0_labelShort} слишком много {1}.</AbilityDisabledTooMuchResource>
+	<!-- EN: An existing map condition is obstructing the ability from working. -->
+	<AbilityGameCondition>Существующее условие карты мешает работе способности.</AbilityGameCondition>
+	<!-- EN: This map is currently experiencing a(n) {0} -->
+	<AbilityGameConditionOne>На этой карте сейчас действует {0}</AbilityGameConditionOne>
+	<!-- EN: The map must be experiencing certain conditions -->
+	<AbilityGameNoCondition>На карте должны действовать определённые условия</AbilityGameNoCondition>
+	<!-- EN: This map is not currently experiencing a(n) {0} -->
+	<AbilityGameNoConditionOne>На этой карте сейчас нет {0}</AbilityGameNoConditionOne>
+	<!-- EN: Go to random ally -->
+	<AbilityGoToAlly>Перейти к случайному союзнику</AbilityGoToAlly>
+	<!-- EN: Battery level is too high. -->
+	<AbilityHighBattery>Уровень заряда аккумулятора слишком высок.</AbilityHighBattery>
+	<!-- EN: It's raining too much -->
+	<AbilityHighRain>Дождь слишком сильный</AbilityHighRain>
+	<!-- EN: It's snowing too much -->
+	<AbilityHighSnow>Снег слишком сильный</AbilityHighSnow>
+	<!-- EN: Go to random area in home -->
+	<AbilityHomeTeleport>Перейти в случайную область дома</AbilityHomeTeleport>
+	<!-- EN: Join caravan -->
+	<AbilityJoinCaravan>Присоединиться к каравану</AbilityJoinCaravan>
+	<!-- EN: Battery level is too low. -->
+	<AbilityLowBattery>Уровень заряда аккумулятора слишком низок.</AbilityLowBattery>
+	<!-- EN: It's not raining enough -->
+	<AbilityLowRain>Дождь слишком слабый</AbilityLowRain>
+	<!-- EN: It's not snowing enough -->
+	<AbilityLowSnow>Снег слишком слабый</AbilityLowSnow>
+	<!-- EN: Go to random area in map -->
+	<AbilityMapTeleport>Перейти в случайную область карты</AbilityMapTeleport>
+	<!-- EN: Caster is missing a required hediff -->
+	<AbilityNoCasterHediff>У заклинателя отсутствует необходимая патология</AbilityNoCasterHediff>
+	<!-- EN: Caster must have the hediff {0} -->
+	<AbilityNoCasterHediffOne>Заклинатель должен иметь патологию {0}</AbilityNoCasterHediffOne>
+	<!-- EN: Caster is missing a required trait -->
+	<AbilityNoCasterTrait>У заклинателя отсутствует необходимая черта</AbilityNoCasterTrait>
+	<!-- EN: Caster must have the trait {0} -->
+	<AbilityNoCasterTraitOne>Заклинатель должен иметь черту {0}</AbilityNoCasterTraitOne>
+	<!-- EN: Must target an area filled with pollution. -->
+	<AbilityNoPollution>Нужно выбрать область, заполненную загрязнением.</AbilityNoPollution>
+	<!-- EN: Must target an area that is completely roofed. -->
+	<AbilityNoRoof>Нужно выбрать область, полностью под крышей.</AbilityNoRoof>
+	<!-- EN: Target is missing a required gene -->
+	<AbilityNoTargetGene>У цели отсутствует необходимый ген</AbilityNoTargetGene>
+	<!-- EN: Target must have the {0} gene -->
+	<AbilityNoTargetGeneOne>Цель должна иметь ген {0}</AbilityNoTargetGeneOne>
+	<!-- EN: Target is missing a required hediff -->
+	<AbilityNoTargetHediff>У цели отсутствует необходимая патология</AbilityNoTargetHediff>
+	<!-- EN: Target must have the {0} hediff -->
+	<AbilityNoTargetHediffOne>Цель должна иметь патологию {0}</AbilityNoTargetHediffOne>
+	<!-- EN: Target is missing a required trait -->
+	<AbilityNoTargetTrait>У цели отсутствует необходимая черта</AbilityNoTargetTrait>
+	<!-- EN: Target must have the trait {0} -->
+	<AbilityNoTargetTraitOne>Цель должна иметь черту {0}</AbilityNoTargetTraitOne>
+	<!-- EN: Must target an area filled with water. -->
+	<AbilityNoWater>Нужно выбрать область, заполненную водой.</AbilityNoWater>
+	<!-- EN: Requires certain types of weather -->
+	<AbilityNoWeather>Требуется определённая погода</AbilityNoWeather>
+	<!-- EN: Map needs specific weather: {0} -->
+	<AbilityNoWeatherOne>На карте нужна определённая погода: {0}</AbilityNoWeatherOne>
+	<!-- EN: Must target a battery. -->
+	<AbilityNotBattery>Нужно выбрать аккумулятор.</AbilityNotBattery>
+	<!-- EN: Target is not a valid pawn kind -->
+	<AbilityPawnKind>Цель не является допустимым видом пешки</AbilityPawnKind>
+	<!-- EN: Must target an area that has no plants. -->
+	<AbilityPlant>Нужно выбрать область без растений.</AbilityPlant>
+	<!-- EN: Must target an area without pollution. -->
+	<AbilityPollution>Нужно выбрать область без загрязнения.</AbilityPollution>
+	<!-- EN: Must research {0} -->
+	<AbilityRequiresResearch>Нужно исследовать {0}</AbilityRequiresResearch>
+	<!-- EN: Target must be {0} or older -->
+	<AbilityTargetAgeAbove>Цель должна быть не моложе {0}</AbilityTargetAgeAbove>
+	<!-- EN: Target must be {0} or younger -->
+	<AbilityTargetAgeBelow>Цель должна быть не старше {0}</AbilityTargetAgeBelow>
+	<!-- EN: Target must be between {0} and {1} years old -->
+	<AbilityTargetAgeBetween>Цель должна быть возрастом от {0} до {1} лет</AbilityTargetAgeBetween>
+	<!-- EN: Target cannot be between {0} and {1} years old -->
+	<AbilityTargetAgeNotBetween>Цель не может быть возрастом от {0} до {1} лет</AbilityTargetAgeNotBetween>
+	<!-- EN: Target not in the right faction -->
+	<AbilityTargetFaction>Цель не в той фракции</AbilityTargetFaction>
+	<!-- EN: Target cannot be in a faction -->
+	<AbilityTargetFactionNone>Цель не может состоять во фракции</AbilityTargetFactionNone>
+	<!-- EN: Target not a part of the {0} faction -->
+	<AbilityTargetFactionOne>Цель не состоит во фракции {0}</AbilityTargetFactionOne>
+	<!-- EN: Target has certain gene(s) -->
+	<AbilityTargetGene>У цели есть определённые гены</AbilityTargetGene>
+	<!-- EN: Target has the {0} gene -->
+	<AbilityTargetGeneOne>У цели есть ген {0}</AbilityTargetGeneOne>
+	<!-- EN: Target has certain hediff(s) -->
+	<AbilityTargetHediff>У цели есть определённые патологии</AbilityTargetHediff>
+	<!-- EN: Target has the {0} hediff -->
+	<AbilityTargetHediffOne>У цели есть патология {0}</AbilityTargetHediffOne>
+	<!-- EN: Target's {0} is too high -->
+	<AbilityTargetHighCheck>Показатель {0} цели слишком высок</AbilityTargetHighCheck>
+	<!-- EN: Target must be hostile -->
+	<AbilityTargetHostile>Цель должна быть враждебной</AbilityTargetHostile>
+	<!-- EN: The target's inventory is missing required items. -->
+	<AbilityTargetInventory>В инвентаре цели отсутствуют необходимые предметы.</AbilityTargetInventory>
+	<!-- EN: Target must be in an area with brightness between {0} and {1} -->
+	<AbilityTargetLightLevel>Цель должна находиться в области с яркостью между {0} и {1}</AbilityTargetLightLevel>
+	<!-- EN: Target must be in an area with brightness below {0} and above {1} -->
+	<AbilityTargetLightLevelInvert>Цель должна находиться в области с яркостью ниже {0} и выше {1}</AbilityTargetLightLevelInvert>
+	<!-- EN: Target's {0} is too low -->
+	<AbilityTargetLowCheck>Показатель {0} цели слишком низок</AbilityTargetLowCheck>
+	<!-- EN: Not in valid mental state -->
+	<AbilityTargetMentalState>Не в допустимом психическом состоянии</AbilityTargetMentalState>
+	<!-- EN: Is in {0} mental state -->
+	<AbilityTargetMentalStateForbidden>Находится в психическом состоянии {0}</AbilityTargetMentalStateForbidden>
+	<!-- EN: Target must be a pawn -->
+	<AbilityTargetMustBePawn>Цель должна быть пешкой</AbilityTargetMustBePawn>
+	<!-- EN: Target's needs are not in the correct ranges -->
+	<AbilityTargetNeedsCheck>Потребности цели не в правильных диапазонах</AbilityTargetNeedsCheck>
+	<!-- EN: Target cannot be in the {0} faction -->
+	<AbilityTargetNoFaction>Цель не может состоять во фракции {0}</AbilityTargetNoFaction>
+	<!-- EN: Target cannot be under a roof -->
+	<AbilityTargetNoRoof>Цель не может находиться под крышей</AbilityTargetNoRoof>
+	<!-- EN: Target cannot be under a thick roof -->
+	<AbilityTargetNoThickRoof>Цель не может находиться под толстой крышей</AbilityTargetNoThickRoof>
+	<!-- EN: Target must not be in your faction -->
+	<AbilityTargetNonPlayer>Цель не должна состоять в вашей фракции</AbilityTargetNonPlayer>
+	<!-- EN: Target can't use {0} -->
+	<AbilityTargetNoneCheck>Цель не может использовать {0}</AbilityTargetNoneCheck>
+	<!-- EN: Target must be in your faction -->
+	<AbilityTargetPlayer>Цель должна состоять в вашей фракции</AbilityTargetPlayer>
+	<!-- EN: Target must be under a roof -->
+	<AbilityTargetRoof>Цель должна находиться под крышей</AbilityTargetRoof>
+	<!-- EN: Target must be under a thick roof -->
+	<AbilityTargetThickRoof>Цель должна находиться под толстой крышей</AbilityTargetThickRoof>
+	<!-- EN: Target has the {0} trait -->
+	<AbilityTargetTraitOne>У цели есть черта {0}</AbilityTargetTraitOne>
+	<!-- EN: Target is a {0} -->
+	<AbilityTargetXenotype>Цель — {0}</AbilityTargetXenotype>
+	<!-- EN: Target is not a {0} -->
+	<AbilityTargetXenotypeOne>Цель — не {0}</AbilityTargetXenotypeOne>
+	<!-- EN: Must target an area that has nothing in it. -->
+	<AbilityThing>Нужно выбрать область, где ничего нет.</AbilityThing>
+	<!-- EN: Hour must be between {0} and {1} -->
+	<AbilityTime>Час должен быть между {0} и {1}</AbilityTime>
+	<!-- EN: Must target an area without water. -->
+	<AbilityWater>Нужно выбрать область без воды.</AbilityWater>
+	<!-- EN: Map currently has bad weather: {0} -->
+	<AbilityWeatherOne>На карте сейчас плохая погода: {0}</AbilityWeatherOne>
+	<!-- EN: Low resource -->
+	<AlertLowResource>Низкий ресурс</AlertLowResource>
+	<!-- EN: A colonist is runnning out of a resource -->
+	<AlertLowResourceDesc>У колониста заканчивается ресурс</AlertLowResourceDesc>
+	<!-- EN: Map has this type of weather already: {0}. -->
+	<AlreadyActiveWeather>На карте уже есть погода этого типа: {0}.</AlreadyActiveWeather>
+	<!-- EN: Archite Psychic Influencer removes the Psychic Bond Torn mood. -->
+	<ArchitePsychicInfluencer>Архитный психический влиятель убирает настроение «разорванной психической связи».</ArchitePsychicInfluencer>
+	<!-- EN: This determines whether {PAWN_nameDef} will automatically ingest {RESOURCE} packs when {PAWN_possessive} {RESOURCE} is below {MIN}.  Automatic ingestion is currently {ONOFF}. -->
+	<AutoTakeResourceDesc>Это определяет, будет ли {PAWN_nameDef} автоматически принимать упаковки {RESOURCE}, когда {PAWN_possessive} {RESOURCE} ниже {MIN}.  Автоматическое принятие сейчас {ONOFF}.</AutoTakeResourceDesc>
+	<!-- EN: Consume {0} below -->
+	<ConsumeResourceBelow>Потреблять {0} ниже порога</ConsumeResourceBelow>
+	<!-- EN: Consuming {0} -->
+	<DRG_Consuming>Потребляет {0}</DRG_Consuming>
+	<!-- EN: Expanded Archite Genes -->
+	<EAG_ModName>Expanded Archite Genes</EAG_ModName>
+	<!-- EN: Expanded Biotech Style Genes -->
+	<EBSGAiO_ModName>Expanded Biotech Style Genes</EBSGAiO_ModName>
+	<!-- EN: Bleeding Genes -->
+	<EBSGBleed_ModName>Bleeding Genes</EBSGBleed_ModName>
+	<!-- EN: Mechanitor Genes -->
+	<EBSGMechanitor_ModName>Mechanitor Genes</EBSGMechanitor_ModName>
+	<!-- EN: Expanded Psychic Genes -->
+	<EBSGPsychic_ModName>Expanded Psychic Genes</EBSGPsychic_ModName>
+	<!-- EN: A pawn has been created by {0}, and {1} -->
+	<EBSG_AbilitySpawnHumanlike>Пешка создана {0}, и {1}</EBSG_AbilitySpawnHumanlike>
+	<!-- EN: light level above {0} -->
+	<EBSG_AboveLight>уровень освещённости выше {0}</EBSG_AboveLight>
+	<!-- EN: temperature level above {0} -->
+	<EBSG_AboveTemperature>уровень температуры выше {0}</EBSG_AboveTemperature>
+	<!-- EN: Age Limited Ageless (Requires Biotech) -->
+	<EBSG_AgeLimitedAgeless>Ограниченная возрастом вечная молодость (требуется Biotech)</EBSG_AgeLimitedAgeless>
+	<!-- EN: When the ageless gene is applied (or the pawn spawns with it) to a pawn with an age over 30, their body will be instantly rejuvenated to be between 18 and 30 years old. -->
+	<EBSG_AgeLimitedAgelessDescription>Когда ген агенессии применяется (или пешка появляется с ним) пешке старше 30 лет, её тело мгновенно омолаживается до возраста от 18 до 30 лет.</EBSG_AgeLimitedAgelessDescription>
+	<!-- EN: {PAWN} needs coma -->
+	<EBSG_AlertLowComaPawn>{PAWN} нужна кома</EBSG_AlertLowComaPawn>
+	<!-- EN: {NUMCULPRITS} colonists need to start a coma -->
+	<EBSG_AlertLowComaPawns>{NUMCULPRITS} колонистам нужно начать кому</EBSG_AlertLowComaPawns>
+	<!-- EN: {2} used: {0}/{1} -->
+	<EBSG_AvailableSlots>Использовано {2}: {0}/{1}</EBSG_AvailableSlots>
+	<!-- EN: became a healthy baby! -->
+	<EBSG_BecameAHealthyBaby>стал здоровым младенцем!</EBSG_BecameAHealthyBaby>
+	<!-- EN: light level below {0} -->
+	<EBSG_BelowLight>уровень освещённости ниже {0}</EBSG_BelowLight>
+	<!-- EN: temperature level below {0} -->
+	<EBSG_BelowTemperature>уровень температуры ниже {0}</EBSG_BelowTemperature>
+	<!-- EN: born -->
+	<EBSG_Born>родился</EBSG_Born>
+	<!-- EN: Unable to eject -->
+	<EBSG_CannotEject>Невозможно извлечь</EBSG_CannotEject>
+	<!-- EN: cannot start {0} -->
+	<EBSG_CannotRest>не может начать {0}</EBSG_CannotRest>
+	<!-- EN: {0} capacity -->
+	<EBSG_Capacity>способность к {0}</EBSG_Capacity>
+	<!-- EN: Base caster need offsets: -->
+	<EBSG_CasterNeedOffsets>Базовые смещения потребностей заклинателя:</EBSG_CasterNeedOffsets>
+	<!-- EN: Choose category -->
+	<EBSG_ChooseCategory>Выберите категорию</EBSG_ChooseCategory>
+	<!-- EN: {0} -->
+	<EBSG_Coma>{0}</EBSG_Coma>
+	<!-- EN: When on, {PAWN_nameDef} will automatically wake once {PAWN_possessive} {0} is complete.  While off, {PAWN_pronoun} will continue {1} until you wake {PAWN_objective} manually. -->
+	<EBSG_ComaAutoWakeDesc>Когда включено, {PAWN_nameDef} автоматически проснётся, как только завершится {PAWN_possessive} {0}.  Когда выключено, {PAWN_pronoun} продолжит {1}, пока вы не разбудите {PAWN_objective} вручную.</EBSG_ComaAutoWakeDesc>
+	<!-- EN: {BUILDING_labelShort} has been bound to {PAWN_nameDef} ({CUR}/{MAX} {0} capacity). -->
+	<EBSG_ComaBuildingBound>{BUILDING_labelShort} привязан к {PAWN_nameDef} (способность к {0}: {CUR}/{MAX}).</EBSG_ComaBuildingBound>
+	<!-- EN: {PAWN_nameDef}'s {0} capacity has increased from {OLD} to {NEW}. -->
+	<EBSG_ComaCapacityChanged>Способность {PAWN_nameDef} к {0} возросла с {OLD} до {NEW}.</EBSG_ComaCapacityChanged>
+	<!-- EN: {0} chamber -->
+	<EBSG_ComaChamber>камера {0}</EBSG_ComaChamber>
+	<!-- EN: They will not gain any benefits from linked {0} buildings. -->
+	<EBSG_ComaNoBuildingBonusWarning>Они не получат никаких выгод от связанных зданий {0}.</EBSG_ComaNoBuildingBonusWarning>
+	<!-- EN: {0} paused -->
+	<EBSG_ComaPaused>{0} на паузе</EBSG_ComaPaused>
+	<!-- EN: This determines how many buildings a person can connect to while {0}. Each building confers a specific benefit, so it's better to be able to connect to more of them.  Methods for increasing this vary by gene, if they exist. -->
+	<EBSG_ComaRestCapacityDesc>Это определяет, к скольким зданиям человек может подключиться во время {0}. Каждое здание даёт конкретную выгоду, поэтому лучше подключаться к большему их числу.  Способы увеличения этого различаются в зависимости от гена, если они существуют.</EBSG_ComaRestCapacityDesc>
+	<!-- EN: {PAWN_nameDef} can now wake from {0} safely. -->
+	<EBSG_ComaSafeWake>{PAWN_nameDef} теперь может безопасно проснуться от {0}.</EBSG_ComaSafeWake>
+	<!-- EN: {PAWN_nameDef} was woken from {PAWN_possessive} {0} due to sunlight exposure. -->
+	<EBSG_ComaSunlightWake>{PAWN_nameDef} был разбужен из {PAWN_possessive} {0} из-за воздействия солнечного света.</EBSG_ComaSunlightWake>
+	<!-- EN: Unbinds {0} from this building so another may try to bind themselves to it. -->
+	<EBSG_ComaUnbindDesc>Отвязывает {0} от этого здания, чтобы другая пешка могла попытаться привязаться к нему.</EBSG_ComaUnbindDesc>
+	<!-- EN: Wake up from {0}.  {PAWN_nameDef} has been in {0} for {DURATION}. -->
+	<EBSG_ComaWakeDesc>Проснуться от {0}.  {PAWN_nameDef} находится в {0} уже {DURATION}.</EBSG_ComaWakeDesc>
+	<!-- EN: {PAWN_nameDef} needs to {0} for at least {TOTAL}. Waking {PAWN_objective} early will make {PAWN_objective} ill. -->
+	<EBSG_ComaWakeExtraDesc_Exhaustion>{PAWN_nameDef} нужно провести в {0} не менее {TOTAL}. Раннее пробуждение {PAWN_objective} сделает {PAWN_objective} больным.</EBSG_ComaWakeExtraDesc_Exhaustion>
+	<!-- EN: Will bind with pawn on use. -->
+	<EBSG_ComaWillBindOnFirstUse>Привяжется к пешке при использовании.</EBSG_ComaWillBindOnFirstUse>
+	<!-- EN: Wake up the pawn inside and eject them. -->
+	<EBSG_CommandSleepCasketEjectDesc>Разбудить пешку внутри и выбросить её.</EBSG_CommandSleepCasketEjectDesc>
+	<!-- EN: {0} {1} -->
+	<EBSG_CompSpawnPawn>{0} {1}</EBSG_CompSpawnPawn>
+	<!-- EN: A pawn has finished developing inside of {0}, and {1} -->
+	<EBSG_CompSpawnPawnHediffText>Пешка закончила развиваться внутри {0}, и {1}</EBSG_CompSpawnPawnHediffText>
+	<!-- EN: A child has finished developing in {0} and became a healthy baby! -->
+	<EBSG_CompSpawnPawnText>Ребёнок закончил развиваться в {0} и стал здоровым младенцем!</EBSG_CompSpawnPawnText>
+	<!-- EN: Conditions not met. -->
+	<EBSG_ConditionsNotMet>Условия не выполнены.</EBSG_ConditionsNotMet>
+	<!-- EN: constant -->
+	<EBSG_Constant>постоянно</EBSG_Constant>
+	<!-- EN: correct health capacities -->
+	<EBSG_CorrectCapacities>правильные способности здоровья</EBSG_CorrectCapacities>
+	<!-- EN: correct conditions -->
+	<EBSG_CorrectConditions>правильные условия</EBSG_CorrectConditions>
+	<!-- EN: has correct genes -->
+	<EBSG_CorrectGenes>имеет правильные гены</EBSG_CorrectGenes>
+	<!-- EN: has correct hediffs -->
+	<EBSG_CorrectHediffs>имеет правильные патологии</EBSG_CorrectHediffs>
+	<!-- EN: light level between {0} and {1} -->
+	<EBSG_CorrectLight>уровень освещённости между {0} и {1}</EBSG_CorrectLight>
+	<!-- EN: correct need levels -->
+	<EBSG_CorrectNeeds>правильные уровни потребностей</EBSG_CorrectNeeds>
+	<!-- EN: correct rain/snow rate -->
+	<EBSG_CorrectRainSnow>правильная скорость дождя и снега</EBSG_CorrectRainSnow>
+	<!-- EN: correct skill levels -->
+	<EBSG_CorrectSkills>правильные уровни навыков</EBSG_CorrectSkills>
+	<!-- EN: temperature between {0} and {1} -->
+	<EBSG_CorrectTemperature>температура между {0} и {1}</EBSG_CorrectTemperature>
+	<!-- EN: correct time -->
+	<EBSG_CorrectTime>правильное время</EBSG_CorrectTime>
+	<!-- EN: Customizable Asexual Hediffs -->
+	<EBSG_CustomizableAsexualHediffs>Настраиваемые бесполые патологии</EBSG_CustomizableAsexualHediffs>
+	<!-- EN: Customizable Things -->
+	<EBSG_CustomizableThings>Настраиваемые элементы</EBSG_CustomizableThings>
+	<!-- EN: This mod makes it easier for other mods to make certain things customizable for users. Whenever another mod requests the EBSG Framework make one of those fields customizable, it will appear here. -->
+	<EBSG_CustomizableThingsDescription>Этот мод облегчает другим модам создание определённых настраиваемых для пользователей элементов. Когда другой мод запрашивает у EBSG Framework сделать одно из этих полей настраиваемым, оно появится здесь.</EBSG_CustomizableThingsDescription>
+	<!-- EN: Default to Recipe Icon (shouldn't required a reset) -->
+	<EBSG_DefaultToRecipeIcon>По умолчанию использовать значок рецепта (не должен требовать сброса)</EBSG_DefaultToRecipeIcon>
+	<!-- EN: At time of writing, most recipe defs that produce something are unable to use the uiIconPath tag because the recipe will attempt to default to displaying the product instead of the texture said modder wants to use. This setting will cause the game to default to the special icon the modder wants to use if it detects one of those situations. This won't require the modder in question do anything beyond setting their icon path in their recipe, and in the event that the vanilla code is changed this setting becomes benign. -->
+	<EBSG_DefaultToRecipeIconDescription>На момент написания большинство определений рецептов, производящих что-либо, не могут использовать тег uiIconPath, потому что рецепт попытается по умолчанию отображать продукт вместо текстуры, которую хочет использовать моддер. Эта настройка заставит игру по умолчанию использовать специальный значок, который хочет использовать моддер, если обнаружит одну из таких ситуаций. Моддеру не потребуется ничего делать сверх указания пути к значку в своём рецепте, а в случае изменения ванильного кода эта настройка становится безвредной.</EBSG_DefaultToRecipeIconDescription>
+	<!-- EN: After {0} days, {PAWN_pronoun} will experience {1}. -->
+	<EBSG_DependencyNeedDurationDescription>После {0} дн. {PAWN_pronoun} испытает {1}.</EBSG_DependencyNeedDurationDescription>
+	<!-- EN: {PAWN_nameDef} needs to ingest {0} on a regular basis to survive. -->
+	<EBSG_DependencyNeedDurationDescriptionBase>{PAWN_nameDef} нужно регулярно принимать {0}, чтобы выжить.</EBSG_DependencyNeedDurationDescriptionBase>
+	<!-- EN: After {0} days, {PAWN_pronoun} will die. -->
+	<EBSG_DependencyNeedDurationDescriptionDeath>Через {0} дн. {PAWN_pronoun} умрёт.</EBSG_DependencyNeedDurationDescriptionDeath>
+	<!-- EN: After {1} days without {0}, {PAWN_pronoun} will experience {2}. -->
+	<EBSG_DependencyNeedDurationDescriptionFirst>После {1} дн. без {0} {PAWN_pronoun} испытает {2}.</EBSG_DependencyNeedDurationDescriptionFirst>
+	<!-- EN: valid day of the quadrum -->
+	<EBSG_DoQ>допустимый день квадрума</EBSG_DoQ>
+	<!-- EN: valid day of the year -->
+	<EBSG_DoY>допустимый день года</EBSG_DoY>
+	<!-- EN: Eject -->
+	<EBSG_Eject>Извлечь</EBSG_Eject>
+	<!-- EN: Eject module from -->
+	<EBSG_EjectModuleFrom>Извлечь модуль из</EBSG_EjectModuleFrom>
+	<!-- EN: Enter {0} -->
+	<EBSG_EnterSleepCasket>Зайти в {0}</EBSG_EnterSleepCasket>
+	<!-- EN: If {PAWN_labelShort} loses {PAWN_possessive} head or brain, this will always fail to revive {PAWN_objective}. -->
+	<EBSG_FailReviveOnHeadRemoval>Если {PAWN_labelShort} потеряет {PAWN_possessive} голову или мозг, это всегда будет неудачной попыткой возродить {PAWN_objective}.</EBSG_FailReviveOnHeadRemoval>
+	<!-- EN: {0} can't equip this -->
+	<EBSG_ForbiddenList>{0} не может экипировать это</EBSG_ForbiddenList>
+	<!-- EN: Missing at least one required gene. -->
+	<EBSG_GeneRestrictedEquipment_All>Отсутствует хотя бы один необходимый ген.</EBSG_GeneRestrictedEquipment_All>
+	<!-- EN: Has none of required genes. -->
+	<EBSG_GeneRestrictedEquipment_AnyOne>Нет ни одного необходимого гена.</EBSG_GeneRestrictedEquipment_AnyOne>
+	<!-- EN: Has the {0} gene. -->
+	<EBSG_GeneRestrictedEquipment_None>Есть ген {0}.</EBSG_GeneRestrictedEquipment_None>
+	<!-- EN: Genes added to {0}. -->
+	<EBSG_GenesAdded>Гены добавлены пешке {0}.</EBSG_GenesAdded>
+	<!-- EN: Genes are required to equip this item. -->
+	<EBSG_GenesNotFound>Для экипировки этого предмета требуются гены.</EBSG_GenesNotFound>
+	<!-- EN: Genes removed from {0}. -->
+	<EBSG_GenesRemoved>Гены удалены у пешки {0}.</EBSG_GenesRemoved>
+	<!-- EN: Carrier Gene(s) -->
+	<EBSG_GeneticRomanceChance>Гены-носители</EBSG_GeneticRomanceChance>
+	<!-- EN: in/on good terrain -->
+	<EBSG_GoodTerrain>на хорошей местности</EBSG_GoodTerrain>
+	<!-- EN: not in/on bad terrain -->
+	<EBSG_HateTerrain>не на плохой местности</EBSG_HateTerrain>
+	<!-- EN: Missing at least one required hediff -->
+	<EBSG_HediffRestrictedEquipment_All>Отсутствует хотя бы одна необходимая патология</EBSG_HediffRestrictedEquipment_All>
+	<!-- EN: Has none of required hediffs -->
+	<EBSG_HediffRestrictedEquipment_AnyOne>Нет ни одной необходимой патологии</EBSG_HediffRestrictedEquipment_AnyOne>
+	<!-- EN: Has {0} -->
+	<EBSG_HediffRestrictedEquipment_None>Есть {0}</EBSG_HediffRestrictedEquipment_None>
+	<!-- EN: Hide Inactive Hair Color Genes -->
+	<EBSG_HideHairGenes>Скрывать неактивные гены цвета волос</EBSG_HideHairGenes>
+	<!-- EN: This setting will cause all inactive hair color genes to not show up in the genes section. No more having to look at all 4 options for the xenotype's hair color when it can only have one at any time anyway.  Note: It's still there, it's just hidden. -->
+	<EBSG_HideHairGenesDescription>Эта настройка сделает так, что все неактивные гены цвета волос не будут показываться в разделе генов. Больше не придётся смотреть на все 4 варианта цвета волос ксенотипа, когда в любой момент может быть только один.  Примечание: он всё ещё там, просто скрыт.</EBSG_HideHairGenesDescription>
+	<!-- EN: Hide Inactive Skin Color Genes -->
+	<EBSG_HideSkinGenes>Скрывать неактивные гены цвета кожи</EBSG_HideSkinGenes>
+	<!-- EN: This setting will cause all inactive skin color genes to not show up in the genes section. No more having to look at all 4 options for the xenotype's skin color when it can only have one at any time anyway.  Note: It's still there, it's just hidden. -->
+	<EBSG_HideSkinGenesDescription>Эта настройка сделает так, что все неактивные гены цвета кожи не будут показываться в разделе генов. Больше не придётся смотреть на все 4 варианта цвета кожи ксенотипа, когда в любой момент может быть только один.  Примечание: он всё ещё там, просто скрыт.</EBSG_HideSkinGenesDescription>
+	<!-- EN: Nothing should ever be able to permanently kill {PAWN_nameDef}. -->
+	<EBSG_Immortal>Ничто никогда не должно быть способно навсегда убить {PAWN_nameDef}.</EBSG_Immortal>
+	<!-- EN: in pollution -->
+	<EBSG_InPollution>в загрязнении</EBSG_InPollution>
+	<!-- EN: {0} is in the way -->
+	<EBSG_InTheWay>{0} на пути</EBSG_InTheWay>
+	<!-- EN: Install {0} -->
+	<EBSG_Install>Установить {0}</EBSG_Install>
+	<!-- EN: Install {0} in {1} ({2}) -->
+	<EBSG_InstallIn>Установить {0} в {1} ({2})</EBSG_InstallIn>
+	<!-- EN: Insufficient material -->
+	<EBSG_InsufficientMaterial>Недостаточно материала</EBSG_InsufficientMaterial>
+	<!-- EN: Invalid genes -->
+	<EBSG_InvalidGenes>Недопустимые гены</EBSG_InvalidGenes>
+	<!-- EN: Last ingested {0} {1} ago. -->
+	<EBSG_LastIngestedDurationAgo>Последний раз принимал {0} {1} назад.</EBSG_LastIngestedDurationAgo>
+	<!-- EN: {PAWN_nameDef} is on their last life. -->
+	<EBSG_LastLife>{PAWN_nameDef} живёт свою последнюю жизнь.</EBSG_LastLife>
+	<!-- EN: {0} can only use certain equipment -->
+	<EBSG_LimitedList>{0} может использовать только определённое снаряжение</EBSG_LimitedList>
+	<!-- EN: {PAWN_nameDef} has {0} extra lives remaining. -->
+	<EBSG_LivesLeft>У {PAWN_nameDef} осталось запасных жизней: {0}.</EBSG_LivesLeft>
+	<!-- EN: A colonist has not been in their special coma for a long time. If they go too long without this special type of rest, they will become exhausted.  To start this rest, select the colonist then right-click on their assigned bed or a related building.  These people need rest: {CULPRITS} -->
+	<EBSG_LowComaNeedDesc>Колонист давно не был в своей особой коме. Если он слишком долго будет без этого особого вида отдыха, он истощится.  Чтобы начать этот отдых, выберите колониста, затем щёлкните правой кнопкой по его назначенной кровати или связанному зданию. Этим людям нужен отдых: {CULPRITS}</EBSG_LowComaNeedDesc>
+	<!-- EN: correct map conditions -->
+	<EBSG_MapCondition>правильные условия карты</EBSG_MapCondition>
+	<!-- EN: correct map weather -->
+	<EBSG_MapWeather>правильная погода карты</EBSG_MapWeather>
+	<!-- EN: missing {0} -->
+	<EBSG_Missing>отсутствует {0}</EBSG_Missing>
+	<!-- EN: {0} is missing some parts of its code. Please notify the mod dev. -->
+	<EBSG_MissingGathererComp>В {0} отсутствуют некоторые части его кода. Сообщите разработчику мода.</EBSG_MissingGathererComp>
+	<!-- EN: EBSG Framework -->
+	<EBSG_ModName>EBSG Framework</EBSG_ModName>
+	<!-- EN: Low Need(s) -->
+	<EBSG_NeedLow>Низкая потребность</EBSG_NeedLow>
+	<!-- EN: Low need(s):   {0}    At least one pawn has a dangerously low need. The method to fix this depends on the specific need in question. -->
+	<EBSG_NeedLowDescription>Низкие потребности:   {0}    У хотя бы одной пешки опасно низкая потребность. Способ исправления зависит от конкретной потребности.</EBSG_NeedLowDescription>
+	<!-- EN: Base target need offsets: -->
+	<EBSG_NeedOffsets>Базовые смещения целевых потребностей:</EBSG_NeedOffsets>
+	<!-- EN: {0} should start their {1} within {2} to avoid exhaustion. -->
+	<EBSG_NextComaNeed>{0} следует начать свой {1} в течение {2}, чтобы избежать истощения.</EBSG_NextComaNeed>
+	<!-- EN: {0} prevents wearing apparel -->
+	<EBSG_NoApparel>{0} запрещает ношение одежды</EBSG_NoApparel>
+	<!-- EN: No ejectable modules -->
+	<EBSG_NoEject>Нет извлекаемых модулей</EBSG_NoEject>
+	<!-- EN: {0} prevents using equipment -->
+	<EBSG_NoEquipment>{0} запрещает использование снаряжения</EBSG_NoEquipment>
+	<!-- EN: Target cannot have an ideology. -->
+	<EBSG_NoIdeologyPossible>Цель не может иметь идеологию.</EBSG_NoIdeologyPossible>
+	<!-- EN: Target would not change ideology. -->
+	<EBSG_NoIdeologyTarget>Цель не изменит идеологию.</EBSG_NoIdeologyTarget>
+	<!-- EN: No job was found -->
+	<EBSG_NoJobFound>Работа не найдена</EBSG_NoJobFound>
+	<!-- EN: No options available. -->
+	<EBSG_NoOptionsAvailable>Нет доступных вариантов.</EBSG_NoOptionsAvailable>
+	<!-- EN: No valid slots availible. -->
+	<EBSG_NoSlots>Нет допустимых слотов.</EBSG_NoSlots>
+	<!-- EN: No stance was found -->
+	<EBSG_NoStanceFound>Стойка не найдена</EBSG_NoStanceFound>
+	<!-- EN: They do not currently have a target -->
+	<EBSG_NoTargetFound>У них сейчас нет цели</EBSG_NoTargetFound>
+	<!-- EN: No valid item -->
+	<EBSG_NoValidItem>Нет допустимого предмета</EBSG_NoValidItem>
+	<!-- EN: {0} tried to use {1}, but couldn't find a valid target. -->
+	<EBSG_NoValidTarget>{0} попытался использовать {1}, но не смог найти допустимую цель.</EBSG_NoValidTarget>
+	<!-- EN: No viable target -->
+	<EBSG_NoViableTarget>Нет пригодной цели</EBSG_NoViableTarget>
+	<!-- EN: out of water -->
+	<EBSG_NoWater>без воды</EBSG_NoWater>
+	<!-- EN: out of water or in good water -->
+	<EBSG_NoWaterGood>без воды или в хорошей воде</EBSG_NoWaterGood>
+	<!-- EN: on good terrain -->
+	<EBSG_NoWaterHated>на хорошей местности</EBSG_NoWaterHated>
+	<!-- EN: {0} prevents using weapons -->
+	<EBSG_NoWeapon>{0} запрещает использование оружия</EBSG_NoWeapon>
+	<!-- EN: not in pollution -->
+	<EBSG_NotInPollution>не в загрязнении</EBSG_NotInPollution>
+	<!-- EN: {PAWN_nameDef} has 1 extra life remaining. -->
+	<EBSG_OneLifeLeft>У {PAWN_nameDef} осталась 1 запасная жизнь.</EBSG_OneLifeLeft>
+	<!-- EN: {PAWN_nameDef} still has an extra life. -->
+	<EBSG_OneLifeStill>У {PAWN_nameDef} всё ещё есть запасная жизнь.</EBSG_OneLifeStill>
+	<!-- EN: {0} can only use melee weapons -->
+	<EBSG_OnlyMelee>{0} может использовать только оружие ближнего боя</EBSG_OnlyMelee>
+	<!-- EN: {0} can only use ranged weapons -->
+	<EBSG_OnlyRanged>{0} может использовать только дистанционное оружие</EBSG_OnlyRanged>
+	<!-- EN: Open {0} -->
+	<EBSG_OpenSleepCasket>Открыть {0}</EBSG_OpenSleepCasket>
+	<!-- EN: Pawn is currently performing the job -->
+	<EBSG_PawnCurrentJob>Пешка сейчас выполняет работу</EBSG_PawnCurrentJob>
+	<!-- EN: Pawn is current stance is -->
+	<EBSG_PawnCurrentStance>Текущая стойка пешки:</EBSG_PawnCurrentStance>
+	<!-- EN: Current target is {0}, and the current distance is {1} -->
+	<EBSG_PawnCurrentTarget>Текущая цель — {0}, текущее расстояние — {1}</EBSG_PawnCurrentTarget>
+	<!-- EN: {PAWN_nameDef} is connected to {CURRENT} / {MAX} (max) buildings. -->
+	<EBSG_PawnIsConnectedToBuildings>{PAWN_nameDef} подключён к зданиям: {CURRENT} / {MAX} (макс.).</EBSG_PawnIsConnectedToBuildings>
+	<!-- EN: This will strain {PAWN_nameDef}'s psychic bond with {BOND_nameDef}, causing stress to both partners.  Are you sure you want to continue? -->
+	<EBSG_PsychicBondDistanceWillBeActive>Это напряжёт психическую связь {PAWN_nameDef} с {BOND_nameDef}, вызывая стресс у обоих партнёров.  Уверены, что хотите продолжить?</EBSG_PsychicBondDistanceWillBeActive>
+	<!-- EN: Random option -->
+	<EBSG_Random>Случайный вариант</EBSG_Random>
+	<!-- EN: Random genes successfully generated! -->
+	<EBSG_RandomGenesGenerated>Случайные гены успешно созданы!</EBSG_RandomGenesGenerated>
+	<!-- EN: Recharge {0} -->
+	<EBSG_Recharge>Перезарядка {0}</EBSG_Recharge>
+	<!-- EN: Cannot apply -->
+	<EBSG_RejectApply>Нельзя применить</EBSG_RejectApply>
+	<!-- EN: Target doesn't have genes. -->
+	<EBSG_RequireGenes>У цели нет генов.</EBSG_RequireGenes>
+	<!-- EN: Reset -->
+	<EBSG_Reset>Сбросить</EBSG_Reset>
+	<!-- EN: {0} restricts apparel layer(s) -->
+	<EBSG_RestrictedLayer>{0} ограничивает слои одежды</EBSG_RestrictedLayer>
+	<!-- EN: {PAWN_nameDef} will be revived soon. -->
+	<EBSG_RevivalImminent>{PAWN_nameDef} скоро будет возрождён.</EBSG_RevivalImminent>
+	<!-- EN: There is a {0} chance that this will fail to activate, which will cause it to consume additional lives until it passes or the pawn runs out of extra lives. -->
+	<EBSG_ReviveFailChance>Есть шанс {0}, что это не сработает, из-за чего будет потрачено дополнительных жизней, пока не сработает или у пешки не закончатся запасные жизни.</EBSG_ReviveFailChance>
+	<!-- EN: There is a {0} chance that this will fail to activate, causes the pawn to not revive on death. -->
+	<EBSG_ReviveFailOneChance>Есть шанс {0}, что это не сработает, из-за чего пешка не возродится при смерти.</EBSG_ReviveFailOneChance>
+	<!-- EN: valid season -->
+	<EBSG_Season>допустимый сезон</EBSG_Season>
+	<!-- EN: is {0} -->
+	<EBSG_SeasonOne>сейчас {0}</EBSG_SeasonOne>
+	<!-- EN: wrong season -->
+	<EBSG_SeasonWrong>неподходящий сезон</EBSG_SeasonWrong>
+	<!-- EN: Select arrival action -->
+	<EBSG_SelectArrivalAction>Выберите действие по прибытии</EBSG_SelectArrivalAction>
+	<!-- EN: EBSG Framework -->
+	<EBSG_SettingMenuLabel>EBSG Framework</EBSG_SettingMenuLabel>
+	<!-- EN: EBSG Think Tree -->
+	<EBSG_SettingMenuLabel_EBSGThinkTree>Дерево мышления EBSG</EBSG_SettingMenuLabel_EBSGThinkTree>
+	<!-- EN: These settings universally toggle whether certain AI things added to the EBSG tree by other mods will work. The main settings are disabled by default to avoid accidentally increasing performance costs with things that either don't actually have a use or are not desired by the player. Settings in this section usually don't require a restart.  The checkmarks next to the names are just to show and hide the sections, and do not influence anything in-game. -->
+	<EBSG_SettingMenuLabel_EBSGThinkTreeDescription>Эти настройки повсеместно переключают, будут ли работать определённые вещи ИИ, добавленные в дерево EBSG другими модами. Основные настройки по умолчанию отключены, чтобы случайно не увеличивать затраты на производительность вещами, которые либо действительно бесполезны, либо нежелательны для игрока. Настройки в этом разделе обычно не требуют перезапуска.  Галочки рядом с именами нужны лишь для показа и скрытия разделов и ничего не влияют в игре.</EBSG_SettingMenuLabel_EBSGThinkTreeDescription>
+	<!-- EN: The EBSG think tree is not active. -->
+	<EBSG_SettingMenuLabel_EBSGThinkTreeEmpty>Дерево мышления EBSG неактивно.</EBSG_SettingMenuLabel_EBSGThinkTreeEmpty>
+	<!-- EN: If you see this message, then there weren't any mods found that were trying to use the EBSG Framework's think tree. In addition to this not having a settings menu, the tree has been automatically disabled to prevent it from causing any performance issues. -->
+	<EBSG_SettingMenuLabel_EBSGThinkTreeEmptyDescription>Если вы видите это сообщение, значит, не было найдено ни одного мода, пытающегося использовать дерево мышления EBSG Framework. Помимо отсутствия меню настроек, дерево автоматически отключено, чтобы не вызывать проблем с производительностью.</EBSG_SettingMenuLabel_EBSGThinkTreeEmptyDescription>
+	<!-- EN: Others' Settings -->
+	<EBSG_SettingMenuLabel_FlexSettings>Настройки других модов</EBSG_SettingMenuLabel_FlexSettings>
+	<!-- EN: EBSG Main -->
+	<EBSG_SettingMenuLabel_Main>EBSG Main</EBSG_SettingMenuLabel_Main>
+	<!-- EN: A protective shield. -->
+	<EBSG_Shield>Защитный щит.</EBSG_Shield>
+	<!-- EN: {0} should start their {1} soon to avoid exhaustion. -->
+	<EBSG_ShouldComaRestNow>{0} следует скоро начать свой {1}, чтобы избежать истощения.</EBSG_ShouldComaRestNow>
+	<!-- EN: Start {0} -->
+	<EBSG_StartRest>Начать {0}</EBSG_StartRest>
+	<!-- EN: Connection limit -->
+	<EBSG_StatsReport_ComaRestConnectionLimit>Лимит подключений</EBSG_StatsReport_ComaRestConnectionLimit>
+	<!-- EN: How many of these buildings can connect to a pawn while resting. This number is also limited by the person's capacity for the related gene. -->
+	<EBSG_StatsReport_ComaRestConnectionLimit_Desc>Сколько таких зданий может подключаться к пешке во время отдыха. Это число также ограничено способностью человека к связанному гену.</EBSG_StatsReport_ComaRestConnectionLimit_Desc>
+	<!-- EN: Special coma effectiveness -->
+	<EBSG_StatsReport_ComaRestEffectiveness>Эффективность особой комы</EBSG_StatsReport_ComaRestEffectiveness>
+	<!-- EN: A multiplier on how effective this is when used to replenish a special rest need. The higher this is, the less time a user needs to rest here. -->
+	<EBSG_StatsReport_ComaRestEffectiveness_Desc>Множитель эффективности этого при восполнении особой потребности в отдыхе. Чем он выше, тем меньше времени пользователю нужно здесь отдыхать.</EBSG_StatsReport_ComaRestEffectiveness_Desc>
+	<!-- EN: Stop break chance: {0}% -->
+	<EBSG_StopBreak>Шанс прекращения срыва: {0}%</EBSG_StopBreak>
+	<!-- EN: Success chance: {0}% -->
+	<EBSG_SuccessChance>Шанс успеха: {0}%</EBSG_SuccessChance>
+	<!-- EN: - thinking pawn's name: -->
+	<EBSG_ThinkingPawnName>- имя думающей пешки:</EBSG_ThinkingPawnName>
+	<!-- EN: Time active this rest -->
+	<EBSG_TimeActiveThisComaRest>Время активности в этом отдыхе</EBSG_TimeActiveThisComaRest>
+	<!-- EN: {PAWN_nameDef} will gain an extra life in {0} days. -->
+	<EBSG_TimeTillLifeGain>{PAWN_nameDef} получит запасную жизнь через {0} дн.</EBSG_TimeTillLifeGain>
+	<!-- EN: {PAWN_nameDef} will lose one of their lives in {0} days. -->
+	<EBSG_TimeTillLifeLoss>{PAWN_nameDef} потеряет одну из своих жизней через {0} дн.</EBSG_TimeTillLifeLoss>
+	<!-- EN: {PAWN_nameDef} will be revived in {0} hours. -->
+	<EBSG_TimeTillRevival>{PAWN_nameDef} будет возрождён через {0} ч.</EBSG_TimeTillRevival>
+	<!-- EN: Missing at least one required trait -->
+	<EBSG_TraitRestrictedEquipment_All>Отсутствует хотя бы одна необходимая черта</EBSG_TraitRestrictedEquipment_All>
+	<!-- EN: Has none of required traits -->
+	<EBSG_TraitRestrictedEquipment_AnyOne>Нет ни одной необходимой черты</EBSG_TraitRestrictedEquipment_AnyOne>
+	<!-- EN: Try moving it to another location. -->
+	<EBSG_TryAnotherLocation>Попробуйте переместить его в другое место.</EBSG_TryAnotherLocation>
+	<!-- EN: Unbind -->
+	<EBSG_Unbind>Отвязать</EBSG_Unbind>
+	<!-- EN: Waking {PAWN_nameDef} before {MINDURATION} has passed will interrupt {PAWN_possessive} {0}, leaving {PAWN_objective} sick for some time while {PAWN_pronoun} recovers. {PAWN_pronoun} has been {1} for {CURDURATION}.  Are you sure you wish to wake {PAWN_nameDef}? -->
+	<EBSG_WarningWakingInterruptsComa>Пробуждение {PAWN_nameDef} до истечения {MINDURATION} прервёт {PAWN_possessive} {0}, оставив {PAWN_objective} больным на некоторое время, пока {PAWN_pronoun} восстанавливается. {PAWN_pronoun} находится в {1} уже {CURDURATION}.  Уверены, что хотите разбудить {PAWN_nameDef}?</EBSG_WarningWakingInterruptsComa>
+	<!-- EN: in water -->
+	<EBSG_Water>в воде</EBSG_Water>
+	<!-- EN: in water or on good terrain -->
+	<EBSG_WaterGood>в воде или на хорошей местности</EBSG_WaterGood>
+	<!-- EN: in good water -->
+	<EBSG_WaterHated>в хорошей воде</EBSG_WaterHated>
+	<!-- EN: Is not any of the required xenotypes. -->
+	<EBSG_XenoRestrictedEquipment_AnyOne>Не принадлежит ни одному из необходимых ксенотипов.</EBSG_XenoRestrictedEquipment_AnyOne>
+	<!-- EN: Is a {0}. -->
+	<EBSG_XenoRestrictedEquipment_None>Является {0}.</EBSG_XenoRestrictedEquipment_None>
+	<!-- EN: Is not a {0}. -->
+	<EBSG_XenoRestrictedEquipment_One>Не является {0}.</EBSG_XenoRestrictedEquipment_One>
+	<!-- EN: Xenotype applied to {0}. -->
+	<EBSG_XenotypeApplied>Ксенотип применён к {0}.</EBSG_XenotypeApplied>
+	<!-- EN: Must be {1} {0} -->
+	<LayerMustBe>Должен быть {1} {0}</LayerMustBe>
+	<!-- EN: Cannot be {1} {0} -->
+	<LayerMustNotBe>Не может быть {1} {0}</LayerMustNotBe>
+	<!-- EN: A pawn has arrived at their destination and needs new orders. -->
+	<MessagePawnArrived>Пешка прибыла в пункт назначения и нуждается в новых приказах.</MessagePawnArrived>
+	<!-- EN: No available packs. -->
+	<NoIngredients>Нет доступных упаковок.</NoIngredients>
+	<!-- EN: No innate mechlink prereq on mechanitor genes. -->
+	<NoInnateMechlinkPrereq>Нет требования врождённой мехлинки для генов механоитора.</NoInnateMechlinkPrereq>
+	<!-- EN: Prevents EBSG genes from requiring the innate mechlink gene. This can make it easy to create unbalanced xenotypes if you add negative mechanitor genes on a pawn without the mechlink gene. -->
+	<NoInnateMechlinkPrereqDescription>Предотвращает требование EBSG генами врождённого гена мехлинки. Это может легко создать несбалансированные ксенотипы, если добавить отрицательные гены механоитора пешке без гена мехлинки.</NoInnateMechlinkPrereqDescription>
+	<!-- EN: No innate psychic amplifier prereq on psychic genes. -->
+	<NoInnatePsylinkPrereq>Нет требования врождённого пси-усилителя для психических генов.</NoInnatePsylinkPrereq>
+	<!-- EN: Prevents EBSG genes from requiring the innate psychic amplifier gene. This can make it easy to create unbalanced xenotypes if you add negative psychic genes on a pawn without the psychic amplifier gene. -->
+	<NoInnatePsylinkPrereqDescription>Предотвращает требование EBSG генами врождённого пси-усилителя. Это может легко создать несбалансированные ксенотипы, если добавить отрицательные психические гены пешке без гена пси-усилителя.</NoInnatePsylinkPrereqDescription>
+	<!-- EN: No innate remotes prereq on mechanitor genes. -->
+	<NoInnateRemotePrereq>Нет требования врождённых удалённых устройств для генов механоитора.</NoInnateRemotePrereq>
+	<!-- EN: Expands no innate mechlink to include the innate remote shielder and repairer genes. This makes it even easier to create unbalanced xenotypes if you add negative mechanitor genes on a pawn without the related innate gene. -->
+	<NoInnateRemotePrereqDescription>Расширяет отсутствие врождённой мехлинки, включая гены врождённого щитоносца и ремонтника. Это ещё легче создаёт несбалансированные ксенотипы, если добавить отрицательные гены механоитора пешке без связанного врождённого гена.</NoInnateRemotePrereqDescription>
+	<!-- EN: Resource packs disabled by food restriction. -->
+	<NotAllowedResource>Ресурсные упаковки отключены ограничением питания.</NotAllowedResource>
+	<!-- EN: Can't be placed near {0}. -->
+	<PlaceWorkerAvoidTerrain>Нельзя размещать рядом с {0}.</PlaceWorkerAvoidTerrain>
+	<!-- EN: Requires area with no water around. -->
+	<PlaceWorkerLessWater>Требуется область без воды вокруг.</PlaceWorkerLessWater>
+	<!-- EN: Requires more {0} near it. -->
+	<PlaceWorkerMoreTerrain>Требуется больше {0} рядом.</PlaceWorkerMoreTerrain>
+	<!-- EN: Requires more water near it. -->
+	<PlaceWorkerMoreWater>Требуется больше воды рядом.</PlaceWorkerMoreWater>
+	<!-- EN: Needs to be on or near certain types of terrain. -->
+	<PlaceWorkerTerrain>Нужно разместить на определённой местности или рядом с ней.</PlaceWorkerTerrain>
+	<!-- EN: Psychic Insulation removes Psychic Bond mood bonuses and penalties. -->
+	<PsychicInsulationMood>Психическая изоляция убирает бонусы и штрафы настроения от психической связи.</PsychicInsulationMood>
+	<!-- EN: Psychic Insulation removes the Psychic Bond opinion bonus. -->
+	<PsychicInsulationOpinion>Психическая изоляция убирает бонус мнения от психической связи.</PsychicInsulationOpinion>
+	<!-- EN: {0} cost -->
+	<ResourceCost>стоимость {0}</ResourceCost>
+	<!-- EN: {0} cost per tile -->
+	<ResourceCostPerTile>стоимость {0} за клетку</ResourceCostPerTile>
+	<!-- EN: {0} drain -->
+	<ResourceDrain>расход {0}</ResourceDrain>
+	<!-- EN: {0} generation -->
+	<ResourceGain>генерация {0}</ResourceGain>
+	<!-- EN: {0} generation per tile -->
+	<ResourceGainPerTile>генерация {0} за клетку</ResourceGainPerTile>
+	<!-- EN: Superclotting uses archite, not metabolic efficiency -->
+	<SuperclottingArchite>Суперсвёртывание использует архит, а не метаболическую эффективность</SuperclottingArchite>
+	<!-- EN: Must have body size smaller than {0} or greater than {1} -->
+	<TargetSizeInvert>Размер тела должен быть меньше {0} или больше {1}</TargetSizeInvert>
+	<!-- EN: Too large -->
+	<TargetTooLarge>Слишком большая</TargetTooLarge>
+	<!-- EN: Too small -->
+	<TargetTooSmall>Слишком маленькая</TargetTooSmall>
+</LanguageData>

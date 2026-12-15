@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: EBSG recorder -->
+	<EBSG_Recorder.label>рекордер EBSG</EBSG_Recorder.label>
+	<!-- EN: These settings universally toggle whether certain AI things added to the EBSG tree by other mods will work. The main settings are disabled by default to avoid accidentally increasing performance costs with things that are not desired by the player.  Settings in this tab usually don't require a restart, but if weird things happen you should try restarting before reporting just to be safe. -->
+	<EBSG_Recorder.thinkTreeSettings.0.description>Эти настройки повсеместно переключают, будут ли работать определённые вещи ИИ, добавленные в дерево EBSG другими модами. Основные настройки по умолчанию отключены, чтобы случайно не увеличивать затраты на производительность вещами, которые нежелательны для игрока.  Настройки на этой вкладке обычно не требуют перезапуска, но если произойдёт что-то странное, попробуйте перезапустить перед сообщением об ошибке, на всякий случай.</EBSG_Recorder.thinkTreeSettings.0.description>
+	<!-- EN: Toggles whether any mods can use the EBSG Think Tree. If you see this option, then that means there is a mod that adds to the tree, usually to set up ability auto-casts for abilities. Disabling this completely disables the EBSG tree.  This should only be disabled if you're having performance issues or encountering weird bugs. -->
+	<EBSG_Recorder.thinkTreeSettings.0.individualSettings.0.description>Переключает, могут ли какие-либо моды использовать дерево мышления EBSG. Если вы видите этот параметр, значит, какой-то мод добавляет элементы в дерево, обычно для настройки автоприменения способностей. Отключение полностью отключает дерево EBSG.  Отключать следует только при проблемах с производительностью или странных ошибках.</EBSG_Recorder.thinkTreeSettings.0.individualSettings.0.description>
+	<!-- EN: EBSG Think Tree -->
+	<EBSG_Recorder.thinkTreeSettings.0.individualSettings.0.label>Дерево мышления EBSG</EBSG_Recorder.thinkTreeSettings.0.individualSettings.0.label>
+	<!-- EN: Toggles whether any mods can cause colonists to autocast. This only impacts mods that directly add to the EBSG Tree's colonist AI, so any mod that uses other methods for implementing think tree stuff for colonists will be completely unaffected. -->
+	<EBSG_Recorder.thinkTreeSettings.0.individualSettings.1.description>Переключает, могут ли какие-либо моды заставлять колонистов автоматически применять способности. Это влияет только на моды, которые напрямую добавляют элементы в ИИ колонистов дерева EBSG, поэтому любой мод, использующий другие методы для реализации дерева мышления для колонистов, совершенно не будет затронут.</EBSG_Recorder.thinkTreeSettings.0.individualSettings.1.description>
+	<!-- EN: Colonist AI -->
+	<EBSG_Recorder.thinkTreeSettings.0.individualSettings.1.label>ИИ колонистов</EBSG_Recorder.thinkTreeSettings.0.individualSettings.1.label>
+	<!-- EN: Toggles whether any mods can cause drafted colonists to autocast. This only impacts mods that directly add to the EBSG Tree's drafted colonist AI, so any mod that uses other methods for implementing think tree stuff for colonists will be completely unaffected. -->
+	<EBSG_Recorder.thinkTreeSettings.0.individualSettings.2.description>Переключает, могут ли какие-либо моды заставлять призванных колонистов автоматически применять способности. Это влияет только на моды, которые напрямую добавляют элементы в ИИ призванных колонистов дерева EBSG, поэтому любой мод, использующий другие методы для реализации дерева мышления для колонистов, совершенно не будет затронут.</EBSG_Recorder.thinkTreeSettings.0.individualSettings.2.description>
+	<!-- EN: Drafted AI -->
+	<EBSG_Recorder.thinkTreeSettings.0.individualSettings.2.label>ИИ призванных</EBSG_Recorder.thinkTreeSettings.0.individualSettings.2.label>
+	<!-- EN: EBSG Think Tree -->
+	<EBSG_Recorder.thinkTreeSettings.0.label>Дерево мышления EBSG</EBSG_Recorder.thinkTreeSettings.0.label>
+</LanguageData>

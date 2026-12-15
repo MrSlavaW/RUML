@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: A free standing vent connected to an underground deadlife particle distribution system. An endless supply of deadlife dust pours from the outflow.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_ActiveDeadlifeVent.description>Отдельно стоящая вентиляция, подключённая к подземной системе распределения частиц мёртвой жизни. Из неё бесконечным потоком льётся пыль мёртвой жизни.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_ActiveDeadlifeVent.description>
+	<!-- EN: deadlife vent -->
+	<VQED_ActiveDeadlifeVent.label>вентиляция мёртвой жизни</VQED_ActiveDeadlifeVent.label>
+	<!-- EN: An ancient computer terminal. It seems to still be connected to power, with some cryptic defensive protocols ready to be activated by a person in charge.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_ActiveTerminal.description>Древний компьютерный терминал. Похоже, он всё ещё подключён к питанию, и некие загадочные оборонительные протоколы готовы активироваться ответственным лицом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_ActiveTerminal.description>
+	<!-- EN: active terminal -->
+	<VQED_ActiveTerminal.label>активный терминал</VQED_ActiveTerminal.label>
+	<!-- EN: Choose someone to kickstart the burnout generator, creating a temporary power source. -->
+	<VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.activateDescString>Выберите, кто запустит генератор с ручным запуском, создав временный источник энергии.</VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.activateDescString>
+	<!-- EN: Kickstart burnout generator -->
+	<VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.activateLabelString>Запустить генератор вручную</VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.activateLabelString>
+	<!-- EN: Kickstarting burnout generator: {1}s -->
+	<VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.activatingString>запускает генератор вручную: {1} с</VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.activatingString>
+	<!-- EN: Kickstarting burnout generator -->
+	<VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.activatingStringPending>запускает генератор вручную</VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.activatingStringPending>
+	<!-- EN: Choose who should do this -->
+	<VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.guiLabelString>Выберите, кто это сделает</VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.guiLabelString>
+	<!-- EN: Kickstarting burnout generator -->
+	<VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.jobString>запускает генератор вручную</VQED_AncientBurnoutGenerator.comps.CompInteractablePowerPlant.jobString>
+	<!-- EN: A compact generator built for short-term use. Needs to be kickstarted to work, and will only operate for a limited amount of time before it shuts down. It can then be kickstarted again.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientBurnoutGenerator.description>Компактный генератор для кратковременного использования. Для работы его нужно запустить вручную, и он проработает лишь ограниченное время, прежде чем отключится. Потом его можно запустить снова.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientBurnoutGenerator.description>
+	<!-- EN: ancient burnout generator -->
+	<VQED_AncientBurnoutGenerator.label>древний генератор с ручным запуском</VQED_AncientBurnoutGenerator.label>
+	<!-- EN: An old military desk. Nothing useful remains on it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientDesk.description>Старый военный стол. Ничего полезного на нём не осталось.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientDesk.description>
+	<!-- EN: ancient desk -->
+	<VQED_AncientDesk.label>древний стол</VQED_AncientDesk.label>
+	<!-- EN: A large fuel pipeline for transporting chemfuel. Now rusted and badly damaged.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientFuelPipeline.description>Большой топливопровод для перевозки химтоплива. Теперь проржавел и сильно повреждён.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientFuelPipeline.description>
+	<!-- EN: ancient fuel pipeline -->
+	<VQED_AncientFuelPipeline.label>древний топливопровод</VQED_AncientFuelPipeline.label>
+	<!-- EN: An old fighter jet stored for future conflict. Time and corrosion have rendered it inoperative.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientHawk.description>Старый истребитель, сохранённый для будущего конфликта. Время и коррозия вывели его из строя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientHawk.description>
+	<!-- EN: ancient hawk -->
+	<VQED_AncientHawk.label>древний ястреб</VQED_AncientHawk.label>
+	<!-- EN: A reinforced platform meant to secure entities. The restraints are now inoperable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientHoldingPlatform.description>Усиленная платформа для удержания сущностей. Оковы теперь не работают.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientHoldingPlatform.description>
+	<!-- EN: ancient holding platform -->
+	<VQED_AncientHoldingPlatform.label>древняя платформа удержания</VQED_AncientHoldingPlatform.label>
+	<!-- EN: A large kennel that could hold several animals suspended in a deadlife dust-induced coma. Seems secure enough, for now.  The General can activate this trap from one of the terminals in the command room.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientKennel.description>Большой питомник, вмещавший нескольких животных в коме от пыли мёртвой жизни. Пока выглядит достаточно надёжным.  Генерал может активировать эту ловушку с одного из терминалов в командной комнате.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientKennel.description>
+	<!-- EN: ancient kennel -->
+	<VQED_AncientKennel.label>древний питомник</VQED_AncientKennel.label>
+	<!-- EN: An old projector unit positioned for use with a matching screen. Works when powered, but only if pointed at the kino screen.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientKinoProjector.description>Старый проектор, установленный для работы с подходящим экраном. Работает от питания, только если направлен на киноэкран.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientKinoProjector.description>
+	<!-- EN: ancient kino projector -->
+	<VQED_AncientKinoProjector.label>древний кинопроектор</VQED_AncientKinoProjector.label>
+	<!-- EN: A massive, old-world display once used for communal viewing. Grainy visuals flicker to life only when paired with a functioning kino projector. Still strangely captivating despite the static and distortion.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientKinoScreen.description>Массивный дисплей старого мира, когда-то использовавшийся для общего просмотра. Зернистое изображение оживает лишь в паре с работающим кинопроектором. Всё ещё странно завораживает, несмотря на помехи и искажения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientKinoScreen.description>
+	<!-- EN: ancient kino screen -->
+	<VQED_AncientKinoScreen.label>древний киноэкран</VQED_AncientKinoScreen.label>
+	<!-- EN: A massive land vehicle stored for a peculiar purpose, perhaps for war. Its systems are dead and decayed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientLandship.description>Массивная наземная машина, сохранённая для особой цели, возможно, для войны. Её системы мертвы и разрушены.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientLandship.description>
+	<!-- EN: ancient landship -->
+	<VQED_AncientLandship.label>древний сухопутный корабль</VQED_AncientLandship.label>
+	<!-- EN: A compact supply box once ready for emergency use. Now warped from decades of exposure.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientMilitaryBox.description>Компактный ящик снабжения, когда-то готовый к экстренному использованию. Теперь покороблен от десятилетий воздействия среды.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientMilitaryBox.description>
+	<!-- EN: ancient military box -->
+	<VQED_AncientMilitaryBox.label>древний военный ящик</VQED_AncientMilitaryBox.label>
+	<!-- EN: A sealed storage crate from a military cache. The contents have degraded or fused shut.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientMilitaryCrate.description>Запечатанный складской ящик из военного запаса. Содержимое разрушилось или прикипело намертво.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientMilitaryCrate.description>
+	<!-- EN: ancient military crate -->
+	<VQED_AncientMilitaryCrate.label>древний военный ящик</VQED_AncientMilitaryCrate.label>
+	<!-- EN: An automatic turret. Belt-fed ammunition ensures it can fire continuously for long periods of time, but its dumb AI brain can't be directly controlled, which makes friendly fire likely.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientMilitaryTurret.description>Автоматическая турель. Ленточное питание позволяет вести непрерывный огонь долго, но её глупый ИИ нельзя напрямую контролировать, что делает вероятным дружественный огонь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientMilitaryTurret.description>
+	<!-- EN: ancient military turret -->
+	<VQED_AncientMilitaryTurret.label>древняя военная турель</VQED_AncientMilitaryTurret.label>
+	<!-- EN: A simple automatic gun made to be mounted on a turret.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientMilitaryTurret_Gun.description>Простой автоматический ствол, предназначенный для установки на турель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientMilitaryTurret_Gun.description>
+	<!-- EN: ancient military turret -->
+	<VQED_AncientMilitaryTurret_Gun.label>древняя военная турель</VQED_AncientMilitaryTurret_Gun.label>
+	<!-- EN: ancient military turret -->
+	<VQED_AncientMilitaryTurret_Gun.verbs.Verb_Shoot.label>древняя военная турель</VQED_AncientMilitaryTurret_Gun.verbs.Verb_Shoot.label>
+	<!-- EN: Complex equipment stored without documentation. Dust-clogged and inert after years of dormancy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientOminousMachinery.description>Сложное оборудование, сохранённое без документации. Забито пылью и инертно после лет простоя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientOminousMachinery.description>
+	<!-- EN: ancient ominous machinery -->
+	<VQED_AncientOminousMachinery.label>древняя зловещая техника</VQED_AncientOminousMachinery.label>
+	<!-- EN: A passive illumination device. Emits a faint glow thanks to decaying long-life cells.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientPassiveLamp.description>Пассивное осветительное устройство. Излучает слабое свечение благодаря угасающим долгоживущим ячейкам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientPassiveLamp.description>
+	<!-- EN: ancient passive lamp -->
+	<VQED_AncientPassiveLamp.label>древняя пассивная лампа</VQED_AncientPassiveLamp.label>
+	<!-- EN: An old military desk containing battle maps and plans. Studying it may reveal the location of another ancient silo.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientPlanningDesk.description>Старый военный стол с боевыми картами и планами. Его изучение может раскрыть местоположение другого древнего силоса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientPlanningDesk.description>
+	<!-- EN: ancient planning desk -->
+	<VQED_AncientPlanningDesk.label>древний плановый стол</VQED_AncientPlanningDesk.label>
+	<!-- EN: A heavily reinforced door. It is slow to open but very strong. The door requires walls on either side to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientSiloDoor.description>Сильно укреплённая дверь. Она открывается медленно, но очень прочна. Для работы двери нужны стены по обеим сторонам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientSiloDoor.description>
+	<!-- EN: ancient silo door -->
+	<VQED_AncientSiloDoor.label>дверь древнего силоса</VQED_AncientSiloDoor.label>
+	<!-- EN: A high-output floodlight installed for emergency lighting. Dims rapidly without reliable power.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientSiloFloodlight.description>Мощный прожектор для аварийного освещения. Быстро тускнеет без надёжного питания.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientSiloFloodlight.description>
+	<!-- EN: ancient silo floodlight -->
+	<VQED_AncientSiloFloodlight.label>прожектор древнего силоса</VQED_AncientSiloFloodlight.label>
+	<!-- EN: A hard-wired light source installed in the facility. Still capable of emitting weak light.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientSiloLamp.description>Жёстко подключённый источник света, установленный в комплексе. Всё ещё способен излучать слабый свет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientSiloLamp.description>
+	<!-- EN: ancient silo lamp -->
+	<VQED_AncientSiloLamp.label>лампа древнего силоса</VQED_AncientSiloLamp.label>
+	<!-- EN: A large industrial spool for cabling or hose. Corrosion has rendered it brittle and unusable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientSpool.description>Большая промышленная катушка для кабеля или шланга. Коррозия сделала её хрупкой и непригодной.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientSpool.description>
+	<!-- EN: ancient spool -->
+	<VQED_AncientSpool.label>древняя катушка</VQED_AncientSpool.label>
+	<!-- EN: A preserved armored vehicle. Its electronics and hydraulics have deteriorated with age.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_AncientTank.description>Сохранившийся бронированный транспорт. Его электроника и гидравлика пришли в негодность от времени.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_AncientTank.description>
+	<!-- EN: ancient tank -->
+	<VQED_AncientTank.label>древний танк</VQED_AncientTank.label>
+	<!-- EN: A distinguished peaked cap with a stiff brim, adorned with embroidered insignia and a gilded band. While it offers little physical protection, its commanding design enhances the wearer's presence, greatly improving negotiation ability.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_Apparel_GeneralsCap.description>Солидная фуражка с жёстким козырьком, украшенная вышитыми знаками различия и позолоченной лентой. Физической защиты она почти не даёт, но её командный вид усиливает присутствие носителя, значительно улучшая способность к переговорам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_Apparel_GeneralsCap.description>
+	<!-- EN: general’s cap -->
+	<VQED_Apparel_GeneralsCap.label>генеральская фуражка</VQED_Apparel_GeneralsCap.label>
+	<!-- EN: Decorative golden epaulettes adorned with braided aiguillette cord and a polished ceremonial clasp. Once worn by high-ranking officers, these insignia instill a sense of duty and composure, making the wearer less prone to mental breaks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_Apparel_GeneralsInsignia.description>Декоративные золотые эполеты с плетёным аксельбантом и полированной церемониальной застёжкой. Когда-то их носили высокопоставленные офицеры, эти знаки внушают чувство долга и собранность, делая носителя менее подверженным срывам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_Apparel_GeneralsInsignia.description>
+	<!-- EN: general's insignia -->
+	<VQED_Apparel_GeneralsInsignia.label>генеральские знаки различия</VQED_Apparel_GeneralsInsignia.label>
+	<!-- EN: A heavy military coat designed for harsh conditions, offering protection from cold, wind, and debris on the battlefield. Makes the wearer more confident. Since the coat has been mass-produced, individual items do not vary in quality at all.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_Apparel_MilitaryCoat.description>Тяжёлое военное пальто для суровых условий, защищающее от холода, ветра и обломков на поле боя. Делает носителя увереннее. Поскольку пальто массовое, качество отдельных экземпляров не различается.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_Apparel_MilitaryCoat.description>
+	<!-- EN: military coat -->
+	<VQED_Apparel_MilitaryCoat.label>военное пальто</VQED_Apparel_MilitaryCoat.label>
+	<!-- EN: An old containment pit now completely covered in twisted metal and scrap, preventing anything that lied dormant inside from crawling out.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_BuriedDeathPit.description>Старая яма удержания, теперь полностью заваленная искривлённым металлом и хламом, не дающим тому, что спало внутри, выползти наружу.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_BuriedDeathPit.description>
+	<!-- EN: buried death pit -->
+	<VQED_BuriedDeathPit.label>закопанная яма смерти</VQED_BuriedDeathPit.label>
+	<!-- EN: An old turret housing torn open by heavy impacts. The weapon system inside is shattered and inert.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_BustedMinigunTurret.description>Старый корпус турели, разорванный тяжёлыми ударами. Оружейная система внутри разбита и инертна.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_BustedMinigunTurret.description>
+	<!-- EN: busted minigun turret -->
+	<VQED_BustedMinigunTurret.label>разбитая миниган-турель</VQED_BustedMinigunTurret.label>
+	<!-- EN: An old elevator platform designed to move heavy vehicles. Non-functional due to mechanical failure.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_BustedVehicleElevator.description>Старая подъёмная платформа для тяжёлой техники. Не работает из-за механической неисправности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_BustedVehicleElevator.description>
+	<!-- EN: busted vehicle elevator -->
+	<VQED_BustedVehicleElevator.label>сломанный подъёмник для техники</VQED_BustedVehicleElevator.label>
+	<!-- EN: A closed chute with an unknown purpose.  The General can activate this trap from one of the terminals in the command room.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_ClosedChute.description>Закрытый жёлоб неизвестного назначения.  Генерал может активировать эту ловушку с одного из терминалов в командной комнате.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_ClosedChute.description>
+	<!-- EN: closed chute -->
+	<VQED_ClosedChute.label>закрытый жёлоб</VQED_ClosedChute.label>
+	<!-- EN: An ancient military casket that suspends a high ranking soldier using the deadlife particles.  The General can activate this trap from one of the terminals in the command room.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_ClosedDeadlifeCasket.description>Древний военный саркофаг, поддерживающий высокопоставленного солдата на частицах мёртвой жизни.  Генерал может активировать эту ловушку с одного из терминалов в командной комнате.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_ClosedDeadlifeCasket.description>
+	<!-- EN: closed deadlife casket -->
+	<VQED_ClosedDeadlifeCasket.label>закрытый саркофаг мёртвой жизни</VQED_ClosedDeadlifeCasket.label>
+	<!-- EN: A large vent connected to some revolting storage of biomass. It seems to be shut off for now.  The General can activate this trap from one of the terminals in the command room.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_ClosedRotstinkVent.description>Большая вентиляция, подключённая к отвратительному хранилищу биомассы. Пока она, похоже, отключена.  Генерал может активировать эту ловушку с одного из терминалов в командной комнате.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_ClosedRotstinkVent.description>
+	<!-- EN: closed rotstink vent -->
+	<VQED_ClosedRotstinkVent.label>закрытая вентиляция зловонной гнили</VQED_ClosedRotstinkVent.label>
+	<!-- EN: A spare tire stored too long in dry conditions. Its rubber has cracked and failed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DamagedTire.description>Запасная шина, слишком долго хранившаяся в сухих условиях. Резина растрескалась и пришла в негодность.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_DamagedTire.description>
+	<!-- EN: damaged tire -->
+	<VQED_DamagedTire.label>повреждённая шина</VQED_DamagedTire.label>
+	<!-- EN: A volatile node buried in the facility. Proximity or movement causes instability and discharge of deadlife particles.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DeadlifeNode.description>Нестабильный узел, закопанный в комплексе. Близость или движение вызывают нестабильность и выброс частиц мёртвой жизни.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_DeadlifeNode.description>
+	<!-- EN: deadlife node -->
+	<VQED_DeadlifeNode.label>узел мёртвой жизни</VQED_DeadlifeNode.label>
+	<!-- EN: A small containment hole where failed experiments were thrown, with the intention to later on be buried in concrete. Faint trails of deadlife dust seep out, and something inside constantly shifts, pushing, scraping, trying to crawl free.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DeathHole.description>Небольшая яма удержания, куда бросали неудачные эксперименты, намереваясь позже забетонировать. Из неё просачиваются слабые следы пыли мёртвой жизни, а что-то внутри постоянно ворочается, толкается, скребётся, пытаясь выползти наружу.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_DeathHole.description>
+	<!-- EN: death hole -->
+	<VQED_DeathHole.label>яма смерти</VQED_DeathHole.label>
+	<!-- EN: A sealed containment pit lined with ancient restraints. Faint trails of deadlife dust seep from the cracks, and something inside constantly shifts, pushing, scraping, trying to crawl free.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DeathPit.description>Запечатанная яма удержания с древними оковами. Из трещин просачиваются слабые следы пыли мёртвой жизни, а что-то внутри постоянно ворочается, толкается, скребётся, пытаясь выползти наружу.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_DeathPit.description>
+	<!-- EN: death pit -->
+	<VQED_DeathPit.label>яма смерти</VQED_DeathPit.label>
+	<!-- EN: An ancient computer terminal. It’s disconnected from power, or simply not working.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DefunctTerminal.description>Древний компьютерный терминал. Он отключён от питания или просто не работает.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_DefunctTerminal.description>
+	<!-- EN: defunct terminal -->
+	<VQED_DefunctTerminal.label>неисправный терминал</VQED_DefunctTerminal.label>
+	<!-- EN: An ancient set of computer terminals. It’s disconnected from power, or simply not working.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DefunctTerminalBank.description>Древний набор компьютерных терминалов. Он отключён от питания или просто не работает.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_DefunctTerminalBank.description>
+	<!-- EN: defunct terminal bank -->
+	<VQED_DefunctTerminalBank.label>неисправный блок терминалов</VQED_DefunctTerminalBank.label>
+	<!-- EN: A dormant automatic turret. Belt-fed ammunition ensures it can fire continuously for long periods of time, but its dumb AI brain can't be directly controlled, which makes friendly fire likely. It seems to be inactive, for now.  The General can activate this trap from one of the terminals in the command room.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_DormantMilitaryTurret.description>Спящая автоматическая турель. Ленточное питание позволяет вести непрерывный огонь долго, но её глупый ИИ нельзя напрямую контролировать, что делает вероятным дружественный огонь. Пока она, похоже, неактивна.  Генерал может активировать эту ловушку с одного из терминалов в командной комнате.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_DormantMilitaryTurret.description>
+	<!-- EN: dormant military turret -->
+	<VQED_DormantMilitaryTurret.label>спящая военная турель</VQED_DormantMilitaryTurret.label>
+	<!-- EN: A sealed black casket. It shows signs of internal pressure, but no visible access points.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_EerieSarcophagus.description>Запечатанный чёрный саркофаг. Видны признаки внутреннего давления, но точек доступа не видно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_EerieSarcophagus.description>
+	<!-- EN: eerie sarcophagus -->
+	<VQED_EerieSarcophagus.label>жуткий саркофаг</VQED_EerieSarcophagus.label>
+	<!-- EN: A large kennel that could hold several animals suspended in a deadlife dust-induced coma. It’s completely empty.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_EmptyAncientKennel.description>Большой питомник, вмещавший нескольких животных в коме от пыли мёртвой жизни. Он полностью пуст.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_EmptyAncientKennel.description>
+	<!-- EN: empty ancient kennel -->
+	<VQED_EmptyAncientKennel.label>пустой древний питомник</VQED_EmptyAncientKennel.label>
+	<!-- EN: A long, rotting wooden box that usually stores weapons. This one is empty.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_EmptyAncientWeaponBox.description>Длинный гниющий деревянный ящик, в котором обычно хранят оружие. Этот пуст.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_EmptyAncientWeaponBox.description>
+	<!-- EN: opened weapon box -->
+	<VQED_EmptyAncientWeaponBox.label>открытый оружейный ящик</VQED_EmptyAncientWeaponBox.label>
+	<!-- EN: An empty black casket.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_EmptyEerieSarcophagus.description>Пустой чёрный саркофаг.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_EmptyEerieSarcophagus.description>
+	<!-- EN: empty eerie sarcophagus -->
+	<VQED_EmptyEerieSarcophagus.label>пустой жуткий саркофаг</VQED_EmptyEerieSarcophagus.label>
+	<!-- EN: A missile cradle with no payload. Maintenance ports are sealed and fused.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_EmptyICBMSilo.description>Пусковая шахта ракеты без нагрузки. Сервисные порты запечатаны и прикипели.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_EmptyICBMSilo.description>
+	<!-- EN: empty ICBM silo -->
+	<VQED_EmptyICBMSilo.label>пустой силос МБР</VQED_EmptyICBMSilo.label>
+	<!-- EN: An empty, rusted military crate. Its contents are long gone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_EmptyMilitaryCrate.description>Пустой проржавевший военный ящик. Его содержимое давно исчезло.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_EmptyMilitaryCrate.description>
+	<!-- EN: empty military crate -->
+	<VQED_EmptyMilitaryCrate.label>пустой военный ящик</VQED_EmptyMilitaryCrate.label>
+	<!-- EN: An empty military pallet. If it held anything of value, it’s gone now.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_EmptyMilitaryPallet.description>Пустая военная паллета. Если на ней что-то ценное и было, теперь этого нет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_EmptyMilitaryPallet.description>
+	<!-- EN: empty military pallet -->
+	<VQED_EmptyMilitaryPallet.label>пустая военная паллета</VQED_EmptyMilitaryPallet.label>
+	<!-- EN: A small, rusted and empty military box. Anything of value is gone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_EmptySmallMilitaryCrate.description>Маленький проржавевший пустой военный ящик. Всё ценное исчезло.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_EmptySmallMilitaryCrate.description>
+	<!-- EN: empty military box -->
+	<VQED_EmptySmallMilitaryCrate.label>пустой военный ящик</VQED_EmptySmallMilitaryCrate.label>
+	<!-- EN: A battered, iron-framed sidearm from a long-forgotten army. Though its slide rattles and the finish is gone, it still fires reliably. Low stopping power and short range, but quick on the draw. Due to severe deterioration, this weapon can only fire a limited number of shots before breaking beyond repair.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_Gun_Autopistol_Ancient.description>Потрепанный пистолет в железной рамке из давно забытой армии. Хоть затвор дребезжит, а покрытие слезло, он всё ещё надёжно стреляет. Низкое останавливающее действие и малая дальность, но быстр на выхвате. Из-за сильного износа это оружие может сделать лишь ограниченное число выстрелов, прежде чем сломается безвозвратно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_Gun_Autopistol_Ancient.description>
+	<!-- EN: ancient autopistol -->
+	<VQED_Gun_Autopistol_Ancient.label>древний автопистолет</VQED_Gun_Autopistol_Ancient.label>
+	<!-- EN: barrel -->
+	<VQED_Gun_Autopistol_Ancient.tools.barrel.label>ствол</VQED_Gun_Autopistol_Ancient.tools.barrel.label>
+	<!-- EN: grip -->
+	<VQED_Gun_Autopistol_Ancient.tools.grip.label>рукоять</VQED_Gun_Autopistol_Ancient.tools.grip.label>
+	<!-- EN: ancient autopistol -->
+	<VQED_Gun_Autopistol_Ancient.verbs.Verb_Shoot.label>древний автопистолет</VQED_Gun_Autopistol_Ancient.verbs.Verb_Shoot.label>
+	<!-- EN: An aging belt-fed light machine gun, covered in grime and stamped with the markings of a bygone military. Its recoil is harsh, and its accuracy poor, but the sheer volume of fire can pin down or shred groups of enemies when it holds together long enough to do so. Due to severe deterioration, this weapon can only fire a limited number of shots before breaking beyond repair.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_Gun_LMG_Ancient.description>Стареющий ленточный лёгкий пулемёт, покрытый грязью и маркировкой ушедшей армии. Отдача жёсткая, точность плохая, но масса огня может прижать или изрешетить группы врагов, пока он достаточно долго держится. Из-за сильного износа это оружие может сделать лишь ограниченное число выстрелов, прежде чем сломается безвозвратно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_Gun_LMG_Ancient.description>
+	<!-- EN: ancient LMG -->
+	<VQED_Gun_LMG_Ancient.label>древний ручной пулемёт</VQED_Gun_LMG_Ancient.label>
+	<!-- EN: barrel -->
+	<VQED_Gun_LMG_Ancient.tools.barrel.label>ствол</VQED_Gun_LMG_Ancient.tools.barrel.label>
+	<!-- EN: stock -->
+	<VQED_Gun_LMG_Ancient.tools.stock.label>приклад</VQED_Gun_LMG_Ancient.tools.stock.label>
+	<!-- EN: ancient LMG -->
+	<VQED_Gun_LMG_Ancient.verbs.Verb_Shoot.label>древний ручной пулемёт</VQED_Gun_LMG_Ancient.verbs.Verb_Shoot.label>
+	<!-- EN: A relic of early automatic handgun design, once issued to infantry officers. Its crude construction and worn parts limit accuracy, but its compact size and high fire rate give it surprising lethality in close quarters. Due to severe deterioration, this weapon can only fire a limited number of shots before breaking beyond repair.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_Gun_MachinePistol_Ancient.description>Реликвия ранней конструкции автоматического пистолета, когда-то выдававшегося пехотным офицерам. Грубые детали и износ ограничивают точность, но компактный размер и высокая скорострельность дают удивительную летальность на ближней дистанции. Из-за сильного износа это оружие может сделать лишь ограниченное число выстрелов, прежде чем сломается безвозвратно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_Gun_MachinePistol_Ancient.description>
+	<!-- EN: ancient machine pistol -->
+	<VQED_Gun_MachinePistol_Ancient.label>древний машинный пистолет</VQED_Gun_MachinePistol_Ancient.label>
+	<!-- EN: barrel -->
+	<VQED_Gun_MachinePistol_Ancient.tools.barrel.label>ствол</VQED_Gun_MachinePistol_Ancient.tools.barrel.label>
+	<!-- EN: grip -->
+	<VQED_Gun_MachinePistol_Ancient.tools.grip.label>рукоять</VQED_Gun_MachinePistol_Ancient.tools.grip.label>
+	<!-- EN: ancient machine pistol -->
+	<VQED_Gun_MachinePistol_Ancient.verbs.Verb_Shoot.label>древний машинный пистолет</VQED_Gun_MachinePistol_Ancient.verbs.Verb_Shoot.label>
+	<!-- EN: A heavy, rust-pitted combat shotgun built for trench warfare. Fires a brutal spread of pellets at short range. Though cumbersome and slow to cycle, it remains deadly in confined spaces. Due to severe deterioration, this weapon can only fire a limited number of shots before breaking beyond repair.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_Gun_PumpShotgun_Ancient.description>Тяжёлый изъеденный ржавчиной боевой дробовик для окопной войны. Стреляет жутким веером дроби на малой дистанции. Хоть он громоздок и медленен в перезарядке, в тесноте он остаётся смертоносным. Из-за сильного износа это оружие может сделать лишь ограниченное число выстрелов, прежде чем сломается безвозвратно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_Gun_PumpShotgun_Ancient.description>
+	<!-- EN: ancient shotgun -->
+	<VQED_Gun_PumpShotgun_Ancient.label>древний дробовик</VQED_Gun_PumpShotgun_Ancient.label>
+	<!-- EN: barrel -->
+	<VQED_Gun_PumpShotgun_Ancient.tools.barrel.label>ствол</VQED_Gun_PumpShotgun_Ancient.tools.barrel.label>
+	<!-- EN: stock -->
+	<VQED_Gun_PumpShotgun_Ancient.tools.stock.label>приклад</VQED_Gun_PumpShotgun_Ancient.tools.stock.label>
+	<!-- EN: ancient shotgun -->
+	<VQED_Gun_PumpShotgun_Ancient.verbs.Verb_Shoot.label>древний дробовик</VQED_Gun_PumpShotgun_Ancient.verbs.Verb_Shoot.label>
+	<!-- EN: An ancient set of computer terminals. The displays contain information about the preparation to launch a series of ICBMs containing deadlife payloads. Once the launch sequence is initiated, it cannot be stopped. It seems only the person in charge of the complex can initiate the launch.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_ICBMLaunchTerminal.description>Древний набор компьютерных терминалов. На дисплеях информация о подготовке запуска серии МБР с полезной нагрузкой мёртвой жизни. После начала запуска его нельзя остановить. Похоже, запуск может инициировать только ответственный за комплекс.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_ICBMLaunchTerminal.description>
+	<!-- EN: ICBM launch terminal -->
+	<VQED_ICBMLaunchTerminal.label>терминал запуска МБР</VQED_ICBMLaunchTerminal.label>
+	<!-- EN: A solid lid designed to protect an armed warhead. The release system has seized.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_ICBMSiloLid.description>Прочная крышка, предназначенная для защиты вооружённой боеголовки. Система сброса заклинила.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_ICBMSiloLid.description>
+	<!-- EN: ICBM silo lid -->
+	<VQED_ICBMSiloLid.label>крышка силоса МБР</VQED_ICBMSiloLid.label>
+	<!-- EN: A free standing vent connected to an underground deadlife particle distribution system. If it reactivates, it will quickly flood the area with deadlife dust.  The General can activate this trap from one of the terminals in the command room.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_InactiveDeadlifeVent.description>Отдельно стоящая вентиляция, подключённая к подземной системе распределения частиц мёртвой жизни. Если она реактивируется, быстро затопит район пылью мёртвой жизни.  Генерал может активировать эту ловушку с одного из терминалов в командной комнате.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_InactiveDeadlifeVent.description>
+	<!-- EN: inactive deadlife vent -->
+	<VQED_InactiveDeadlifeVent.label>неактивная вентиляция мёртвой жизни</VQED_InactiveDeadlifeVent.label>
+	<!-- EN: Choose someone to kickstart the burnout generator, creating a temporary power source. -->
+	<VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.activateDescString>Выберите, кто запустит генератор с ручным запуском, создав временный источник энергии.</VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.activateDescString>
+	<!-- EN: Kickstart burnout generator -->
+	<VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.activateLabelString>Запустить генератор вручную</VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.activateLabelString>
+	<!-- EN: Kickstarting burnout generator: {1}s -->
+	<VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.activatingString>запускает генератор вручную: {1} с</VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.activatingString>
+	<!-- EN: Kickstarting burnout generator -->
+	<VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.activatingStringPending>запускает генератор вручную</VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.activatingStringPending>
+	<!-- EN: Choose who should do this -->
+	<VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.guiLabelString>Выберите, кто это сделает</VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.guiLabelString>
+	<!-- EN: Kickstarting burnout generator -->
+	<VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.jobString>запускает генератор вручную</VQED_IndustrialBurnoutGenerator.comps.CompInteractablePowerPlant.jobString>
+	<!-- EN: A large emergency generator stored deep underground. Needs to be kickstarted to work, and will only operate for a limited amount of time before it shuts down. It can then be kickstarted again.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_IndustrialBurnoutGenerator.description>Большой аварийный генератор, хранящийся глубоко под землёй. Для работы его нужно запустить вручную, и он проработает лишь ограниченное время, прежде чем отключится. Потом его можно запустить снова.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_IndustrialBurnoutGenerator.description>
+	<!-- EN: industrial burnout generator -->
+	<VQED_IndustrialBurnoutGenerator.label>промышленный генератор с ручным запуском</VQED_IndustrialBurnoutGenerator.label>
+	<!-- EN: A massive, jagged obelisk with no markings or visible seams. Its surface absorbs light unnaturally, and proximity induces headaches and unease. Though inert for now, occasional vibrations suggest it may not remain dormant forever.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_InertDarkObelisk.description>Массивный зазубренный обелиск без отметок и видимых швов. Его поверхность неестественно поглощает свет, а близость вызывает головную боль и тревогу. Хотя пока он инертен, случайные вибрации говорят о том, что он может спать не вечно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_InertDarkObelisk.description>
+	<!-- EN: inert dark obelisk -->
+	<VQED_InertDarkObelisk.label>инертный тёмный обелиск</VQED_InertDarkObelisk.label>
+	<!-- EN: A towering black pillar of unknown alloy. Though it appears inactive, it hums faintly with a deep, almost imperceptible resonance. The surrounding air feels heavier near it, and equipment readings often fail without reason. No obvious function can be determined, but its presence is deeply unsettling.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_InertDarkPillar.description>Вздымающийся чёрный столб из неизвестного сплава. Хоть он и кажется неактивным, он тихо гудит глубоким, почти неуловимым резонансом. Воздух вокруг него ощущается тяжелее, а показания оборудования часто сбоят без причины. Очевидной функции не видно, но его присутствие глубоко тревожит.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_InertDarkPillar.description>
+	<!-- EN: inert dark pillar -->
+	<VQED_InertDarkPillar.label>инертный тёмный столб</VQED_InertDarkPillar.label>
+	<!-- EN: A shadowed, monolithic doorway sealed into the structure itself. From within, thin streams of deadlife dust drift outward, defying airflow. No hinges, no mechanisms, only the sensation that something waits on the other side.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_InertDeathDoorway.description>Теневой монолитный дверной проём, запечатанный прямо в конструкцию. Изнутри тонкие струи пыли мёртвой жизни дрейфуют наружу, вопреки потокам воздуха. Никаких петель и механизмов, только ощущение, что по ту сторону что-то ждёт.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_InertDeathDoorway.description>
+	<!-- EN: inert death doorway -->
+	<VQED_InertDeathDoorway.label>инертный дверной проём смерти</VQED_InertDeathDoorway.label>
+	<!-- EN: A heavy-duty storage crate that has warped and splintered with time.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_LargeRottenCrate.description>Прочный складской ящик, покоробленный и расколотый от времени.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_LargeRottenCrate.description>
+	<!-- EN: large rotten crate -->
+	<VQED_LargeRottenCrate.label>большой гнилой ящик</VQED_LargeRottenCrate.label>
+	<!-- EN: A still-intact missile lies inside this silo. No signs of activation or maintenance in decades.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_LoadedICBMSilo.description>В этом силосе всё ещё лежит целая ракета. Никаких признаков активации или обслуживания за десятилетия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_LoadedICBMSilo.description>
+	<!-- EN: loaded ICBM silo -->
+	<VQED_LoadedICBMSilo.label>загруженный силос МБР</VQED_LoadedICBMSilo.label>
+	<!-- EN: A silo hatch that never received a launch signal. The mechanism has since locked tight.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_LockedICBMSilo.description>Люк силоса, так и не получивший сигнала запуска. С тех пор механизм заклинило наглухо.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_LockedICBMSilo.description>
+	<!-- EN: locked ICBM silo -->
+	<VQED_LockedICBMSilo.label>запертый силос МБР</VQED_LockedICBMSilo.label>
+	<!-- EN: Choose someone to force the door open, allowing access to the underground silo. -->
+	<VQED_LockedSiloHatch.comps.CompJammedAirlock.activateDescString>Выберите, кто взломает дверь, открыв доступ к подземному силосу.</VQED_LockedSiloHatch.comps.CompJammedAirlock.activateDescString>
+	<!-- EN: Force open silo door -->
+	<VQED_LockedSiloHatch.comps.CompJammedAirlock.activateLabelString>Взломать дверь силоса</VQED_LockedSiloHatch.comps.CompJammedAirlock.activateLabelString>
+	<!-- EN: forcing door open: {1}s -->
+	<VQED_LockedSiloHatch.comps.CompJammedAirlock.activatingString>взламывает дверь: {1} с</VQED_LockedSiloHatch.comps.CompJammedAirlock.activatingString>
+	<!-- EN: forcing door open -->
+	<VQED_LockedSiloHatch.comps.CompJammedAirlock.activatingStringPending>взламывает дверь</VQED_LockedSiloHatch.comps.CompJammedAirlock.activatingStringPending>
+	<!-- EN: Choose who should do this -->
+	<VQED_LockedSiloHatch.comps.CompJammedAirlock.guiLabelString>Выберите, кто это сделает</VQED_LockedSiloHatch.comps.CompJammedAirlock.guiLabelString>
+	<!-- EN: Force this door open -->
+	<VQED_LockedSiloHatch.comps.CompJammedAirlock.jobString>Взломать эту дверь</VQED_LockedSiloHatch.comps.CompJammedAirlock.jobString>
+	<!-- EN: {PAWN_nameDef} has successfully forced the door open. -->
+	<VQED_LockedSiloHatch.comps.CompJammedAirlock.messageCompletedString>{PAWN_nameDef} успешно взломал дверь.</VQED_LockedSiloHatch.comps.CompJammedAirlock.messageCompletedString>
+	<!-- EN: A sealed entrance to the deeper facility. Still structurally sound, but heavily pressurized. Can be forced open to allow access.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_LockedSiloHatch.description>Запечатанный вход в глубинную часть комплекса. Конструкция всё ещё прочна, но давление внутри велико. Можно взломать, чтобы получить доступ.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_LockedSiloHatch.description>
+	<!-- EN: locked silo hatch -->
+	<VQED_LockedSiloHatch.label>запертый люк силоса</VQED_LockedSiloHatch.label>
+	<!-- EN: A rusted military crate, packed to the brim with bioferrite, extracted from some mysterious source by the ancient military.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryCrateOfBioferrite.description>Проржавевший военный ящик, доверху набитый биоферритом, извлечённым древними военными из загадочного источника.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryCrateOfBioferrite.description>
+	<!-- EN: military crate of bioferrite -->
+	<VQED_MilitaryCrateOfBioferrite.label>военный ящик с биоферритом</VQED_MilitaryCrateOfBioferrite.label>
+	<!-- EN: A rusted military crate with deadlife shells. These artillery shells are packed with a dust-like substance that, after exploding into a cloud, will settle on nearby human and animal corpses and raise them as shamblers. Many of those shells have lost their potency, but some may still work.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryCrateOfDeadlifeShells.description>Проржавевший военный ящик со снарядами мёртвой жизни. Эти артиллерийские снаряды набиты пылевидным веществом, которое после взрыва облаком оседает на ближайшие человеческие и звериные трупы и поднимает их как шаркающих. Многие снаряды утратили силу, но некоторые могут ещё работать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryCrateOfDeadlifeShells.description>
+	<!-- EN: military crate of deadlife shells -->
+	<VQED_MilitaryCrateOfDeadlifeShells.label>военный ящик снарядов мёртвой жизни</VQED_MilitaryCrateOfDeadlifeShells.label>
+	<!-- EN: A rusted, military crate containing gold. The fact that the silo has been sealed for generations prevented it from being stolen.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryCrateOfGold.description>Проржавевший военный ящик с золотом. То, что силос был запечатан на поколения, спасло его от кражи.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryCrateOfGold.description>
+	<!-- EN: military crate of gold -->
+	<VQED_MilitaryCrateOfGold.label>военный ящик с золотом</VQED_MilitaryCrateOfGold.label>
+	<!-- EN: A rusted military crate containing some old hemogen packs, mostly expired. With the right mindset, it’s possible to extract some hemogen packs from it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryCrateOfHemogen.description>Проржавевший военный ящик со старыми упаковками гемогена, в основном просроченными. При должном подходе из него можно извлечь несколько упаковок.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryCrateOfHemogen.description>
+	<!-- EN: military crate of hemogen -->
+	<VQED_MilitaryCrateOfHemogen.label>военный ящик с гемогеном</VQED_MilitaryCrateOfHemogen.label>
+	<!-- EN: A rusted military crate containing advanced glitterworld medicine. While some of it may no longer be usable, it’s possible to recover a few intact boxes from the crate.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryCrateOfMedicine.description>Проржавевший военный ящик с продвинутой сверкающей медициной. Что-то из неё уже непригодно, но из ящика можно достать несколько целых упаковок.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryCrateOfMedicine.description>
+	<!-- EN: military crate of medicine -->
+	<VQED_MilitaryCrateOfMedicine.label>военный ящик медикаментов</VQED_MilitaryCrateOfMedicine.label>
+	<!-- EN: A rusted, military crate containing silver. The fact that the silo has been sealed for generations prevented it from being stolen.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryCrateOfSilver.description>Проржавевший военный ящик с серебром. То, что силос был запечатан на поколения, спасло его от кражи.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryCrateOfSilver.description>
+	<!-- EN: military crate of silver -->
+	<VQED_MilitaryCrateOfSilver.label>военный ящик с серебром</VQED_MilitaryCrateOfSilver.label>
+	<!-- EN: Precision vehicle parts, packed with extreme care. These components were never meant to be used lightly.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfAdvancedCarParts.description>Прецизионные автодетали, упакованные с крайней бережностью. Эти компоненты никогда не предназначались для легкомысленного использования.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfAdvancedCarParts.description>
+	<!-- EN: military pallet of advanced car parts -->
+	<VQED_MilitaryPalletOfAdvancedCarParts.label>военная паллета продвинутых автодеталей</VQED_MilitaryPalletOfAdvancedCarParts.label>
+	<!-- EN: A rare cache of precision-engineered components, carefully preserved for use in high-tech systems. Remarkably intact.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfAdvancedComponents.description>Редкий запас прецизионных компонентов, бережно сохранённых для высокотехнологичных систем. Примечательно цел.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfAdvancedComponents.description>
+	<!-- EN: military pallet of advanced components -->
+	<VQED_MilitaryPalletOfAdvancedComponents.label>военная паллета с продвинутыми компонентами</VQED_MilitaryPalletOfAdvancedComponents.label>
+	<!-- EN: A crate of old military coats. Despite torn fabric and weird smell, they seem usable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfApparel.description>Ящик старых военных пальто. Несмотря на порванную ткань и странный запах, они выглядят годными.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfApparel.description>
+	<!-- EN: military pallet of apparel -->
+	<VQED_MilitaryPalletOfApparel.label>военная паллета одежды</VQED_MilitaryPalletOfApparel.label>
+	<!-- EN: A stack of labeled vehicle components, built for standard-issue transport units. Light corrosion on outer frames.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfBasicCarParts.description>Штабель промаркированных автомобильных компонентов для стандартной техники. Лёгкая коррозия на внешних рамах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfBasicCarParts.description>
+	<!-- EN: military pallet of basic car parts -->
+	<VQED_MilitaryPalletOfBasicCarParts.label>военная паллета базовых автодеталей</VQED_MilitaryPalletOfBasicCarParts.label>
+	<!-- EN: A crate of old books, many military-issue. Pages are slightly warped but readable, filled with technical and tactical data.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfBooks.description>Ящик старых книг, многие военные. Страницы немного покоробились, но читаемы и полны технических и тактических данных.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfBooks.description>
+	<!-- EN: military pallet of books -->
+	<VQED_MilitaryPalletOfBooks.label>военная паллета книг</VQED_MilitaryPalletOfBooks.label>
+	<!-- EN: A heavily marked pallet of sealed chemfuel containers. The liquid inside sloshes with worrying consistency.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfChemfuel.description>Плотно промаркированная паллета с запечатанными ёмкостями химтоплива. Жидкость внутри плещется с тревожным постоянством.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfChemfuel.description>
+	<!-- EN: military pallet of chemfuel -->
+	<VQED_MilitaryPalletOfChemfuel.label>военная паллета химтоплива</VQED_MilitaryPalletOfChemfuel.label>
+	<!-- EN: A reinforced pallet of industrial-grade components. Each part seems to be untouched since storage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfComponents.description>Усиленная паллета промышленных компонентов. Каждая деталь, похоже, не тронута с момента закладки на хранение.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfComponents.description>
+	<!-- EN: military pallet of industrial components -->
+	<VQED_MilitaryPalletOfComponents.label>военная паллета с промышленными компонентами</VQED_MilitaryPalletOfComponents.label>
+	<!-- EN: An ammunition pallet loaded with high-explosive artillery shells. Armed and dangerous.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfHEShells.description>Паллета боеприпасов, загруженная фугасными артиллерийскими снарядами. Боезапас и опасна.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfHEShells.description>
+	<!-- EN: military pallet of high-explosive shells -->
+	<VQED_MilitaryPalletOfHEShells.label>военная паллета фугасных снарядов</VQED_MilitaryPalletOfHEShells.label>
+	<!-- EN: A high-security fabric pallet containing rolls of hyperweave. The dense weave still resists tearing or decay.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfHyperweave.description>Паллета высокозащищённой ткани с рулонами гиперткани. Плотное переплетение всё ещё сопротивляется разрыву и разложению.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfHyperweave.description>
+	<!-- EN: military pallet of hyperweave -->
+	<VQED_MilitaryPalletOfHyperweave.label>военная паллета с гипертканью</VQED_MilitaryPalletOfHyperweave.label>
+	<!-- EN: A cache of incendiary shells packed in insulated cases. Volatile, even after years of storage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfIncendiaryShells.description>Запас зажигательных снарядов в изолированных ящиках. Нестабильны даже после лет хранения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfIncendiaryShells.description>
+	<!-- EN: military pallet of incendiary shells -->
+	<VQED_MilitaryPalletOfIncendiaryShells.label>военная паллета зажигательных снарядов</VQED_MilitaryPalletOfIncendiaryShells.label>
+	<!-- EN: Boxes of standard-issue medical supplies, sealed against decay. Some packaging shows wear, but the contents remain viable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfMedicine.description>Ящики стандартных медицинских принадлежностей, запечатанные от разложения. Часть упаковки изношена, но содержимое всё ещё годно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfMedicine.description>
+	<!-- EN: military pallet of medicine -->
+	<VQED_MilitaryPalletOfMedicine.label>военная паллета медикаментов</VQED_MilitaryPalletOfMedicine.label>
+	<!-- EN: A tightly packed pallet of dense, lightweight plasteel. Still in usable condition.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfPlasteel.description>Плотно упакованная паллета плотной лёгкой пластали. Всё ещё в рабочем состоянии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfPlasteel.description>
+	<!-- EN: military pallet of plasteel -->
+	<VQED_MilitaryPalletOfPlasteel.label>военная паллета с пластали</VQED_MilitaryPalletOfPlasteel.label>
+	<!-- EN: Stacks of packaged survival meals, labeled for long-term emergency use. Still sealed, still edible. Probably.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfRations.description>Штабели упакованных аварийных пайков, промаркированных для долгосрочного экстренного использования. Всё ещё запечатаны, всё ещё съедобны. Наверное.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfRations.description>
+	<!-- EN: military pallet of rations -->
+	<VQED_MilitaryPalletOfRations.label>военная паллета пайков</VQED_MilitaryPalletOfRations.label>
+	<!-- EN: A storage pallet stacked with steel beams. The metal shows signs of surface oxidation but remains structurally sound.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfSteel.description>Складская паллета, заваленная стальными балками. Металл покрыт поверхностным окислением, но конструктивно цел.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfSteel.description>
+	<!-- EN: military pallet of steel -->
+	<VQED_MilitaryPalletOfSteel.label>военная паллета со сталью</VQED_MilitaryPalletOfSteel.label>
+	<!-- EN: Rolls of synthetic fiber cloth wrapped and labeled for logistics. Faint chemical odor suggests it’s been stored for decades.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MilitaryPalletOfSynthread.description>Рулоны синтетической ткани, обёрнутые и промаркированные для логистики. Слабый химический запах говорит о том, что она хранилась десятилетиями.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MilitaryPalletOfSynthread.description>
+	<!-- EN: military pallet of synthread -->
+	<VQED_MilitaryPalletOfSynthread.label>военная паллета с синтетканью</VQED_MilitaryPalletOfSynthread.label>
+	<!-- EN: A mass of rusted ammunition debris. Abandoned after an unknown training or malfunction event.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MountainOfCasings.description>Масса проржавевших остатков боеприпасов. Покинута после неизвестного учебного происшествия или неисправности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MountainOfCasings.description>
+	<!-- EN: mountain of casings -->
+	<VQED_MountainOfCasings.label>гора гильз</VQED_MountainOfCasings.label>
+	<!-- EN: A long, rotting wooden box that usually stores weapons. Can be opened, but there’s no way to tell what weapon is inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_MysteriousAncientWeaponBox.description>Длинный гниющий деревянный ящик, в котором обычно хранят оружие. Его можно открыть, но нельзя понять, какое оружие внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_MysteriousAncientWeaponBox.description>
+	<!-- EN: mysterious weapon crate -->
+	<VQED_MysteriousAncientWeaponBox.label>загадочный оружейный ящик</VQED_MysteriousAncientWeaponBox.label>
+	<!-- EN: A heavy shipping container once locked down for safety. Hinges are fused shut from rust.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_OldShippingContainer.description>Тяжёлый грузовой контейнер, когда-то запертый ради безопасности. Петли прикипели от ржавчины.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_OldShippingContainer.description>
+	<!-- EN: old shipping container -->
+	<VQED_OldShippingContainer.label>старый грузовой контейнер</VQED_OldShippingContainer.label>
+	<!-- EN: An open chute with an unknown purpose. Some eerie sounds can be heard down below, but nobody knows how deep it goes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_OpenChute.description>Открытый жёлоб неизвестного назначения. Снизу слышны жуткие звуки, но никто не знает, насколько он глубок.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_OpenChute.description>
+	<!-- EN: chute -->
+	<VQED_OpenChute.label>жёлоб</VQED_OpenChute.label>
+	<!-- EN: An ancient military casket that suspends a high ranking soldier using the deadlife particles. Whatever has lied inside is no longer there.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_OpenDeadlifeCasket.description>Древний военный саркофаг, поддерживающий высокопоставленного солдата на частицах мёртвой жизни. Что бы ни лежало внутри, теперь там пусто.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_OpenDeadlifeCasket.description>
+	<!-- EN: empty deadlife casket -->
+	<VQED_OpenDeadlifeCasket.label>пустой саркофаг мёртвой жизни</VQED_OpenDeadlifeCasket.label>
+	<!-- EN: A large vent connected to some revolting storage of biomass. Ejects huge amounts of rotstink gas.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_OpenRotstinkVent.description>Большая вентиляция, подключённая к отвратительному хранилищу биомассы. Выбрасывает огромные объёмы газа зловонной гнили.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_OpenRotstinkVent.description>
+	<!-- EN: rotstink vent -->
+	<VQED_OpenRotstinkVent.label>вентиляция зловонной гнили</VQED_OpenRotstinkVent.label>
+	<!-- EN: Old artillery casings swept into a pile. Likely remnants from storage-level live-fire testing.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_PileOfCasings.description>Старые артиллерийские гильзы, сметённые в кучу. Вероятно, остатки полигонных испытаний на складе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_PileOfCasings.description>
+	<!-- EN: pile of casings -->
+	<VQED_PileOfCasings.label>груда гильз</VQED_PileOfCasings.label>
+	<!-- EN: A wooden crate stored too close to moisture. It collapsed under its own weight.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_RottenCrate.description>Деревянный ящик, хранившийся слишком близко к влаге. Он рухнул под собственным весом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_RottenCrate.description>
+	<!-- EN: rotten crate -->
+	<VQED_RottenCrate.label>гнилой ящик</VQED_RottenCrate.label>
+	<!-- EN: A containment structure of unknown function. Critical systems have failed from prolonged inactivity.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_RuinedInhibitorLeft.description>Структура удержания неизвестной функции. Критические системы вышли из строя от долгого простоя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_RuinedInhibitorLeft.description>
+	<!-- EN: ruined large inhibitor (left) -->
+	<VQED_RuinedInhibitorLeft.label>разрушенный большой ингибитор (слева)</VQED_RuinedInhibitorLeft.label>
+	<!-- EN: A containment structure of unknown function. Critical systems have failed from prolonged inactivity.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_RuinedInhibitorRight.description>Структура удержания неизвестной функции. Критические системы вышли из строя от долгого простоя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_RuinedInhibitorRight.description>
+	<!-- EN: ruined large inhibitor (right) -->
+	<VQED_RuinedInhibitorRight.label>разрушенный большой ингибитор (справа)</VQED_RuinedInhibitorRight.label>
+	<!-- EN: A rusted-out military cot. It offers little comfort.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_RustedAncientCot.description>Проржавевшая военная койка. Уюта она не предлагает.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_RustedAncientCot.description>
+	<!-- EN: rusted ancient cot -->
+	<VQED_RustedAncientCot.label>ржавая древняя койка</VQED_RustedAncientCot.label>
+	<!-- EN: A sealed industrial barrel. Its contents long dried or evaporated.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_RustedBarrel.description>Запечатанная промышленная бочка. Её содержимое давно высохло или испарилось.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_RustedBarrel.description>
+	<!-- EN: rusted barrel -->
+	<VQED_RustedBarrel.label>ржавая бочка</VQED_RustedBarrel.label>
+	<!-- EN: A vertical restraint frame with metal straps and dark stains. Whatever was held here didn’t leave willingly.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_RustedImmobilizer.description>Вертикальная рама удержания с металлическими ремнями и тёмными пятнами. Что бы ни удерживали здесь, оно ушло не по своей воле.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_RustedImmobilizer.description>
+	<!-- EN: rusted immobilizer -->
+	<VQED_RustedImmobilizer.label>ржавый иммобилайзер</VQED_RustedImmobilizer.label>
+	<!-- EN: A maintenance ladder placed here long ago. Metal fatigue has made it unsafe to use.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_RustedStepladder.description>Лестница обслуживания, установленная здесь давным-давно. Усталость металла сделала её небезопасной.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_RustedStepladder.description>
+	<!-- EN: rusted stepladder -->
+	<VQED_RustedStepladder.label>ржавая стремянка</VQED_RustedStepladder.label>
+	<!-- EN: A heavy toolbox kept in reserve. The tools inside have fused with rust and dust.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_RustedToolbox.description>Тяжёлый ящик с инструментами из запаса. Инструменты внутри прикипели ржавчиной и пылью.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_RustedToolbox.description>
+	<!-- EN: rusted toolbox -->
+	<VQED_RustedToolbox.label>ржавый ящик с инструментами</VQED_RustedToolbox.label>
+	<!-- EN: A sealed containment pit lined with ancient restraints. Faint trails of deadlife dust seep from the cracks, and something inside constantly shifts, pushing, scraping, trying to crawl free. Heavy blast doors prevent the darkness from reaching out, but the mechanism seems well maintained.  The General can activate this trap from one of the terminals in the command room.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_SealedDeathPit.description>Запечатанная яма удержания с древними оковами. Из трещин просачиваются слабые следы пыли мёртвой жизни, а что-то внутри постоянно ворочается, толкается, скребётся, пытаясь выползти наружу. Тяжёлые бронированные двери не дают тьме вырваться, но механизм, похоже, содержится в порядке.  Генерал может активировать эту ловушку с одного из терминалов в командной комнате.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_SealedDeathPit.description>
+	<!-- EN: sealed death pit -->
+	<VQED_SealedDeathPit.label>запечатанная яма смерти</VQED_SealedDeathPit.label>
+	<!-- EN: A vertical return route to the surface. Rarely used, but still passable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_SiloExitStaircase.description>Вертикальный путь возврата на поверхность. Редко используется, но всё ещё проходим.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_SiloExitStaircase.description>
+	<!-- EN: silo exit staircase -->
+	<VQED_SiloExitStaircase.label>выходная лестница силоса</VQED_SiloExitStaircase.label>
+	<!-- EN: A reinforced accessway to the lower levels. Coated in dust and stale air.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_SiloStaircase.description>Укреплённый проход на нижние уровни. Покрыт пылью и спёртым воздухом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_SiloStaircase.description>
+	<!-- EN: silo staircase -->
+	<VQED_SiloStaircase.label>лестница силоса</VQED_SiloStaircase.label>
+	<!-- EN: A small, rusted military box. It seems to contain some valuable disruptor flares.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_SmallMilitaryCrateOfFlares.description>Маленький проржавевший военный ящик. Похоже, в нём лежат ценные срывающие сигнальные ракеты.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_SmallMilitaryCrateOfFlares.description>
+	<!-- EN: military box of flares -->
+	<VQED_SmallMilitaryCrateOfFlares.label>военный ящик с сигнальными ракетами</VQED_SmallMilitaryCrateOfFlares.label>
+	<!-- EN: A small, rusted military box. It seems to hold some creepy, ancient knowledge in the form of a tome.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_SmallMilitaryCrateWithATome.description>Маленький проржавевший военный ящик. Похоже, в нём хранится жуткое древнее знание в виде фолианта.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_SmallMilitaryCrateWithATome.description>
+	<!-- EN: military box with an ancient tome -->
+	<VQED_SmallMilitaryCrateWithATome.label>военный ящик с древним фолиантом</VQED_SmallMilitaryCrateWithATome.label>
+	<!-- EN: Choose someone to force this ancient silo door open. -->
+	<VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.activateDescString>Выберите, кто взломает эту дверь древнего силоса.</VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.activateDescString>
+	<!-- EN: Force open... -->
+	<VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.activateLabelString>Взломать...</VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.activateLabelString>
+	<!-- EN: forcing ancient silo door open: {1}s -->
+	<VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.activatingString>взламывает дверь древнего силоса: {1} с</VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.activatingString>
+	<!-- EN: forcing ancient silo door open -->
+	<VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.activatingStringPending>взламывает дверь древнего силоса</VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.activatingStringPending>
+	<!-- EN: Choose who should do this -->
+	<VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.guiLabelString>Выберите, кто это сделает</VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.guiLabelString>
+	<!-- EN: Force this ancient silo door open -->
+	<VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.jobString>Взломать эту дверь древнего силоса</VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.jobString>
+	<!-- EN: {PAWN_nameDef} has successfully forced the ancient silo door open. -->
+	<VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.messageCompletedString>{PAWN_nameDef} успешно взломал дверь древнего силоса.</VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.messageCompletedString>
+	<!-- EN: A heavily reinforced door. Due to malfunction or damage, it needs to be forced open. It is slow to open but very strong. The door requires walls on either side to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_StuckAncientSiloDoor.description>Сильно укреплённая дверь. Из-за неисправности или повреждений её нужно взламывать. Она открывается медленно, но очень прочна. Для работы двери нужны стены по обеим сторонам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_StuckAncientSiloDoor.description>
+	<!-- EN: stuck ancient silo door -->
+	<VQED_StuckAncientSiloDoor.label>заклинившая дверь древнего силоса</VQED_StuckAncientSiloDoor.label>
+	<!-- EN: An organized set of spare tires. Time has made them brittle and unsafe.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_TirePallet.description>Аккуратно сложенный набор запасных шин. Время сделало их хрупкими и опасными.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_TirePallet.description>
+	<!-- EN: tire pallet -->
+	<VQED_TirePallet.label>паллета с шинами</VQED_TirePallet.label>
+	<!-- EN: A preserved armored vehicle. Its electronics and hydraulics have deteriorated with age.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_UnwrappedAncientTank.description>Сохранившийся бронированный транспорт. Его электроника и гидравлика пришли в негодность от времени.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_UnwrappedAncientTank.description>
+	<!-- EN: ancient tank -->
+	<VQED_UnwrappedAncientTank.label>древний танк</VQED_UnwrappedAncientTank.label>
+	<!-- EN: A rotting pallet stacked with damp paper slips. Possibly currency, though their purpose is lost to time.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQED_UselessScripPallet.description>Гниющая паллета с влажными бумажками. Возможно, валюта, хотя её назначение потеряно во времени.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQED_UselessScripPallet.description>
+	<!-- EN: useless scrip pallet -->
+	<VQED_UselessScripPallet.label>бесполезная паллета с бумагами</VQED_UselessScripPallet.label>
+	<!-- EN: Plastic tubes filled with bioferrite. On impact, the flare burns, creating a bright flash and a local psychic disruption. This stuns psychically sensitive creatures, revealing those that are invisible, and reducing their consciousness and movement speed for a short while. Afterwards, the flare continues to burn, lighting up a wide area for some time.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt; -->
+	<VQE_DisruptorFlare.description>Пластиковые трубки, наполненные биоферритом. При ударе ракета горит, создавая яркую вспышку и локальное психическое нарушение. Это оглушает психически чувствительных существ, обнаруживает невидимок и на короткое время снижает их сознание и скорость передвижения. После этого ракета продолжает гореть, освещая широкую область некоторое время.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Deadlife&lt;/color&gt;&lt;/i&gt;</VQE_DisruptorFlare.description>
+	<!-- EN: disruptor flare -->
+	<VQE_DisruptorFlare.label>срывающая сигнальная ракета</VQE_DisruptorFlare.label>
+	<!-- EN: throw disruptor flare -->
+	<VQE_DisruptorFlare.verbs.throw_disruptor_flare.label>бросить срывающую сигнальную ракету</VQE_DisruptorFlare.verbs.throw_disruptor_flare.label>
+</LanguageData>

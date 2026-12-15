@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: The Empire has initiated a Divine Inferno protocol on your location. May you find solace in the cleansing flames. You have 30 days before The Empire moves all required orbital slicer beam satellites into position. Unless you manage to bring the visibility back down to Hidden in time, your colony will be glassed by numerous pillars of fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt; -->
+	<VFED_DivineInferno.description>Империя инициировала протокол «Божественный инферно» в вашем местоположении. Да обретёте вы утешение в очищающем пламени. У вас есть 30 дней, прежде чем Империя переместит все необходимые орбитальные рассекающие лучевые спутники на позиции. Если вы не успеете снизить заметность обратно до «Скрытность», ваша колония будет испепелена многочисленными столбами огня.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt;</VFED_DivineInferno.description>
+	<!-- EN: divine inferno -->
+	<VFED_DivineInferno.label>божественный инферно</VFED_DivineInferno.label>
+	<!-- EN: As soon as player reaches 100 Visibility, Divine Inferno countdown triggers. -->
+	<VFED_DivineInferno.specialEffects.0.label>Как только игрок достигает 100 заметности, запускается обратный отсчёт «Божественного инферно».</VFED_DivineInferno.specialEffects.0.label>
+	<!-- EN: You are operating in secret, and the Empire has no knowledge of your allegiance to the deserters. They will not respond to your attacks on their installations, and they will generally not look for you out in the world.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt; -->
+	<VFED_Hidden.description>Вы действуете тайно, и Империя не знает о вашей верности дезертирам. Они не будут реагировать на ваши атаки на свои установки и вообще не будут искать вас в мире.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt;</VFED_Hidden.description>
+	<!-- EN: hidden -->
+	<VFED_Hidden.label>скрытность</VFED_Hidden.label>
+	<!-- EN: Your actions have become public knowledge and have hit the imperial news stations like a storm. The Empire now considers you a serious threat and has placed a high priority on tracking you down. Security measures across all installations have been greatly increased. Furthermore, the Empire will now send more raiding parties to any settlements suspected of harboring deserters. It will be harder to obtain contraband and support from the locals as the Empire's propaganda campaign is gaining strength.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt; -->
+	<VFED_News.description>Ваши действия стали достоянием гласности и обрушились на имперские новостные станции как шторм. Империя теперь считает вас серьёзной угрозой и поставила в высокий приоритет ваше отслеживание. Меры безопасности на всех установках значительно усилены. Кроме того, Империя теперь будет отправлять больше рейдовых отрядов в любые поселения, подозреваемые в укрывательстве дезертиров. Будет сложнее получать контрабанду и поддержку от местных, поскольку пропагандистская кампания Империи набирает силу.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt;</VFED_News.description>
+	<!-- EN: news -->
+	<VFED_News.label>новости</VFED_News.label>
+	<!-- EN: Raids from the Empire faction happen 2x as often -->
+	<VFED_News.specialEffects.0.label>Рейды фракции Империи происходят в 2 раза чаще</VFED_News.specialEffects.0.label>
+	<!-- EN: All imperial armies on all quest locations where Empire would spawn are 50% bigger -->
+	<VFED_News.specialEffects.1.label>Все имперские армии на всех местах заданий, где Империя будет создавать, на 50% больше</VFED_News.specialEffects.1.label>
+	<!-- EN: Imperial Propaganda can now drop -->
+	<VFED_News.specialEffects.2.label>Имперская пропаганда теперь может выпадать</VFED_News.specialEffects.2.label>
+	<!-- EN: Chased Deserter quest no longer occurs -->
+	<VFED_News.specialEffects.3.label>Задание «Преследуемый дезертир» больше не встречается</VFED_News.specialEffects.3.label>
+	<!-- EN: You are now a household name, and the Empire considers you their number one enemy. They are using all of their resources to track you down and eliminate you and your followers. The Empire may also use scorched earth tactics, such as bombing or shelling entire areas suspected of supporting the deserters. They are willing to sacrifice their installations if it means eliminating the deserters, and will respond to any aggression with indiscriminate aerodrone bombardment. Most smuggling operations cease and contraband becomes incredibly hard to come across. The Imperial spy guilds will put out disinformation to turn other factions against you, making it hard to distinguish friend from foe. It's a full-blown war and the outcome will determine your fate and the fate of the Empire. Be prepared for a difficult fight, as survival is the only option now.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt; -->
+	<VFED_PublicEnemy.description>Теперь вы — известное имя, и Империя считает вас своим врагом номер один. Они используют все свои ресурсы, чтобы отслеживать вас и уничтожить вас и ваших последователей. Империя также может использовать тактику выжженной земли, такую как бомбардировки или обстрелы целых районов, подозреваемых в поддержке дезертиров. Они готовы пожертвовать своими установками, если это значит устранить дезертиров, и будут отвечать на любую агрессию неизбирательными бомбардировками аэродронов. Большинство контрабандных операций прекращаются, и контрабанду становится невероятно трудно достать. Имперские шпионские гильдии будут распространять дезинформацию, чтобы настроить другие фракции против вас, затрудняя отличить друга от врага. Это полномасштабная война, и исход определит вашу судьбу и судьбу Империи. Будьте готовы к трудному бою, поскольку выживание теперь — единственный вариант.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt;</VFED_PublicEnemy.description>
+	<!-- EN: public enemy -->
+	<VFED_PublicEnemy.label>враг общества</VFED_PublicEnemy.label>
+	<!-- EN: Raids from the Empire faction happen 3x as often -->
+	<VFED_PublicEnemy.specialEffects.0.label>Рейды фракции Империи происходят в 3 раза чаще</VFED_PublicEnemy.specialEffects.0.label>
+	<!-- EN: All imperial armies on all quest locations where Empire would spawn are 100% bigger -->
+	<VFED_PublicEnemy.specialEffects.1.label>Все имперские армии на всех местах заданий, где Империя будет создавать, на 100% больше</VFED_PublicEnemy.specialEffects.1.label>
+	<!-- EN: Aerodrone bombardment event becomes available. -->
+	<VFED_PublicEnemy.specialEffects.2.label>Событие бомбардировки аэродронами становится доступным.</VFED_PublicEnemy.specialEffects.2.label>
+	<!-- EN: Absolver Raid can now occur. -->
+	<VFED_PublicEnemy.specialEffects.3.label>Рейд абсолверов теперь может произойти.</VFED_PublicEnemy.specialEffects.3.label>
+	<!-- EN: Relations with a random faction drop by -10 once a day. -->
+	<VFED_PublicEnemy.specialEffects.4.label>Отношения со случайной фракцией падают на -10 один раз в день.</VFED_PublicEnemy.specialEffects.4.label>
+	<!-- EN: Rumors about the deserter activity are starting to circulate among the lower-ranking officers and soldiers of the Empire. While the Empire does not yet have concrete evidence of your involvement, they are beginning to take the rumors seriously and have increased their security measures. Expect to encounter increased security on imperial installations, as well as janissary reaction force as soon as the installation is alerted of your presence. Imperial patrols are now prominent and will inspect every caravan they come across.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt; -->
+	<VFED_Rumors.description>Слухи о деятельности дезертиров начинают циркулировать среди младших офицеров и солдат Империи. Хотя у Империи ещё нет веских доказательств вашего участия, они начинают воспринимать слухи всерьёз и усилили меры безопасности. Ожидайте усиления безопасности на имперских установках, а также отряд реагирования янычар, как только установке станет известно о вашем присутствии. Имперские патрули теперь заметны и будут проверять каждый караван, который встретят.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt;</VFED_Rumors.description>
+	<!-- EN: rumors -->
+	<VFED_Rumors.label>слухи</VFED_Rumors.label>
+	<!-- EN: Imperial patrol caravan event becomes active -->
+	<VFED_Rumors.specialEffects.0.label>Событие имперского патрульного каравана становится активным</VFED_Rumors.specialEffects.0.label>
+	<!-- EN: All imperial armies on all quest locations where Empire would spawn are 20% bigger -->
+	<VFED_Rumors.specialEffects.1.label>Все имперские армии на всех местах заданий, где Империя будет создавать, на 20% больше</VFED_Rumors.specialEffects.1.label>
+	<!-- EN: Word of your activity has started to spread within the higher nobility, but the Empire still sees you as nothing more but a rare, minor annoyance. You can expect patrols to be dispatched to any imperial installations under attack, but you should still have enough time to get in and out before they arrive. Inventory checks become part of the updated briefing, making it slightly harder to acquire contraband.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt; -->
+	<VFED_Whispers.description>Слухи о вашей активности начали распространяться среди высшей знати, но Империя всё ещё считает вас не более чем редкой мелкой помехой. Ожидайте отправки патрулей к любым имперским установкам под атакой, но у вас всё ещё должно хватить времени войти и выйти до их прибытия. Проверки инвентаря станут частью обновлённого брифинга, из-за чего контрабанду будет немного сложнее получить.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Factions Expanded - Deserters&lt;/color&gt;&lt;/i&gt;</VFED_Whispers.description>
+	<!-- EN: whispers -->
+	<VFED_Whispers.label>шёпот</VFED_Whispers.label>
+</LanguageData>

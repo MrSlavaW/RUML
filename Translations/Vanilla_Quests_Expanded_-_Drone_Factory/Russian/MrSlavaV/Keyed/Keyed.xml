@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Reset -->
+	<VQED_Reset>Сброс</VQED_Reset>
+	<!-- EN: {0} mode -->
+	<VQE_BroadcasterMode>режим: {0}</VQE_BroadcasterMode>
+	<!-- EN: Autobroadcaster plays ideological rhetoric aimed at prisoners with the purpose of lowering their certainty. -->
+	<VQE_BroadcasterModeDesc_Conversion>Автовещатель транслирует идеологическую риторику, направленную на заключённых, чтобы снизить их уверенность.</VQE_BroadcasterModeDesc_Conversion>
+	<!-- EN: Autobroadcaster plays propaganda messages aimed at prisoners with the purpose of lowering their resistance. -->
+	<VQE_BroadcasterModeDesc_Recruitment>Автовещатель транслирует пропагандистские сообщения, направленные на заключённых, чтобы снизить их сопротивление.</VQE_BroadcasterModeDesc_Recruitment>
+	<!-- EN: Autobroadcaster plays soothing music that makes everyone a little bit more relaxed. -->
+	<VQE_BroadcasterModeDesc_Relax>Автовещатель транслирует успокаивающую музыку, делающую всех чуть более расслабленными.</VQE_BroadcasterModeDesc_Relax>
+	<!-- EN: Autobroadcaster plays energetic music that makes everyone work a little bit harder. -->
+	<VQE_BroadcasterModeDesc_Work>Автовещатель транслирует бодрящую музыку, заставляющую всех работать чуть усерднее.</VQE_BroadcasterModeDesc_Work>
+	<!-- EN: Cannot use while connection timed out -->
+	<VQE_CannotUseConnectionTimedOut>Нельзя использовать при превышенном времени ожидания соединения</VQE_CannotUseConnectionTimedOut>
+	<!-- EN: Cannot use while desynchronised -->
+	<VQE_CannotUseDesynchronised>Нельзя использовать при рассинхронизации</VQE_CannotUseDesynchronised>
+	<!-- EN: Cannot use during hardware failure -->
+	<VQE_CannotUseHardwareFailure>Нельзя использовать при аппаратном сбое</VQE_CannotUseHardwareFailure>
+	<!-- EN: Cannot use while in standby -->
+	<VQE_CannotUseInStandby>Нельзя использовать в режиме ожидания</VQE_CannotUseInStandby>
+	<!-- EN: Cannot use while indexing -->
+	<VQE_CannotUseIndexing>Нельзя использовать во время индексации</VQE_CannotUseIndexing>
+	<!-- EN: Cannot use while overclocked -->
+	<VQE_CannotUseOverclocked>Нельзя использовать в разгоне</VQE_CannotUseOverclocked>
+	<!-- EN: Cannot use while rebooting -->
+	<VQE_CannotUseRebooting>Нельзя использовать во время перезагрузки</VQE_CannotUseRebooting>
+	<!-- EN: Carry {0} to nearest transmitter -->
+	<VQE_CarryDroneToTransmitter>Отнести {0} к ближайшему передатчику</VQE_CarryDroneToTransmitter>
+	<!-- EN: Consume lifespan when repairing drones -->
+	<VQE_ConsumeLifespanOnRepair>Расходовать срок службы при ремонте дронов</VQE_ConsumeLifespanOnRepair>
+	<!-- EN: When enabled, repairing drones will consume their lifespan. Disable to prevent lifespan drain during repairs. -->
+	<VQE_ConsumeLifespanOnRepairDesc>Если включено, ремонт дронов будет расходовать их срок службы. Отключите, чтобы предотвратить расход срока службы во время ремонтов.</VQE_ConsumeLifespanOnRepairDesc>
+	<!-- EN: Decoding the drone core unlocked a new drone schematic. From now on, you can craft the following drone type: {0}.  {1}. -->
+	<VQE_CoreDecryptedDesc>Расшифровка ядра дрона открыла новую схему дрона. Теперь вы можете создавать следующий тип дронов: {0}.  {1}.</VQE_CoreDecryptedDesc>
+	<!-- EN: Drone unlocked: {0} -->
+	<VQE_CoreDecryptedLetter>Разблокирован дрон: {0}</VQE_CoreDecryptedLetter>
+	<!-- EN: Decrypt {0} to unlock a new drone recipe -->
+	<VQE_DecryptCore>Расшифровать {0}, чтобы открыть новый рецепт дрона</VQE_DecryptCore>
+	<!-- EN: {DRONE} is undergoing {1} malfunction -->
+	<VQE_DroneMalfunction>У {DRONE} неисправность: {1}</VQE_DroneMalfunction>
+	<!-- EN: , after which it will cease to work. -->
+	<VQE_DroneMalfunction_Death>, после чего он перестанет работать.</VQE_DroneMalfunction_Death>
+	<!-- EN: {0} construction completes in {1}. -->
+	<VQE_DroneSpawningIn>Строительство {0} завершится через {1}.</VQE_DroneSpawningIn>
+	<!-- EN: Raid: Ancient drones -->
+	<VQE_DroneStockpileRaid>Налёт: древние дроны</VQE_DroneStockpileRaid>
+	<!-- EN: Combat drones from the nearby drone stockpile have arrived nearby.  They are attacking immediately.  Destroy the drone stockpile to stop the drones from attacking you. -->
+	<VQE_DroneStockpileRaidDesc>Боевые дроны с ближайшего склада дронов прибыли поблизости.  Они атакуют немедленно.  Уничтожьте склад дронов, чтобы остановить их атаки.</VQE_DroneStockpileRaidDesc>
+	<!-- EN: Drone work speed offset -->
+	<VQE_DroneWorkspeedStatOffset>Смещение скорости работы дронов</VQE_DroneWorkspeedStatOffset>
+	<!-- EN: Stand-by -->
+	<VQE_EnterStandby>Режим ожидания</VQE_EnterStandby>
+	<!-- EN: Initiate the stand-by mode. The drone will turn off, reducing the lifespan loss by 90%. It will not respond to any tasks or damage, and will need to be reactivated before it can engage again. -->
+	<VQE_EnterStandbyDesc>Включить режим ожидания. Дрон выключится, сократив потерю срока службы на 90%. Он не будет реагировать на задачи или урон и потребует реактивации, прежде чем снова сможет работать.</VQE_EnterStandbyDesc>
+	<!-- EN: Extreme malfunction risk -->
+	<VQE_ExtremeMalfunctionRisk>Крайний риск неисправности</VQE_ExtremeMalfunctionRisk>
+	<!-- EN: Some drones in your colony are close to the end of their lifespan. Consider shutting them down permanently, as they are at risk of extreme malfunctions.  Drones at risk of extreme malfunction:  {0} -->
+	<VQE_ExtremeMalfunctionRiskDesc>Некоторые дроны в вашей колонии близки к концу срока службы. Подумайте о том, чтобы навсегда выключить их, поскольку им грозит крайняя неисправность.  Дроны с риском крайней неисправности:  {0}</VQE_ExtremeMalfunctionRiskDesc>
+	<!-- EN: Hardcrash: {DRONE} -->
+	<VQE_HardcrashLetter>Критический сбой: {DRONE}</VQE_HardcrashLetter>
+	<!-- EN: {DRONE} is undergoing the hardcrash malfunction.  It will try to clear sensor obstruction by repeatedly crashing into buildings and furniture, potentially destroying them in the process.  This has occurred because {DRONE} is reaching the end of its lifespan. -->
+	<VQE_HardcrashLetterDesc>У {DRONE} критический сбой.  Он будет пытаться очистить засор сенсоров, многократно врезаясь в здания и мебель и, возможно, разрушая их.  Это произошло потому, что срок службы {DRONE} подходит к концу.</VQE_HardcrashLetterDesc>
+	<!-- EN: Indexing: {DRONE} -->
+	<VQE_IndexingLetter>Индексация: {DRONE}</VQE_IndexingLetter>
+	<!-- EN: {DRONE} is undergoing the indexing malfunction.  It will study another drone, or another colonist if drones are not present, and will code a special schematic onto a drone core. After the malfunction passes, a drone core will be produced. It can be decoded to permanently unlock a new drone type.  This has occurred because {DRONE} is programmed to undergo indexing malfunctions from time to time. -->
+	<VQE_IndexingLetterDesc>У {DRONE} индексация.  Он изучит другого дрона, или другого колониста, если дронов нет рядом, и запишет особую схему на ядро дрона. После окончания неисправности будет произведено ядро дрона. Его можно расшифровать, чтобы навсегда открыть новый тип дрона.  Это произошло потому, что {DRONE} запрограммирован время от времени проходить индексацию.</VQE_IndexingLetterDesc>
+	<!-- EN: Click to jump to the drone transmitter -->
+	<VQE_JumpToDroneTransmitter>Нажмите, чтобы перейти к передатчику дронов</VQE_JumpToDroneTransmitter>
+	<!-- EN: Killswitch: {DRONE} -->
+	<VQE_KillswitchLetter>Аварийный выключатель: {DRONE}</VQE_KillswitchLetter>
+	<!-- EN: {DRONE} is undergoing the killswitch malfunction.  It will attack anyone that gets close to it.  This has occurred because {DRONE} is reaching the end of its lifespan. -->
+	<VQE_KillswitchLetterDesc>У {DRONE} сработал аварийный выключатель.  Он будет атаковать любого, кто приблизится.  Это произошло потому, что срок службы {DRONE} подходит к концу.</VQE_KillswitchLetterDesc>
+	<!-- EN: Drone lifespan multiplier -->
+	<VQE_LifespanMultiplier>Множитель срока службы дронов</VQE_LifespanMultiplier>
+	<!-- EN: A multiplier on the lifespan of drones. For example, a value of x2 will double the lifespan of all drones. Bear in mind this will not change the current lifespan of already built drones. -->
+	<VQE_LifespanMultiplierDesc>Множитель срока службы дронов. Например, значение x2 удвоит срок службы всех дронов. Учтите, что текущий срок службы уже построенных дронов при этом не изменится.</VQE_LifespanMultiplierDesc>
+	<!-- EN: Drone lifespan multiplier in mod settings: {0} -->
+	<VQE_LifespanMultiplierModOptions>Множитель срока службы дронов в настройках мода: {0}</VQE_LifespanMultiplierModOptions>
+	<!-- EN: Malfunction -->
+	<VQE_Malfunction>Неисправность</VQE_Malfunction>
+	<!-- EN: There are no more drone recipes left to decrypt! -->
+	<VQE_NoUnlockableRecipes>Больше нет рецептов дронов для расшифровки!</VQE_NoUnlockableRecipes>
+	<!-- EN: Outside transmitter range -->
+	<VQE_OutsideTransmitterRange>Вне радиуса передатчика</VQE_OutsideTransmitterRange>
+	<!-- EN: Reactivate -->
+	<VQE_Reactivate>Реактивировать</VQE_Reactivate>
+	<!-- EN: Reactivate the drone. A colonist will need to approach the drone and flick it back on. -->
+	<VQE_ReactivateDesc>Реактивировать дрона. Колонисту нужно будет подойти к дрону и включить его обратно.</VQE_ReactivateDesc>
+	<!-- EN: Self-decommission: {DRONE} -->
+	<VQE_SelfDecommissionLetter>Самоликвидация: {DRONE}</VQE_SelfDecommissionLetter>
+	<!-- EN: {DRONE} is undergoing the self-decommission malfunction.  It has determined that its service life has ended and will ignore all commands as it leaves the local area to shut down somewhere in the wild.  This has occurred because {DRONE} is reaching the end of its lifespan. -->
+	<VQE_SelfDecommissionLetterDesc>У {DRONE} самоликвидация.  Он решил, что срок его службы окончен, и будет игнорировать все команды, покидая район, чтобы выключиться где-нибудь в диких землях.  Это произошло потому, что срок службы {DRONE} подходит к концу.</VQE_SelfDecommissionLetterDesc>
+	<!-- EN: Shut down -->
+	<VQE_Shutdown>Выключить</VQE_Shutdown>
+	<!-- EN: Shut down the drone permanently. -->
+	<VQE_ShutdownDesc>Навсегда выключить дрона.</VQE_ShutdownDesc>
+	<!-- EN: Standby -->
+	<VQE_Standby>Ожидание</VQE_Standby>
+	<!-- EN: Transmitter radius -->
+	<VQE_TransmitterRadius>Радиус передатчика</VQE_TransmitterRadius>
+	<!-- EN: The radius around a transmitter in which drones that need it will be able to operate. 15 tiles by default (actually 14.9 due to the way the game works). -->
+	<VQE_TransmitterRadiusDesc>Радиус вокруг передатчика, в пределах которого нуждающиеся в нём дроны смогут работать. По умолчанию 15 клеток (на деле 14,9 из-за особенностей игры).</VQE_TransmitterRadiusDesc>
+</LanguageData>
