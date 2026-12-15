@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
-    <Version>2.4.5</Version>
+    <Version>2.5.0</Version>
     <AssemblyName>RUML</AssemblyName>
     <RootNamespace>RUML</RootNamespace>
     <LangVersion>latest</LangVersion>
@@ -20,6 +20,12 @@
     </Reference>
     <Reference Include="UnityStubs">
       <HintPath>$(RimWorldDir)\UnityStubs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- Optional at runtime (guarded): only touched when the Harmony assembly is actually loaded.
+         Compile-time reference to the local workshop copy of Harmony 1.7. -->
+    <Reference Include="0Harmony" Condition="Exists('D:\Games\Steam\steamapps\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll')">
+      <HintPath>D:\Games\Steam\steamapps\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HintPath>
       <Private>false</Private>
     </Reference>
   </ItemGroup>

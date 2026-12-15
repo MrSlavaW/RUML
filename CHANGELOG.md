@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.5.0] - 2026-12-15
+
+### Added
+- Runtime translation of hardcoded UI strings in MANA ODYSSEY: MARTIAL ARTS UNLIMITED (IsekaiOverkill): its weapon/body card draws labels as C# string literals, bypassing the language system (invisible to packs and the auditor). When Harmony and IsekaiOverkill are both loaded, RUML applies a transpiler that swaps those literals for Russian at draw time (BodyTab.Artwork methods, ArtsBook.Label/Requirement), gated on the Russian target language; without Harmony or the addon, RUML behaves exactly as before.
+
 ## [2.4.5] - 2026-12-15
 
 ### Fixed

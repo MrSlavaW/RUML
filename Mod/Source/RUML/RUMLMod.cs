@@ -121,6 +121,25 @@ namespace RUML
             RUMLFolderManager.Changed += OnFolderCacheInvalidated;
             RUMLFolderManager.Initialize(content, Settings);
 
+            // Optional Harmony patch for hardcoded UI literals in IsekaiOverkill.
+            // Reflection-guarded: OverkillPatcher is only invoked when both the
+            // Harmony and IsekaiOverkill assemblies are actually loaded, so RUML
+            // keeps working on installs without either.
+            try
+            {
+                bool hasHarmony = AppDomain.CurrentDomain.GetAssemblies().Any(a => a.GetName().Name == "0Harmony");
+                bool hasOverkill = AppDomain.CurrentDomain.GetAssemblies().Any(a => a.GetName().Name == "IsekaiOverkill");
+                if (hasHarmony && hasOverkill)
+                {
+                    Type patcher = typeof(RUMLMod).Assembly.GetType("RUML.OverkillPatcher");
+                    patcher?.GetMethod("TryApply")?.Invoke(null, null);
+                }
+            }
+            catch (Exception pex)
+            {
+                Log.Warning("[RUML] Overkill string patch hook failed: " + pex.Message);
+            }
+
             // Initialize default audit selection on first launch
             if (!Settings.auditInitialized)
             {
