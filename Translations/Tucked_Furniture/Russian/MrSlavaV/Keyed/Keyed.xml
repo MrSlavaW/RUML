@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Hide furniture adjustment controls. -->
+	<TuckedFurniture_AdjustPosition_HideDesc>Скрыть контролы настройки мебели.</TuckedFurniture_AdjustPosition_HideDesc>
+	<!-- EN: Adjust Position ({0}) -->
+	<TuckedFurniture_AdjustPosition_Label>Настроить позицию ({0})</TuckedFurniture_AdjustPosition_Label>
+	<!-- EN: Show furniture adjustment controls. -->
+	<TuckedFurniture_AdjustPosition_ShowDesc>Показать контролы настройки мебели.</TuckedFurniture_AdjustPosition_ShowDesc>
+	<!-- EN: Change render altitude by 5, by 1 with Alt, or by 25 with Shift. Left click raises; right click lowers. -->
+	<TuckedFurniture_AltitudeOffset_Desc>Менять высоту отрисовки на 5, на 1 с Alt или на 25 с Shift. Левый клик поднимает; правый клик опускает.</TuckedFurniture_AltitudeOffset_Desc>
+	<!-- EN: Z offset ({0}) -->
+	<TuckedFurniture_AltitudeOffset_Label>Смещение по Z ({0})</TuckedFurniture_AltitudeOffset_Label>
+	<!-- EN: Off -->
+	<TuckedFurniture_Common_Off>Выкл.</TuckedFurniture_Common_Off>
+	<!-- EN: On -->
+	<TuckedFurniture_Common_On>Вкл.</TuckedFurniture_Common_On>
+	<!-- EN: Copy this furniture's shrink in the current view and its shared position and mirror settings for this game session. -->
+	<TuckedFurniture_CopySettings_Desc>Скопировать сжатие этого предмета в текущем виде и его общие настройки позиции и отражения для этой игровой сессии.</TuckedFurniture_CopySettings_Desc>
+	<!-- EN: Copy Settings -->
+	<TuckedFurniture_CopySettings_Label>Копировать настройки</TuckedFurniture_CopySettings_Label>
+	<!-- EN: Copy this furniture's shrink in the current view, its shared position and mirror settings, and its saved gravship rotation offsets for this game session. -->
+	<TuckedFurniture_CopySettings_OdysseyDesc>Скопировать сжатие этого предмета в текущем виде, его общие настройки позиции и отражения, а также сохранённые смещения поворота гравикорабля для этой игровой сессии.</TuckedFurniture_CopySettings_OdysseyDesc>
+	<!-- EN: Change north–south shrink in 3D by 0.1, or by 0.01 while holding Alt. Left click reduces shrink. Right click increases it. -->
+	<TuckedFurniture_DepthShrink3D_Desc>Менять сжатие север-юг в 3D на 0.1, или на 0.01 с Alt. Левый клик уменьшает сжатие. Правый клик увеличивает.</TuckedFurniture_DepthShrink3D_Desc>
+	<!-- EN: 3D depth ({0}) -->
+	<TuckedFurniture_DepthShrink3D_Label>Глубина в 3D ({0})</TuckedFurniture_DepthShrink3D_Label>
+	<!-- EN: East -->
+	<TuckedFurniture_Direction_East>Восток</TuckedFurniture_Direction_East>
+	<!-- EN: North -->
+	<TuckedFurniture_Direction_North>Север</TuckedFurniture_Direction_North>
+	<!-- EN: South -->
+	<TuckedFurniture_Direction_South>Юг</TuckedFurniture_Direction_South>
+	<!-- EN: West -->
+	<TuckedFurniture_Direction_West>Запад</TuckedFurniture_Direction_West>
+	<!-- EN: Move horizontally by 0.05, by 0.01 with Alt, or by 0.25 with Shift. Left click advances; right click reverses. -->
+	<TuckedFurniture_HorizontalOffset_Desc>Двигать по горизонтали на 0.05, на 0.01 с Alt или на 0.25 с Shift. Левый клик продвигает; правый клик назад.</TuckedFurniture_HorizontalOffset_Desc>
+	<!-- EN: X offset ({0}) -->
+	<TuckedFurniture_HorizontalOffset_Label>Смещение по X ({0})</TuckedFurniture_HorizontalOffset_Label>
+	<!-- EN: Change width shrink by 0.1, or by 0.01 while holding Alt. Left click reduces shrink; right click increases it. -->
+	<TuckedFurniture_HorizontalShrink_Desc>Менять сжатие ширины на 0.1, или на 0.01 с Alt. Левый клик уменьшает сжатие; правый клик увеличивает.</TuckedFurniture_HorizontalShrink_Desc>
+	<!-- EN: H shrink ({0}) -->
+	<TuckedFurniture_HorizontalShrink_Label>Сжатие по X ({0})</TuckedFurniture_HorizontalShrink_Label>
+	<!-- EN: Mirror offsets or graphics without changing functional rotation. Click: East-West offsets Right-click: South-North offsets Ctrl + click: East-West graphics Ctrl + right-click: South-North graphics Shift + click: All offsets Shift + right-click: All graphics -->
+	<TuckedFurniture_MirrorOffsets_Desc>Отражать смещения или графику без изменения функционального поворота. Клик: смещения восток-запад. Правый клик: смещения юг-север. Ctrl+клик: графика восток-запад. Ctrl+правый клик: графика юг-север. Shift+клик: все смещения. Shift+правый клик: вся графика</TuckedFurniture_MirrorOffsets_Desc>
+	<!-- EN: Mirror -->
+	<TuckedFurniture_MirrorOffsets_Label>Отражение</TuckedFurniture_MirrorOffsets_Label>
+	<!-- EN: Apply the copied shrink to the current view and apply the copied shared position and mirror settings. -->
+	<TuckedFurniture_PasteSettings_Desc>Применить скопированное сжатие к текущему виду и скопированные общие настройки позиции и отражения.</TuckedFurniture_PasteSettings_Desc>
+	<!-- EN: Copy settings from another furniture object first. -->
+	<TuckedFurniture_PasteSettings_DisabledReason>Сначала скопируйте настройки с другого предмета мебели.</TuckedFurniture_PasteSettings_DisabledReason>
+	<!-- EN: Paste Settings -->
+	<TuckedFurniture_PasteSettings_Label>Вставить настройки</TuckedFurniture_PasteSettings_Label>
+	<!-- EN: Apply the copied shrink to the current view and apply the copied shared position, mirror settings, and saved gravship rotation offsets. -->
+	<TuckedFurniture_PasteSettings_OdysseyDesc>Применить скопированное сжатие к текущему виду и скопированные общие настройки позиции, отражения и сохранённые смещения поворота гравикорабля.</TuckedFurniture_PasteSettings_OdysseyDesc>
+	<!-- EN: Path cost -->
+	<TuckedFurniture_PathCost_Title>Стоимость пути</TuckedFurniture_PathCost_Title>
+	<!-- EN: Current path cost in this furniture's occupied cell. Zero-cost offsets: east {0}, west {1}, north {2}, south {3}. -->
+	<TuckedFurniture_PathCost_Tooltip>Текущая стоимость пути в занятой этим предметом клетке. Смещения с нулевой стоимостью: восток {0}, запад {1}, север {2}, юг {3}.</TuckedFurniture_PathCost_Tooltip>
+	<!-- EN: Reset this furniture's size in the current view and restore its default position and mirror settings. -->
+	<TuckedFurniture_ResetToDefault_Desc>Сбросить размер этого предмета в текущем виде и восстановить его позицию и настройки отражения по умолчанию.</TuckedFurniture_ResetToDefault_Desc>
+	<!-- EN: Reset to Default -->
+	<TuckedFurniture_ResetToDefault_Label>Сбросить по умолчанию</TuckedFurniture_ResetToDefault_Label>
+	<!-- EN: Left click resets the size in the current view and restores the default position and mirror settings. Right click clears the saved gravship rotation offsets. -->
+	<TuckedFurniture_ResetToDefault_OdysseyDesc>Левый клик сбрасывает размер в текущем виде и восстанавливает позицию и настройки отражения по умолчанию. Правый клик очищает сохранённые смещения поворота гравикорабля.</TuckedFurniture_ResetToDefault_OdysseyDesc>
+	<!-- EN: Tucked Furniture -->
+	<TuckedFurniture_SettingsCategory>Tucked Furniture</TuckedFurniture_SettingsCategory>
+	<!-- EN: Allow non-minifiable buildings -->
+	<TuckedFurniture_Settings_AllowNonMinifiable_Label>Разрешать непереносимые здания</TuckedFurniture_Settings_AllowNonMinifiable_Label>
+	<!-- EN: Enable adjustment controls for furniture and other buildings that cannot be uninstalled. Disabled by default. Walls, doors, fences, turrets, and wall attachments remain excluded. Realtime-only buildings require a supported renderer or experimental realtime support. Applies immediately. Disabling restores normal behavior while preserving saved adjustments. -->
+	<TuckedFurniture_Settings_AllowNonMinifiable_Tooltip>Включить контролы настройки для мебели и других зданий, которые нельзя деинсталлировать. По умолчанию выключено. Стены, двери, заборы, турели и стеновые крепления остаются исключёнными. Зданиям только реального времени нужен поддерживаемый рендерер или экспериментальная поддержка реального времени. Действует сразу. Отключение восстанавливает обычное поведение, сохраняя сохранённые настройки.</TuckedFurniture_Settings_AllowNonMinifiable_Tooltip>
+	<!-- EN: Hide the path cost bar for furniture with zero base path cost -->
+	<TuckedFurniture_Settings_AutoHideZeroPathCostBar_Label>Скрывать полосу стоимости пути для мебели с нулевой базовой стоимостью пути</TuckedFurniture_Settings_AutoHideZeroPathCostBar_Label>
+	<!-- EN: Hide the bar if this furniture already has zero path cost in its original position. Furniture that reaches zero by moving still shows the bar unless it is always hidden. -->
+	<TuckedFurniture_Settings_AutoHideZeroPathCostBar_Tooltip>Скрывать полосу, если у предмета уже нулевая стоимость пути в исходной позиции. Предмет, достигающий нуля движением, по-прежнему показывает полосу, если она не скрыта всегда.</TuckedFurniture_Settings_AutoHideZeroPathCostBar_Tooltip>
+	<!-- EN: Behavior -->
+	<TuckedFurniture_Settings_BehaviorTitle>Поведение</TuckedFurniture_Settings_BehaviorTitle>
+	<!-- EN: Experimental realtime furniture support -->
+	<TuckedFurniture_Settings_ExperimentalRealtime_Label>Экспериментальная поддержка мебели реального времени</TuckedFurniture_Settings_ExperimentalRealtime_Label>
+	<!-- EN: Allows adjusting more types of furniture. Experimental: some pieces may look wrong. Turning this off restores their normal appearance; turning it back on restores your adjustments. -->
+	<TuckedFurniture_Settings_ExperimentalRealtime_Tooltip>Позволяет настраивать больше типов мебели. Экспериментально: некоторые предметы могут выглядеть неверно. Выключение восстанавливает их обычный вид; включение обратно восстанавливает ваши настройки.</TuckedFurniture_Settings_ExperimentalRealtime_Tooltip>
+	<!-- EN: Always hide the path cost bar -->
+	<TuckedFurniture_Settings_HidePathCostBar_Label>Всегда скрывать полосу стоимости пути</TuckedFurniture_Settings_HidePathCostBar_Label>
+	<!-- EN: Hide the path cost bar in the adjustment controls for all furniture. -->
+	<TuckedFurniture_Settings_HidePathCostBar_Tooltip>Скрывать полосу стоимости пути в контролах настройки для всей мебели.</TuckedFurniture_Settings_HidePathCostBar_Tooltip>
+	<!-- EN: Keep path cost unchanged while untucked in use -->
+	<TuckedFurniture_Settings_KeepPathCost_Label>Сохранять стоимость пути неизменной при выдвинутом использовании</TuckedFurniture_Settings_KeepPathCost_Label>
+	<!-- EN: When enabled, Untuck when used restores only the graphic position. Path cost remains distributed as though the furniture were tucked. This applies to all untuckable furniture. -->
+	<TuckedFurniture_Settings_KeepPathCost_Tooltip>Когда включено, «Выдвигать при использовании» восстанавливает только графическую позицию. Стоимость пути остаётся распределённой так, как будто предмет убран. Применяется ко всей выдвигаемой мебели.</TuckedFurniture_Settings_KeepPathCost_Tooltip>
+	<!-- EN: The furthest distance the position controls can move furniture in each direction. -->
+	<TuckedFurniture_Settings_MaximumOffsetDesc>Наибольшее расстояние, на которое контролы позиции могут сдвинуть мебель в каждом направлении.</TuckedFurniture_Settings_MaximumOffsetDesc>
+	<!-- EN: Maximum offset by direction -->
+	<TuckedFurniture_Settings_MaximumOffsetTitle>Максимальное смещение по направлениям</TuckedFurniture_Settings_MaximumOffsetTitle>
+	<!-- EN: Untuck beds while in use by default -->
+	<TuckedFurniture_Settings_UntuckBeds_Label>По умолчанию выдвигать кровати при использовании</TuckedFurniture_Settings_UntuckBeds_Label>
+	<!-- EN: Restore the default graphic position while a pawn uses a bed, unless changed with that bed's gizmo. Path cost behavior is controlled below. -->
+	<TuckedFurniture_Settings_UntuckBeds_Tooltip>Восстанавливать графическую позицию по умолчанию, пока пешка использует кровать, если не изменено гизмо этой кровати. Поведение стоимости пути управляется ниже.</TuckedFurniture_Settings_UntuckBeds_Tooltip>
+	<!-- EN: Untuck sittable furniture while in use by default -->
+	<TuckedFurniture_Settings_UntuckSittable_Label>По умолчанию выдвигать сидячую мебель при использовании</TuckedFurniture_Settings_UntuckSittable_Label>
+	<!-- EN: Restore the default graphic position while a pawn uses sittable furniture, unless changed with that furniture's gizmo. Path cost behavior is controlled below. -->
+	<TuckedFurniture_Settings_UntuckSittable_Tooltip>Восстанавливать графическую позицию по умолчанию, пока пешка использует сидячую мебель, если не изменено гизмо этого предмета. Поведение стоимости пути управляется ниже.</TuckedFurniture_Settings_UntuckSittable_Tooltip>
+	<!-- EN: The distance at which the furniture's original cell reaches zero path cost. -->
+	<TuckedFurniture_Settings_ZeroPathCostDesc>Расстояние, на котором исходная клетка мебели достигает нулевой стоимости пути.</TuckedFurniture_Settings_ZeroPathCostDesc>
+	<!-- EN: Offset for zero path cost -->
+	<TuckedFurniture_Settings_ZeroPathCostTitle>Смещение для нулевой стоимости пути</TuckedFurniture_Settings_ZeroPathCostTitle>
+	<!-- EN: Default -->
+	<TuckedFurniture_State_Default>По умолчанию</TuckedFurniture_State_Default>
+	<!-- EN: In use -->
+	<TuckedFurniture_State_InUse>Используется</TuckedFurniture_State_InUse>
+	<!-- EN: Tucked -->
+	<TuckedFurniture_State_Tucked>Убрано</TuckedFurniture_State_Tucked>
+	<!-- EN: This piece returns to its default position and path cost while a pawn uses it. Click to keep this piece tucked during use. -->
+	<TuckedFurniture_UntuckWhenUsed_GraphicAndPathDesc>Этот предмет возвращается в позицию по умолчанию и стоимость пути, пока пешка его использует. Нажмите, чтобы оставить предмет убранным при использовании.</TuckedFurniture_UntuckWhenUsed_GraphicAndPathDesc>
+	<!-- EN: This piece returns to its default position while a pawn uses it. Its path cost stays tucked. Click to keep this piece in its tucked position during use. -->
+	<TuckedFurniture_UntuckWhenUsed_GraphicOnlyDesc>Этот предмет возвращается в позицию по умолчанию, пока пешка его использует. Стоимость пути остаётся как убранного. Нажмите, чтобы оставить предмет в убранной позиции при использовании.</TuckedFurniture_UntuckWhenUsed_GraphicOnlyDesc>
+	<!-- EN: Untuck when used: {0} -->
+	<TuckedFurniture_UntuckWhenUsed_Label>Выдвигать при использовании: {0}</TuckedFurniture_UntuckWhenUsed_Label>
+	<!-- EN: This piece stays tucked while a pawn uses it, and the pawn moves with it. Click to untuck this piece during use. -->
+	<TuckedFurniture_UntuckWhenUsed_OffDesc>Этот предмет остаётся убранным, пока пешка его использует, и пешка движется вместе с ним. Нажмите, чтобы выдвигать предмет при использовании.</TuckedFurniture_UntuckWhenUsed_OffDesc>
+	<!-- EN: Move along the floor by 0.05, by 0.01 with Alt, or by 0.25 with Shift. Left click advances; right click reverses. -->
+	<TuckedFurniture_VerticalOffset_Desc>Двигать вдоль пола на 0.05, на 0.01 с Alt или на 0.25 с Shift. Левый клик продвигает; правый клик назад.</TuckedFurniture_VerticalOffset_Desc>
+	<!-- EN: Y offset ({0}) -->
+	<TuckedFurniture_VerticalOffset_Label>Смещение по Y ({0})</TuckedFurniture_VerticalOffset_Label>
+	<!-- EN: Change height shrink by 0.1, or by 0.01 while holding Alt. Left click reduces shrink; right click increases it. -->
+	<TuckedFurniture_VerticalShrink_Desc>Менять сжатие высоты на 0.1, или на 0.01 с Alt. Левый клик уменьшает сжатие; правый клик увеличивает.</TuckedFurniture_VerticalShrink_Desc>
+	<!-- EN: Y shrink ({0}) -->
+	<TuckedFurniture_VerticalShrink_Label>Сжатие по Y ({0})</TuckedFurniture_VerticalShrink_Label>
+	<!-- EN: Change east–west shrink in 3D by 0.1, or by 0.01 while holding Alt. Left click reduces shrink. Right click increases it. -->
+	<TuckedFurniture_WidthShrink3D_Desc>Менять сжатие восток-запад в 3D на 0.1, или на 0.01 с Alt. Левый клик уменьшает сжатие. Правый клик увеличивает.</TuckedFurniture_WidthShrink3D_Desc>
+	<!-- EN: 3D width ({0}) -->
+	<TuckedFurniture_WidthShrink3D_Label>Ширина в 3D ({0})</TuckedFurniture_WidthShrink3D_Label>
+</LanguageData>

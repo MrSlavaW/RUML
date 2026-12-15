@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Add Stat -->
+	<AddStat>Добавить характеристику</AddStat>
+	<!-- EN: Enter stat name -->
+	<AddStatPrompt>Введите название характеристики</AddStatPrompt>
+	<!-- EN: Beauty -->
+	<Beauty>Beauty</Beauty>
+	<!-- EN: BeautyOutdoors -->
+	<BeautyOutdoors>BeautyOutdoors</BeautyOutdoors>
+	<!-- EN: BedRestEffectiveness -->
+	<BedRestEffectiveness>BedRestEffectiveness</BedRestEffectiveness>
+	<!-- EN: Building Tick Optimization -->
+	<BuildingOptimization>Оптимизация тиков зданий</BuildingOptimization>
+	<!-- EN: [Performance Esmolas] Building tick optimization initialized. -->
+	<BuildingOptimizationInitialized>[Performance Esmolas] Оптимизация тиков зданий инициализирована.</BuildingOptimizationInitialized>
+	<!-- EN: Throttles tick processing for Bioferrite Harvesters, Sleep Accelerators, and Neural Superchargers to run at lower tick frequencies. -->
+	<BuildingOptimizationTooltip>Троттлит обработку тиков для сборщиков биоферрита, ускорителей сна и нейросуперзарядников на более низкие частоты тиков.</BuildingOptimizationTooltip>
+	<!-- EN: ComfyTemperatureMax -->
+	<ComfyTemperatureMax>ComfyTemperatureMax</ComfyTemperatureMax>
+	<!-- EN: ComfyTemperatureMin -->
+	<ComfyTemperatureMin>ComfyTemperatureMin</ComfyTemperatureMin>
+	<!-- EN: Debug -->
+	<Debug>Отладка</Debug>
+	<!-- EN: Delete -->
+	<DeleteStat>Удалить</DeleteStat>
+	<!-- EN: DeteriorationRate -->
+	<DeteriorationRate>DeteriorationRate</DeteriorationRate>
+	<!-- EN: DoorOpenSpeed -->
+	<DoorOpenSpeed>DoorOpenSpeed</DoorOpenSpeed>
+	<!-- EN: Experimental -->
+	<Experimental>Экспериментальное</Experimental>
+	<!-- EN: Hours -->
+	<Hours>Часы</Hours>
+	<!-- EN: World Ideologies Throttle -->
+	<IdeoManagerThrottle>Троттлинг мировых идеологий</IdeoManagerThrottle>
+	<!-- EN: [Performance Esmolas] World ideologies throttle initialized. -->
+	<IdeoManagerThrottleInitialized>[Performance Esmolas] Троттлинг мировых идеологий инициализирован.</IdeoManagerThrottleInitialized>
+	<!-- EN: When you have many factions with many mods that add different precepts, rituals and roles, the ideoligion calculations for world factions start to become expensive.  This toggle throttles world ideoligions to tick at a lower frequency when calculating things related to them.  This is usually unnoticeable in gameplay but may be best to disable if other factions rituals are relevant for your playthrough. -->
+	<IdeoManagerThrottleTooltip>Когда у множества фракций с множеством модов, добавляющих предписания, ритуалы и роли, расчёты идеологий мировых фракций начинают становиться дорогими. Этот переключатель троттлит мировые идеологии на более низкой частоте при расчётах, связанных с ними. Обычно незаметно в геймплее, но может быть лучше отключить, если ритуалы других фракций важны для вашего прохождения.</IdeoManagerThrottleTooltip>
+	<!-- EN: Initializing plant sway optimization lists -->
+	<InitializingPlantSwayOptimization>Инициализация списков оптимизации качания растений</InitializingPlantSwayOptimization>
+	<!-- EN: Insulation_Cold -->
+	<Insulation_Cold>Insulation_Cold</Insulation_Cold>
+	<!-- EN: Insulation_Heat -->
+	<Insulation_Heat>Insulation_Heat</Insulation_Heat>
+	<!-- EN: MarketValueIgnoreHp -->
+	<MarketValueIgnoreHp>MarketValueIgnoreHp</MarketValueIgnoreHp>
+	<!-- EN: MaxNutrition -->
+	<MaxNutrition>MaxNutrition</MaxNutrition>
+	<!-- EN: MechBandwidth -->
+	<MechBandwidth>MechBandwidth</MechBandwidth>
+	<!-- EN: MechFormingSpeed -->
+	<MechFormingSpeed>MechFormingSpeed</MechFormingSpeed>
+	<!-- EN: [Performance Esmolas] Failed to patch Meditation comfort gain. -->
+	<MeditationComfortPatchFailed>[Performance Esmolas] Не удалось пропатчить прирост комфорта от медитации.</MeditationComfortPatchFailed>
+	<!-- EN: [Performance Esmolas] Failed to patch Meditation joy gain. -->
+	<MeditationJoyPatchFailed>[Performance Esmolas] Не удалось пропатчить прирост радости от медитации.</MeditationJoyPatchFailed>
+	<!-- EN: [Performance Esmolas] Could not find the original Notify_Meditated call to remove. -->
+	<MeditationNotifyCleanupFailed>[Performance Esmolas] Не найден исходный вызов Notify_Meditated для удаления.</MeditationNotifyCleanupFailed>
+	<!-- EN: [Performance Esmolas] Failed to patch Meditation psyfocus gain. -->
+	<MeditationPsyfocusPatchFailed>[Performance Esmolas] Не удалось пропатчить прирост псифокуса от медитации.</MeditationPsyfocusPatchFailed>
+	<!-- EN: [Performance Esmolas] Failed to patch Meditation skill learning rate. -->
+	<MeditationSkillPatchFailed>[Performance Esmolas] Не удалось пропатчить скорость обучения навыку медитации.</MeditationSkillPatchFailed>
+	<!-- EN: Meditation Throttle (Requires restart) -->
+	<MeditationThrottle>Троттлинг медитации (требуется перезапуск)</MeditationThrottle>
+	<!-- EN: [Performance Esmolas] Meditation throttle initialized. -->
+	<MeditationThrottleInitialized>[Performance Esmolas] Троттлинг медитации инициализирован.</MeditationThrottleInitialized>
+	<!-- EN: Usually meditation is only a minor problem. However, if you have Vanilla Psycasts Expanded (or similar mods), the meditation calculations become too expensive. In that case, activating this will lead to a great performance boost.  You can still keep it on even without meditation mods without issues, though. -->
+	<MeditationThrottleTooltip>Обычно медитация — лишь небольшая проблема. Однако с Vanilla Psycasts Expanded (или похожими модами) расчёты медитации становятся слишком дорогими. В этом случае включение даст большой прирост производительности.  Впрочем, можно держать включённым и без модов медитации без проблем.</MeditationThrottleTooltip>
+	<!-- EN: MeleeDamageFactor -->
+	<MeleeDamageFactor>MeleeDamageFactor</MeleeDamageFactor>
+	<!-- EN: MentalBreakThreshold -->
+	<MentalBreakThreshold>MentalBreakThreshold</MentalBreakThreshold>
+	<!-- EN: Mothball Optimization -->
+	<MothballOptimization>Оптимизация консервации (mothball)</MothballOptimization>
+	<!-- EN: [Performance Esmolas] Mothball optimization initialized. -->
+	<MothballOptimizationInitialized>[Performance Esmolas] Оптимизация консервации инициализирована.</MothballOptimizationInitialized>
+	<!-- EN: Mothballing a pawn essentially freezes them in time to save performance.  In the base game, almost any health condition prevents a pawn from being mothballed. A raider that escaped your map with a bad back will consume almost the same tps as your colonists.  This patch is based on the one from performance fish. It acts as a whitelist to allow mothballing many more pawns with non-lethal conditions (Especially modded ones that the game wasn't prepared to handle).   Large performance increase, but certain slow conditions, like pregnancy and sleeping sickness (for world pawns, not yours), will not progress while mothballed. But who cares? Not me ¯\_(ツ)_/¯ -->
+	<MothballOptimizationTooltip>Консервация пешки по сути замораживает её во времени ради производительности.  В базовой игре почти любое состояние здоровья мешает пешке быть законсервированной. Рейдер, сбежавший с вашей карты с больной спиной, будет потреблять почти столько же TPS, сколько ваши колонисты.  Этот патч основан на патче из Performance Fish. Он действует как белый список, позволяя консервировать гораздо больше пешек с несмертельными состояниями (особенно модовыми, к которым игра не была готова).   Большой прирост производительности, но определённые медленные состояния, такие как беременность и сонная болезнь (для мировых пешек, не ваших), не будут прогрессировать при консервации. Но кому какое дело? Только не мне ¯\_(ツ)_/¯</MothballOptimizationTooltip>
+	<!-- EN: PainShockThreshold -->
+	<PainShockThreshold>PainShockThreshold</PainShockThreshold>
+	<!-- EN: Performance Esmolas -->
+	<PerformanceEsmolas>Performance Esmolas</PerformanceEsmolas>
+	<!-- EN: Plant Sway Optimization (Requires restart) -->
+	<PlantSwayOptimization>Оптимизация качания растений (требуется перезапуск)</PlantSwayOptimization>
+	<!-- EN: [Performance Esmolas] Plant swaying optimization initialized. -->
+	<PlantSwayOptimizationInitialized>[Performance Esmolas] Оптимизация качания растений инициализирована.</PlantSwayOptimizationInitialized>
+	<!-- EN: Improves plant swaying performance by skipping swaying calculations for graphics not in use.  Useful even in Desert/Tundras, as the game tries to sway every plant type even when your map has none. -->
+	<PlantSwayOptimizationTooltip>Улучшает производительность качания растений, пропуская расчёты для неиспользуемой графики.  Полезно даже в пустынях/тундрах, так как игра пытается качать каждый тип растения, даже если на карте его нет.</PlantSwayOptimizationTooltip>
+	<!-- EN: PsychicSensitivity -->
+	<PsychicSensitivity>PsychicSensitivity</PsychicSensitivity>
+	<!-- EN: ResearchSpeed -->
+	<ResearchSpeed>ResearchSpeed</ResearchSpeed>
+	<!-- EN: [Performance Esmolas] Reverted {0} pawns from mothball state due to patch disable. -->
+	<RevertedPawns>[Performance Esmolas] Возвращено пешек из состояния консервации из-за отключения патча: {0}.</RevertedPawns>
+	<!-- EN: Statistics Cache -->
+	<StatCacheThrottle>Кэш статистики</StatCacheThrottle>
+	<!-- EN: [Performance Esmolas] Stats cache initialized. -->
+	<StatCacheThrottleInitialized>[Performance Esmolas] Кэш характеристик инициализирован.</StatCacheThrottleInitialized>
+	<!-- EN: Increases the time the cache of some stats stays relevant. This makes those stats update less frequently. For example: 60 ticks is one second at 1x speed.  You can add new stats that may be lagging your game if you know what you are doing. You can look them up using performance analyzer.  Changing the cache time adjusts it instantly, but adding or removing a stat requires a restart. -->
+	<StatCacheThrottleTooltip>Увеличивает время актуальности кэша некоторых характеристик. Из-за этого они обновляются реже. Например: 60 тиков — одна секунда на скорости 1x.  Можно добавлять характеристики, замедляющие вашу игру, если знаете, что делаете. Их можно найти с помощью performance analyzer.  Смена времени кэша применяется мгновенно, но добавление или удаление характеристики требует перезапуска.</StatCacheThrottleTooltip>
+	<!-- EN: Change Cache Settings -->
+	<StatCacheThrottling>Изменить настройки кэша</StatCacheThrottling>
+	<!-- EN: Static Container Optimization (Requires save reload) -->
+	<StaticContainerOptimization>Оптимизация статических контейнеров (требуется перезагрузка сейва)</StaticContainerOptimization>
+	<!-- EN: [Performance Esmolas] Static container optimization initialized. -->
+	<StaticContainerOptimizationInitialized>[Performance Esmolas] Оптимизация статических контейнеров инициализирована.</StaticContainerOptimizationInitialized>
+	<!-- EN: Prevents Outfit Stands and Bookcases from ticking every frame in tickListNormal. Eliminates 100% of tick overhead for stored static items. -->
+	<StaticContainerOptimizationTooltip>Не позволяет вешалкам одежды и книжным шкафам тикать каждый кадр в tickListNormal. Устраняет 100% накладных расходов на тики хранящихся статических предметов.</StaticContainerOptimizationTooltip>
+	<!-- EN: TerrorSource -->
+	<TerrorSource>TerrorSource</TerrorSource>
+	<!-- EN: Ticks -->
+	<Ticks>Тики</Ticks>
+	<!-- EN: VacuumResistance -->
+	<VacuumResistance>VacuumResistance</VacuumResistance>
+	<!-- EN: [Performance Esmolas] Failed to patch vanilla Anima grass progress. -->
+	<VanillaAnimaGrassPatchFailed>[Performance Esmolas] Не удалось пропатчить прогресс ванильной анима-травы.</VanillaAnimaGrassPatchFailed>
+	<!-- EN: [Performance Esmolas] Found the VLE meditation patch, but its Ancient Anima tree definition is missing. -->
+	<VleAncientAnimaTreeDefMissing>[Performance Esmolas] Найден патч медитации VLE, но отсутствует определение его древнего анима-дерева.</VleAncientAnimaTreeDefMissing>
+	<!-- EN: WastepacksPerRecharge -->
+	<WastepacksPerRecharge>WastepacksPerRecharge</WastepacksPerRecharge>
+	<!-- EN: WorkSpeedGlobal -->
+	<WorkSpeedGlobal>WorkSpeedGlobal</WorkSpeedGlobal>
+	<!-- EN: WorkTableWorkSpeedFactor -->
+	<WorkTableWorkSpeedFactor>WorkTableWorkSpeedFactor</WorkTableWorkSpeedFactor>
+</LanguageData>

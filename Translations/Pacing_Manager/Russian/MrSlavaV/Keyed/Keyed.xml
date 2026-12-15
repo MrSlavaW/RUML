@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Current Storyteller: {0} -->
+	<PP_CurrentStorytellerNamed>Текущий рассказчик: {0}</PP_CurrentStorytellerNamed>
+	<!-- EN: These quest settings apply only to the storyteller running this colony. Other storytellers keep their vanilla timing. -->
+	<PP_CurrentStorytellerTip>Эти настройки заданий применяются только к рассказчику этой колонии. Другие рассказчики сохраняют ванильный тайминг.</PP_CurrentStorytellerTip>
+	<!-- EN: Exclude gravdata -->
+	<PP_ExcludeGravdata>Исключать гравиданные</PP_ExcludeGravdata>
+	<!-- EN: Leave Vanilla Gravship Expanded gravdata techs at their original cost. -->
+	<PP_ExcludeGravdataTip>Оставить технологии гравиданных Vanilla Gravship Expanded на исходной стоимости.</PP_ExcludeGravdataTip>
+	<!-- EN: Global power output multiplier -->
+	<PP_PowerOutputMultiplier>Глобальный множитель выработки энергии</PP_PowerOutputMultiplier>
+	<!-- EN: Multiplies generator power output. 100% is vanilla. Buildings that consume power are unchanged. -->
+	<PP_PowerOutputMultiplierTip>Умножает выработку энергии генераторов. 100% — ваниль. Здания, потребляющие энергию, не меняются.</PP_PowerOutputMultiplierTip>
+	<!-- EN: Round power output values to multiples of: -->
+	<PP_PowerOutputRoundingMultiple>Округлять значения выработки энергии до кратных:</PP_PowerOutputRoundingMultiple>
+	<!-- EN: Rounds generator output to the nearest multiple of this number. 1 means no extra rounding. -->
+	<PP_PowerOutputRoundingTip>Округляет выработку генераторов до ближайшего кратного этому числу. 1 означает без дополнительного округления.</PP_PowerOutputRoundingTip>
+	<!-- EN: Restore power output and rounding to defaults. -->
+	<PP_PowerResetTip>Восстановить выработку энергии и округление к значениям по умолчанию.</PP_PowerResetTip>
+	<!-- EN: Power -->
+	<PP_PowerSection>Энергия</PP_PowerSection>
+	<!-- EN: Change how much power generators produce. -->
+	<PP_PowerSectionTip>Измените, сколько энергии вырабатывают генераторы.</PP_PowerSectionTip>
+	<!-- EN: Quests each cycle -->
+	<PP_QuestCount>Заданий за цикл</PP_QuestCount>
+	<!-- EN: How many random quests the storyteller tries to offer in each cycle. -->
+	<PP_QuestCountTip>Сколько случайных заданий рассказчик пытается предложить в каждом цикле.</PP_QuestCountTip>
+	<!-- EN: Days per quest cycle -->
+	<PP_QuestCycleDays>Дней на цикл заданий</PP_QuestCycleDays>
+	<!-- EN: How many days each quest cycle lasts. Longer cycles mean random quests arrive less often. -->
+	<PP_QuestCycleDaysTip>Сколько дней длится каждый цикл заданий. Более длинные циклы — случайные задания реже.</PP_QuestCycleDaysTip>
+	<!-- EN: {0} quest cycle {1} -->
+	<PP_QuestCycleIndex>Цикл заданий {1}: {0}</PP_QuestCycleIndex>
+	<!-- EN: Quest cycle {0} -->
+	<PP_QuestCycleOnly>Цикл заданий {0}</PP_QuestCycleOnly>
+	<!-- EN: Extra delay: {0} days -->
+	<PP_QuestGenDelayRange>Дополнительная задержка: {0} дней</PP_QuestGenDelayRange>
+	<!-- EN: Once this chain's first quest is otherwise ready to fire, wait a random number of days in this range on top of that before it actually arrives. Set both to 0 to disable this extra delay. -->
+	<PP_QuestGenDelayRangeTip>Когда первое задание этой цепочки иначе готово сработать, подождите случайное число дней из этого диапазона сверху, прежде чем оно действительно придёт. Установите оба в 0, чтобы отключить эту задержку.</PP_QuestGenDelayRangeTip>
+	<!-- EN: Max era: -->
+	<PP_QuestGenMaxEra>Макс. эра:</PP_QuestGenMaxEra>
+	<!-- EN: Min era: -->
+	<PP_QuestGenMinEra>Мин. эра:</PP_QuestGenMinEra>
+	<!-- EN: Alpha Books: Ruined libraries -->
+	<PP_QuestGen_AlphaBooksLibrary>Alpha Books: разрушенные библиотеки</PP_QuestGen_AlphaBooksLibrary>
+	<!-- EN: Alpha Crafts: Artisan trade requests -->
+	<PP_QuestGen_AlphaCraftsArtisan>Alpha Crafts: торговые запросы ремесленника</PP_QuestGen_AlphaCraftsArtisan>
+	<!-- EN: Alpha Genes: Abandoned biotech labs -->
+	<PP_QuestGen_AlphaGenesBiotechLab>Alpha Genes: заброшенные биотехлаборатории</PP_QuestGen_AlphaGenesBiotechLab>
+	<!-- EN: Leviathans: Hive Lord -->
+	<PP_QuestGen_LeviathanHiveLord>Leviathans: повелитель улья</PP_QuestGen_LeviathanHiveLord>
+	<!-- EN: Leviathans: Sandworm -->
+	<PP_QuestGen_LeviathanSandworm>Leviathans: песчаный червь</PP_QuestGen_LeviathanSandworm>
+	<!-- EN: Vanilla Factions Expanded - Medieval 2: Siege camp -->
+	<PP_QuestGen_VFEM2SiegeCamp>Vanilla Factions Expanded - Medieval 2: осадный лагерь</PP_QuestGen_VFEM2SiegeCamp>
+	<!-- EN: Vanilla Genetics Expanded: Abandoned genetics labs -->
+	<PP_QuestGen_VGEGeneticsLab>Vanilla Genetics Expanded: заброшенные генетические лаборатории</PP_QuestGen_VGEGeneticsLab>
+	<!-- EN: Quest generators -->
+	<PP_QuestGeneratorsSection>Генераторы заданий</PP_QuestGeneratorsSection>
+	<!-- EN: Restrict the tech era in which specific mods' special quest generators can offer their quests. -->
+	<PP_QuestGeneratorsSectionTip>Ограничить технологическую эру, в которой специальные генераторы заданий конкретных модов могут предлагать свои задания.</PP_QuestGeneratorsSectionTip>
+	<!-- EN: Minimum days between quests -->
+	<PP_QuestMinDaysBetween>Минимум дней между заданиями</PP_QuestMinDaysBetween>
+	<!-- EN: Minimum days the storyteller waits between random quests in the same cycle. -->
+	<PP_QuestMinDaysBetweenTip>Минимум дней, которые рассказчик ждёт между случайными заданиями в одном цикле.</PP_QuestMinDaysBetweenTip>
+	<!-- EN: Start or load a colony to adjust quests for the current storyteller. -->
+	<PP_QuestNeedsColony>Начните или загрузите колонию, чтобы настроить задания для текущего рассказчика.</PP_QuestNeedsColony>
+	<!-- EN: {0} does not use random storyteller quests. -->
+	<PP_QuestNoRandomQuests>{0} не использует случайные задания рассказчика.</PP_QuestNoRandomQuests>
+	<!-- EN: Restore this storyteller's random quest timing to vanilla. -->
+	<PP_QuestResetTip>Восстановить случайный тайминг заданий этого рассказчика к ванильному.</PP_QuestResetTip>
+	<!-- EN: Quests -->
+	<PP_QuestSection>Задания</PP_QuestSection>
+	<!-- EN: Change how often this colony's storyteller offers random quests. -->
+	<PP_QuestSectionTip>Измените, как часто рассказчик этой колонии предлагает случайные задания.</PP_QuestSectionTip>
+	<!-- EN: Fixed add-on -->
+	<PP_ResearchAddon>Фиксированная добавка</PP_ResearchAddon>
+	<!-- EN: Adds this many research points to every tech in this era after the multiplier is applied. -->
+	<PP_ResearchAddonTip>Добавляет это число очков исследований к каждой технологии этой эры после применения множителя.</PP_ResearchAddonTip>
+	<!-- EN: Total: {0} projects    {1} points -->
+	<PP_ResearchAllTotals>Всего: {0} проектов    {1} очков</PP_ResearchAllTotals>
+	<!-- EN: Live count of every research project and their combined cost with your current multipliers, add-ons, rounding, and gravdata exclusion. -->
+	<PP_ResearchAllTotalsTip>Живой подсчёт каждого проекта исследований и их суммарной стоимости с вашими текущими множителями, добавками, округлением и исключением гравиданных.</PP_ResearchAllTotalsTip>
+	<!-- EN: Research cost multipliers by tech level -->
+	<PP_ResearchCostMultipliersByTechLevel>Множители стоимости исследований по техноуровню</PP_ResearchCostMultipliersByTechLevel>
+	<!-- EN: Settings on this block apply to {0} research projects. -->
+	<PP_ResearchEraTip>Настройки этого блока применяются к проектам исследований {0}.</PP_ResearchEraTip>
+	<!-- EN: Multiplier -->
+	<PP_ResearchMultiplier>Множитель</PP_ResearchMultiplier>
+	<!-- EN: Multiplies the original cost of every research in this era. 100% is vanilla. -->
+	<PP_ResearchMultiplierTip>Умножает исходную стоимость каждого исследования этой эры. 100% — ваниль.</PP_ResearchMultiplierTip>
+	<!-- EN: Restore research multipliers, add-ons, rounding, and gravdata exclusion to defaults. -->
+	<PP_ResearchResetTip>Восстановить множители исследований, добавки, округление и исключение гравиданных к значениям по умолчанию.</PP_ResearchResetTip>
+	<!-- EN: Round to -->
+	<PP_ResearchRounding>Округлять до</PP_ResearchRounding>
+	<!-- EN: Rounds each tech's final cost to the nearest multiple of this number. 1 means no extra rounding. -->
+	<PP_ResearchRoundingTip>Округляет итоговую стоимость каждой технологии до ближайшего кратного этому числу. 1 означает без дополнительного округления.</PP_ResearchRoundingTip>
+	<!-- EN: Research -->
+	<PP_ResearchSection>Исследования</PP_ResearchSection>
+	<!-- EN: Change how expensive research is for each tech era. -->
+	<PP_ResearchSectionTip>Измените дороговизну исследований для каждой технологической эры.</PP_ResearchSectionTip>
+	<!-- EN: Total research points -->
+	<PP_ResearchTotalPoints>Всего очков исследований</PP_ResearchTotalPoints>
+	<!-- EN: Total techs -->
+	<PP_ResearchTotalTechs>Всего технологий</PP_ResearchTotalTechs>
+	<!-- EN: Live count of techs in this era and their total cost with your current multiplier, add-on, and rounding. -->
+	<PP_ResearchTotalsTip>Живой подсчёт технологий этой эры и их суммарной стоимости с вашим текущим множителем, добавкой и округлением.</PP_ResearchTotalsTip>
+	<!-- EN: Round research project values to multiples of: -->
+	<PP_RoundingMultiple>Округлять значения проектов исследований до кратных:</PP_RoundingMultiple>
+	<!-- EN: Restore the ruin wealth cap to off. -->
+	<PP_RuinsResetTip>Восстановить лимит богатства руин к выключенному.</PP_RuinsResetTip>
+	<!-- EN: Ruins -->
+	<PP_RuinsSection>Руины</PP_RuinsSection>
+	<!-- EN: Change how Real Ruins fills ruins scattered across ordinary maps. -->
+	<PP_RuinsSectionTip>Измените, как Real Ruins заполняет руины, разбросанные по обычным картам.</PP_RuinsSectionTip>
+	<!-- EN: Max total wealth per ruin: {0} -->
+	<PP_RuinsWealthCap>Макс. суммарное богатство на руину: {0}</PP_RuinsWealthCap>
+	<!-- EN: Each ruin scattered on an ordinary map (your colony, camps, and so on) gets a random total wealth cap between these two values. Items are stripped from the ruin until it fits under its cap. Ruin sites you travel to are not affected. Set both to 0 to disable. -->
+	<PP_RuinsWealthCapTip>Каждая руина на обычной карте (ваша колония, лагеря и т.д.) получает случайный суммарный лимит богатства между этими двумя значениями. Предметы убираются из руины, пока она не впишется под лимит. Места руин, куда вы путешествуете, не затрагиваются. Установите оба в 0, чтобы отключить.</PP_RuinsWealthCapTip>
+</LanguageData>

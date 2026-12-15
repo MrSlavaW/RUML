@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Add -->
+	<ST_Add>Добавить</ST_Add>
+	<!-- EN: Add terrain... -->
+	<ST_AddExclusion>Добавить рельеф…</ST_AddExclusion>
+	<!-- EN: Add from current map -->
+	<ST_AddPairsFromMap>Добавить с текущей карты</ST_AddPairsFromMap>
+	<!-- EN: Added {0} blending pair(s) from this map. Use "Smooth current map" to apply them here. -->
+	<ST_AddPairsFromMap_Added>Добавлено пар смешивания с этой карты: {0}. Используйте «Сгладить текущую карту», чтобы применить их здесь.</ST_AddPairsFromMap_Added>
+	<!-- EN: Every terrain pair on this map is already listed. -->
+	<ST_AddPairsFromMap_None>Каждая пара рельефов на этой карте уже в списке.</ST_AddPairsFromMap_None>
+	<!-- EN: Blending style -->
+	<ST_BlendStyle>Стиль смешивания</ST_BlendStyle>
+	<!-- EN: {0} (recommended) -->
+	<ST_BlendStyle_Recommended>{0} (рекомендуется)</ST_BlendStyle_Recommended>
+	<!-- EN: Blending pairs -->
+	<ST_BlendingPairs>Пары смешивания</ST_BlendingPairs>
+	<!-- EN: Only these pairs of terrain blend into each other. -->
+	<ST_BlendingPairs_Tip>Только эти пары рельефев смешиваются друг в друга.</ST_BlendingPairs_Tip>
+	<!-- EN: Terrain edge styles updated. -->
+	<ST_EdgeStylesUpdated>Стили краёв рельефа обновлены.</ST_EdgeStylesUpdated>
+	<!-- EN: Smooth new maps automatically -->
+	<ST_EnableAutoSmoothing>Сглаживать новые карты автоматически</ST_EnableAutoSmoothing>
+	<!-- EN: Newly generated maps get smoothed terrain corners. -->
+	<ST_EnableAutoSmoothing_Desc>У вновь сгенерированных карт сглаживаются углы рельефа.</ST_EnableAutoSmoothing_Desc>
+	<!-- EN: Excluded terrains -->
+	<ST_Exclusions>Исключённые рельефы</ST_Exclusions>
+	<!-- EN: These terrains are never smoothed and keep their normal edges. -->
+	<ST_Exclusions_Tip>Эти рельефы никогда не сглаживаются и сохраняют обычные края.</ST_Exclusions_Tip>
+	<!-- EN: Use hard edge rendering for natural terrains -->
+	<ST_HardEdges>Использовать жёсткие края для природного рельефа</ST_HardEdges>
+	<!-- EN: Makes the edges between natural terrains sharp and distinct, to conflict less with the diagonal floors. -->
+	<ST_HardEdges_Desc>Делает края между природными рельефами острыми и чёткими, чтобы меньше конфликтовали с диагональными полами.</ST_HardEdges_Desc>
+	<!-- EN: Keep map smooth as it changes -->
+	<ST_KeepSmooth>Поддерживать сглаживание при изменении карты</ST_KeepSmooth>
+	<!-- EN: Smooths corners again if the landscape changes during play, once the area has settled. -->
+	<ST_KeepSmooth_Desc>Снова сглаживает углы, если ландшафт меняется в ходе игры, когда область успокоится.</ST_KeepSmooth_Desc>
+	<!-- EN: Removed legacy smoothing from current map. -->
+	<ST_LegacySmoothingRemoved>Устаревшее сглаживание убрано с текущей карты.</ST_LegacySmoothingRemoved>
+	<!-- EN: Smooth Terrain -->
+	<ST_ModTitle>Smooth Terrain</ST_ModTitle>
+	<!-- EN: Smoothing mode -->
+	<ST_Mode>Режим сглаживания</ST_Mode>
+	<!-- EN: Diagonals (legacy, requires NANAME Floors) -->
+	<ST_Mode_Diagonals>Diagonals (устаревший, нужен NANAME Floors)</ST_Mode_Diagonals>
+	<!-- EN: Diagonals (legacy) -->
+	<ST_Mode_Diagonals_Selected>Diagonals (устаревший)</ST_Mode_Diagonals_Selected>
+	<!-- EN: Off -->
+	<ST_Mode_Off>Выкл.</ST_Mode_Off>
+	<!-- EN: Meshing -->
+	<ST_Mode_Shader>Meshing</ST_Mode_Shader>
+	<!-- EN: Meshing (recommended) -->
+	<ST_Mode_Shader_Recommended>Meshing (рекомендуется)</ST_Mode_Shader_Recommended>
+	<!-- EN: Needs a loaded map. -->
+	<ST_NoMap_Tip>Нужна загруженная карта.</ST_NoMap_Tip>
+	<!-- EN: Only natural terrains -->
+	<ST_OnlyNatural>Только природные рельефы</ST_OnlyNatural>
+	<!-- EN: Only list natural ground and water when choosing pairs. -->
+	<ST_OnlyNatural_PairsTip>При выборе пар вносите в список только природную землю и воду.</ST_OnlyNatural_PairsTip>
+	<!-- EN: Only natural ground and water. Off also includes floors and other built terrain. -->
+	<ST_OnlyNatural_Tip>Только природная земля и вода. Выключение также включает полы и другой построенный рельеф.</ST_OnlyNatural_Tip>
+	<!-- EN: Blend mode -->
+	<ST_PairMode>Режим смешивания</ST_PairMode>
+	<!-- EN: All terrains -->
+	<ST_PairMode_Auto>Все рельефы</ST_PairMode_Auto>
+	<!-- EN: Chosen pairs -->
+	<ST_PairMode_Manual>Выбранные пары</ST_PairMode_Manual>
+	<!-- EN: All terrains uses the natural terrain filter and exclusion list. Chosen pairs smooths only the terrain pairs in your list. -->
+	<ST_PairMode_Tip>«Все рельефы» использует фильтр природного рельефа и список исключений. «Выбранные пары» сглаживает только пары рельефов из вашего списка.</ST_PairMode_Tip>
+	<!-- EN: Remove -->
+	<ST_Remove>Удалить</ST_Remove>
+	<!-- EN: Reset diagonals mode -->
+	<ST_ResetDiagonalsMode>Сбросить режим Diagonals</ST_ResetDiagonalsMode>
+	<!-- EN: Reset all diagonals mode settings to their defaults, including its lists? -->
+	<ST_ResetDiagonalsMode_Confirm>Сбросить все настройки режима Diagonals к значениям по умолчанию, включая его списки?</ST_ResetDiagonalsMode_Confirm>
+	<!-- EN: Reset Meshing mode -->
+	<ST_ResetShaderMode>Сбросить режим Meshing</ST_ResetShaderMode>
+	<!-- EN: Reset all Meshing mode settings to their defaults, including its lists? -->
+	<ST_ResetShaderMode_Confirm>Сбросить все настройки режима Meshing к значениям по умолчанию, включая его списки?</ST_ResetShaderMode_Confirm>
+	<!-- EN: Select terrain... -->
+	<ST_SelectTerrain>Выбрать рельеф…</ST_SelectTerrain>
+	<!-- EN: Edge blur: {0}x -->
+	<ST_ShaderBlur>Размытие краёв: {0}x</ST_ShaderBlur>
+	<!-- EN: How far terrains fade into each other, relative to the game's own soft edges. -->
+	<ST_ShaderBlur_Desc>Насколько рельефы переходят друг в друга относительно собственных мягких краёв игры.</ST_ShaderBlur_Desc>
+	<!-- EN: Roundness: {0}% -->
+	<ST_ShaderRoundness>Скругление: {0}%</ST_ShaderRoundness>
+	<!-- EN: Shape of terrain borders. -->
+	<ST_ShaderRoundness_Desc>Форма границ рельефа.</ST_ShaderRoundness_Desc>
+	<!-- EN: Smooth current map -->
+	<ST_SmoothMap>Сгладить текущую карту</ST_SmoothMap>
+	<!-- EN: Smoothed the current map. -->
+	<ST_SmoothMap_Done>Текущая карта сглажена.</ST_SmoothMap_Done>
+	<!-- EN: Unsmooth current map -->
+	<ST_UnsmoothMap>Убрать сглаживание текущей карты</ST_UnsmoothMap>
+	<!-- EN: Unsmoothed the current map. -->
+	<ST_UnsmoothMap_Done>Сглаживание текущей карты убрано.</ST_UnsmoothMap_Done>
+</LanguageData>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Next wagon -->
+	<MOF_CartNextLook>Следующий фургон</MOF_CartNextLook>
+	<!-- EN: Show the next wagon. Rotating the cart does the same. -->
+	<MOF_CartNextLookDesc>Показать следующий фургон. Поворот повозки делает то же самое.</MOF_CartNextLookDesc>
+	<!-- EN: Copy settings -->
+	<MOF_CopySettings>Копировать настройки</MOF_CopySettings>
+	<!-- EN: Copy this building's settings to the clipboard so you can paste them onto another building. Processes, allowed fuels and the fuel level are copied, whichever of them this building has. -->
+	<MOF_CopySettingsDesc>Скопировать настройки этого здания в буфер обмена, чтобы вставить их в другое здание. Копируются процессы, разрешённое топливо и уровень топлива — всё, что есть у этого здания.</MOF_CopySettingsDesc>
+	<!-- EN: Drying racks work under a roof -->
+	<MOF_IndoorDrying>Сушильные стойки работают под крышей</MOF_IndoorDrying>
+	<!-- EN: Medieval Overhaul keeps the drying racks outdoors twice over: it refuses the placement under a roof, and it also stops the process from running there. This lifts both, so they can be built indoors and actually work. Off by default. -->
+	<MOF_IndoorDryingDesc>Medieval Overhaul держит сушильные стойки на улице дважды: отказывает в установке под крышей и также останавливает процесс там. Это снимает оба ограничения, так что их можно строить в помещении и они будут работать. По умолчанию выключено.</MOF_IndoorDryingDesc>
+	<!-- EN: Only what lies in stockpiles is counted, the same as a bill. Anything already inside keeps processing, and emptying is never blocked. -->
+	<MOF_LimitHint>Считается только то, что лежит на складах, как в заказе. Уже находящееся внутри продолжает обрабатываться, а опустошение никогда не блокируется.</MOF_LimitHint>
+	<!-- EN: Only start filling once the colony has this much raw material. Zero means no minimum. -->
+	<MOF_LimitInput>Начинать заполнение только когда у колонии столько сырья. Ноль — без минимума.</MOF_LimitInput>
+	<!-- EN: Not filling: only {0} of {1} raw material in store -->
+	<MOF_LimitInputMissing>Не заполняется: только {0} из {1} сырья на складе</MOF_LimitInputMissing>
+	<!-- EN: Stop filling once the colony has this much of the product. Zero means no limit. -->
+	<MOF_LimitProduct>Прекратить заполнение, когда у колонии столько продукта. Ноль — без лимита.</MOF_LimitProduct>
+	<!-- EN: Not filling: {0} of {1} in store -->
+	<MOF_LimitProductReached>Не заполняется: {0} из {1} на складе</MOF_LimitProductReached>
+	<!-- EN: Set limits -->
+	<MOF_Limits>Задать лимиты</MOF_Limits>
+	<!-- EN: Stop hauling ingredients here once you have enough of the product, or hold off until enough raw material is in store. Both are off when set to zero. Copy settings carries them to other buildings. -->
+	<MOF_LimitsDesc>Прекращать перевозку сюда ингредиентов, когда продукта хватает, или подождать, пока на складе не будет достаточно сырья. Оба выключены при нуле. Копирование настроек переносит их на другие здания.</MOF_LimitsDesc>
+	<!-- EN: Loading cart works as a trade beacon -->
+	<MOF_LoadingCart>Грузовая повозка работает как торговый маяк</MOF_LoadingCart>
+	<!-- EN: Adds a loading cart. Traders only take goods stored near a beacon, and the vanilla beacon needs power, which no medieval colony has. Some events from other mods, such as the extortion demand from More Faction Interaction, cannot be paid without one. Medieval Overhaul had a cart for this once and removed it, because a beacon without power is silently ignored by the game. On by default. -->
+	<MOF_LoadingCartDesc>Добавляет грузовую повозку. Торговцы берут только товары, хранящиеся рядом с маяком, а ванильный маяк требует энергии, которой нет ни у одной средневековой колонии. Некоторые события других модов, например вымогательство More Faction Interaction, без него нельзя оплатить. У Medieval Overhaul когда-то была повозка для этого, но её убрали, потому что лишённый энергии маяк игра молча игнорирует. По умолчанию включено.</MOF_LoadingCartDesc>
+	<!-- EN: Nothing copied yet. -->
+	<MOF_NothingCopied>Пока ничего не скопировано.</MOF_NothingCopied>
+	<!-- EN: Paste settings -->
+	<MOF_PasteSettings>Вставить настройки</MOF_PasteSettings>
+	<!-- EN: Overwrite the settings of every selected building with those previously copied to the clipboard. Anything a building does not have is left alone. -->
+	<MOF_PasteSettingsDesc>Перезаписать настройки каждого выбранного здания ранее скопированными в буфер обмена. Чего у здания нет, то не трогается.</MOF_PasteSettingsDesc>
+	<!-- EN: Filled and emptied by colonists assigned to Hauling. -->
+	<MOF_ProcessorHauling>Заполняется и опустошается колонистами с назначением «Перевозка».</MOF_ProcessorHauling>
+	<!-- EN: Rawhide rack dries by warmth instead of sunlight -->
+	<MOF_RawhideWarmth>Стойка сырого кожевенного сырья сохнет от тепла, а не от солнца</MOF_RawhideWarmth>
+	<!-- EN: Full speed from {0}, dropping to {2} at {1} and staying there below. -->
+	<MOF_RawhideWarmthCurve>Полная скорость от {0}, падение до {2} при {1} и далее там остаётся ниже.</MOF_RawhideWarmthCurve>
+	<!-- EN: By default the rawhide rack runs at half speed without sunlight and stops entirely in rain or snow. This trades that for a dependency on temperature, which you control by building and heating. The framework reads the temperature at the building, so a heated room stays ideal even in a blizzard. Nothing is ever ruined by cold. Off by default. -->
+	<MOF_RawhideWarmthDesc>По умолчанию стойка сырого кожевенного сырья работает вполсилы без солнца и полностью останавливается в дождь или снег. Это меняет зависимость на температуру, которую вы контролируете строительством и отоплением. Фреймворк читает температуру у здания, так что отапливаемая комната остаётся идеальной даже в метель. Холод ничего не портит. По умолчанию выключено.</MOF_RawhideWarmthDesc>
+	<!-- EN: Select all -->
+	<MOF_ReachAll>Выбрать всё</MOF_ReachAll>
+	<!-- EN: Select none -->
+	<MOF_ReachNone>Снять всё</MOF_ReachNone>
+	<!-- EN: Melee reach -->
+	<MOF_ReachStat>Досягаемость в бою</MOF_ReachStat>
+	<!-- EN: This weapon can strike a target up to {0} tiles away, for example over an ally standing in front. The target must be in line of sight. -->
+	<MOF_ReachStatDesc>Это оружие может бить цель на расстоянии до {0} клеток, например через союзника перед собой. Цель должна быть в прямой видимости.</MOF_ReachStatDesc>
+	<!-- EN: {0} tiles -->
+	<MOF_ReachStatValue>{0} кл.</MOF_ReachStatValue>
+	<!-- EN: Long weapons reach one tile further -->
+	<MOF_SpearReach>Длинное оружие достаёт на одну клетку дальше</MOF_SpearReach>
+	<!-- EN: Spears, pikes, halberds, the pitchfork, longaxe, polehammer and greatswords can strike a target two tiles away, so a pawn can attack over an ally standing in front. The target must be in line of sight. Medieval Overhaul gives these weapons a reach value from Vanilla Expanded Framework, which never worked and breaks every attack with them on RimWorld 1.7. While this is enabled, that value is removed from the selected weapons and the reach is handled here instead. While disabled, the value from Medieval Overhaul stays untouched. Both sides get it, raiders included. Once enabled, the list below sets which weapons have the reach. Off by default. -->
+	<MOF_SpearReachDesc>Копья, пики, алебарды, вилы, длиннотопоры, молоты на древке и двуручные мечи могут бить цель в двух клетках, так что пешка может атаковать через союзника перед собой. Цель должна быть в прямой видимости. Medieval Overhaul даёт этому оружию значение досягаемости из Vanilla Expanded Framework, которое никогда не работало и ломает каждую атаку им в RimWorld 1.7. Когда это включено, значение убирается у выбранного оружия, и досягаемость обрабатывается здесь. Когда выключено, значение Medieval Overhaul остаётся нетронутым. Работает с обеих сторон, включая рейдеров. После включения список ниже задаёт, у какого оружия есть досягаемость. По умолчанию выключено.</MOF_SpearReachDesc>
+	<!-- EN: Tanning liquor per hide: {0} -->
+	<MOF_TanningLiquor>Дубильной жидкости на шкуру: {0}</MOF_TanningLiquor>
+	<!-- EN: One batch of {0} covers {1} large hides. -->
+	<MOF_TanningLiquorBatch>Одной партии {0} хватает на {1} больших шкур.</MOF_TanningLiquorBatch>
+	<!-- EN: Tiny, small, medium and large hide: {0}. -->
+	<MOF_TanningLiquorCounts>Крошечная, маленькая, средняя и большая шкуры: {0}.</MOF_TanningLiquorCounts>
+	<!-- EN: Tanning needs no liquor. -->
+	<MOF_TanningLiquorNone>Дубление не требует жидкости.</MOF_TanningLiquorNone>
+	<!-- EN: Where the great trees are drawn -->
+	<MOF_TreeLayer>Где рисуются великие деревья</MOF_TreeLayer>
+	<!-- EN: Over pawns and items -->
+	<MOF_TreeLayerAbovePawns>Поверх пешек и предметов</MOF_TreeLayerAbovePawns>
+	<!-- EN: The canopy covers everything on the ground, colonists included. Move the cursor near a tree to see through it. -->
+	<MOF_TreeLayerAbovePawnsDesc>Крона закрывает всё на земле, включая колонистов. Подведите курсор к дереву, чтобы видеть сквозь него.</MOF_TreeLayerAbovePawnsDesc>
+	<!-- EN: Behind pawns and items -->
+	<MOF_TreeLayerLow>За пешками и предметами</MOF_TreeLayerLow>
+	<!-- EN: The great trees still cover ordinary trees, but your colonists and anything lying on the ground stay visible in front of them. -->
+	<MOF_TreeLayerLowDesc>Великие деревья по-прежнему закрывают обычные деревья, но ваши колонисты и всё лежащее на земле остаются видимыми перед ними.</MOF_TreeLayerLowDesc>
+	<!-- EN: Over everything -->
+	<MOF_TreeLayerTop>Поверх всего</MOF_TreeLayerTop>
+	<!-- EN: Drawn above weather and overlays as well. This is what Medieval Overhaul does for the great oak on its own. -->
+	<MOF_TreeLayerTopDesc>Рисуется также поверх погоды и слоёв. Так Medieval Overhaul рисует великий дуб сам по себе.</MOF_TreeLayerTopDesc>
+</LanguageData>
