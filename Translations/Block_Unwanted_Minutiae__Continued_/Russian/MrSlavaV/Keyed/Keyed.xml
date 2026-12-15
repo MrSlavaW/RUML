@@ -1,0 +1,575 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: You have found items from entities that can be analyzed -->
+	<AlertAnalyzable>Найдены предметы от сущностей, которые можно проанализировать</AlertAnalyzable>
+	<!-- EN: You've hacked all of the terminals and discovered secret information about {0}! You can now leave. -->
+	<AllTerminalsHackedMessage>Вы взломали все терминалы и узнали секретную информацию о {0}! Теперь можно уходить.</AllTerminalsHackedMessage>
+	<!-- EN: Add -->
+	<BUM.Add>Добавить</BUM.Add>
+	<!-- EN: Alert Blockers -->
+	<BUM.AlertBlockers>Блокираторы оповещений</BUM.AlertBlockers>
+	<!-- EN: Specific Alert Settings -->
+	<BUM.AlertSettings>Конкретные настройки оповещений</BUM.AlertSettings>
+	<!-- EN: Current matches -->
+	<BUM.CurrentMatches>Текущие совпадения</BUM.CurrentMatches>
+	<!-- EN: Defined Blockers -->
+	<BUM.CustomBlockers>Определённые блокираторы</BUM.CustomBlockers>
+	<!-- EN: Define custom global matches. Use * to match any character to make generic matches. -->
+	<BUM.CustomSettingsInfo>Определите пользовательские глобальные совпадения. Используйте * для совпадения с любым символом, чтобы делать обобщённые совпадения.</BUM.CustomSettingsInfo>
+	<!-- EN: MessageDeterioratedAway - But only tainted apparel -->
+	<BUM.DeterioratedTainted>MessageDeterioratedAway — но только для заражённой одежды</BUM.DeterioratedTainted>
+	<!-- EN: ColonistsIdle - But only for your own colonists, not guests -->
+	<BUM.IdleColonists>ColonistsIdle — но только для своих колонистов, а не гостей</BUM.IdleColonists>
+	<!-- EN: Logged text -->
+	<BUM.LatestSeen>Записанный текст</BUM.LatestSeen>
+	<!-- EN: The last 50 messages and letter-titles seen will be shown here -->
+	<BUM.LatestSeenTooltip>Здесь будут показаны последние 50 сообщений и заголовков писем</BUM.LatestSeenTooltip>
+	<!-- EN: Letter Blockers -->
+	<BUM.LetterBlockers>Блокираторы писем</BUM.LetterBlockers>
+	<!-- EN: Specific Letter Settings -->
+	<BUM.LetterSettings>Конкретные настройки писем</BUM.LetterSettings>
+	<!-- EN: Message Blockers -->
+	<BUM.MessageBlockers>Блокираторы сообщений</BUM.MessageBlockers>
+	<!-- EN: Specific Message Settings -->
+	<BUM.MessageSettings>Конкретные настройки сообщений</BUM.MessageSettings>
+	<!-- EN: Miscellaneous Settings -->
+	<BUM.MiscellaneousSettings>Разные настройки</BUM.MiscellaneousSettings>
+	<!-- EN: Remove and disable the automatically add food to caravan checkbox -->
+	<BUM.NoAddFood>Убрать и отключить флажок автоматического добавления еды в караван</BUM.NoAddFood>
+	<!-- EN: No custom letter blockers currently; requests open on the workshop. -->
+	<BUM.NoCustomLetters>Нет пользовательских блокираторов писем; запросы можно оставлять в мастерской Steam.</BUM.NoCustomLetters>
+	<!-- EN: Match already added -->
+	<BUM.RuleExists>Совпадение уже добавлено</BUM.RuleExists>
+	<!-- EN: Select All -->
+	<BUM.SelectAll>Выбрать все</BUM.SelectAll>
+	<!-- EN: Deselect All -->
+	<BUM.SelectNone>Снять выделение со всех</BUM.SelectNone>
+	<!-- EN: Ambrosia sprout -->
+	<LetterLabelAmbrosiaSprout>Росток амброзии</LetterLabelAmbrosiaSprout>
+	<!-- EN: Ancient mech -->
+	<LetterLabelAncientMech>Древний мех</LetterLabelAncientMech>
+	<!-- EN: Ancient mechanitor complex -->
+	<LetterLabelAncientMechanitor>Комплекс древнего механитора</LetterLabelAncientMechanitor>
+	<!-- EN: Manhunting {0} -->
+	<LetterLabelAngryAnimal>Охотник на людей: {0}</LetterLabelAngryAnimal>
+	<!-- EN: Anima tree -->
+	<LetterLabelAnimaTree>Дерево анима</LetterLabelAnimaTree>
+	<!-- EN: Mad {0} -->
+	<LetterLabelAnimalInsanity>Безумие у {0}</LetterLabelAnimalInsanity>
+	<!-- EN: Animal migration: {0} -->
+	<LetterLabelAnimalMigration>Миграция животных: {0}</LetterLabelAnimalMigration>
+	<!-- EN: Archonexus discovered -->
+	<LetterLabelArchonexusDiscovered>Архонексус обнаружен</LetterLabelArchonexusDiscovered>
+	<!-- EN: Archonexus victory -->
+	<LetterLabelArchonexusVictory>Победа Архонексуса</LetterLabelArchonexusVictory>
+	<!-- EN: {0} arrested: Anger -->
+	<LetterLabelArrestedAnger>{0} арестован: гнев</LetterLabelArrestedAnger>
+	<!-- EN: {0} arrested: Departure -->
+	<LetterLabelArrestedDeparture>{0} арестован: уход</LetterLabelArrestedDeparture>
+	<!-- EN: {0} arrested: Revenge -->
+	<LetterLabelArrestedRevenge>{0} арестован: месть</LetterLabelArrestedRevenge>
+	<!-- EN: {0} arrived -->
+	<LetterLabelArrived>{0} прибыл</LetterLabelArrived>
+	<!-- EN: Fire starting spree: {0} -->
+	<LetterLabelArson>Серия поджогов: {0}</LetterLabelArson>
+	<!-- EN: Assault begun -->
+	<LetterLabelAssaultBegun>Штурм начался</LetterLabelAssaultBegun>
+	<!-- EN: {0} attached: {1} -->
+	<LetterLabelAttached>{0} прикреплён: {1}</LetterLabelAttached>
+	<!-- EN: Aurora -->
+	<LetterLabelAurora>Сияние</LetterLabelAurora>
+	<!-- EN: Available: {0} -->
+	<LetterLabelAvailable>Доступно: {0}</LetterLabelAvailable>
+	<!-- EN: Beggars arrive -->
+	<LetterLabelBeggarsArrive>Прибыли попрошайки</LetterLabelBeggarsArrive>
+	<!-- EN: {0} betrayed -->
+	<LetterLabelBeggarsBetrayed>{0} предал</LetterLabelBeggarsBetrayed>
+	<!-- EN: Berserk: {0} -->
+	<LetterLabelBerserk>Берсерк: {0}</LetterLabelBerserk>
+	<!-- EN: Betrayal -->
+	<LetterLabelBetrayal>Предательство</LetterLabelBetrayal>
+	<!-- EN: Betrayal reward: {0} -->
+	<LetterLabelBetrayalReward>Награда за предательство: {0}</LetterLabelBetrayalReward>
+	<!-- EN: Betrayal reward retracted -->
+	<LetterLabelBetrayalRewardRetracted>Награда за предательство отозвана</LetterLabelBetrayalRewardRetracted>
+	<!-- EN: {0} defeated: {1} -->
+	<LetterLabelBossDefeated>{0} побеждён: {1}</LetterLabelBossDefeated>
+	<!-- EN: Captured: {0} -->
+	<LetterLabelCaptured>Захвачен: {0}</LetterLabelCaptured>
+	<!-- EN: Caravan ambushed -->
+	<LetterLabelCaravanAmbush>Караван попал в засаду</LetterLabelCaravanAmbush>
+	<!-- EN: Caravan ambushed (manhunters) -->
+	<LetterLabelCaravanManhunter>Караван попал в засаду (охотники на людей)</LetterLabelCaravanManhunter>
+	<!-- EN: Catatonic breakdown: {0} -->
+	<LetterLabelCatatonicBreakdown>Кататонический срыв: {0}</LetterLabelCatatonicBreakdown>
+	<!-- EN: Catharsis: {0} -->
+	<LetterLabelCatharsis>Катарсис: {0}</LetterLabelCatharsis>
+	<!-- EN: {0} chasing {1} -->
+	<LetterLabelChasing>{0} преследует {1}</LetterLabelChasing>
+	<!-- EN: {0}: Chasing {0} -->
+	<LetterLabelChasingSubject>{0}: преследует {0}</LetterLabelChasingSubject>
+	<!-- EN: Cold snap -->
+	<LetterLabelColdSnap>Резкое похолодание</LetterLabelColdSnap>
+	<!-- EN: Colonists returned -->
+	<LetterLabelColonistsReturned>Колонисты вернулись</LetterLabelColonistsReturned>
+	<!-- EN: Concert -->
+	<LetterLabelConcert>Концерт</LetterLabelConcert>
+	<!-- EN: Confusion: {0} -->
+	<LetterLabelConfused>Спутанность сознания: {0}</LetterLabelConfused>
+	<!-- EN: Corpse obsession: {0} -->
+	<LetterLabelCorpse>Одержимость трупами: {0}</LetterLabelCorpse>
+	<!-- EN: Crashed shuttle -->
+	<LetterLabelCrashedShuttle>Разбившийся шаттл</LetterLabelCrashedShuttle>
+	<!-- EN: Crisis of belief: {0} -->
+	<LetterLabelCrisisOfBelief>Кризис веры: {0}</LetterLabelCrisisOfBelief>
+	<!-- EN: Decree cancelled -->
+	<LetterLabelDecreeCancelled>Указ отменён</LetterLabelDecreeCancelled>
+	<!-- EN: {0}'s decree forgotten -->
+	<LetterLabelDecreeForgotten>Указ {0} забыт</LetterLabelDecreeForgotten>
+	<!-- EN: Defoliator ship -->
+	<LetterLabelDefoliatorShip>Дефолиаторный корабль</LetterLabelDefoliatorShip>
+	<!-- EN: Designated heir died: {0} -->
+	<LetterLabelDesignatedHeirDied>Назначенный наследник умер: {0}</LetterLabelDesignatedHeirDied>
+	<!-- EN: {0} destroyed -->
+	<LetterLabelDestroyed>{0} уничтожен</LetterLabelDestroyed>
+	<!-- EN: {0} died: Anger -->
+	<LetterLabelDiedAnger>{0} умер: гнев</LetterLabelDiedAnger>
+	<!-- EN: {0} died: Departure -->
+	<LetterLabelDiedDeparture>{0} умер: уход</LetterLabelDiedDeparture>
+	<!-- EN: {0} died: Revenge -->
+	<LetterLabelDiedRevenge>{0} умер: месть</LetterLabelDiedRevenge>
+	<!-- EN: Disease: Paralytic abasia -->
+	<LetterLabelDiseaseAbasia>Болезнь: паралитическая абазия</LetterLabelDiseaseAbasia>
+	<!-- EN: Animal disease: Flu -->
+	<LetterLabelDiseaseAnimalFlu>Болезнь животных: грипп</LetterLabelDiseaseAnimalFlu>
+	<!-- EN: Animal disease: Plague -->
+	<LetterLabelDiseaseAnimalPlague>Болезнь животных: чума</LetterLabelDiseaseAnimalPlague>
+	<!-- EN: Disease: Blood rot -->
+	<LetterLabelDiseaseBloodRot>Болезнь: кровяная гниль</LetterLabelDiseaseBloodRot>
+	<!-- EN: Disease: Fibrous mechanites -->
+	<LetterLabelDiseaseFibrous>Болезнь: фиброзные механоиды</LetterLabelDiseaseFibrous>
+	<!-- EN: Disease: Flu -->
+	<LetterLabelDiseaseFlu>Болезнь: грипп</LetterLabelDiseaseFlu>
+	<!-- EN: Disease: Gut worms -->
+	<LetterLabelDiseaseGutWorms>Болезнь: кишечные черви</LetterLabelDiseaseGutWorms>
+	<!-- EN: Disease: Malaria -->
+	<LetterLabelDiseaseMalaria>Болезнь: малярия</LetterLabelDiseaseMalaria>
+	<!-- EN: Disease: Muscle parasites -->
+	<LetterLabelDiseaseMuscle>Болезнь: мышечные паразиты</LetterLabelDiseaseMuscle>
+	<!-- EN: Disease: Plague -->
+	<LetterLabelDiseasePlague>Болезнь: чума</LetterLabelDiseasePlague>
+	<!-- EN: Disease: Sensory mechanites -->
+	<LetterLabelDiseaseSensory>Болезнь: сенсорные механоиды</LetterLabelDiseaseSensory>
+	<!-- EN: Disease: Sleeping sickness -->
+	<LetterLabelDiseaseSleeping>Болезнь: сонная болезнь</LetterLabelDiseaseSleeping>
+	<!-- EN: Too deep: Infestation -->
+	<LetterLabelDrillInfestation>Слишком глубоко: заражение насекомыми</LetterLabelDrillInfestation>
+	<!-- EN: Eclipse -->
+	<LetterLabelEclipse>Затмение</LetterLabelEclipse>
+	<!-- EN: Flashstorm -->
+	<LetterLabelFlashstorm>Грозовой шторм</LetterLabelFlashstorm>
+	<!-- EN: Flee: {0} -->
+	<LetterLabelFleeing>Бегство: {0}</LetterLabelFleeing>
+	<!-- EN: Fleeing fire: {0} -->
+	<LetterLabelFleeingFire>Бегство от огня: {0}</LetterLabelFleeingFire>
+	<!-- EN: Gauranlen pod sprout -->
+	<LetterLabelGauranlenPodSpawn>Росток стручка гаурланена</LetterLabelGauranlenPodSpawn>
+	<!-- EN: Gave up: {0} -->
+	<LetterLabelGaveUp>Сдался: {0}</LetterLabelGaveUp>
+	<!-- EN: Food binge: {0} -->
+	<LetterLabelGlutton>Обжорство: {0}</LetterLabelGlutton>
+	<!-- EN: Guest captured: {0} -->
+	<LetterLabelGuestCapture>Гость захвачен: {0}</LetterLabelGuestCapture>
+	<!-- EN: Guest captured: {0} -->
+	<LetterLabelGuestCaptured>Гость захвачен: {0}</LetterLabelGuestCaptured>
+	<!-- EN: Guest died: {0} -->
+	<LetterLabelGuestDied>Гость умер: {0}</LetterLabelGuestDied>
+	<!-- EN: Guest lost: {0} -->
+	<LetterLabelGuestLost>Гость потерян: {0}</LetterLabelGuestLost>
+	<!-- EN: Guest unhappy: {0} -->
+	<LetterLabelGuestUnhappy>Гость несчастен: {0}</LetterLabelGuestUnhappy>
+	<!-- EN: Heat wave -->
+	<LetterLabelHeatWave>Жара</LetterLabelHeatWave>
+	<!-- EN: {0}'s heir change failed -->
+	<LetterLabelHeirFailed>Не удалось сменить наследника у {0}</LetterLabelHeirFailed>
+	<!-- EN: Hide in room: {0} -->
+	<LetterLabelHiding>Прячется в комнате: {0}</LetterLabelHiding>
+	<!-- EN: Hospitality reward -->
+	<LetterLabelHospitalityReward>Награда за гостеприимство</LetterLabelHospitalityReward>
+	<!-- EN: Infestation -->
+	<LetterLabelInfestation>Заражение насекомыми</LetterLabelInfestation>
+	<!-- EN: Insect jelly -->
+	<LetterLabelInfestationJelly>Желе насекомых</LetterLabelInfestationJelly>
+	<!-- EN: Inspired creativity: {0} -->
+	<LetterLabelInspiredCreativity>Вдохновлённый креатив: {0}</LetterLabelInspiredCreativity>
+	<!-- EN: Go frenzy: {0} -->
+	<LetterLabelInspiredGoFrenzy>Раж к движению: {0}</LetterLabelInspiredGoFrenzy>
+	<!-- EN: Inspired recruitment: {0} -->
+	<LetterLabelInspiredRecruitment>Вдохновлённая вербовка: {0}</LetterLabelInspiredRecruitment>
+	<!-- EN: Shoot frenzy: {0} -->
+	<LetterLabelInspiredShootFrenzy>Стрелковый раж: {0}</LetterLabelInspiredShootFrenzy>
+	<!-- EN: Inspired surgery: {0} -->
+	<LetterLabelInspiredSurgery>Вдохновлённая хирургия: {0}</LetterLabelInspiredSurgery>
+	<!-- EN: Inspired taming: {0} -->
+	<LetterLabelInspiredTaming>Вдохновлённое укрощение: {0}</LetterLabelInspiredTaming>
+	<!-- EN: Inspired trade: {0} -->
+	<LetterLabelInspiredTrade>Вдохновлённая торговля: {0}</LetterLabelInspiredTrade>
+	<!-- EN: Work frenzy: {0} -->
+	<LetterLabelInspiredWorkFrenzy>Трудовой раж: {0}</LetterLabelInspiredWorkFrenzy>
+	<!-- EN: Insulting spree: {0} -->
+	<LetterLabelInsulting>Серия оскорблений: {0}</LetterLabelInsulting>
+	<!-- EN: Jailbreaker: {0} -->
+	<LetterLabelJailbreaker>Организатор побега: {0}</LetterLabelJailbreaker>
+	<!-- EN: Journey offer -->
+	<LetterLabelJourneyOffer>Предложение путешествия</LetterLabelJourneyOffer>
+	<!-- EN: Laborer died: {0} -->
+	<LetterLabelLaborerDied>Рабочий умер: {0}</LetterLabelLaborerDied>
+	<!-- EN: Laborers arrived -->
+	<LetterLabelLaborersArrived>Рабочие прибыли</LetterLabelLaborersArrived>
+	<!-- EN: {0}: Loyalty squad -->
+	<LetterLabelLoyaltySquad>{0}: отряд верности</LetterLabelLoyaltySquad>
+	<!-- EN: Man in black -->
+	<LetterLabelManInBlack>Человек в чёрном</LetterLabelManInBlack>
+	<!-- EN: Manhunter: {0} -->
+	<LetterLabelManhunting>Охотник на людей: {0}</LetterLabelManhunting>
+	<!-- EN: Marriage ceremony -->
+	<LetterLabelMarriage>Свадебная церемония</LetterLabelMarriage>
+	<!-- EN: Mechanoid cluster -->
+	<LetterLabelMechCluster>Кластер механоидов</LetterLabelMechCluster>
+	<!-- EN: Mechanitor ship -->
+	<LetterLabelMechanitorShip>Корабль механитора</LetterLabelMechanitorShip>
+	<!-- EN: Mechanoid attack -->
+	<LetterLabelMechanoidAttack>Атака механоидов</LetterLabelMechanoidAttack>
+	<!-- EN: Meeting complete -->
+	<LetterLabelMeetingComplete>Встреча завершена</LetterLabelMeetingComplete>
+	<!-- EN: Meteorite -->
+	<LetterLabelMeteorite>Метеорит</LetterLabelMeteorite>
+	<!-- EN: Monument completed -->
+	<LetterLabelMonumentCompleted>Монумент завершён</LetterLabelMonumentCompleted>
+	<!-- EN: Monument destroyed -->
+	<LetterLabelMonumentDestroyed>Монумент разрушен</LetterLabelMonumentDestroyed>
+	<!-- EN: New monument marker arrived -->
+	<LetterLabelMonumentMarkerArrived>Прибыл новый маркер монумента</LetterLabelMonumentMarkerArrived>
+	<!-- EN: Murderous rage: {0} -->
+	<LetterLabelMurderous>Убийственная ярость: {0}</LetterLabelMurderous>
+	<!-- EN: New heir: {0} -->
+	<LetterLabelNewHeir>Новый наследник: {0}</LetterLabelNewHeir>
+	<!-- EN: Overdose: {0} -->
+	<LetterLabelOverdose>Передозировка: {0}</LetterLabelOverdose>
+	<!-- EN: Party -->
+	<LetterLabelParty>Вечеринка</LetterLabelParty>
+	<!-- EN: Payment arrived -->
+	<LetterLabelPaymentArrived>Оплата получена</LetterLabelPaymentArrived>
+	<!-- EN: Pilgrims arrive -->
+	<LetterLabelPilgrimsArrive>Прибыли пилигримы</LetterLabelPilgrimsArrive>
+	<!-- EN: Polux tree sprout -->
+	<LetterLabelPoluxTree>Росток дерева поллюкс</LetterLabelPoluxTree>
+	<!-- EN: {0} pregnant -->
+	<LetterLabelPregnant>{0} беременна</LetterLabelPregnant>
+	<!-- EN: Daze: {0} -->
+	<LetterLabelPsyWander>Психическое оцепенение: {0}</LetterLabelPsyWander>
+	<!-- EN: Psychic drone: {0} -->
+	<LetterLabelPsychicDrone>Пси-дрон: {0}</LetterLabelPsychicDrone>
+	<!-- EN: Psychic ship -->
+	<LetterLabelPsychicShip>Пси-корабль</LetterLabelPsychicShip>
+	<!-- EN: Psychic soothe: {0} -->
+	<LetterLabelPsychicSoothe>Пси-успокоение: {0}</LetterLabelPsychicSoothe>
+	<!-- EN: Quest available -->
+	<LetterLabelQuestAvailable>Доступно задание</LetterLabelQuestAvailable>
+	<!-- EN: Quest completed: {0} -->
+	<LetterLabelQuestCompleted>Задание выполнено: {0}</LetterLabelQuestCompleted>
+	<!-- EN: Quest expired: {0} -->
+	<LetterLabelQuestExpired>Задание истекло: {0}</LetterLabelQuestExpired>
+	<!-- EN: Quest failed: {0} -->
+	<LetterLabelQuestFailed>Задание провалено: {0}</LetterLabelQuestFailed>
+	<!-- EN: Quest failed -->
+	<LetterLabelQuestFailedReason>Задание провалено</LetterLabelQuestFailedReason>
+	<!-- EN: Raid: {0} -->
+	<LetterLabelRaidAnyone>Налёт: {0}</LetterLabelRaidAnyone>
+	<!-- EN: Raid -->
+	<LetterLabelRaidEnemy>Налёт</LetterLabelRaidEnemy>
+	<!-- EN: Friendlies -->
+	<LetterLabelRaidFriendly>Союзники</LetterLabelRaidFriendly>
+	<!-- EN: Siege -->
+	<LetterLabelRaidSiege>Осада</LetterLabelRaidSiege>
+	<!-- EN: Ransom demand -->
+	<LetterLabelRansom>Требование выкупа</LetterLabelRansom>
+	<!-- EN: Rebel: {0} -->
+	<LetterLabelRebel>Мятежник: {0}</LetterLabelRebel>
+	<!-- EN: Rescue shuttle arrived -->
+	<LetterLabelRescueShuttleArrived>Спасательный шаттл прибыл</LetterLabelRescueShuttleArrived>
+	<!-- EN: Reusable {0} available. -->
+	<LetterLabelReusable>Доступно повторно используемое: {0}</LetterLabelReusable>
+	<!-- EN: Sad wander: {0} -->
+	<LetterLabelSadWander>Печальное блуждание: {0}</LetterLabelSadWander>
+	<!-- EN: Sadistic rage: {0} -->
+	<LetterLabelSadistic>Садистская ярость: {0}</LetterLabelSadistic>
+	<!-- EN: Sanguophage argument -->
+	<LetterLabelSanguophagesArgument>Спор сангвофагов</LetterLabelSanguophagesArgument>
+	<!-- EN: Sanguophages arrived -->
+	<LetterLabelSanguophagesArrive>Прибыли сангвофаги</LetterLabelSanguophagesArrive>
+	<!-- EN: Sanguophage hunters -->
+	<LetterLabelSanguophagesHunters>Охотники на сангвофагов</LetterLabelSanguophagesHunters>
+	<!-- EN: Trauma savant -->
+	<LetterLabelSavant>Травмированный гений</LetterLabelSavant>
+	<!-- EN: Shuttle arrived -->
+	<LetterLabelShuttleArrived>Шаттл прибыл</LetterLabelShuttleArrived>
+	<!-- EN: Shuttle destroyed -->
+	<LetterLabelShuttleDestroyed>Шаттл уничтожен</LetterLabelShuttleDestroyed>
+	<!-- EN: Site appeared: {0} -->
+	<LetterLabelSiteAppeared>Появился сайт: {0}</LetterLabelSiteAppeared>
+	<!-- EN: Site appeared to harass {0}: {1} -->
+	<LetterLabelSiteHarass>Сайт появился, чтобы беспокоить {0}: {1}</LetterLabelSiteHarass>
+	<!-- EN: Slaughterer: {0} -->
+	<LetterLabelSlaughter>Резня: {0}</LetterLabelSlaughter>
+	<!-- EN: Solar flare -->
+	<LetterLabelSolarFlare>Солнечная вспышка</LetterLabelSolarFlare>
+	<!-- EN: {0} unhappy -->
+	<LetterLabelSubjectUnhappy>{0} несчастен</LetterLabelSubjectUnhappy>
+	<!-- EN: Surgery failed on {0} -->
+	<LetterLabelSurgeryFailed>Операция провалена у {0}</LetterLabelSurgeryFailed>
+	<!-- EN: Surgery failed on {0}: Sterilized -->
+	<LetterLabelSurgeryFailedSterilized>Операция провалена у {0}: стерилизация</LetterLabelSurgeryFailedSterilized>
+	<!-- EN: Tantrum: {0} -->
+	<LetterLabelTantrum>Истерика: {0}</LetterLabelTantrum>
+	<!-- EN: Thrall reinforcements -->
+	<LetterLabelThrallReinforcements>Подкрепление рабов</LetterLabelThrallReinforcements>
+	<!-- EN: Speech from the throne -->
+	<LetterLabelThroneSpeech>Речь с трона</LetterLabelThroneSpeech>
+	<!-- EN: Monument time expired -->
+	<LetterLabelTimeExpired>Время на монумент истекло</LetterLabelTimeExpired>
+	<!-- EN: Title holder died: {0} -->
+	<LetterLabelTitleHolderDied>Владелец титула умер: {0}</LetterLabelTitleHolderDied>
+	<!-- EN: Toxic fallout -->
+	<LetterLabelToxicFallout>Токсичные осадки</LetterLabelToxicFallout>
+	<!-- EN: Unauthorized surgery: {0} -->
+	<LetterLabelUnauthorizedSurgery>Несанкционированная операция: {0}</LetterLabelUnauthorizedSurgery>
+	<!-- EN: {0} violated: Anger -->
+	<LetterLabelViolatedAnger>{0} нарушил: гнев</LetterLabelViolatedAnger>
+	<!-- EN: {0} violated: Departure -->
+	<LetterLabelViolatedDeparture>{0} нарушил: уход</LetterLabelViolatedDeparture>
+	<!-- EN: {0} violated: Revenge -->
+	<LetterLabelViolatedRevenge>{0} нарушил: месть</LetterLabelViolatedRevenge>
+	<!-- EN: Volcanic winter -->
+	<LetterLabelVolcanicWinter>Вулканическая зима</LetterLabelVolcanicWinter>
+	<!-- EN: {0} wanders in -->
+	<LetterLabelWanderer>{0} забрёл сюда</LetterLabelWanderer>
+	<!-- EN: Friendly visitors -->
+	<LetterLabelWanderersSkylantern>Дружественные посетители</LetterLabelWanderersSkylantern>
+	<!-- EN: Warcall berserk: {0} -->
+	<LetterLabelWarcall>Военный клич берсерка: {0}</LetterLabelWarcall>
+	<!-- EN: Wastepack infestation -->
+	<LetterLabelWastepackInfestation>Заражение упаковками отходов</LetterLabelWastepackInfestation>
+	<!-- EN: Wastepacks arrived -->
+	<LetterLabelWastepacks>Прибыли упаковки отходов</LetterLabelWastepacks>
+	<!-- EN: Work site: {0} -->
+	<LetterLabelWorkSite>Рабочий участок: {0}</LetterLabelWorkSite>
+	<!-- EN: The acidic smog is lifting. -->
+	<MessageAcidicSmogEnd>Кислотный смог рассеивается.</MessageAcidicSmogEnd>
+	<!-- EN: Acidic smog has begun due to pollution in this region of the world. -->
+	<MessageAcidicSmogStart>Кислотный смог начался из-за загрязнения в этом регионе мира.</MessageAcidicSmogStart>
+	<!-- EN: Only adults can link with an anima tree. -->
+	<MessageAdultsAnima>Только взрослые могут связываться с деревом анима.</MessageAdultsAnima>
+	<!-- EN: Only adults can connect to the Gauranlen tree. -->
+	<MessageAdultsGauranlen>Только взрослые могут подключаться к дереву гаурланена.</MessageAdultsGauranlen>
+	<!-- EN: The anima tree has died and emitted a disturbing psychic scream. -->
+	<MessageAnimaDied>Дерево анима умерло и издало тревожный психический крик.</MessageAnimaDied>
+	<!-- EN: {0} successfully calmed {1}. -->
+	<MessageAnimalCalmSuccess>{0} успешно успокоил {1}.</MessageAnimalCalmSuccess>
+	<!-- EN: The aurora is ending. -->
+	<MessageAurora>Сияние заканчивается.</MessageAurora>
+	<!-- EN: The cold snap is over. -->
+	<MessageColdSnap>Резкое похолодание закончилось.</MessageColdSnap>
+	<!-- EN: The concert has been cancelled. -->
+	<MessageConcertCalledOff>Концерт отменён.</MessageConcertCalledOff>
+	<!-- EN: The concert has concluded. -->
+	<MessageConcertFinished>Концерт завершён.</MessageConcertFinished>
+	<!-- EN: {0} failed to convert {1}. {2} was upset by the attempt, but {3} certainty fell from {4} to {5}. -->
+	<MessageConvertFailure>{0} не удалось обратить {1}. {2} был расстроен попыткой, но уверенность {3} упала с {4} до {5}.</MessageConvertFailure>
+	<!-- EN: {0} has converted {1} to {2}. -->
+	<MessageConvertSuccess>{0} обратил {1} в {2}.</MessageConvertSuccess>
+	<!-- EN: {0} botched the attempt to counsel {1}. {2} has become upset. -->
+	<MessageCounselFailure>{0} провалил попытку проконсультировать {1}. {2} расстроен.</MessageCounselFailure>
+	<!-- EN: {0} has reassured {1}, increasing {2} certainty in {3} from {4} to {5}. -->
+	<MessageCounselSuccess>{0} успокоил {1}, повысив уверенность {2} в {3} с {4} до {5}.</MessageCounselSuccess>
+	<!-- EN: {0} successfully counselled {1}, increasing {2} mood by {3}. -->
+	<MessageCounselSuccessNoNeg>{0} успешно проконсультировал {1}, повысив настроение {2} на {3}.</MessageCounselSuccessNoNeg>
+	<!-- EN: {0} has successfully cured {1}'s paralytic abasia. -->
+	<MessageCuredAbasia>{0} успешно вылечил паралитическую абазию у {1}.</MessageCuredAbasia>
+	<!-- EN: {0} has successfully cured {1}'s blood rot. -->
+	<MessageCuredBloodRot>{0} успешно вылечил кровяную гниль у {1}.</MessageCuredBloodRot>
+	<!-- EN: {0} has successfully cured {1}'s scaria. -->
+	<MessageCuredScaria>{0} успешно вылечил чесотку у {1}.</MessageCuredScaria>
+	<!-- EN: {0} has been shot to death by an arrow. -->
+	<MessageDeathByArrow>{0} был застрелен из лука насмерть.</MessageDeathByArrow>
+	<!-- EN: {0} has been beamed to death. -->
+	<MessageDeathByBeam>{0} был испепелён лучом.</MessageDeathByBeam>
+	<!-- EN: {0} has been beaten to death. -->
+	<MessageDeathByBeating>{0} был забит насмерть.</MessageDeathByBeating>
+	<!-- EN: {0} has been bitten to death. -->
+	<MessageDeathByBiting>{0} был искусан насмерть.</MessageDeathByBiting>
+	<!-- EN: {0} has burned to death. -->
+	<MessageDeathByBurning>{0} сгорел насмерть.</MessageDeathByBurning>
+	<!-- EN: {0} has been crushed to death. -->
+	<MessageDeathByCrushing>{0} был раздавлен насмерть.</MessageDeathByCrushing>
+	<!-- EN: {0} has been cut to death. -->
+	<MessageDeathByCutting>{0} был разрезан насмерть.</MessageDeathByCutting>
+	<!-- EN: {0} has been EMPed to death. -->
+	<MessageDeathByEMP>{0} погиб от ЭМИ.</MessageDeathByEMP>
+	<!-- EN: {0} has been executed by cutting. -->
+	<MessageDeathByExecution>{0} был казнён путём разрезания.</MessageDeathByExecution>
+	<!-- EN: {0} has died in an explosion. -->
+	<MessageDeathByExplosion>{0} умер при взрыве.</MessageDeathByExplosion>
+	<!-- EN: {0} has succumbed to frostbite. -->
+	<MessageDeathByFrostbite>{0} погиб от обморожения.</MessageDeathByFrostbite>
+	<!-- EN: {0} has been vaporized by extreme heat. -->
+	<MessageDeathByHeat>{0} испарился от экстремальной жары.</MessageDeathByHeat>
+	<!-- EN: {0} has been shocked to death. -->
+	<MessageDeathByShock>{0} погиб от удара током.</MessageDeathByShock>
+	<!-- EN: {0} has been shot to death. -->
+	<MessageDeathByShot>{0} был застрелен насмерть.</MessageDeathByShot>
+	<!-- EN: {0} has been stabbed to death. -->
+	<MessageDeathByStabbing>{0} был заколот насмерть.</MessageDeathByStabbing>
+	<!-- EN: {0} has been stunned to death. -->
+	<MessageDeathByStun>{0} был оглушён насмерть.</MessageDeathByStun>
+	<!-- EN: {0} has died during surgery. -->
+	<MessageDeathBySurgery>{0} умер во время операции.</MessageDeathBySurgery>
+	<!-- EN: {0} has been torn to death. -->
+	<MessageDeathByTearing>{0} был разорван насмерть.</MessageDeathByTearing>
+	<!-- EN: {0} has been killed by a tornado. -->
+	<MessageDeathByTornado>{0} погиб от торнадо.</MessageDeathByTornado>
+	<!-- EN: The EMI field has disappeared. -->
+	<MessageEMIFinished>Поле ЭМИ исчезло.</MessageEMIFinished>
+	<!-- EN: The eclipse is ending. -->
+	<MessageEclipse>Затмение заканчивается.</MessageEclipse>
+	<!-- EN: {0} is no longer inspired (inspired creativity). -->
+	<MessageEndedInspireCreativity>{0} больше не вдохновлён (вдохновлённый креатив).</MessageEndedInspireCreativity>
+	<!-- EN: {0} is no longer inspired (go frenzy). -->
+	<MessageEndedInspireGoFrenzy>{0} больше не вдохновлён (Раж к движению).</MessageEndedInspireGoFrenzy>
+	<!-- EN: {0} is no longer inspired (inspired recruitment). -->
+	<MessageEndedInspireRecruitment>{0} больше не вдохновлён (вдохновлённая вербовка).</MessageEndedInspireRecruitment>
+	<!-- EN: {0} is no longer inspired (shoot frenzy). -->
+	<MessageEndedInspireShootFrenzy>{0} больше не вдохновлён (стрелковый раж).</MessageEndedInspireShootFrenzy>
+	<!-- EN: {0} is no longer inspired (inspired surgery). -->
+	<MessageEndedInspireSurgery>{0} больше не вдохновлён (вдохновлённая хирургия).</MessageEndedInspireSurgery>
+	<!-- EN: {0} is no longer inspired (inspired taming). -->
+	<MessageEndedInspireTaming>{0} больше не вдохновлён (вдохновлённое укрощение).</MessageEndedInspireTaming>
+	<!-- EN: {0} is no longer inspired (inspired trade). -->
+	<MessageEndedInspireTrade>{0} больше не вдохновлён (вдохновлённая торговля).</MessageEndedInspireTrade>
+	<!-- EN: {0} is no longer inspired (work frenzy). -->
+	<MessageEndedInspireWorkFrenzy>{0} больше не вдохновлён (трудовой раж).</MessageEndedInspireWorkFrenzy>
+	<!-- EN: {0} has successfully excised {1}'s carcinoma. -->
+	<MessageExcisedCarcinoma>{0} успешно вырезал карциному у {1}.</MessageExcisedCarcinoma>
+	<!-- EN: The flashstorm is over. -->
+	<MessageFlashstorm>Грозовой шторм закончился.</MessageFlashstorm>
+	<!-- EN: {0}'s genes have finished regrowing. -->
+	<MessageGeneRegrowing>Гены у {0} закончили отрастать.</MessageGeneRegrowing>
+	<!-- EN: The heat wave is over. -->
+	<MessageHeatWave>Жара закончилась.</MessageHeatWave>
+	<!-- EN: {0} has successfully implanted an IUD in {1}. -->
+	<MessageImplantedIUD>{0} успешно установил внутриматочную спираль у {1}.</MessageImplantedIUD>
+	<!-- EN: {0}'s infant illness went from {1} to {2}. -->
+	<MessageInfantIllness>Детская болезнь у {0}: прогресс изменился с {1} до {2}.</MessageInfantIllness>
+	<!-- EN: {0}'s labor went from {1} to {2}. -->
+	<MessageLaborProgressing>Роды у {0}: прогресс изменился с {1} до {2}.</MessageLaborProgressing>
+	<!-- EN: The monument for the quest '{0}' has been violated. Consequences will follow. -->
+	<MessageMonumentViolated>Монумент задания «{0}» был осквернён. Последуют последствия.</MessageMonumentViolated>
+	<!-- EN: Needs new barrel -->
+	<MessageNeedsNewBarrel>Нужен новый ствол</MessageNeedsNewBarrel>
+	<!-- EN: Needs new reinforced barrel -->
+	<MessageNeedsNewReinforcedBarrel>Нужен новый усиленный ствол</MessageNeedsNewReinforcedBarrel>
+	<!-- EN: Out of foam -->
+	<MessageNoFoam>Нет пены</MessageNoFoam>
+	<!-- EN: Missing rockets -->
+	<MessageNoRockets>Нет ракет</MessageNoRockets>
+	<!-- EN: No slugs -->
+	<MessageNoSlugs>Нет снарядов</MessageNoSlugs>
+	<!-- EN: {0} is no longer lactating due to not breastfeeding for 10 days. -->
+	<MessageNotBreastfeeding>{0} больше не лактирует, так как не кормила грудью 10 дней.</MessageNotBreastfeeding>
+	<!-- EN: {0} is no longer lactating due to malnutrition. -->
+	<MessageNotLactating>{0} больше не лактирует из-за недоедания.</MessageNotLactating>
+	<!-- EN: {0} is overdosing! -->
+	<MessageOverdose>У {0} передозировка!</MessageOverdose>
+	<!-- EN: The party has been called off. -->
+	<MessagePartyCalledOff>Вечеринка отменена.</MessagePartyCalledOff>
+	<!-- EN: The party has finished. -->
+	<MessagePartyFinished>Вечеринка окончена.</MessagePartyFinished>
+	<!-- EN: {0} has successfully performed tubal ligation on {1}. -->
+	<MessagePerformedLitigation>{0} успешно выполнил трубную стерилизацию у {1}.</MessagePerformedLitigation>
+	<!-- EN: {0} has successfully performed a vasectomy reversal on {1}. -->
+	<MessagePerformedReversal>{0} успешно выполнил восстановление проходимости после вазэктомии у {1}.</MessagePerformedReversal>
+	<!-- EN: {0} has successfully performed a vasectomy on {1}. -->
+	<MessagePerformedVasectomy>{0} успешно выполнил вазэктомию у {1}.</MessagePerformedVasectomy>
+	<!-- EN: Off for plant resting period -->
+	<MessagePlantResting>Отключено на период отдыха растений</MessagePlantResting>
+	<!-- EN: {0} is pregnant! -->
+	<MessagePregnant>{0} беременна!</MessagePregnant>
+	<!-- EN: The psychic drone is ending. -->
+	<MessagePsychicDrone>Пси-дрон заканчивается.</MessagePsychicDrone>
+	<!-- EN: The psychic soothe is ending. -->
+	<MessagePsychicSoothe>Пси-успокоение заканчивается.</MessagePsychicSoothe>
+	<!-- EN: {0} successfully counselled {1}, canceling the mood impact of {2}. -->
+	<MessageReassureSuccess>{0} успешно проконсультировал {1}, отменив влияние настроения от {2}.</MessageReassureSuccess>
+	<!-- EN: {0} is no longer on a fire starting spree. -->
+	<MessageRecoveryArson>{0} больше не устраивает серию поджогов.</MessageRecoveryArson>
+	<!-- EN: {0}'s berserk rage has come to an end. -->
+	<MessageRecoveryBerserk>Берсерк у {0} закончился.</MessageRecoveryBerserk>
+	<!-- EN: {0} is no longer confused. -->
+	<MessageRecoveryConfused>{0} больше не запутан.</MessageRecoveryConfused>
+	<!-- EN: {0} is no longer having a corpse obsession. -->
+	<MessageRecoveryCorpse>У {0} больше нет одержимости трупами.</MessageRecoveryCorpse>
+	<!-- EN: {0} is no longer inducing prisoners to escape. -->
+	<MessageRecoveryEscape>{0} больше не подстрекает заключённых к побегу.</MessageRecoveryEscape>
+	<!-- EN: {0} is no longer fleeing fire. -->
+	<MessageRecoveryFire>{0} больше не бежит от огня.</MessageRecoveryFire>
+	<!-- EN: {0} is no longer fleeing in panic. -->
+	<MessageRecoveryFleeing>{0} больше не бежит в панике.</MessageRecoveryFleeing>
+	<!-- EN: {0} is no longer pigging out on food. -->
+	<MessageRecoveryGlutton>{0} больше не объедается едой.</MessageRecoveryGlutton>
+	<!-- EN: {0} is no longer hiding in {1} room. -->
+	<MessageRecoveryHiding>{0} больше не прячется в комнате {1}.</MessageRecoveryHiding>
+	<!-- EN: {0} is no longer on an insulting spree. -->
+	<MessageRecoveryInsulting>{0} больше не устраивает серию оскорблений.</MessageRecoveryInsulting>
+	<!-- EN: {0}'s manhunting bloodlust has come to an end. -->
+	<MessageRecoveryManhunting>Кровожадность охотника на людей у {0} закончилась.</MessageRecoveryManhunting>
+	<!-- EN: {0} is no longer in a murderous rage. -->
+	<MessageRecoveryMurderous>{0} больше не находится в убийственной ярости.</MessageRecoveryMurderous>
+	<!-- EN: {0} is no longer wandering in a psychotic state. -->
+	<MessageRecoveryPsyWander>{0} больше не блуждает в психотическом состоянии.</MessageRecoveryPsyWander>
+	<!-- EN: {0}'s rage has come to an end. -->
+	<MessageRecoveryRage>Ярость у {0} закончилась.</MessageRecoveryRage>
+	<!-- EN: {0} has had a change of heart and is coming back to the colony. -->
+	<MessageRecoveryReturn>{0} передумал и возвращается в колонию.</MessageRecoveryReturn>
+	<!-- EN: {0} is no longer wandering in sadness. -->
+	<MessageRecoverySadWander>{0} больше не блуждает в печали.</MessageRecoverySadWander>
+	<!-- EN: {0} is no longer in a sadistic rage. -->
+	<MessageRecoverySadistic>{0} больше не находится в садистской ярости.</MessageRecoverySadistic>
+	<!-- EN: {0} is no longer slaughtering random animals. -->
+	<MessageRecoverySlaughter>{0} больше не устраивает резню животных.</MessageRecoverySlaughter>
+	<!-- EN: {0} is no longer having a tantrum. -->
+	<MessageRecoveryTantrum>У {0} больше нет истерики.</MessageRecoveryTantrum>
+	<!-- EN: {0} has successfully removed {1}'s IUD. -->
+	<MessageRemovedIUD>{0} успешно удалил внутриматочную спираль у {1}.</MessageRemovedIUD>
+	<!-- EN: The solar flare is ending. -->
+	<MessageSolarFlare>Солнечная вспышка заканчивается.</MessageSolarFlare>
+	<!-- EN: {0} has successfully sterilized {1}. -->
+	<MessageSterilized>{0} успешно стерилизовал {1}.</MessageSterilized>
+	<!-- EN: The psychic suppressor field has dissipated. -->
+	<MessageSupressorFinished>Пси-поле подавления рассеялось.</MessageSupressorFinished>
+	<!-- EN: The worst of the toxic fallout has settled. -->
+	<MessageToxicFallout>Худшее из токсичных осадков улеглось.</MessageToxicFallout>
+	<!-- EN: Most of the ash has settled. -->
+	<MessageVolcanicWinter>Большая часть пепла осела.</MessageVolcanicWinter>
+	<!-- EN: The weather controller is no longer changing the weather. -->
+	<MessageWeatherFinished>Контроллер погоды больше не меняет погоду.</MessageWeatherFinished>
+	<!-- EN: {0} finished venerating {1} and {2} now leaving. -->
+	<PilgrimsLeavingMessage>{0} завершил поклонение {1}, и теперь {2} уходит.</PilgrimsLeavingMessage>
+	<!-- EN: {0} left the map. -->
+	<PilgrimsLeftMessage>{0} покинул карту.</PilgrimsLeftMessage>
+	<!-- EN: {0}: The speech is over, and the party is beginning. -->
+	<RitualStageActionMessage>{0}: речь окончена, вечеринка начинается.</RitualStageActionMessage>
+	<!-- EN: Terminal hacked. You've collected the information and can now leave. -->
+	<TerminalHackedMessage>Терминал взломан. Вы собрали информацию и теперь можете уходить.</TerminalHackedMessage>
+	<!-- EN: Terminal hacked. {0} / {1} complete. -->
+	<TerminalHackedMultiMessage>Терминал взломан. Завершено: {0} / {1}.</TerminalHackedMultiMessage>
+</LanguageData>

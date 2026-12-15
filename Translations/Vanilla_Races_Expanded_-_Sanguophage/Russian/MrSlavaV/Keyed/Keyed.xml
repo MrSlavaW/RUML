@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Ability: {0} -->
+	<VRE_Ability>Способность: {0}</VRE_Ability>
+	<!-- EN: Animal -->
+	<VRE_Animal>Животное</VRE_Animal>
+	<!-- EN: Carry {0} to draincasket -->
+	<VRE_CarryToDraincasket>Перенести {0} к дренажному гробу</VRE_CarryToDraincasket>
+	<!-- EN: Eject occupant -->
+	<VRE_CommandDraincasketEject>Выбросить обитателя</VRE_CommandDraincasketEject>
+	<!-- EN: Eject occupant from this draincasket. This will interrupt the hemogen extraction and leave the occupant dizzy due to the bloodloss. -->
+	<VRE_CommandDraincasketEjectDesc>Выбросить обитателя из этого дренажного гроба. Это прервёт извлечение гемогена и оставит обитателя головокружённым из-за потери крови.</VRE_CommandDraincasketEjectDesc>
+	<!-- EN: Can't eject occupant, since draincasket is empty -->
+	<VRE_CommandDraincasketEjectFailEmpty>Нельзя выбросить обитателя, так как дренажный гроб пуст</VRE_CommandDraincasketEjectFailEmpty>
+	<!-- EN: Corpse -->
+	<VRE_Corpse>Труп</VRE_Corpse>
+	<!-- EN: Choose ability -->
+	<VRE_DefaultAbility>Выберите способность</VRE_DefaultAbility>
+	<!-- EN: Draincasket hemogen production (per day) -->
+	<VRE_DraincasketAmount>Производство гемогена дренажным гробом (в день)</VRE_DraincasketAmount>
+	<!-- EN: Daily hemogen production: {0} packs -->
+	<VRE_DraincasketAmountFromMetabolism>Дневное производство гемогена: {0} паков</VRE_DraincasketAmountFromMetabolism>
+	<!-- EN: Sets the amount of hemogen packs the draincaskets will produce per day. By default, it is 2 hemogen packs per day. -->
+	<VRE_DraincasketAmountTooltip>Задаёт, сколько паков гемогена дренажные гробы будут производить в день. По умолчанию это 2 пака гемогена в день.</VRE_DraincasketAmountTooltip>
+	<!-- EN: Occupant dying from vacuum exposure -->
+	<VRE_DraincasketInVacuum_OccupantDying>Обитатель умирает от воздействия вакуума</VRE_DraincasketInVacuum_OccupantDying>
+	<!-- EN: Occupant dying from starvation in {0} -->
+	<VRE_DraincasketOccupantDying>Обитатель умирает от голода через {0}</VRE_DraincasketOccupantDying>
+	<!-- EN: Enter draincasket -->
+	<VRE_EnterDraincasket>Войти в дренажный гроб</VRE_EnterDraincasket>
+	<!-- EN: Extract hemogen (animal) from {0} -->
+	<VRE_ExtractHemogenAnimal>Извлечь гемоген (животное) из {0}</VRE_ExtractHemogenAnimal>
+	<!-- EN: Extract hemogen (corpse) from {0} -->
+	<VRE_ExtractHemogenCorpse>Извлечь гемоген (труп) из {0}</VRE_ExtractHemogenCorpse>
+	<!-- EN: Extract hemogen (sanguophage) from {0} -->
+	<VRE_ExtractHemogenSanguophage>Извлечь гемоген (сангвофаг) из {0}</VRE_ExtractHemogenSanguophage>
+	<!-- EN: Switches hemogen flow on/off. -->
+	<VRE_HemogenValve>Включает и выключает поток гемогена.</VRE_HemogenValve>
+	<!-- EN: Switches hemogen flow on/off. A pawn will come open/close the valve. -->
+	<VRE_HemogenValveDesc>Включает и выключает поток гемогена. Пешка придёт открыть или закрыть вентиль.</VRE_HemogenValveDesc>
+	<!-- EN: The sanguofeed ability can't be used on Sanguophages completely drained of hemogen -->
+	<VRE_MessageCantUseOnDrainedSanguophage>Способность «сангвофид» нельзя использовать на сангвофагах, полностью лишённых гемогена</VRE_MessageCantUseOnDrainedSanguophage>
+	<!-- EN: The sanguofeed ability can only be used on hemogenic people -->
+	<VRE_MessageCantUseOnNonSanguophage>Способность «сангвофид» можно использовать только на гемогенных людях</VRE_MessageCantUseOnNonSanguophage>
+	<!-- EN: Cannot be used on Revenant or Nociospheres -->
+	<VRE_NoAnomalies>Нельзя использовать на Ревенанте или Ноциосферах</VRE_NoAnomalies>
+	<!-- EN: Can only be used on targets with a heart -->
+	<VRE_NoHeart>Можно использовать только на целях с сердцем</VRE_NoHeart>
+	<!-- EN: Reset -->
+	<VRE_Reset>Сбросить</VRE_Reset>
+	<!-- EN: Sanguophage -->
+	<VRE_Sanguophage>Сангвофаг</VRE_Sanguophage>
+</LanguageData>

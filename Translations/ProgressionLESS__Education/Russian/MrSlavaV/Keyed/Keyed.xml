@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Can accept children on age-up -->
+	<PE_AddKids>Принимать детей при взрослении</PE_AddKids>
+	<!-- EN: If enabled, daycares in this classroom are allowed to add children when they age-up. -->
+	<PE_AddKids_Desc>Если включено, детские сады в этом учебном классе могут добавлять детей при их взрослении.</PE_AddKids_Desc>
+	<!-- EN: {0} has aged up and has been automatically added to the "{1}" daycare. -->
+	<PE_AddedToDaycareOnAgeUp>{0} повзрослел и был автоматически добавлен в детский сад «{1}».</PE_AddedToDaycareOnAgeUp>
+	<!-- EN: This room already has a learning board. -->
+	<PE_AlreadyHasLearningBoard>В этой комнате уже есть учебная доска.</PE_AlreadyHasLearningBoard>
+	<!-- EN: As a student -->
+	<PE_AsAStudent>Как ученик</PE_AsAStudent>
+	<!-- EN: As a teacher -->
+	<PE_AsATeacher>Как учитель</PE_AsATeacher>
+	<!-- EN: bell -->
+	<PE_Bell>колокол</PE_Bell>
+	<!-- EN: Bestow new proficiency -->
+	<PE_BestowProficiency>Даровать новое владение</PE_BestowProficiency>
+	<!-- EN: Select a colonist to receive the researched proficiency. They must be capable of Intellectual work. -->
+	<PE_BestowProficiencyDesc>Выберите колониста, который получит изученное владение. Он должен уметь выполнять интеллектуальную работу.</PE_BestowProficiencyDesc>
+	<!-- EN: You have researched {0}. Select a colonist to receive the researched proficiency. They must be capable of Intellectual work. -->
+	<PE_BestowProficiencyDescWithProf>Вы изучили {0}. Выберите колониста, который получит изученное владение. Он должен уметь выполнять интеллектуальную работу.</PE_BestowProficiencyDescWithProf>
+	<!-- EN: Bestow proficiency onto all current population once researched? -->
+	<PE_BestowProficiencyToAll>Даровать владение всему текущему населению после изучения?</PE_BestowProficiencyToAll>
+	<!-- EN: Cannot add to an ongoing class they are not part of. -->
+	<PE_CannotAddOngoing>Нельзя добавить в текущее занятие, участником которого он не является.</PE_CannotAddOngoing>
+	<!-- EN: Class {0} was cancelled for today because the teacher is not available. -->
+	<PE_CannotAttendClass>Занятие {0} отменено на сегодня, так как учитель недоступен.</PE_CannotAttendClass>
+	<!-- EN: Colonist must be taught {0} proficiency. -->
+	<PE_CannotEquipItem>Колониста нужно обучить владению {0}.</PE_CannotEquipItem>
+	<!-- EN: Cannot participate: Scheduled at {0}h - {1}h for the "{2}" class. -->
+	<PE_CannotParticipateScheduled>Не может участвовать: запланировано на {0}ч - {1}ч для занятия «{2}».</PE_CannotParticipateScheduled>
+	<!-- EN: Cannot schedule: {0} is already scheduled at {1}h - {2}h in the {3} classroom. -->
+	<PE_CannotSchedule>Нельзя запланировать: {0} уже запланирован на {1}ч - {2}ч в учебном классе {3}.</PE_CannotSchedule>
+	<!-- EN: Cannot trade: {0} is a non-speaker -->
+	<PE_CannotTradeMute>Нельзя торговать: {0} не владеет речью</PE_CannotTradeMute>
+	<!-- EN: Cannot unsuspend class: No students -->
+	<PE_CannotUnsuspendNoStudents>Нельзя возобновить занятие: нет учеников</PE_CannotUnsuspendNoStudents>
+	<!-- EN: Cannot unsuspend class: Teacher unavailable to teach -->
+	<PE_CannotUnsuspendNoTeacher>Нельзя возобновить занятие: учитель недоступен для преподавания</PE_CannotUnsuspendNoTeacher>
+	<!-- EN: Class is ongoing so the teacher role is locked -->
+	<PE_CantChangeTeacher>Занятие уже идёт, поэтому роль учителя заблокирована</PE_CantChangeTeacher>
+	<!-- EN: Change color -->
+	<PE_ChangeColor>Изменить цвет</PE_ChangeColor>
+	<!-- EN: Class cancelled: {0} -->
+	<PE_ClassCancelled>Занятие отменено: {0}</PE_ClassCancelled>
+	<!-- EN: {0} class cancelled today, -->
+	<PE_ClassCancelledToday>Занятие {0} отменено сегодня,</PE_ClassCancelledToday>
+	<!-- EN: Class completed: {0} -->
+	<PE_ClassCompleted>Занятие завершено: {0}</PE_ClassCompleted>
+	<!-- EN: The class "{0}" has successfully completed its semester. -->
+	<PE_ClassCompletedDesc>Занятие «{0}» успешно завершило семестр.</PE_ClassCompletedDesc>
+	<!-- EN: Graduates: {0} -->
+	<PE_ClassGraduates>Выпускники: {0}</PE_ClassGraduates>
+	<!-- EN: Class hours -->
+	<PE_ClassHours>Часы занятий</PE_ClassHours>
+	<!-- EN: Class name -->
+	<PE_ClassName>Название занятия</PE_ClassName>
+	<!-- EN: Class {0} will function at reduced efficiency because not all participants are present. -->
+	<PE_ClassPartiallyFunctioningWarning>Занятие {0} будет работать с пониженной эффективностью, так как присутствуют не все участники.</PE_ClassPartiallyFunctioningWarning>
+	<!-- EN: View schedule -->
+	<PE_ClassScheduling>Просмотреть расписание</PE_ClassScheduling>
+	<!-- EN: Class speed -->
+	<PE_ClassSpeed>Скорость занятий</PE_ClassSpeed>
+	<!-- EN: Class suspended -->
+	<PE_ClassSuspended>Занятие приостановлено</PE_ClassSuspended>
+	<!-- EN: One or more classes are suspended. Students will not attend until the class is resumed from the Education tab.  Click this alert to open the Education tab.  Suspended: -->
+	<PE_ClassSuspendedDesc>Одно или несколько занятий приостановлено. Ученики не будут посещать их, пока занятие не будет возобновлено на вкладке «Образование». Нажмите на это оповещение, чтобы открыть вкладку «Образование». Приостановлено:</PE_ClassSuspendedDesc>
+	<!-- EN: {0} (teacher: {1}) -->
+	<PE_ClassSuspendedLine>{0} (учитель: {1})</PE_ClassSuspendedLine>
+	<!-- EN: Class {0} suspended -->
+	<PE_ClassSuspendedNamed>Занятие {0} приостановлено</PE_ClassSuspendedNamed>
+	<!-- EN: none -->
+	<PE_ClassSuspendedNoTeacher>нет</PE_ClassSuspendedNoTeacher>
+	<!-- EN: Active classes -->
+	<PE_Classes>Активные занятия</PE_Classes>
+	<!-- EN: {0} classes suspended -->
+	<PE_ClassesSuspended>Занятий приостановлено: {0}</PE_ClassesSuspended>
+	<!-- EN: Classroom -->
+	<PE_Classroom>Учебный класс</PE_Classroom>
+	<!-- EN: Classroom settings -->
+	<PE_ClassroomSettings>Настройки учебного класса</PE_ClassroomSettings>
+	<!-- EN: Classrooms -->
+	<PE_Classrooms>Учебные классы</PE_Classrooms>
+	<!-- EN: Classrooms will appear here as you build them in your colony. -->
+	<PE_ClassroomsDescription>Учебные классы появятся здесь, когда вы построите их в колонии.</PE_ClassroomsDescription>
+	<!-- EN: Are you sure you would like to delete this class? -->
+	<PE_ConfirmDeleteClass>Вы уверены, что хотите удалить это занятие?</PE_ConfirmDeleteClass>
+	<!-- EN: Create -->
+	<PE_Create>Создать</PE_Create>
+	<!-- EN: Create a class -->
+	<PE_CreateClass>Создать занятие</PE_CreateClass>
+	<!-- EN: Create a new class semester. Classes train students in various skills. Daycares are for children only and teach one random skill each session based on the teacher's proficiency and what students can learn. All classes satisfy children's learning need. -->
+	<PE_CreateClassDesc>Создайте новый семестр занятий. Занятия тренируют у учеников различные навыки. Детские сады предназначены только для детей и на каждом занятии преподают один случайный навык в зависимости от мастерства учителя и способностей учеников. Все занятия удовлетворяют потребность детей в обучении.</PE_CreateClassDesc>
+	<!-- EN: Create a classroom first. -->
+	<PE_CreateClassroomFirst>Сначала создайте учебный класс.</PE_CreateClassroomFirst>
+	<!-- EN: Fulfills children's learning need. Scheduled until it's deleted. -->
+	<PE_Daycare>Удовлетворяет потребность детей в обучении. Запланировано до удаления.</PE_Daycare>
+	<!-- EN: Children learning need speed -->
+	<PE_DaycareClassesLearningSpeed>Скорость удовлетворения потребности детей в обучении</PE_DaycareClassesLearningSpeed>
+	<!-- EN: Delete class -->
+	<PE_DeleteClass>Удалить занятие</PE_DeleteClass>
+	<!-- EN: Edit class -->
+	<PE_EditClass>Редактировать занятие</PE_EditClass>
+	<!-- EN: Update the roster of an ongoing class, rename it, or change the hours. Students can be freely removed, but if the class has made any progress, they cannot be added to it. -->
+	<PE_EditClassDesc>Обновите состав текущего занятия, переименуйте его или измените часы. Учеников можно свободно исключать, но если занятие уже добилось прогресса, добавлять в него нельзя.</PE_EditClassDesc>
+	<!-- EN: Edit classroom -->
+	<PE_EditClassroom>Редактировать учебный класс</PE_EditClassroom>
+	<!-- EN: Enable debug mode -->
+	<PE_EnableDebugMode>Включить режим отладки</PE_EnableDebugMode>
+	<!-- EN: Enable knowledge panel? (Disable to show as standard traits) -->
+	<PE_EnableKnowledgePanel>Включить панель знаний? (Отключите, чтобы показывать как обычные черты)</PE_EnableKnowledgePanel>
+	<!-- EN: Enable proficiency system -->
+	<PE_EnableProficiencySystem>Включить систему владения</PE_EnableProficiencySystem>
+	<!-- EN: Enable speech proficiency -->
+	<PE_EnableSpeechProficiency>Включить владение речью</PE_EnableSpeechProficiency>
+	<!-- EN: Enable vehicle proficiency -->
+	<PE_EnableVehicleProficiency>Включить владение транспортом</PE_EnableVehicleProficiency>
+	<!-- EN: Enable weapon proficiency -->
+	<PE_EnableWeaponProficiency>Включить владение оружием</PE_EnableWeaponProficiency>
+	<!-- EN: Colonist must be taught animal riding proficiency. -->
+	<PE_GiddyUpNeedRiding>Колониста нужно обучить езде на животных.</PE_GiddyUpNeedRiding>
+	<!-- EN: Global learning speed -->
+	<PE_GlobalLearningSpeed>Общая скорость обучения</PE_GlobalLearningSpeed>
+	<!-- EN: Hourly progress -->
+	<PE_HourlyProgress>Прогресс в час</PE_HourlyProgress>
+	<!-- EN: Hourly teaching -->
+	<PE_HourlyTeaching>Преподавание в час</PE_HourlyTeaching>
+	<!-- EN: Interrupt all jobs to attend classes here -->
+	<PE_InterruptJobsDuringClass>Прерывать все работы ради занятий здесь</PE_InterruptJobsDuringClass>
+	<!-- EN: If enabled, pawns will interrupt all of their current jobs to attend class in this classroom when the bell rings. -->
+	<PE_InterruptJobsDuringClass_Desc>Если включено, пешки прервут все текущие работы, чтобы посетить занятие в этом учебном классе, когда прозвенит колокол.</PE_InterruptJobsDuringClass_Desc>
+	<!-- EN: Waiting for class to start -->
+	<PE_JobReport_WaitingForClass>Ожидание начала занятия</PE_JobReport_WaitingForClass>
+	<!-- EN: Waiting for students -->
+	<PE_JobReport_WaitingForStudents>Ожидание учеников</PE_JobReport_WaitingForStudents>
+	<!-- EN: Knowledge -->
+	<PE_Knowledge>Знания</PE_Knowledge>
+	<!-- EN: learning board -->
+	<PE_LearningBoard>учебная доска</PE_LearningBoard>
+	<!-- EN: {0} is blocked. -->
+	<PE_LearningBoardIsBlocked>{0} заблокирована.</PE_LearningBoardIsBlocked>
+	<!-- EN: There is another learning board too close nearby. -->
+	<PE_LearningBoardNearby>Рядом слишком близко находится другая учебная доска.</PE_LearningBoardNearby>
+	<!-- EN: Learning factor -->
+	<PE_LearningFactor>Фактор обучения</PE_LearningFactor>
+	<!-- EN: Lesson options -->
+	<PE_LessonOptions>Параметры урока</PE_LessonOptions>
+	<!-- EN: Must be a child. -->
+	<PE_MustBeChild>Должен быть ребёнком.</PE_MustBeChild>
+	<!-- EN: Name classroom -->
+	<PE_NameClassroom>Название учебного класса</PE_NameClassroom>
+	<!-- EN: New classroom: {0} -->
+	<PE_NewClassroomCreated>Новый учебный класс: {0}</PE_NewClassroomCreated>
+	<!-- EN: You have created a classroom. Classes can be managed in the classrooms menu on the bottom bar. -->
+	<PE_NewClassroomCreatedDesc>Вы создали учебный класс. Занятиями можно управлять в меню учебных классов на нижней панели.</PE_NewClassroomCreatedDesc>
+	<!-- EN: No bell found in map -->
+	<PE_NoBell>На карте не найден колокол</PE_NoBell>
+	<!-- EN: You must build a class bell or chime before you can create a class. -->
+	<PE_NoBellToCreateClass>Чтобы создать занятие, сначала постройте колокол или колокольчики для занятий.</PE_NoBellToCreateClass>
+	<!-- EN: No classes scheduled. Click the plus button to create a class. -->
+	<PE_NoClassesScheduled>Нет запланированных занятий. Нажмите кнопку «плюс», чтобы создать занятие.</PE_NoClassesScheduled>
+	<!-- EN: No classrooms available. -->
+	<PE_NoClassroomsAvailable>Нет доступных учебных классов.</PE_NoClassroomsAvailable>
+	<!-- EN: No learning board found in classroom -->
+	<PE_NoLearningBoard>В учебном классе не найдена учебная доска</PE_NoLearningBoard>
+	<!-- EN: No learning need. -->
+	<PE_NoLearningNeed>Нет потребности в обучении.</PE_NoLearningNeed>
+	<!-- EN: Class {0} was cancelled as there were no students. -->
+	<PE_NoStudents>Занятие {0} было отменено, так как учеников не было.</PE_NoStudents>
+	<!-- EN: Not enough {0} available. Required: {1}, Have: {2}. -->
+	<PE_NotEnoughBenches>Недостаточно доступно {0}. Требуется: {1}, имеется: {2}.</PE_NotEnoughBenches>
+	<!-- EN: Not participating -->
+	<PE_NotParticipating>Не участвует</PE_NotParticipating>
+	<!-- EN: not present on map -->
+	<PE_NotPresent>нет на карте</PE_NotPresent>
+	<!-- EN: Paste hex -->
+	<PE_PasteHex>Вставить hex</PE_PasteHex>
+	<!-- EN: per session -->
+	<PE_PerSession>за занятие</PE_PerSession>
+	<!-- EN: ({0} present) -->
+	<PE_Present>(присутствует: {0})</PE_Present>
+	<!-- EN: Class {0} never started as not all students arrived in time. -->
+	<PE_ProficiencyClassNeverStarted>Занятие {0} так и не началось, так как не все ученики прибыли вовремя.</PE_ProficiencyClassNeverStarted>
+	<!-- EN: Proficiency classes learning speed -->
+	<PE_ProficiencyClassesLearningSpeed>Скорость обучения на занятиях по владению</PE_ProficiencyClassesLearningSpeed>
+	<!-- EN: Proficiency focus -->
+	<PE_ProficiencyFocus>Фокус на владении</PE_ProficiencyFocus>
+	<!-- EN: {0} / {1} -->
+	<PE_ProgressFormat>{0} / {1}</PE_ProgressFormat>
+	<!-- EN: {0} has aged up and has been removed from the "{1}" daycare. -->
+	<PE_RemovedFromDaycareOnAgeUp>{0} повзрослел и был исключён из детского сада «{1}».</PE_RemovedFromDaycareOnAgeUp>
+	<!-- EN: Required proficiency -->
+	<PE_RequiredProficiencyStat>Требуемое владение</PE_RequiredProficiencyStat>
+	<!-- EN: The proficiency level required to effectively use this weapon. -->
+	<PE_RequiredProficiencyStatDesc>Уровень владения, необходимый для эффективного использования этого оружия.</PE_RequiredProficiencyStatDesc>
+	<!-- EN: The proficiency level required to effectively use this vehicle. -->
+	<PE_RequiredProficiencyStatVehicleDesc>Уровень владения, необходимый для эффективного использования этого транспорта.</PE_RequiredProficiencyStatVehicleDesc>
+	<!-- EN: Requirements -->
+	<PE_Requirements>Требования</PE_Requirements>
+	<!-- EN: Requires the proficiency system to be enabled. -->
+	<PE_RequiresProficiencySystem>Требуется включённая система владения.</PE_RequiresProficiencySystem>
+	<!-- EN: Requires Odyssey, Giddy-Up or Vehicle Framework. -->
+	<PE_RequiresVehicleMod>Требуется Odyssey, Giddy-Up или Vehicle Framework.</PE_RequiresVehicleMod>
+	<!-- EN: Disallow traditional work in classroom -->
+	<PE_RestrictReservationsDuringClass>Запретить обычную работу в учебном классе</PE_RestrictReservationsDuringClass>
+	<!-- EN: If enabled, pawns will not be able to use classroom furniture (desks, etc.). -->
+	<PE_RestrictReservationsDuringClass_Desc>Если включено, пешки не смогут пользоваться мебелью учебного класса (партами и т. п.).</PE_RestrictReservationsDuringClass_Desc>
+	<!-- EN: Resume class -->
+	<PE_ResumeClass>Возобновить занятие</PE_ResumeClass>
+	<!-- EN: Starting colonists will be {0}. -->
+	<PE_ScenPart_ForcedProficiencyTrait>Стартовые колонисты будут иметь: {0}.</PE_ScenPart_ForcedProficiencyTrait>
+	<!-- EN: All starting colonists will have a proficiency trait. -->
+	<PE_ScenPart_ForcedProficiencyTrait_NoTrait>У всех стартовых колонистов будет черта владения.</PE_ScenPart_ForcedProficiencyTrait_NoTrait>
+	<!-- EN: {0}h - {1}h -->
+	<PE_ScheduleTime>{0}ч - {1}ч</PE_ScheduleTime>
+	<!-- EN: school desks -->
+	<PE_SchoolDesks>школьные парты</PE_SchoolDesks>
+	<!-- EN: Select -->
+	<PE_Select>Выбрать</PE_Select>
+	<!-- EN: Select at least one student -->
+	<PE_SelectAtLeastOneStudent>Выберите хотя бы одного ученика</PE_SelectAtLeastOneStudent>
+	<!-- EN: Select classroom -->
+	<PE_SelectClassroom>Выбрать учебный класс</PE_SelectClassroom>
+	<!-- EN: Select a teacher -->
+	<PE_SelectTeacher>Выберите учителя</PE_SelectTeacher>
+	<!-- EN: Select proficiency trait -->
+	<PE_SelectTrait>Выберите черту владения</PE_SelectTrait>
+	<!-- EN: Semester goal -->
+	<PE_SemesterGoal>Цель семестра</PE_SemesterGoal>
+	<!-- EN: Semester progress -->
+	<PE_SemesterProgress>Прогресс семестра</PE_SemesterProgress>
+	<!-- EN: Show class suspended alert -->
+	<PE_ShowClassSuspendedAlert>Показывать оповещение о приостановленных занятиях</PE_ShowClassSuspendedAlert>
+	<!-- EN: Skill classes learning speed -->
+	<PE_SkillClassesLearningSpeed>Скорость обучения на занятиях по навыкам</PE_SkillClassesLearningSpeed>
+	<!-- EN: Skill focus -->
+	<PE_SkillFocus>Фокус на навыке</PE_SkillFocus>
+	<!-- EN: Skill focus is missing -->
+	<PE_SkillFocusMissing>Отсутствует фокус на навыке</PE_SkillFocusMissing>
+	<!-- EN: Passion -->
+	<PE_SkillPassionBonus>Страсть</PE_SkillPassionBonus>
+	<!-- EN: Spectators -->
+	<PE_Spectators>Наблюдатели</PE_Spectators>
+	<!-- EN: All students must be {0}. -->
+	<PE_StudentMustBeOneTierBelow>Все ученики должны быть: {0}.</PE_StudentMustBeOneTierBelow>
+	<!-- EN: {0} does not have the required {1} proficiency. -->
+	<PE_StudentNotQualifiedProficiency>У {0} нет требуемого владения {1}.</PE_StudentNotQualifiedProficiency>
+	<!-- EN: Student -->
+	<PE_StudentRole>Ученик</PE_StudentRole>
+	<!-- EN: {0}'s {1} skill is disabled and cannot be trained. -->
+	<PE_StudentSkillDisabled>Навык {1} у {0} отключён и не может тренироваться.</PE_StudentSkillDisabled>
+	<!-- EN: Students off map -->
+	<PE_StudentsOffMap>Ученики вне карты</PE_StudentsOffMap>
+	<!-- EN: {0} cannot participate in class -->
+	<PE_StudentsUnqualified>{0} не может участвовать в занятии</PE_StudentsUnqualified>
+	<!-- EN: Study group already has {0} students and cannot accept more. -->
+	<PE_StudyGroupFull>В учебной группе уже {0} учеников, больше принять нельзя.</PE_StudyGroupFull>
+	<!-- EN: Estimated study sessions needed: {0} -->
+	<PE_StudySessionsNeeded>Примерно нужно учебных занятий: {0}</PE_StudySessionsNeeded>
+	<!-- EN: Continuous study time needed: {0} -->
+	<PE_StudyTimeNeeded>Требуется непрерывное время учёбы: {0}</PE_StudyTimeNeeded>
+	<!-- EN: Subject -->
+	<PE_Subject>Предмет</PE_Subject>
+	<!-- EN: daycare -->
+	<PE_SubjectDaycare>детский сад</PE_SubjectDaycare>
+	<!-- EN: proficiency -->
+	<PE_SubjectProficiency>владение</PE_SubjectProficiency>
+	<!-- EN: skill -->
+	<PE_SubjectSkill>навык</PE_SubjectSkill>
+	<!-- EN: Suspend class -->
+	<PE_SuspendClass>Приостановить занятие</PE_SuspendClass>
+	<!-- EN: (suspended) -->
+	<PE_Suspended>(приостановлено)</PE_Suspended>
+	<!-- EN: Class never started as teacher couldn't alert enough students within the scheduled time. Consider upgrading your school bell or lengthening the class session. -->
+	<PE_TeacherBellFailure>Занятие так и не началось, так как учитель не смог оповестить достаточно учеников в запланированное время. Подумайте об улучшении школьного колокола или увеличении длительности занятия.</PE_TeacherBellFailure>
+	<!-- EN: Teacher must have at least {0} proficiency. -->
+	<PE_TeacherMustHaveProficiency>Учитель должен иметь владение не ниже {0}.</PE_TeacherMustHaveProficiency>
+	<!-- EN: {0}'s {1} skill is too low to teach (must be at least 5). -->
+	<PE_TeacherNotQualifiedSkill>Навык {1} у {0} слишком низок для преподавания (нужно не менее 5).</PE_TeacherNotQualifiedSkill>
+	<!-- EN: Class {0} was cancelled because the teacher is not on its map. -->
+	<PE_TeacherOffMap>Занятие {0} было отменено, так как учитель находится не на его карте.</PE_TeacherOffMap>
+	<!-- EN: teacher -->
+	<PE_TeacherRole>учитель</PE_TeacherRole>
+	<!-- EN: Only adults can be teachers. -->
+	<PE_TeacherRoleOnlyForAdults>Учителями могут быть только взрослые.</PE_TeacherRoleOnlyForAdults>
+	<!-- EN: Teachers must have social skills enabled. -->
+	<PE_TeacherRoleRequiresSocialSkill>У учителя должен быть включён навык общения.</PE_TeacherRoleRequiresSocialSkill>
+	<!-- EN: {0}'s {1} skill is disabled and thus cannot teach. -->
+	<PE_TeacherSkillDisabled>Навык {1} у {0} отключён и не может преподавать.</PE_TeacherSkillDisabled>
+	<!-- EN: Teaching factor -->
+	<PE_TeachingFactor>Фактор преподавания</PE_TeachingFactor>
+	<!-- EN: Edit class -->
+	<PE_ToggleStudentList>Редактировать занятие</PE_ToggleStudentList>
+	<!-- EN: {0} is too young. -->
+	<PE_TooYoung>{0} слишком молод.</PE_TooYoung>
+	<!-- EN: Teaching {0} proficiency -->
+	<PE_TrainingProficiency>Обучение владению {0}</PE_TrainingProficiency>
+	<!-- EN: Training {0} skill -->
+	<PE_TrainingSkill>Тренировка навыка {0}</PE_TrainingSkill>
+	<!-- EN: {0} tried to equip {1} but couldn't due to lack of proficiency -->
+	<PE_TriedToEquipButCouldNotDueToLackOfProficiency>{0} попытался взять {1}, но не смог из-за отсутствия владения</PE_TriedToEquipButCouldNotDueToLackOfProficiency>
+	<!-- EN: Requires {0} proficiency -->
+	<PE_VehicleProficiencyRequired>Требуется владение {0}</PE_VehicleProficiencyRequired>
+	<!-- EN: {0} xp -->
+	<PE_Xp>{0} опыта</PE_Xp>
+</LanguageData>

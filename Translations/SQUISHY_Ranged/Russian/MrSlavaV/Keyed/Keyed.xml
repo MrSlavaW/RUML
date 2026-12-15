@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: All Mods -->
+	<GR_AllMods>Все моды</GR_AllMods>
+	<!-- EN: Auto -->
+	<GR_Auto>Авто</GR_Auto>
+	<!-- EN: Body Recoil (0 = None) -->
+	<GR_BodyLabel>Отдача тела (0 = нет)</GR_BodyLabel>
+	<!-- EN: Body Recoil (scales with Kick) - Auto: {0} -->
+	<GR_BodyManual>Отдача тела (масштабируется с толчком) — авто: {0}</GR_BodyManual>
+	<!-- EN: Body Motion &amp; Burst -->
+	<GR_BodyMotionSettings>Движение тела и очереди</GR_BodyMotionSettings>
+	<!-- EN: Body Recoil -->
+	<GR_BodyRecoilGroup>Отдача тела</GR_BodyRecoilGroup>
+	<!-- EN: Adjusts body movement, head recoil, and residual motion. Body Recoil Strength controls the multiplier applied to the transferred force. -->
+	<GR_BodyRecoilTip>Настраивает движение тела, отдачу головы и остаточное движение. «Сила отдачи тела» управляет множителем передаваемой силы.</GR_BodyRecoilTip>
+	<!-- EN: Enable Casing Ejection for {0} -->
+	<GR_CasingEffectsEnabled>Включить выброс гильз для {0}</GR_CasingEffectsEnabled>
+	<!-- EN: Flip casing texture horizontally -->
+	<GR_CasingFlipHorizontal>Отразить текстуру гильзы по горизонтали</GR_CasingFlipHorizontal>
+	<!-- EN: Global Settings -->
+	<GR_CasingGlobalSettings>Глобальные настройки</GR_CasingGlobalSettings>
+	<!-- EN: Casing Lifetime: {0}s -->
+	<GR_CasingLifetime>Время жизни гильзы: {0} с</GR_CasingLifetime>
+	<!-- EN: Map-wide casing limit: {0} -->
+	<GR_CasingLimit>Общий лимит гильз на карте: {0}</GR_CasingLimit>
+	<!-- EN: Casing horizontal position: {0} -->
+	<GR_CasingOffsetHorizontal>Горизонтальное положение гильзы: {0}</GR_CasingOffsetHorizontal>
+	<!-- EN: Casing vertical position: {0} -->
+	<GR_CasingOffsetVertical>Вертикальное положение гильзы: {0}</GR_CasingOffsetVertical>
+	<!-- EN: Scroll over a casing to rotate it · Scroll elsewhere to zoom the weapon -->
+	<GR_CasingPreviewHint>Наведите курсор на гильзу, чтобы прокрутить её · Прокручивайте в другом месте, чтобы приблизить оружие</GR_CasingPreviewHint>
+	<!-- EN: Casing ejection preview - {0} -->
+	<GR_CasingPreviewTitle>Предпросмотр выброса гильз — {0}</GR_CasingPreviewTitle>
+	<!-- EN: Casing rotation: {0}° -->
+	<GR_CasingRotation>Поворот гильзы: {0}°</GR_CasingRotation>
+	<!-- EN: Casing size (0=default): {0} -->
+	<GR_CasingSize>Размер гильзы (0 = по умолчанию): {0}</GR_CasingSize>
+	<!-- EN: Select casing type -->
+	<GR_CasingTypeLabel>Выберите тип гильзы</GR_CasingTypeLabel>
+	<!-- EN: Casing {0} -->
+	<GR_CasingTypeName>Гильза {0}</GR_CasingTypeName>
+	<!-- EN: Per-weapon Settings -->
+	<GR_CasingWeaponSettings>Настройки для каждого оружия</GR_CasingWeaponSettings>
+	<!-- EN: Zoom preview in 20% -->
+	<GR_CasingZoomIn>Увеличить предпросмотр на 20%</GR_CasingZoomIn>
+	<!-- EN: Zoom preview out 20% -->
+	<GR_CasingZoomOut>Уменьшить предпросмотр на 20%</GR_CasingZoomOut>
+	<!-- EN: Weapon Class: {0} ({1})  ▼ -->
+	<GR_ClassButton>Класс оружия: {0} ({1})  ▼</GR_ClassButton>
+	<!-- EN: Class: {0}   Source: {1} -->
+	<GR_ClassSource>Класс: {0}   Источник: {1}</GR_ClassSource>
+	<!-- EN: Cancel -->
+	<GR_CustomClassCancel>Отмена</GR_CustomClassCancel>
+	<!-- EN: Create Class from Current Settings -->
+	<GR_CustomClassCreateHeading>Создать класс из текущих настроек</GR_CustomClassCreateHeading>
+	<!-- EN: Current Class: {0} -->
+	<GR_CustomClassCurrent>Текущий класс: {0}</GR_CustomClassCurrent>
+	<!-- EN: Delete -->
+	<GR_CustomClassDelete>Удалить</GR_CustomClassDelete>
+	<!-- EN: Delete custom class '{0}'? Weapons using it will revert to automatic classification. -->
+	<GR_CustomClassDeleteConfirm>Удалить пользовательский класс «{0}»? Оружие, использующее его, вернётся к автоматической классификации.</GR_CustomClassDeleteConfirm>
+	<!-- EN: Custom class deleted. -->
+	<GR_CustomClassDeleted>Пользовательский класс удалён.</GR_CustomClassDeleted>
+	<!-- EN: Enter a class name. -->
+	<GR_CustomClassErrorEmpty>Введите название класса.</GR_CustomClassErrorEmpty>
+	<!-- EN: A class with that name already exists. -->
+	<GR_CustomClassErrorExists>Класс с таким названием уже существует.</GR_CustomClassErrorExists>
+	<!-- EN: Apply saved classes from the Weapon Class menu above. Creating and managing classes are separate actions. -->
+	<GR_CustomClassHint>Применяйте сохранённые классы из меню класса оружия выше. Создание и управление классами — отдельные действия.</GR_CustomClassHint>
+	<!-- EN: Manage -->
+	<GR_CustomClassManageShort>Управлять</GR_CustomClassManageShort>
+	<!-- EN: Custom Classes -->
+	<GR_CustomClassManagement>Пользовательские классы</GR_CustomClassManagement>
+	<!-- EN: No custom classes saved. -->
+	<GR_CustomClassManagerEmpty>Пользовательские классы не сохранены.</GR_CustomClassManagerEmpty>
+	<!-- EN: Class Name -->
+	<GR_CustomClassName>Название класса</GR_CustomClassName>
+	<!-- EN: Overwrite -->
+	<GR_CustomClassOverwrite>Перезаписать</GR_CustomClassOverwrite>
+	<!-- EN: Overwrite custom class '{0}' with the current settings? -->
+	<GR_CustomClassOverwriteConfirm>Перезаписать пользовательский класс «{0}» текущими настройками?</GR_CustomClassOverwriteConfirm>
+	<!-- EN: Rename -->
+	<GR_CustomClassRename>Переименовать</GR_CustomClassRename>
+	<!-- EN: Save Name -->
+	<GR_CustomClassRenameConfirm>Сохранить название</GR_CustomClassRenameConfirm>
+	<!-- EN: Custom class renamed. -->
+	<GR_CustomClassRenamed>Пользовательский класс переименован.</GR_CustomClassRenamed>
+	<!-- EN: Save as New Class -->
+	<GR_CustomClassSave>Сохранить как новый класс</GR_CustomClassSave>
+	<!-- EN: Save Class -->
+	<GR_CustomClassSaveShort>Сохранить класс</GR_CustomClassSaveShort>
+	<!-- EN: Custom class saved. -->
+	<GR_CustomClassSaved>Пользовательский класс сохранён.</GR_CustomClassSaved>
+	<!-- EN: Selected Class: {0} -->
+	<GR_CustomClassSelected>Выбранный класс: {0}</GR_CustomClassSelected>
+	<!-- EN: Save this weapon's recoil and melee motion settings as a reusable class. -->
+	<GR_CustomClassTip>Сохраните настройки отдачи и движения в ближнем бою этого оружия как класс для повторного использования.</GR_CustomClassTip>
+	<!-- EN: Default body recoil style (overridable per weapon) -->
+	<GR_DefaultStyle>Стандартный стиль отдачи тела (можно переопределить для каждого оружия)</GR_DefaultStyle>
+	<!-- EN: Click a pawn to auto-select their primary weapon. -->
+	<GR_DockedAutoSelectTip>Нажмите на пешку, чтобы автоматически выбрать её основное оружие.</GR_DockedAutoSelectTip>
+	<!-- EN: Draw Behind Weapon -->
+	<GR_Edit_Behind>Рисовать позади оружия</GR_Edit_Behind>
+	<!-- EN: SMYH connection failed: {0} -->
+	<GR_Edit_ConnectFailed>Не удалось подключиться к SMYH: {0}</GR_Edit_ConnectFailed>
+	<!-- EN: SMYH Connection Failed -->
+	<GR_Edit_ConnectFailedShort>Не удалось подключиться к SMYH</GR_Edit_ConnectFailedShort>
+	<!-- EN: Unsaved Changes - Click Save to apply (hand sizes apply immediately) -->
+	<GR_Edit_Dirty>Несохранённые изменения — нажмите «Сохранить», чтобы применить (размеры рук применяются сразу)</GR_Edit_Dirty>
+	<!-- EN: Up / Down -->
+	<GR_Edit_ForwardBack>Вверх / вниз</GR_Edit_ForwardBack>
+	<!-- EN: Left / Right -->
+	<GR_Edit_LeftRight>Влево / вправо</GR_Edit_LeftRight>
+	<!-- EN: Main Hand -->
+	<GR_Edit_Main>Основная рука</GR_Edit_Main>
+	<!-- EN: Main Hand Size -->
+	<GR_Edit_MainSize>Размер основной руки</GR_Edit_MainSize>
+	<!-- EN: Weapon preview unavailable. -->
+	<GR_Edit_NoPreview>Предпросмотр оружия недоступен.</GR_Edit_NoPreview>
+	<!-- EN: SMYH settings object not found. -->
+	<GR_Edit_NoSettings>Объект настроек SMYH не найден.</GR_Edit_NoSettings>
+	<!-- EN: SMYH per-weapon hand settings structure not found. -->
+	<GR_Edit_NoStructure>Структура настроек рук SMYH для каждого оружия не найдена.</GR_Edit_NoStructure>
+	<!-- EN: Show Me Your Hands is not loaded. -->
+	<GR_Edit_NotLoaded>Мод Show Me Your Hands не загружен.</GR_Edit_NotLoaded>
+	<!-- EN: Off Hand -->
+	<GR_Edit_Off>Вторая рука</GR_Edit_Off>
+	<!-- EN: Off Hand Size -->
+	<GR_Edit_OffSize>Размер второй руки</GR_Edit_OffSize>
+	<!-- EN: Drag with left-click to move hands · Scroll over a hand to rotate (Shift: 5x speed) -->
+	<GR_Edit_PreviewHint>Перетаскивайте левой кнопкой мыши, чтобы двигать руки · Наведите курсор на руку и прокручивайте, чтобы повернуть (Shift: скорость ×5)</GR_Edit_PreviewHint>
+	<!-- EN: Preview -->
+	<GR_Edit_PreviewTitle>Предпросмотр</GR_Edit_PreviewTitle>
+	<!-- EN: Reset Weapon Settings -->
+	<GR_Edit_Reset>Сбросить настройки оружия</GR_Edit_Reset>
+	<!-- EN: Reset this style's hand settings -->
+	<GR_Edit_ResetStyle>Сбросить настройки рук этого стиля</GR_Edit_ResetStyle>
+	<!-- EN: Reset variant hand position -->
+	<GR_Edit_ResetVariant>Сбросить позицию рук варианта</GR_Edit_ResetVariant>
+	<!-- EN: Rotation -->
+	<GR_Edit_Rotation>Поворот</GR_Edit_Rotation>
+	<!-- EN: Save Positions -->
+	<GR_Edit_Save>Сохранить позиции</GR_Edit_Save>
+	<!-- EN: Hand positions saved. -->
+	<GR_Edit_SaveSuccess>Позиции рук сохранены.</GR_Edit_SaveSuccess>
+	<!-- EN: Show -->
+	<GR_Edit_Show>Показать</GR_Edit_Show>
+	<!-- EN: {0} Manual (Default: 1.00) -->
+	<GR_Edit_SizeManual>{0} — вручную (по умолчанию: 1,00)</GR_Edit_SizeManual>
+	<!-- EN: {0} Scale: {1} -->
+	<GR_Edit_SizeValue>Масштаб {0}: {1}</GR_Edit_SizeValue>
+	<!-- EN: Default style -->
+	<GR_Edit_StyleDefault>Стандартный стиль</GR_Edit_StyleDefault>
+	<!-- EN: Style: {0} -->
+	<GR_Edit_StyleSelect>Стиль: {0}</GR_Edit_StyleSelect>
+	<!-- EN: SMYH Hand Settings - {0} -->
+	<GR_Edit_Title>Настройки рук SMYH — {0}</GR_Edit_Title>
+	<!-- EN: Graphic {0} -->
+	<GR_Edit_VariantOption>Изображение {0}</GR_Edit_VariantOption>
+	<!-- EN: Variant: {0} -->
+	<GR_Edit_VariantSelect>Вариант: {0}</GR_Edit_VariantSelect>
+	<!-- EN: Per Shot -->
+	<GR_Fire1>На каждый выстрел</GR_Fire1>
+	<!-- EN: Jitter -->
+	<GR_Fire2>Дрожание</GR_Fire2>
+	<!-- EN: Shot Motion - Auto: Jitter under 6 ticks; otherwise Per Shot -->
+	<GR_FireManual>Движение выстрела — авто: дрожание при интервале меньше 6 тиков, иначе на каждый выстрел</GR_FireManual>
+	<!-- EN: Hand Size Link: Active -->
+	<GR_Hand_Active>Связь размера рук: активна</GR_Hand_Active>
+	<!-- EN: Hand Size Link Failed: Unexpected drawMainHand/drawOffHand arguments. -->
+	<GR_Hand_BadArgs>Не удалось связать размер рук: неожиданные аргументы drawMainHand / drawOffHand.</GR_Hand_BadArgs>
+	<!-- EN: Hand Size Link Error: {0} -->
+	<GR_Hand_Error>Ошибка связи размера рук: {0}</GR_Hand_Error>
+	<!-- EN: Hand Size Link Failed: SMYH HandDrawer/Main/Mod classes not found. -->
+	<GR_Hand_NoClasses>Не удалось связать размер рук: классы SMYH HandDrawer / Main / Mod не найдены.</GR_Hand_NoClasses>
+	<!-- EN: Hand Size Link Failed: Required members not found ({0}) -->
+	<GR_Hand_NoMembers>Не удалось связать размер рук: не найдены обязательные элементы ({0})</GR_Hand_NoMembers>
+	<!-- EN: Hand Size Link: SMYH Not Found -->
+	<GR_Hand_NoSmyh>Связь размера рук: SMYH не найден</GR_Hand_NoSmyh>
+	<!-- EN: Hand Size Link: Not Tried -->
+	<GR_Hand_NotTried>Связь размера рук: не проверялась</GR_Hand_NotTried>
+	<!-- EN: Head Recoil (0 = None) -->
+	<GR_HeadLabel>Отдача головы (0 = нет)</GR_HeadLabel>
+	<!-- EN: Head Recoil - Auto: {0} -->
+	<GR_HeadManual>Отдача головы — авто: {0}</GR_HeadManual>
+	<!-- EN: Click a heavy weapon to select it automatically. -->
+	<GR_HeavyAutoSelectTip>Нажмите на тяжёлое оружие, чтобы выбрать его автоматически.</GR_HeavyAutoSelectTip>
+	<!-- EN: Heavy Custom Classes -->
+	<GR_HeavyCustomClassManagement>Пользовательские классы тяжёлого оружия</GR_HeavyCustomClassManagement>
+	<!-- EN: Default body recoil style (operator pawn recoil) -->
+	<GR_HeavyDefaultStyle>Стандартный стиль отдачи тела (отдача пешки-оператора)</GR_HeavyDefaultStyle>
+	<!-- EN: SMYH per-weapon hand settings -->
+	<GR_HeavyHandsTitle>Настройки рук SMYH для каждого тяжёлого оружия</GR_HeavyHandsTitle>
+	<!-- EN: Use hands for this heavy weapon -->
+	<GR_HeavyHandsToggle>Использовать руки для этого тяжёлого оружия</GR_HeavyHandsToggle>
+	<!-- EN: Heavy Weapons Recoil Settings -->
+	<GR_HeavyWeaponRecoilGroup>Настройки отдачи тяжёлого оружия</GR_HeavyWeaponRecoilGroup>
+	<!-- EN: Adjusts the recoil of the heavy weapon and the force transferred to its operator. -->
+	<GR_HeavyWeaponRecoilTip>Настраивает отдачу тяжёлого оружия и силу, передаваемую его оператору.</GR_HeavyWeaponRecoilTip>
+	<!-- EN: Enable All Holsters -->
+	<GR_HolsterAllEnable>Включить все кобуры</GR_HolsterAllEnable>
+	<!-- EN: Apply -->
+	<GR_HolsterApplyPreset>Применить</GR_HolsterApplyPreset>
+	<!-- EN: Apply ▼ -->
+	<GR_HolsterApplyPresetLabel>Применить ▼</GR_HolsterApplyPresetLabel>
+	<!-- EN: Fat -->
+	<GR_HolsterBodyFat>Толстый</GR_HolsterBodyFat>
+	<!-- EN: Female -->
+	<GR_HolsterBodyFemale>Женский</GR_HolsterBodyFemale>
+	<!-- EN: Hulk -->
+	<GR_HolsterBodyHulk>Громила</GR_HolsterBodyHulk>
+	<!-- EN: Male -->
+	<GR_HolsterBodyMale>Мужской</GR_HolsterBodyMale>
+	<!-- EN: Thin -->
+	<GR_HolsterBodyThin>Худой</GR_HolsterBodyThin>
+	<!-- EN: Copied the holster position values for the {0} body type. -->
+	<GR_HolsterBodyTypeCopied>Позиции кобуры для типа тела {0} скопированы.</GR_HolsterBodyTypeCopied>
+	<!-- EN: Pasted the holster position values for the {0} body type. -->
+	<GR_HolsterBodyTypePasted>Позиции кобуры для типа тела {0} вставлены.</GR_HolsterBodyTypePasted>
+	<!-- EN: The holster position values for {0} of this body type have been applied to other body types whose values have not yet been saved. -->
+	<GR_HolsterBodyTypesUpdated>Позиции кобуры для {0} этого типа тела применены к другим типам тела, значения которых ещё не сохранены.</GR_HolsterBodyTypesUpdated>
+	<!-- EN: Cancel -->
+	<GR_HolsterCancel>Отмена</GR_HolsterCancel>
+	<!-- EN: All five body-type holster positions for {0} are now the latest default for its ranged weapon class. -->
+	<GR_HolsterClassPresetUpdated>Все пять позиций кобуры по типам тела для {0} теперь являются новейшим вариантом по умолчанию для его класса дальнобойного оружия.</GR_HolsterClassPresetUpdated>
+	<!-- EN: Copy -->
+	<GR_HolsterCopyBodyType>Копировать</GR_HolsterCopyBodyType>
+	<!-- EN: Delete -->
+	<GR_HolsterDeletePreset>Удалить</GR_HolsterDeletePreset>
+	<!-- EN: Delete the '{0}' preset? -->
+	<GR_HolsterDeletePresetConfirm>Удалить пресет «{0}»?</GR_HolsterDeletePresetConfirm>
+	<!-- EN: Dummy -->
+	<GR_HolsterDummyBody>Манекен</GR_HolsterDummyBody>
+	<!-- EN: Enable All -->
+	<GR_HolsterEnableAll>Включить все</GR_HolsterEnableAll>
+	<!-- EN: Enable Per Weapon -->
+	<GR_HolsterEnableChecked>Включить для каждого оружия</GR_HolsterEnableChecked>
+	<!-- EN: Flip Horizontally -->
+	<GR_HolsterFlipTexture>Отразить по горизонтали</GR_HolsterFlipTexture>
+	<!-- EN: Show Indoors -->
+	<GR_HolsterIndoors>Показывать в помещении</GR_HolsterIndoors>
+	<!-- EN: Draw Layer: Behind Pawn -->
+	<GR_HolsterLayerBack>Слой отрисовки: за пешкой</GR_HolsterLayerBack>
+	<!-- EN: Draw Layer: In Front of Pawn -->
+	<GR_HolsterLayerFront>Слой отрисовки: перед пешкой</GR_HolsterLayerFront>
+	<!-- EN: Manage -->
+	<GR_HolsterManagePresets>Управлять</GR_HolsterManagePresets>
+	<!-- EN: Melee Weapons -->
+	<GR_HolsterMeleeGroup>Оружие ближнего боя</GR_HolsterMeleeGroup>
+	<!-- EN: No body type information -->
+	<GR_HolsterNoBodyType>Сведения о типе тела отсутствуют</GR_HolsterNoBodyType>
+	<!-- EN: No colonists with this body type. -->
+	<GR_HolsterNoBodyTypePawns>Нет колонистов с этим типом тела.</GR_HolsterNoBodyTypePawns>
+	<!-- EN: No saved presets. -->
+	<GR_HolsterNoPresets>Сохранённых пресетов нет.</GR_HolsterNoPresets>
+	<!-- EN: Paste -->
+	<GR_HolsterPasteBodyType>Вставить</GR_HolsterPasteBodyType>
+	<!-- EN: Personal -->
+	<GR_HolsterPersonalPreset>Личный</GR_HolsterPersonalPreset>
+	<!-- EN: Unable to load colonist portrait. -->
+	<GR_HolsterPortraitUnavailable>Не удалось загрузить портрет колониста.</GR_HolsterPortraitUnavailable>
+	<!-- EN: Holster positions saved. -->
+	<GR_HolsterPositionSaved>Позиции кобуры сохранены.</GR_HolsterPositionSaved>
+	<!-- EN: Holster position {0} applied -->
+	<GR_HolsterPresetApplied>Позиция кобуры {0} применена</GR_HolsterPresetApplied>
+	<!-- EN: Bow -->
+	<GR_HolsterPresetBow>Лук</GR_HolsterPresetBow>
+	<!-- EN: Weapon Type: {0} -->
+	<GR_HolsterPresetButton>Тип оружия: {0}</GR_HolsterPresetButton>
+	<!-- EN: ChargeRifle -->
+	<GR_HolsterPresetChargeRifle>ChargeRifle</GR_HolsterPresetChargeRifle>
+	<!-- EN: Crossbow -->
+	<GR_HolsterPresetCrossBow>Арбалет</GR_HolsterPresetCrossBow>
+	<!-- EN: LongBow -->
+	<GR_HolsterPresetLongBow>Длинный лук</GR_HolsterPresetLongBow>
+	<!-- EN: Minigun -->
+	<GR_HolsterPresetMinigun>Миниган</GR_HolsterPresetMinigun>
+	<!-- EN: Enter a preset name. -->
+	<GR_HolsterPresetNameEmpty>Введите название пресета.</GR_HolsterPresetNameEmpty>
+	<!-- EN: A preset with this name already exists. -->
+	<GR_HolsterPresetNameExists>Пресет с таким названием уже существует.</GR_HolsterPresetNameExists>
+	<!-- EN: One-Hand · Back -->
+	<GR_HolsterPresetOneHandBack>Одноручное · Спина</GR_HolsterPresetOneHandBack>
+	<!-- EN: One-Hand · Waist -->
+	<GR_HolsterPresetOneHandWaist>Одноручное · Пояс</GR_HolsterPresetOneHandWaist>
+	<!-- EN: Pistol -->
+	<GR_HolsterPresetPistol>Пистолет</GR_HolsterPresetPistol>
+	<!-- EN: RangedOther -->
+	<GR_HolsterPresetRangedOther>Прочее дальнобойное</GR_HolsterPresetRangedOther>
+	<!-- EN: Rifle -->
+	<GR_HolsterPresetRifle>Винтовка</GR_HolsterPresetRifle>
+	<!-- EN: SMG -->
+	<GR_HolsterPresetSMG>SMG</GR_HolsterPresetSMG>
+	<!-- EN: Holster preset saved. -->
+	<GR_HolsterPresetSaved>Пресет кобуры сохранён.</GR_HolsterPresetSaved>
+	<!-- EN: [Holster Preset Settings] -->
+	<GR_HolsterPresetSettingsTitle>[Настройки пресета кобуры]</GR_HolsterPresetSettingsTitle>
+	<!-- EN: Shield · Back -->
+	<GR_HolsterPresetShieldBack>Щит · Спина</GR_HolsterPresetShieldBack>
+	<!-- EN: Shotgun -->
+	<GR_HolsterPresetShotgun>Дробовик</GR_HolsterPresetShotgun>
+	<!-- EN: SniperRifle -->
+	<GR_HolsterPresetSniperRifle>SniperRifle</GR_HolsterPresetSniperRifle>
+	<!-- EN: Spear · Back -->
+	<GR_HolsterPresetSpearBack>Копьё · Спина</GR_HolsterPresetSpearBack>
+	<!-- EN: Thrown -->
+	<GR_HolsterPresetThrown>Метательное</GR_HolsterPresetThrown>
+	<!-- EN: Two-Hand · Back -->
+	<GR_HolsterPresetTwoHandBack>Двуручное · Спина</GR_HolsterPresetTwoHandBack>
+	<!-- EN: [Custom Presets] -->
+	<GR_HolsterPresetsHeader>[Пользовательские пресеты]</GR_HolsterPresetsHeader>
+	<!-- EN: Ranged Weapons -->
+	<GR_HolsterRangedGroup>Дальнобойное оружие</GR_HolsterRangedGroup>
+	<!-- EN: Confirm -->
+	<GR_HolsterRenameConfirm>Подтвердить</GR_HolsterRenameConfirm>
+	<!-- EN: Rename -->
+	<GR_HolsterRenamePreset>Переименовать</GR_HolsterRenamePreset>
+	<!-- EN: Reset Position -->
+	<GR_HolsterResetPose>Сбросить позицию</GR_HolsterResetPose>
+	<!-- EN: Save -->
+	<GR_HolsterSaveBodyType>Сохранить</GR_HolsterSaveBodyType>
+	<!-- EN: Save -->
+	<GR_HolsterSavePreset>Сохранить</GR_HolsterSavePreset>
+	<!-- EN: Save Holster Preset -->
+	<GR_HolsterSavePresetHeading>Сохранить пресет кобуры</GR_HolsterSavePresetHeading>
+	<!-- EN: Select a weapon or shield to edit. -->
+	<GR_HolsterSelectItem>Выберите оружие или щит для редактирования.</GR_HolsterSelectItem>
+	<!-- EN: Select Preset -->
+	<GR_HolsterSelectPreset>Выбрать пресет</GR_HolsterSelectPreset>
+	<!-- EN: Select a weapon to edit. -->
+	<GR_HolsterSelectWeapon>Выберите оружие для редактирования.</GR_HolsterSelectWeapon>
+	<!-- EN: [Holster Settings] -->
+	<GR_HolsterSettingsTitle>[Настройки кобуры]</GR_HolsterSettingsTitle>
+	<!-- EN: All Pawns -->
+	<GR_HolsterTargetAllPawns>Все пешки</GR_HolsterTargetAllPawns>
+	<!-- EN: Colonists Only -->
+	<GR_HolsterTargetColonists>Только колонисты</GR_HolsterTargetColonists>
+	<!-- EN: Use Dummy -->
+	<GR_HolsterUseDummyBody>Использовать манекен</GR_HolsterUseDummyBody>
+	<!-- EN: Use Global Settings -->
+	<GR_HolsterUseGlobalOptions>Использовать глобальные настройки</GR_HolsterUseGlobalOptions>
+	<!-- EN: Enable {0} -->
+	<GR_HolsterWeaponEnabled>Включить {0}</GR_HolsterWeaponEnabled>
+	<!-- EN: Enable Holster Item Inertia (Adds Sway While Walking) -->
+	<GR_HolsterWeaponInertia>Включить инерцию предмета в кобуре (добавляет качание при ходьбе)</GR_HolsterWeaponInertia>
+	<!-- EN: Per-Weapon Settings -->
+	<GR_HolsterWeaponOptions>Настройки для каждого оружия</GR_HolsterWeaponOptions>
+	<!-- EN: [Per-Weapon Settings] -->
+	<GR_HolsterWeaponSettingsHeader>[Настройки для каждого оружия]</GR_HolsterWeaponSettingsHeader>
+	<!-- EN: Body Types -->
+	<GR_HumanBodyTypeButton>Типы тела</GR_HumanBodyTypeButton>
+	<!-- EN: Fat -->
+	<GR_HumanBodyTypeFat>Толстый</GR_HumanBodyTypeFat>
+	<!-- EN: Female -->
+	<GR_HumanBodyTypeFemale>Женский</GR_HumanBodyTypeFemale>
+	<!-- EN: Hulk -->
+	<GR_HumanBodyTypeHulk>Громила</GR_HumanBodyTypeHulk>
+	<!-- EN: Male -->
+	<GR_HumanBodyTypeMale>Мужской</GR_HumanBodyTypeMale>
+	<!-- EN: Per Body Type -->
+	<GR_HumanBodyTypeOnly>По типу тела</GR_HumanBodyTypeOnly>
+	<!-- EN: Thin -->
+	<GR_HumanBodyTypeThin>Худой</GR_HumanBodyTypeThin>
+	<!-- EN: Weapon Pushback (0 = None) -->
+	<GR_KickLabel>Толчок оружия (0 = нет)</GR_KickLabel>
+	<!-- EN: Kick - Auto: {0} -->
+	<GR_KickManual>Толчок — авто: {0}</GR_KickManual>
+	<!-- EN: Show button on main toolbar -->
+	<GR_MainButtonOption>Показывать кнопку на главной панели инструментов</GR_MainButtonOption>
+	<!-- EN: Manual -->
+	<GR_Manual>Вручную</GR_Manual>
+	<!-- EN: Enable Mod -->
+	<GR_ModEnabled>Включить мод</GR_ModEnabled>
+	<!-- EN: No -->
+	<GR_No>Нет</GR_No>
+	<!-- EN: Class ({0}) uses bow or throwing animations, so body recoil templates do not apply. Manual values below only affect the recoil spring. -->
+	<GR_NoTemplate>Класс ({0}) использует анимации лука или метания, поэтому шаблоны отдачи тела не применяются. Ручные значения ниже влияют только на пружину отдачи.</GR_NoTemplate>
+	<!-- EN: Opens in a separate, resizable window. Drag to move or resize the corners. -->
+	<GR_OpenHint>Открывается в отдельном окне с изменением размера. Перетаскивайте, чтобы переместить окно или изменить его размер за углы.</GR_OpenHint>
+	<!-- EN: Open Settings -->
+	<GR_OpenWindow>Открыть настройки</GR_OpenWindow>
+	<!-- EN: Body -->
+	<GR_PawnColBody>Тело</GR_PawnColBody>
+	<!-- EN: Enabled -->
+	<GR_PawnColEnabled>Включено</GR_PawnColEnabled>
+	<!-- EN: Race -->
+	<GR_PawnColRace>Раса</GR_PawnColRace>
+	<!-- EN: Apply Recoil -->
+	<GR_PawnColRecoil>Применять отдачу</GR_PawnColRecoil>
+	<!-- EN: Use -->
+	<GR_PawnColUse>Использовать</GR_PawnColUse>
+	<!-- EN: Walk -->
+	<GR_PawnColWalk>Ходьба</GR_PawnColWalk>
+	<!-- EN: Weapon -->
+	<GR_PawnColWeapon>Оружие</GR_PawnColWeapon>
+	<!-- EN: Click a category to expand its races. Search expands matching categories. Recoil and walking animations can be enabled separately. Weapon and body recoil multipliers can also be adjusted separately. -->
+	<GR_PawnExclusionHint>Нажмите на категорию, чтобы развернуть её расы. Поиск раскрывает подходящие категории. Анимации отдачи и ходьбы можно включать раздельно. Множители отдачи оружия и тела также можно настраивать раздельно.</GR_PawnExclusionHint>
+	<!-- EN: Search Races -->
+	<GR_PawnExclusionSearch>Поиск рас</GR_PawnExclusionSearch>
+	<!-- EN: Excluded Races: {0}  ▼ -->
+	<GR_PawnExclusions>Исключённые расы: {0}  ▼</GR_PawnExclusions>
+	<!-- EN: Animals -->
+	<GR_PawnRaceCategory_Animals>Животные</GR_PawnRaceCategory_Animals>
+	<!-- EN: Humanoids -->
+	<GR_PawnRaceCategory_Humanoids>Гуманоиды</GR_PawnRaceCategory_Humanoids>
+	<!-- EN: Mechanoids -->
+	<GR_PawnRaceCategory_Mechanoids>Механоиды</GR_PawnRaceCategory_Mechanoids>
+	<!-- EN: Other -->
+	<GR_PawnRaceCategory_Other>Прочее</GR_PawnRaceCategory_Other>
+	<!-- EN: Weapon X Position -->
+	<GR_PosXLabel>Позиция оружия по X</GR_PosXLabel>
+	<!-- EN: Weapon X Position - Auto: {0} -->
+	<GR_PosXManual>Позиция оружия по X — авто: {0}</GR_PosXManual>
+	<!-- EN: Adjust Gun Y Position (while the pawn is facing East) -->
+	<GR_PosYEastLabel>Настроить позицию оружия по Y (пешка смотрит на восток)</GR_PosYEastLabel>
+	<!-- EN: Weapon Y Position - Auto: {0} -->
+	<GR_PosYManual>Позиция оружия по Y — авто: {0}</GR_PosYManual>
+	<!-- EN: Adjust Gun Y Position (while the pawn is facing North) -->
+	<GR_PosYNorthLabel>Настроить позицию оружия по Y (пешка смотрит на север)</GR_PosYNorthLabel>
+	<!-- EN: Adjust Gun Y Position (while the pawn is facing South) -->
+	<GR_PosYSouthLabel>Настроить позицию оружия по Y (пешка смотрит на юг)</GR_PosYSouthLabel>
+	<!-- EN: Adjust Gun Y Position (while the pawn is facing West) -->
+	<GR_PosYWestLabel>Настроить позицию оружия по Y (пешка смотрит на запад)</GR_PosYWestLabel>
+	<!-- EN: Reset to 0 -->
+	<GR_PosYZero>Сбросить в 0</GR_PosYZero>
+	<!-- EN: Enable Ranged Recoil -->
+	<GR_RangedEnabled>Включить отдачу дальнобойного оружия</GR_RangedEnabled>
+	<!-- EN: Global Settings -->
+	<GR_RecoilGlobalSettings>Глобальные настройки</GR_RecoilGlobalSettings>
+	<!-- EN: Per-Weapon Settings -->
+	<GR_RecoilPerWeaponSettings>Настройки для каждого оружия</GR_RecoilPerWeaponSettings>
+	<!-- EN: {0} Settings -->
+	<GR_RecoilWeaponSettingsHeader>Настройки {0}</GR_RecoilWeaponSettingsHeader>
+	<!-- EN: Reset to Auto -->
+	<GR_ResetAuto>Сбросить в авто</GR_ResetAuto>
+	<!-- EN: Residual Recoil (0 = None) -->
+	<GR_ResidualLabel>Остаточная отдача (0 = нет)</GR_ResidualLabel>
+	<!-- EN: Residual Recoil (Sniper) - Auto: {0} -->
+	<GR_ResidualManual>Остаточная отдача (снайперская) — авто: {0}</GR_ResidualManual>
+	<!-- EN: Muzzle Rise (0 = None) -->
+	<GR_RiseLabel>Подброс дульного среза (0 = нет)</GR_RiseLabel>
+	<!-- EN: Rise - Auto: {0}° -->
+	<GR_RiseManual>Подброс — авто: {0}°</GR_RiseManual>
+	<!-- EN: Weapon Rotation -->
+	<GR_RotationLabel>Поворот оружия</GR_RotationLabel>
+	<!-- EN: Weapon Rotation - Auto: 0° -->
+	<GR_RotationManual>Поворот оружия — авто: 0°</GR_RotationManual>
+	<!-- EN: Select a weapon on the left. Green = custom values, White = automatic values. -->
+	<GR_SelectHint>Выберите оружие слева. Зелёный = пользовательские значения, белый = автоматические значения.</GR_SelectHint>
+	<!-- EN: Select a weapon from the left panel. -->
+	<GR_SelectLeft>Выберите оружие в левой панели.</GR_SelectLeft>
+	<!-- EN: Reduce Recoil with Shooting Skill -->
+	<GR_ShootingSkillRecoilOption>Уменьшать отдачу с навыком стрельбы</GR_ShootingSkillRecoilOption>
+	<!-- EN: Starting at level 11, weapon and body recoil decrease by 4% per level, up to 40% at level 20. A fun progression bonus for your pawns. -->
+	<GR_ShootingSkillRecoilTip>Начиная с уровня 11 отдача оружия и тела уменьшается на 4% за уровень, до 40% на уровне 20. Приятный бонус прогрессии для ваших пешек.</GR_ShootingSkillRecoilTip>
+	<!-- EN: SMYH Discovery Error: {0} -->
+	<GR_Smyh_DiscoverError>Ошибка обнаружения SMYH: {0}</GR_Smyh_DiscoverError>
+	<!-- EN: drawWeaponOptions method -->
+	<GR_Smyh_MissingDrawMethod>Метод drawWeaponOptions</GR_Smyh_MissingDrawMethod>
+	<!-- EN: ShowMeYourHandsMod class -->
+	<GR_Smyh_MissingModClass>Класс ShowMeYourHandsMod</GR_Smyh_MissingModClass>
+	<!-- EN: SelectedDef property -->
+	<GR_Smyh_MissingSelectedDef>Свойство SelectedDef</GR_Smyh_MissingSelectedDef>
+	<!-- EN: Not found: {0} -->
+	<GR_Smyh_NotFound>Не найдено: {0}</GR_Smyh_NotFound>
+	<!-- EN: Show Me Your Hands is not loaded. -->
+	<GR_Smyh_NotLoaded>Мод Show Me Your Hands не загружен.</GR_Smyh_NotLoaded>
+	<!-- EN: Related methods in SMYH Mod class: {0} -->
+	<GR_Smyh_RelatedMethods>Связанные методы в классе мода SMYH: {0}</GR_Smyh_RelatedMethods>
+	<!-- EN: Stopped due to a runtime error (check the log). Error: {0} -->
+	<GR_Smyh_RuntimeError>Остановлено из-за ошибки выполнения (проверьте журнал). Ошибка: {0}</GR_Smyh_RuntimeError>
+	<!-- EN: SMYH Package: {0} | Mod Class: {1} | HandDrawer: {2} | Main: {3} -->
+	<GR_Smyh_Summary>Пакет SMYH: {0} | Класс мода: {1} | HandDrawer: {2} | Main: {3}</GR_Smyh_Summary>
+	<!-- EN: Weapon Source: {0}  ▼ -->
+	<GR_SourceButton>Источник оружия: {0}  ▼</GR_SourceButton>
+	<!-- EN: Shots: {0} | Interval: {1} ticks | Aim: {2}s | Cooldown: {3} ticks -->
+	<GR_Stats>Выстрелов: {0} | Интервал: {1} тиков | Прицеливание: {2} с | Перезарядка: {3} тиков</GR_Stats>
+	<!-- EN: Standard -->
+	<GR_Style0>Стандартный</GR_Style0>
+	<!-- EN: Exag. A -->
+	<GR_Style1>Увеличенный A</GR_Style1>
+	<!-- EN: Exag. B -->
+	<GR_Style2>Увеличенный B</GR_Style2>
+	<!-- EN: Tactical -->
+	<GR_Style3>Тактический</GR_Style3>
+	<!-- EN: Body Style - Auto: {0} (Default) -->
+	<GR_StyleManual>Стиль тела — авто: {0} (по умолчанию)</GR_StyleManual>
+	<!-- EN: Exaggerated A: Compression-based recoil -->
+	<GR_StyleTip1>Увеличенный A: отдача со сжатием</GR_StyleTip1>
+	<!-- EN: Exaggerated B: Stretch-based recoil -->
+	<GR_StyleTip2>Увеличенный B: отдача с растяжением</GR_StyleTip2>
+	<!-- EN: Tactical: Subtle, controlled recoil -->
+	<GR_StyleTip3>Тактический: сдержанная, контролируемая отдача</GR_StyleTip3>
+	<!-- EN: Docked Layout -->
+	<GR_SwitchDocked>Закреплённая раскладка</GR_SwitchDocked>
+	<!-- EN: Docked Layout: The weapon list stays on the left and details on the right, leaving the center free for gameplay. Click again to return to the unified window. -->
+	<GR_SwitchTip>Закреплённая раскладка: список оружия остаётся слева, а детали справа, центр остаётся свободным для игры. Нажмите ещё раз, чтобы вернуться к единому окну.</GR_SwitchTip>
+	<!-- EN: Unified Layout -->
+	<GR_SwitchUnified>Единое окно</GR_SwitchUnified>
+	<!-- EN: Casing Settings -->
+	<GR_TabCasings>Настройки гильз</GR_TabCasings>
+	<!-- EN: Combat -->
+	<GR_TabCombat>Бой</GR_TabCombat>
+	<!-- EN: Hands (SMYH) -->
+	<GR_TabHands>Руки (SMYH)</GR_TabHands>
+	<!-- EN: Hands (SMYH) -->
+	<GR_TabHandsShort>Руки (SMYH)</GR_TabHandsShort>
+	<!-- EN: Holster -->
+	<GR_TabHolster>Кобура</GR_TabHolster>
+	<!-- EN: Muzzle Flash -->
+	<GR_TabMuzzleFlash>Вспышка выстрела</GR_TabMuzzleFlash>
+	<!-- EN: Race Settings -->
+	<GR_TabPawnExclusions>Настройки рас</GR_TabPawnExclusions>
+	<!-- EN: Recoil Settings -->
+	<GR_TabRecoil>Настройки отдачи</GR_TabRecoil>
+	<!-- EN: SQUISHY -->
+	<GR_TitleDrag>SQUISHY</GR_TitleDrag>
+	<!-- EN: Enable turret and mounted gun recoil -->
+	<GR_TurretEnabled>Включить отдачу турелей и стационарных орудий</GR_TurretEnabled>
+	<!-- EN: Turret muzzle flash follows recoil (needs Muzzle Flash) -->
+	<GR_TurretFlashFollow>Вспышка турели следует за отдачей (требуется вспышка выстрела)</GR_TurretFlashFollow>
+	<!-- EN: Pass recoil to the pawn manning a turret -->
+	<GR_TurretOperatorBody>Передавать отдачу пешке за турелью</GR_TurretOperatorBody>
+	<!-- EN: This tab does not apply to turrets. -->
+	<GR_TurretTabNA>Эта вкладка не применяется к турелям.</GR_TurretTabNA>
+	<!-- EN: Enable Walk Animation -->
+	<GR_WalkAnimationEnabled>Включить анимацию ходьбы</GR_WalkAnimationEnabled>
+	<!-- EN: Heavy -->
+	<GR_WeaponCategoryHeavy>Тяжёлое</GR_WeaponCategoryHeavy>
+	<!-- EN: Melee -->
+	<GR_WeaponCategoryMelee>Ближний бой</GR_WeaponCategoryMelee>
+	<!-- EN: Ranged -->
+	<GR_WeaponCategoryRanged>Дальнобойное</GR_WeaponCategoryRanged>
+	<!-- EN: Weapon Position -->
+	<GR_WeaponPositionSettings>Позиция оружия</GR_WeaponPositionSettings>
+	<!-- EN: Weapon Recoil -->
+	<GR_WeaponRecoilGroup>Отдача оружия</GR_WeaponRecoilGroup>
+	<!-- EN: Adjusts weapon pushback and muzzle rise. Kick determines how much force is transferred to the body. -->
+	<GR_WeaponRecoilTip>Настраивает толчок оружия и подброс дульного среза. «Толчок» определяет, какая сила передаётся телу.</GR_WeaponRecoilTip>
+	<!-- EN: Default Window Layout -->
+	<GR_WindowModeHint>Стандартная раскладка окна</GR_WindowModeHint>
+	<!-- EN: Yes -->
+	<GR_Yes>Да</GR_Yes>
+</LanguageData>

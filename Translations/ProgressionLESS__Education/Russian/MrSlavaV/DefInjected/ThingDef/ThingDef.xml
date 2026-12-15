@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: A medical-grade cloth recreation of a baseliner, down to the individual muscles. Students can train their medical skills by performing practice surgeries on it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_Cadaver.description>Медицинский тканевый макет человека, повторяющий даже отдельные мышцы. Ученики могут тренировать медицинские навыки, выполняя на нём учебные операции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_Cadaver.description>
+	<!-- EN: cadaver dummy -->
+	<PE_Cadaver.label>манекен-труп</PE_Cadaver.label>
+	<!-- EN: An automatic bell used to signal the start of classes. More reliable than a regular bell, as it doesn't need to be rung manually.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_ElectricSchoolBell.description>Автоматический колокол, оповещающий о начале занятий. Надёжнее обычного колокола, так как не требует ручного звонка.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_ElectricSchoolBell.description>
+	<!-- EN: electric school bell -->
+	<PE_ElectricSchoolBell.label>электрический школьный колокол</PE_ElectricSchoolBell.label>
+	<!-- EN: A weapon designed purely for education. Its projectiles deal no damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_Gun_AssaultRifleTraining.description>Оружие, предназначенное исключительно для обучения. Его снаряды не наносят урона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_Gun_AssaultRifleTraining.description>
+	<!-- EN: training rifle -->
+	<PE_Gun_AssaultRifleTraining.label>учебная винтовка</PE_Gun_AssaultRifleTraining.label>
+	<!-- EN: barrel -->
+	<PE_Gun_AssaultRifleTraining.tools.barrel.label>ствол</PE_Gun_AssaultRifleTraining.tools.barrel.label>
+	<!-- EN: stock -->
+	<PE_Gun_AssaultRifleTraining.tools.stock.label>приклад</PE_Gun_AssaultRifleTraining.tools.stock.label>
+	<!-- EN: training rifle -->
+	<PE_Gun_AssaultRifleTraining.verbs.Verb_Shoot.label>учебная винтовка</PE_Gun_AssaultRifleTraining.verbs.Verb_Shoot.label>
+	<!-- EN: A weapon designed purely for education. Its projectiles deal no damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_Gun_SpacerTraining.description>Оружие, предназначенное исключительно для обучения. Его снаряды не наносят урона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_Gun_SpacerTraining.description>
+	<!-- EN: training charge rifle -->
+	<PE_Gun_SpacerTraining.label>учебная зарядная винтовка</PE_Gun_SpacerTraining.label>
+	<!-- EN: barrel -->
+	<PE_Gun_SpacerTraining.tools.barrel.label>ствол</PE_Gun_SpacerTraining.tools.barrel.label>
+	<!-- EN: stock -->
+	<PE_Gun_SpacerTraining.tools.stock.label>приклад</PE_Gun_SpacerTraining.tools.stock.label>
+	<!-- EN: training charge rifle -->
+	<PE_Gun_SpacerTraining.verbs.Verb_Shoot.label>учебная зарядная винтовка</PE_Gun_SpacerTraining.verbs.Verb_Shoot.label>
+	<!-- EN: An interactive holographic display. Placing a board marks the area as a classroom, which can then be assigned classes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_HoloEducatorScreen.description>Интерактивный голографический дисплей. Установка доски обозначает область как учебный класс, которому затем можно назначить занятия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_HoloEducatorScreen.description>
+	<!-- EN: holo-educator screen (1x2) -->
+	<PE_HoloEducatorScreen.label>голоэкран для обучения (1x2)</PE_HoloEducatorScreen.label>
+	<!-- EN: A flat stone-like surface for writing on with chalk. Placing a board marks the area as a classroom, which can then be assigned classes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_LargeBlackboard.description>Плоская каменная поверхность для письма мелом. Установка доски обозначает область как учебный класс, которому затем можно назначить занятия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_LargeBlackboard.description>
+	<!-- EN: blackboard (1x3) -->
+	<PE_LargeBlackboard.label>чёрная доска (1x3)</PE_LargeBlackboard.label>
+	<!-- EN: An interactive holographic display. Placing a board marks the area as a classroom, which can then be assigned classes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_LargeHoloEducatorScreen.description>Интерактивный голографический дисплей. Установка доски обозначает область как учебный класс, которому затем можно назначить занятия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_LargeHoloEducatorScreen.description>
+	<!-- EN: holo-educator screen (1x3) -->
+	<PE_LargeHoloEducatorScreen.label>голоэкран для обучения (1x3)</PE_LargeHoloEducatorScreen.label>
+	<!-- EN: A sleek surface for writing on with markers. Placing a board marks the area as a classroom, which can then be assigned classes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_LargeWhiteboard.description>Гладкая поверхность для письма маркерами. Установка доски обозначает область как учебный класс, которому затем можно назначить занятия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_LargeWhiteboard.description>
+	<!-- EN: whiteboard (1x3) -->
+	<PE_LargeWhiteboard.label>белая доска (1x3)</PE_LargeWhiteboard.label>
+	<!-- EN: An ascetic surface for teaching lessons. Placing a board marks the area as a classroom, which can then be assigned classes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_LessonStone.description>Аскетичная поверхность для ведения уроков. Установка доски обозначает область как учебный класс, которому затем можно назначить занятия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_LessonStone.description>
+	<!-- EN: lesson stone -->
+	<PE_LessonStone.label>камень для уроков</PE_LessonStone.label>
+	<!-- EN: A weapon designed purely for education. Its projectiles deal no damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_PracticeShortBow.description>Оружие, предназначенное исключительно для обучения. Его снаряды не наносят урона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_PracticeShortBow.description>
+	<!-- EN: training bow -->
+	<PE_PracticeShortBow.label>учебный лук</PE_PracticeShortBow.label>
+	<!-- EN: limb -->
+	<PE_PracticeShortBow.tools.limb.label>плечо</PE_PracticeShortBow.tools.limb.label>
+	<!-- EN: training bow -->
+	<PE_PracticeShortBow.verbs.Verb_Shoot.label>учебный лук</PE_PracticeShortBow.verbs.Verb_Shoot.label>
+	<!-- EN: A classroom projector that can be linked to a learning board to improve learning effectiveness.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_Projector.description>Классный проектор, который можно подключить к учебной доске, чтобы повысить эффективность обучения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_Projector.description>
+	<!-- EN: projector -->
+	<PE_Projector.label>проектор</PE_Projector.label>
+	<!-- EN: A loud bell used to signal the start of classes. A teacher will manually ring this to call students.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_SchoolBell.description>Громкий колокол, оповещающий о начале занятий. Учитель звонит в него вручную, чтобы позвать учеников.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_SchoolBell.description>
+	<!-- EN: school bell -->
+	<PE_SchoolBell.label>школьный колокол</PE_SchoolBell.label>
+	<!-- EN: A metallic target equipped with a practice rifle. Students can fire at the target to train their shooting skills.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_ShootingTarget.description>Металлическая мишень с учебной винтовкой. Ученики могут стрелять по мишени, чтобы тренировать навыки стрельбы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_ShootingTarget.description>
+	<!-- EN: firearm station -->
+	<PE_ShootingTarget.label>учебный огневой рубеж</PE_ShootingTarget.label>
+	<!-- EN: An uncomfortable desk where students can learn in general classes. Functions at low speed for most lessons.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_StoneSchoolDesk.description>Неудобная парта, за которой ученики могут учиться на общих занятиях. Работает на низкой скорости на большинстве уроков.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_StoneSchoolDesk.description>
+	<!-- EN: rough school desk -->
+	<PE_StoneSchoolDesk.label>грубая школьная парта</PE_StoneSchoolDesk.label>
+	<!-- EN: A plank embedded in the ground, with a dampening rope wrapped around its top half capable of taking direct blows. Can be used to train melee skills in classes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_StrikingBoard.description>Доска, вкопанная в землю, с амортизационной верёвкой вокруг верхней половины, способная выдерживать прямые удары. Можно использовать для тренировки навыков ближнего боя на занятиях.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_StrikingBoard.description>
+	<!-- EN: striking board -->
+	<PE_StrikingBoard.label>ударная доска</PE_StrikingBoard.label>
+	<!-- EN: A touchscreen display table where students can sit and learn in general classes. Interactive examples appear on the screen to help students learn at lightning fast speed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_TouchscreenSchoolDesk.description>Стол с сенсорным дисплеем, за которым ученики могут сидеть и учиться на общих занятиях. Интерактивные примеры на экране помогают ученикам учиться с молниеносной скоростью.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_TouchscreenSchoolDesk.description>
+	<!-- EN: touchscreen school desk -->
+	<PE_TouchscreenSchoolDesk.label>сенсорная школьная парта</PE_TouchscreenSchoolDesk.label>
+	<!-- EN: A quiet, incredibly slow to alert chime used to signal the start of classes. A teacher will manually ring this to call students.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_TribalBell.description>Тихий колокольчик, очень медленно оповещающий о начале занятий. Учитель звонит в него вручную, чтобы позвать учеников.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_TribalBell.description>
+	<!-- EN: class chimes -->
+	<PE_TribalBell.label>колокольчики для занятий</PE_TribalBell.label>
+	<!-- EN: A sleek surface for writing on with markers. Placing a board marks the area as a classroom, which can then be assigned classes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<PE_Whiteboard.description>Гладкая поверхность для письма маркерами. Установка доски обозначает область как учебный класс, которому затем можно назначить занятия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</PE_Whiteboard.description>
+	<!-- EN: whiteboard (1x2) -->
+	<PE_Whiteboard.label>белая доска (1x2)</PE_Whiteboard.label>
+	<!-- EN: A luxuriously comfortable gold bed with safe latticed sides, perfect for a sleepy baby. A high quality crib will make a baby happy. Multiple cribs can be placed in a bedroom without turning it into a barracks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<RoyalCrib.description>Роскошно удобная золотая кроватка с безопасными решётчатыми бортиками, идеально подходящая для сонного младенца. Качественная кроватка сделает младенца счастливым. В спальне можно ставить несколько кроваток, и она не станет бараком.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</RoyalCrib.description>
+	<!-- EN: royal crib -->
+	<RoyalCrib.label>королевская кроватка</RoyalCrib.label>
+	<!-- EN: An unstable weaved bed perfect for a sleepy baby. A high quality crib will make a baby happy. Multiple cribs can be placed in a bedroom without turning it into a barracks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt; -->
+	<TribalCrib.description>Неустойчивая плетёная кроватка, идеально подходящая для сонного младенца. Качественная кроватка сделает младенца счастливым. В спальне можно ставить несколько кроваток, и она не станет бараком.  &lt;i&gt;&lt;color=#66E0E4FF&gt;ProgressionLESS: Education&lt;/color&gt;&lt;/i&gt;</TribalCrib.description>
+	<!-- EN: rough crib -->
+	<TribalCrib.label>грубая кроватка</TribalCrib.label>
+</LanguageData>

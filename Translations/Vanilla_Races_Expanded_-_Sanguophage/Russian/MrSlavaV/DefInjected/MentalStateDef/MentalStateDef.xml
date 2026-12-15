@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Mental state: Hemohunter -->
+	<VRE_Hemohunter.baseInspectLine>Психическое состояние: гемохантер</VRE_Hemohunter.baseInspectLine>
+	<!-- EN: {0} has become a hemohunter!   [PAWN_pronoun] will drain hemogen off of anyone [PAWN_pronoun] sees, until their hemogen rises to a safe level. -->
+	<VRE_Hemohunter.beginLetter>{0} стал гемохантером! [PAWN_pronoun] будет высасывать гемоген у всех, кого [PAWN_pronoun] увидит, пока его гемоген не поднимется до безопасного уровня.</VRE_Hemohunter.beginLetter>
+	<!-- EN: hemohunter -->
+	<VRE_Hemohunter.label>гемохантер</VRE_Hemohunter.label>
+	<!-- EN: {0}'s hemohunter state has come to an end. -->
+	<VRE_Hemohunter.recoveryMessage>Состояние гемохантера у {0} закончилось.</VRE_Hemohunter.recoveryMessage>
+</LanguageData>

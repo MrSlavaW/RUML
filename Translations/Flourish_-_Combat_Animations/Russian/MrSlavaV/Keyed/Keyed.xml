@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Scale casting with psychic power -->
+	<Flourish.AbilityScaling>Масштабировать заклинание с психической силой</Flourish.AbilityScaling>
+	<!-- EN: Bigger casters cast bigger. Motion scales with psychic sensitivity, and — when Psycasts² is installed — with the caster's Enlightenment tier and any active amplification. -->
+	<Flourish.AbilityScalingTip>Большие заклинатели заклинают масштабнее. Движение масштабируется с психической чувствительностью и — когда установлен Psycasts² — с уровнем Просветления заклинателя и любым активным усилением.</Flourish.AbilityScalingTip>
+	<!-- EN: Aim discipline -->
+	<Flourish.AimDiscipline>Дисциплина прицеливания</Flourish.AimDiscipline>
+	<!-- EN: off -->
+	<Flourish.AimDisciplineOff>откл.</Flourish.AimDisciplineOff>
+	<!-- EN: The furthest the weapon may point away from what the pawn is shooting at, while shooting at it.  This only applies while a shot or an aim is actually in progress. Draws, holsters, reloads, weapon checks and every melee animation are free to swing the weapon anywhere, because nothing is being fired.  Lower is stricter. The animations that ship with Flourish are already authored inside 20 degrees, so this changes nothing for them unless you raise it; it is here for animations added by other mods, and for anyone who wants the weapon locked dead on target.  At 0 the guard is off entirely. -->
+	<Flourish.AimDisciplineTip>Максимальное отклонение оружия от того, во что пешка стреляет, пока стреляет. Применяется только во время фактического выстрела или прицеливания. Вынимания, кобуры, перезарядки, проверки оружия и все анимации ближнего боя могут свободно размахивать оружием куда угодно, потому что ничего не стреляет. Чем ниже значение, тем строже. Анимации, поставляемые с Flourish, уже созданы в пределах 20 градусов, поэтому это ничего не меняет для них, пока вы не повысите значение; опция предназначена для анимаций других модов и для тех, кто хочет держать оружие мёртво на цели. При 0 защита отключена полностью.</Flourish.AimDisciplineTip>
+	<!-- EN: Aura brightness -->
+	<Flourish.AuraBrightness>Яркость ауры</Flourish.AuraBrightness>
+	<!-- EN: How bright the auras draw. 100% is the authored look. -->
+	<Flourish.AuraBrightnessTip>Насколько ярко рисуются ауры. 100% — авторский вид.</Flourish.AuraBrightnessTip>
+	<!-- EN: Auras linger through the cooldown -->
+	<Flourish.AuraLinger>Ауры задерживаются сквозь перезарядку</Flourish.AuraLinger>
+	<!-- EN: After the cast, keep a faint aura under the caster that fades as the ability recharges. Off: the aura ends with the release flash. -->
+	<Flourish.AuraLingerTip>После заклинания сохраняйте слабую ауру под заклинателем, которая затухает по мере перезарядки способности. Выкл.: аура заканчивается вспышкой выпуска.</Flourish.AuraLingerTip>
+	<!-- EN: BRRRRRRT! -->
+	<Flourish.Callout.BurstLong>БРРРРТ!</Flourish.Callout.BurstLong>
+	<!-- EN: BRRRRT! -->
+	<Flourish.Callout.BurstShort>БРРТ!</Flourish.Callout.BurstShort>
+	<!-- EN: Covering fire! -->
+	<Flourish.Callout.CoveringFire>Огонь на прикрытие!</Flourish.Callout.CoveringFire>
+	<!-- EN: CRACK -->
+	<Flourish.Callout.Crack>БАХ</Flourish.Callout.Crack>
+	<!-- EN: CRACK! -->
+	<Flourish.Callout.CrackBang>БАХ!</Flourish.Callout.CrackBang>
+	<!-- EN: CRUNCH -->
+	<Flourish.Callout.Crunch>ХРУСТ</Flourish.Callout.Crunch>
+	<!-- EN: Draw! -->
+	<Flourish.Callout.Draw>К оружию!</Flourish.Callout.Draw>
+	<!-- EN: Frag out! -->
+	<Flourish.Callout.FragOut>Граната!</Flourish.Callout.FragOut>
+	<!-- EN: Got ’em. -->
+	<Flourish.Callout.GotEm>Попал.</Flourish.Callout.GotEm>
+	<!-- EN: Perfect. -->
+	<Flourish.Callout.Perfect>Идеально.</Flourish.Callout.Perfect>
+	<!-- EN: Roll! -->
+	<Flourish.Callout.Roll>Кувырок!</Flourish.Callout.Roll>
+	<!-- EN: Take cover! -->
+	<Flourish.Callout.TakeCover>Укрыться!</Flourish.Callout.TakeCover>
+	<!-- EN: YEAAAH! -->
+	<Flourish.Callout.Yeah>ДААА!</Flourish.Callout.Yeah>
+	<!-- EN: Cast wind-up -->
+	<Flourish.CastWindup>Подготовка заклинания</Flourish.CastWindup>
+	<!-- EN: Wind-up length -->
+	<Flourish.CastWindupLength>Длительность разогрева</Flourish.CastWindupLength>
+	<!-- EN: Psycasts normally resolve the instant you click, leaving no time for a casting animation to build. This holds the caster in a real warm-up for a moment so the effect lands on the animation's release beat. It genuinely delays the cast, and — like any warm-up — it can be interrupted, so the cast is lost if the caster is downed or stunned first. Movement abilities are never delayed. -->
+	<Flourish.CastWindupTip>Псикасты обычно срабатывают в момент клика, не оставляя времени для развития анимации заклинания. Это удерживает заклинателя в настоящем разогреве на мгновение, чтобы эффект лёг на момент выпуска анимации. Это действительно задерживает заклинание и — как любой разогрев — может быть прервано, поэтому заклинание теряется, если заклинателя сначала повергнут или оглушат. Способности передвижения никогда не задерживаются.</Flourish.CastWindupTip>
+	<!-- EN: Combat callouts -->
+	<Flourish.CombatText>Боевые выкрики</Flourish.CombatText>
+	<!-- EN: Short shouts and impact words above a pawn's head during animations, such as “Covering fire!” or “CRACK”. Turn this off for a quieter, more grounded look. -->
+	<Flourish.CombatTextTip>Короткие выкрики и слова удара над головой пешки во время анимаций, например «Огонь на прикрытие!» или «БАХ». Отключите это для более спокойного и реалистичного вида.</Flourish.CombatTextTip>
+	<!-- EN: Show callouts alongside Interaction Bubbles -->
+	<Flourish.CombatTextWithBubbles>Показывать выкрики вместе с пузырями взаимодействия</Flourish.CombatTextWithBubbles>
+	<!-- EN: Interaction Bubbles already draws text above pawns, so Flourish hides its callouts to avoid two layers of text competing for the same space. Enable this to show both anyway. -->
+	<Flourish.CombatTextWithBubblesTip>Interaction Bubbles уже рисует текст над пешками, поэтому Flourish скрывает свои выкрики, чтобы два слоя текста не конкурировали за одно место. Включите это, чтобы показывать оба.</Flourish.CombatTextWithBubblesTip>
+	<!-- EN: Log animation triggers (dev mode) -->
+	<Flourish.DebugLogging>Записывать срабатывания анимаций в журнал (режим разработчика)</Flourish.DebugLogging>
+	<!-- EN: Writes a log line every time an animation plays. Only active while RimWorld's development mode is on. -->
+	<Flourish.DebugLoggingTip>Записывает строку журнала каждый раз, когда проигрывается анимация. Активно только при включённом режиме разработчика RimWorld.</Flourish.DebugLoggingTip>
+	<!-- EN: Dismemberment chance -->
+	<Flourish.DismemberChance>Шанс расчленения</Flourish.DismemberChance>
+	<!-- EN: Duel chance -->
+	<Flourish.DuelChance>Шанс дуэли</Flourish.DuelChance>
+	<!-- EN: Ability and psycast animations -->
+	<Flourish.EnableAbilityAnims>Анимации способностей и псикастов</Flourish.EnableAbilityAnims>
+	<!-- EN: Casting animations for abilities and psycasts, chosen by the shape of the cast (channel, conjure, bolt, nova, skip, touch, beam, ward) so they cover every psycast from every Vanilla Psycasts Expanded class automatically. -->
+	<Flourish.EnableAbilityAnimsTip>Анимации заклинаний для способностей и псикастов, выбираемые по форме заклинания (канал, призыв, молния, новая, телепорт, касание, луч, защита), чтобы автоматически охватывали каждый псикаст из каждого класса Vanilla Psycasts Expanded.</Flourish.EnableAbilityAnimsTip>
+	<!-- EN: Combat animations -->
+	<Flourish.EnableAnims>Боевые анимации</Flourish.EnableAnims>
+	<!-- EN: Master toggle for all Flourish combat animations (weapon motion, lunges, recoil, flourishes). Hands and vanilla rendering are unaffected when off. -->
+	<Flourish.EnableAnimsTip>Главный переключатель всех боевых анимаций Flourish (движение оружия, выпады, отдача, эффектные движения). Когда отключено, руки и ванильный рендер не затрагиваются.</Flourish.EnableAnimsTip>
+	<!-- EN: Caster auras -->
+	<Flourish.EnableAuras>Ауры заклинателей</Flourish.EnableAuras>
+	<!-- EN: A ring of light forms under a psycaster while a cast charges, flashes when it fires and lingers faintly while the ability recharges. Drawn beneath the pawn; needs ground effects on. -->
+	<Flourish.EnableAurasTip>Кольцо света образуется под псикастером, пока заклинание заряжается, вспыхивает при срабатывании и слабо задерживается, пока способность перезаряжается. Рисуется под пешкой; требует включённых наземных эффектов.</Flourish.EnableAurasTip>
+	<!-- EN: Body lean and squash -->
+	<Flourish.EnableBodyMotion>Наклон и сжатие тела</Flourish.EnableBodyMotion>
+	<!-- EN: Pawns lean into swings and compress on heavy impacts. Turn off if body motion looks wrong with other rendering mods. -->
+	<Flourish.EnableBodyMotionTip>Пешки наклоняются в удары и сжимаются при тяжёлых попаданиях. Отключите, если движение тела выглядит неправильно с другими модами рендера.</Flourish.EnableBodyMotionTip>
+	<!-- EN: Duel sequences -->
+	<Flourish.EnableDuels>Дуэльные последовательности</Flourish.EnableDuels>
+	<!-- EN: Two melee fighters who keep trading blows can break into a short choreographed duel exchange. Purely cosmetic — no extra damage is dealt, and normal combat resumes immediately afterwards. -->
+	<Flourish.EnableDuelsTip>Два бойца ближнего боя, продолжающие обмениваться ударами, могут перейти в короткий хореографированный дуэльный обмен. Чисто косметически — дополнительного урона не наносится, и обычный бой сразу продолжается после этого.</Flourish.EnableDuelsTip>
+	<!-- EN: Cinematic executions -->
+	<Flourish.EnableExecutions>Кинематографичные казни</Flourish.EnableExecutions>
+	<!-- EN: Melee strikes against weakened hostiles (below 15% health, or downed) can become choreographed execution animations with a scripted killing blow. Never triggers on prisoners, slaves or pets. Disabled automatically when Melee Animation is loaded. -->
+	<Flourish.EnableExecutionsTip>Удары в ближнем бою по ослабленным врагам (здоровье ниже 15% или поверженным) могут становиться хореографированными анимациями казни со сценарийным смертельным ударом. Никогда не срабатывает на пленниках, рабах или питомцах. Автоматически отключается при загруженном Melee Animation.</Flourish.EnableExecutionsTip>
+	<!-- EN: Hit reactions -->
+	<Flourish.EnableFlinch>Реакции на попадание</Flourish.EnableFlinch>
+	<!-- EN: Pawns visibly stagger when taking damage. -->
+	<Flourish.EnableFlinchTip>Пешки заметно пошатываются при получении урона.</Flourish.EnableFlinchTip>
+	<!-- EN: Fallback hands (no Show Me Your Hands) -->
+	<Flourish.EnableHands>Запасные руки (без Show Me Your Hands)</Flourish.EnableHands>
+	<!-- EN: Show Me Your Hands is the recommended hands provider — its hands automatically follow Flourish animations. This simple fallback hand layer is only for mod lists without it, and is always disabled while Show Me Your Hands is loaded. -->
+	<Flourish.EnableHandsTip>Рекомендуемый поставщик рук — Show Me Your Hands: его руки автоматически следуют за анимациями Flourish. Этот простой запасной слой рук предназначен только для списков модов без него и всегда отключён, пока загружен Show Me Your Hands.</Flourish.EnableHandsTip>
+	<!-- EN: Camera shake -->
+	<Flourish.EnableShake>Тряска камеры</Flourish.EnableShake>
+	<!-- EN: Animation beats (recoil, clashes, finishers, near misses) nudge the camera. Disable for a perfectly still camera, or tune the intensity below. -->
+	<Flourish.EnableShakeTip>Биты анимаций (отдача, столкновения, добивания, промахи в упор) подталкивают камеру. Отключите для полностью неподвижной камеры или настройте интенсивность ниже.</Flourish.EnableShakeTip>
+	<!-- EN: Execution chance -->
+	<Flourish.ExecutionChance>Шанс казни</Flourish.ExecutionChance>
+	<!-- EN: Blood splashes -->
+	<Flourish.GoreBlood>Брызги крови</Flourish.GoreBlood>
+	<!-- EN: Blood and dismemberment -->
+	<Flourish.GoreDismember>Кровь и расчленение</Flourish.GoreDismember>
+	<!-- EN: Gore -->
+	<Flourish.GoreLevel>Жестокость</Flourish.GoreLevel>
+	<!-- EN: None -->
+	<Flourish.GoreNone>Нет</Flourish.GoreNone>
+	<!-- EN: Ground effects -->
+	<Flourish.GroundEffects>Наземные эффекты</Flourish.GroundEffects>
+	<!-- EN: Shock rings under heavy impacts and rune circles under psycasters. These draw beneath the pawns and linger slightly, so turn them off if they feel like clutter during busy fights. Overhead effects such as muzzle flashes, swing arcs and cast auras are unaffected. -->
+	<Flourish.GroundEffectsTip>Ударные кольца под тяжёлыми попаданиями и рунные круги под псикастерами. Они рисуются под пешками и задерживаются ненадолго, поэтому отключите их, если они кажутся лишними в насыщенных боях. Верхние эффекты, такие как вспышки выстрелов, дуги размахов и ауры заклинаний, не затрагиваются.</Flourish.GroundEffectsTip>
+	<!-- EN: Heavy hit threshold -->
+	<Flourish.HeavyHit>Порог тяжёлого попадания</Flourish.HeavyHit>
+	<!-- EN: Damage (before armour) at or above this plays the full heavy-hit reaction. Lighter hits play a small flinch. -->
+	<Flourish.HeavyHitTip>Урон (до брони), равный этому значению или выше, проигрывает полную реакцию на тяжёлое попадание. Более лёгкие попадания проигрывают небольшое вздрагивание.</Flourish.HeavyHitTip>
+	<!-- EN: IMPACT reactions -->
+	<Flourish.ImpactReactions>Реакции IMPACT</Flourish.ImpactReactions>
+	<!-- EN: Animates what IMPACT - Combat Overhaul adds to a fight: rounds pinging off armour, blunted and cracked plates, rounds through gaps and cover, staggers, vital criticals, concussions, the dead man's surge, diving prone and clearing a jam. While this and Hit reactions are on, IMPACT's own small flinch steps aside so a pawn never jolts twice. IMPACT's sparks and combat text are unaffected. -->
+	<Flourish.ImpactReactionsTip>Анимирует то, что IMPACT - Combat Overhaul добавляет в бой: попадания пуль по броне с отскоком, сглаженные и потрескавшиеся пластины, пули сквозь щели и укрытия, пошатывания, критические ранения жизненно важных органов, контузии, посмертный рывок, ныряние плашмя и устранение заклинивания. Пока включены и эта опция, и реакции на попадание, собственное небольшое вздрагивание IMPACT уступает место, чтобы пешка никогда не дёргалась дважды. Искры и боевой текст IMPACT не затрагиваются.</Flourish.ImpactReactionsTip>
+	<!-- EN: Camera shake — impacts and finishers -->
+	<Flourish.ImpactShake>Тряска камеры — удары и добивания</Flourish.ImpactShake>
+	<!-- EN: Name labels follow animation -->
+	<Flourish.LabelsFollow>Имена следуют за анимацией</Flourish.LabelsFollow>
+	<!-- EN: Keeps a pawn's name label attached to them while an animation moves them. With this off, labels stay at the pawn's true tile position (vanilla behaviour) and a pawn mid-lunge will appear to slide out from under their own name. -->
+	<Flourish.LabelsFollowTip>Сохраняет табличку с именем пешки при ней, пока анимация её двигает. Если отключено, таблички остаются на истинной позиции пешки на клетке (ванильное поведение), и пешка в выпаде будет казаться скользящей из-под собственного имени.</Flourish.LabelsFollowTip>
+	<!-- EN: Muzzle fx on the barrel tip -->
+	<Flourish.MuzzleAnchor>Эффекты дульного среза на кончике ствола</Flourish.MuzzleAnchor>
+	<!-- EN: Puts the muzzle bloom, the flash and the start of the tracer on the end of the barrel of the gun as it is drawn, for any weapon from any mod: the tip is read from the weapon's sprite once and follows the gun through recoil. Turn it off if a weapon pack's art puts the flash somewhere odd; the effects then use a fixed distance in front of the pawn for each weapon type. -->
+	<Flourish.MuzzleAnchorTip>Помещает свечение дульного среза, вспышку и начало трассы на конец ствола оружия в том виде, как оно отрисовано, для любого оружия из любого мода: кончик читается из спрайта оружия один раз и следует за оружием сквозь отдачу. Отключите, если графика оружейного пака помещает вспышку в странное место; эффекты тогда используют фиксированное расстояние перед пешкой для каждого типа оружия.</Flourish.MuzzleAnchorTip>
+	<!-- EN: Muzzle flash -->
+	<Flourish.MuzzleFlash>Вспышка выстрела</Flourish.MuzzleFlash>
+	<!-- EN: The bloom and flash Flourish draws at the barrel on every round. Turn it off if you find a flash per round too much or run another muzzle-flash mod. The game's own small shot flash still plays. Bows and thrown weapons never get one. -->
+	<Flourish.MuzzleFlashTip>Свечение и вспышка, которые Flourish рисует у ствола на каждый выстрел. Отключите, если вспышка на каждый выстрел для вас слишком много или если у вас работает другой мод вспышек. Собственная маленькая вспышка выстрела в игре по-прежнему играет. Луки и метательное оружие её никогда не получают.</Flourish.MuzzleFlashTip>
+	<!-- EN: Near-miss reaction chance -->
+	<Flourish.NearMissChance>Шанс реакции на промах в упор</Flourish.NearMissChance>
+	<!-- EN: How often a shot landing close to a pawn makes them duck, lean or dive out of the line of fire. -->
+	<Flourish.NearMissChanceTip>Как часто выстрел рядом с пешкой заставляет её пригнуться, наклониться или нырнуть из-под линии огня.</Flourish.NearMissChanceTip>
+	<!-- EN: Flourish animates melee (replaces Melee Animation) -->
+	<Flourish.OwnsMelee>Flourish анимирует ближний бой (заменяет Melee Animation)</Flourish.OwnsMelee>
+	<!-- EN: On: Flourish animates melee swings and Melee Animation's attack and ready-stance animations are switched off. Its executions, duels, grapples and skills keep working. Off: Melee Animation animates melee and Flourish's melee stands down. -->
+	<Flourish.OwnsMeleeTip>Вкл.: Flourish анимирует удары в ближнем бою, а атакующие анимации и анимации боевой стойки Melee Animation отключаются. Её казни, дуэли, захваты и навыки продолжают работать. Выкл.: Melee Animation анимирует ближний бой, а ближний бой Flourish отступает.</Flourish.OwnsMeleeTip>
+	<!-- EN: Parry / clash chance -->
+	<Flourish.ParryChance>Шанс отбивания / столкновения</Flourish.ParryChance>
+	<!-- EN: How often a melee attack that fails to connect (a dodge or a full deflect) becomes a two-pawn clash animation. Clashes can only happen on attacks that MISS, so even at 100% they stay occasional. -->
+	<Flourish.ParryChanceTip>Как часто атака в ближнем бою, которая не соединяется (уклонение или полное отражение), становится анимацией столкновения двух пешек. Столкновения могут случаться только при атаках, которые ПРОМАХИВАЮТСЯ, поэтому даже при 100% они остаются редкими.</Flourish.ParryChanceTip>
+	<!-- EN: Parry cooldown -->
+	<Flourish.ParryCooldown>Перезарядка отбивания</Flourish.ParryCooldown>
+	<!-- EN: Per-animation settings (enable + frequency weight): -->
+	<Flourish.PerAnim>Настройки для каждой анимации (включение + вес частоты):</Flourish.PerAnim>
+	<!-- EN: Animation speed -->
+	<Flourish.PlaybackSpeed>Скорость анимаций</Flourish.PlaybackSpeed>
+	<!-- EN: Global playback rate for every Flourish animation. Lower is slower and easier to follow; 100% is the tuned default. Does not affect game speed, only the animations themselves. -->
+	<Flourish.PlaybackSpeedTip>Глобальная скорость воспроизведения каждой анимации Flourish. Ниже — медленнее и легче следить; 100% — настроенный по умолчанию вариант. Не влияет на скорость игры, только на сами анимации.</Flourish.PlaybackSpeedTip>
+	<!-- EN: Lie prone -->
+	<Flourish.ProneStance>Лечь плашмя</Flourish.ProneStance>
+	<!-- EN: Pawns with a gun that IMPACT's suppression drives prone lie flat on the ground for as long as they stay prone, crawl when they move and keep firing, then get back up when the fire lets off. Pawns with melee weapons only dive and get up. Needs Full-body animation. -->
+	<Flourish.ProneStanceTip>Пешки с оружием, которых подавление от IMPACT укладывает плашмя, лежат на земле, пока остаются плашмя, ползут при движении и продолжают стрелять, затем встают, когда огонь прекращается. Пешки с оружием ближнего боя только ныряют и встают. Требуется полная анимация тела.</Flourish.ProneStanceTip>
+	<!-- EN: Recoil -->
+	<Flourish.RecoilIntensity>Отдача</Flourish.RecoilIntensity>
+	<!-- EN: How hard firing kicks the pawn and the weapon. At 0% the recoil motion is removed entirely while everything else about the shot is kept: slides and bolts still cycle, brass still ejects, muzzles still flash, and reloads, weapon checks and melee are completely unaffected.  Worth lowering if you use Combat Extended, which applies its own weapon recoil on top of this one. -->
+	<Flourish.RecoilIntensityTip>Насколько сильно стрельба толкает пешку и оружие. При 0% движение отдачи полностью убирается, при этом всё остальное о выстреле сохраняется: затворы по-прежнему работают, гильзы по-прежнему выбрасываются, дульные срезы по-прежнему вспыхивают, а перезарядки, проверки оружия и ближний бой совершенно не затрагиваются. Стоит понизить, если вы используете Combat Extended, который применяет свою собственную отдачу оружия поверх этой.</Flourish.RecoilIntensityTip>
+	<!-- EN: Full-body animation (Tier 2) -->
+	<Flourish.RenderTakeover>Полная анимация тела (уровень 2)</Flourish.RenderTakeover>
+	<!-- EN: Allows animations to rotate, scale and reposition the whole pawn, which is required for set-pieces such as spinning execution finishers and victims falling flat.  Performance: only pawns actively playing a Tier 2 animation bypass the render cache — typically 0-2 pawns at a time, and never during normal walking or working. Idle colonists are completely unaffected. Turn this off if you are running a very large colony and want every pawn cached at all times; animations then fall back to offset-only motion. -->
+	<Flourish.RenderTakeoverTip>Позволяет анимациям вращать, масштабировать и перемещать всю пешку, что требуется для сцен, таких как вращающиеся добивания и жертвы, падающие плашмя. Производительность: только пешки, активно проигрывающие анимацию уровня 2, обходят кэш рендера — обычно 0-2 пешки одновременно и никогда во время обычной ходьбы или работы. Покоящиеся колонисты совершенно не затрагиваются. Отключите это, если у вас очень большая колония и вы хотите, чтобы каждая пешка всегда кэшировалась; анимации тогда откатятся к движению только со смещением.</Flourish.RenderTakeoverTip>
+	<!-- EN: Pawn movement -->
+	<Flourish.RootMotion>Движение пешки</Flourish.RootMotion>
+	<!-- EN: How far an animation may physically move a pawn out of their tile: lunges, rolls, steps into a swing, recoil shoves. At 0% pawns animate in full but never leave their cell, which suits players who track colonists by their name labels or find the movement distracting. Weapon, body and effect animation is unaffected. -->
+	<Flourish.RootMotionTip>Насколько далеко анимация может физически сдвинуть пешку с её клетки: выпады, кувырки, шаги в удар, толчки отдачи. При 0% пешки анимируются полностью, но никогда не покидают свою клетку, что подходит игрокам, которые отслеживают колонистов по табличкам с именами, или тем, кого движение отвлекает. Анимация оружия, тела и эффектов не затрагивается.</Flourish.RootMotionTip>
+	<!-- EN: Flourish - Combat Animations -->
+	<Flourish.SettingsCategory>Flourish - Combat Animations</Flourish.SettingsCategory>
+	<!-- EN: Camera shake — ordinary beats -->
+	<Flourish.ShakeIntensity>Тряска камеры — обычные моменты</Flourish.ShakeIntensity>
+	<!-- EN: Bullet tracers -->
+	<Flourish.Tracers>Трассы пуль</Flourish.Tracers>
+	<!-- EN: The line drawn from the muzzle to where each round is going. Turn it off if another mod (Combat Extended, a bullet-trail mod) already draws trails, or if busy firefights feel cluttered. Muzzle flashes and recoil are unaffected. -->
+	<Flourish.TracersTip>Линия, рисуемая от дульного среза туда, куда летит каждый выстрел. Отключите, если другой мод (Combat Extended, мод следов пуль) уже рисует трассы, или если насыщенная перестрелка кажется загромождённой. Вспышки выстрелов и отдача не затрагиваются.</Flourish.TracersTip>
+</LanguageData>
