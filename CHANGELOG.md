@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.5.1] - 2026-12-15
+
+### Fixed
+- IsekaiOverkill string patcher (2.5.0) missed the actual draw methods: `Assembly.GetTypes()` returns only top-level types (the draw code lives on `BodyTab` and its nested patch classes; nested `Artwork` only holds textures). The patcher now walks `BodyTab` and all its nested types.
+
 ## [2.5.0] - 2026-12-15
 
 ### Added

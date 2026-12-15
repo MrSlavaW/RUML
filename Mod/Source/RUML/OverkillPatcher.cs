@@ -28,23 +28,35 @@ namespace RUML
                 Harmony harmony = new Harmony("ruml.stringpatch.overkill");
                 int patched = 0;
 
-                Type artwork = FindType(asm, "Artwork");
-                if (artwork != null)
+                // The draw methods (Overview/Traits/CombatStats/Refinement) live on
+                // BodyTab itself; its nested Artwork class only holds textures.
+                // Patch BodyTab and all of its nested types (incl. Harmony patch
+                // classes nested inside) — the transpiler only swaps dictionary
+                // literals and is a no-op everywhere else.
+                Type bodyTab = FindType(asm, "BodyTab");
+                if (bodyTab != null)
                 {
                     MethodInfo transpiler = typeof(OverkillStringPatcher).GetMethod(nameof(OverkillStringPatcher.SwapTranspiler), BindingFlags.Public | BindingFlags.Static);
-                    foreach (MethodInfo m in artwork.GetMethods(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static | BindingFlags.DeclaredOnly))
+                    List<Type> targets = new List<Type> { bodyTab };
+                    targets.AddRange(bodyTab.GetNestedTypes(BindingFlags.Public | BindingFlags.NonPublic));
+                    int failures = 0;
+                    foreach (Type tt in targets)
                     {
-                        if (m.IsAbstract || m.IsGenericMethodDefinition) continue;
-                        try
+                        foreach (MethodInfo m in tt.GetMethods(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static | BindingFlags.DeclaredOnly))
                         {
-                            harmony.Patch(m, transpiler: new HarmonyMethod(transpiler));
-                            patched++;
-                        }
-                        catch (Exception pex)
-                        {
-                            Log.Warning("[RUML] Failed to patch Artwork." + m.Name + ": " + pex.Message);
+                            if (m.IsAbstract || m.IsGenericMethodDefinition) continue;
+                            try
+                            {
+                                harmony.Patch(m, transpiler: new HarmonyMethod(transpiler));
+                                patched++;
+                            }
+                            catch (Exception)
+                            {
+                                failures++;
+                            }
                         }
                     }
+                    Log.Message("[RUML] Overkill patch: BodyTab+Nested types scanned, " + patched + " methods patched, " + failures + " failures.");
                 }
 
                 Type artsBook = FindType(asm, "ArtsBook");
@@ -78,14 +90,43 @@ namespace RUML
 
         private static Type FindType(Assembly asm, string simpleName)
         {
+            // Assembly.GetTypes() only returns top-level types; Artwork is a private
+            // nested class (BodyTab.Artwork), so walk nested types recursively.
+            List<Type> roots;
             try
             {
-                return asm.GetTypes().FirstOrDefault(t => t.Name == simpleName);
+                roots = asm.GetTypes().ToList();
             }
             catch (ReflectionTypeLoadException ex)
             {
-                return ex.Types.FirstOrDefault(t => t != null && t.Name == simpleName);
+                roots = ex.Types.Where(t => t != null).ToList();
             }
+            foreach (Type root in roots)
+            {
+                Type found = FindNested(root, simpleName);
+                if (found != null) return found;
+            }
+            return null;
+        }
+
+        private static Type FindNested(Type type, string simpleName)
+        {
+            if (type.Name == simpleName) return type;
+            Type[] nested;
+            try
+            {
+                nested = type.GetNestedTypes(BindingFlags.Public | BindingFlags.NonPublic);
+            }
+            catch
+            {
+                return null;
+            }
+            foreach (Type n in nested)
+            {
+                Type found = FindNested(n, simpleName);
+                if (found != null) return found;
+            }
+            return null;
         }
     }
 
