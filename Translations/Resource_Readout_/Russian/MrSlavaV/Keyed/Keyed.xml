@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Unfold on hover -->
+	<RRP_AutoFold>Разворачивать при наведении</RRP_AutoFold>
+	<!-- EN: Keeps the panel folded until you point at it, and folds it again shortly after the mouse leaves. -->
+	<RRP_AutoFoldTip>Держит панель свёрнутой, пока вы не наведете на неё курсор, и снова сворачивает её вскоре после того, как курсор уйдёт.</RRP_AutoFoldTip>
+	<!-- EN: Mark resources back in stock -->
+	<RRP_BackInStock>Помечать ресурсы, снова появившиеся в запасе</RRP_BackInStock>
+	<!-- EN: Marks a resource that ran out on this map for at least a day and is stored again. -->
+	<RRP_BackInStockTip>Помечает ресурс, который отсутствовал на этой карте не менее дня и снова отправлен на хранение.</RRP_BackInStockTip>
+	<!-- EN: Last {0} days -->
+	<RRP_ChartCaption>Последние {0} дня</RRP_ChartCaption>
+	<!-- EN: Chart length -->
+	<RRP_ChartDays>Длина графика</RRP_ChartDays>
+	<!-- EN: How many days the tooltip chart covers. Up to ten days are recorded. -->
+	<RRP_ChartDaysTip>Сколько дней охватывает график в подсказке. Записывается до десяти дней.</RRP_ChartDaysTip>
+	<!-- EN: {0} to {1} -->
+	<RRP_ChartRange>от {0} до {1}</RRP_ChartRange>
+	<!-- EN: Stop counting all on map ({0}) -->
+	<RRP_ClearCountAll>Прекратить учитывать всё на карте ({0})</RRP_ClearCountAll>
+	<!-- EN: Every row goes back to counting only what is in storage. -->
+	<RRP_ClearCountAllTip>Все строки возвращаются к подсчёту только того, что находится в хранилище.</RRP_ClearCountAllTip>
+	<!-- EN: Clear all minimum stock ({0}) -->
+	<RRP_ClearMinimums>Сбросить все минимальные запасы ({0})</RRP_ClearMinimums>
+	<!-- EN: Remove every minimum stock? -->
+	<RRP_ClearMinimumsConfirm>Убрать каждый минимальный запас?</RRP_ClearMinimumsConfirm>
+	<!-- EN: Removes every minimum stock you set. -->
+	<RRP_ClearMinimumsTip>Убирает каждый заданный вами минимальный запас.</RRP_ClearMinimumsTip>
+	<!-- EN: Combine all {0} -->
+	<RRP_Combine>Объединить все {0}</RRP_Combine>
+	<!-- EN: Count all on map -->
+	<RRP_CountAll>Учитывать всё на карте</RRP_CountAll>
+	<!-- EN: Already counted in full because its category or group is set to count all on the map. -->
+	<RRP_CountAllInheritedTip>Уже учитывается полностью, потому что для его категории или группы задано учитывать всё на карте.</RRP_CountAllInheritedTip>
+	<!-- EN: Counts every one of this lying on the map (except under fog), not just what is in storage. On a category or group, this applies to everything inside it. -->
+	<RRP_CountAllTip>Учитывает каждый такой предмет на карте (кроме под туманом войны), а не только то, что в хранилище. Для категории или группы это применяется ко всему внутри.</RRP_CountAllTip>
+	<!-- EN: Count what colonists carry -->
+	<RRP_CountCarried>Учитывать то, что несут колонисты</RRP_CountCarried>
+	<!-- EN: For rows set to count all on the map, also counts what colonists carry and hold in their inventories. -->
+	<RRP_CountCarriedTip>Для строк, настроенных учитывать всё на карте, также учитывает то, что несут колонисты и держат в инвентарях.</RRP_CountCarriedTip>
+	<!-- EN: Count hidden rows in totals -->
+	<RRP_CountHiddenInTotals>Учитывать скрытые строки в итогах</RRP_CountHiddenInTotals>
+	<!-- EN: Hidden resources still add to their group's or category's total. -->
+	<RRP_CountHiddenInTotalsTip>Скрытые ресурсы всё равно добавляются к итогу своей группы или категории.</RRP_CountHiddenInTotalsTip>
+	<!-- EN: {0} days -->
+	<RRP_Days>{0} дня</RRP_Days>
+	<!-- EN: {0}d -->
+	<RRP_DaysShort>{0} дн.</RRP_DaysShort>
+	<!-- EN: Delete group -->
+	<RRP_DeleteGroup>Удалить группу</RRP_DeleteGroup>
+	<!-- EN: Delete the group {0}? Everything in it goes back to its usual group. -->
+	<RRP_DeleteGroupConfirm>Удалить группу {0}? Всё в ней вернётся в обычную группу.</RRP_DeleteGroupConfirm>
+	<!-- EN: Deletes a group you made. Its resources go back to their usual groups, and its subgroups move up a level. -->
+	<RRP_DeleteGroupTip>Удаляет созданную вами группу. Её ресурсы возвращаются в обычные группы, а подгруппы поднимаются уровнем выше.</RRP_DeleteGroupTip>
+	<!-- EN: Move into the group above -->
+	<RRP_DemoteGroup>Переместить в группу выше</RRP_DemoteGroup>
+	<!-- EN: Moves the selected group inside the group just above it, at the end. -->
+	<RRP_DemoteGroupTip>Перемещает выбранную группу внутрь группы сразу выше неё, в конец.</RRP_DemoteGroupTip>
+	<!-- EN: Nothing stored yet. -->
+	<RRP_Empty>Пока ничего не хранится.</RRP_Empty>
+	<!-- EN: Show everything -->
+	<RRP_FilterAll>Показать всё</RRP_FilterAll>
+	<!-- EN: Switches the filter off. The kinds you chose are kept for next time. -->
+	<RRP_FilterAllTip>Отключает фильтр. Выбранные вами виды сохраняются для следующего раза.</RRP_FilterAllTip>
+	<!-- EN: Nothing matches the filter. -->
+	<RRP_FilterEmpty>Ничего не соответствует фильтру.</RRP_FilterEmpty>
+	<!-- EN: The funnel on the readout's title bar switches the filter. Rows matching any ticked kind show; groups and look-alikes open to show them. -->
+	<RRP_FilterHint>Воронка на строке заголовка сводки переключает фильтр. Строки, соответствующие любому отмеченному виду, показываются; группы и похожие виды открываются, чтобы показать их.</RRP_FilterHint>
+	<!-- EN: Filter... -->
+	<RRP_FilterMenu>Фильтр...</RRP_FilterMenu>
+	<!-- EN: Options -->
+	<RRP_FilterOptions>Параметры</RRP_FilterOptions>
+	<!-- EN: Show only -->
+	<RRP_FilterShowOnly>Показывать только</RRP_FilterShowOnly>
+	<!-- EN: Show only some resources: trending, falling, low stock or new. Set a key for switching the filter on and off in the game's keyboard settings. -->
+	<RRP_FilterTip>Показывать только некоторые ресурсы: растущие, падающие, с низким запасом или новые. Назначьте клавишу для включения и отключения фильтра в настройках клавиатуры игры.</RRP_FilterTip>
+	<!-- EN: Show only some resources: trending, falling, low stock or new. Press {0} to switch the filter on and off. -->
+	<RRP_FilterTipKey>Показывать только некоторые ресурсы: растущие, падающие, с низким запасом или новые. Нажмите {0}, чтобы включить или отключить фильтр.</RRP_FilterTipKey>
+	<!-- EN: Filter -->
+	<RRP_FilterTitle>Фильтр</RRP_FilterTitle>
+	<!-- EN: Falling -->
+	<RRP_Filter_Falling>Падающие</RRP_Filter_Falling>
+	<!-- EN: Resources with a down arrow: fell noticeably over the trend period. -->
+	<RRP_Filter_FallingTip>Ресурсы со стрелкой вниз: заметно упали за период тренда.</RRP_Filter_FallingTip>
+	<!-- EN: Low stock -->
+	<RRP_Filter_Low>Низкий запас</RRP_Filter_Low>
+	<!-- EN: Resources and groups below their minimum stock, or close above it. Nothing has a minimum until you set one from its right-click menu. -->
+	<RRP_Filter_LowTip>Ресурсы и группы ниже минимального запаса или близко выше него. Ни у чего нет минимума, пока вы не зададите его из меню по правому клику.</RRP_Filter_LowTip>
+	<!-- EN: New -->
+	<RRP_Filter_New>Новые</RRP_Filter_New>
+	<!-- EN: Resources marked new or back in stock. -->
+	<RRP_Filter_NewTip>Ресурсы, помеченные как новые или снова в запасе.</RRP_Filter_NewTip>
+	<!-- EN: Trending -->
+	<RRP_Filter_Trending>Изменяющиеся</RRP_Filter_Trending>
+	<!-- EN: Resources with an up or down arrow: changed noticeably over the trend period. -->
+	<RRP_Filter_TrendingTip>Ресурсы со стрелкой вверх или вниз: заметно изменились за период тренда.</RRP_Filter_TrendingTip>
+	<!-- EN: Filter on -->
+	<RRP_Filtering>Фильтр включён</RRP_Filtering>
+	<!-- EN: Applies the filter now. The title bar button and the hotkey switch it too. -->
+	<RRP_FilteringTip>Применяет фильтр сейчас. Кнопка на строке заголовка и горячая клавиша тоже его переключают.</RRP_FilteringTip>
+	<!-- EN: Fold panel -->
+	<RRP_FoldPanel>Свернуть панель</RRP_FoldPanel>
+	<!-- EN: Folds the panel to a narrow strip. Click the strip to open it again. -->
+	<RRP_FoldPanelTip>Сворачивает панель в узкую полоску. Нажмите на полоску, чтобы открыть снова.</RRP_FoldPanelTip>
+	<!-- EN: Move down -->
+	<RRP_GroupDown>Переместить вниз</RRP_GroupDown>
+	<!-- EN: Moves the selected group below the one after it. -->
+	<RRP_GroupDownTip>Перемещает выбранную группу ниже следующей.</RRP_GroupDownTip>
+	<!-- EN: Move up -->
+	<RRP_GroupUp>Переместить вверх</RRP_GroupUp>
+	<!-- EN: Moves the selected group above the one before it. -->
+	<RRP_GroupUpTip>Перемещает выбранную группу выше предыдущей.</RRP_GroupUpTip>
+	<!-- EN: Ammo -->
+	<RRP_Group_Ammo>Боеприпасы</RRP_Group_Ammo>
+	<!-- EN: Animal feed -->
+	<RRP_Group_AnimalFeed>Корм для животных</RRP_Group_AnimalFeed>
+	<!-- EN: Animal products -->
+	<RRP_Group_AnimalProducts>Продукты животного происхождения</RRP_Group_AnimalProducts>
+	<!-- EN: Body parts -->
+	<RRP_Group_BodyParts>Части тела</RRP_Group_BodyParts>
+	<!-- EN: Drugs -->
+	<RRP_Group_Drugs>Наркотики</RRP_Group_Drugs>
+	<!-- EN: Essentials -->
+	<RRP_Group_Essentials>Необходимое</RRP_Group_Essentials>
+	<!-- EN: Food -->
+	<RRP_Group_Food>Еда</RRP_Group_Food>
+	<!-- EN: Hard drugs -->
+	<RRP_Group_HardDrugs>Тяжёлые наркотики</RRP_Group_HardDrugs>
+	<!-- EN: Items -->
+	<RRP_Group_Items>Предметы</RRP_Group_Items>
+	<!-- EN: Manufactured -->
+	<RRP_Group_Manufactured>Произведённые товары</RRP_Group_Manufactured>
+	<!-- EN: Materials -->
+	<RRP_Group_Materials>Материалы</RRP_Group_Materials>
+	<!-- EN: Meals -->
+	<RRP_Group_Meals>Блюда</RRP_Group_Meals>
+	<!-- EN: Meat and fish -->
+	<RRP_Group_Meat>Мясо и рыба</RRP_Group_Meat>
+	<!-- EN: Medical drugs -->
+	<RRP_Group_MedicalDrugs>Медицинские препараты</RRP_Group_MedicalDrugs>
+	<!-- EN: Medicine -->
+	<RRP_Group_Medicine>Медицина</RRP_Group_Medicine>
+	<!-- EN: Other -->
+	<RRP_Group_Other>Прочее</RRP_Group_Other>
+	<!-- EN: Plant matter -->
+	<RRP_Group_PlantMatter>Растительная материя</RRP_Group_PlantMatter>
+	<!-- EN: Serums and catalysts -->
+	<RRP_Group_Serums>Сыворотки и катализаторы</RRP_Group_Serums>
+	<!-- EN: Mortar shells -->
+	<RRP_Group_Shells>Снаряды для миномёта</RRP_Group_Shells>
+	<!-- EN: Social drugs -->
+	<RRP_Group_SocialDrugs>Лёгкие наркотики</RRP_Group_SocialDrugs>
+	<!-- EN: Textiles -->
+	<RRP_Group_Textiles>Ткани</RRP_Group_Textiles>
+	<!-- EN: Vegetables -->
+	<RRP_Group_Vegetables>Овощи</RRP_Group_Vegetables>
+	<!-- EN: Waste -->
+	<RRP_Group_Waste>Отходы</RRP_Group_Waste>
+	<!-- EN: Hide -->
+	<RRP_Hide>Скрыть</RRP_Hide>
+	<!-- EN: Hide group -->
+	<RRP_HideGroup>Скрыть группу</RRP_HideGroup>
+	<!-- EN: History... -->
+	<RRP_History>История...</RRP_History>
+	<!-- EN: Counts are recorded every hour. Check back later. -->
+	<RRP_HistoryEmpty>Количество записывается каждый час. Загляните позже.</RRP_HistoryEmpty>
+	<!-- EN: Turn on trends in the mod settings to record history. -->
+	<RRP_HistoryOffTip>Включите тренды в настройках мода, чтобы записывать историю.</RRP_HistoryOffTip>
+	<!-- EN: {0}: history -->
+	<RRP_HistoryTitle>{0}: история</RRP_HistoryTitle>
+	<!-- EN: {0} hours -->
+	<RRP_Hours>{0} часа</RRP_Hours>
+	<!-- EN: {0}h -->
+	<RRP_HoursShort>{0} ч</RRP_HoursShort>
+	<!-- EN: Chart in tooltips -->
+	<RRP_HoverChart>График в подсказках</RRP_HoverChart>
+	<!-- EN: Hovering a row shows a small chart of its count over the last few days, from the hourly records. Groups, categories and combined look-alikes chart their totals. -->
+	<RRP_HoverChartTip>Наведение на строку показывает маленький график её количества за последние несколько дней по почасовым записям. Группы, категории и объединённые похожие виды строят график по своим итогам.</RRP_HoverChartTip>
+	<!-- EN: category -->
+	<RRP_KindCategory>категория</RRP_KindCategory>
+	<!-- EN: combined look-alikes -->
+	<RRP_KindFamily>объединённые похожие виды</RRP_KindFamily>
+	<!-- EN: group -->
+	<RRP_KindGroup>группа</RRP_KindGroup>
+	<!-- EN: resource -->
+	<RRP_KindThing>ресурс</RRP_KindThing>
+	<!-- EN: Low stock ({0}) -->
+	<RRP_LowStockAlert>Низкий запас ({0})</RRP_LowStockAlert>
+	<!-- EN: These resources are below the minimum stock you set in the resource readout: -->
+	<RRP_LowStockAlertDesc>Эти ресурсы ниже минимального запаса, заданного вами в сводке ресурсов:</RRP_LowStockAlertDesc>
+	<!-- EN: Low stock alert -->
+	<RRP_LowStockAlertSetting>Предупреждение о низком запасе</RRP_LowStockAlertSetting>
+	<!-- EN: Shows an alert listing every resource below the minimum stock you set for it. No resource has a minimum until you set one from its right-click menu. -->
+	<RRP_LowStockAlertSettingTip>Показывает предупреждение со списком каждого ресурса ниже заданного для него минимального запаса. Ни у одного ресурса нет минимума, пока вы не зададите его из меню по правому клику.</RRP_LowStockAlertSettingTip>
+	<!-- EN: {0}: {1} of {2} -->
+	<RRP_LowStockLine>{0}: {1} из {2}</RRP_LowStockLine>
+	<!-- EN: Mark everything as seen -->
+	<RRP_MarkAllSeen>Отметить всё как просмотренное</RRP_MarkAllSeen>
+	<!-- EN: Mark as seen -->
+	<RRP_MarkSeen>Отметить как просмотренное</RRP_MarkSeen>
+	<!-- EN: Panel -->
+	<RRP_MenuPanel>Панель</RRP_MenuPanel>
+	<!-- EN: Readout -->
+	<RRP_MenuReadout>Сводка</RRP_MenuReadout>
+	<!-- EN: Clear -->
+	<RRP_MinimumClear>Сбросить</RRP_MinimumClear>
+	<!-- EN: Removes the minimum stock from this row. -->
+	<RRP_MinimumClearTip>Убирает минимальный запас у этой строки.</RRP_MinimumClearTip>
+	<!-- EN: Below this amount the row turns red and the low stock alert lists it. -->
+	<RRP_MinimumHint>Ниже этого количества строка становится красной, а предупреждение о низком запасе включает её в список.</RRP_MinimumHint>
+	<!-- EN: Set -->
+	<RRP_MinimumSet>Задать</RRP_MinimumSet>
+	<!-- EN: Minimum stock: {0} -->
+	<RRP_MinimumTitle>Минимальный запас: {0}</RRP_MinimumTitle>
+	<!-- EN: List -->
+	<RRP_Mode>Список</RRP_Mode>
+	<!-- EN: How the readout lists resources. The cog on its title bar switches too. -->
+	<RRP_ModeSettingTip>Как сводка перечисляет ресурсы. Шестерёнка на её строке заголовка тоже переключает режим.</RRP_ModeSettingTip>
+	<!-- EN: categorized -->
+	<RRP_Mode_Categorized>по категориям</RRP_Mode_Categorized>
+	<!-- EN: The base game's category tree. -->
+	<RRP_Mode_CategorizedTip>Дерево категорий базовой игры.</RRP_Mode_CategorizedTip>
+	<!-- EN: grouped -->
+	<RRP_Mode_Grouped>группированный</RRP_Mode_Grouped>
+	<!-- EN: Resources sorted into groups you can fold, rename, reorder and add to. -->
+	<RRP_Mode_GroupedTip>Ресурсы, отсортированные по группам, которые можно сворачивать, переименовывать, переупорядочивать и пополнять.</RRP_Mode_GroupedTip>
+	<!-- EN: simple -->
+	<RRP_Mode_Simple>простой</RRP_Mode_Simple>
+	<!-- EN: One list of everything, like the base game's simple list. -->
+	<RRP_Mode_SimpleTip>Один список всего, как простой список базовой игры.</RRP_Mode_SimpleTip>
+	<!-- EN: Move into... -->
+	<RRP_MoveGroupInto>Переместить внутрь...</RRP_MoveGroupInto>
+	<!-- EN: A group can't be moved inside itself. -->
+	<RRP_MoveGroupIntoItself>Группу нельзя переместить внутрь самой себя.</RRP_MoveGroupIntoItself>
+	<!-- EN: Moves the selected group inside another group. -->
+	<RRP_MoveGroupIntoTip>Перемещает выбранную группу внутрь другой группы.</RRP_MoveGroupIntoTip>
+	<!-- EN: A category can't be moved inside itself. -->
+	<RRP_MoveIntoItself>Категорию нельзя переместить внутрь самой себя.</RRP_MoveIntoItself>
+	<!-- EN: Move to group... -->
+	<RRP_MoveToGroup>Переместить в группу...</RRP_MoveToGroup>
+	<!-- EN: Puts this resource in another group. -->
+	<RRP_MoveToGroupTip>Помещает этот ресурс в другую группу.</RRP_MoveToGroupTip>
+	<!-- EN: Move to the top level -->
+	<RRP_MoveToTop>Переместить на верхний уровень</RRP_MoveToTop>
+	<!-- EN: Close to the minimum -->
+	<RRP_NearPercent>Близко к минимуму</RRP_NearPercent>
+	<!-- EN: The low stock filter also shows rows less than this far above their minimum. At 0% it shows only rows below their minimum. -->
+	<RRP_NearPercentTip>Фильтр низкого запаса также показывает строки меньше чем на это значение выше их минимума. При 0% он показывает только строки ниже минимума.</RRP_NearPercentTip>
+	<!-- EN: Needs Chart in tooltips, in the mod settings. -->
+	<RRP_NeedsHoverChart>Требуется включённая настройка «График в подсказках» в настройках мода.</RRP_NeedsHoverChart>
+	<!-- EN: Needs Mark new resources, in the mod settings. -->
+	<RRP_NeedsNewMarks>Требуется включённая настройка «Помечать новые ресурсы» в настройках мода.</RRP_NeedsNewMarks>
+	<!-- EN: Needs Show trends, in the mod settings. -->
+	<RRP_NeedsTrends>Требуется включённая настройка «Показывать тренды» в настройках мода.</RRP_NeedsTrends>
+	<!-- EN: New group... -->
+	<RRP_NewGroup>Новая группа...</RRP_NewGroup>
+	<!-- EN: Makes a new group at the top level. -->
+	<RRP_NewGroupTip>Создаёт новую группу на верхнем уровне.</RRP_NewGroupTip>
+	<!-- EN: New group -->
+	<RRP_NewGroupTitle>Новая группа</RRP_NewGroupTitle>
+	<!-- EN: Keep marks for -->
+	<RRP_NewHours>Хранить метки</RRP_NewHours>
+	<!-- EN: How long a mark stays before it clears itself. -->
+	<RRP_NewHoursTip>Как долго метка остаётся, прежде чем сама исчезнет.</RRP_NewHoursTip>
+	<!-- EN: Mark new resources -->
+	<RRP_NewMarks>Помечать новые ресурсы</RRP_NewMarks>
+	<!-- EN: Marks a resource the first time it is stored this game. Starting stock, a new map's first day and saves from before this option aren't marked. Clicking the row clears its mark. -->
+	<RRP_NewMarksTip>Помечает ресурс при его первой отправке на хранение в этой игре. Стартовый запас, первый день новой карты и сохранения до этой настройки не помечаются. Нажатие на строку убирает метку.</RRP_NewMarksTip>
+	<!-- EN: New subgroup... -->
+	<RRP_NewSubgroup>Новая подгруппа...</RRP_NewSubgroup>
+	<!-- EN: Makes a new group inside the selected group. -->
+	<RRP_NewSubgroupTip>Создаёт новую группу внутри выбранной группы.</RRP_NewSubgroupTip>
+	<!-- EN: New group inside {0} -->
+	<RRP_NewSubgroupTitle>Новая группа внутри {0}</RRP_NewSubgroupTitle>
+	<!-- EN: No {0} to jump to. -->
+	<RRP_NoneToJumpTo>Нет {0} для перехода.</RRP_NoneToJumpTo>
+	<!-- EN: Nothing to clear. -->
+	<RRP_NothingToClear>Нечего сбрасывать.</RRP_NothingToClear>
+	<!-- EN: Nothing to reset. -->
+	<RRP_NothingToReset>Нечего сбрасывать.</RRP_NothingToReset>
+	<!-- EN: Background opacity -->
+	<RRP_Opacity>Непрозрачность фона</RRP_Opacity>
+	<!-- EN: How solid the readout's background is. Lower values let the map show through. -->
+	<RRP_OpacityTip>Насколько плотный фон сводки. Более низкие значения позволяют видеть сквозь него карту.</RRP_OpacityTip>
+	<!-- EN: Settings... -->
+	<RRP_OpenSettings>Настройки...</RRP_OpenSettings>
+	<!-- EN: Organize resources... -->
+	<RRP_Organize>Организовать ресурсы...</RRP_Organize>
+	<!-- EN: All resources -->
+	<RRP_OrganizeAll>Все ресурсы</RRP_OrganizeAll>
+	<!-- EN: Nothing is in this group yet. Move resources here from All resources or the readout's right-click menu. -->
+	<RRP_OrganizeEmptyGroup>В этой группе пока ничего нет. Перемещайте сюда ресурсы из «Все ресурсы» или из меню сводки по правому клику.</RRP_OrganizeEmptyGroup>
+	<!-- EN: The organizer hit an error and was closed for this session. The log has the details. -->
+	<RRP_OrganizeFailed>Организатор встретил ошибку и был закрыт на эту сессию. Подробности смотрите в журнале.</RRP_OrganizeFailed>
+	<!-- EN: {0} kinds, {1} -->
+	<RRP_OrganizeFamilyNote>Видов: {0}, {1}</RRP_OrganizeFamilyNote>
+	<!-- EN: Drag to reorder, use the eye to hide or show, right-click for more. -->
+	<RRP_OrganizeGroupHint>Перетащите для переупорядочивания, используйте глаз, чтобы скрыть или показать, правый клик — подробнее.</RRP_OrganizeGroupHint>
+	<!-- EN: Groups -->
+	<RRP_OrganizeGroups>Группы</RRP_OrganizeGroups>
+	<!-- EN: Hidden ({0}) -->
+	<RRP_OrganizeHidden>Скрытые ({0})</RRP_OrganizeHidden>
+	<!-- EN: Everything you hid. Show any of them again one by one. -->
+	<RRP_OrganizeHiddenHint>Всё, что вы скрыли. Покажите любой из них снова по одному.</RRP_OrganizeHiddenHint>
+	<!-- EN: Make, rename and nest groups, reorder and hide resources, and show hidden ones again. -->
+	<RRP_OrganizeHint>Создавайте, переименовывайте и вкладывайте группы, переупорядочивайте и скрывайте ресурсы и снова показывайте скрытые.</RRP_OrganizeHint>
+	<!-- EN: No resources match the search. -->
+	<RRP_OrganizeNoMatch>Ни один ресурс не соответствует поиску.</RRP_OrganizeNoMatch>
+	<!-- EN: Nothing is hidden. -->
+	<RRP_OrganizeNothingHidden>Ничего не скрыто.</RRP_OrganizeNothingHidden>
+	<!-- EN: Organize resources -->
+	<RRP_OrganizeTitle>Организовать ресурсы</RRP_OrganizeTitle>
+	<!-- EN: List and settings -->
+	<RRP_PanelMenu>Список и настройки</RRP_PanelMenu>
+	<!-- EN: Switch between the grouped, simple and categorized lists, change what rows show, organize groups and open the settings. -->
+	<RRP_PanelMenuTip>Переключайтесь между сгруппированным, простым и категоризированным списками, меняйте отображаемое в строках, организуйте группы и открывайте настройки.</RRP_PanelMenuTip>
+	<!-- EN: {0}% -->
+	<RRP_Percent>{0}%</RRP_Percent>
+	<!-- EN: Pin to the top -->
+	<RRP_Pin>Закрепить наверху</RRP_Pin>
+	<!-- EN: Pinned rows always show -->
+	<RRP_PinnedIgnoreFilter>Закреплённые строки всегда показываются</RRP_PinnedIgnoreFilter>
+	<!-- EN: Pinned rows stay on show while the filter is on. Untick to filter them like any other row. -->
+	<RRP_PinnedIgnoreFilterTip>Закреплённые строки остаются видимыми при включённом фильтре. Снимите галочку, чтобы фильтровать их как любые другие строки.</RRP_PinnedIgnoreFilterTip>
+	<!-- EN: Move out a level -->
+	<RRP_PromoteGroup>Переместить уровнем выше</RRP_PromoteGroup>
+	<!-- EN: Moves the selected group out of the group it's in, placing it just below that group. -->
+	<RRP_PromoteGroupTip>Перемещает выбранную группу из её группы наружу, помещая её сразу под этой группой.</RRP_PromoteGroupTip>
+	<!-- EN: Rename... -->
+	<RRP_Rename>Переименовать...</RRP_Rename>
+	<!-- EN: Rename group -->
+	<RRP_RenameGroup>Переименовать группу</RRP_RenameGroup>
+	<!-- EN: Renames the selected group. Clearing the name of a built-in group restores its usual name. -->
+	<RRP_RenameTip>Переименовывает выбранную группу. Очистка названия встроенной группы восстанавливает её обычное название.</RRP_RenameTip>
+	<!-- EN: Reset combined look-alikes -->
+	<RRP_ResetFamilies>Сбросить объединённые похожие виды</RRP_ResetFamilies>
+	<!-- EN: Combines leathers, wools, stone blocks, fish and eggs again, and shows everything else separately. -->
+	<RRP_ResetFamiliesTip>Снова объединяет кожи, шерсть, каменные блоки, рыбу и яйца и показывает всё остальное отдельно.</RRP_ResetFamiliesTip>
+	<!-- EN: Remove your groups and names -->
+	<RRP_ResetGroups>Убрать свои группы и названия</RRP_ResetGroups>
+	<!-- EN: Delete every group you made and put the built-in groups back as they were? -->
+	<RRP_ResetGroupsConfirm>Удалить каждую созданную вами группу и вернуть встроенные группы, как они были?</RRP_ResetGroupsConfirm>
+	<!-- EN: Deletes the groups you made and puts the built-in groups back in their usual places, with their usual names. -->
+	<RRP_ResetGroupsTip>Удаляет созданные вами группы и возвращает встроенные группы на обычные места с обычными названиями.</RRP_ResetGroupsTip>
+	<!-- EN: Reset the {0} order -->
+	<RRP_ResetOrder>Сбросить порядок {0}</RRP_ResetOrder>
+	<!-- EN: Puts every row of this list back in its usual order and place. -->
+	<RRP_ResetOrderTip>Возвращает каждую строку этого списка в обычный порядок и место.</RRP_ResetOrderTip>
+	<!-- EN: Reset to {0} -->
+	<RRP_ResetToUsual>Сбросить к {0}</RRP_ResetToUsual>
+	<!-- EN: Return to its usual place -->
+	<RRP_ReturnToPlace>Вернуть на обычное место</RRP_ReturnToPlace>
+	<!-- EN: Run-out estimate in tooltips -->
+	<RRP_RunOutInTooltip>Оценка окончания в подсказках</RRP_RunOutInTooltip>
+	<!-- EN: For resources that are falling, the tooltip says roughly when they run out if they keep falling at the rate of the trend period. -->
+	<RRP_RunOutInTooltipTip>Для падающих ресурсов подсказка примерно указывает, когда они закончатся, если будут падать с той же скоростью за период тренда.</RRP_RunOutInTooltipTip>
+	<!-- EN: Run-out estimate beside the count -->
+	<RRP_RunOutRow>Оценка окончания рядом с количеством</RRP_RunOutRow>
+	<!-- EN: Shows the run-out estimate, such as 2.5d, beside the count of resources that would run out within ten days. -->
+	<RRP_RunOutRowTip>Показывает оценку окончания, например 2,5 дн., рядом с количеством ресурсов, которые закончатся в течение десяти дней.</RRP_RunOutRowTip>
+	<!-- EN: Search resources -->
+	<RRP_SearchHint>Поиск ресурсов</RRP_SearchHint>
+	<!-- EN: Show only resources whose name contains the text. Click again to close the search. -->
+	<RRP_SearchTip>Показывать только ресурсы, чьё название содержит текст. Нажмите ещё раз, чтобы закрыть поиск.</RRP_SearchTip>
+	<!-- EN: Counting -->
+	<RRP_SectionCounting>Подсчёт</RRP_SectionCounting>
+	<!-- EN: Display -->
+	<RRP_SectionDisplay>Отображение</RRP_SectionDisplay>
+	<!-- EN: Filter -->
+	<RRP_SectionFilter>Фильтр</RRP_SectionFilter>
+	<!-- EN: New resources -->
+	<RRP_SectionNew>Новые ресурсы</RRP_SectionNew>
+	<!-- EN: Groups and hidden resources -->
+	<RRP_SectionOrganize>Группы и скрытые ресурсы</RRP_SectionOrganize>
+	<!-- EN: Reset -->
+	<RRP_SectionReset>Сброс</RRP_SectionReset>
+	<!-- EN: Minimum stock -->
+	<RRP_SectionStock>Минимальный запас</RRP_SectionStock>
+	<!-- EN: Trends -->
+	<RRP_SectionTrends>Тренды</RRP_SectionTrends>
+	<!-- EN: Show each kind of {0} separately -->
+	<RRP_Separate>Показывать каждый вид {0} отдельно</RRP_Separate>
+	<!-- EN: Set minimum stock... -->
+	<RRP_SetMinimum>Задать минимальный запас...</RRP_SetMinimum>
+	<!-- EN: Resource Readout+ -->
+	<RRP_SettingsCategory>Resource Readout+</RRP_SettingsCategory>
+	<!-- EN: Short numbers -->
+	<RRP_ShortNumbers>Короткие числа</RRP_ShortNumbers>
+	<!-- EN: Shows large counts shortened, such as 12.5k instead of 12,500. -->
+	<RRP_ShortNumbersTip>Показывает большие количества сокращённо, например 12,5 тыс. вместо 12 500.</RRP_ShortNumbersTip>
+	<!-- EN: Show -->
+	<RRP_Show>Показать</RRP_Show>
+	<!-- EN: Show all hidden -->
+	<RRP_ShowAllHidden>Показать все скрытые</RRP_ShowAllHidden>
+	<!-- EN: Show all hidden ({0}) -->
+	<RRP_ShowAllHiddenCount>Показать все скрытые ({0})</RRP_ShowAllHiddenCount>
+	<!-- EN: Shows every row you hid. -->
+	<RRP_ShowAllHiddenTip>Показывает каждую скрытую вами строку.</RRP_ShowAllHiddenTip>
+	<!-- EN: Hidden resources ({0})... -->
+	<RRP_ShowHiddenList>Скрытые ресурсы ({0})...</RRP_ShowHiddenList>
+	<!-- EN: Hidden resources are left out of the readout but can still count towards their group's total. -->
+	<RRP_ShowHideTip>Скрытые ресурсы не попадают в сводку, но всё ещё могут учитываться в общем количестве своей группы.</RRP_ShowHideTip>
+	<!-- EN: Show names -->
+	<RRP_ShowNames>Показывать названия</RRP_ShowNames>
+	<!-- EN: Shows each resource's name beside its count. Without names the readout is narrower. -->
+	<RRP_ShowNamesTip>Показывает название каждого ресурса рядом с его количеством. Без названий сводка уже.</RRP_ShowNamesTip>
+	<!-- EN: Show title bar -->
+	<RRP_ShowTitle>Показывать строку заголовка</RRP_ShowTitle>
+	<!-- EN: Shows the title bar with the search, filter, list and fold buttons. Without it the panel shows only resources; right-click a row or the panel for search, filter and the list choices. -->
+	<RRP_ShowTitleTip>Показывает строку заголовка с кнопками поиска, фильтра, списка и сворачивания. Без неё панель показывает только ресурсы; правый клик по строке или панели открывает поиск, фильтр и выбор списка.</RRP_ShowTitleTip>
+	<!-- EN: Show resources with a count of zero -->
+	<RRP_ShowZero>Показывать ресурсы с количеством ноль</RRP_ShowZero>
+	<!-- EN: Lists every resource the colony could stock, even ones you have none of. Categories that could never hold anything stay hidden. -->
+	<RRP_ShowZeroTip>Перечисляет каждый ресурс, который колония могла бы хранить, даже те, которых у вас нет. Категории, которые никогда не могут ничего содержать, остаются скрытыми.</RRP_ShowZeroTip>
+	<!-- EN: Sort by change -->
+	<RRP_SortByChange>Сортировать по изменению</RRP_SortByChange>
+	<!-- EN: Within each group, the resources that changed most over the trend period come first. Rows can't be dragged while this is on. -->
+	<RRP_SortByChangeTip>В каждой группе первыми идут ресурсы, сильнее всего изменившиеся за период тренда. При включённой сортировке строки нельзя перетаскивать.</RRP_SortByChangeTip>
+	<!-- EN: Back in stock after running out. Click the row to clear the mark. -->
+	<RRP_TipBack>Снова в запасе после окончания. Нажмите на строку, чтобы убрать метку.</RRP_TipBack>
+	<!-- EN: Below the minimum stock of {0}. -->
+	<RRP_TipBelowMinimum>Ниже минимального запаса {0}.</RRP_TipBelowMinimum>
+	<!-- EN: Needed for blueprints: {0} -->
+	<RRP_TipBlueprintDebt>Нужно для чертежей: {0}</RRP_TipBlueprintDebt>
+	<!-- EN: Change over the last {1} hours: {0} -->
+	<RRP_TipChange>Изменение за последние {1} часа: {0}</RRP_TipChange>
+	<!-- EN: {0} kinds combined. -->
+	<RRP_TipFamily>Объединено видов: {0}.</RRP_TipFamily>
+	<!-- EN: Click to open or close. Drag to move it. Right-click for options. -->
+	<RRP_TipGroupHelp>Нажмите, чтобы открыть или закрыть. Перетащите, чтобы переместить. Правый клик — параметры.</RRP_TipGroupHelp>
+	<!-- EN: In storage: {0} -->
+	<RRP_TipInStorage>В хранилище: {0}</RRP_TipInStorage>
+	<!-- EN: Click to jump to where it is stored, again for the next stack. Drag to move it. Right-click for options. -->
+	<RRP_TipItemHelp>Нажмите, чтобы перейти к месту хранения, ещё раз — к следующей стопке. Перетащите, чтобы переместить. Правый клик — параметры.</RRP_TipItemHelp>
+	<!-- EN: Right-click for options. -->
+	<RRP_TipMenuHelp>Правый клик — параметры.</RRP_TipMenuHelp>
+	<!-- EN: Minimum stock: {0} -->
+	<RRP_TipMinimum>Минимальный запас: {0}</RRP_TipMinimum>
+	<!-- EN: Close to the minimum stock of {0}. -->
+	<RRP_TipNearMinimum>Близко к минимальному запасу {0}.</RRP_TipNearMinimum>
+	<!-- EN: New: stored for the first time this game. Click the row to clear the mark. -->
+	<RRP_TipNew>Новое: впервые хранится в этой игре. Нажмите на строку, чтобы убрать метку.</RRP_TipNew>
+	<!-- EN: Holds new or back-in-stock resources. -->
+	<RRP_TipNewInside>Содержит новые ресурсы или ресурсы, снова появившиеся в запасе.</RRP_TipNewInside>
+	<!-- EN: On the map: {0} (counting everything, not just storage) -->
+	<RRP_TipOnMap>На карте: {0} (учитывая всё, а не только хранилище)</RRP_TipOnMap>
+	<!-- EN: Outside storage: {0} -->
+	<RRP_TipOutsideStorage>Вне хранилища: {0}</RRP_TipOutsideStorage>
+	<!-- EN: Runs out in about {0} at the current rate. -->
+	<RRP_TipRunOut>Закончится примерно через {0} при текущей скорости.</RRP_TipRunOut>
+	<!-- EN: Total: {0} -->
+	<RRP_TipTotal>Всего: {0}</RRP_TipTotal>
+	<!-- EN: Value: {0} -->
+	<RRP_TipValue>Ценность: {0}</RRP_TipValue>
+	<!-- EN: Resources -->
+	<RRP_Title>Ресурсы</RRP_Title>
+	<!-- EN: Trend period -->
+	<RRP_TrendHours>Период тренда</RRP_TrendHours>
+	<!-- EN: The arrows compare the count now with the count this long ago. -->
+	<RRP_TrendHoursTip>Стрелки сравнивают текущее количество с количеством столько времени назад.</RRP_TrendHoursTip>
+	<!-- EN: Show trends -->
+	<RRP_Trends>Показывать тренды</RRP_Trends>
+	<!-- EN: Records every resource's count each hour, saved with the game, and marks rows that went up or down. Needed for the history window. -->
+	<RRP_TrendsTip>Записывает количество каждого ресурса каждый час, сохранение вместе с игрой, и помечает строки, выросшие или уменьшившиеся. Нужно для окна истории.</RRP_TrendsTip>
+	<!-- EN: Unhide... ({0}) -->
+	<RRP_Unhide>Показать... ({0})</RRP_Unhide>
+	<!-- EN: Unhide -->
+	<RRP_UnhideTitle>Показать</RRP_UnhideTitle>
+	<!-- EN: Unpin -->
+	<RRP_Unpin>Открепить</RRP_Unpin>
+	<!-- EN: Unpin all ({0}) -->
+	<RRP_UnpinAll>Открепить все ({0})</RRP_UnpinAll>
+	<!-- EN: Returns every pinned row to its place. -->
+	<RRP_UnpinAllTip>Возвращает каждую закреплённую строку на её место.</RRP_UnpinAllTip>
+	<!-- EN: Width with names -->
+	<RRP_Width>Ширина с названиями</RRP_Width>
+	<!-- EN: How wide the readout is when it shows names. -->
+	<RRP_WidthTip>Насколько широка сводка, когда она показывает названия.</RRP_WidthTip>
+</LanguageData>

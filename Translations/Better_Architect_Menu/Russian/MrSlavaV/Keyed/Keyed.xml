@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Add buildable -->
+	<BA.AddBuildable>Добавить строительное</BA.AddBuildable>
+	<!-- EN: Add Buildable -->
+	<BA.AddBuildableTitle>Добавить строительное</BA.AddBuildableTitle>
+	<!-- EN: Add special designator -->
+	<BA.AddSpecialDesignator>Добавить специальное обозначение</BA.AddSpecialDesignator>
+	<!-- EN: Add Special Designator -->
+	<BA.AddSpecialDesignatorTitle>Добавить специальное обозначение</BA.AddSpecialDesignatorTitle>
+	<!-- EN: Background transparency -->
+	<BA.BackgroundAlpha>Прозрачность фона</BA.BackgroundAlpha>
+	<!-- EN: Beauty -->
+	<BA.Beauty>Красота</BA.Beauty>
+	<!-- EN: {0} ({1}) -->
+	<BA.CategoryOptionFormat>{0} ({1})</BA.CategoryOptionFormat>
+	<!-- EN: Cleanliness -->
+	<BA.Cleanliness>Чистота</BA.Cleanliness>
+	<!-- EN: Click to reveal -->
+	<BA.ClickToReveal>Нажмите, чтобы раскрыть</BA.ClickToReveal>
+	<!-- EN: Close -->
+	<BA.Close>Закрыть</BA.Close>
+	<!-- EN: Comfort -->
+	<BA.Comfort>Комфорт</BA.Comfort>
+	<!-- EN: Cover effectiveness -->
+	<BA.CoverEffectiveness>Эффективность укрытия</BA.CoverEffectiveness>
+	<!-- EN: Debug: show UI order -->
+	<BA.DebugShowUiOrder>Отладка: показывать порядок в интерфейсе</BA.DebugShowUiOrder>
+	<!-- EN: Draws each designator's UI order (uiOrder) on its icon in the architect menu. For debugging designator sorting and writing uiOrder patches. -->
+	<BA.DebugShowUiOrderTooltip>Рисует порядок обозначения в интерфейсе (uiOrder) на его значке в меню архитектора. Для отладки сортировки обозначений и написания патчей uiOrder.</BA.DebugShowUiOrderTooltip>
+	<!-- EN: Default -->
+	<BA.Default>По умолчанию</BA.Default>
+	<!-- EN: Door opening speed -->
+	<BA.DoorOpeningSpeed>Скорость открытия двери</BA.DoorOpeningSpeed>
+	<!-- EN: Toggle Edit Mode -->
+	<BA.EditModeToggleTooltip>Переключить режим редактирования</BA.EditModeToggleTooltip>
+	<!-- EN: Fill from the bottom up -->
+	<BA.FillBottomUp>Заполнять снизу вверх</BA.FillBottomUp>
+	<!-- EN: Lay designators out starting at the bottom row instead of the top, so a partly filled row sits at the top of the panel. This only changes where things are placed, not their order. Ignored while edit mode is on. -->
+	<BA.FillBottomUpTooltip>Располагать обозначения начиная с нижнего ряда, а не с верхнего, чтобы частично заполненный ряд находился вверху панели. Это меняет только расположение, а не порядок. Игнорируется, пока включён режим редактирования.</BA.FillBottomUpTooltip>
+	<!-- EN: Flammability -->
+	<BA.Flammability>Горючесть</BA.Flammability>
+	<!-- EN: Free -->
+	<BA.Free>Бесплатно</BA.Free>
+	<!-- EN: Group by Tech Level -->
+	<BA.GroupByTechLevel>Группировать по технологическому уровню</BA.GroupByTechLevel>
+	<!-- EN: Health -->
+	<BA.Health>Прочность</BA.Health>
+	<!-- EN: Hide on building selection -->
+	<BA.HideOnSelection>Скрывать при выборе здания</BA.HideOnSelection>
+	<!-- EN: When building is selected, fully hide the menu. -->
+	<BA.HideOnSelectionTooltip>Когда здание выбрано, полностью скрывать меню.</BA.HideOnSelectionTooltip>
+	<!-- EN: Label -->
+	<BA.Label>Название</BA.Label>
+	<!-- EN: Loading Better Architect ... -->
+	<BA.LoadingLabel>Загрузка Better Architect ...</BA.LoadingLabel>
+	<!-- EN: Max power output -->
+	<BA.MaxPowerOutput>Максимальная выходная мощность</BA.MaxPowerOutput>
+	<!-- EN: Menu height -->
+	<BA.MenuHeight>Высота меню</BA.MenuHeight>
+	<!-- EN: Other -->
+	<BA.More>Другое</BA.More>
+	<!-- EN: Move speed -->
+	<BA.MoveSpeed>Скорость передвижения</BA.MoveSpeed>
+	<!-- EN: Mystery unlocks -->
+	<BA.MysteryUnlocks>Загадочные разблокировки</BA.MysteryUnlocks>
+	<!-- EN: Buildings unlocked by research arrive gift-wrapped in the architect menu. Click one to reveal it. -->
+	<BA.MysteryUnlocksTooltip>Здания, разблокируемые исследованиями, прибывают в меню архитектора завёрнутыми в подарочную упаковку. Нажмите на одно, чтобы раскрыть его.</BA.MysteryUnlocksTooltip>
+	<!-- EN: NEW -->
+	<BA.NewUnlockBadge>НОВОЕ</BA.NewUnlockBadge>
+	<!-- EN: No categories available -->
+	<BA.NoCategoriesAvailable>Нет доступных категорий</BA.NoCategoriesAvailable>
+	<!-- EN: There is nothing available to build yet. -->
+	<BA.NothingAvailableToBuild>Пока ещё нечего строить.</BA.NothingAvailableToBuild>
+	<!-- EN: Edit parent category visibility -->
+	<BA.OpenParentVisibility>Изменить видимость родительских категорий</BA.OpenParentVisibility>
+	<!-- EN: Power consumption -->
+	<BA.PowerConsumption>Потребление энергии</BA.PowerConsumption>
+	<!-- EN: Recreation power -->
+	<BA.RecreationPower>Мощность для отдыха</BA.RecreationPower>
+	<!-- EN: Remember subcategory -->
+	<BA.RememberSubcategory>Запоминать подкатегорию</BA.RememberSubcategory>
+	<!-- EN: When enabled, the mod will remember the last selected subcategory for each main category. When disabled, it will always default to the first subcategory. -->
+	<BA.RememberSubcategoryTooltip>Когда функция включена, мод будет запоминать последнюю выбранную подкатегорию для каждой основной категории. Когда отключена, всегда будет выбираться первая подкатегория.</BA.RememberSubcategoryTooltip>
+	<!-- EN: Reset all edit-mode overrides -->
+	<BA.ResetAll>Сбросить все переопределения режима редактирования</BA.ResetAll>
+	<!-- EN: All edit-mode settings were reset. -->
+	<BA.ResetAllComplete>Все настройки режима редактирования были сброшены.</BA.ResetAllComplete>
+	<!-- EN: Drag to resize the menu width. Right-click to reset it to full width. -->
+	<BA.ResizeWidthTip>Потяните, чтобы изменить ширину меню. Щёлкните правой кнопкой, чтобы вернуть полную ширину.</BA.ResizeWidthTip>
+	<!-- EN: Reveal all ({0}) -->
+	<BA.RevealAll>Раскрыть все ({0})</BA.RevealAll>
+	<!-- EN: Showing {0} / {1} -->
+	<BA.SearchShowing>Показано {0} / {1}</BA.SearchShowing>
+	<!-- EN: Optional edit-mode tools for customizing parent/child categories and designator layout. -->
+	<BA.SettingsIntro>Необязательные инструменты режима редактирования для настройки родительских и дочерних категорий и расположения обозначений.</BA.SettingsIntro>
+	<!-- EN: Skill required -->
+	<BA.SkillRequired>Требуемый навык</BA.SkillRequired>
+	<!-- EN: Checked parent categories are visible. Uncheck to hide from Architect tabs. -->
+	<BA.SkipParentCategoriesDesc>Отмеченные родительские категории видны. Снимите отметку, чтобы скрыть их со вкладок архитектора.</BA.SkipParentCategoriesDesc>
+	<!-- EN: Parent Category Rendering -->
+	<BA.SkipParentCategoriesTitle>Отображение родительских категорий</BA.SkipParentCategoriesTitle>
+	<!-- EN: Add buildable or special designator -->
+	<BA.TooltipAddBuildableOrSpecialDesignator>Добавить строительное или специальное обозначение</BA.TooltipAddBuildableOrSpecialDesignator>
+	<!-- EN: Add category to this parent -->
+	<BA.TooltipAddCategoryToParent>Добавить категорию к этому родителю</BA.TooltipAddCategoryToParent>
+	<!-- EN: Remove designator -->
+	<BA.TooltipRemoveDesignator>Удалить обозначение</BA.TooltipRemoveDesignator>
+	<!-- EN: Remove selected child category -->
+	<BA.TooltipRemoveSelectedChildCategory>Удалить выбранную дочернюю категорию</BA.TooltipRemoveSelectedChildCategory>
+	<!-- EN: Reset categories for this parent -->
+	<BA.TooltipResetCategoriesForParent>Сбросить категории для этого родителя</BA.TooltipResetCategoriesForParent>
+	<!-- EN: Reset designator overrides for selected category -->
+	<BA.TooltipResetDesignatorsForSelectedCategory>Сбросить переопределения обозначений для выбранной категории</BA.TooltipResetDesignatorsForSelectedCategory>
+	<!-- EN: Total storage capacity -->
+	<BA.TotalStorageCapacity>Общая вместимость хранилища</BA.TotalStorageCapacity>
+	<!-- EN: Use custom floor menu -->
+	<BA.UseSpecialFloorsTab>Использовать пользовательское меню полов</BA.UseSpecialFloorsTab>
+	<!-- EN: Whether the menu should use subcategories for each material, or be more broadly sorted. (WIP) -->
+	<BA.UseSpecialFloorsTabTooltip>Должно ли меню использовать подкатегории для каждого материала или быть более обобщённо отсортировано. (В разработке)</BA.UseSpecialFloorsTabTooltip>
+	<!-- EN: Value -->
+	<BA.Value>Стоимость</BA.Value>
+	<!-- EN: Work speed factor -->
+	<BA.WorkSpeedFactor>Коэффициент скорости работы</BA.WorkSpeedFactor>
+	<!-- EN: Work to build -->
+	<BA.WorkToBuild>Работа на строительство</BA.WorkToBuild>
+</LanguageData>

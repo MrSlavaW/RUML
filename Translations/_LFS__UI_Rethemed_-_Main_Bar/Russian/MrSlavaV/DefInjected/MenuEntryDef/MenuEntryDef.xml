@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Adds a card under the menu's links, with how long the game took to load, that opens Loading Progress' startup impact window, in place of that mod's own label at the menu's foot. Off, the menu has neither; that mod's label on the title screen stays, with its own setting.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Main Bar&lt;/color&gt;&lt;/i&gt; -->
+	<LoadingProgress_LoadingTime.description>Добавляет под ссылками меню карточку с тем, сколько игра загружалась, открывающую окно влияния на запуск из Loading Progress вместо собственной метки того мода внизу меню. Когда выключено, в меню нет ни того ни другого; метка того мода на титульном экране остаётся с собственной настройкой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Main Bar&lt;/color&gt;&lt;/i&gt;</LoadingProgress_LoadingTime.description>
+	<!-- EN: loading time card in the menu -->
+	<LoadingProgress_LoadingTime.label>карточка времени загрузки в меню</LoadingProgress_LoadingTime.label>
+	<!-- EN: Adds a button after Options in the menu that opens Show Mod Updates' list, with how many mods have updated, in place of that mod's own button under the links. Off, the menu has neither; that mod's button on the title screen stays.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Main Bar&lt;/color&gt;&lt;/i&gt; -->
+	<ShowModUpdates_ModUpdates.description>Добавляет в меню после «Настройки» кнопку, открывающую список Show Mod Updates с числом обновившихся модов, вместо собственной кнопки того мода под ссылками. Когда выключено, в меню нет ни того ни другого; кнопка того мода на титульном экране остаётся.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Main Bar&lt;/color&gt;&lt;/i&gt;</ShowModUpdates_ModUpdates.description>
+	<!-- EN: mod updates button in the menu -->
+	<ShowModUpdates_ModUpdates.label>кнопка обновлений модов в меню</ShowModUpdates_ModUpdates.label>
+	<!-- EN: A Save and quit to main menu button with the quit buttons. Saves over this colony's save, keeping a backup, then quits.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Main Bar&lt;/color&gt;&lt;/i&gt; -->
+	<UIRethemedSaves_SaveAndQuitToMainMenu.description>Кнопка «Сохранить и выйти в главное меню» рядом с кнопками выхода. Сохраняет поверх сохранения этой колонии, сохраняя резервную копию, затем выходит.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Main Bar&lt;/color&gt;&lt;/i&gt;</UIRethemedSaves_SaveAndQuitToMainMenu.description>
+	<!-- EN: save and quit to menu -->
+	<UIRethemedSaves_SaveAndQuitToMainMenu.label>сохранить и выйти в меню</UIRethemedSaves_SaveAndQuitToMainMenu.label>
+	<!-- EN: A Save and quit to OS button with the quit buttons. Saves over this colony's save, keeping a backup, then closes the game.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Main Bar&lt;/color&gt;&lt;/i&gt; -->
+	<UIRethemedSaves_SaveAndQuitToOS.description>Кнопка «Сохранить и выйти в ОС» рядом с кнопками выхода. Сохраняет поверх сохранения этой колонии, сохраняя резервную копию, затем закрывает игру.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Main Bar&lt;/color&gt;&lt;/i&gt;</UIRethemedSaves_SaveAndQuitToOS.description>
+	<!-- EN: save and quit to OS -->
+	<UIRethemedSaves_SaveAndQuitToOS.label>сохранить и выйти в ОС</UIRethemedSaves_SaveAndQuitToOS.label>
+</LanguageData>

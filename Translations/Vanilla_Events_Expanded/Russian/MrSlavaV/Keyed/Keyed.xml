@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: A transport pod carrying a {PAWN_kind} called {PAWN_nameDef} is crashing nearby. If it survives the crash, it will be badly wounded.  If you tend to its wounds, it may decide to stick around. -->
+	<VEE_AnimalPodCrashDesc>Транспортная капсула с {PAWN_kind} по имени {PAWN_nameDef} совершает аварийную посадку неподалёку. Если она переживёт крушение, то будет тяжело ранена. Если вы перевяжете её раны, она может решить остаться.</VEE_AnimalPodCrashDesc>
+	<!-- EN: The animal you rescued is joining the colony. -->
+	<VEE_AnimalPodCrashDesc_AceptedJoining>Спасённое вами животное присоединяется к колонии.</VEE_AnimalPodCrashDesc_AceptedJoining>
+	<!-- EN: The animal you rescued isn't joining the colony. -->
+	<VEE_AnimalPodCrashDesc_RefusedJoining>Спасённое вами животное не присоединяется к колонии.</VEE_AnimalPodCrashDesc_RefusedJoining>
+	<!-- EN: Animal pod crash -->
+	<VEE_AnimalPodCrashLabel>Крушение капсулы с животным</VEE_AnimalPodCrashLabel>
+	<!-- EN: Rescued animal joined -->
+	<VEE_AnimalPodCrashLabel_AceptedJoining>Спасённое животное присоединилось</VEE_AnimalPodCrashLabel_AceptedJoining>
+	<!-- EN: Rescued animal didn't join -->
+	<VEE_AnimalPodCrashLabel_RefusedJoining>Спасённое животное не присоединилось</VEE_AnimalPodCrashLabel_RefusedJoining>
+	<!-- EN: You have detected a cluster of cargo pods landing nearby!  They seem to contain random apparel, which you can retrieve from the wreckage. -->
+	<VEE_ApparelCargoPodDesc>Вы обнаружили группу грузовых капсул, приземляющихся неподалёку! Похоже, они содержат случайную одежду, которую вы можете забрать из обломков.</VEE_ApparelCargoPodDesc>
+	<!-- EN: Cargo pods (apparel) -->
+	<VEE_ApparelCargoPodLabel>Грузовые капсулы (одежда)</VEE_ApparelCargoPodLabel>
+	<!-- EN: A small pack of {0} has wandered into the area from the wilderness.  They appear to be accustomed to human presence, and have immediately bonded with the colony.   Given their natural combat capabilities, they will make excellent defensive pets if you assign a handler to train them. Alternatively, if you cannot afford to feed them, they can be slaughtered for food. -->
+	<VEE_BattleAnimalsWanderDesc>Небольшая стая животных {0} забрела в местность из дикой природы. По-видимому, они привыкли к присутствию людей и сразу привязались к колонии. Учитывая их природные боевые способности, они станут отличными защитными питомцами, если вы назначите дрессировщика для их обучения. Либо, если вы не можете позволить себе их кормить, их можно забить на еду.</VEE_BattleAnimalsWanderDesc>
+	<!-- EN: Battle animals wander in -->
+	<VEE_BattleAnimalsWanderLabel>Боевые животные забредают</VEE_BattleAnimalsWanderLabel>
+	<!-- EN: A small group of {0} has wandered into the area from the wilderness.  They appear to be the remnants of a lost or destroyed merchant caravan, as they are burdened with packs full of trading goods.  You can attempt to tame the animals to claim them and their cargo safely, or you can hunt them down to forcibly take the supplies. -->
+	<VEE_CaravanAnimalsWanderDesc>Небольшая группа животных {0} забрела в местность из дикой природы. По-видимому, это остатки потерянного или уничтоженного торгового каравана, поскольку они обременены рюкзаками с торговыми товарами. Вы можете попробовать приручить животных, чтобы безопасно забрать их и их груз, или выследить их, чтобы силой отнять припасы.</VEE_CaravanAnimalsWanderDesc>
+	<!-- EN: Caravan animals wander in -->
+	<VEE_CaravanAnimalsWanderLabel>Животные каравана забредают</VEE_CaravanAnimalsWanderLabel>
+	<!-- EN: Survivors offer to join -->
+	<VEE_CrashlandedChoiceLabel>Выжившие предлагают присоединиться</VEE_CrashlandedChoiceLabel>
+	<!-- EN: The crashlanded survivors have noticed your colony's struggling numbers. Realizing that survival on the rim is nearly impossible alone, they have offered to join your settlement, bringing their pet and supplies with them.  Do you accept their offer? -->
+	<VEE_CrashlandedChoiceText>Выжившие после крушения заметили нехватку численности вашей колонии. Понимая, что выжить на границе почти невозможно в одиночку, они предложили присоединиться к вашему поселению, принеся с собой питомца и припасы. Принимаете ли вы их предложение?</VEE_CrashlandedChoiceText>
+	<!-- EN: Three escape pods have slammed into the ground nearby.   Three survivors have emerged from the wreckage, looking dazed and lost. They appear to have barely escaped a ship being torn apart in orbit. They will likely rest here to recover from cryptosleep sickness before moving on. -->
+	<VEE_CrashlandedDesc>Три спасательные капсулы врезались в землю неподалёку. Из обломков вышли трое выживших, выглядевших ошеломлёнными и потерянными. Похоже, они едва избежали гибели на корабле, разорванном на орбите. Они, вероятно, отдохнут здесь, чтобы восстановиться от криосонной болезни, прежде чем двинуться дальше.</VEE_CrashlandedDesc>
+	<!-- EN: Crashlanded -->
+	<VEE_CrashlandedLabel>Аварийная посадка</VEE_CrashlandedLabel>
+	<!-- EN: Crashlanding survivors are packing their things and leaving. -->
+	<VEE_CrashlandedLeaving>Выжившие после крушения упаковывают вещи и уходят.</VEE_CrashlandedLeaving>
+	<!-- EN: A grove of wild {0} has sprouted nearby!  If you wait for the plants to grow, you'll be able to harvest them. -->
+	<VEE_CropSproutDesc>Роща дикого {0} проросла неподалёку! Если вы подождёте, пока растения вырастут, вы сможете их собрать.</VEE_CropSproutDesc>
+	<!-- EN: Wild {0} sprout -->
+	<VEE_CropSproutLabel>Дикие всходы {0}</VEE_CropSproutLabel>
+	<!-- EN: Current stage: {0}. Stage has been active for {1} -->
+	<VEE_CurrentStage>Текущий этап: {0}. Этап активен уже {1}</VEE_CurrentStage>
+	<!-- EN: Number of day(s) in-between purple events: -->
+	<VEE_DaysBetweenPurpleEvents>Количество дней между особыми событиями:</VEE_DaysBetweenPurpleEvents>
+	<!-- EN: Decaying due to drought. -->
+	<VEE_Decay>Разложение из-за засухи.</VEE_Decay>
+	<!-- EN: Adjusted fertility due to drought: {0} -->
+	<VEE_DroughtGui>Скорректированное плодородие из-за засухи: {0}</VEE_DroughtGui>
+	<!-- EN: A magnitude {0} earthquake has struck the region!  The violent shaking has ruptured the ground and caused severe structural damage near the epicenter. Repairs may be required. -->
+	<VEE_EarthquakeDesc>Землетрясение магнитудой {0} ударило по региону! Сильная тряска разорвала землю и причинила серьёзные структурные повреждения вблизи эпицентра. Может потребоваться ремонт.</VEE_EarthquakeDesc>
+	<!-- EN: Earthquake (magnitude {0}) -->
+	<VEE_EarthquakeLabel>Землетрясение (магнитуда {0})</VEE_EarthquakeLabel>
+	<!-- EN: Elder -->
+	<VEE_Elder>Пожилой</VEE_Elder>
+	<!-- EN: Female -->
+	<VEE_Female>Женщина</VEE_Female>
+	<!-- EN: Hide haze visual effects -->
+	<VEE_HideHazeVisualEffects>Скрыть визуальные эффекты дымки</VEE_HideHazeVisualEffects>
+	<!-- EN: Remove the haze visual effect that appears with the "Scorch" purple event. This only affects the visual effect. -->
+	<VEE_HideHazeVisualEffectsDesc>Удалить визуальный эффект дымки, который появляется при особом событии «Зной». Это влияет только на визуальный эффект.</VEE_HideHazeVisualEffectsDesc>
+	<!-- EN: A small hunting party from {0} has entered the area.  They have come to hunt the local wildlife for meat and leather. They are peaceful and will not attack your colonists, but they may deplete the local game. Once each hunter bags an animal, they will pack up their kills and leave. -->
+	<VEE_HuntingPartyDesc>Небольшая охотничья партия от {0} вошла в местность. Они пришли охотиться на местную дичь ради мяса и кожи. Они мирны и не будут атаковать ваших колонистов, но могут истощить местную дичь. Как только каждый охотник подстрелит животное, они упакуют свою добычу и уйдут.</VEE_HuntingPartyDesc>
+	<!-- EN: Hunting party -->
+	<VEE_HuntingPartyLabel>Охотничья партия</VEE_HuntingPartyLabel>
+	<!-- EN: Male -->
+	<VEE_Male>Мужчина</VEE_Male>
+	<!-- EN: A lone, scaria-infected {0} has entered the area from the wilderness.  It is entirely rabid and will aggressively attack any human it sees. Keep your colonists inside or draft them to deal with the threat.  Because of the disease, it will likely die on its own in a few days. -->
+	<VEE_ManhunterSingleArrivalDesc>Одинокое животное {0}, заражённое чесоткой, вошло в местность из дикой природы. Оно полностью бешеное и будет агрессивно атаковать любого человека, которого увидит. Держите колонистов внутри или мобилизуйте их для борьбы с угрозой. Из-за болезни оно, вероятно, погибнет само через несколько дней.</VEE_ManhunterSingleArrivalDesc>
+	<!-- EN: Manhunter: {0} -->
+	<VEE_ManhunterSingleArrivalLabel>Людоед: {0}</VEE_ManhunterSingleArrivalLabel>
+	<!-- EN: You need to be ingame to end game conditions -->
+	<VEE_NeedToBeIngame>Вы должны быть в игре, чтобы завершать игровые условия</VEE_NeedToBeIngame>
+	<!-- EN: A massive orbital ship from {0} has suffered a catastrophic structural failure in orbit directly above your region!  For the next several hours, massive chunks of hull, volatile engine components, cargo bays, and escape pods will rain down across the area.  Keep your colonists under roofs or carefully dodge the falling debris. Once the shower ends, there will be a lot of resources to salvage, and likely survivors to rescue from the wreckage. -->
+	<VEE_OrbitalCrashDesc>Огромный орбитальный корабль от {0} потерпел катастрофическую структурную аварию на орбите прямо над вашим регионом! В течение следующих нескольких часов на местность дождём посыплются массивные обломки корпуса, нестабильные компоненты двигателя, грузовые отсеки и спасательные капсулы. Держите колонистов под крышами или осторожно уворачивайтесь от падающих обломков. Когда поток закончится, останется много ресурсов для сбора и, вероятно, выжившие, которых можно спасти с обломков.</VEE_OrbitalCrashDesc>
+	<!-- EN: Orbital ship crash -->
+	<VEE_OrbitalCrashLabel>Крушение орбитального корабля</VEE_OrbitalCrashLabel>
+	<!-- EN: Reset Settings -->
+	<VEE_ResetSettings>Сбросить настройки</VEE_ResetSettings>
+	<!-- EN: A heavily damaged shuttle is plummeting from the sky and will violently crash nearby.  The impact will scatter chemfuel and ignite a dangerous fire.  Cargo and passengers will be found among the wreckage.  You must act quickly if you want to rescue the survivors, salvage the cargo, and stop the fire from spreading out of control. -->
+	<VEE_ShuttleCrashDesc>Тяжело повреждённый шаттл падает с неба и вскоре яростно разобьётся неподалёку. Удар разбросает химическое топливо и зажжёт опасный пожар. Среди обломков найдутся груз и пассажиры. Вы должны действовать быстро, если хотите спасти выживших, собрать груз и не дать пожару выйти из-под контроля.</VEE_ShuttleCrashDesc>
+	<!-- EN: Shuttle crash -->
+	<VEE_ShuttleCrashLabel>Крушение шаттла</VEE_ShuttleCrashLabel>
+	<!-- EN: Stop map condition... -->
+	<VEE_StopMapCondition>Остановить условие карты...</VEE_StopMapCondition>
+	<!-- EN: Stop world condition... -->
+	<VEE_StopWorldCondition>Остановить мировое условие...</VEE_StopWorldCondition>
+	<!-- EN: {PAWN_nameDef} has revealed {PAWN_possessive} true colors!  {PAWN_pronoun} was an agent of {Hostile_FactionName} sent to infiltrate your colony. {PAWN_pronoun} has violently turned against you and is now attacking your settlement from the inside. You can subdue or kill {PAWN_objective}! -->
+	<VEE_TraitorDesc>{PAWN_nameDef} показал {PAWN_possessive} истинное лицо! {PAWN_pronoun} был агентом {Hostile_FactionName}, посланным внедриться в вашу колонию. {PAWN_pronoun} яростно обернулся против вас и теперь атакует ваше поселение изнутри. Вы можете усмирить или убить {PAWN_objective}!</VEE_TraitorDesc>
+	<!-- EN: The visitors turned out to be a deceptive raid from {0}. They are attacking immediately. -->
+	<VEE_TraitorGroupDesc>Посетители оказались коварным рейдом от {0}. Они атакуют немедленно.</VEE_TraitorGroupDesc>
+	<!-- EN: Raid (Visitors) -->
+	<VEE_TraitorGroupLabel>Рейд (посетители)</VEE_TraitorGroupLabel>
+	<!-- EN: Traitor: {PAWN_nameDef} -->
+	<VEE_TraitorLabel>Предатель: {PAWN_nameDef}</VEE_TraitorLabel>
+	<!-- EN: You have detected a cargo pod landing nearby!  It seems to have carried some weapon, which you can retrieve from the wreckage. -->
+	<VEE_WeaponCargoPodDesc>Вы обнаружили грузовую капсулу, приземляющуюся неподалёку! Похоже, она перевозила некое оружие, которое вы можете забрать из обломков.</VEE_WeaponCargoPodDesc>
+	<!-- EN: Cargo pods (weapon) -->
+	<VEE_WeaponCargoPodLabel>Грузовые капсулы (оружие)</VEE_WeaponCargoPodLabel>
+	<!-- EN: Desperate refugees -->
+	<VEE_WhiteoutRefugees>Отчаявшиеся беженцы</VEE_WhiteoutRefugees>
+	<!-- EN: A small group of {0} freezing survivors has appeared at the edge of your settlement.  They are severely hypothermic and starving due to the ongoing whiteout. They are begging you to open your doors and share your warmth and food.  Be warned: they have the wild look of desperate people. If you turn them away to freeze in the snow, they will likely try to take your shelter by force.  Will you accept them? -->
+	<VEE_WhiteoutRefugeesText>Небольшая группа из {0} замерзающих выживших появилась у края вашего поселения. Они находятся в тяжёлой гипотермии и голодают из-за продолжающейся метели. Они умоляют вас открыть двери и поделиться теплом и едой. Будьте предупреждены: у них дикий вид отчаявшихся людей. Если вы отвергнете их и они замёрзнут в снегу, они, вероятно, попытаются силой захватить ваше убежище. Принимаете ли вы их?</VEE_WhiteoutRefugeesText>
+	<!-- EN: The refugees are grateful for your mercy and have joined the colony to recover from their ordeal. -->
+	<VEE_WhiteoutRefugees_Accepted>Беженцы благодарны за вашу милость и присоединились к колонии, чтобы оправиться от испытаний.</VEE_WhiteoutRefugees_Accepted>
+	<!-- EN: The refugees have turned on you! Betrayed and desperate, they have sworn to take your shelter by force.  They are attacking immediately. -->
+	<VEE_WhiteoutRefugees_Rejected>Беженцы обернулись против вас! Преданные и отчаявшиеся, они поклялись силой захватить ваше убежище. Они атакуют немедленно.</VEE_WhiteoutRefugees_Rejected>
+	<!-- EN: A small tribe of humans living among wild animals has wandered into the area.  They are primitive and hungry, and will actively forage for food, which includes eating your crops or raiding unsecured food stockpiles.  You can attempt to tame them one by one to add them to your colony, arrest them, or deal with them by force if they become too much of a nuisance. -->
+	<VEE_WildMenWanderDesc>Небольшое племя людей, живущих среди диких животных, забрело в местность. Они примитивны и голодны и будут активно добывать еду, что включает поедание ваших посевов или рейды на незащищённые запасы еды. Вы можете попытаться приручить их по одному, чтобы добавить в колонию, арестовать их или разобраться с ними силой, если они станут слишком надоедливыми.</VEE_WildMenWanderDesc>
+	<!-- EN: Wild men wander in -->
+	<VEE_WildMenWanderLabel>Дикие люди забредают</VEE_WildMenWanderLabel>
+	<!-- EN: Young -->
+	<VEE_Young>Молодой</VEE_Young>
+</LanguageData>

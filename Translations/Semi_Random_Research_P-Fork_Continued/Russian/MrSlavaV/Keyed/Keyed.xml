@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Semi Random Research is active. -->
+	<CM_Semi_Random_Research_Active>Semi Random Research активен.</CM_Semi_Random_Research_Active>
+	<!-- EN: Advance tech level -->
+	<CM_Semi_Random_Research_AdvanceTechLevel>Перейти на следующий техноуровень</CM_Semi_Random_Research_AdvanceTechLevel>
+	<!-- EN: Also requires: {0}. Click to inspect. -->
+	<CM_Semi_Random_Research_AlsoRequires>Также требуется: {0}. Нажмите, чтобы осмотреть.</CM_Semi_Random_Research_AlsoRequires>
+	<!-- EN: Auto open -->
+	<CM_Semi_Random_Research_AutoOpenToggleLabel>Автооткрытие</CM_Semi_Random_Research_AutoOpenToggleLabel>
+	<!-- EN: Auto-started research: {0} -->
+	<CM_Semi_Random_Research_AutoStarted>Автоматически начато исследование: {0}</CM_Semi_Random_Research_AutoStarted>
+	<!-- EN: Auto -->
+	<CM_Semi_Random_Research_AutoToggleLabel>Авто</CM_Semi_Random_Research_AutoToggleLabel>
+	<!-- EN: Currently off. Click to turn on. -->
+	<CM_Semi_Random_Research_AutoToggleStateOff>Сейчас выключено. Нажмите, чтобы включить.</CM_Semi_Random_Research_AutoToggleStateOff>
+	<!-- EN: Currently on. Click to turn off. -->
+	<CM_Semi_Random_Research_AutoToggleStateOn>Сейчас включено. Нажмите, чтобы выключить.</CM_Semi_Random_Research_AutoToggleStateOn>
+	<!-- EN: Auto research: when nothing is being researched, the cheapest project on offer is started for you. The pick only happens once you close this window, so you always get the chance to choose yourself first. -->
+	<CM_Semi_Random_Research_AutoToggleTip>Автоисследование: когда ничего не исследуется, для вас запускается самый дешёвый предлагаемый проект. Выбор происходит только после закрытия этого окна, поэтому у вас всегда есть шанс выбрать самому сначала.</CM_Semi_Random_Research_AutoToggleTip>
+	<!-- EN: Available advanced dark research -->
+	<CM_Semi_Random_Research_AvailableAdvancedDark>Доступно продвинутое тёмное исследование</CM_Semi_Random_Research_AvailableAdvancedDark>
+	<!-- EN: Available dark research -->
+	<CM_Semi_Random_Research_AvailableDark>Доступно тёмное исследование</CM_Semi_Random_Research_AvailableDark>
+	<!-- EN: Available gravtech research -->
+	<CM_Semi_Random_Research_AvailableGravtech>Доступно гравитехнологическое исследование</CM_Semi_Random_Research_AvailableGravtech>
+	<!-- EN: Available projects -->
+	<CM_Semi_Random_Research_Available_Projects>Доступные проекты</CM_Semi_Random_Research_Available_Projects>
+	<!-- EN: Back to {0} -->
+	<CM_Semi_Random_Research_BackToResearch>Назад к {0}</CM_Semi_Random_Research_BackToResearch>
+	<!-- EN: Set aside by a snoozed prerequisite -->
+	<CM_Semi_Random_Research_BlockedBySnoozeHeader>Отложено отложенным предусловием</CM_Semi_Random_Research_BlockedBySnoozeHeader>
+	<!-- EN: Set aside because a prerequisite is snoozed: {0}. Unsnooze that project to have this one offered again. -->
+	<CM_Semi_Random_Research_BlockedBySnoozeTip>Отложено, потому что его предусловие отложено: {0}. Снимите откладывание с того проекта, чтобы этот снова предлагался.</CM_Semi_Random_Research_BlockedBySnoozeTip>
+	<!-- EN: Collecting data... -->
+	<CM_Semi_Random_Research_CollectingData>Сбор данных…</CM_Semi_Random_Research_CollectingData>
+	<!-- EN: Complete -->
+	<CM_Semi_Random_Research_Complete>Завершено</CM_Semi_Random_Research_Complete>
+	<!-- EN: These projects depend on it and will also be set aside until you unsnooze it: -->
+	<CM_Semi_Random_Research_ConfirmSnooze>Эти проекты зависят от него и также будут отложены, пока вы не снимете с него откладывание:</CM_Semi_Random_Research_ConfirmSnooze>
+	<!-- EN: Snooze {0}? -->
+	<CM_Semi_Random_Research_ConfirmSnoozeTitle>Отложить {0}?</CM_Semi_Random_Research_ConfirmSnoozeTitle>
+	<!-- EN: Currently researching -->
+	<CM_Semi_Random_Research_CurrentlyResearching>Сейчас исследуется</CM_Semi_Random_Research_CurrentlyResearching>
+	<!-- EN: Complete around {0} -->
+	<CM_Semi_Random_Research_ETA_CompleteAround>Завершение около {0}</CM_Semi_Random_Research_ETA_CompleteAround>
+	<!-- EN: {0} day -->
+	<CM_Semi_Random_Research_ETA_Day>{0} день</CM_Semi_Random_Research_ETA_Day>
+	<!-- EN: {0} days -->
+	<CM_Semi_Random_Research_ETA_Days>{0} дней</CM_Semi_Random_Research_ETA_Days>
+	<!-- EN: {0} hours -->
+	<CM_Semi_Random_Research_ETA_Hours>{0} часов</CM_Semi_Random_Research_ETA_Hours>
+	<!-- EN: Unknown (no 10-day average yet) -->
+	<CM_Semi_Random_Research_ETA_UnknownNoAverage>Неизвестно (нет среднего за 10 дней)</CM_Semi_Random_Research_ETA_UnknownNoAverage>
+	<!-- EN: {0} until complete -->
+	<CM_Semi_Random_Research_ETA_UntilComplete>{0} до завершения</CM_Semi_Random_Research_ETA_UntilComplete>
+	<!-- EN: {0} year -->
+	<CM_Semi_Random_Research_ETA_Year>{0} год</CM_Semi_Random_Research_ETA_Year>
+	<!-- EN: {0} years -->
+	<CM_Semi_Random_Research_ETA_Years>{0} лет</CM_Semi_Random_Research_ETA_Years>
+	<!-- EN: Emergence -->
+	<CM_Semi_Random_Research_Emergence>Возникновение</CM_Semi_Random_Research_Emergence>
+	<!-- EN: {0} {1}/{2} ({3}%) {4}/{5} {6} -->
+	<CM_Semi_Random_Research_EraProgressTooltip>{0} {1}/{2} ({3}%) {4}/{5} {6}</CM_Semi_Random_Research_EraProgressTooltip>
+	<!-- EN: {0} {1}/{2} ({3}%) {4} -->
+	<CM_Semi_Random_Research_EraProgressTooltipNoPoints>{0} {1}/{2} ({3}%) {4}</CM_Semi_Random_Research_EraProgressTooltipNoPoints>
+	<!-- EN: Faction: -->
+	<CM_Semi_Random_Research_FactionPrefix>Фракция:</CM_Semi_Random_Research_FactionPrefix>
+	<!-- EN: Completing this project satisfies the remaining research prerequisite. Click to inspect. -->
+	<CM_Semi_Random_Research_FinalResearchPrerequisite>Завершение этого проекта удовлетворяет оставшемуся исследовательскому предусловию. Нажмите, чтобы осмотреть.</CM_Semi_Random_Research_FinalResearchPrerequisite>
+	<!-- EN: Dev: finish the selected project now -->
+	<CM_Semi_Random_Research_FinishNowTip>Разраб.: завершить выбранный проект сейчас</CM_Semi_Random_Research_FinishNowTip>
+	<!-- EN: Finished -->
+	<CM_Semi_Random_Research_Finished>Завершено</CM_Semi_Random_Research_Finished>
+	<!-- EN: Foundation -->
+	<CM_Semi_Random_Research_Foundation>Фундамент</CM_Semi_Random_Research_Foundation>
+	<!-- EN: Genesis: this era is the limit of what your tech level can research until your colony advances to the next era. -->
+	<CM_Semi_Random_Research_GenesisTechLimit>Genesis: эта эпоха — предел того, что может исследовать ваш техноуровень, пока колония не перейдёт к следующей эпохе.</CM_Semi_Random_Research_GenesisTechLimit>
+	<!-- EN: Average -->
+	<CM_Semi_Random_Research_GraphAverage>Среднее</CM_Semi_Random_Research_GraphAverage>
+	<!-- EN: Switched to Nice Research Tab. -->
+	<CM_Semi_Random_Research_Handover_Nice>Переключено на Nice Research Tab.</CM_Semi_Random_Research_Handover_Nice>
+	<!-- EN: Switched to Nice Research Tab. Prohibit normal project selection is still on. -->
+	<CM_Semi_Random_Research_Handover_Nice_Restricted>Переключено на Nice Research Tab. Запрет обычного выбора проекта по-прежнему включён.</CM_Semi_Random_Research_Handover_Nice_Restricted>
+	<!-- EN: Switched to Node Research. Free selection enabled. -->
+	<CM_Semi_Random_Research_Handover_Node_Free>Переключено на Node Research. Свободный выбор включён.</CM_Semi_Random_Research_Handover_Node_Free>
+	<!-- EN: Switched to Node Research. Prohibit normal project selection is still on. -->
+	<CM_Semi_Random_Research_Handover_Node_Restricted>Переключено на Node Research. Запрет обычного выбора проекта по-прежнему включён.</CM_Semi_Random_Research_Handover_Node_Restricted>
+	<!-- EN: Switched to Research: Organized. -->
+	<CM_Semi_Random_Research_Handover_Organized>Переключено на Research: Organized.</CM_Semi_Random_Research_Handover_Organized>
+	<!-- EN: Switched to Research: Organized. Prohibit normal project selection is still on. -->
+	<CM_Semi_Random_Research_Handover_Organized_Restricted>Переключено на Research: Organized. Запрет обычного выбора проекта по-прежнему включён.</CM_Semi_Random_Research_Handover_Organized_Restricted>
+	<!-- EN: Switched to ResearchPowl. -->
+	<CM_Semi_Random_Research_Handover_ResearchPowl>Переключено на ResearchPowl.</CM_Semi_Random_Research_Handover_ResearchPowl>
+	<!-- EN: Switched to ResearchPowl. Prohibit normal project selection is still on. -->
+	<CM_Semi_Random_Research_Handover_ResearchPowl_Restricted>Переключено на ResearchPowl. Запрет обычного выбора проекта по-прежнему включён.</CM_Semi_Random_Research_Handover_ResearchPowl_Restricted>
+	<!-- EN: Switched to Semi Random Research. -->
+	<CM_Semi_Random_Research_Handover_Semi>Переключено на Semi Random Research.</CM_Semi_Random_Research_Handover_Semi>
+	<!-- EN: Switched to Semi Random Research. Selection restricted. -->
+	<CM_Semi_Random_Research_Handover_Semi_Restricted>Переключено на Semi Random Research. Выбор ограничен.</CM_Semi_Random_Research_Handover_Semi_Restricted>
+	<!-- EN: Switched to Sleek Research Tab. -->
+	<CM_Semi_Random_Research_Handover_Sleek>Переключено на Sleek Research Tab.</CM_Semi_Random_Research_Handover_Sleek>
+	<!-- EN: Switched to Sleek Research Tab. Prohibit normal project selection is still on. -->
+	<CM_Semi_Random_Research_Handover_Sleek_Restricted>Переключено на Sleek Research Tab. Запрет обычного выбора проекта по-прежнему включён.</CM_Semi_Random_Research_Handover_Sleek_Restricted>
+	<!-- EN: Switched to UI Rethemed - Research. -->
+	<CM_Semi_Random_Research_Handover_UIRethemed>Переключено на UI Rethemed - Research.</CM_Semi_Random_Research_Handover_UIRethemed>
+	<!-- EN: Switched to UI Rethemed - Research. Prohibit normal project selection is still on. -->
+	<CM_Semi_Random_Research_Handover_UIRethemed_Restricted>Переключено на UI Rethemed - Research. Запрет обычного выбора проекта по-прежнему включён.</CM_Semi_Random_Research_Handover_UIRethemed_Restricted>
+	<!-- EN: Switched to YART. -->
+	<CM_Semi_Random_Research_Handover_Yart>Переключено на YART.</CM_Semi_Random_Research_Handover_Yart>
+	<!-- EN: Switched to YART. Prohibit normal project selection is still on. -->
+	<CM_Semi_Random_Research_Handover_Yart_Restricted>Переключено на YART. Запрет обычного выбора проекта по-прежнему включён.</CM_Semi_Random_Research_Handover_Yart_Restricted>
+	<!-- EN: {0} ago -->
+	<CM_Semi_Random_Research_HistoryAgo>{0} назад</CM_Semi_Random_Research_HistoryAgo>
+	<!-- EN: Back -->
+	<CM_Semi_Random_Research_HistoryBack>Назад</CM_Semi_Random_Research_HistoryBack>
+	<!-- EN: Return to the current and available projects. -->
+	<CM_Semi_Random_Research_HistoryBackTip>Вернуться к текущим и доступным проектам.</CM_Semi_Random_Research_HistoryBackTip>
+	<!-- EN: Click to cycle through recently completed research and snoozed projects. Pick a completed project to see what it unlocked. -->
+	<CM_Semi_Random_Research_HistoryCycleTip>Нажмите, чтобы по кругу листать недавно завершённые исследования и отложенные проекты. Выберите завершённый проект, чтобы посмотреть, что он открыл.</CM_Semi_Random_Research_HistoryCycleTip>
+	<!-- EN: No research has been completed yet. -->
+	<CM_Semi_Random_Research_HistoryEmpty>Исследований ещё не завершено.</CM_Semi_Random_Research_HistoryEmpty>
+	<!-- EN: Recently completed -->
+	<CM_Semi_Random_Research_HistoryHeader>Недавно завершено</CM_Semi_Random_Research_HistoryHeader>
+	<!-- EN: Just now -->
+	<CM_Semi_Random_Research_HistoryJustNow>Только что</CM_Semi_Random_Research_HistoryJustNow>
+	<!-- EN: Click to show recently completed research. Pick a project to see what it unlocked. -->
+	<CM_Semi_Random_Research_HistoryTip>Нажмите, чтобы показать недавно завершённые исследования. Выберите проект, чтобы посмотреть, что он открыл.</CM_Semi_Random_Research_HistoryTip>
+	<!-- EN: Show snoozed projects that will not be offered. -->
+	<CM_Semi_Random_Research_HistoryToSnoozedTip>Показать отложенные проекты, которые не будут предлагаться.</CM_Semi_Random_Research_HistoryToSnoozedTip>
+	<!-- EN: Open Research: Inflation settings -->
+	<CM_Semi_Random_Research_InflationSettingsTip>Открыть настройки Research: Inflation</CM_Semi_Random_Research_InflationSettingsTip>
+	<!-- EN: Average rate: {0} -->
+	<CM_Semi_Random_Research_LetterAverageRate>Средняя скорость: {0}</CM_Semi_Random_Research_LetterAverageRate>
+	<!-- EN: Research completed: {0} -->
+	<CM_Semi_Random_Research_LetterCompleted>Завершённое исследование: {0}</CM_Semi_Random_Research_LetterCompleted>
+	<!-- EN: Completed by: {0} -->
+	<CM_Semi_Random_Research_LetterCompletedBy>Завершил: {0}</CM_Semi_Random_Research_LetterCompletedBy>
+	<!-- EN: Research complete: {0} -->
+	<CM_Semi_Random_Research_LetterTitle>Исследование завершено: {0}</CM_Semi_Random_Research_LetterTitle>
+	<!-- EN: Locked -->
+	<CM_Semi_Random_Research_Locked>Заблокировано</CM_Semi_Random_Research_Locked>
+	<!-- EN: +{0} more -->
+	<CM_Semi_Random_Research_MoreResearch>+{0} ещё</CM_Semi_Random_Research_MoreResearch>
+	<!-- EN: +{0} more -->
+	<CM_Semi_Random_Research_MoreUnlocks>+{0} ещё</CM_Semi_Random_Research_MoreUnlocks>
+	<!-- EN: No rerolls -->
+	<CM_Semi_Random_Research_NoRerolls>Перебросов нет</CM_Semi_Random_Research_NoRerolls>
+	<!-- EN: Node Research: this era is the limit of what your tech level can research. Advance by finishing its Emergence project. -->
+	<CM_Semi_Random_Research_NodeResearchTechLimit>Node Research: эта эпоха — предел того, что может исследовать ваш техноуровень. Переходите, завершив её проект «Возникновение».</CM_Semi_Random_Research_NodeResearchTechLimit>
+	<!-- EN: ~{0} -->
+	<CM_Semi_Random_Research_OfferDuration>~{0}</CM_Semi_Random_Research_OfferDuration>
+	<!-- EN: Open Semi Random Research -->
+	<CM_Semi_Random_Research_OpenSemiRandom>Открыть Semi Random Research</CM_Semi_Random_Research_OpenSemiRandom>
+	<!-- EN: Open Pacing Manager settings -->
+	<CM_Semi_Random_Research_PacingSettingsTip>Открыть настройки Pacing Manager</CM_Semi_Random_Research_PacingSettingsTip>
+	<!-- EN: Pause -->
+	<CM_Semi_Random_Research_PauseResearch>Пауза</CM_Semi_Random_Research_PauseResearch>
+	<!-- EN: Stop colonists from researching this project. It stays selected as current research until you resume. Other kinds of research carry on. -->
+	<CM_Semi_Random_Research_PauseResearchTip>Запретить поселенцам исследовать этот проект. Он останется выбранным текущим исследованием до возобновления. Другие виды исследований продолжаются.</CM_Semi_Random_Research_PauseResearchTip>
+	<!-- EN: Paused -->
+	<CM_Semi_Random_Research_PausedTag>На паузе</CM_Semi_Random_Research_PausedTag>
+	<!-- EN: Research ({0}/{1}) -->
+	<CM_Semi_Random_Research_ProgressTotal>Исследования ({0}/{1})</CM_Semi_Random_Research_ProgressTotal>
+	<!-- EN: Need {0} more research project(s) -->
+	<CM_Semi_Random_Research_ProgressionCoreNeedMore>Нужно ещё исследовательских проектов: {0}</CM_Semi_Random_Research_ProgressionCoreNeedMore>
+	<!-- EN: Ready to advance to the next tech level! -->
+	<CM_Semi_Random_Research_ProgressionCoreReady>Готово к переходу на следующий техноуровень!</CM_Semi_Random_Research_ProgressionCoreReady>
+	<!-- EN: Progression: Core: {0}% of {1}% required to advance -->
+	<CM_Semi_Random_Research_ProgressionCoreTooltip>Прогресс: ядро: {0}% из требуемых {1}% для перехода</CM_Semi_Random_Research_ProgressionCoreTooltip>
+	<!-- EN: {0} research/day -->
+	<CM_Semi_Random_Research_RatePerDay>{0} исследований/день</CM_Semi_Random_Research_RatePerDay>
+	<!-- EN: {0}/d -->
+	<CM_Semi_Random_Research_RatePerDayShort>{0}/день</CM_Semi_Random_Research_RatePerDayShort>
+	<!-- EN: 0/d -->
+	<CM_Semi_Random_Research_RateZeroShort>0/день</CM_Semi_Random_Research_RateZeroShort>
+	<!-- EN: Ready to advance! -->
+	<CM_Semi_Random_Research_ReadyToAdvance>Готово к переходу на следующий уровень!</CM_Semi_Random_Research_ReadyToAdvance>
+	<!-- EN: Required for research -->
+	<CM_Semi_Random_Research_RequiredForResearch>Требуется для исследования</CM_Semi_Random_Research_RequiredForResearch>
+	<!-- EN: Required for {0} unfinished research project(s): -->
+	<CM_Semi_Random_Research_RequiredForResearchCount>Требуется для незавершённых исследовательских проектов: {0}</CM_Semi_Random_Research_RequiredForResearchCount>
+	<!-- EN: Reroll -->
+	<CM_Semi_Random_Research_Reroll_Label>Переброс</CM_Semi_Random_Research_Reroll_Label>
+	<!-- EN: Research paused -->
+	<CM_Semi_Random_Research_ResearchPausedAlert>Исследование на паузе</CM_Semi_Random_Research_ResearchPausedAlert>
+	<!-- EN: Research is paused. Colonists will not work on the paused project until you resume it. Click to open the research tab. -->
+	<CM_Semi_Random_Research_ResearchPausedAlertDesc>Исследование на паузе. Поселенцы не будут работать над приостановленным проектом до его возобновления. Нажмите, чтобы открыть вкладку исследований.</CM_Semi_Random_Research_ResearchPausedAlertDesc>
+	<!-- EN: {0} is paused. Colonists will not work on it until you resume it. Other kinds of research carry on.  Click to open the research tab. -->
+	<CM_Semi_Random_Research_ResearchPausedAlertDescProject>{0} на паузе. Поселенцы не будут над ним работать до возобновления. Другие виды исследований продолжаются.  Нажмите, чтобы открыть вкладку исследований.</CM_Semi_Random_Research_ResearchPausedAlertDescProject>
+	<!-- EN: Research paused. -->
+	<CM_Semi_Random_Research_ResearchPausedMessage>Исследование на паузе.</CM_Semi_Random_Research_ResearchPausedMessage>
+	<!-- EN: Resume -->
+	<CM_Semi_Random_Research_ResumeResearch>Возобновить</CM_Semi_Random_Research_ResumeResearch>
+	<!-- EN: Resume the current research project. -->
+	<CM_Semi_Random_Research_ResumeResearchTip>Возобновить текущий исследовательский проект.</CM_Semi_Random_Research_ResumeResearchTip>
+	<!-- EN: Return to Semi Random Research -->
+	<CM_Semi_Random_Research_ReturnToSemiRandom>Вернуться в Semi Random Research</CM_Semi_Random_Research_ReturnToSemiRandom>
+	<!-- EN: When enabled, the research window grows taller to show every offered or snoozed project instead of using a scroll bar. It never shrinks below its normal size, and a scroll bar still appears if the list is taller than the screen. -->
+	<CM_Semi_Random_Research_Setting_AdaptiveSize_Description>Когда включено, окно исследований становится выше, чтобы показывать каждый предлагаемый или отложенный проект без полосы прокрутки. Оно никогда не уменьшается ниже обычного размера, а полоса прокрутки всё равно появляется, если список выше экрана.</CM_Semi_Random_Research_Setting_AdaptiveSize_Description>
+	<!-- EN: Adaptive size -->
+	<CM_Semi_Random_Research_Setting_AdaptiveSize_Label>Адаптивный размер</CM_Semi_Random_Research_Setting_AdaptiveSize_Label>
+	<!-- EN: One more choice is offered for every X colonists who can research. -->
+	<CM_Semi_Random_Research_Setting_Additional_Project_Per_XColonists_Description>Предлагается ещё один вариант на каждые X поселенцев, способных исследовать.</CM_Semi_Random_Research_Setting_Additional_Project_Per_XColonists_Description>
+	<!-- EN: Additional choice per X colonists -->
+	<CM_Semi_Random_Research_Setting_Additional_Project_Per_XColonists_Label>Дополнительный вариант на каждые X поселенцев</CM_Semi_Random_Research_Setting_Additional_Project_Per_XColonists_Label>
+	<!-- EN: When enabled, right-clicking an offered project snoozes it: it leaves the offers, its place stays empty until the next reroll or completed project, and it is not offered again until you unsnooze it from the history button. When disabled, snoozing is unavailable and any snoozed projects go back into the pool. Your snoozed list is kept, so turning this back on restores it. -->
+	<CM_Semi_Random_Research_Setting_AllowSnoozing_Description>Когда включено, правый щелчок по предлагаемому проекту откладывает его: он уходит из предложений, его место остаётся пустым до следующего переброса или завершённого проекта, и он не предлагается снова, пока вы не снимете откладывание кнопкой истории. Когда отключено, откладывание недоступно, а все отложенные проекты возвращаются в пул. Ваш список отложенных сохраняется, поэтому повторное включение его восстановит.</CM_Semi_Random_Research_Setting_AllowSnoozing_Description>
+	<!-- EN: Allow snoozing projects -->
+	<CM_Semi_Random_Research_Setting_AllowSnoozing_Label>Разрешить откладывание проектов</CM_Semi_Random_Research_Setting_AllowSnoozing_Label>
+	<!-- EN: If enabled, one offered project may be above the tech level limit. -->
+	<CM_Semi_Random_Research_Setting_Allow_One_Higher_Tech_Project_Description>Если включено, один предлагаемый проект может превышать ограничение по техноуровню.</CM_Semi_Random_Research_Setting_Allow_One_Higher_Tech_Project_Description>
+	<!-- EN: Allow one higher tech project -->
+	<CM_Semi_Random_Research_Setting_Allow_One_Higher_Tech_Project_Label>Разрешить один проект высшего техноуровня</CM_Semi_Random_Research_Setting_Allow_One_Higher_Tech_Project_Label>
+	<!-- EN: If enabled, the other choices stay available after one is selected. The choices still reroll after a project is finished (if rerolling is enabled). -->
+	<CM_Semi_Random_Research_Setting_Allow_Switching_Research_Description>Если включено, остальные варианты останутся доступными после выбора одного. Варианты всё равно перебрасываются после завершения проекта (если переброс включён).</CM_Semi_Random_Research_Setting_Allow_Switching_Research_Description>
+	<!-- EN: Allow switching between choices -->
+	<CM_Semi_Random_Research_Setting_Allow_Switching_Research_Label>Разрешить переключение между вариантами</CM_Semi_Random_Research_Setting_Allow_Switching_Research_Label>
+	<!-- EN: Automatically open the Semi Random Research window and pause the game when a project finishes. -->
+	<CM_Semi_Random_Research_Setting_AutoOpen_Description>Автоматически открывать окно Semi Random Research и ставить игру на паузу при завершении проекта.</CM_Semi_Random_Research_Setting_AutoOpen_Description>
+	<!-- EN: Auto-open on completion -->
+	<CM_Semi_Random_Research_Setting_AutoOpen_Label>Открывать автоматически при завершении</CM_Semi_Random_Research_Setting_AutoOpen_Label>
+	<!-- EN: The number of research projects offered to choose from. -->
+	<CM_Semi_Random_Research_Setting_Available_Projects_Count_Description>Число исследовательских проектов, предлагаемых на выбор.</CM_Semi_Random_Research_Setting_Available_Projects_Count_Description>
+	<!-- EN: Available project count -->
+	<CM_Semi_Random_Research_Setting_Available_Projects_Count_Label>Число доступных проектов</CM_Semi_Random_Research_Setting_Available_Projects_Count_Label>
+	<!-- EN: When enabled, standard research offers are colored and grouped under Neolithic/Medieval/Industrial era headers, and the top progress bar is split by era. When disabled, standard offers use a flat list with neutral colors and the top bar is a single uncolored total of all research. Anomaly and Gravship sections are unchanged. -->
+	<CM_Semi_Random_Research_Setting_ColorGroup_Description>Когда включено, стандартные предложения исследований окрашиваются и группируются под заголовками эпох Неолит / Средневековье / Промышленность, а верхняя полоса прогресса делится по эпохам. Когда отключено, стандартные предложения выводятся плоским списком нейтральных цветов, а верхняя полоса — единой неокрашенной суммой всех исследований. Разделы Anomaly и Gravship не меняются.</CM_Semi_Random_Research_Setting_ColorGroup_Description>
+	<!-- EN: Color and group by tech level -->
+	<CM_Semi_Random_Research_Setting_ColorGroup_Label>Окрашивать и группировать по техноуровню</CM_Semi_Random_Research_Setting_ColorGroup_Label>
+	<!-- EN: Before snoozing a project that other research depends on, list the projects it would also set aside and ask for confirmation. -->
+	<CM_Semi_Random_Research_Setting_ConfirmDependentSnooze_Description>Перед откладыванием проекта, от которого зависят другие исследования, перечислить проекты, которые он также отложит, и запросить подтверждение.</CM_Semi_Random_Research_Setting_ConfirmDependentSnooze_Description>
+	<!-- EN: Confirm snoozing when other projects depend on it -->
+	<CM_Semi_Random_Research_Setting_ConfirmDependentSnooze_Label>Подтверждать откладывание, когда от него зависят другие проекты</CM_Semi_Random_Research_Setting_ConfirmDependentSnooze_Label>
+	<!-- EN: The number of projects to choose from depends on the number of colonists who can research. -->
+	<CM_Semi_Random_Research_Setting_Dynamic_Projects_Count_Description>Число проектов на выбор зависит от числа поселенцев, способных исследовать.</CM_Semi_Random_Research_Setting_Dynamic_Projects_Count_Description>
+	<!-- EN: Dynamic: colonists -->
+	<CM_Semi_Random_Research_Setting_Dynamic_Projects_Count_Label>Динамическое: поселенцы</CM_Semi_Random_Research_Setting_Dynamic_Projects_Count_Label>
+	<!-- EN: Picks half of the offered choices so that the average research cost of the choices is close to the average of all possible projects.  Prevents being offered only expensive projects while cheap ones are available. -->
+	<CM_Semi_Random_Research_Setting_Equalize_Cost_Description>Выбирает половину предлагаемых вариантов так, чтобы средняя стоимость исследований вариантов была близка к средней по всем возможным проектам. Не даёт получать только дорогие проекты, когда доступны дешёвые.</CM_Semi_Random_Research_Setting_Equalize_Cost_Description>
+	<!-- EN: Balance cost of offered choices -->
+	<CM_Semi_Random_Research_Setting_Equalize_Cost_Label>Выравнивать стоимость предлагаемых вариантов</CM_Semi_Random_Research_Setting_Equalize_Cost_Label>
+	<!-- EN: If disabled, the player may change research to anything, allowing them to circumvent the main feature when desired. -->
+	<CM_Semi_Random_Research_Setting_Feature_Enabled_Description>Если отключено, игрок сможет менять исследование на любое, при желании обходя главную особенность мода.</CM_Semi_Random_Research_Setting_Feature_Enabled_Description>
+	<!-- EN: Prohibit normal project selection -->
+	<CM_Semi_Random_Research_Setting_Feature_Enabled_Label>Запретить обычный выбор проекта</CM_Semi_Random_Research_Setting_Feature_Enabled_Label>
+	<!-- EN: If enabled, all projects come from the lowest tech level available, so it must be completed before projects from the next level are offered. -->
+	<CM_Semi_Random_Research_Setting_Force_Lowest_Tech_Level_Description>Если включено, все проекты берутся из низшего доступного техноуровня, поэтому его нужно завершить, прежде чем будут предлагаться проекты следующего уровня.</CM_Semi_Random_Research_Setting_Force_Lowest_Tech_Level_Description>
+	<!-- EN: Complete lowest tech level first -->
+	<CM_Semi_Random_Research_Setting_Force_Lowest_Tech_Level_Label>Сначала завершать низший техноуровень</CM_Semi_Random_Research_Setting_Force_Lowest_Tech_Level_Label>
+	<!-- EN: The player can force a reroll of the available projects at any time. -->
+	<CM_Semi_Random_Research_Setting_Manual_Reroll_Always_Description>Игрок может в любой момент принудительно перебросить доступные проекты.</CM_Semi_Random_Research_Setting_Manual_Reroll_Always_Description>
+	<!-- EN: Always -->
+	<CM_Semi_Random_Research_Setting_Manual_Reroll_Always_Label>Всегда</CM_Semi_Random_Research_Setting_Manual_Reroll_Always_Label>
+	<!-- EN: Whether the Reroll button in the research tab can replace the projects you are being offered. -->
+	<CM_Semi_Random_Research_Setting_Manual_Reroll_Description>Можно ли кнопке «Переброс» на вкладке исследований заменять предлагаемые вам проекты.</CM_Semi_Random_Research_Setting_Manual_Reroll_Description>
+	<!-- EN: Allow manual rerolls -->
+	<CM_Semi_Random_Research_Setting_Manual_Reroll_Label>Разрешить ручные перебросы</CM_Semi_Random_Research_Setting_Manual_Reroll_Label>
+	<!-- EN: The player cannot manually force a reroll of the available options. -->
+	<CM_Semi_Random_Research_Setting_Manual_Reroll_None_Description>Игрок не может принудительно перебросить доступные варианты.</CM_Semi_Random_Research_Setting_Manual_Reroll_None_Description>
+	<!-- EN: Never -->
+	<CM_Semi_Random_Research_Setting_Manual_Reroll_None_Label>Никогда</CM_Semi_Random_Research_Setting_Manual_Reroll_None_Label>
+	<!-- EN: The player can force a reroll of the available projects once. A new reroll is gained every time a project is completed. -->
+	<CM_Semi_Random_Research_Setting_Manual_Reroll_Once_Description>Игрок может один раз принудительно перебросить доступные проекты. Новый переброс даёт завершение каждого проекта.</CM_Semi_Random_Research_Setting_Manual_Reroll_Once_Description>
+	<!-- EN: Once -->
+	<CM_Semi_Random_Research_Setting_Manual_Reroll_Once_Label>Один раз</CM_Semi_Random_Research_Setting_Manual_Reroll_Once_Label>
+	<!-- EN: When enabled, the research window, the snooze confirmation and this settings page use UI Rethemed's look: its palette, rounded cards, title bar and buttons. Era colors can be changed on UI Rethemed - Core's settings page. The settings window's frame changes after a restart. -->
+	<CM_Semi_Random_Research_Setting_MatchUIRethemed_Description>Когда включено, окно исследований, подтверждение откладывания и эта страница настроек используют оформление UI Rethemed: его палитру, скруглённые карточки, строку заголовка и кнопки. Цвета эпох можно менять на странице настроек UI Rethemed - Core. Рамка окна настроек меняется после перезапуска.</CM_Semi_Random_Research_Setting_MatchUIRethemed_Description>
+	<!-- EN: Match UI Rethemed theme -->
+	<CM_Semi_Random_Research_Setting_MatchUIRethemed_Label>Соответствовать теме UI Rethemed</CM_Semi_Random_Research_Setting_MatchUIRethemed_Label>
+	<!-- EN: Needs UI Rethemed - Core. -->
+	<CM_Semi_Random_Research_Setting_MatchUIRethemed_LockedTip>Требуется UI Rethemed - Core.</CM_Semi_Random_Research_Setting_MatchUIRethemed_LockedTip>
+	<!-- EN: Never offers more random projects than this. Depending on "Offer choices if they are partially researched", the total can go above it. This only limits the choices added by colonist count. -->
+	<CM_Semi_Random_Research_Setting_Max_Projects_Description>Никогда не предлагает больше случайных проектов, чем это число. В зависимости от параметра «Предлагать частично исследованные проекты» общее число может его превысить. Это ограничивает только варианты, добавленные по числу поселенцев.</CM_Semi_Random_Research_Setting_Max_Projects_Description>
+	<!-- EN: Maximum number of choices -->
+	<CM_Semi_Random_Research_Setting_Max_Projects_Label>Максимум вариантов</CM_Semi_Random_Research_Setting_Max_Projects_Label>
+	<!-- EN: Disabled while Node Research is installed. Node Research controls tech-level progression. -->
+	<CM_Semi_Random_Research_Setting_OneHigher_DisabledTip>Отключено, пока установлен Node Research. Node Research управляет продвижением по техноуровням.</CM_Semi_Random_Research_Setting_OneHigher_DisabledTip>
+	<!-- EN: Only used when the number of projects to choose from is "Dynamic: colonists". -->
+	<CM_Semi_Random_Research_Setting_PerColonist_LockedTip>Используется только когда число проектов на выбор — «Динамическое: поселенцы».</CM_Semi_Random_Research_Setting_PerColonist_LockedTip>
+	<!-- EN: Prevents projects from reappearing as choices for this many rerolls. If nothing else could be offered, they may be offered again sooner. Completing a project also counts as a reroll. -->
+	<CM_Semi_Random_Research_Setting_Prevent_Rerolled_From_Appearing_Description>Запрещает проектам снова появляться среди вариантов в течение стольких перебросов. Если предложить больше нечего, они могут вернуться раньше. Завершение проекта также засчитывается как переброс.</CM_Semi_Random_Research_Setting_Prevent_Rerolled_From_Appearing_Description>
+	<!-- EN: Suppress projects for this many rerolls -->
+	<CM_Semi_Random_Research_Setting_Prevent_Rerolled_From_Appearing_Label>Подавлять проекты на столько перебросов</CM_Semi_Random_Research_Setting_Prevent_Rerolled_From_Appearing_Label>
+	<!-- EN: Has no effect while manual rerolls are set to Never and "Reroll all choices every time" is off. -->
+	<CM_Semi_Random_Research_Setting_Prevent_Rerolled_LockedTip>Не действует, пока ручные перебросы установлены в «Никогда», а параметр «Перебрасывать все варианты каждый раз» выключён.</CM_Semi_Random_Research_Setting_Prevent_Rerolled_LockedTip>
+	<!-- EN: An additional choice is offered only when the project gains progress.  If switching between choices is disabled, the choice is not added while a project of the same kind is being researched. Read a book while you could select a project if you want its project added to the choices. -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoiceOnlyOnGain_Description>Дополнительный вариант предлагается только когда проект получает прогресс. Если переключение между вариантами отключено, вариант не добавляется, пока исследуется проект того же типа. Прочтите книгу, пока вы могли бы выбрать проект, если хотите, чтобы его проект был добавлен к вариантам.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoiceOnlyOnGain_Description>
+	<!-- EN: Additional choice (gain only) -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoiceOnlyOnGain_Label>Дополнительный вариант (только при получении прогресса)</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoiceOnlyOnGain_Label>
+	<!-- EN: Partially researched projects are offered as additional choices. -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoice_Description>Частично исследованные проекты предлагаются как дополнительные варианты.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoice_Description>
+	<!-- EN: Additional choice -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoice_Label>Дополнительный вариант</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoice_Label>
+	<!-- EN: Partially completed projects get no special treatment. They only appear if the randomizer selects them. -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Always_Description>Частично завершённые проекты не получают особого обращения. Они появляются только если их выбрал генератор случайных вариантов.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Always_Description>
+	<!-- EN: Always -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Always_Label>Всегда</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Always_Label>
+	<!-- EN: How partially researched projects are handled. A book is one way to get a partially researched project. -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Description>Как обрабатываются частично исследованные проекты. Книга — один из способов получить частично исследованный проект.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Description>
+	<!-- EN: Offer choices if they are partially researched -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Label>Предлагать частично исследованные проекты</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Label>
+	<!-- EN: Partially researched projects are never offered. -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Description>Частично исследованные проекты никогда не предлагаются.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Description>
+	<!-- EN: Never -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Label>Никогда</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Label>
+	<!-- EN: A partially researched project replaces another choice when new choices are offered. Gaining progress does not remove a choice already on offer. -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_ReplaceChoice_Description>Частично исследованный проект заменяет другой вариант при предложении новых вариантов. Получение прогресса не убирает уже предлагаемый вариант.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_ReplaceChoice_Description>
+	<!-- EN: Replace choice -->
+	<CM_Semi_Random_Research_Setting_Progress_Adds_Choice_ReplaceChoice_Label>Заменять вариант</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_ReplaceChoice_Label>
+	<!-- EN: If disabled, projects that are not selected will stay in the list until researched. -->
+	<CM_Semi_Random_Research_Setting_Reroll_All_Every_Time_Description>Если отключено, невыбранные проекты останутся в списке до завершения исследования.</CM_Semi_Random_Research_Setting_Reroll_All_Every_Time_Description>
+	<!-- EN: Reroll all choices every time -->
+	<CM_Semi_Random_Research_Setting_Reroll_All_Every_Time_Label>Перебрасывать все варианты каждый раз</CM_Semi_Random_Research_Setting_Reroll_All_Every_Time_Label>
+	<!-- EN: Locked on while Node Research is installed. Node Research controls tech-level progression. -->
+	<CM_Semi_Random_Research_Setting_RestrictFaction_LockedTip>Заблокировано, пока установлен Node Research. Node Research управляет продвижением по техноуровням.</CM_Semi_Random_Research_Setting_RestrictFaction_LockedTip>
+	<!-- EN: If enabled, only projects at or below the player faction's tech level are offered. -->
+	<CM_Semi_Random_Research_Setting_Restrict_To_Faction_Tech_Level_Description>Если включено, предлагаются только проекты техноуровня фракции игрока или ниже.</CM_Semi_Random_Research_Setting_Restrict_To_Faction_Tech_Level_Description>
+	<!-- EN: Restrict to faction tech level -->
+	<CM_Semi_Random_Research_Setting_Restrict_To_Faction_Tech_Level_Label>Ограничить техноуровнем фракции</CM_Semi_Random_Research_Setting_Restrict_To_Faction_Tech_Level_Label>
+	<!-- EN: Troubleshooting -->
+	<CM_Semi_Random_Research_Setting_Section_Debug>Устранение неполадок</CM_Semi_Random_Research_Setting_Section_Debug>
+	<!-- EN: Display -->
+	<CM_Semi_Random_Research_Setting_Section_Display>Отображение</CM_Semi_Random_Research_Setting_Section_Display>
+	<!-- EN: Which projects are offered -->
+	<CM_Semi_Random_Research_Setting_Section_Gameplay>Какие проекты предлагаются</CM_Semi_Random_Research_Setting_Section_Gameplay>
+	<!-- EN: General -->
+	<CM_Semi_Random_Research_Setting_Section_General>Общие</CM_Semi_Random_Research_Setting_Section_General>
+	<!-- EN: How many choices -->
+	<CM_Semi_Random_Research_Setting_Section_Limits>Сколько вариантов</CM_Semi_Random_Research_Setting_Section_Limits>
+	<!-- EN: Rerolls -->
+	<CM_Semi_Random_Research_Setting_Section_Reroll>Перебросы</CM_Semi_Random_Research_Setting_Section_Reroll>
+	<!-- EN: Research trees -->
+	<CM_Semi_Random_Research_Setting_Section_Trees>Деревья исследований</CM_Semi_Random_Research_Setting_Section_Trees>
+	<!-- EN: Show research estimates (offers, the timings panel and tech level progress) as the in-game dates they should finish on, instead of the time remaining. -->
+	<CM_Semi_Random_Research_Setting_ShowCompletionDates_Description>Показывать оценки времени исследования (предложения, панель сроков и прогресс по техноуровням) как игровые даты, к которым оно должно завершиться, вместо оставшегося времени.</CM_Semi_Random_Research_Setting_ShowCompletionDates_Description>
+	<!-- EN: Show completion dates instead of time left -->
+	<CM_Semi_Random_Research_Setting_ShowCompletionDates_Label>Показывать даты завершения вместо оставшегося времени</CM_Semi_Random_Research_Setting_ShowCompletionDates_Label>
+	<!-- EN: Shows the research rate graph on the active research card. -->
+	<CM_Semi_Random_Research_Setting_ShowGraph_Description>Показывает график скорости исследования на карточке активного исследования.</CM_Semi_Random_Research_Setting_ShowGraph_Description>
+	<!-- EN: Show research rate graph -->
+	<CM_Semi_Random_Research_Setting_ShowGraph_Label>Показывать график скорости исследования</CM_Semi_Random_Research_Setting_ShowGraph_Label>
+	<!-- EN: Sends a letter when a research project is finished. -->
+	<CM_Semi_Random_Research_Setting_ShowLetter_Description>Отправляет письмо, когда исследовательский проект завершён.</CM_Semi_Random_Research_Setting_ShowLetter_Description>
+	<!-- EN: Show completion letter -->
+	<CM_Semi_Random_Research_Setting_ShowLetter_Label>Показывать письмо о завершении</CM_Semi_Random_Research_Setting_ShowLetter_Label>
+	<!-- EN: The number of projects to choose from is constant. -->
+	<CM_Semi_Random_Research_Setting_Static_Projects_Count_Description>Число проектов на выбор постоянно.</CM_Semi_Random_Research_Setting_Static_Projects_Count_Description>
+	<!-- EN: Constant -->
+	<CM_Semi_Random_Research_Setting_Static_Projects_Count_Label>Постоянное</CM_Semi_Random_Research_Setting_Static_Projects_Count_Label>
+	<!-- EN: Hide the messages shown when switching between Semi Random Research and another research tree (Node Research, YART, Sleek Research Tab, Nice Research Tab, Research: Organized, UI Rethemed - Research or ResearchPowl). -->
+	<CM_Semi_Random_Research_Setting_SuppressHandover_Description>Скрывает сообщения, показываемые при переключении между Semi Random Research и другим деревом исследований (Node Research, YART, Sleek Research Tab, Nice Research Tab, Research: Organized, UI Rethemed - Research или ResearchPowl).</CM_Semi_Random_Research_Setting_SuppressHandover_Description>
+	<!-- EN: Suppress handover messages -->
+	<CM_Semi_Random_Research_Setting_SuppressHandover_Label>Подавлять сообщения о передаче</CM_Semi_Random_Research_Setting_SuppressHandover_Label>
+	<!-- EN: In the timings panel, show the time to finish the remaining standard research of your current tech level instead of all remaining research. -->
+	<CM_Semi_Random_Research_Setting_TimingsCurrentEra_Description>На панели сроков показывать время до завершения оставшихся стандартных исследований текущего техноуровня вместо всех оставшихся исследований.</CM_Semi_Random_Research_Setting_TimingsCurrentEra_Description>
+	<!-- EN: Time the current tech level instead of all research -->
+	<CM_Semi_Random_Research_Setting_TimingsCurrentEra_Label>Время текущего техноуровня вместо всех исследований</CM_Semi_Random_Research_Setting_TimingsCurrentEra_Label>
+	<!-- EN: Which research tree the switch button at the bottom of Semi Random Research opens. That button is named after the tree it will take you to. Only trees you have installed are listed. The Research tab itself reopens whichever window you last switched to, so this button is how you change it. Defaults to Node Research when it is installed, then YART, then Sleek Research Tab, then Nice Research Tab, then Research: Organized, then UI Rethemed - Research, then ResearchPowl. -->
+	<CM_Semi_Random_Research_Setting_TreeButtonOpens_Description>Какое дерево исследований открывает кнопка переключения внизу Semi Random Research. Кнопка названа в честь дерева, куда она вас перенесёт. В списке только установленные у вас деревья. Сама вкладка «Исследования» снова открывает последнее окно, к которому вы переключились, поэтому эта кнопка нужна, чтобы её изменить. По умолчанию Node Research, если установлен, затем YART, затем Sleek Research Tab, затем Nice Research Tab, затем Research: Organized, затем UI Rethemed - Research, затем ResearchPowl.</CM_Semi_Random_Research_Setting_TreeButtonOpens_Description>
+	<!-- EN: Switch button opens -->
+	<CM_Semi_Random_Research_Setting_TreeButtonOpens_Label>Кнопка переключения открывает</CM_Semi_Random_Research_Setting_TreeButtonOpens_Label>
+	<!-- EN: Install Node Research, YART, Sleek Research Tab, Nice Research Tab, Research: Organized, UI Rethemed - Research or ResearchPowl to use these. Without one, the switch button opens the vanilla research tree. -->
+	<CM_Semi_Random_Research_Setting_Trees_LockedTip>Установите Node Research, YART, Sleek Research Tab, Nice Research Tab, Research: Organized, UI Rethemed - Research или ResearchPowl, чтобы использовать их. Без одного из них кнопка переключения открывает ванильное дерево исследований.</CM_Semi_Random_Research_Setting_Trees_LockedTip>
+	<!-- EN: Whether the number of offered projects is fixed or grows with the size of your colony. -->
+	<CM_Semi_Random_Research_Setting_Type_Of_Projects_Count_Description>Число предлагаемых проектов фиксировано или растёт с размером вашей колонии.</CM_Semi_Random_Research_Setting_Type_Of_Projects_Count_Description>
+	<!-- EN: Number of projects to choose from -->
+	<CM_Semi_Random_Research_Setting_Type_Of_Projects_Count_Label>Число проектов на выбор</CM_Semi_Random_Research_Setting_Type_Of_Projects_Count_Label>
+	<!-- EN: Logs how the offered choices are picked. Fills the log quickly, so keep it off unless you are debugging something. -->
+	<CM_Semi_Random_Research_Setting_Verbose_Logging_Description>Пишет в журнал, как выбираются предлагаемые варианты. Быстро заполняет журнал, поэтому держите отключённым, если не отлаживаете что-то.</CM_Semi_Random_Research_Setting_Verbose_Logging_Description>
+	<!-- EN: Verbose logging -->
+	<CM_Semi_Random_Research_Setting_Verbose_Logging_Label>Подробное журналирование</CM_Semi_Random_Research_Setting_Verbose_Logging_Label>
+	<!-- EN: Available in development mode. -->
+	<CM_Semi_Random_Research_Setting_Verbose_Logging_LockedTip>Доступно в режиме разработчика.</CM_Semi_Random_Research_Setting_Verbose_Logging_LockedTip>
+	<!-- EN: Semi Random Research -->
+	<CM_Semi_Random_Research_SettingsCategory>Semi Random Research</CM_Semi_Random_Research_SettingsCategory>
+	<!-- EN: Open Semi Random Research settings -->
+	<CM_Semi_Random_Research_SettingsTip>Открыть настройки Semi Random Research</CM_Semi_Random_Research_SettingsTip>
+	<!-- EN: Snooze -->
+	<CM_Semi_Random_Research_SnoozeButton>Отложить</CM_Semi_Random_Research_SnoozeButton>
+	<!-- EN: Snoozing is turned off in the mod settings. -->
+	<CM_Semi_Random_Research_SnoozeDisabled>Откладывание выключено в настройках мода.</CM_Semi_Random_Research_SnoozeDisabled>
+	<!-- EN: {0} is an emergence project and cannot be snoozed. -->
+	<CM_Semi_Random_Research_SnoozeEmergence>{0} — проект возникновения, его нельзя отложить.</CM_Semi_Random_Research_SnoozeEmergence>
+	<!-- EN: {0} is already finished. -->
+	<CM_Semi_Random_Research_SnoozeFinished>{0} уже завершён.</CM_Semi_Random_Research_SnoozeFinished>
+	<!-- EN: {0} is a Node Research foundation and cannot be snoozed. -->
+	<CM_Semi_Random_Research_SnoozeFoundation>{0} — фундамент Node Research, его нельзя отложить.</CM_Semi_Random_Research_SnoozeFoundation>
+	<!-- EN: That project no longer exists. -->
+	<CM_Semi_Random_Research_SnoozeMissing>Такого проекта больше нет.</CM_Semi_Random_Research_SnoozeMissing>
+	<!-- EN: Snoozed {0}. It will not be offered again, and its place stays empty until the next reroll. -->
+	<CM_Semi_Random_Research_Snoozed>Отложен {0}. Он не будет предлагаться снова, а его место останется пустым до следующего переброса.</CM_Semi_Random_Research_Snoozed>
+	<!-- EN: Return to the current and available projects. -->
+	<CM_Semi_Random_Research_SnoozedBackTip>Вернуться к текущим и доступным проектам.</CM_Semi_Random_Research_SnoozedBackTip>
+	<!-- EN: No snoozed projects. Right-click an offered project to snooze it. -->
+	<CM_Semi_Random_Research_SnoozedEmpty>Отложенных проектов нет. Щёлкните правой кнопкой по предлагаемому проекту, чтобы отложить его.</CM_Semi_Random_Research_SnoozedEmpty>
+	<!-- EN: Snoozed projects -->
+	<CM_Semi_Random_Research_SnoozedHeader>Отложенные проекты</CM_Semi_Random_Research_SnoozedHeader>
+	<!-- EN: Start research -->
+	<CM_Semi_Random_Research_StartResearch>Начать исследование</CM_Semi_Random_Research_StartResearch>
+	<!-- EN: Current project -->
+	<CM_Semi_Random_Research_TimingCurrent>Текущий проект</CM_Semi_Random_Research_TimingCurrent>
+	<!-- EN: Time left on {0}: {1} research points. -->
+	<CM_Semi_Random_Research_TimingCurrentTip>Оставшееся время по {0}: {1} очков исследования.</CM_Semi_Random_Research_TimingCurrentTip>
+	<!-- EN: {0} research -->
+	<CM_Semi_Random_Research_TimingEra>Исследования: {0}</CM_Semi_Random_Research_TimingEra>
+	<!-- EN: Time to finish all {0} remaining {1} standard projects, including those not yet available: {2} research points. Snoozed projects and those they set aside are left out, and other requirements may hold some back for longer. -->
+	<CM_Semi_Random_Research_TimingEraTip>Время до завершения всех оставшихся стандартных проектов ({0}) эпохи {1}, включая ещё недоступные: {2} очков исследования. Отложенные проекты и отложенные ими проекты исключены, а другие требования могут задержать некоторые из них дольше.</CM_Semi_Random_Research_TimingEraTip>
+	<!-- EN: Expected to finish around {0}. -->
+	<CM_Semi_Random_Research_TimingFinishes>Ожидаемое завершение около {0}.</CM_Semi_Random_Research_TimingFinishes>
+	<!-- EN: Idle -->
+	<CM_Semi_Random_Research_TimingIdle>Простой</CM_Semi_Random_Research_TimingIdle>
+	<!-- EN: No standard research is in progress. -->
+	<CM_Semi_Random_Research_TimingIdleTip>Стандартное исследование не идёт.</CM_Semi_Random_Research_TimingIdleTip>
+	<!-- EN: Estimates appear once research progress has been measured. It is measured every hour and averaged over up to the last ten days. -->
+	<CM_Semi_Random_Research_TimingNoRateTip>Оценки появятся после измерения прогресса исследований. Он измеряется каждый час и усредняется по последним десяти дням.</CM_Semi_Random_Research_TimingNoRateTip>
+	<!-- EN: {0} is paused. Resume it to count down again. -->
+	<CM_Semi_Random_Research_TimingPausedTip>{0} на паузе. Возобновите его, чтобы отсчёт продолжился.</CM_Semi_Random_Research_TimingPausedTip>
+	<!-- EN: Research speed -->
+	<CM_Semi_Random_Research_TimingRate>Скорость исследования</CM_Semi_Random_Research_TimingRate>
+	<!-- EN: Standard research points per day, measured every hour and averaged over up to the last ten days. Every time estimate uses this speed. -->
+	<CM_Semi_Random_Research_TimingRateTip>Стандартные очки исследования в день, измеряемые каждый час и усредняемые по последним десяти дням. Эта скорость используется для каждой оценки времени.</CM_Semi_Random_Research_TimingRateTip>
+	<!-- EN: All research -->
+	<CM_Semi_Random_Research_TimingTree>Все исследования</CM_Semi_Random_Research_TimingTree>
+	<!-- EN: Time to finish all {0} remaining standard projects, including those not yet available: {1} research points. Snoozed projects and those they set aside are left out, and tech levels or other requirements may hold some back for longer. -->
+	<CM_Semi_Random_Research_TimingTreeTip>Время до завершения всех оставшихся стандартных проектов ({0}), включая ещё недоступные: {1} очков исследования. Отложенные проекты и отложенные ими проекты исключены, а техноуровни или другие требования могут задержать некоторые из них дольше.</CM_Semi_Random_Research_TimingTreeTip>
+	<!-- EN: Open Research: Total settings -->
+	<CM_Semi_Random_Research_TotalSettingsTip>Открыть настройки Research: Total</CM_Semi_Random_Research_TotalSettingsTip>
+	<!-- EN: Research tree -->
+	<CM_Semi_Random_Research_TreeButton>Дерево исследований</CM_Semi_Random_Research_TreeButton>
+	<!-- EN: Open the research tree. Prohibit normal project selection still applies if it is enabled. -->
+	<CM_Semi_Random_Research_TreeButtonTip>Открыть дерево исследований. Запрет обычного выбора проекта по-прежнему действует, если он включён.</CM_Semi_Random_Research_TreeButtonTip>
+	<!-- EN: Open Node Research. Prohibit normal project selection still applies if it is enabled. -->
+	<CM_Semi_Random_Research_TreeButtonTip_Node>Открыть Node Research. Запрет обычного выбора проекта по-прежнему действует, если он включён.</CM_Semi_Random_Research_TreeButtonTip_Node>
+	<!-- EN: Nice Research Tab -->
+	<CM_Semi_Random_Research_Tree_Nice>Nice Research Tab</CM_Semi_Random_Research_Tree_Nice>
+	<!-- EN: Node Research -->
+	<CM_Semi_Random_Research_Tree_NodeResearch>Node Research</CM_Semi_Random_Research_Tree_NodeResearch>
+	<!-- EN: Research: Organized -->
+	<CM_Semi_Random_Research_Tree_Organized>Research: Organized</CM_Semi_Random_Research_Tree_Organized>
+	<!-- EN: ResearchPowl -->
+	<CM_Semi_Random_Research_Tree_ResearchPowl>ResearchPowl</CM_Semi_Random_Research_Tree_ResearchPowl>
+	<!-- EN: Sleek Research Tab -->
+	<CM_Semi_Random_Research_Tree_Sleek>Sleek Research Tab</CM_Semi_Random_Research_Tree_Sleek>
+	<!-- EN: UI Rethemed - Research -->
+	<CM_Semi_Random_Research_Tree_UIRethemed>UI Rethemed - Research</CM_Semi_Random_Research_Tree_UIRethemed>
+	<!-- EN: YART -->
+	<CM_Semi_Random_Research_Tree_YART>YART</CM_Semi_Random_Research_Tree_YART>
+	<!-- EN: {0}/{1} ({2}%) {3}/{4} {5} -->
+	<CM_Semi_Random_Research_UnifiedProgressTooltip>{0}/{1} ({2}%) {3}/{4} {5}</CM_Semi_Random_Research_UnifiedProgressTooltip>
+	<!-- EN: {0}/{1} ({2}%) {3} -->
+	<CM_Semi_Random_Research_UnifiedProgressTooltipNoPoints>{0}/{1} ({2}%) {3}</CM_Semi_Random_Research_UnifiedProgressTooltipNoPoints>
+	<!-- EN: Unknown -->
+	<CM_Semi_Random_Research_Unknown>Неизвестно</CM_Semi_Random_Research_Unknown>
+	<!-- EN: Click to unsnooze this project and allow it, and the research it was setting aside, to be offered again. -->
+	<CM_Semi_Random_Research_UnsnoozeTip>Нажмите, чтобы снять откладывание с этого проекта и разрешить ему и отложенному им исследованию снова предлагаться.</CM_Semi_Random_Research_UnsnoozeTip>
+	<!-- EN: Unsnoozed {0}. -->
+	<CM_Semi_Random_Research_Unsnoozed>Откладывание снято с {0}.</CM_Semi_Random_Research_Unsnoozed>
+	<!-- EN: World: -->
+	<CM_Semi_Random_Research_WorldPrefix>Мир:</CM_Semi_Random_Research_WorldPrefix>
+	<!-- EN: Semi Random -->
+	<CM_Semi_Random_Research_YartButton>Semi Random</CM_Semi_Random_Research_YartButton>
+</LanguageData>
