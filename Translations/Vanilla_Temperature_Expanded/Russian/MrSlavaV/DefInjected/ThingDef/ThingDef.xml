@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: An air conditioning compressor that needs to be connected to an AC control unit via air ducts. Can only be placed outside. When powered, it allows the AC network to operate two additional AC devices without losing efficiency.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_ACCompressor.description>Компрессор кондиционирования воздуха, нуждающийся в воздуховодах к блоку управления AC. Можно ставить только снаружи. Запитанный, позволяет сети AC работать двум дополнительным устройствам AC без потери эффективности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_ACCompressor.description>
+	<!-- EN: AC compressor -->
+	<VTE_ACCompressor.label>компрессор AC</VTE_ACCompressor.label>
+	<!-- EN: A main air conditioning control unit. Connects to compressors to allow AC units to generate cool or hot air. Needs to be connected to compressors by air ducts. AC control unit dictates the desired temperature for all AC units in the same network. Installing too many AC units may decrease the efficiency of the network, increasing the power drain of all devices. Constructing additional compressors will improve the efficiency of the network.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_ACControlUnit.description>Главный блок управления кондиционированием воздуха. Соединяется с компрессорами, чтобы блоки AC генерировали холодный или горячий воздух. Нужен воздуховодами к компрессорам. Блок управления AC задаёт желаемую температуру для всех блоков AC в той же сети. Установка слишком многих блоков AC может снизить эффективность сети, увеличивая потребление энергии всеми устройствами. Добавление компрессоров улучшит эффективность сети.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_ACControlUnit.description>
+	<!-- EN: AC control unit -->
+	<VTE_ACControlUnit.label>блок управления AC</VTE_ACControlUnit.label>
+	<!-- EN: An air-conditioning machine that fits into a wall. Emits either cool or warm air in the same direction, depending on the current temperature of the room. Unless unlinked from the network settings, it will aim to achieve the temperature specified in the AC control unit. Needs to be connected to the AC control unit via air ducts.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_ACUnit.description>Машина кондиционирования воздуха, встраиваемая в стену. Излучает холодный или тёплый воздух в том же направлении в зависимости от текущей температуры комнаты. Если не отвязана от настроек сети, будет стремиться к температуре, заданной в блоке управления AC. Нужна воздуховодами к блоку управления AC.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_ACUnit.description>
+	<!-- EN: AC unit -->
+	<VTE_ACUnit.label>блок AC</VTE_ACUnit.label>
+	<!-- EN: A wall-mounted air-conditioning machine. Emits either cool or warm air in the same direction, depending on the current temperature of the room. Unless unlinked from the network settings, it will aim to achieve the temperature specified in the AC control unit. Needs to be connected to the AC control unit via air ducts. Can only be constructed on a wall.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_ACUnitWall.description>Настенная машина кондиционирования воздуха. Излучает холодный или тёплый воздух в том же направлении в зависимости от текущей температуры комнаты. Если не отвязана от настроек сети, будет стремиться к температуре, заданной в блоке управления AC. Нужна воздуховодами к блоку управления AC. Можно строить только на стене.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_ACUnitWall.description>
+	<!-- EN: wall-mounted AC unit -->
+	<VTE_ACUnitWall.label>настенный блок AC</VTE_ACUnitWall.label>
+	<!-- EN: An air duct used by the AC network to transport air between the AC units and compressors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_AirDuct.description>Воздуховод, используемый сетью кондиционеров для транспортировки воздуха между блоками AC и компрессорами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_AirDuct.description>
+	<!-- EN: air duct -->
+	<VTE_AirDuct.label>воздуховод</VTE_AirDuct.label>
+	<!-- EN: A large, industrial-type air-cooling machine that fits into a wall. Cool air comes out one side, while hot exhaust comes out the other. Can be used to cool down rooms during summer, or to create a walk-in freezer. It’s capable of cooling the room to much lower temperature than the standard cooler.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_IndustrialCooler.description>Большая промышленная машина воздушного охлаждения, встраиваемая в стену. Холодный воздух выходит с одной стороны, горячий выхлоп — с другой. Можно использовать для охлаждения комнат летом или для создания морозильной комнаты. Способен охладить комнату до гораздо более низкой температуры, чем стандартный охладитель.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_IndustrialCooler.description>
+	<!-- EN: industrial cooler -->
+	<VTE_IndustrialCooler.label>промышленный охладитель</VTE_IndustrialCooler.label>
+	<!-- EN: A large, industrial-type heater machine that fits into a wall. It converts electricity into heat. It can automatically turn itself on or off to reach a specific target temperature. It is capable of heating up the room to a much higher temperature than the standard heaters.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_IndustrialHeater.description>Большая промышленная нагревательная машина, встраиваемая в стену. Преобразует электричество в тепло. Может автоматически включаться или выключаться для достижения заданной целевой температуры. Способна нагреть комнату до гораздо более высокой температуры, чем стандартные обогреватели.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_IndustrialHeater.description>
+	<!-- EN: industrial heater -->
+	<VTE_IndustrialHeater.label>промышленный обогреватель</VTE_IndustrialHeater.label>
+	<!-- EN: A large air conditioning compressor that needs to be connected to an AC control unit via air ducts. Can only be placed outside. When powered, it allows the AC network to operate six additional AC devices without losing efficiency.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_LargeACCompressor.description>Большой компрессор кондиционирования воздуха, нуждающийся в воздуховодах к блоку управления AC. Можно ставить только снаружи. Запитанный, позволяет сети AC работать шести дополнительным устройствам AC без потери эффективности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_LargeACCompressor.description>
+	<!-- EN: large AC compressor -->
+	<VTE_LargeACCompressor.label>большой компрессор AC</VTE_LargeACCompressor.label>
+	<!-- EN: A large, ceiling-mounted fan. Can be used to quickly cool down rooms during the summer. Not efficient enough to refrigerate food, it will aim to reach a room temperature of 17C.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_LargeCeilingFan.description>Большой потолочный вентилятор. Можно использовать, чтобы быстро охлаждать комнаты летом. Неэффективен для хранения еды в холоде, будет стремиться к комнатной температуре 17C.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_LargeCeilingFan.description>
+	<!-- EN: large ceiling fan -->
+	<VTE_LargeCeilingFan.label>большой потолочный вентилятор</VTE_LargeCeilingFan.label>
+	<!-- EN: A ceiling-mounted fan. Can be used to slowly cool down rooms during the summer. Not efficient enough to refrigerate food, it will aim to reach a room temperature of 17C.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_SmallCeilingFan.description>Потолочный вентилятор. Можно использовать, чтобы медленно охлаждать комнаты летом. Неэффективен для хранения еды в холоде, будет стремиться к комнатной температуре 17C.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_SmallCeilingFan.description>
+	<!-- EN: small ceiling fan -->
+	<VTE_SmallCeilingFan.label>маленький потолочный вентилятор</VTE_SmallCeilingFan.label>
+	<!-- EN: A free standing air-cooling machine. Cool air comes out of a fan and spreads over surrounding area. Can be used to cool down rooms during summer. Not efficient enough to refrigerate food.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_StandingCooler.description>Свободно стоящая машина воздушного охлаждения. Холодный воздух выходит из вентилятора и распространяется по окружающей области. Можно использовать для охлаждения комнат летом. Неэффективен для хранения еды в холоде.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_StandingCooler.description>
+	<!-- EN: standing cooler -->
+	<VTE_StandingCooler.label>напольный охладитель</VTE_StandingCooler.label>
+	<!-- EN: A subterranean air duct used by the AC network to transport air between the AC units and compressors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_UndergroundAirDuct.description>Подземный воздуховод, используемый сетью кондиционеров для транспортировки воздуха между блоками AC и компрессорами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_UndergroundAirDuct.description>
+	<!-- EN: subterranean air duct -->
+	<VTE_UndergroundAirDuct.label>подземный воздуховод</VTE_UndergroundAirDuct.label>
+	<!-- EN: Switches air flow on/off.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_VentValve.description>Включает/выключает поток воздуха.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_VentValve.description>
+	<!-- EN: air duct valve -->
+	<VTE_VentValve.label>клапан воздуховода</VTE_VentValve.label>
+	<!-- EN: A heating machine that fits into a wall. It converts electricity into heat. It can automatically turn itself on or off to reach a specific target temperature. Can be used to heat up rooms during winter.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_WallHeater.description>Нагревательная машина, встраиваемая в стену. Преобразует электричество в тепло. Может автоматически включаться или выключаться для достижения заданной целевой температуры. Можно использовать для обогрева комнат зимой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_WallHeater.description>
+	<!-- EN: heater -->
+	<VTE_WallHeater.label>обогреватель</VTE_WallHeater.label>
+	<!-- EN: A wall-mounted air-cooling machine that fits into a wall. Cool air comes out one side, while hot exhaust comes out the other. Can be used to cool down rooms during summer, or to create a walk-in freezer. Can only be constructed on a wall.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_WallMountedCooler.description>Настенная машина воздушного охлаждения, встраиваемая в стену. Холодный воздух выходит с одной стороны, горячий выхлоп — с другой. Можно использовать для охлаждения комнат летом или для создания морозильной комнаты. Можно строить только на стене.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_WallMountedCooler.description>
+	<!-- EN: wall-mounted cooler -->
+	<VTE_WallMountedCooler.label>настенный охладитель</VTE_WallMountedCooler.label>
+	<!-- EN: A wall-mounted device that converts electricity into heat. It can automatically turn itself on or off to reach a specific target temperature. Can only be constructed on a wall.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_WallMountedHeater.description>Настенное устройство, преобразующее электричество в тепло. Может автоматически включаться или выключаться для достижения заданной целевой температуры. Можно строить только на стене.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_WallMountedHeater.description>
+	<!-- EN: wall-mounted heater -->
+	<VTE_WallMountedHeater.label>настенный обогреватель</VTE_WallMountedHeater.label>
+	<!-- EN: A simple, wall-mounted vent for equalizing the temperature between two rooms without allowing people to walk between them. Can only be constructed on a wall.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VTE_WallMountedVent.description>Простая настенная вентиляция для выравнивания температуры между двумя комнатами без прохода людей между ними. Можно строить только на стене.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Temperature Expanded&lt;/color&gt;&lt;/i&gt;</VTE_WallMountedVent.description>
+	<!-- EN: wall-mounted vent -->
+	<VTE_WallMountedVent.label>настенная вентиляция</VTE_WallMountedVent.label>
+</LanguageData>

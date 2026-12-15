@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Animation Settings -->
+	<NL_FA_Animation_Settings>Настройки анимации</NL_FA_Animation_Settings>
+	<!-- EN: Gene-parts Settings -->
+	<NL_FA_Core_GeneSettings>Настройки геновых частей</NL_FA_Core_GeneSettings>
+	<!-- EN: General Settings -->
+	<NL_FA_Core_GeneralSettings>Общие настройки</NL_FA_Core_GeneralSettings>
+	<!-- EN: Select a race -->
+	<NL_FA_Core_RaceSelector>Выбрать расу</NL_FA_Core_RaceSelector>
+	<!-- EN: If disabled, facial animation is no longer applied to the races + xenotype combination. -->
+	<NL_FA_Core_RaceSelector_Hint>Если отключено, лицевая анимация больше не применяется к комбинации расы и ксенотипа.</NL_FA_Core_RaceSelector_Hint>
+	<!-- EN: Race and Xenotype Settings -->
+	<NL_FA_Core_RaceSettings>Настройки рас и ксенотипов</NL_FA_Core_RaceSettings>
+	<!-- EN: For users who wish to partially disable FA-enabled functions. -->
+	<NL_FA_Core_RaceSettings_Hint>Для пользователей, желающих частично отключить функции FA.</NL_FA_Core_RaceSettings_Hint>
+	<!-- EN: Hide Vanilla Eye Textures -->
+	<NL_FA_Disable_Eye_Attachment>Скрыть ванильные текстуры глаз</NL_FA_Disable_Eye_Attachment>
+	<!-- EN: Hides textures that cover the FA's eyes. -->
+	<NL_FA_Disable_Eye_Attachment_Hint>Скрывает текстуры, закрывающие глаза FA.</NL_FA_Disable_Eye_Attachment_Hint>
+	<!-- EN: Draw Settings -->
+	<NL_FA_Draw_Settings>Настройки отрисовки</NL_FA_Draw_Settings>
+	<!-- EN: Enable Special Gene Face Parts -->
+	<NL_FA_Draw_face_type_for_genes>Включить особые лицевые части для генов</NL_FA_Draw_face_type_for_genes>
+	<!-- EN: When enabled, special facial parts for specific genes will be added. -->
+	<NL_FA_Draw_face_type_for_genes_Hint>Когда включено, добавляются особые лицевые части для конкретных генов.</NL_FA_Draw_face_type_for_genes_Hint>
+	<!-- EN: Ears -->
+	<NL_FA_Draw_the_Ears_parts>Уши</NL_FA_Draw_the_Ears_parts>
+	<!-- EN: Draw gene-parts (experimental) -->
+	<NL_FA_Draw_the_Ears_parts_Hint>Рисовать геновые части (экспериментально)</NL_FA_Draw_the_Ears_parts_Hint>
+	<!-- EN: Eyes -->
+	<NL_FA_Draw_the_Eyes_parts>Глаза</NL_FA_Draw_the_Eyes_parts>
+	<!-- EN: Draw gene-parts (experimental) -->
+	<NL_FA_Draw_the_Eyes_parts_Hint>Рисовать геновые части (экспериментально)</NL_FA_Draw_the_Eyes_parts_Hint>
+	<!-- EN: Headbone -->
+	<NL_FA_Draw_the_Headbone_parts>Кость головы</NL_FA_Draw_the_Headbone_parts>
+	<!-- EN: Draw gene-parts (experimental) -->
+	<NL_FA_Draw_the_Headbone_parts_Hint>Рисовать геновые части (экспериментально)</NL_FA_Draw_the_Headbone_parts_Hint>
+	<!-- EN: Nose -->
+	<NL_FA_Draw_the_Nose_parts>Нос</NL_FA_Draw_the_Nose_parts>
+	<!-- EN: Draw gene-parts (experimental) -->
+	<NL_FA_Draw_the_Nose_parts_Hint>Рисовать геновые части (экспериментально)</NL_FA_Draw_the_Nose_parts_Hint>
+	<!-- EN: Draw the eyebrows above the hat. -->
+	<NL_FA_Draw_the_eyebrows_above_the_hat>Рисовать брови поверх шляпы.</NL_FA_Draw_the_eyebrows_above_the_hat>
+	<!-- EN: Draw the eyebrows above the hat. -->
+	<NL_FA_Draw_the_eyebrows_above_the_hat_Hint>Рисовать брови поверх шляпы.</NL_FA_Draw_the_eyebrows_above_the_hat_Hint>
+	<!-- EN: Draw Vanilla gene-parts (experimental) -->
+	<NL_FA_Draw_the_gene_parts>Рисовать ванильные геновые части (экспериментально)</NL_FA_Draw_the_gene_parts>
+	<!-- EN: Draw gene-parts (experimental) -->
+	<NL_FA_Draw_the_gene_parts_Hint>Рисовать геновые части (экспериментально)</NL_FA_Draw_the_gene_parts_Hint>
+	<!-- EN: Enable Facial Animation for All Pawns -->
+	<NL_FA_Enable_Facial_Animation_For_All_Pawns>Включить лицевую анимацию для всех пешек</NL_FA_Enable_Facial_Animation_For_All_Pawns>
+	<!-- EN: If disabled, it stop to apply all animations. significantly reducing computational load. For players who only enjoy changing facial parts. -->
+	<NL_FA_Enable_Facial_Animation_For_All_Pawns_Hint>Если отключено, все анимации перестают применяться, значительно снижая вычислительную нагрузку. Для игроков, которым нравится только менять части лица.</NL_FA_Enable_Facial_Animation_For_All_Pawns_Hint>
+	<!-- EN: Enable Facial Animation for Non-Colonists. -->
+	<NL_FA_Enable_Facial_Animation_For_Non_Colonists>Включить лицевую анимацию для не-колонистов.</NL_FA_Enable_Facial_Animation_For_Non_Colonists>
+	<!-- EN: If disabled, it stop to apply non-colonists's animations. It will reduce the load on the facial animation's load. -->
+	<NL_FA_Enable_Facial_Animation_For_Non_Colonists_Hint>Если отключено, анимации не-колонистов перестают применяться. Это снизит нагрузку лицевой анимации.</NL_FA_Enable_Facial_Animation_For_Non_Colonists_Hint>
+	<!-- EN: Enable Facial Animation in Portraits -->
+	<NL_FA_Enable_Facial_Animation_in_Portraits>Включить лицевую анимацию в портретах</NL_FA_Enable_Facial_Animation_in_Portraits>
+	<!-- EN: If your game is slow, please increase the update interval or disable this feature. -->
+	<NL_FA_Enable_Facial_Animation_in_Portraits_Hint>Если игра медленная, увеличьте интервал обновления или отключите эту функцию.</NL_FA_Enable_Facial_Animation_in_Portraits_Hint>
+	<!-- EN: Apply Facial Animation's Heads to Females -->
+	<NL_FA_Enable_Female_Drawing>Применять головы лицевой анимации к женщинам</NL_FA_Enable_Female_Drawing>
+	<!-- EN: Apply Facial Animation's Heads to Females -->
+	<NL_FA_Enable_Female_Drawing_Hint>Применять головы лицевой анимации к женщинам</NL_FA_Enable_Female_Drawing_Hint>
+	<!-- EN: Enable MainTab -->
+	<NL_FA_Enable_MainTab>Включить главную вкладку</NL_FA_Enable_MainTab>
+	<!-- EN: If disabled, the UI on the main tab will be hidden -->
+	<NL_FA_Enable_MainTab_Hint>Если отключено, UI на главной вкладке скрыт</NL_FA_Enable_MainTab_Hint>
+	<!-- EN: Apply Facial Animation's Heads to Males -->
+	<NL_FA_Enable_Male_Drawing>Применять головы лицевой анимации к мужчинам</NL_FA_Enable_Male_Drawing>
+	<!-- EN: Apply Facial Animation's Heads to Males -->
+	<NL_FA_Enable_Male_Drawing_Hint>Применять головы лицевой анимации к мужчинам</NL_FA_Enable_Male_Drawing_Hint>
+	<!-- EN: Apply Facial Animation's Heads to Non-binary Races -->
+	<NL_FA_Enable_Neither_Drawing>Применять головы лицевой анимации к небинарным расам</NL_FA_Enable_Neither_Drawing>
+	<!-- EN: Apply Facial Animation's Heads to Non-binary Races -->
+	<NL_FA_Enable_Neither_Drawing_Hint>Применять головы лицевой анимации к небинарным расам</NL_FA_Enable_Neither_Drawing_Hint>
+	<!-- EN: Enable Red Tint Correction for Low-Brightness Skin -->
+	<NL_FA_Enable_dark_skin_shader>Включить коррекцию красного оттенка для тёмной кожи</NL_FA_Enable_dark_skin_shader>
+	<!-- EN: The vanilla skin shading has an issue where darker skin tones appear reddish. Enabling this option will change the processing of darker skin tones to be the same as Xenohumans. A reload is required. -->
+	<NL_FA_Enable_dark_skin_shader_Hint>У ванильного затенения кожи есть проблема, когда тёмные тона кажутся красноватыми. Включение этой опции изменит обработку тёмных тонов кожи на ту же, что у Xenohumans. Требуется перезагрузка.</NL_FA_Enable_dark_skin_shader_Hint>
+	<!-- EN: Force No-Cache -->
+	<NL_FA_Force_No-Cache>Принудительно без кэша</NL_FA_Force_No-Cache>
+	<!-- EN: When Conflicting other forced update mods, please disable this feature. -->
+	<NL_FA_Force_No-Cache_Hint>При конфликте с другими модами принудительного обновления отключите эту функцию.</NL_FA_Force_No-Cache_Hint>
+	<!-- EN: Fix beard misalignment issues (experimental) -->
+	<NL_FA_Ignore_beard_mesh_and_offset>Исправить проблемы смещения бороды (экспериментально)</NL_FA_Ignore_beard_mesh_and_offset>
+	<!-- EN: When enabled, ignore beard mesh size and offset params -->
+	<NL_FA_Ignore_beard_mesh_and_offset_Hint>Когда включено, игнорировать параметры размера и смещения меша бороды</NL_FA_Ignore_beard_mesh_and_offset_Hint>
+	<!-- EN: Fix hair misalignment issues (experimental) -->
+	<NL_FA_Ignore_hair_mesh>Исправить проблемы смещения волос (экспериментально)</NL_FA_Ignore_hair_mesh>
+	<!-- EN: When enabled, ignore hair mesh size params -->
+	<NL_FA_Ignore_hair_mesh_Hint>Когда включено, игнорировать параметры размера меша волос</NL_FA_Ignore_hair_mesh_Hint>
+	<!-- EN: Odd eye probability: {0} % -->
+	<NL_FA_Odd_Eye_Probability>Вероятность разного глаза: {0} %</NL_FA_Odd_Eye_Probability>
+	<!-- EN: Remove all images above eyes. -->
+	<NL_FA_Remove_Eye_Hediff_Graphic>Убрать все изображения над глазами.</NL_FA_Remove_Eye_Hediff_Graphic>
+	<!-- EN: When enabled, nothing will be displayed when blindness, eye sensors or Alcotech eyes are worn. -->
+	<NL_FA_Remove_Eye_Hediff_Graphic_Hint>Когда включено, ничего не отображается при слепоте, глазных датчиках или глазах Alcotech.</NL_FA_Remove_Eye_Hediff_Graphic_Hint>
+	<!-- EN: Switch Left And Right Eyes -->
+	<NL_FA_Switch_Left_And_Right_Eyes>Поменять левый и правый глаза местами</NL_FA_Switch_Left_And_Right_Eyes>
+	<!-- EN: Fix an issue where the left and right eye scars are swapped. -->
+	<NL_FA_Switch_Left_And_Right_Eyes_Hint>Исправляет проблему, когда шрамы левого и правого глаз перепутаны.</NL_FA_Switch_Left_And_Right_Eyes_Hint>
+	<!-- EN: Animation Control -->
+	<NL_FA_UI_AnimationController_Label>Управление анимацией</NL_FA_UI_AnimationController_Label>
+	<!-- EN: BodyType -->
+	<NL_FA_UI_BodyType_Label>BodyType</NL_FA_UI_BodyType_Label>
+	<!-- EN: Brow -->
+	<NL_FA_UI_Brow_Label>Бровь</NL_FA_UI_Brow_Label>
+	<!-- EN: Eye -->
+	<NL_FA_UI_Eyeball_Label>Глаз</NL_FA_UI_Eyeball_Label>
+	<!-- EN: Hair -->
+	<NL_FA_UI_HairType_Label>Волосы</NL_FA_UI_HairType_Label>
+	<!-- EN: HeadType -->
+	<NL_FA_UI_HeadType_Label>HeadType</NL_FA_UI_HeadType_Label>
+	<!-- EN: Head -->
+	<NL_FA_UI_Head_Label>Голова</NL_FA_UI_Head_Label>
+	<!-- EN: Lid -->
+	<NL_FA_UI_Lid_Label>Веко</NL_FA_UI_Lid_Label>
+	<!-- EN: Mouth -->
+	<NL_FA_UI_Mouth_Label>Рот</NL_FA_UI_Mouth_Label>
+	<!-- EN: Not Supported -->
+	<NL_FA_UI_Not_Support_Label>Не поддерживается</NL_FA_UI_Not_Support_Label>
+	<!-- EN: Skin -->
+	<NL_FA_UI_Skin_Label>Кожа</NL_FA_UI_Skin_Label>
+	<!-- EN: Status Simulation -->
+	<NL_FA_UI_Status_Simulation_Label>Симуляция статуса</NL_FA_UI_Status_Simulation_Label>
+	<!-- EN: Supported -->
+	<NL_FA_UI_Support_Label>Поддерживается</NL_FA_UI_Support_Label>
+	<!-- EN: Update Interval:{0} Ticks -->
+	<NL_FA_Update_Interval>Интервал обновления:{0} тиков</NL_FA_Update_Interval>
+	<!-- EN: Brightness threshold: {0} % -->
+	<NL_FA_dark_skin_threshold>Порог яркости: {0} %</NL_FA_dark_skin_threshold>
+</LanguageData>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Allow plant growth inside proxy heat effect radius -->
+	<PH.AllowPlantGrowthInsideProxyHeatEffectRadius>Разрешать рост растений внутри радиуса эффекта прокси-тепла</PH.AllowPlantGrowthInsideProxyHeatEffectRadius>
+	<!-- EN: Building has own temperature target control -->
+	<PH.BuildingHasTemperatureControl>У здания есть собственный контроль целевой температуры</PH.BuildingHasTemperatureControl>
+	<!-- EN: Enable proxy heat -->
+	<PH.EnableProxyHeat>Включить прокси-тепло</PH.EnableProxyHeat>
+	<!-- EN: Enable proxy heat effect indoors -->
+	<PH.EnableProxyHeatEffectIndoors>Включить эффект прокси-тепла в помещении</PH.EnableProxyHeatEffectIndoors>
+	<!-- EN: Maximum temperature threshold -->
+	<PH.MaxTemperature>Максимальный температурный порог</PH.MaxTemperature>
+	<!-- EN: Minimum temperature threshold -->
+	<PH.MinTemperature>Минимальный температурный порог</PH.MinTemperature>
+	<!-- EN: Proxy heat building settings: -->
+	<PH.ProxyHeatBuildings>Настройки зданий прокси-тепла:</PH.ProxyHeatBuildings>
+	<!-- EN: Proxy heat radius -->
+	<PH.ProxyHeatRadius>Радиус прокси-тепла</PH.ProxyHeatRadius>
+	<!-- EN: Search: -->
+	<PH.Search>Поиск:</PH.Search>
+	<!-- EN: Temperature output -->
+	<PH.TemperatureOutput>Выдача температуры</PH.TemperatureOutput>
+	<!-- EN: (not set) -->
+	<PN.NotSet>(не задано)</PN.NotSet>
+	<!-- EN: Link this AC unit with the system, inheriting the desired temperature. -->
+	<VTE.AcRelinkDescription>Связать этот блок AC с системой, наследуя желаемую температуру.</VTE.AcRelinkDescription>
+	<!-- EN: Unlink this AC unit from inheriting desired temperature from the system. -->
+	<VTE.AcUnlinkDescription>Отвязать этот блок AC от наследования желаемой температуры от системы.</VTE.AcUnlinkDescription>
+	<!-- EN: Cannot be placed next to ceiling fans. -->
+	<VTE.CannotPlaceAdjacentCeilingFan>Нельзя ставить рядом с потолочными вентиляторами.</VTE.CannotPlaceAdjacentCeilingFan>
+	<!-- EN: Cannot work: Covered by roof. -->
+	<VTE.CompressorCovered>Не может работать: закрыт крышей.</VTE.CompressorCovered>
+	<!-- EN: Consumption -->
+	<VTE.Consumption>Потребление</VTE.Consumption>
+	<!-- EN: Network efficiency -->
+	<VTE.Efficiency>Эффективность сети</VTE.Efficiency>
+	<!-- EN: Cannot work: Not enough compressors connected. -->
+	<VTE.MissingCompressors>Не может работать: подключено недостаточно компрессоров.</VTE.MissingCompressors>
+	<!-- EN: Cannot work: Missing AC control unit. -->
+	<VTE.MissingController>Не может работать: нет блока управления AC.</VTE.MissingController>
+	<!-- EN: The hot side of the heater must be exposed. -->
+	<VTE.MustPlaceHeaterWithFreeSpaces>Горячая сторона обогревателя должна быть открыта.</VTE.MustPlaceHeaterWithFreeSpaces>
+	<!-- EN: Must be placed under a roof. -->
+	<VTE.MustPlaceUnderRoof>Нужно ставить под крышей.</VTE.MustPlaceUnderRoof>
+	<!-- EN: Network target temperature -->
+	<VTE.NetworkTargetTemp>Целевая температура сети</VTE.NetworkTargetTemp>
+	<!-- EN: Production -->
+	<VTE.Production>Производство</VTE.Production>
+	<!-- EN: Link temperature -->
+	<VTE.Relink>Связать температуру</VTE.Relink>
+	<!-- EN: Cannot work: Connected to more than one AC control unit. -->
+	<VTE.TooManyControllers>Не может работать: подключено больше одного блока управления AC.</VTE.TooManyControllers>
+	<!-- EN: Total consumption -->
+	<VTE.TotalConsumption>Общее потребление</VTE.TotalConsumption>
+	<!-- EN: Total production -->
+	<VTE.TotalProduction>Общее производство</VTE.TotalProduction>
+	<!-- EN: Unlink temperature -->
+	<VTE.Unlink>Отвязать температуру</VTE.Unlink>
+	<!-- EN: Switches air flow on/off. -->
+	<VTE_VentValve>Включает/выключает поток воздуха.</VTE_VentValve>
+	<!-- EN: Switches air flow on/off. A pawn will come open/close the valve. -->
+	<VTE_VentValveDesc>Включает/выключает поток воздуха. Пешка придёт открыть/закрыть клапан.</VTE_VentValveDesc>
+</LanguageData>

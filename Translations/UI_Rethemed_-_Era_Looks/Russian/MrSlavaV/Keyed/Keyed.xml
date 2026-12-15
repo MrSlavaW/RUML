@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: All {0} researched -->
+	<EraLooksMod_AllResearched>Все {0} исследованы</EraLooksMod_AllResearched>
+	<!-- EN: Animal -->
+	<EraLooksMod_Era_Animal>Животный</EraLooksMod_Era_Animal>
+	<!-- EN: Archotech -->
+	<EraLooksMod_Era_Archotech>Архотех</EraLooksMod_Era_Archotech>
+	<!-- EN: Industrial -->
+	<EraLooksMod_Era_Industrial>Индустриал</EraLooksMod_Era_Industrial>
+	<!-- EN: Medieval -->
+	<EraLooksMod_Era_Medieval>Средневековье</EraLooksMod_Era_Medieval>
+	<!-- EN: Neolithic -->
+	<EraLooksMod_Era_Neolithic>Неолит</EraLooksMod_Era_Neolithic>
+	<!-- EN: Spacer -->
+	<EraLooksMod_Era_Spacer>Космос</EraLooksMod_Era_Spacer>
+	<!-- EN: Ultra -->
+	<EraLooksMod_Era_Ultra>Ультра</EraLooksMod_Era_Ultra>
+	<!-- EN: Show each faction's era -->
+	<EraLooksMod_FactionEras>Показывать эру каждой фракции</EraLooksMod_FactionEras>
+	<!-- EN: Needs UI Rethemed - Factions. Factions in other eras' looks can be mistaken for a change to your own colony's look. -->
+	<EraLooksMod_FactionErasNote>Нужен UI Rethemed - Factions. Фракции в видах других эр могут быть приняты за смену вида вашей колонии.</EraLooksMod_FactionErasNote>
+	<!-- EN: In the UI Rethemed - Factions window, show the pattern you set below for each faction's own tech level behind its row and its header card. A level set to your own pick shows the colony's pattern. -->
+	<EraLooksMod_FactionErasTip>В окне UI Rethemed - Factions показывает узор, заданный ниже для собственного техноуровня каждой фракции, за её строкой и карточкой заголовка. Уровень, заданный как ваш выбор, показывает узор колонии.</EraLooksMod_FactionErasTip>
+	<!-- EN: Factions window -->
+	<EraLooksMod_FactionsCard>Окно фракций</EraLooksMod_FactionsCard>
+	<!-- EN: Follow the era -->
+	<EraLooksMod_FollowEra>Следовать эре</EraLooksMod_FollowEra>
+	<!-- EN: Your own pick in UI Rethemed - Core's settings shows at the main menu and while Core's settings page is open, so you can see changes as you make them. Core's settings say Era Looks is overriding the look. -->
+	<EraLooksMod_FollowEraNote>Ваш выбор в настройках UI Rethemed - Core показывается в главном меню и пока открыта страница настроек Core, чтобы вы видели изменения по мере внесения. Настройки Core говорят, что Era Looks переопределяет вид.</EraLooksMod_FollowEraNote>
+	<!-- EN: While a game is loaded, show the look you set below for your colony's tech level in place of your own pick in UI Rethemed - Core. At the main menu your own pick shows. -->
+	<EraLooksMod_FollowEraTip>Пока игра загружена, показывает настройку ниже для техноуровня вашей колонии вместо вашего выбора в UI Rethemed - Core. В главном меню показывается ваш выбор.</EraLooksMod_FollowEraTip>
+	<!-- EN: {0} · {1} -->
+	<EraLooksMod_LookSummary>{0} · {1}</EraLooksMod_LookSummary>
+	<!-- EN: The look each tech level shows. Pick any palette or pattern UI Rethemed - Core has, or your own pick from Core's settings. -->
+	<EraLooksMod_LooksHint>Вид, который показывает каждый техноуровень. Выберите любую палитру или узор UI Rethemed - Core, или ваш выбор из настроек Core.</EraLooksMod_LooksHint>
+	<!-- EN: Off -->
+	<EraLooksMod_Off>Выкл.</EraLooksMod_Off>
+	<!-- EN: On -->
+	<EraLooksMod_On>Вкл.</EraLooksMod_On>
+	<!-- EN: The colours you set in UI Rethemed - Core's settings. -->
+	<EraLooksMod_OwnPaletteNote>Цвета, заданные в настройках UI Rethemed - Core.</EraLooksMod_OwnPaletteNote>
+	<!-- EN: Your own pick -->
+	<EraLooksMod_OwnPick>Ваш выбор</EraLooksMod_OwnPick>
+	<!-- EN: Palette -->
+	<EraLooksMod_Palette>Палитра</EraLooksMod_Palette>
+	<!-- EN: The colours for this tech level. -->
+	<EraLooksMod_PaletteTip>Цвета для этого техноуровня.</EraLooksMod_PaletteTip>
+	<!-- EN: Pattern -->
+	<EraLooksMod_Pattern>Узор</EraLooksMod_Pattern>
+	<!-- EN: The pattern on title bars, tabs and buttons for this tech level. -->
+	<EraLooksMod_PatternTip>Узор на заголовках, вкладках и кнопках для этого техноуровня.</EraLooksMod_PatternTip>
+	<!-- EN: Research window -->
+	<EraLooksMod_ResearchCard>Окно исследований</EraLooksMod_ResearchCard>
+	<!-- EN: Era looks in the research tree -->
+	<EraLooksMod_ResearchEras>Виды эр в дереве исследований</EraLooksMod_ResearchEras>
+	<!-- EN: Needs UI Rethemed - Research. The rest of the window keeps your colony's look, also while Follow the era is off. -->
+	<EraLooksMod_ResearchErasNote>Нужен UI Rethemed - Research. Остальное окно сохраняет вид вашей колонии, также пока выключено «Следовать эре».</EraLooksMod_ResearchErasNote>
+	<!-- EN: In the UI Rethemed - Research window, show each tech level's look from the settings below. Rings get the era's colour and texture, and the era cards get its texture, colour and progress. Project icon squares get the era's pattern: on the nodes, in the tooltip, the Unlocks list, the details panel, the queue and the search results. Your colony's current era also glows. A level set to your own pick keeps Research's own drawing. -->
+	<EraLooksMod_ResearchErasTip>В окне UI Rethemed - Research показывает вид каждого техноуровня из настроек ниже. Кольца получают цвет и текстуру эры, а карточки эр — её текстуру, цвет и прогресс. Квадраты значков проектов получают узор эры: на узлах, в подсказке, списке Unlocks, панели деталей, очереди и результатах поиска. Текущая эра вашей колонии также сияет. Уровень, заданный как ваш выбор, сохраняет собственную отрисовку Research.</EraLooksMod_ResearchErasTip>
+	<!-- EN: Reset to defaults -->
+	<EraLooksMod_ResetLooks>Сбросить по умолчанию</EraLooksMod_ResetLooks>
+	<!-- EN: Set every tech level back to the look made for it? Your picks here are lost. -->
+	<EraLooksMod_ResetLooksConfirm>Вернуть каждый техноуровень к сделанному для него виду? Ваши выборы здесь будут потеряны.</EraLooksMod_ResetLooksConfirm>
+	<!-- EN: Set every tech level back to the look made for it. -->
+	<EraLooksMod_ResetLooksTip>Возвращает каждый техноуровень к сделанному для него виду.</EraLooksMod_ResetLooksTip>
+	<!-- EN: UI Rethemed - Era Looks -->
+	<EraLooksMod_SettingsCategory>UI Rethemed - Era Looks</EraLooksMod_SettingsCategory>
+	<!-- EN: Switching -->
+	<EraLooksMod_Switching>Переключение</EraLooksMod_Switching>
+	<!-- EN: This version of UI Rethemed - Core is too old for automatic switching. Update it, or pick the era looks by hand in its settings. -->
+	<EraLooksMod_SwitchingUnavailable>Эта версия UI Rethemed - Core слишком стара для автоматического переключения. Обновите её или выбирайте виды эр вручную в её настройках.</EraLooksMod_SwitchingUnavailable>
+</LanguageData>

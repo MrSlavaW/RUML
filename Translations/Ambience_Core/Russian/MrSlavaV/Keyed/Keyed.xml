@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Altitude -->
+	<AmbienceCore_Altitude>Высота</AmbienceCore_Altitude>
+	<!-- EN: Curve -->
+	<AmbienceCore_AltitudeCurve>Кривая</AmbienceCore_AltitudeCurve>
+	<!-- EN: altitude {0} -->
+	<AmbienceCore_AltitudeValue>высота {0}</AmbienceCore_AltitudeValue>
+	<!-- EN: Audible radius -->
+	<AmbienceCore_AudibleRadius>Радиус слышимости</AmbienceCore_AudibleRadius>
+	<!-- EN: How far this sound carries. Also the reference distance for falloff and panning. -->
+	<AmbienceCore_AudibleRadiusDesc>Как далеко этот звук слышен. Также опорная дистанция для затухания и панорамы.</AmbienceCore_AudibleRadiusDesc>
+	<!-- EN: Volume with nothing nearby -->
+	<AmbienceCore_BaselineVolume>Громкость без ничего рядом</AmbienceCore_BaselineVolume>
+	<!-- EN: Constant volume played even when no targets are in range. -->
+	<AmbienceCore_BaselineVolumeDesc>Постоянная громкость, играемая даже когда целей в радиусе нет.</AmbienceCore_BaselineVolumeDesc>
+	<!-- EN: Sounds -->
+	<AmbienceCore_Category_Sounds>Звуки</AmbienceCore_Category_Sounds>
+	<!-- EN: {0} cells -->
+	<AmbienceCore_Cells>{0} кл.</AmbienceCore_Cells>
+	<!-- EN: Crossfade time -->
+	<AmbienceCore_CrossfadeTime>Время кроссфейда</AmbienceCore_CrossfadeTime>
+	<!-- EN: How long a sound takes to fade in or out when its conditions start or stop matching. -->
+	<AmbienceCore_CrossfadeTimeDesc>Сколько звук затухает или нарастает, когда его условия начинают или перестают выполняться.</AmbienceCore_CrossfadeTimeDesc>
+	<!-- EN: {0} ({1}) -->
+	<AmbienceCore_CurveValue>{0} ({1})</AmbienceCore_CurveValue>
+	<!-- EN: cuts away early -->
+	<AmbienceCore_Curve_CutsAwayEarly>резко уходит рано</AmbienceCore_Curve_CutsAwayEarly>
+	<!-- EN: drops away fast -->
+	<AmbienceCore_Curve_DropsAwayFast>быстро уходит</AmbienceCore_Curve_DropsAwayFast>
+	<!-- EN: even -->
+	<AmbienceCore_Curve_Even>равномерная</AmbienceCore_Curve_Even>
+	<!-- EN: holds centre -->
+	<AmbienceCore_Curve_HoldsCentre>держится в середине</AmbienceCore_Curve_HoldsCentre>
+	<!-- EN: holds up close -->
+	<AmbienceCore_Curve_HoldsUpClose>держится вблизи</AmbienceCore_Curve_HoldsUpClose>
+	<!-- EN: linear -->
+	<AmbienceCore_Curve_Linear>линейная</AmbienceCore_Curve_Linear>
+	<!-- EN: lingers -->
+	<AmbienceCore_Curve_Lingers>задерживается</AmbienceCore_Curve_Lingers>
+	<!-- EN: swings early -->
+	<AmbienceCore_Curve_SwingsEarly>резкий подъём рано</AmbienceCore_Curve_SwingsEarly>
+	<!-- EN: Resume delay after danger -->
+	<AmbienceCore_DangerResumeDelay>Задержка возобновления после опасности</AmbienceCore_DangerResumeDelay>
+	<!-- EN: How long to stay quiet after the threat level drops before fading back in. -->
+	<AmbienceCore_DangerResumeDelayDesc>Сколько оставаться тихим после снижения уровня угрозы, прежде чем снова затухнуть.</AmbienceCore_DangerResumeDelayDesc>
+	<!-- EN: Distance curve -->
+	<AmbienceCore_DistanceCurve>Кривая дистанции</AmbienceCore_DistanceCurve>
+	<!-- EN: Shape of the falloff with distance to the nearest target. 0 ignores distance. -->
+	<AmbienceCore_DistanceCurveDesc>Форма затухания с дистанцией до ближайшей цели. 0 игнорирует дистанцию.</AmbienceCore_DistanceCurveDesc>
+	<!-- EN: Fully enclosed after -->
+	<AmbienceCore_EnclosedAfter>Полностью замкнуто через</AmbienceCore_EnclosedAfter>
+	<!-- EN: How many cells from the nearest opening a roofed cell counts as fully enclosed. Open sky, open doors and gaps in walls are openings. -->
+	<AmbienceCore_EnclosedAfterDesc>Сколько клеток от ближайшего проёма крытая клетка считается полностью замкнутой. Открытое небо, открытые двери и просветы в стенах — проёмы.</AmbienceCore_EnclosedAfterDesc>
+	<!-- EN: Enclosure -->
+	<AmbienceCore_Enclosure>Замкнутость</AmbienceCore_Enclosure>
+	<!-- EN: For full volume -->
+	<AmbienceCore_ForFullVolume>Для полной громкости</AmbienceCore_ForFullVolume>
+	<!-- EN: How many matching cells are needed before this sound reaches full volume. -->
+	<AmbienceCore_ForFullVolumeDesc>Сколько подходящих клеток нужно, прежде чем этот звук достигнет полной громкости.</AmbienceCore_ForFullVolumeDesc>
+	<!-- EN: Indoor -->
+	<AmbienceCore_Indoor>В помещении</AmbienceCore_Indoor>
+	<!-- EN: Fully enclosed. -->
+	<AmbienceCore_IndoorDesc>Полностью замкнуто.</AmbienceCore_IndoorDesc>
+	<!-- EN: Fade in on load -->
+	<AmbienceCore_LoadFadeTime>Нарастание при загрузке</AmbienceCore_LoadFadeTime>
+	<!-- EN: How long sounds takes to come up from silence after a save loads or you switch map. -->
+	<AmbienceCore_LoadFadeTimeDesc>Сколько звука поднимаются от тишины после загрузки сейва или смены карты.</AmbienceCore_LoadFadeTimeDesc>
+	<!-- EN: Loudest -->
+	<AmbienceCore_Loudest>Громче всего</AmbienceCore_Loudest>
+	<!-- EN: Camera altitude at which this sound is loudest. The stock camera spans 15-65. -->
+	<AmbienceCore_LoudestDesc>Высота камеры, на которой этот звук громче всего. Штатная камера охватывает 15-65.</AmbienceCore_LoudestDesc>
+	<!-- EN: Master volume -->
+	<AmbienceCore_MasterVolume>Общая громкость</AmbienceCore_MasterVolume>
+	<!-- EN: Overall multiplier applied to every ambient sound. -->
+	<AmbienceCore_MasterVolumeDesc>Общий множитель, применяемый к каждому амбиентному звуку.</AmbienceCore_MasterVolumeDesc>
+	<!-- EN: Volume while music plays -->
+	<AmbienceCore_MusicDuck>Громкость при музыке</AmbienceCore_MusicDuck>
+	<!-- EN: Ambient volume during music playback. Setting to 0 mutes ambient audio while music is playing. -->
+	<AmbienceCore_MusicDuckDesc>Громкость амбиента при воспроизведении музыки. 0 отключает амбиентный звук во время музыки.</AmbienceCore_MusicDuckDesc>
+	<!-- EN: Mute during danger -->
+	<AmbienceCore_MuteInDanger>Отключать звук при опасности</AmbienceCore_MuteInDanger>
+	<!-- EN: Silences sounds that ask for it while the threat level is high. -->
+	<AmbienceCore_MuteInDangerDesc>Заглушает звуки, просящие об этом, при высоком уровне угрозы.</AmbienceCore_MuteInDangerDesc>
+	<!-- EN: Mute while the game is paused -->
+	<AmbienceCore_MuteWhenPaused>Отключать звук при паузе</AmbienceCore_MuteWhenPaused>
+	<!-- EN: This mod declares no ambient sounds. -->
+	<AmbienceCore_NoSounds>Этот мод не объявляет амбиентных звуков.</AmbienceCore_NoSounds>
+	<!-- EN: Occlusion radius (zoomed out) -->
+	<AmbienceCore_OcclusionFarRadius>Радиус окклюзии (отдалено)</AmbienceCore_OcclusionFarRadius>
+	<!-- EN: Occlusion fades out by -->
+	<AmbienceCore_OcclusionMaxAltitude>Окклюзия затухает к высоте</AmbienceCore_OcclusionMaxAltitude>
+	<!-- EN: Camera altitude at which enclosure stops being applied. -->
+	<AmbienceCore_OcclusionMaxAltitudeDesc>Высота камеры, на которой окклюзия перестаёт применяться.</AmbienceCore_OcclusionMaxAltitudeDesc>
+	<!-- EN: Occlusion radius (zoomed in) -->
+	<AmbienceCore_OcclusionNearRadius>Радиус окклюзии (приближено)</AmbienceCore_OcclusionNearRadius>
+	<!-- EN: Off -->
+	<AmbienceCore_Off>Выкл.</AmbienceCore_Off>
+	<!-- EN: Enclosure at an opening -->
+	<AmbienceCore_OpeningEnclosure>Замкнутость у проёма</AmbienceCore_OpeningEnclosure>
+	<!-- EN: How enclosed a roofed cell right beside an opening counts. 0% is outdoors, 100% is a sealed room. -->
+	<AmbienceCore_OpeningEnclosureDesc>Как замкнутой считается крытая клетка прямо у проёма. 0% — улица, 100% — герметичная комната.</AmbienceCore_OpeningEnclosureDesc>
+	<!-- EN: Outdoor -->
+	<AmbienceCore_Outdoor>Улица</AmbienceCore_Outdoor>
+	<!-- EN: Pan curve -->
+	<AmbienceCore_PanCurve>Кривая панорамы</AmbienceCore_PanCurve>
+	<!-- EN: How the pan grows from the centre to the edge of the audible radius. The amount at the edge stays the same. -->
+	<AmbienceCore_PanCurveDesc>Как панорама растёт от центра к краю радиуса слышимости. Величина у края остаётся той же.</AmbienceCore_PanCurveDesc>
+	<!-- EN: Pan strength -->
+	<AmbienceCore_PanStrength>Сила панорамы</AmbienceCore_PanStrength>
+	<!-- EN: How far left or right the sound is placed. 0 keeps it centred. -->
+	<AmbienceCore_PanStrengthDesc>Насколько звук смещается влево или вправо. 0 держит его по центру.</AmbienceCore_PanStrengthDesc>
+	<!-- EN: Placement -->
+	<AmbienceCore_Placement>Размещение</AmbienceCore_Placement>
+	<!-- EN: Quietest -->
+	<AmbienceCore_Quietest>Тише всего</AmbienceCore_Quietest>
+	<!-- EN: Camera altitude at which this sound bottoms out. -->
+	<AmbienceCore_QuietestDesc>Высота камеры, на которой этот звук достигает минимума.</AmbienceCore_QuietestDesc>
+	<!-- EN: Repeat interval -->
+	<AmbienceCore_RepeatInterval>Интервал повторения</AmbienceCore_RepeatInterval>
+	<!-- EN: Delay between playbacks. -->
+	<AmbienceCore_RepeatIntervalDesc>Задержка между воспроизведениями.</AmbienceCore_RepeatIntervalDesc>
+	<!-- EN: Are you sure you want to reset all settings to default? -->
+	<AmbienceCore_ResetConfirm>Вы уверены, что хотите сбросить все настройки по умолчанию?</AmbienceCore_ResetConfirm>
+	<!-- EN: Reset all settings back to the values defined in the XML. -->
+	<AmbienceCore_ResetPageTip>Сбросить все настройки к значениям, заданным в XML.</AmbienceCore_ResetPageTip>
+	<!-- EN: Reset all shared settings back to their defaults. -->
+	<AmbienceCore_ResetSharedTip>Сбросить все общие настройки к значениям по умолчанию.</AmbienceCore_ResetSharedTip>
+	<!-- EN: Volume/pan response speed -->
+	<AmbienceCore_ResponseSpeed>Скорость реакции громкости/панорамы</AmbienceCore_ResponseSpeed>
+	<!-- EN: How quickly volume and stereo placement follow the camera. Higher is snappier. -->
+	<AmbienceCore_ResponseSpeedDesc>Как быстро громкость и стереопозиция следуют за камерой. Больше — быстрее.</AmbienceCore_ResponseSpeedDesc>
+	<!-- EN: Roofed -->
+	<AmbienceCore_Roofed>Под крышей</AmbienceCore_Roofed>
+	<!-- EN: Under a roof that is still open to the outdoors. -->
+	<AmbienceCore_RoofedDesc>Под крышей, всё ещё открытой улице.</AmbienceCore_RoofedDesc>
+	<!-- EN: {0} s -->
+	<AmbienceCore_Seconds>{0} с</AmbienceCore_Seconds>
+	<!-- EN: These settings apply to every mod built on Ambience Core. -->
+	<AmbienceCore_SharedIntro>Эти настройки применяются к каждому моду, построенному на Ambience Core.</AmbienceCore_SharedIntro>
+	<!-- EN: Show additional settings -->
+	<AmbienceCore_ShowAdditional>Показывать дополнительные настройки</AmbienceCore_ShowAdditional>
+	<!-- EN: Enable to show advanced settings. -->
+	<AmbienceCore_ShowAdditionalDesc>Включить, чтобы показать продвинутые настройки.</AmbienceCore_ShowAdditionalDesc>
+	<!-- EN: Targets -->
+	<AmbienceCore_Targets>Цели</AmbienceCore_Targets>
+	<!-- EN: Volume underground -->
+	<AmbienceCore_UndergroundVolume>Громкость под землёй</AmbienceCore_UndergroundVolume>
+	<!-- EN: Adjusts surface sound volume when underground. (Requires AASB2) -->
+	<AmbienceCore_UndergroundVolumeDesc>Регулирует громкость поверхностных звуков под землёй. (Требуется AASB2)</AmbienceCore_UndergroundVolumeDesc>
+	<!-- EN: The game plays this one with its own values. Only the toggle above reaches it. -->
+	<AmbienceCore_VanillaOnly>Игра играет этот звук со своими значениями. До него достаёт только переключатель выше.</AmbienceCore_VanillaOnly>
+	<!-- EN: Volume -->
+	<AmbienceCore_Volume>Громкость</AmbienceCore_Volume>
+	<!-- EN: Volume at Quietest -->
+	<AmbienceCore_VolumeAtQuietest>Громкость на самой тихой</AmbienceCore_VolumeAtQuietest>
+	<!-- EN: Level this sound keeps at the Quietest altitude. -->
+	<AmbienceCore_VolumeAtQuietestDesc>Уровень, который этот звук держит на высоте «тише всего».</AmbienceCore_VolumeAtQuietestDesc>
+	<!-- EN: Volume. -->
+	<AmbienceCore_VolumeDesc>Громкость.</AmbienceCore_VolumeDesc>
+</LanguageData>

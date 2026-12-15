@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Classic Cards -->
+	<ResearchOrganized_ClassicCards>Классические карточки</ResearchOrganized_ClassicCards>
+	<!-- EN: Uses the game's own research cards, with the tabs, layout and colors kept. -->
+	<ResearchOrganized_ClassicCardsTip>Использует собственные карточки исследований игры, сохраняя вкладки, раскладку и цвета.</ResearchOrganized_ClassicCardsTip>
+	<!-- EN: Animal / Primitive -->
+	<ResearchOrganized_ColorAnimal>Животный / примитивный</ResearchOrganized_ColorAnimal>
+	<!-- EN: Anomaly -->
+	<ResearchOrganized_ColorAnomaly>Аномалия</ResearchOrganized_ColorAnomaly>
+	<!-- EN: Archotech -->
+	<ResearchOrganized_ColorArchotech>Архотех</ResearchOrganized_ColorArchotech>
+	<!-- EN: Color Cards by Tech Level -->
+	<ResearchOrganized_ColorCards>Окрашивать карточки по техноуровню</ResearchOrganized_ColorCards>
+	<!-- EN: Tints each finished project card with its tech level's color. Turn off for vanilla colors. -->
+	<ResearchOrganized_ColorCardsTip>Окрашивает каждую завершённую карточку проекта цветом её техноуровня. Выключите для ванильных цветов.</ResearchOrganized_ColorCardsTip>
+	<!-- EN: Industrial -->
+	<ResearchOrganized_ColorIndustrial>Индустриал</ResearchOrganized_ColorIndustrial>
+	<!-- EN: Medieval -->
+	<ResearchOrganized_ColorMedieval>Средневековье</ResearchOrganized_ColorMedieval>
+	<!-- EN: Neolithic -->
+	<ResearchOrganized_ColorNeolithic>Неолит</ResearchOrganized_ColorNeolithic>
+	<!-- EN: Spacer -->
+	<ResearchOrganized_ColorSpacer>Космос</ResearchOrganized_ColorSpacer>
+	<!-- EN: Ultra -->
+	<ResearchOrganized_ColorUltra>Ультра</ResearchOrganized_ColorUltra>
+	<!-- EN: Undefined / Misc -->
+	<ResearchOrganized_ColorUndefined>Не определено / прочее</ResearchOrganized_ColorUndefined>
+	<!-- EN: Combine All Tabs -->
+	<ResearchOrganized_CombineAllTabs>Объединить все вкладки</ResearchOrganized_CombineAllTabs>
+	<!-- EN: Puts every technology except Anomaly, Gravship and Save Our Ship 2 on the Main tab, laid out in one block per tech level from left to right. -->
+	<ResearchOrganized_CombineAllTabsTip>Помещает каждую технологию, кроме Anomaly, Gravship и Save Our Ship 2, на главную вкладку, одним блоком на техноуровень слева направо.</ResearchOrganized_CombineAllTabsTip>
+	<!-- EN: Combine Industrial -->
+	<ResearchOrganized_CombineIndustrial>Объединить индустриал</ResearchOrganized_CombineIndustrial>
+	<!-- EN: Included in Combine All Tabs. Turn that off to choose this separately. -->
+	<ResearchOrganized_CombineIndustrialIncludedTip>Включено в «Объединить все вкладки». Выключите это, чтобы выбирать отдельно.</ResearchOrganized_CombineIndustrialIncludedTip>
+	<!-- EN: Merges High and Late Industrial technologies back into the main Industrial tab. -->
+	<ResearchOrganized_CombineIndustrialTip>Сливает технологии высокого и позднего индустриала обратно в главную вкладку индустриала.</ResearchOrganized_CombineIndustrialTip>
+	<!-- EN: Lines Between Eras -->
+	<ResearchOrganized_CrossEraLines>Линии между эрами</ResearchOrganized_CrossEraLines>
+	<!-- EN: Draws prerequisite lines between projects of different tech levels on the combined tab, as vanilla does. Turn off to hide them and cut the clutter. -->
+	<ResearchOrganized_CrossEraLinesTip>Рисует линии предпосылок между проектами разных техноуровней на объединённой вкладке, как ваниль. Выключите, чтобы скрыть их и убрать нагромождение.</ResearchOrganized_CrossEraLinesTip>
+	<!-- EN: Full screen: make the window as tall as the screen -->
+	<ResearchOrganized_EnterFullScreenTip>Полный экран: сделать окно высотой с экран</ResearchOrganized_EnterFullScreenTip>
+	<!-- EN: Exit full screen -->
+	<ResearchOrganized_ExitFullScreenTip>Выйти из полного экрана</ResearchOrganized_ExitFullScreenTip>
+	<!-- EN: Foundation technology -->
+	<ResearchOrganized_FoundationTech>Фундаментальная технология</ResearchOrganized_FoundationTech>
+	<!-- EN: Full Screen Research Window -->
+	<ResearchOrganized_FullScreen>Окно исследований на весь экран</ResearchOrganized_FullScreen>
+	<!-- EN: Makes the research window as tall as the screen allows and fits as many projects into each column as that height holds. The button beside the settings gear in the research window toggles this too. -->
+	<ResearchOrganized_FullScreenTip>Делает окно исследований высотой с экран и помещает в каждый столбец столько проектов, сколько влезает в эту высоту. Кнопка рядом с шестерёнкой настроек в окне исследований также это переключает.</ResearchOrganized_FullScreenTip>
+	<!-- EN: Hide Future Tech Levels -->
+	<ResearchOrganized_HideFutureTechLevels>Скрывать будущие техноуровни</ResearchOrganized_HideFutureTechLevels>
+	<!-- EN: Hides unfinished projects above your colony's tech level. Your tech level comes from your starting faction, and rises as Node Research's emergence projects are completed. -->
+	<ResearchOrganized_HideFutureTechLevelsTip>Скрывает незавершённые проекты выше техноуровня вашей колонии. Ваш техноуровень происходит от стартовой фракции и растёт по мере завершения emergence-проектов Node Research.</ResearchOrganized_HideFutureTechLevelsTip>
+	<!-- EN: Hide Unavailable Projects -->
+	<ResearchOrganized_HideUnavailable>Скрывать недоступные проекты</ResearchOrganized_HideUnavailable>
+	<!-- EN: Shows only finished projects and projects that can be started now. Projects missing a prerequisite, techprint, research bench or other requirement are hidden until they become available. -->
+	<ResearchOrganized_HideUnavailableTip>Показывает только завершённые проекты и проекты, которые можно начать сейчас. Проекты без предварительного условия, техпринта, исследовательского стола или другого требования скрыты, пока не станут доступны.</ResearchOrganized_HideUnavailableTip>
+	<!-- EN: Ignore Eras -->
+	<ResearchOrganized_IgnoreEras>Игнорировать эры</ResearchOrganized_IgnoreEras>
+	<!-- EN: Lays the combined tab out as one tree, placing each project by its prerequisites alone instead of in one block per tech level. For games that don't progress through the eras. -->
+	<ResearchOrganized_IgnoreErasTip>Раскладывает объединённую вкладку одним деревом, помещая каждый проект только по его предпосылкам, а не одним блоком на техноуровень. Для игр без прогрессии по эрам.</ResearchOrganized_IgnoreErasTip>
+	<!-- EN: Follow-ups for a major hub: -->
+	<ResearchOrganized_MajorAnchor>Последователи крупного хаба:</ResearchOrganized_MajorAnchor>
+	<!-- EN: Follow-ups for a major hub -->
+	<ResearchOrganized_MajorAnchorName>Последователи крупного хаба</ResearchOrganized_MajorAnchorName>
+	<!-- EN: A major hub is never grouped with another hub. It sits as soon after its prerequisites on its tab as there is room, or among its era's first projects when it has none there. -->
+	<ResearchOrganized_MajorAnchorTip>Крупный хаб никогда не группируется с другим хабом. Сидит так скоро после своих предпосылок на своей вкладке, как есть место, или среди первых проектов своей эры, когда предпосылок там нет.</ResearchOrganized_MajorAnchorTip>
+	<!-- EN: Follow-ups for a minor hub: -->
+	<ResearchOrganized_MinorAnchor>Последователи малого хаба:</ResearchOrganized_MinorAnchor>
+	<!-- EN: Follow-ups for a minor hub -->
+	<ResearchOrganized_MinorAnchorName>Последователи малого хаба</ResearchOrganized_MinorAnchorName>
+	<!-- EN: A project with this many direct follow-ups on its own tab is treated as a hub: it keeps its place in the tree when a column is full, and the lesser projects move aside instead. -->
+	<ResearchOrganized_MinorAnchorTip>Проект с таким числом прямых последователей на своей вкладке считается хабом: сохраняет место в дереве при полной колонке, а меньшие проекты отодвигаются в сторону.</ResearchOrganized_MinorAnchorTip>
+	<!-- EN: Add to Queue -->
+	<ResearchOrganized_QueueAdd>Добавить в очередь</ResearchOrganized_QueueAdd>
+	<!-- EN: Queues the project after any unfinished projects it needs. Removing it also removes the queued projects that need it. Shift-click a card to do the same. -->
+	<ResearchOrganized_QueueButtonTip>Ставит проект в очередь после любых незавершённых нужных ему проектов. Удаление его также удаляет проекты очереди, нуждающиеся в нём. Shift+клик по карточке делает то же.</ResearchOrganized_QueueButtonTip>
+	<!-- EN: Shift-click to add to or remove from the research queue. -->
+	<ResearchOrganized_QueueCardTip>Shift+клик — добавить в очередь исследований или убрать из неё.</ResearchOrganized_QueueCardTip>
+	<!-- EN: Remove from Queue -->
+	<ResearchOrganized_QueueRemove>Убрать из очереди</ResearchOrganized_QueueRemove>
+	<!-- EN: The research queue has stopped: {0} can't start yet ({1}). -->
+	<ResearchOrganized_QueueStuck>Очередь исследований остановилась: {0} пока не может начаться ({1}).</ResearchOrganized_QueueStuck>
+	<!-- EN: Requires Color Cards by Tech Level. -->
+	<ResearchOrganized_RequiresColorCards>Требуется «Окрашивать карточки по техноуровню».</ResearchOrganized_RequiresColorCards>
+	<!-- EN: Requires Combine All Tabs. -->
+	<ResearchOrganized_RequiresCombineAllTabs>Требуется «Объединить все вкладки».</ResearchOrganized_RequiresCombineAllTabs>
+	<!-- EN: Not used while Ignore Eras is on. -->
+	<ResearchOrganized_RequiresEraBlocks>Не используется, пока включено «Игнорировать эры».</ResearchOrganized_RequiresEraBlocks>
+	<!-- EN: Not used while Classic Cards is on. -->
+	<ResearchOrganized_RequiresNewCards>Не используется, пока включены классические карточки.</ResearchOrganized_RequiresNewCards>
+	<!-- EN: Research Queue -->
+	<ResearchOrganized_ResearchQueue>Очередь исследований</ResearchOrganized_ResearchQueue>
+	<!-- EN: Not available while Semi Random Research's Prohibit normal project selection is on. -->
+	<ResearchOrganized_ResearchQueueSemiRandomTip>Недоступно, пока включён запрет обычного выбора проектов в Semi Random Research.</ResearchOrganized_ResearchQueueSemiRandomTip>
+	<!-- EN: Shift-click a project, or use Add to Queue, to queue it along with any unfinished projects it needs. Queued cards show their place in the queue, and the next one starts when research finishes. Turning this off keeps the queue saved but stops it. -->
+	<ResearchOrganized_ResearchQueueTip>Shift+клик по проекту или «Добавить в очередь», чтобы поставить в очередь его вместе с любыми незавершёнными нужными проектами. Карточки в очереди показывают место в очереди, а следующее начинается по завершении исследования. Выключение сохраняет очередь, но останавливает её.</ResearchOrganized_ResearchQueueTip>
+	<!-- EN: Reset to Defaults -->
+	<ResearchOrganized_ResetDefaults>Сбросить по умолчанию</ResearchOrganized_ResetDefaults>
+	<!-- EN: Put every Research: Organized setting back to its default? -->
+	<ResearchOrganized_ResetDefaultsConfirm>Вернуть каждую настройку Research: Organized к значению по умолчанию?</ResearchOrganized_ResetDefaultsConfirm>
+	<!-- EN: Puts every Research: Organized setting back to its default. -->
+	<ResearchOrganized_ResetDefaultsTip>Возвращает каждую настройку Research: Organized к значению по умолчанию.</ResearchOrganized_ResetDefaultsTip>
+	<!-- EN: Colors -->
+	<ResearchOrganized_SectionColors>Цвета</ResearchOrganized_SectionColors>
+	<!-- EN: Layout -->
+	<ResearchOrganized_SectionLayout>Раскладка</ResearchOrganized_SectionLayout>
+	<!-- EN: Research Window -->
+	<ResearchOrganized_SectionResearchWindow>Окно исследований</ResearchOrganized_SectionResearchWindow>
+	<!-- EN: Tabs -->
+	<ResearchOrganized_SectionTabs>Вкладки</ResearchOrganized_SectionTabs>
+	<!-- EN: Space Between Eras -->
+	<ResearchOrganized_SeparateEras>Пробел между эрами</ResearchOrganized_SeparateEras>
+	<!-- EN: Leaves a narrow gap between one tech level's block and the next on the combined tab. Off, the blocks sit side by side, as in the vanilla tree. -->
+	<ResearchOrganized_SeparateErasTip>Оставляет узкий зазор между блоком одного техноуровня и следующим на объединённой вкладке. Выключено: блоки стоят рядом, как в ванильном дереве.</ResearchOrganized_SeparateErasTip>
+	<!-- EN: Research: Organized settings -->
+	<ResearchOrganized_SettingsButtonTip>Настройки Research: Organized</ResearchOrganized_SettingsButtonTip>
+	<!-- EN: Project Icons -->
+	<ResearchOrganized_ShowProjectIcons>Значки проектов</ResearchOrganized_ShowProjectIcons>
+	<!-- EN: Shows an icon of what each project unlocks on its research card. Turn off for narrower, more compact cards. -->
+	<ResearchOrganized_ShowProjectIconsTip>Показывает значок того, что открывает каждый проект, на его карточке исследования. Выключите для более узких компактных карточек.</ResearchOrganized_ShowProjectIconsTip>
+	<!-- EN: Show Tab Project Counts -->
+	<ResearchOrganized_ShowTabCounts>Показывать счётчики проектов вкладок</ResearchOrganized_ShowTabCounts>
+	<!-- EN: Shows completed/total project counts next to each tab's name. Every tab's tooltip always shows project totals, and research point totals unless Research: Unified is active. -->
+	<ResearchOrganized_ShowTabCountsTip>Показывает счётчики завершённых/всего проектов рядом с названием каждой вкладки. Подсказка каждой вкладки всегда показывает итоги проектов и итоги очков исследований, если не активен Research: Unified.</ResearchOrganized_ShowTabCountsTip>
+	<!-- EN: Suppress Emergence Lines -->
+	<ResearchOrganized_SuppressEmergenceLines>Скрывать emergence-линии</ResearchOrganized_SuppressEmergenceLines>
+	<!-- EN: Hides prerequisite lines into or out of Node Research's emergence nodes unless one end is selected. Turn off to always show those lines. -->
+	<ResearchOrganized_SuppressEmergenceLinesTip>Скрывает линии предпосылок в emergence-узлы Node Research и из них, если ни один конец не выбран. Выключите, чтобы всегда показывать эти линии.</ResearchOrganized_SuppressEmergenceLinesTip>
+	<!-- EN: Projects: {0}/{1} Research points: {2}/{3} -->
+	<ResearchOrganized_TabCounts>Проектов: {0}/{1} Очков исследований: {2}/{3}</ResearchOrganized_TabCounts>
+	<!-- EN: Projects: {0}/{1} -->
+	<ResearchOrganized_TabCountsProjects>Проектов: {0}/{1}</ResearchOrganized_TabCountsProjects>
+	<!-- EN: Write Layout Log -->
+	<ResearchOrganized_WriteLayoutLog>Писать лог раскладки</ResearchOrganized_WriteLayoutLog>
+	<!-- EN: Writes every project's column, row and hub type, and each hub's placement decisions, to Player.log whenever the layout is built. -->
+	<ResearchOrganized_WriteLayoutLogTip>Пишет колонку, ряд и тип хаба каждого проекта и решения о размещении каждого хаба в Player.log при построении раскладки.</ResearchOrganized_WriteLayoutLogTip>
+</LanguageData>

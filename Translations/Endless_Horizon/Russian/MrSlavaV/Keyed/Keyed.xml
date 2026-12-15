@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Changes apply when this window closes. The land outside is rebuilt only if a setting that shapes it changed; the fog colour and the map border change at once. -->
+	<EH_ApplyNote>Изменения применяются при закрытии этого окна. Земля снаружи перестраивается, только если изменилась настройка, формирующая её; цвет тумана и граница карты меняются сразу.</EH_ApplyNote>
+	<!-- EN: Border colour -->
+	<EH_BorderColor>Цвет границы</EH_BorderColor>
+	<!-- EN: Colour and opacity change at once; nothing is rebuilt. -->
+	<EH_BorderColor_Desc>Цвет и непрозрачность меняются сразу; ничего не перестраивается.</EH_BorderColor_Desc>
+	<!-- EN: Border opacity: {0}% -->
+	<EH_BorderOpacity>Непрозрачность границы: {0}%</EH_BorderOpacity>
+	<!-- EN: Show the map's border -->
+	<EH_BorderShow>Показывать границу карты</EH_BorderShow>
+	<!-- EN: A line where the playable area ends. Same as the toggle at the bottom right of the map view. -->
+	<EH_BorderShow_Desc>Линия там, где заканчивается играбельная область. То же, что переключатель внизу справа вида карты.</EH_BorderShow_Desc>
+	<!-- EN: Drifting clouds in the fog -->
+	<EH_Clouds>Дрейфующие облака в тумане</EH_Clouds>
+	<!-- EN: Slowly moving cloud patterns. Turn off for a still fog. -->
+	<EH_Clouds_Desc>Медленно движущиеся облачные узоры. Выключите для неподвижного тумана.</EH_Clouds_Desc>
+	<!-- EN: Continue coastlines -->
+	<EH_Coast>Продолжать береговые линии</EH_Coast>
+	<!-- EN: Uses the map generator's own coast shape for seas and lakes past the map's edge. -->
+	<EH_Coast_Desc>Использует собственную форму берега генератора карты для морей и озёр за краем карты.</EH_Coast_Desc>
+	<!-- EN: Detected -->
+	<EH_Compat_Detected>Обнаружено</EH_Compat_Detected>
+	<!-- EN: Failed (off this session) -->
+	<EH_Compat_Failed>Не удалось (выкл. в этой сессии)</EH_Compat_Failed>
+	<!-- EN: Not installed -->
+	<EH_Compat_NotInstalled>Не установлен</EH_Compat_NotInstalled>
+	<!-- EN: Each built-in compatibility turns on by itself when its mod is active and its code looks as expected; otherwise it stays off. Hover for the reason. -->
+	<EH_Compat_Note>Каждая встроенная совместимость включается сама, когда её мод активен и его код выглядит ожидаемо; иначе остаётся выключенной. Наведите курсор для причины.</EH_Compat_Note>
+	<!-- EN: Replaced by another mod -->
+	<EH_Compat_Replaced>Заменено другим модом</EH_Compat_Replaced>
+	<!-- EN: Not recognised (off) -->
+	<EH_Compat_Unrecognized>Не распознано (выкл.)</EH_Compat_Unrecognized>
+	<!-- EN: Development build: more tools under Dev mode → Debug actions → Endless Horizon. -->
+	<EH_DevNote>Сборка для разработки: больше инструментов в режиме разработчика → Отладочные действия → Endless Horizon.</EH_DevNote>
+	<!-- EN: Endless Horizon diagnostics copied to the clipboard. -->
+	<EH_Diagnostics_Copied>Диагностика Endless Horizon скопирована в буфер обмена.</EH_Diagnostics_Copied>
+	<!-- EN: Copy diagnostics -->
+	<EH_Diagnostics_Copy>Копировать диагностику</EH_Diagnostics_Copy>
+	<!-- EN: Seeing a problem? Open this window on that map and press "Copy diagnostics", then paste the text with your report. -->
+	<EH_Diagnostics_Note>Видите проблему? Откройте это окно на той карте и нажмите «Копировать диагностику», затем вставьте текст вместе с отчётом.</EH_Diagnostics_Note>
+	<!-- EN: Draw the land past the map's edge -->
+	<EH_Enabled>Рисовать землю за краем карты</EH_Enabled>
+	<!-- EN: Visual only: nothing is added to the map. The save keeps only the roads you draw with Horizon Painter. Turning this off restores the vanilla edge. -->
+	<EH_Enabled_Desc>Только визуал: на карту ничего не добавляется. Сейв хранит только дороги, рисуемые Horizon Painter. Выключение восстанавливает ванильный край.</EH_Enabled_Desc>
+	<!-- EN: Hide the far end in fog -->
+	<EH_Fog>Скрывать дальний конец в тумане</EH_Fog>
+	<!-- EN: Fog brightness: {0}% -->
+	<EH_FogBrightness>Яркость тумана: {0}%</EH_FogBrightness>
+	<!-- EN: The fog still follows the weather and daylight; these settings change its colour on top. At 100% brightness and 0% saturation the fog keeps its automatic colour, and the hue has no effect. The sample shows a clear day, rain and dusk. Changes show at once; nothing is rebuilt. -->
+	<EH_FogColor_Desc>Туман всё ещё следует погоде и дневному свету; эти настройки меняют его цвет поверх. При 100% яркости и 0% насыщенности туман сохраняет автоматический цвет, и оттенок не действует. Образец показывает ясный день, дождь и сумерки. Изменения видны сразу; ничего не перестраивается.</EH_FogColor_Desc>
+	<!-- EN: Fog follows the sky's colour: {0}% -->
+	<EH_FogEvents>Туман следует цвету неба: {0}%</EH_FogEvents>
+	<!-- EN: Weather and events that change the sky, such as a blizzard, a sandstorm, a gray pall, toxic fallout, volcanic winter or an eclipse, tint the fog as they tint the map. Weather and events from other mods count too. At 0% the fog is as in earlier versions. Changes show at once; nothing is rebuilt. -->
+	<EH_FogEvents_Desc>Погода и события, меняющие небо, такие как метель, песчаная буря, серая пелена, токсичные осадки, вулканическая зима или затмение, окрашивают туман так же, как карту. Погода и события других модов тоже считаются. При 0% туман как в ранних версиях. Изменения видны сразу; ничего не перестраивается.</EH_FogEvents_Desc>
+	<!-- EN: Fog hue: {0}° -->
+	<EH_FogHue>Оттенок тумана: {0}°</EH_FogHue>
+	<!-- EN: Fog saturation: {0}% -->
+	<EH_FogSaturation>Насыщенность тумана: {0}%</EH_FogSaturation>
+	<!-- EN: Fog starts {0} cells past the map's edge -->
+	<EH_FogStart>Туман начинается в {0} клетках за краем карты</EH_FogStart>
+	<!-- EN: Lower values hide more of the land outside; higher values show more of it. -->
+	<EH_FogStart_Desc>Меньшие значения скрывают больше земли снаружи; большие показывают больше.</EH_FogStart_Desc>
+	<!-- EN: RTS-style fog that thickens toward the far end of the land outside. Foggy and rainy weather bring it closer. -->
+	<EH_Fog_Desc>Туман в стиле RTS, густеющий к дальнему концу земли снаружи. Туманная и дождливая погода приближают его.</EH_Fog_Desc>
+	<!-- EN: Extend generated terrain -->
+	<EH_Generator>Продлевать сгенерированный рельеф</EH_Generator>
+	<!-- EN: Rebuilds the map's own generation noise from its seed, so hills, soil and rock continue past the map's edge instead of being mirrored. Falls back to the mirror when the map does not match (modded generation). -->
+	<EH_Generator_Desc>Перестраивает собственный шум генерации карты по её сиду, так что холмы, почва и камень продолжаются за край карты вместо зеркалирования. Откатывается к зеркалу, когда карта не совпадает (модовая генерация).</EH_Generator_Desc>
+	<!-- EN: Day and night lighting -->
+	<EH_Lighting>Освещение дня и ночи</EH_Lighting>
+	<!-- EN: The land outside darkens with the sky; caves and areas under mountains stay dark. -->
+	<EH_Lighting_Desc>Земля снаружи темнеет вместе с небом; пещеры и области под горами остаются тёмными.</EH_Lighting_Desc>
+	<!-- EN: Horizon Painter -->
+	<EH_Painter>Horizon Painter</EH_Painter>
+	<!-- EN: Remove last point -->
+	<EH_Painter_Back>Убрать последнюю точку</EH_Painter_Back>
+	<!-- EN: Horizon Painter (experimental): continue your roads past the map's edge (Endless Horizon). -->
+	<EH_Painter_Button>Horizon Painter (экспериментально): продолжать дороги за край карты (Endless Horizon).</EH_Painter_Button>
+	<!-- EN: Continue your own roads past the map's edge. A button at the bottom right of the map view opens the tool. The roads you draw are kept in your save as a small amount of map-specific save data. A game without Endless Horizon ignores it, and saving the game without Endless Horizon drops the roads. While this is on, floors can also be laid within 10 cells of the map's edge, so your roads can reach it (walls and buildings still cannot). Turned off, the roads stay in the save but are not drawn. Experimental: please report problems. -->
+	<EH_Painter_Desc>Продолжайте свои дороги за край карты. Кнопка внизу справа вида карты открывает инструмент. Нарисованные дороги хранятся в вашем сейве как небольшое количество специфичных для карты данных сейва. Игра без Endless Horizon игнорирует их, а сохранение игры без Endless Horizon сбрасывает дороги. Пока это включено, полы также можно класть в пределах 10 клеток от края карты, чтобы дороги могли её достичь (стены и здания по-прежнему нельзя). Выключено: дороги остаются в сейве, но не рисуются. Экспериментально: сообщайте о проблемах.</EH_Painter_Desc>
+	<!-- EN: Experimental. The roads are kept in your save. -->
+	<EH_Painter_Experimental>Экспериментально. Дороги хранятся в вашем сейве.</EH_Painter_Experimental>
+	<!-- EN: Finish road (Enter) -->
+	<EH_Painter_Finish>Завершить дорогу (Enter)</EH_Painter_Finish>
+	<!-- EN: Horizon Painter works on the ground level. Go back to the ground level to use it. -->
+	<EH_Painter_GroundLevel>Horizon Painter работает на наземном уровне. Вернитесь на наземный уровень, чтобы использовать его.</EH_Painter_GroundLevel>
+	<!-- EN: Click outside to add a point (width {0}), Enter to finish -->
+	<EH_Painter_HintPoint>Кликните снаружи, чтобы добавить точку (ширина {0}), Enter — завершить</EH_Painter_HintPoint>
+	<!-- EN: Click a road outside to remove it -->
+	<EH_Painter_HintRemove>Кликните по дороге снаружи, чтобы убрать её</EH_Painter_HintRemove>
+	<!-- EN: Click a floor up to 11 cells from the map's edge -->
+	<EH_Painter_HintStart>Кликните по полу до 11 клеток от края карты</EH_Painter_HintStart>
+	<!-- EN: Enter: finish. Backspace: remove last point. [ and ]: width. Right click or Esc: close the tool (an unfinished road is dropped). -->
+	<EH_Painter_Keys>Enter: завершить. Backspace: убрать последнюю точку. [ и ]: ширина. Правый клик или Esc: закрыть инструмент (незавершённая дорога бросается).</EH_Painter_Keys>
+	<!-- EN: Add at least one point outside the map first. -->
+	<EH_Painter_NeedPoint>Сначала добавьте хотя бы одну точку за пределами карты.</EH_Painter_NeedPoint>
+	<!-- EN: No painted road found here. -->
+	<EH_Painter_NoRoadHere>Здесь не найдено нарисованной дороги.</EH_Painter_NoRoadHere>
+	<!-- EN: Endless Horizon is not active on this map. -->
+	<EH_Painter_NotActive>Endless Horizon не активен на этой карте.</EH_Painter_NotActive>
+	<!-- EN: The land outside is not ready yet. -->
+	<EH_Painter_NotBuilt>Земля снаружи ещё не готова.</EH_Painter_NotBuilt>
+	<!-- EN: Horizon Painter does not work on this map yet: its playable area is not a rectangle. -->
+	<EH_Painter_NotHere>Horizon Painter пока не работает на этой карте: её играбельная область — не прямоугольник.</EH_Painter_NotHere>
+	<!-- EN: Nothing to undo. -->
+	<EH_Painter_NothingToUndo>Нечего отменять.</EH_Painter_NothingToUndo>
+	<!-- EN: Points go outside the map, within the drawn land. -->
+	<EH_Painter_PointOutside>Точки идут за пределами карты, в пределах нарисованной земли.</EH_Painter_PointOutside>
+	<!-- EN: Remove mode -->
+	<EH_Painter_Remove>Режим удаления</EH_Painter_Remove>
+	<!-- EN: Roads outside on this map: {0} -->
+	<EH_Painter_Roads>Дорог снаружи на этой карте: {0}</EH_Painter_Roads>
+	<!-- EN: Start on a floor up to 11 cells from the map's edge. -->
+	<EH_Painter_StartOnEdge>Начните на полу до 11 клеток от края карты.</EH_Painter_StartOnEdge>
+	<!-- EN: Drawing {0}: {1} point(s) outside. -->
+	<EH_Painter_StateDrawing>Рисуется {0}: {1} точек снаружи.</EH_Painter_StateDrawing>
+	<!-- EN: Click a floor up to 11 cells from the map's edge to start a road. -->
+	<EH_Painter_StateIdle>Кликните по полу до 11 клеток от края карты, чтобы начать дорогу.</EH_Painter_StateIdle>
+	<!-- EN: Click a road outside to remove it. -->
+	<EH_Painter_StateRemove>Кликните по дороге снаружи, чтобы убрать её.</EH_Painter_StateRemove>
+	<!-- EN: Horizon Painter -->
+	<EH_Painter_Tool>Horizon Painter</EH_Painter_Tool>
+	<!-- EN: Continue a road past the map's edge. -->
+	<EH_Painter_Tool_Desc>Продолжить дорогу за край карты.</EH_Painter_Tool_Desc>
+	<!-- EN: Undo -->
+	<EH_Painter_Undo>Отменить</EH_Painter_Undo>
+	<!-- EN: Width: {0} -->
+	<EH_Painter_Width>Ширина: {0}</EH_Painter_Width>
+	<!-- EN: {0}: drawn by {1} -->
+	<EH_Replaced>{0}: рисуется {1}</EH_Replaced>
+	<!-- EN: Uncheck to let Endless Horizon draw it again. The land outside and its data always stay Endless Horizon's. -->
+	<EH_Replaced_Desc>Снимите галочку, чтобы Endless Horizon снова рисовал это. Земля снаружи и её данные всегда остаются Endless Horizon.</EH_Replaced_Desc>
+	<!-- EN: Reset to defaults -->
+	<EH_Reset>Сбросить по умолчанию</EH_Reset>
+	<!-- EN: Reset every Endless Horizon setting to its default? It takes effect when you close this window. -->
+	<EH_Reset_Confirm>Сбросить каждую настройку Endless Horizon к значению по умолчанию? Действует при закрытии этого окна.</EH_Reset_Confirm>
+	<!-- EN: Puts every Endless Horizon setting back as it was on first install. Try it first if the land outside looks wrong after an update. -->
+	<EH_Reset_Desc>Возвращает каждую настройку Endless Horizon к состоянию при первой установке. Попробуйте сначала это, если земля снаружи выглядит неверно после обновления.</EH_Reset_Desc>
+	<!-- EN: How far the land continues: {0} cells -->
+	<EH_RingWidth>Насколько далеко продолжается земля: {0} кл.</EH_RingWidth>
+	<!-- EN: The farther it goes, the longer it takes to build when a map loads and the more memory it uses. 52 is usually enough. -->
+	<EH_RingWidth_Desc>Чем дальше, тем дольше построение при загрузке карты и тем больше памяти. Обычно хватает 52.</EH_RingWidth_Desc>
+	<!-- EN: Map border -->
+	<EH_Section_Border>Граница карты</EH_Section_Border>
+	<!-- EN: Compatibility (read only) -->
+	<EH_Section_Compat>Совместимость (только чтение)</EH_Section_Compat>
+	<!-- EN: What is drawn outside -->
+	<EH_Section_Drawn>Что рисуется снаружи</EH_Section_Drawn>
+	<!-- EN: Edge fog -->
+	<EH_Section_Fog>Туман у края</EH_Section_Fog>
+	<!-- EN: Outside the map -->
+	<EH_Section_Outside>За пределами карты</EH_Section_Outside>
+	<!-- EN: Horizon Painter (experimental) -->
+	<EH_Section_Painter>Horizon Painter (экспериментально)</EH_Section_Painter>
+	<!-- EN: Replacements -->
+	<EH_Section_Replaced>Замены</EH_Section_Replaced>
+	<!-- EN: Show the map's border: a line where the playable area ends (Endless Horizon). Its colour and opacity are in the mod settings. -->
+	<EH_ShowBorder>Показывать границу карты: линия там, где заканчивается играбельная область (Endless Horizon). Её цвет и непрозрачность — в настройках мода.</EH_ShowBorder>
+	<!-- EN: Snow -->
+	<EH_Snow>Снег</EH_Snow>
+	<!-- EN: Follows the snow on your map within a few seconds. -->
+	<EH_Snow_Desc>Следует снегу на вашей карте в течение нескольких секунд.</EH_Snow_Desc>
+	<!-- EN: Plants, rocks and mountains -->
+	<EH_Things>Растения, камни и горы</EH_Things>
+	<!-- EN: Uses the same wild plant and rock visuals as your map, so they look and sway the same. Unexplored mountains stay under fog. -->
+	<EH_Things_Desc>Использует те же визуалы диких растений и камней, что и ваша карта, поэтому выглядят и качаются одинаково. Неисследованные горы остаются под туманом.</EH_Things_Desc>
+	<!-- EN: Water depth and shimmer -->
+	<EH_WaterDepth>Глубина воды и мерцание</EH_WaterDepth>
+	<!-- EN: Gives water outside the map the same depth shading as inside. -->
+	<EH_WaterDepth_Desc>Даёт воде за пределами карты ту же затенку глубины, что и внутри.</EH_WaterDepth_Desc>
+</LanguageData>

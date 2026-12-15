@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Burn corpses -->
+	<EEG_CorpsePileBurn>Сжечь трупы</EEG_CorpsePileBurn>
+	<!-- EN: A colonist assigned to hauling sets the corpses in this pile on fire. The pile itself does not burn, but the fire can spread to anything nearby. -->
+	<EEG_CorpsePileBurnDesc>Колонист с назначением перевозки поджигает трупы в этой куче. Сама куча не горит, но огонь может распространиться на всё рядом.</EEG_CorpsePileBurnDesc>
+	<!-- EN: There are no corpses in this pile. -->
+	<EEG_CorpsePileBurnEmpty>В этой куче нет трупов.</EEG_CorpsePileBurnEmpty>
+	<!-- EN: None of the corpses in this pile can burn. -->
+	<EEG_CorpsePileBurnNotFlammable>Ни один труп в этой куче не может гореть.</EEG_CorpsePileBurnNotFlammable>
+	<!-- EN: Cancel burning -->
+	<EEG_CorpsePileCancelBurn>Отменить сжигание</EEG_CorpsePileCancelBurn>
+	<!-- EN: Nobody will set this pile on fire. -->
+	<EEG_CorpsePileCancelBurnDesc>Никто не подожжёт эту кучу.</EEG_CorpsePileCancelBurnDesc>
+	<!-- EN: Burn junk -->
+	<EEG_JunkPileBurn>Сжечь хлам</EEG_JunkPileBurn>
+	<!-- EN: A colonist assigned to hauling sets everything flammable in this pile on fire. The pile itself does not burn, but the fire can spread to anything nearby. -->
+	<EEG_JunkPileBurnDesc>Колонист с назначением перевозки поджигает всё горючее в этой куче. Сама куча не горит, но огонь может распространиться на всё рядом.</EEG_JunkPileBurnDesc>
+	<!-- EN: There is nothing flammable in this pile. -->
+	<EEG_JunkPileBurnEmpty>В этой куче нет ничего горючего.</EEG_JunkPileBurnEmpty>
+	<!-- EN: There is nothing flammable in this pile. -->
+	<EEG_JunkPileBurnNotFlammable>В этой куче нет ничего горючего.</EEG_JunkPileBurnNotFlammable>
+	<!-- EN: Nothing in the {0} could be set on fire. -->
+	<EEG_PileBurnFailed>Ничего в {0} нельзя поджечь.</EEG_PileBurnFailed>
+	<!-- EN: There is already a plate, bowl or meal spot here. -->
+	<EEG_ServingAlreadyThere>Здесь уже есть тарелка, миска или место для еды.</EEG_ServingAlreadyThere>
+	<!-- EN: Must be placed on a table. -->
+	<EEG_ServingNeedsTable>Нужно ставить на стол.</EEG_ServingNeedsTable>
+	<!-- EN: {0} is not allowed there yet -->
+	<MOASF_LagerTypAktivieren>{0} там пока не разрешено</MOASF_LagerTypAktivieren>
+	<!-- EN: This storage can hold {0}, but no built {1} allows it in its storage settings. Allow it there, then you can choose it here. -->
+	<MOASF_LagerTypAktivierenTip>Это хранилище может держать {0}, но ни одно построенное {1} не разрешает его в своих настройках хранения. Разрешите там, затем можно выбрать здесь.</MOASF_LagerTypAktivierenTip>
+	<!-- EN: All mods -->
+	<MOASF_LagerTypAlleMods>Все моды</MOASF_LagerTypAlleMods>
+	<!-- EN: {0} built -->
+	<MOASF_LagerTypGebaut>Построено {0}</MOASF_LagerTypGebaut>
+	<!-- EN: There is no {0} on this map. -->
+	<MOASF_LagerTypKeins>На этой карте нет {0}.</MOASF_LagerTypKeins>
+	<!-- EN: Choose storage building type … -->
+	<MOASF_LagerTypMenue>Выбрать тип здания хранения…</MOASF_LagerTypMenue>
+	<!-- EN: Mod -->
+	<MOASF_LagerTypMod>Мод</MOASF_LagerTypMod>
+	<!-- EN: Name -->
+	<MOASF_LagerTypName>Название</MOASF_LagerTypName>
+	<!-- EN: No results. -->
+	<MOASF_LagerTypNichts>Нет результатов.</MOASF_LagerTypNichts>
+	<!-- EN: Storage building for {0} -->
+	<MOASF_LagerTypTitel>Здание хранения для {0}</MOASF_LagerTypTitel>
+	<!-- EN: Finished items go to the nearest {0}. If it is full, to the next nearest, and if all are full, to the best regular storage. -->
+	<MOASF_LagerTypWahlTip>Готовое идёт в ближайшее {0}. Если полно — в следующее ближайшее, а если все полны — в лучшее обычное хранилище.</MOASF_LagerTypWahlTip>
+	<!-- EN: If enabled, the game will hide the content of the original Medieval Overhaul storage buildings. -->
+	<MOASF_RemoveContained_Desc>Когда включено, игра скроет содержимое оригинальных зданий хранения Medieval Overhaul.</MOASF_RemoveContained_Desc>
+	<!-- EN: Hide the contained items in MO's storage buildings -->
+	<MOASF_RemoveContained_Label>Скрыть содержимое зданий хранения MO</MOASF_RemoveContained_Label>
+	<!-- EN: If enabled, those Medieval Overhaul storage buildings that this mod offers a replacement for are removed from the architect menu. Buildings without a replacement, such as the ice cellar, the hay bales and the market stalls, stay where they are. As those buildings are used for many different things, in dungeons, ruins, hideouts, and so on, they are not entirely removed from the game. -->
+	<MOASF_RemoveDesignator_Desc>Когда включено, здания хранения Medieval Overhaul, для которых этот мод предлагает замену, убираются из меню архитектора. Здания без замены, такие как ледник, снопы сена и рыночные прилавки, остаются на месте. Поскольку эти здания используются для многих вещей в подземельях, руинах, убежищах и т.д., они не полностью удаляются из игры.</MOASF_RemoveDesignator_Desc>
+	<!-- EN: Remove replaced MO storage buildings from the architect menu -->
+	<MOASF_RemoveDesignator_Label>Убрать заменённые здания хранения MO из меню архитектора</MOASF_RemoveDesignator_Label>
+	<!-- EN: Restart now -->
+	<MOASF_RestartNow>Перезапустить сейчас</MOASF_RestartNow>
+	<!-- EN: These settings are applied while the game is loading. A change only takes effect after a restart. -->
+	<MOASF_RestartRequired>Эти настройки применяются при загрузке игры. Изменение действует только после перезапуска.</MOASF_RestartRequired>
+</LanguageData>

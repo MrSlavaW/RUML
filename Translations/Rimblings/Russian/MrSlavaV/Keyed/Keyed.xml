@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Burning screams -->
+	<Rimblings.BurningScreams>Крики при горении</Rimblings.BurningScreams>
+	<!-- EN: Turn off to stop burning pawns screaming. -->
+	<Rimblings.BurningScreamsDesc>Выключите, чтобы горящие пешки не кричали.</Rimblings.BurningScreamsDesc>
+	<!-- EN: Vocal reactions to damage -->
+	<Rimblings.DamageReactions>Вокальные реакции на урон</Rimblings.DamageReactions>
+	<!-- EN: Pawns say "ao", "uo", "eo" or "ee" when hurt, and groan "uuaah" when downed but still awake. Downed Wimp pawns cry out every 3 seconds, such as "Help me ao" or "Ouch uo". Reactions use the pawn's own voice and cut off social speech. -->
+	<Rimblings.DamageReactionsDesc>Пешки говорят «ао», «уо», «ео» или «и» при боли и стонут «ууаа» при сбитии, но ещё бодрствуя. Сбитые трусихи кричат каждые 3 секунды, например «Помогите ао» или «Ай уо». Реакции используют собственный голос пешки и прерывают социальную речь.</Rimblings.DamageReactionsDesc>
+	<!-- EN: Pawns speak during social interactions and can react when hurt. Zoom and distance control what you hear. -->
+	<Rimblings.Description>Пешки говорят в социальных взаимодействиях и могут реагировать при боли. Зум и дистанция управляют тем, что вы слышите.</Rimblings.Description>
+	<!-- EN: Background voices when a speaker is focused -->
+	<Rimblings.Ducking>Фоновые голоса при фокусе на говорящем</Rimblings.Ducking>
+	<!-- EN: Set how loud other voices remain when one pawn is focused. -->
+	<Rimblings.DuckingDesc>Задать, насколько громкими остаются другие голоса, когда одна пешка в фокусе.</Rimblings.DuckingDesc>
+	<!-- EN: Voice applied. Save the game to retain this change. -->
+	<Rimblings.EditorApplied>Голос применён. Сохраните игру, чтобы сохранить это изменение.</Rimblings.EditorApplied>
+	<!-- EN: Recording bank -->
+	<Rimblings.EditorBank>Банк записей</Rimblings.EditorBank>
+	<!-- EN: Using a custom voice. -->
+	<Rimblings.EditorCustom>Используется пользовательский голос.</Rimblings.EditorCustom>
+	<!-- EN: Depth -->
+	<Rimblings.EditorDepth>Глубина</Rimblings.EditorDepth>
+	<!-- EN: Add bass weight and soften higher frequencies without changing pitch or speed. Zero keeps the original tone. Preview again to hear changes. -->
+	<Rimblings.EditorDepthDesc>Добавить бас и смягчить высокие частоты без изменения высоты тона или скорости. Ноль сохраняет исходный тон. Предпросмотрите снова, чтобы услышать изменения.</Rimblings.EditorDepthDesc>
+	<!-- EN: Discard changes -->
+	<Rimblings.EditorDiscard>Отбросить изменения</Rimblings.EditorDiscard>
+	<!-- EN: This pawn has unapplied voice changes. Discard them? -->
+	<Rimblings.EditorDiscardDesc>У этой пешки есть неприменённые изменения голоса. Отбросить их?</Rimblings.EditorDiscardDesc>
+	<!-- EN: Female recording {0} -->
+	<Rimblings.EditorFemaleBank>Женская запись {0}</Rimblings.EditorFemaleBank>
+	<!-- EN: Using the generated voice. -->
+	<Rimblings.EditorGenerated>Используется сгенерированный голос.</Rimblings.EditorGenerated>
+	<!-- EN: Helmet radio -->
+	<Rimblings.EditorHelmetRadio>Радио шлема</Rimblings.EditorHelmetRadio>
+	<!-- EN: Male recording {0} -->
+	<Rimblings.EditorMaleBank>Мужская запись {0}</Rimblings.EditorMaleBank>
+	<!-- EN: Muffled headgear -->
+	<Rimblings.EditorMuffledHeadgear>Глушёный головной убор</Rimblings.EditorMuffledHeadgear>
+	<!-- EN: No faction -->
+	<Rimblings.EditorNoFaction>Нет фракции</Rimblings.EditorNoFaction>
+	<!-- EN: No matching colonists. -->
+	<Rimblings.EditorNoPawns>Нет подходящих колонистов.</Rimblings.EditorNoPawns>
+	<!-- EN: Test phrase -->
+	<Rimblings.EditorPhrase>Тестовая фраза</Rimblings.EditorPhrase>
+	<!-- EN: The Rimblings mod is fun. -->
+	<Rimblings.EditorPhrase0>Мод Rimblings — это весело.</Rimblings.EditorPhrase0>
+	<!-- EN: This is what I sound like. -->
+	<Rimblings.EditorPhrase1>Вот как я звучу.</Rimblings.EditorPhrase1>
+	<!-- EN: Hello there! Welcome to our colony. -->
+	<Rimblings.EditorPhrase2>Привет! Добро пожаловать в нашу колонию.</Rimblings.EditorPhrase2>
+	<!-- EN: Pitch -->
+	<Rimblings.EditorPitch>Высота тона</Rimblings.EditorPitch>
+	<!-- EN: Raise or lower the pawn's voice. -->
+	<Rimblings.EditorPitchDesc>Повысить или понизить голос пешки.</Rimblings.EditorPitchDesc>
+	<!-- EN: Preview voice -->
+	<Rimblings.EditorPreview>Предпросмотр голоса</Rimblings.EditorPreview>
+	<!-- EN: Preview could not play. Check Rimblings speech volume, game volume, and that the voice-bank files are installed. -->
+	<Rimblings.EditorPreviewFailed>Предпросмотр не воспроизвёлся. Проверьте громкость речи Rimblings, громкость игры и что файлы банков голосов установлены.</Rimblings.EditorPreviewFailed>
+	<!-- EN: Restore generated voice -->
+	<Rimblings.EditorRestore>Восстановить сгенерированный голос</Rimblings.EditorRestore>
+	<!-- EN: Revert unapplied changes -->
+	<Rimblings.EditorRevert>Отменить неприменённые изменения</Rimblings.EditorRevert>
+	<!-- EN: Save voice -->
+	<Rimblings.EditorSave>Сохранить голос</Rimblings.EditorSave>
+	<!-- EN: Preview changes, then save the voice to apply them. Save the game afterward to keep them. Loading an earlier save restores its voices. -->
+	<Rimblings.EditorSaveHelp>Предпросмотрите изменения, затем сохраните голос, чтобы применить их. После этого сохраните игру, чтобы сохранить их. Загрузка более раннего сейва восстанавливает его голоса.</Rimblings.EditorSaveHelp>
+	<!-- EN: Search colonists by name. -->
+	<Rimblings.EditorSearch>Поиск колонистов по имени.</Rimblings.EditorSearch>
+	<!-- EN: Select a pawn to edit their voice. -->
+	<Rimblings.EditorSelectPawn>Выберите пешку, чтобы изменить её голос.</Rimblings.EditorSelectPawn>
+	<!-- EN: Short voice -->
+	<Rimblings.EditorShortVoice>Короткий голос</Rimblings.EditorShortVoice>
+	<!-- EN: Shorten speech to each word's first and last letters. -->
+	<Rimblings.EditorShortVoiceDesc>Сокращать речь до первой и последней букв каждого слова.</Rimblings.EditorShortVoiceDesc>
+	<!-- EN: Speaking speed -->
+	<Rimblings.EditorSpeed>Скорость речи</Rimblings.EditorSpeed>
+	<!-- EN: Adjust how quickly the pawn speaks. -->
+	<Rimblings.EditorSpeedDesc>Настроить, как быстро говорит пешка.</Rimblings.EditorSpeedDesc>
+	<!-- EN: Stop preview -->
+	<Rimblings.EditorStop>Остановить предпросмотр</Rimblings.EditorStop>
+	<!-- EN: Tone -->
+	<Rimblings.EditorTone>Тембр</Rimblings.EditorTone>
+	<!-- EN: Open a colony to edit pawn voices. -->
+	<Rimblings.EditorUnavailable>Откройте колонию, чтобы изменять голоса пешек.</Rimblings.EditorUnavailable>
+	<!-- EN: Changes have not been applied. -->
+	<Rimblings.EditorUnsaved>Изменения не применены.</Rimblings.EditorUnsaved>
+	<!-- EN: Enable pawn speech -->
+	<Rimblings.Enabled>Включить речь пешек</Rimblings.Enabled>
+	<!-- EN: Turn all Rimblings voices on or off. -->
+	<Rimblings.EnabledDesc>Включить или выключить все голоса Rimblings.</Rimblings.EnabledDesc>
+	<!-- EN: Full volume at camera size -->
+	<Rimblings.FullZoom>Полная громкость при размере камеры</Rimblings.FullZoom>
+	<!-- EN: Voices play at full zoom-based volume at or below this camera size. Smaller sizes mean a closer view. -->
+	<Rimblings.FullZoomDesc>Голоса играют на полной громкости по зуму при размере камеры не больше этого. Меньшие размеры — более близкий вид.</Rimblings.FullZoomDesc>
+	<!-- EN: Hearing radius from camera centre (tiles) -->
+	<Rimblings.HearingRadius>Радиус слышимости от центра камеры (в клетках)</Rimblings.HearingRadius>
+	<!-- EN: Voices outside this distance are silent, even off-screen. -->
+	<Rimblings.HearingRadiusDesc>Голоса за этой дистанцией тихи, даже за экраном.</Rimblings.HearingRadiusDesc>
+	<!-- EN: Headgear muffling -->
+	<Rimblings.HelmetMuffling>Глушение головным убором</Rimblings.HelmetMuffling>
+	<!-- EN: Muffles the voice of pawns who have their mouths covered by headgear. -->
+	<Rimblings.HelmetMufflingDesc>Глушит голос пешек, у которых головной убор закрывает рот.</Rimblings.HelmetMufflingDesc>
+	<!-- EN: Helmet radio -->
+	<Rimblings.HelmetRadio>Радио шлема</Rimblings.HelmetRadio>
+	<!-- EN: Adds a digital filter to voices of pawns with armoured helmets covering their mouths. -->
+	<Rimblings.HelmetRadioDesc>Добавляет цифровой фильтр голосам пешек в бронированных шлемах, закрывающих рот.</Rimblings.HelmetRadioDesc>
+	<!-- EN: Hide Voice Editor from the toolbar -->
+	<Rimblings.HideVoiceEditor>Скрыть редактор голосов с панели</Rimblings.HideVoiceEditor>
+	<!-- EN: Hide the Voice Editor button. Existing custom voices keep working. Turn this off to show the button again. -->
+	<Rimblings.HideVoiceEditorDesc>Скрыть кнопку редактора голосов. Существующие пользовательские голоса продолжают работать. Выключите, чтобы снова показать кнопку.</Rimblings.HideVoiceEditorDesc>
+	<!-- EN: Limit simultaneous voices -->
+	<Rimblings.LimitVoices>Ограничивать одновременные голоса</Rimblings.LimitVoices>
+	<!-- EN: Leave off for no simultaneous voice cap. -->
+	<Rimblings.LimitVoicesDesc>Оставьте выключенным для отсутствия лимита одновременных голосов.</Rimblings.LimitVoicesDesc>
+	<!-- EN: Maximum simultaneous voices -->
+	<Rimblings.MaxVoices>Максимум одновременных голосов</Rimblings.MaxVoices>
+	<!-- EN: Extra overlapping voices may be skipped at this cap. -->
+	<Rimblings.MaxVoicesDesc>Дополнительные перекрывающиеся голоса могут пропускаться при этом лимите.</Rimblings.MaxVoicesDesc>
+	<!-- EN: Include nearby non-player humanlike pawns -->
+	<Rimblings.NonPlayer>Включать ближайших неигровых гуманоидных пешек</Rimblings.NonPlayer>
+	<!-- EN: Also hear visitors, raiders and other humanlike pawns. -->
+	<Rimblings.NonPlayerDesc>Также слышать посетителей, рейдеров и других гуманоидных пешек.</Rimblings.NonPlayerDesc>
+	<!-- EN: Reset to defaults -->
+	<Rimblings.Reset>Сбросить по умолчанию</Rimblings.Reset>
+	<!-- EN: Headgear effects -->
+	<Rimblings.SectionHeadgear>Эффекты головных уборов</Rimblings.SectionHeadgear>
+	<!-- EN: Worn face coverings affect how a pawn's voice sounds. -->
+	<Rimblings.SectionHeadgearDesc>Носимые покрытия лица влияют на то, как звучит голос пешки.</Rimblings.SectionHeadgearDesc>
+	<!-- EN: Camera and distance -->
+	<Rimblings.SectionHearing>Камера и дистанция</Rimblings.SectionHearing>
+	<!-- EN: Voices fade as you zoom out or move the camera away. -->
+	<Rimblings.SectionHearingDesc>Голоса затихают при отдалении зума или уводе камеры.</Rimblings.SectionHearingDesc>
+	<!-- EN: Multiple speakers -->
+	<Rimblings.SectionMixing>Несколько говорящих</Rimblings.SectionMixing>
+	<!-- EN: Control how voices share the mix when pawns speak at once. -->
+	<Rimblings.SectionMixingDesc>Управляйте тем, как голоса делят микс, когда пешки говорят одновременно.</Rimblings.SectionMixingDesc>
+	<!-- EN: Speech -->
+	<Rimblings.SectionSpeech>Речь</Rimblings.SectionSpeech>
+	<!-- EN: Choose whose voices play and how they sound. -->
+	<Rimblings.SectionSpeechDesc>Выберите, чьи голоса играют и как они звучат.</Rimblings.SectionSpeechDesc>
+	<!-- EN: Shorten words (first and last letters) -->
+	<Rimblings.ShortenWords>Сокращать слова (первая и последняя буквы)</Rimblings.ShortenWords>
+	<!-- EN: Use each word's first and last letters for shorter speech. -->
+	<Rimblings.ShortenWordsDesc>Использовать первую и последнюю буквы каждого слова для более короткой речи.</Rimblings.ShortenWordsDesc>
+	<!-- EN: Silent at camera size -->
+	<Rimblings.SilentZoom>Тишина при размере камеры</Rimblings.SilentZoom>
+	<!-- EN: Voices fade to silence by this camera size. It must be larger than the full-volume size. -->
+	<Rimblings.SilentZoomDesc>Голоса затихают до тишины к этому размеру камеры. Должен быть больше размера полной громкости.</Rimblings.SilentZoomDesc>
+	<!-- EN: Bright -->
+	<Rimblings.ToneBright>Яркий</Rimblings.ToneBright>
+	<!-- EN: Gravelly -->
+	<Rimblings.ToneGravelly>Хриплый</Rimblings.ToneGravelly>
+	<!-- EN: Light -->
+	<Rimblings.ToneLight>Лёгкий</Rimblings.ToneLight>
+	<!-- EN: Nasal -->
+	<Rimblings.ToneNasal>Носовой</Rimblings.ToneNasal>
+	<!-- EN: Soft -->
+	<Rimblings.ToneSoft>Мягкий</Rimblings.ToneSoft>
+	<!-- EN: Warm -->
+	<Rimblings.ToneWarm>Тёплый</Rimblings.ToneWarm>
+	<!-- EN: Speech volume -->
+	<Rimblings.Volume>Громкость речи</Rimblings.Volume>
+	<!-- EN: Set overall voice loudness. -->
+	<Rimblings.VolumeDesc>Задать общую громкость голосов.</Rimblings.VolumeDesc>
+</LanguageData>

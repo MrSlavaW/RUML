@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Activate electric chair -->
+	<CE_ActivateElectricChair>Активировать электрический стул</CE_ActivateElectricChair>
+	<!-- EN: Order a warden to electrocute {0}? This will kill them. -->
+	<CE_ActivateElectricChairConfirm>Приказать надзирателю казнить током {0}? Он умрёт.</CE_ActivateElectricChairConfirm>
+	<!-- EN: Queue a warden to electrocute the captive held in this chair. -->
+	<CE_ActivateElectricChairDesc>Поставить в очередь надзирателя казнить током пленника в этом кресле.</CE_ActivateElectricChairDesc>
+	<!-- EN: This electric chair has no power. -->
+	<CE_ActivateElectricChairNoPower>У этого электрического стула нет энергии.</CE_ActivateElectricChairNoPower>
+	<!-- EN: No captive is held in this electric chair. -->
+	<CE_ActivateElectricChairNoVictim>В этом электрическом стуле нет пленника.</CE_ActivateElectricChairNoVictim>
+	<!-- EN: Activate guillotine -->
+	<CE_ActivateGuillotine>Активировать гильотину</CE_ActivateGuillotine>
+	<!-- EN: Order a warden to behead {0}? This will kill them. -->
+	<CE_ActivateGuillotineConfirm>Приказать надзирателю обезглавить {0}? Он умрёт.</CE_ActivateGuillotineConfirm>
+	<!-- EN: Queue a warden to behead the captive held in this guillotine. -->
+	<CE_ActivateGuillotineDesc>Поставить в очередь надзирателя обезглавить пленника в этой гильотине.</CE_ActivateGuillotineDesc>
+	<!-- EN: No captive is held in this guillotine. -->
+	<CE_ActivateGuillotineNoVictim>В этой гильотине нет пленника.</CE_ActivateGuillotineNoVictim>
+	<!-- EN: Cancel execution -->
+	<CE_CancelElectricChair>Отменить казнь</CE_CancelElectricChair>
+	<!-- EN: Cancel the queued execution order for this electric chair. -->
+	<CE_CancelElectricChairDesc>Отменить поставленный в очередь приказ казни для этого электрического стула.</CE_CancelElectricChairDesc>
+	<!-- EN: Cancel execution -->
+	<CE_CancelGuillotine>Отменить казнь</CE_CancelGuillotine>
+	<!-- EN: Cancel the queued execution order for this guillotine. -->
+	<CE_CancelGuillotineDesc>Отменить поставленный в очередь приказ казни для этой гильотины.</CE_CancelGuillotineDesc>
+	<!-- EN: Change visual -->
+	<CE_ChangeCageTopGraphic>Сменить визуал</CE_ChangeCageTopGraphic>
+	<!-- EN: Cycle this cage to the next top graphic variation. -->
+	<CE_ChangeCageTopGraphicDesc>Переключить эту клетку на следующий вариант верхней графики.</CE_ChangeCageTopGraphicDesc>
+	<!-- EN: Requires walls on the adjacent left and right tiles. -->
+	<CE_RequiresWalls>Требуются стены в соседних клетках слева и справа.</CE_RequiresWalls>
+	<!-- EN: Restrain to bed -->
+	<CE_RestrainToBed>Привязать к кровати</CE_RestrainToBed>
+	<!-- EN: This prisoner cannot be restrained in the device. -->
+	<CE_RitualCannotRestrain>Этого заключённого нельзя пристегнуть в устройстве.</CE_RitualCannotRestrain>
+	<!-- EN: The execution device is unavailable. -->
+	<CE_RitualDeviceUnavailable>Устройство казни недоступно.</CE_RitualDeviceUnavailable>
+	<!-- EN: The execution device is forbidden or burning. -->
+	<CE_RitualDeviceUnsafe>Устройство казни запрещено или горит.</CE_RitualDeviceUnsafe>
+	<!-- EN: A ritual is using this execution device. -->
+	<CE_RitualExecutionBusy>Ритуал использует это устройство казни.</CE_RitualExecutionBusy>
+	<!-- EN: This ritual cannot use the execution device. -->
+	<CE_RitualIncompatibleStages>Этот ритуал не может использовать устройство казни.</CE_RitualIncompatibleStages>
+	<!-- EN: This ritual has no prisoner role. -->
+	<CE_RitualMissingPrisonerRole>У этого ритуала нет роли заключённого.</CE_RitualMissingPrisonerRole>
+	<!-- EN: Choose a living colony prisoner. -->
+	<CE_RitualNeedsPrisoner>Выберите живого заключённого колонии.</CE_RitualNeedsPrisoner>
+	<!-- EN: Cancel the queued execution before beginning a ritual. -->
+	<CE_RitualOrdinaryExecutionQueued>Отмените поставленную в очередь казнь перед началом ритуала.</CE_RitualOrdinaryExecutionQueued>
+	<!-- EN: The prisoner is already participating in another activity. -->
+	<CE_RitualPrisonerBusy>Заключённый уже участвует в другом действии.</CE_RitualPrisonerBusy>
+	<!-- EN: The device's prisoner changed. Close this dialog and begin the ritual again. -->
+	<CE_RitualPrisonerChanged>Пленник устройства сменился. Закройте этот диалог и начните ритуал заново.</CE_RitualPrisonerChanged>
+	<!-- EN: The prisoner is released, escaping, or leaving the map. -->
+	<CE_RitualPrisonerUnavailable>Заключённый освобождён, сбегает или покидает карту.</CE_RitualPrisonerUnavailable>
+	<!-- EN: Stripping {0} -->
+	<CE_StripHeldEntity>Раздевает {0}</CE_StripHeldEntity>
+</LanguageData>
