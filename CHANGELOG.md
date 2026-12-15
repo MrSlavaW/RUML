@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.4.3] - 2026-12-15
+
+### Fixed
+- Custom-def-type registration (2.4.2) stopped at the first pack sharing a def type: once one LFS mod filled the `ModThemeDef` package, every other LFS pack (and every `ProcessDef` pack) was skipped, so their defs still showed as missing in the auditor. Registration now skips only types vanilla itself resolves by short folder name and merges injections from all packs of a custom type.
+
 ## [2.4.2] - 2026-12-15
 
 ### Fixed

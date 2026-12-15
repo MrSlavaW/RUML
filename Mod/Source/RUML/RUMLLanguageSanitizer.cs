@@ -66,12 +66,23 @@ namespace RUML
                     for (int t = 0; t < typeDirs.Length; t++)
                     {
                         string typeName = Path.GetFileName(typeDirs[t]);
-                        DefInjectionPackage pkg = lang.defInjections.FirstOrDefault(p =>
-                            p != null && p.defType != null && string.Equals(p.defType.Name, typeName, StringComparison.OrdinalIgnoreCase));
-                        if (pkg != null && pkg.injections != null && pkg.injections.Count > 0) continue;
+
+                        // Skip only types vanilla itself resolves by short folder name
+                        // (it loads those packs on its own). Custom-typed packs from
+                        // MANY mods share one def type (e.g. every LFS mod has a
+                        // ModThemeDef folder): merging must not stop at the first pack,
+                        // or all later packs of that type stay unregistered.
+                        if (GenTypes.GetTypeInAnyAssembly(typeName) != null) continue;
 
                         Type defType = ResolveDefType(typeName);
                         if (defType == null) continue;
+
+                        DefInjectionPackage pkg = lang.defInjections.FirstOrDefault(p => p != null && p.defType == defType);
+                        if (pkg == null)
+                        {
+                            pkg = lang.defInjections.FirstOrDefault(p =>
+                                p != null && p.defType != null && string.Equals(p.defType.Name, typeName, StringComparison.OrdinalIgnoreCase));
+                        }
                         if (pkg == null)
                         {
                             pkg = new DefInjectionPackage(defType);
