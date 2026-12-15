@@ -1,0 +1,687 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Chronological age -->
+	<UIRethemedCore_Age_Chronological>Хронологический возраст</UIRethemedCore_Age_Chronological>
+	<!-- EN: {0}d -->
+	<UIRethemedCore_Age_Days>{0} дн.</UIRethemedCore_Age_Days>
+	<!-- EN: in {0} -->
+	<UIRethemedCore_Age_In>через {0}</UIRethemedCore_Age_In>
+	<!-- EN: Life -->
+	<UIRethemedCore_Age_Life>Жизнь</UIRethemedCore_Age_Life>
+	<!-- EN: {0} of {1} years -->
+	<UIRethemedCore_Age_LifeValue>{0} из {1} лет</UIRethemedCore_Age_LifeValue>
+	<!-- EN: New age condition -->
+	<UIRethemedCore_Age_NewCondition>Новое возрастное состояние</UIRethemedCore_Age_NewCondition>
+	<!-- EN: Next birthday -->
+	<UIRethemedCore_Age_NextBirthday>Следующий день рождения</UIRethemedCore_Age_NextBirthday>
+	<!-- EN: None possible -->
+	<UIRethemedCore_Age_None>Невозможно</UIRethemedCore_Age_None>
+	<!-- EN: None, ever -->
+	<UIRethemedCore_Age_NoneEver>Никогда</UIRethemedCore_Age_NoneEver>
+	<!-- EN: Not ageing -->
+	<UIRethemedCore_Age_NotAgeing>Не стареет</UIRethemedCore_Age_NotAgeing>
+	<!-- EN: Change colour -->
+	<UIRethemedCore_AreaColour>Сменить цвет</UIRethemedCore_AreaColour>
+	<!-- EN: Pick the colour this area shows in. -->
+	<UIRethemedCore_AreaColourTip>Выбрать цвет, в котором показывается эта зона.</UIRethemedCore_AreaColourTip>
+	<!-- EN: Make a new area covering the same cells. -->
+	<UIRethemedCore_AreaCopyTip>Создать новую зону, покрывающую те же клетки.</UIRethemedCore_AreaCopyTip>
+	<!-- EN: Remove this area. Colonists and animals restricted to it become unrestricted. -->
+	<UIRethemedCore_AreaDeleteTip>Удалить эту зону. Колонисты и животные, ограниченные ею, станут без ограничений.</UIRethemedCore_AreaDeleteTip>
+	<!-- EN: Paint more of this area on the map. -->
+	<UIRethemedCore_AreaExpandTip>Дорисовать этой зоны на карте.</UIRethemedCore_AreaExpandTip>
+	<!-- EN: Swap what's in this area with what's out of it, across the whole map. -->
+	<UIRethemedCore_AreaInvertTip>Поменять местами то, что в этой зоне, и то, что вне её, по всей карте.</UIRethemedCore_AreaInvertTip>
+	<!-- EN: Allowed area -->
+	<UIRethemedCore_AreaPicker>Разрешённая зона</UIRethemedCore_AreaPicker>
+	<!-- EN: None of these can be kept to an area. -->
+	<UIRethemedCore_AreaPickerNone>Никого из этих нельзя ограничить зоной.</UIRethemedCore_AreaPickerNone>
+	<!-- EN: Give this area a new name. -->
+	<UIRethemedCore_AreaRenameTip>Дать этой зоне новое имя.</UIRethemedCore_AreaRenameTip>
+	<!-- EN: Erase parts of this area on the map. -->
+	<UIRethemedCore_AreaShrinkTip>Стереть части этой зоны на карте.</UIRethemedCore_AreaShrinkTip>
+	<!-- EN: Ascending -->
+	<UIRethemedCore_Ascending>По возрастанию</UIRethemedCore_Ascending>
+	<!-- EN: Smallest first, or A to Z. -->
+	<UIRethemedCore_AscendingTip>Сначала наименьшие или от А до Я.</UIRethemedCore_AscendingTip>
+	<!-- EN: Bad -->
+	<UIRethemedCore_CardBad>Плохо</UIRethemedCore_CardBad>
+	<!-- EN: Good -->
+	<UIRethemedCore_CardGood>Хорошо</UIRethemedCore_CardGood>
+	<!-- EN: Click to open its {0} tab. -->
+	<UIRethemedCore_CardOpenTab>Щёлкнуть, чтобы открыть его вкладку {0}.</UIRethemedCore_CardOpenTab>
+	<!-- EN: Details -->
+	<UIRethemedCore_Card_Details>Подробности</UIRethemedCore_Card_Details>
+	<!-- EN: Cause -->
+	<UIRethemedCore_Cause>Причина</UIRethemedCore_Cause>
+	<!-- EN: Copied what went wrong. Paste it into a bug report. -->
+	<UIRethemedCore_CauseCopied>Скопировано произошедшее. Вставьте его в отчёт об ошибке.</UIRethemedCore_CauseCopied>
+	<!-- EN: Copies what went wrong, with the mod's and the game's versions, to paste into a bug report. -->
+	<UIRethemedCore_CauseTip>Копирует произошедшее, с версиями мода и игры, чтобы вставить в отчёт об ошибке.</UIRethemedCore_CauseTip>
+	<!-- EN: {0} found -->
+	<UIRethemedCore_ChoiceFound>Найдено: {0}</UIRethemedCore_ChoiceFound>
+	<!-- EN: Search... -->
+	<UIRethemedCore_ChoiceSearchHint>Поиск...</UIRethemedCore_ChoiceSearchHint>
+	<!-- EN: Brightness -->
+	<UIRethemedCore_ColourBrightness>Яркость</UIRethemedCore_ColourBrightness>
+	<!-- EN: It stops short of dark, as this colour is always drawn bright enough to read. -->
+	<UIRethemedCore_ColourBrightnessLeast>Он останавливается ниже тёмного, так как этот цвет всегда рисуется достаточно ярко для чтения.</UIRethemedCore_ColourBrightnessLeast>
+	<!-- EN: Click or drag to pick how bright, dark on the left. -->
+	<UIRethemedCore_ColourBrightnessTip>Щёлкнуть или потянуть, чтобы выбрать, насколько яркий цвет, слева темнее.</UIRethemedCore_ColourBrightnessTip>
+	<!-- EN: Put back the colour it had. -->
+	<UIRethemedCore_ColourCancelTip>Вернуть прежний цвет.</UIRethemedCore_ColourCancelTip>
+	<!-- EN: Accents -->
+	<UIRethemedCore_ColourGroup_Accents>Акценты</UIRethemedCore_ColourGroup_Accents>
+	<!-- EN: Surfaces -->
+	<UIRethemedCore_ColourGroup_Surfaces>Поверхности</UIRethemedCore_ColourGroup_Surfaces>
+	<!-- EN: Title bars -->
+	<UIRethemedCore_ColourGroup_TitleBars>Заголовки</UIRethemedCore_ColourGroup_TitleBars>
+	<!-- EN: Hex code -->
+	<UIRethemedCore_ColourHex>Шестнадцатеричный код</UIRethemedCore_ColourHex>
+	<!-- EN: The colour as six hex digits, RRGGBB, to type or copy. -->
+	<UIRethemedCore_ColourHexTip>Цвет шестью шестнадцатеричными цифрами, RRGGBB, для ввода или копирования.</UIRethemedCore_ColourHexTip>
+	<!-- EN: Preview -->
+	<UIRethemedCore_ColourPreview>Предпросмотр</UIRethemedCore_ColourPreview>
+	<!-- EN: Colour wheel -->
+	<UIRethemedCore_ColourWheel>Цветовой круг</UIRethemedCore_ColourWheel>
+	<!-- EN: Click or drag to pick a hue. The outer edge is the strongest. -->
+	<UIRethemedCore_ColourWheelTip>Щёлкнуть или потянуть, чтобы выбрать оттенок. Внешний край самый насыщенный.</UIRethemedCore_ColourWheelTip>
+	<!-- EN: Information -->
+	<UIRethemedCore_Colour_Blue>Информация</UIRethemedCore_Colour_Blue>
+	<!-- EN: Things that show or open something, options, sort order and the usual colour of a bar. -->
+	<UIRethemedCore_Colour_BlueTip>Вещи, которые показывают или открывают что-то, параметры, порядок сортировки и обычный цвет полосы.</UIRethemedCore_Colour_BlueTip>
+	<!-- EN: Cards and buttons -->
+	<UIRethemedCore_Colour_Card>Карточки и кнопки</UIRethemedCore_Colour_Card>
+	<!-- EN: The faces that sit on a panel: cards, buttons, chips and rows. -->
+	<UIRethemedCore_Colour_CardTip>Поверхности на панели: карточки, кнопки, чипы и строки.</UIRethemedCore_Colour_CardTip>
+	<!-- EN: Default -->
+	<UIRethemedCore_Colour_Default>По умолчанию</UIRethemedCore_Colour_Default>
+	<!-- EN: Follows -->
+	<UIRethemedCore_Colour_Follows>Следует</UIRethemedCore_Colour_Follows>
+	<!-- EN: Neutral -->
+	<UIRethemedCore_Colour_Gray>Нейтральный</UIRethemedCore_Colour_Gray>
+	<!-- EN: Ordinary buttons' outlines, the settings gear, focused fields and anything with no meaning of its own. -->
+	<UIRethemedCore_Colour_GrayTip>Контуры обычных кнопок, шестерёнка настроек, поля в фокусе и всё без собственного смысла.</UIRethemedCore_Colour_GrayTip>
+	<!-- EN: Theme colour -->
+	<UIRethemedCore_Colour_Green>Цвет темы</UIRethemedCore_Colour_Green>
+	<!-- EN: What's picked, on or included, and actions that go ahead. Title bars use it too unless you pick their accent below. -->
+	<UIRethemedCore_Colour_GreenTip>Что выбрано, включено или входит, и действия, которые выполняются. Полосы заголовков тоже его используют, если ниже не выбран их акцент.</UIRethemedCore_Colour_GreenTip>
+	<!-- EN: Panels -->
+	<UIRethemedCore_Colour_Panel>Панели</UIRethemedCore_Colour_Panel>
+	<!-- EN: The slate panels inside a window, that cards sit on. -->
+	<UIRethemedCore_Colour_PanelTip>Сланцевые панели внутри окна, на которых сидят карточки.</UIRethemedCore_Colour_PanelTip>
+	<!-- EN: Danger -->
+	<UIRethemedCore_Colour_Red>Опасность</UIRethemedCore_Colour_Red>
+	<!-- EN: Danger, removing things and what's left out. Close buttons turn this colour on hover. -->
+	<UIRethemedCore_Colour_RedTip>Опасность, удаление вещей и то, что исключено. Кнопки закрытия меняют цвет на этот при наведении.</UIRethemedCore_Colour_RedTip>
+	<!-- EN: Title bar accent -->
+	<UIRethemedCore_Colour_TitleAccent>Акцент заголовка</UIRethemedCore_Colour_TitleAccent>
+	<!-- EN: The pattern on every title bar and the line along its foot. Until you pick one, it's the theme colour. -->
+	<UIRethemedCore_Colour_TitleAccentTip>Узор на каждой полосе заголовка и линия вдоль её низа. Пока не выбран, это цвет темы.</UIRethemedCore_Colour_TitleAccentTip>
+	<!-- EN: Title bar background -->
+	<UIRethemedCore_Colour_TitleBar>Фон заголовка</UIRethemedCore_Colour_TitleBar>
+	<!-- EN: The fill of every window's, popup's and panel's title bar. Until you pick one, it's the wells' colour. -->
+	<UIRethemedCore_Colour_TitleBarTip>Заливка полосы заголовка каждого окна, всплывающего окна и панели. Пока не выбран, это цвет углублений.</UIRethemedCore_Colour_TitleBarTip>
+	<!-- EN: Wells -->
+	<UIRethemedCore_Colour_Well>Углубления</UIRethemedCore_Colour_Well>
+	<!-- EN: The darkest colour, sunk into the rest: search fields, slots, bar tracks and dark text on bright banners. -->
+	<UIRethemedCore_Colour_WellTip>Самый тёмный цвет, утопленный в остальное: поля поиска, ячейки, дорожки полос и тёмный текст на ярких баннерах.</UIRethemedCore_Colour_WellTip>
+	<!-- EN: Window background -->
+	<UIRethemedCore_Colour_Window>Фон окна</UIRethemedCore_Colour_Window>
+	<!-- EN: Window outline -->
+	<UIRethemedCore_Colour_WindowOutline>Контур окна</UIRethemedCore_Colour_WindowOutline>
+	<!-- EN: The line round the themed windows, popups and hover cards. Until you pick one, it's a lighter shade of the panels' colour, which with the theme's own panels is the game's own outline. -->
+	<UIRethemedCore_Colour_WindowOutlineTip>Линия вокруг оформленных окон, всплывающих окон и всплывающих карточек. Пока не выбран, это более светлый оттенок цвета панелей, который при собственных панелях темы является собственным контуром игры.</UIRethemedCore_Colour_WindowOutlineTip>
+	<!-- EN: The fill of the themed windows and popups. Until you pick one, it's the game's own. -->
+	<UIRethemedCore_Colour_WindowTip>Заливка оформленных окон и всплывающих окон. Пока не выбрана, это собственная заливка игры.</UIRethemedCore_Colour_WindowTip>
+	<!-- EN: Value -->
+	<UIRethemedCore_Colour_Yellow>Ценность</UIRethemedCore_Colour_Yellow>
+	<!-- EN: Rewards, materials, stars, things coming soon, warnings and dev tools. -->
+	<UIRethemedCore_Colour_YellowTip>Награды, материалы, звёзды, скоро появятся, предупреждения и инструменты разработчика.</UIRethemedCore_Colour_YellowTip>
+	<!-- EN: Copy -->
+	<UIRethemedCore_CopyPalette>Копировать</UIRethemedCore_CopyPalette>
+	<!-- EN: Palette copied. Paste it to someone, or into a file in a mod's Defs folder. -->
+	<UIRethemedCore_CopyPaletteDone>Палитра скопирована. Вставьте её кому-нибудь или в файл в папке Defs мода.</UIRethemedCore_CopyPaletteDone>
+	<!-- EN: Copies your colours as a palette, as text. Someone else pastes it in here with Paste; saved as a file in a mod's Defs folder, it's a palette in everyone's picker. -->
+	<UIRethemedCore_CopyPaletteTip>Копирует ваши цвета как палитру текстом. Другой человек вставляет её сюда кнопкой «Вставить»; сохранённая как файл в папке Defs мода, она становится палитрой в выборе у всех.</UIRethemedCore_CopyPaletteTip>
+	<!-- EN: Descending -->
+	<UIRethemedCore_Descending>По убыванию</UIRethemedCore_Descending>
+	<!-- EN: Biggest first, or Z to A. -->
+	<UIRethemedCore_DescendingTip>Сначала наибольшие или от Я до А.</UIRethemedCore_DescendingTip>
+	<!-- EN: Down -->
+	<UIRethemedCore_Direction_Down>Вниз</UIRethemedCore_Direction_Down>
+	<!-- EN: Left -->
+	<UIRethemedCore_Direction_Left>Влево</UIRethemedCore_Direction_Left>
+	<!-- EN: Right -->
+	<UIRethemedCore_Direction_Right>Вправо</UIRethemedCore_Direction_Right>
+	<!-- EN: Up -->
+	<UIRethemedCore_Direction_Up>Вверх</UIRethemedCore_Direction_Up>
+	<!-- EN: Every mod -->
+	<UIRethemedCore_EveryMod>Каждый мод</UIRethemedCore_EveryMod>
+	<!-- EN: The colours every UI Rethemed mod has unless it has its own -->
+	<UIRethemedCore_EveryModNote>Цвета, которые есть у каждого мода UI Rethemed, если у него нет собственных</UIRethemedCore_EveryModNote>
+	<!-- EN: Click for this faction's info card. -->
+	<UIRethemedCore_FactionCardClick>Щёлкнуть для карточки информации об этой фракции.</UIRethemedCore_FactionCardClick>
+	<!-- EN: Collapse -->
+	<UIRethemedCore_FoldPanel>Свернуть</UIRethemedCore_FoldPanel>
+	<!-- EN: Click to collapse -->
+	<UIRethemedCore_FoldPanelTip>Щёлкнуть, чтобы свернуть</UIRethemedCore_FoldPanelTip>
+	<!-- EN: Click to open -->
+	<UIRethemedCore_FoldedTip>Щёлкнуть, чтобы открыть</UIRethemedCore_FoldedTip>
+	<!-- EN: Takes this colour of the mod's own away, so it follows every mod's again. -->
+	<UIRethemedCore_FollowTip>Убирает собственный цвет этого мода, чтобы он снова следовал каждому моду.</UIRethemedCore_FollowTip>
+	<!-- EN: Drag to move, scroll to zoom. Click a bubble to see it at the side. -->
+	<UIRethemedCore_GraphHint>Потянуть для перемещения, прокрутить для масштаба. Щёлкнуть пузырь, чтобы увидеть его сбоку.</UIRethemedCore_GraphHint>
+	<!-- EN: Group by -->
+	<UIRethemedCore_GroupBy>Группировать по</UIRethemedCore_GroupBy>
+	<!-- EN: Group order -->
+	<UIRethemedCore_GroupOrder>Порядок групп</UIRethemedCore_GroupOrder>
+	<!-- EN: The headings in their usual order. -->
+	<UIRethemedCore_GroupsAscendingTip>Заголовки в обычном порядке.</UIRethemedCore_GroupsAscendingTip>
+	<!-- EN: The headings the other way round, the last first. -->
+	<UIRethemedCore_GroupsDescendingTip>Заголовки в обратном порядке, сначала последний.</UIRethemedCore_GroupsDescendingTip>
+	<!-- EN: Search icons... -->
+	<UIRethemedCore_IconSearchHint>Поиск значков...</UIRethemedCore_IconSearchHint>
+	<!-- EN: Fold -->
+	<UIRethemedCore_ListFold>Свернуть</UIRethemedCore_ListFold>
+	<!-- EN: Unfold -->
+	<UIRethemedCore_ListUnfold>Развернуть</UIRethemedCore_ListUnfold>
+	<!-- EN: A themed menu hit a problem and closed: {0} -->
+	<UIRethemedCore_MenuFailed>Оформленное меню столкнулось с проблемой и закрылось: {0}</UIRethemedCore_MenuFailed>
+	<!-- EN: {0} for {1} -->
+	<UIRethemedCore_MenuFor>{0} для {1}</UIRethemedCore_MenuFor>
+	<!-- EN: Follows every mod -->
+	<UIRethemedCore_ModFollows>Следует каждому моду</UIRethemedCore_ModFollows>
+	<!-- EN: No colours of its own: it looks as every other mod does -->
+	<UIRethemedCore_ModFollowsNote>Собственных цветов нет: выглядит так же, как каждый другой мод</UIRethemedCore_ModFollowsNote>
+	<!-- EN: UI Rethemed - Core -->
+	<UIRethemedCore_ModName>UI Rethemed - Core</UIRethemedCore_ModName>
+	<!-- EN: {0} doesn't draw in the theme's colours, so there are none of those to set for it. -->
+	<UIRethemedCore_ModNoCore>{0} не рисуется цветами темы, поэтому таких для него настраивать нечего.</UIRethemedCore_ModNoCore>
+	<!-- EN: {0} colours of its own -->
+	<UIRethemedCore_ModOwn>Собственные цвета у {0}</UIRethemedCore_ModOwn>
+	<!-- EN: {0}'s own -->
+	<UIRethemedCore_ModOwnColours>Собственное у {0}</UIRethemedCore_ModOwnColours>
+	<!-- EN: Default ({0}) -->
+	<UIRethemedCore_ModPatternDefault>По умолчанию ({0})</UIRethemedCore_ModPatternDefault>
+	<!-- EN: Strength -->
+	<UIRethemedCore_ModPatternStrength>Сила</UIRethemedCore_ModPatternStrength>
+	<!-- EN: How strongly the {0}'s pattern is drawn, as a share of the theme's own strength. At 0% it has none. -->
+	<UIRethemedCore_ModPatternStrengthTip>Насколько сильно рисуется узор {0}, как доля собственной силы темы. При 0% его нет.</UIRethemedCore_ModPatternStrengthTip>
+	<!-- EN: Theme's pattern -->
+	<UIRethemedCore_ModPatternTheme>Узор темы</UIRethemedCore_ModPatternTheme>
+	<!-- EN: {0}'s patterns -->
+	<UIRethemedCore_ModPatterns>Узоры {0}</UIRethemedCore_ModPatterns>
+	<!-- EN: The mod's own -->
+	<UIRethemedCore_ModShipped>Собственный мода</UIRethemedCore_ModShipped>
+	<!-- EN: The colours the mod came with -->
+	<UIRethemedCore_ModShippedNote>Цвета, с которыми пришёл мод</UIRethemedCore_ModShippedNote>
+	<!-- EN: More -->
+	<UIRethemedCore_MoreSorts>Ещё</UIRethemedCore_MoreSorts>
+	<!-- EN: My palette -->
+	<UIRethemedCore_MyPalette>Моя палитра</UIRethemedCore_MyPalette>
+	<!-- EN: Add an empty area, ready to paint on the map. -->
+	<UIRethemedCore_NewAreaTip>Добавить пустую зону, готовую для рисования на карте.</UIRethemedCore_NewAreaTip>
+	<!-- EN: No areas yet. Make one with New area. -->
+	<UIRethemedCore_NoAreas>Зон пока нет. Создать кнопкой «Новая зона».</UIRethemedCore_NoAreas>
+	<!-- EN: No colour -->
+	<UIRethemedCore_NoColour>Без цвета</UIRethemedCore_NoColour>
+	<!-- EN: Take the colour away. -->
+	<UIRethemedCore_NoColourTip>Убрать цвет.</UIRethemedCore_NoColourTip>
+	<!-- EN: No icons match the search. -->
+	<UIRethemedCore_NoIcons>Нет значков, соответствующих поиску.</UIRethemedCore_NoIcons>
+	<!-- EN: No stats match the search. -->
+	<UIRethemedCore_NoSorts>Нет характеристик, соответствующих поиску.</UIRethemedCore_NoSorts>
+	<!-- EN: Settings -->
+	<UIRethemedCore_OpenSettings>Настройки</UIRethemedCore_OpenSettings>
+	<!-- EN: Order -->
+	<UIRethemedCore_Order>Порядок</UIRethemedCore_Order>
+	<!-- EN: Move down -->
+	<UIRethemedCore_OrderDown>Вниз</UIRethemedCore_OrderDown>
+	<!-- EN: Ctrl-click to move it to the bottom. -->
+	<UIRethemedCore_OrderDownTip>Ctrl-щелчок, чтобы переместить в конец.</UIRethemedCore_OrderDownTip>
+	<!-- EN: Drag -->
+	<UIRethemedCore_OrderDrag>Перетащить</UIRethemedCore_OrderDrag>
+	<!-- EN: Drag the row up or down to move it, from here or anywhere off its buttons. -->
+	<UIRethemedCore_OrderDragTip>Потянуть строку вверх или вниз, чтобы переместить её, отсюда или с любого места вне её кнопок.</UIRethemedCore_OrderDragTip>
+	<!-- EN: Hide -->
+	<UIRethemedCore_OrderHide>Скрыть</UIRethemedCore_OrderHide>
+	<!-- EN: Shows or hides it. -->
+	<UIRethemedCore_OrderHideTip>Показывает или скрывает его.</UIRethemedCore_OrderHideTip>
+	<!-- EN: Show -->
+	<UIRethemedCore_OrderShow>Показать</UIRethemedCore_OrderShow>
+	<!-- EN: Move up -->
+	<UIRethemedCore_OrderUp>Вверх</UIRethemedCore_OrderUp>
+	<!-- EN: Ctrl-click to move it to the top. -->
+	<UIRethemedCore_OrderUpTip>Ctrl-щелчок, чтобы переместить в начало.</UIRethemedCore_OrderUpTip>
+	<!-- EN: {0} hit a problem and went back to the game's own. Reload it in UI Rethemed - Core's settings: {1} -->
+	<UIRethemedCore_PartFailed>{0} столкнулась с проблемой и вернулась к собственной игре. Перезагрузить её в настройках UI Rethemed - Core: {1}</UIRethemedCore_PartFailed>
+	<!-- EN: Paste -->
+	<UIRethemedCore_PastePalette>Вставить</UIRethemedCore_PastePalette>
+	<!-- EN: Use the {0} palette you copied? The colours you picked yourself will be lost. -->
+	<UIRethemedCore_PastePaletteConfirm>Использовать скопированную вами палитру {0}? Выбранные вами цвета будут потеряны.</UIRethemedCore_PastePaletteConfirm>
+	<!-- EN: {0} pasted: {1} colours. -->
+	<UIRethemedCore_PastePaletteDone>Вставлено {0}: цветов {1}.</UIRethemedCore_PastePaletteDone>
+	<!-- EN: What's copied isn't a palette. Copy one made with Copy here, or a palette file's text. -->
+	<UIRethemedCore_PastePaletteNone>Скопированное не является палитрой. Скопируйте палитру, сделанную кнопкой «Копировать» здесь, или текст файла палитры.</UIRethemedCore_PastePaletteNone>
+	<!-- EN: Takes the palette you've copied in place of your colours. Asks first if you'd lose colours of your own. -->
+	<UIRethemedCore_PastePaletteTip>Забирает скопированную вами палитру вместо ваших цветов. Сначала спрашивает, если вы потеряете собственные цвета.</UIRethemedCore_PastePaletteTip>
+	<!-- EN: No pattern of its own: it's drawn in {0}, as everything around it is. -->
+	<UIRethemedCore_PatternPicker_FollowTip>Собственного узора нет: он рисуется {0}, как всё вокруг него.</UIRethemedCore_PatternPicker_FollowTip>
+	<!-- EN: From {0} -->
+	<UIRethemedCore_Pattern_From>Из {0}</UIRethemedCore_Pattern_From>
+	<!-- EN: Colour: {0} -->
+	<UIRethemedCore_PickColour>Цвет: {0}</UIRethemedCore_PickColour>
+	<!-- EN: Pin -->
+	<UIRethemedCore_Pin>Закрепить</UIRethemedCore_Pin>
+	<!-- EN: Pinned ones stay at the top of the list. -->
+	<UIRethemedCore_PinTip>Закреплённые остаются вверху списка.</UIRethemedCore_PinTip>
+	<!-- EN: Use the {0} preset? The colours you picked yourself will be lost. -->
+	<UIRethemedCore_PresetConfirm>Использовать пресет {0}? Выбранные вами цвета будут потеряны.</UIRethemedCore_PresetConfirm>
+	<!-- EN: Your own -->
+	<UIRethemedCore_Preset_Custom>Ваш собственный</UIRethemedCore_Preset_Custom>
+	<!-- EN: Preview -->
+	<UIRethemedCore_PreviewTitle>Предпросмотр</UIRethemedCore_PreviewTitle>
+	<!-- EN: Accept -->
+	<UIRethemedCore_Preview_Accept>Принять</UIRethemedCore_Preview_Accept>
+	<!-- EN: Action -->
+	<UIRethemedCore_Preview_Action>Действие</UIRethemedCore_Preview_Action>
+	<!-- EN: Body text on a card -->
+	<UIRethemedCore_Preview_Body>Основной текст на карточке</UIRethemedCore_Preview_Body>
+	<!-- EN: Button -->
+	<UIRethemedCore_Preview_Button>Кнопка</UIRethemedCore_Preview_Button>
+	<!-- EN: A card about a thing -->
+	<UIRethemedCore_Preview_Card>Карточка о вещи</UIRethemedCore_Preview_Card>
+	<!-- EN: Where it stands -->
+	<UIRethemedCore_Preview_CardNote>Где она стоит</UIRethemedCore_Preview_CardNote>
+	<!-- EN: Kept out -->
+	<UIRethemedCore_Preview_ChipNot>Исключено</UIRethemedCore_Preview_ChipNot>
+	<!-- EN: Off -->
+	<UIRethemedCore_Preview_ChipOff>Выкл</UIRethemedCore_Preview_ChipOff>
+	<!-- EN: Let through -->
+	<UIRethemedCore_Preview_ChipOn>Пропущено</UIRethemedCore_Preview_ChipOn>
+	<!-- EN: A choice -->
+	<UIRethemedCore_Preview_Choice>Выбор</UIRethemedCore_Preview_Choice>
+	<!-- EN: With its own colour -->
+	<UIRethemedCore_Preview_Coloured>Со своим цветом</UIRethemedCore_Preview_Coloured>
+	<!-- EN: Columns -->
+	<UIRethemedCore_Preview_Column>Столбцы</UIRethemedCore_Preview_Column>
+	<!-- EN: Danger -->
+	<UIRethemedCore_Preview_Danger>Опасность</UIRethemedCore_Preview_Danger>
+	<!-- EN: A fact -->
+	<UIRethemedCore_Preview_Fact>Факт</UIRethemedCore_Preview_Fact>
+	<!-- EN: Graph -->
+	<UIRethemedCore_Preview_Graph>График</UIRethemedCore_Preview_Graph>
+	<!-- EN: A graph: Factions, Research, Ideology -->
+	<UIRethemedCore_Preview_GraphCaption>График: Фракции, Исследования, Идеология</UIRethemedCore_Preview_GraphCaption>
+	<!-- EN: A group -->
+	<UIRethemedCore_Preview_Group>Группа</UIRethemedCore_Preview_Group>
+	<!-- EN: 7 in it, 2 need attention -->
+	<UIRethemedCore_Preview_GroupNote>В ней 7, 2 требуют внимания</UIRethemedCore_Preview_GroupNote>
+	<!-- EN: Info -->
+	<UIRethemedCore_Preview_Info>Информация</UIRethemedCore_Preview_Info>
+	<!-- EN: Level -->
+	<UIRethemedCore_Preview_Level>Уровень</UIRethemedCore_Preview_Level>
+	<!-- EN: List -->
+	<UIRethemedCore_Preview_List>Список</UIRethemedCore_Preview_List>
+	<!-- EN: A list: Wildlife, Animals -->
+	<UIRethemedCore_Preview_ListCaption>Список: Дикая природа, Животные</UIRethemedCore_Preview_ListCaption>
+	<!-- EN: Menu -->
+	<UIRethemedCore_Preview_Menu>Меню</UIRethemedCore_Preview_Menu>
+	<!-- EN: A menu and a card: every mod -->
+	<UIRethemedCore_Preview_MenuCaption>Меню и карточка: каждый мод</UIRethemedCore_Preview_MenuCaption>
+	<!-- EN: Name -->
+	<UIRethemedCore_Preview_Name>Имя</UIRethemedCore_Preview_Name>
+	<!-- EN: Neutral -->
+	<UIRethemedCore_Preview_Neutral>Нейтрально</UIRethemedCore_Preview_Neutral>
+	<!-- EN: Open -->
+	<UIRethemedCore_Preview_Open>Открыть</UIRethemedCore_Preview_Open>
+	<!-- EN: Panel -->
+	<UIRethemedCore_Preview_Panel>Панель</UIRethemedCore_Preview_Panel>
+	<!-- EN: Picked -->
+	<UIRethemedCore_Preview_Picked>Выбрано</UIRethemedCore_Preview_Picked>
+	<!-- EN: A row -->
+	<UIRethemedCore_Preview_Row>Строка</UIRethemedCore_Preview_Row>
+	<!-- EN: A picked row -->
+	<UIRethemedCore_Preview_RowPicked>Выбранная строка</UIRethemedCore_Preview_RowPicked>
+	<!-- EN: Secondary text, beside hatching for what can't be used -->
+	<UIRethemedCore_Preview_Secondary>Вторичный текст рядом со штриховкой для недоступного</UIRethemedCore_Preview_Secondary>
+	<!-- EN: Details -->
+	<UIRethemedCore_Preview_TabDetails>Подробности</UIRethemedCore_Preview_TabDetails>
+	<!-- EN: Links -->
+	<UIRethemedCore_Preview_TabLinks>Связи</UIRethemedCore_Preview_TabLinks>
+	<!-- EN: Overview -->
+	<UIRethemedCore_Preview_TabOverview>Обзор</UIRethemedCore_Preview_TabOverview>
+	<!-- EN: People -->
+	<UIRethemedCore_Preview_TabPeople>Люди</UIRethemedCore_Preview_TabPeople>
+	<!-- EN: Table -->
+	<UIRethemedCore_Preview_Table>Таблица</UIRethemedCore_Preview_Table>
+	<!-- EN: A table: Work, Animals -->
+	<UIRethemedCore_Preview_TableCaption>Таблица: Работа, Животные</UIRethemedCore_Preview_TableCaption>
+	<!-- EN: Tabs -->
+	<UIRethemedCore_Preview_Tabs>Вкладки</UIRethemedCore_Preview_Tabs>
+	<!-- EN: A window with tabs: Info Card, these settings -->
+	<UIRethemedCore_Preview_TabsCaption>Окно с вкладками: Карточка информации, эти настройки</UIRethemedCore_Preview_TabsCaption>
+	<!-- EN: Tag -->
+	<UIRethemedCore_Preview_Tag>Тег</UIRethemedCore_Preview_Tag>
+	<!-- EN: Theme -->
+	<UIRethemedCore_Preview_Theme>Тема</UIRethemedCore_Preview_Theme>
+	<!-- EN: Value -->
+	<UIRethemedCore_Preview_Value>Ценность</UIRethemedCore_Preview_Value>
+	<!-- EN: Change 1 picked -->
+	<UIRethemedCore_Preview_Who>Изменён 1 выбранный</UIRethemedCore_Preview_Who>
+	<!-- EN: A window: every mod -->
+	<UIRethemedCore_Preview_WindowCaption>Окно: каждый мод</UIRethemedCore_Preview_WindowCaption>
+	<!-- EN: Reload -->
+	<UIRethemedCore_Reload>Перезагрузить</UIRethemedCore_Reload>
+	<!-- EN: These hit a problem and went back to the game's own. Reload one to theme it again without restarting; if the problem is still there, it turns off again. Cause copies what went wrong, to paste into a bug report. -->
+	<UIRethemedCore_ReloadHint>Они столкнулись с проблемой и вернулись к собственным игре. Перезагрузите одну, чтобы оформить её снова без перезапуска; если проблема осталась, она выключится снова. Причина копирует произошедшее, чтобы вставить в отчёт об ошибке.</UIRethemedCore_ReloadHint>
+	<!-- EN: {0} turned off -->
+	<UIRethemedCore_ReloadSummary>{0} выключено</UIRethemedCore_ReloadSummary>
+	<!-- EN: {0}, off {1} times this session -->
+	<UIRethemedCore_ReloadTimes>{0}, выключено {1} раз за сессию</UIRethemedCore_ReloadTimes>
+	<!-- EN: Turns it back on, in the theme again, with no restart. If the problem is still there, it turns off again. -->
+	<UIRethemedCore_ReloadTip>Включает обратно, снова в теме, без перезапуска. Если проблема осталась, выключится снова.</UIRethemedCore_ReloadTip>
+	<!-- EN: {0} is back on, in the theme again. -->
+	<UIRethemedCore_Reloaded>{0} снова включено, снова в теме.</UIRethemedCore_Reloaded>
+	<!-- EN: Themed hover cards -->
+	<UIRethemedCore_RequestedCardsPart>Оформленные всплывающие карточки</UIRethemedCore_RequestedCardsPart>
+	<!-- EN: Reset colours -->
+	<UIRethemedCore_ResetColours>Сбросить цвета</UIRethemedCore_ResetColours>
+	<!-- EN: Put every colour back to the theme's own? The colours you picked will be lost. -->
+	<UIRethemedCore_ResetColoursConfirm>Вернуть все цвета к собственным цветам темы? Выбранные вами цвета будут потеряны.</UIRethemedCore_ResetColoursConfirm>
+	<!-- EN: The colours are the theme's own already. -->
+	<UIRethemedCore_ResetColoursNone>Цвета уже являются собственными цветами темы.</UIRethemedCore_ResetColoursNone>
+	<!-- EN: Put every colour back to the theme's own. Asks first. -->
+	<UIRethemedCore_ResetColoursTip>Вернуть все цвета к собственным цветам темы. Сначала спрашивает.</UIRethemedCore_ResetColoursTip>
+	<!-- EN: Put these colours back to the ones they came with? The ones you picked will be lost. -->
+	<UIRethemedCore_ResetMeaningsConfirm>Вернуть эти цвета к тем, с которыми они пришли? Выбранные вами будут потеряны.</UIRethemedCore_ResetMeaningsConfirm>
+	<!-- EN: These colours are the ones they came with already. -->
+	<UIRethemedCore_ResetMeaningsNone>Эти цвета уже те, с которыми они пришли.</UIRethemedCore_ResetMeaningsNone>
+	<!-- EN: Puts these colours back to the ones they came with. Asks first. -->
+	<UIRethemedCore_ResetMeaningsTip>Возвращает эти цвета к тем, с которыми они пришли. Сначала спрашивает.</UIRethemedCore_ResetMeaningsTip>
+	<!-- EN: Follow every mod -->
+	<UIRethemedCore_ResetModColours>Следовать каждому моду</UIRethemedCore_ResetModColours>
+	<!-- EN: Take away the colours {0} has of its own? It will look as every other mod does. -->
+	<UIRethemedCore_ResetModColoursConfirm>Убрать собственные цвета {0}? Он будет выглядеть так же, как каждый другой мод.</UIRethemedCore_ResetModColoursConfirm>
+	<!-- EN: {0} has no colours of its own: it follows every mod already. -->
+	<UIRethemedCore_ResetModColoursNone>У {0} нет собственных цветов: он уже следует каждому моду.</UIRethemedCore_ResetModColoursNone>
+	<!-- EN: Takes away the colours {0} has of its own, so it looks as every other mod does. Asks first. -->
+	<UIRethemedCore_ResetModColoursTip>Убирает собственные цвета {0}, чтобы он выглядел так же, как каждый другой мод. Сначала спрашивает.</UIRethemedCore_ResetModColoursTip>
+	<!-- EN: Reset patterns -->
+	<UIRethemedCore_ResetModPatterns>Сбросить узоры</UIRethemedCore_ResetModPatterns>
+	<!-- EN: Put every one of {0}'s patterns, and how strongly each is drawn, back to its default? -->
+	<UIRethemedCore_ResetModPatternsConfirm>Вернуть все узоры {0} и силу каждого к значениям по умолчанию?</UIRethemedCore_ResetModPatternsConfirm>
+	<!-- EN: {0}'s patterns are their defaults already. -->
+	<UIRethemedCore_ResetModPatternsNone>Узоры {0} уже являются значениями по умолчанию.</UIRethemedCore_ResetModPatternsNone>
+	<!-- EN: Puts every one of {0}'s patterns, and how strongly each is drawn, back to its default. Asks first. -->
+	<UIRethemedCore_ResetModPatternsTip>Возвращает все узоры {0} и силу каждого к значениям по умолчанию. Сначала спрашивает.</UIRethemedCore_ResetModPatternsTip>
+	<!-- EN: Reset these colours -->
+	<UIRethemedCore_ResetOwnColours>Сбросить эти цвета</UIRethemedCore_ResetOwnColours>
+	<!-- EN: Put {0}'s own colours back to the ones it came with? The ones you picked will be lost. -->
+	<UIRethemedCore_ResetOwnColoursConfirm>Вернуть собственные цвета {0} к тем, с которыми он пришёл? Выбранные вами будут потеряны.</UIRethemedCore_ResetOwnColoursConfirm>
+	<!-- EN: {0}'s own colours are the ones it came with already. -->
+	<UIRethemedCore_ResetOwnColoursNone>Собственные цвета {0} уже те, с которыми он пришёл.</UIRethemedCore_ResetOwnColoursNone>
+	<!-- EN: Puts {0}'s own colours back to the ones it came with. Asks first. -->
+	<UIRethemedCore_ResetOwnColoursTip>Возвращает собственные цвета {0} к тем, с которыми он пришёл. Сначала спрашивает.</UIRethemedCore_ResetOwnColoursTip>
+	<!-- EN: Reset pattern -->
+	<UIRethemedCore_ResetPattern>Сбросить узор</UIRethemedCore_ResetPattern>
+	<!-- EN: Put the pattern back to the honeycomb at its usual strength and size, drifting right at its usual speed, with backgrounds the same? -->
+	<UIRethemedCore_ResetPatternConfirm>Вернуть узор к сотам с обычной силой и размером, дрейфом вправо с обычной скоростью и теми же фонами?</UIRethemedCore_ResetPatternConfirm>
+	<!-- EN: The pattern is the honeycomb at its usual strength and size already, drifting right at its usual speed, with backgrounds the same. -->
+	<UIRethemedCore_ResetPatternNone>Узор уже является сотами с обычной силой и размером, дрейфом вправо с обычной скоростью и теми же фонами.</UIRethemedCore_ResetPatternNone>
+	<!-- EN: Back to the honeycomb at its usual strength and size, drifting right at its usual speed, with backgrounds the same. Asks first. -->
+	<UIRethemedCore_ResetPatternTip>Назад к сотам с обычной силой и размером, дрейфом вправо с обычной скоростью и теми же фонами. Сначала спрашивает.</UIRethemedCore_ResetPatternTip>
+	<!-- EN: Reset pulse speed -->
+	<UIRethemedCore_ResetPulseSpeed>Сбросить скорость импульсов</UIRethemedCore_ResetPulseSpeed>
+	<!-- EN: Put the pulses back to their usual speed? -->
+	<UIRethemedCore_ResetPulseSpeedConfirm>Вернуть импульсам обычную скорость?</UIRethemedCore_ResetPulseSpeedConfirm>
+	<!-- EN: The pulses run at their usual speed already. -->
+	<UIRethemedCore_ResetPulseSpeedNone>Импульсы уже идут с обычной скоростью.</UIRethemedCore_ResetPulseSpeedNone>
+	<!-- EN: Puts the pulses back to their usual speed. -->
+	<UIRethemedCore_ResetPulseSpeedTip>Возвращает импульсам обычную скорость.</UIRethemedCore_ResetPulseSpeedTip>
+	<!-- EN: Reset view -->
+	<UIRethemedCore_ResetView>Сбросить вид</UIRethemedCore_ResetView>
+	<!-- EN: Back to where it started, fitted to the panel. -->
+	<UIRethemedCore_ResetViewTip>Назад туда, где начался, вписанный в панель.</UIRethemedCore_ResetViewTip>
+	<!-- EN: Save -->
+	<UIRethemedCore_SavePalette>Сохранить</UIRethemedCore_SavePalette>
+	<!-- EN: Palette saved to:  {0}  Put it in a mod's Defs folder (the mod loads after UI Rethemed - Core) and it shows in the preset picker. Open it to give it its own name first. -->
+	<UIRethemedCore_SavePaletteDone>Палитра сохранена:  {0}  Поместите её в папку Defs мода (мод загружается после UI Rethemed - Core), и она покажется в выборе пресетов. Сначала откройте её, чтобы дать ей собственное имя.</UIRethemedCore_SavePaletteDone>
+	<!-- EN: Couldn't save the palette: {0} -->
+	<UIRethemedCore_SavePaletteFailed>Не удалось сохранить палитру: {0}</UIRethemedCore_SavePaletteFailed>
+	<!-- EN: Saves your colours as a palette file, in {0}. It never writes over one already there. -->
+	<UIRethemedCore_SavePaletteTip>Сохраняет ваши цвета как файл палитры в {0}. Никогда не перезаписывает уже существующий.</UIRethemedCore_SavePaletteTip>
+	<!-- EN: Themed settings windows -->
+	<UIRethemedCore_SettingsWindowPart>Оформленные окна настроек</UIRethemedCore_SettingsWindowPart>
+	<!-- EN: Animations -->
+	<UIRethemedCore_Settings_Animations>Анимации</UIRethemedCore_Settings_Animations>
+	<!-- EN: Animations off -->
+	<UIRethemedCore_Settings_AnimationsOff>Анимации выключены</UIRethemedCore_Settings_AnimationsOff>
+	<!-- EN: Animations on -->
+	<UIRethemedCore_Settings_AnimationsOn>Анимации включены</UIRethemedCore_Settings_AnimationsOn>
+	<!-- EN: Hover fades, windows fading in and out, the pattern's drift and the title bar's line, in every UI Rethemed mod built on this one. Off, everything stands still and shows at once. How the pattern moves is under Pattern. -->
+	<UIRethemedCore_Settings_AnimationsTip>Затухания при наведении, появление и исчезновение окон, дрейф узора и линия полосы заголовка во всех модах UI Rethemed, построенных на этом. Выключено — всё стоит неподвижно и показывается сразу. Как движется узор, смотрите в разделе «Узор».</UIRethemedCore_Settings_AnimationsTip>
+	<!-- EN: Already at its usual value. -->
+	<UIRethemedCore_Settings_AtDefault>Уже на обычном значении.</UIRethemedCore_Settings_AtDefault>
+	<!-- EN: Has a bigger picture for backgrounds. -->
+	<UIRethemedCore_Settings_BackgroundHasLarge>Есть большая картинка для фонов.</UIRethemedCore_Settings_BackgroundHasLarge>
+	<!-- EN: Pattern -->
+	<UIRethemedCore_Settings_BackgroundPattern>Узор</UIRethemedCore_Settings_BackgroundPattern>
+	<!-- EN: The pattern big surfaces are drawn in. Some patterns have a bigger picture of their own for these. -->
+	<UIRethemedCore_Settings_BackgroundPatternTip>Узор, которым рисуются большие поверхности. У некоторых узоров для них есть собственная большая картинка.</UIRethemedCore_Settings_BackgroundPatternTip>
+	<!-- EN: Same as above ({0}) -->
+	<UIRethemedCore_Settings_BackgroundSame>Как выше ({0})</UIRethemedCore_Settings_BackgroundSame>
+	<!-- EN: Size -->
+	<UIRethemedCore_Settings_BackgroundScale>Размер</UIRethemedCore_Settings_BackgroundScale>
+	<!-- EN: How big the pattern is drawn on backgrounds, from half its usual size to twice it. -->
+	<UIRethemedCore_Settings_BackgroundScaleTip>Насколько велик узор рисуется на фонах, от половины обычного размера до вдвое большего.</UIRethemedCore_Settings_BackgroundScaleTip>
+	<!-- EN: Backgrounds -->
+	<UIRethemedCore_Settings_Backgrounds>Фоны</UIRethemedCore_Settings_Backgrounds>
+	<!-- EN: Big surfaces behind everything else, such as the graphs on the Ideology and Factions pages. -->
+	<UIRethemedCore_Settings_BackgroundsHint>Большие поверхности позади всего остального, например графики на страницах «Идеология» и «Фракции».</UIRethemedCore_Settings_BackgroundsHint>
+	<!-- EN: How much of the window's width the {0} column takes. The columns either side of it shrink or grow by the same amount each to make up the difference. -->
+	<UIRethemedCore_Settings_CentreColumnTip>Сколько ширины окна занимает столбец {0}. Столбцы по обеим сторонам от него уменьшаются или растут на ту же величину каждый, чтобы компенсировать разницу.</UIRethemedCore_Settings_CentreColumnTip>
+	<!-- EN: Colours -->
+	<UIRethemedCore_Settings_Colours>Цвета</UIRethemedCore_Settings_Colours>
+	<!-- EN: Colours for {0} alone. Anything left as it is follows every mod. -->
+	<UIRethemedCore_Settings_ColoursForHint>Цвета только для {0}. Всё, что оставлено как есть, следует каждому моду.</UIRethemedCore_Settings_ColoursForHint>
+	<!-- EN: Start from a preset, then pick any colour again. Text that goes with an accent follows it. -->
+	<UIRethemedCore_Settings_ColoursHint>Начните с пресета, затем выберите любой цвет заново. Текст, идущий с акцентом, следует за ним.</UIRethemedCore_Settings_ColoursHint>
+	<!-- EN: {0}: {1} -->
+	<UIRethemedCore_Settings_Column>{0}: {1}</UIRethemedCore_Settings_Column>
+	<!-- EN: Column widths -->
+	<UIRethemedCore_Settings_Columns>Ширина столбцов</UIRethemedCore_Settings_Columns>
+	<!-- EN: How the window's width is shared between the {0}, {1} and {2} columns. The three always add up to 100%. -->
+	<UIRethemedCore_Settings_ColumnsTip>Как ширина окна делится между столбцами {0}, {1} и {2}. В сумме они всегда дают 100%.</UIRethemedCore_Settings_ColumnsTip>
+	<!-- EN: {0}  It went wrong, so it's off until the game is started again. -->
+	<UIRethemedCore_Settings_EffectBroken>{0}  Произошла ошибка, поэтому он выключен до следующего запуска игры.</UIRethemedCore_Settings_EffectBroken>
+	<!-- EN: {0}  It stands still while animations are off. Off, it isn't drawn at all. -->
+	<UIRethemedCore_Settings_EffectTip>{0}  Стоит неподвижно, пока анимации выключены. Выключено — не рисуется вообще.</UIRethemedCore_Settings_EffectTip>
+	<!-- EN: Effects -->
+	<UIRethemedCore_Settings_Effects>Эффекты</UIRethemedCore_Settings_Effects>
+	<!-- EN: Play effects -->
+	<UIRethemedCore_Settings_EffectsAll>Играть эффекты</UIRethemedCore_Settings_EffectsAll>
+	<!-- EN: Play the effects below wherever mods place them. Off, none of them is drawn. -->
+	<UIRethemedCore_Settings_EffectsAllTip>Играть эффекты ниже везде, где моды их помещают. Выключено — ни один не рисуется.</UIRethemedCore_Settings_EffectsAllTip>
+	<!-- EN: What mods play behind what they draw, such as the void mist on Research's Anomaly tab. One that's off isn't drawn at all. -->
+	<UIRethemedCore_Settings_EffectsHint>Что моды играют позади того, что рисуют, например туман пустоты на вкладке «Аномалия» в исследованиях. Выключенный не рисуется вообще.</UIRethemedCore_Settings_EffectsHint>
+	<!-- EN: All off -->
+	<UIRethemedCore_Settings_EffectsOff>Все выключены</UIRethemedCore_Settings_EffectsOff>
+	<!-- EN: {0} of {1} on -->
+	<UIRethemedCore_Settings_EffectsSummary>Включено {0} из {1}</UIRethemedCore_Settings_EffectsSummary>
+	<!-- EN: Fit to screen height -->
+	<UIRethemedCore_Settings_FitHeight>Вписать по высоте экрана</UIRethemedCore_Settings_FitHeight>
+	<!-- EN: Makes the {0} as tall as the screen allows: it still sits on the bottom bar, and its top reaches the top of the screen. Untick to set its height yourself. -->
+	<UIRethemedCore_Settings_FitHeightTip>Делает {0} таким высоким, как позволяет экран: оно всё ещё сидит на нижней полосе, а его верх доходит до верха экрана. Снимите флажок, чтобы задать высоту самому.</UIRethemedCore_Settings_FitHeightTip>
+	<!-- EN: Fit -->
+	<UIRethemedCore_Settings_FitShort>Вписать</UIRethemedCore_Settings_FitShort>
+	<!-- EN: Fit to screen width -->
+	<UIRethemedCore_Settings_FitWidth>Вписать по ширине экрана</UIRethemedCore_Settings_FitWidth>
+	<!-- EN: Makes the {0} as wide as the screen, from its left edge to its right. Untick to set its width yourself. -->
+	<UIRethemedCore_Settings_FitWidthTip>Делает {0} таким широким, как экран, от его левого края до правого. Снимите флажок, чтобы задать ширину самому.</UIRethemedCore_Settings_FitWidthTip>
+	<!-- EN: Lets it follow again, as it did before you moved it. -->
+	<UIRethemedCore_Settings_FollowAgainTip>Позволяет снова следовать, как до перемещения.</UIRethemedCore_Settings_FollowAgainTip>
+	<!-- EN: Let the {0} follow again? The value you set will be lost. -->
+	<UIRethemedCore_Settings_FollowConfirm>Позволить {0} снова следовать? Заданное вами значение будет потеряно.</UIRethemedCore_Settings_FollowConfirm>
+	<!-- EN: Nothing to reset: it follows until you move it. -->
+	<UIRethemedCore_Settings_FollowingTip>Сбрасывать нечего: следует, пока не переместите.</UIRethemedCore_Settings_FollowingTip>
+	<!-- EN: Colour gender symbols -->
+	<UIRethemedCore_Settings_GenderColors>Цветные символы пола</UIRethemedCore_Settings_GenderColors>
+	<!-- EN: Draw the male and female symbols in a colour each, wherever a UI Rethemed mod shows them, so they read at a glance. Pick the colours under Genders below. Off, they're white, as the game draws them. -->
+	<UIRethemedCore_Settings_GenderColorsTip>Рисовать мужской и женский символы своим цветом каждый везде, где их показывает мод UI Rethemed, чтобы читать с одного взгляда. Цвета выбираются ниже в разделе «Полы». Выключено — они белые, как их рисует игра.</UIRethemedCore_Settings_GenderColorsTip>
+	<!-- EN: Window height: {0} -->
+	<UIRethemedCore_Settings_Height>Высота окна: {0}</UIRethemedCore_Settings_Height>
+	<!-- EN: Height -->
+	<UIRethemedCore_Settings_HeightName>Высота</UIRethemedCore_Settings_HeightName>
+	<!-- EN: How tall the {0} is, from {1} to {2} of its usual height. It still sits on the bottom bar and never grows past the top of the screen. -->
+	<UIRethemedCore_Settings_HeightTip>Насколько высокий {0}, от {1} до {2} его обычной высоты. Он всё ещё сидит на нижней полосе и никогда не растёт выше верха экрана.</UIRethemedCore_Settings_HeightTip>
+	<!-- EN: The pattern, the colours, the animations and the settings gear are picked once for every UI Rethemed mod, in UI Rethemed - Core's settings. -->
+	<UIRethemedCore_Settings_LookInCore>Узор, цвета, анимации и шестерёнка настроек выбираются один раз для всех модов UI Rethemed в настройках UI Rethemed - Core.</UIRethemedCore_Settings_LookInCore>
+	<!-- EN: Colours with a meaning -->
+	<UIRethemedCore_Settings_Meanings>Цвета со смыслом</UIRethemedCore_Settings_Meanings>
+	<!-- EN: These mean the same thing in every UI Rethemed mod, so they stay as they are whatever palette is picked. -->
+	<UIRethemedCore_Settings_MeaningsHint>Они означают одно и то же в каждом моде UI Rethemed, поэтому остаются как есть, какой бы палитрой ни выбрали.</UIRethemedCore_Settings_MeaningsHint>
+	<!-- EN: Other mods' buttons on settings windows -->
+	<UIRethemedCore_Settings_ModButtons>Кнопки других модов в окнах настроек</UIRethemedCore_Settings_ModButtons>
+	<!-- EN: Buttons other mods draw on a themed settings window, such as Export and Import Mod Settings', go beside its close button, drawn as it is. Untick to leave them where those mods draw them. -->
+	<UIRethemedCore_Settings_ModButtonsTip>Кнопки, которые другие моды рисуют в оформленном окне настроек, например Экспорт и Импорт настроек мода, идут рядом с его кнопкой закрытия, нарисованные как она. Снимите флажок, чтобы оставить их там, где их рисуют те моды.</UIRethemedCore_Settings_ModButtonsTip>
+	<!-- EN: These change every UI Rethemed mod built on Core. Mods in the series not yet built on it keep the theme's own look until they are. -->
+	<UIRethemedCore_Settings_OnlyOnCore>Они меняют каждый мод UI Rethemed, построенный на Core. Моды серии, ещё не построенные на нём, сохраняют собственный вид темы до тех пор.</UIRethemedCore_Settings_OnlyOnCore>
+	<!-- EN: Theme settings -->
+	<UIRethemedCore_Settings_OpenTheme>Настройки темы</UIRethemedCore_Settings_OpenTheme>
+	<!-- EN: Opens UI Rethemed - Core's settings at this mod's colours, in place of these, which are saved as they close. -->
+	<UIRethemedCore_Settings_OpenThemeTip>Открывает настройки UI Rethemed - Core на цветах этого мода вместо этих, которые сохраняются при их закрытии.</UIRethemedCore_Settings_OpenThemeTip>
+	<!-- EN: {0} is showing a look of its own for now. What you pick here is kept, and shows once it stops. -->
+	<UIRethemedCore_Settings_Overridden>{0} пока показывает собственный вид. То, что вы выберете здесь, сохранится и покажется, когда он перестанет.</UIRethemedCore_Settings_Overridden>
+	<!-- EN: Another mod is showing a look of its own for now. What you pick here is kept, and shows once it stops. -->
+	<UIRethemedCore_Settings_OverriddenSomeone>Другой мод пока показывает собственный вид. То, что вы выберете здесь, сохранится и покажется, когда он перестанет.</UIRethemedCore_Settings_OverriddenSomeone>
+	<!-- EN: Pattern -->
+	<UIRethemedCore_Settings_Pattern>Узор</UIRethemedCore_Settings_Pattern>
+	<!-- EN: Direction -->
+	<UIRethemedCore_Settings_PatternDirection>Направление</UIRethemedCore_Settings_PatternDirection>
+	<!-- EN: Which way the patterns drift. -->
+	<UIRethemedCore_Settings_PatternDirectionTip>В какую сторону дрейфуют узоры.</UIRethemedCore_Settings_PatternDirectionTip>
+	<!-- EN: What title bars, picked things, slots and wells are patterned with. -->
+	<UIRethemedCore_Settings_PatternHint>Чем заполнены полосы заголовков, выбранные вещи, ячейки и углубления.</UIRethemedCore_Settings_PatternHint>
+	<!-- EN: Movement -->
+	<UIRethemedCore_Settings_PatternMovement>Движение</UIRethemedCore_Settings_PatternMovement>
+	<!-- EN: Patterns move -->
+	<UIRethemedCore_Settings_PatternMoves>Узоры движутся</UIRethemedCore_Settings_PatternMoves>
+	<!-- EN: The patterns drift slowly across title bars, picked things, slots and wells in every UI Rethemed mod built on this one. Untick to keep them still; hover fades and the title bar's line still move. -->
+	<UIRethemedCore_Settings_PatternMovesTip>Узоры медленно дрейфуют по полосам заголовков, выбранным вещам, ячейкам и углублениям во всех модах UI Rethemed, построенных на этом. Снимите флажок, чтобы оставить их неподвижными; затухания при наведении и линия полосы заголовка всё ещё движутся.</UIRethemedCore_Settings_PatternMovesTip>
+	<!-- EN: Size -->
+	<UIRethemedCore_Settings_PatternScale>Размер</UIRethemedCore_Settings_PatternScale>
+	<!-- EN: How big the pattern is drawn on title bars, picked things, slots and wells, from half its usual size to twice it. Hatching follows it. -->
+	<UIRethemedCore_Settings_PatternScaleTip>Насколько велик узор рисуется на полосах заголовков, выбранных вещах, ячейках и углублениях, от половины обычного размера до вдвое большего. Штриховка следует за ним.</UIRethemedCore_Settings_PatternScaleTip>
+	<!-- EN: Speed -->
+	<UIRethemedCore_Settings_PatternSpeed>Скорость</UIRethemedCore_Settings_PatternSpeed>
+	<!-- EN: How fast the patterns drift, from a quarter of their usual speed to four times it. -->
+	<UIRethemedCore_Settings_PatternSpeedTip>Как быстро дрейфуют узоры, от четверти их обычной скорости до вчетверо большей.</UIRethemedCore_Settings_PatternSpeedTip>
+	<!-- EN: Animations are off under Style, so the patterns stand still. -->
+	<UIRethemedCore_Settings_PatternStill>Анимации выключены в разделе «Стиль», поэтому узоры стоят неподвижно.</UIRethemedCore_Settings_PatternStill>
+	<!-- EN: Pattern strength: {0} -->
+	<UIRethemedCore_Settings_PatternStrength>Сила узора: {0}</UIRethemedCore_Settings_PatternStrength>
+	<!-- EN: Strength -->
+	<UIRethemedCore_Settings_PatternStrengthName>Сила</UIRethemedCore_Settings_PatternStrengthName>
+	<!-- EN: How strongly the pattern is drawn, from a quarter of its usual strength to twice it. Hatching keeps its own. -->
+	<UIRethemedCore_Settings_PatternStrengthTip>Насколько сильно рисуется узор, от четверти его обычной силы до вдвое большей. У штриховки своя сила.</UIRethemedCore_Settings_PatternStrengthTip>
+	<!-- EN: {0}, {1} -->
+	<UIRethemedCore_Settings_PatternSummary>{0}, {1}</UIRethemedCore_Settings_PatternSummary>
+	<!-- EN: Preset -->
+	<UIRethemedCore_Settings_Preset>Пресет</UIRethemedCore_Settings_Preset>
+	<!-- EN: A set of colours to start from. It replaces the colours below, which you can then pick again one by one. -->
+	<UIRethemedCore_Settings_PresetTip>Набор цветов для начала. Он заменяет цвета ниже, которые затем можно выбрать заново по одному.</UIRethemedCore_Settings_PresetTip>
+	<!-- EN: Pulse speed: {0} -->
+	<UIRethemedCore_Settings_PulseSpeed>Скорость импульсов: {0}</UIRethemedCore_Settings_PulseSpeed>
+	<!-- EN: Pulse speed -->
+	<UIRethemedCore_Settings_PulseSpeedName>Скорость импульсов</UIRethemedCore_Settings_PulseSpeedName>
+	<!-- EN: How fast light runs along the lines in every UI Rethemed mod (the Factions graph, the Research tree), from a quarter of its usual speed to twice it. The pulses stay as far apart, and all keep time with each other. -->
+	<UIRethemedCore_Settings_PulseSpeedTip>Как быстро свет бежит вдоль линий во всех модах UI Rethemed (график фракций, дерево исследований), от четверти обычной скорости до вдвое большей. Импульсы остаются на том же расстоянии и все в такт друг другу.</UIRethemedCore_Settings_PulseSpeedTip>
+	<!-- EN: Reset column widths -->
+	<UIRethemedCore_Settings_ResetColumns>Сбросить ширину столбцов</UIRethemedCore_Settings_ResetColumns>
+	<!-- EN: Put the three columns back to their usual widths? The widths you set will be lost. -->
+	<UIRethemedCore_Settings_ResetColumnsConfirm>Вернуть три столбца к обычной ширине? Заданные вами ширины будут потеряны.</UIRethemedCore_Settings_ResetColumnsConfirm>
+	<!-- EN: Puts the three columns back to their usual widths. Asks first. -->
+	<UIRethemedCore_Settings_ResetColumnsTip>Возвращает три столбца к обычной ширине. Сначала спрашивает.</UIRethemedCore_Settings_ResetColumnsTip>
+	<!-- EN: Reset -->
+	<UIRethemedCore_Settings_ResetRow>Сбросить</UIRethemedCore_Settings_ResetRow>
+	<!-- EN: Put the {0} back to {1}? -->
+	<UIRethemedCore_Settings_ResetRowConfirm>Вернуть {0} к {1}?</UIRethemedCore_Settings_ResetRowConfirm>
+	<!-- EN: Puts it back to {0}. -->
+	<UIRethemedCore_Settings_ResetRowTip>Возвращает к {0}.</UIRethemedCore_Settings_ResetRowTip>
+	<!-- EN: Put the {0} and the {1} back to their usual widths? The widths you set will be lost. -->
+	<UIRethemedCore_Settings_ResetTwoColumnsConfirm>Вернуть {0} и {1} к обычной ширине? Заданные вами ширины будут потеряны.</UIRethemedCore_Settings_ResetTwoColumnsConfirm>
+	<!-- EN: Puts the {0} and the {1} back to their usual widths. Asks first. -->
+	<UIRethemedCore_Settings_ResetTwoColumnsTip>Возвращает {0} и {1} к обычной ширине. Сначала спрашивает.</UIRethemedCore_Settings_ResetTwoColumnsTip>
+	<!-- EN: Windows fade in -->
+	<UIRethemedCore_Settings_Reveals>Окна появляются с затуханием</UIRethemedCore_Settings_Reveals>
+	<!-- EN: Windows fade out -->
+	<UIRethemedCore_Settings_RevealsOut>Окна исчезают с затуханием</UIRethemedCore_Settings_RevealsOut>
+	<!-- EN: Windows sink and fade out of view as they close. Off, they close at once, as the game's do. -->
+	<UIRethemedCore_Settings_RevealsOutTip>Окна опускаются и исчезают при закрытии. Выключено — закрываются сразу, как в игре.</UIRethemedCore_Settings_RevealsOutTip>
+	<!-- EN: Windows rise and fade into view as they open, what's in them following. Off, they appear at once, as the game's do. -->
+	<UIRethemedCore_Settings_RevealsTip>Окна поднимаются и проявляются при открытии, содержимое следует за ними. Выключено — появляются сразу, как в игре.</UIRethemedCore_Settings_RevealsTip>
+	<!-- EN: Settings gear on title bars -->
+	<UIRethemedCore_Settings_SettingsGear>Шестерёнка настроек на заголовках</UIRethemedCore_Settings_SettingsGear>
+	<!-- EN: Show a gear beside the close button that opens that mod's settings. -->
+	<UIRethemedCore_Settings_SettingsGearTip>Показывать шестерёнку рядом с кнопкой закрытия, открывающую настройки этого мода.</UIRethemedCore_Settings_SettingsGearTip>
+	<!-- EN: How much of the window's width the {0} takes, from {2} to {3}. The {1} grows or shrinks to make up the difference. -->
+	<UIRethemedCore_Settings_ShareColumnTip>Сколько ширины окна занимает {0}, от {2} до {3}. {1} растёт или уменьшается, чтобы компенсировать разницу.</UIRethemedCore_Settings_ShareColumnTip>
+	<!-- EN: How much of the window's width the {0} column takes. The {1} column in the middle grows or shrinks to make up the difference. -->
+	<UIRethemedCore_Settings_SideColumnTip>Сколько ширины окна занимает столбец {0}. Средний столбец {1} растёт или уменьшается, чтобы компенсировать разницу.</UIRethemedCore_Settings_SideColumnTip>
+	<!-- EN: Style -->
+	<UIRethemedCore_Settings_Style>Стиль</UIRethemedCore_Settings_Style>
+	<!-- EN: Defaults -->
+	<UIRethemedCore_Settings_TicksDefaults>По умолчанию</UIRethemedCore_Settings_TicksDefaults>
+	<!-- EN: Put every one of the {0} back as it comes? The ones you changed will be lost. -->
+	<UIRethemedCore_Settings_TicksDefaultsConfirm>Вернуть все {0} к исходному? Изменённые вами будут потеряны.</UIRethemedCore_Settings_TicksDefaultsConfirm>
+	<!-- EN: Every one of these is as it comes already. -->
+	<UIRethemedCore_Settings_TicksDefaultsNone>Все они уже в исходном состоянии.</UIRethemedCore_Settings_TicksDefaultsNone>
+	<!-- EN: Puts every one of these back as it comes. Asks first. -->
+	<UIRethemedCore_Settings_TicksDefaultsTip>Возвращает каждый из них к исходному. Сначала спрашивает.</UIRethemedCore_Settings_TicksDefaultsTip>
+	<!-- EN: Nothing matches "{0}". -->
+	<UIRethemedCore_Settings_TicksNone>Ничего не соответствует «{0}».</UIRethemedCore_Settings_TicksNone>
+	<!-- EN: {0} of {1} -->
+	<UIRethemedCore_Settings_TicksSummary>{0} из {1}</UIRethemedCore_Settings_TicksSummary>
+	<!-- EN: How the window's width is shared between the {0} and the {1}. The two always add up to 100%. -->
+	<UIRethemedCore_Settings_TwoColumnsTip>Как ширина окна делится между {0} и {1}. В сумме они всегда дают 100%.</UIRethemedCore_Settings_TwoColumnsTip>
+	<!-- EN: Window width: {0} -->
+	<UIRethemedCore_Settings_Width>Ширина окна: {0}</UIRethemedCore_Settings_Width>
+	<!-- EN: Width -->
+	<UIRethemedCore_Settings_WidthName>Ширина</UIRethemedCore_Settings_WidthName>
+	<!-- EN: How wide the {0} is, from {1} to {2} of its usual width, never wider than the screen. -->
+	<UIRethemedCore_Settings_WidthTip>Насколько широк {0}, от {1} до {2} его обычной ширины, никогда шире экрана.</UIRethemedCore_Settings_WidthTip>
+	<!-- EN: Share -->
+	<UIRethemedCore_Share>Поделиться</UIRethemedCore_Share>
+	<!-- EN: Your colours as a palette, to give to someone or to put in a mod. -->
+	<UIRethemedCore_ShareHint>Ваши цвета как палитра, чтобы отдать кому-то или поместить в мод.</UIRethemedCore_ShareHint>
+	<!-- EN: Takes your pick for this colour away, so it's the mod's own again, or every mod's where the mod has none. -->
+	<UIRethemedCore_ShippedTip>Убирает ваш выбор для этого цвета, чтобы он снова был собственным мода, или каждого мода, где у мода его нет.</UIRethemedCore_ShippedTip>
+	<!-- EN: {0} silver -->
+	<UIRethemedCore_Silver>{0} серебра</UIRethemedCore_Silver>
+	<!-- EN: Level {0} -->
+	<UIRethemedCore_SkillLevel>Уровень {0}</UIRethemedCore_SkillLevel>
+	<!-- EN: Click the sort already picked to turn it round. -->
+	<UIRethemedCore_SortAgainTip>Щёлкнуть уже выбранную сортировку, чтобы развернуть её.</UIRethemedCore_SortAgainTip>
+	<!-- EN: Sort by -->
+	<UIRethemedCore_SortBy>Сортировать по</UIRethemedCore_SortBy>
+	<!-- EN: Sort -->
+	<UIRethemedCore_SortMenu>Сортировка</UIRethemedCore_SortMenu>
+	<!-- EN: Find a stat... -->
+	<UIRethemedCore_SortSearchHint>Найти характеристику...</UIRethemedCore_SortSearchHint>
+	<!-- EN: Themed tooltips -->
+	<UIRethemedCore_TipsPart>Оформленные подсказки</UIRethemedCore_TipsPart>
+	<!-- EN: {0} ago -->
+	<UIRethemedCore_TrendAgo>{0} назад</UIRethemedCore_TrendAgo>
+	<!-- EN: Recording: this fills in as you play. -->
+	<UIRethemedCore_TrendEmpty>Запись: это заполнится по мере игры.</UIRethemedCore_TrendEmpty>
+	<!-- EN: Now -->
+	<UIRethemedCore_TrendNow>Сейчас</UIRethemedCore_TrendNow>
+	<!-- EN: Unpin -->
+	<UIRethemedCore_Unpin>Открепить</UIRethemedCore_Unpin>
+	<!-- EN: Use default -->
+	<UIRethemedCore_UseDefault>Использовать по умолчанию</UIRethemedCore_UseDefault>
+	<!-- EN: Go back to the theme's own colour for this. -->
+	<UIRethemedCore_UseDefaultTip>Вернуться к собственному цвету темы для этого.</UIRethemedCore_UseDefaultTip>
+</LanguageData>

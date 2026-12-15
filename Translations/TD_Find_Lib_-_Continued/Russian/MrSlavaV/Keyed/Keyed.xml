@@ -1,0 +1,577 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: {0} options -->
+	<TD.0Options>вариантов: {0}</TD.0Options>
+	<!-- EN: A filter is forcing this search to run on the current map only -->
+	<TD.AFilterIsForcingThisSearchToRunOnTheCurrentMapOnly>Фильтр заставляет этот поиск выполняться только по текущей карте</TD.AFilterIsForcingThisSearchToRunOnTheCurrentMapOnly>
+	<!-- EN: A little cold -->
+	<TD.ALittleCold>Слегка холодно</TD.ALittleCold>
+	<!-- EN: A little hot -->
+	<TD.ALittleHot>Слегка жарко</TD.ALittleHot>
+	<!-- EN: AND -->
+	<TD.AND>И</TD.AND>
+	<!-- EN: Active -->
+	<TD.AbilityFilterType.Active>Активна</TD.AbilityFilterType.Active>
+	<!-- EN: Available -->
+	<TD.AbilityFilterType.CanCast>Доступна</TD.AbilityFilterType.CanCast>
+	<!-- EN: Charges Available -->
+	<TD.AbilityFilterType.Charges>Доступные заряды</TD.AbilityFilterType.Charges>
+	<!-- EN: On Cooldown -->
+	<TD.AbilityFilterType.Cooldown>На перезарядке</TD.AbilityFilterType.Cooldown>
+	<!-- EN: Known -->
+	<TD.AbilityFilterType.Has>Известна</TD.AbilityFilterType.Has>
+	<!-- EN: Level {0}: {1} -->
+	<TD.AbilityLevel01>Уровень {0}: {1}</TD.AbilityLevel01>
+	<!-- EN: Active Searches -->
+	<TD.ActiveSearches>Активные поиски</TD.ActiveSearches>
+	<!-- EN: Add New Group... -->
+	<TD.AddNewGroup>Добавить новую группу...</TD.AddNewGroup>
+	<!-- EN: Add new filter... -->
+	<TD.AddNewQuery...>Добавить новый фильтр...</TD.AddNewQuery...>
+	<!-- EN: Addiction -->
+	<TD.Addiction>Зависимость</TD.Addiction>
+	<!-- EN: All maps -->
+	<TD.AllMaps>Все карты</TD.AllMaps>
+	<!-- EN: All -->
+	<TD.AllOptions>Все</TD.AllOptions>
+	<!-- EN: Any Aggresive -->
+	<TD.AnyAggresive>Любая агрессивность</TD.AnyAggresive>
+	<!-- EN: All of them -->
+	<TD.AnyAllOrNone.All>Все они</TD.AnyAllOrNone.All>
+	<!-- EN: At least one -->
+	<TD.AnyAllOrNone.Any>Хотя бы один</TD.AnyAllOrNone.Any>
+	<!-- EN: None of them -->
+	<TD.AnyAllOrNone.None>Ни один из них</TD.AnyAllOrNone.None>
+	<!-- EN: Any bleeding -->
+	<TD.AnyBleeding>Любое кровотечение</TD.AnyBleeding>
+	<!-- EN: Any Common -->
+	<TD.AnyCommon>Любой обычный</TD.AnyCommon>
+	<!-- EN: Any gene -->
+	<TD.AnyGene>Любой ген</TD.AnyGene>
+	<!-- EN: Any Growing Zone -->
+	<TD.AnyGrowingZone>Любая зона посадки</TD.AnyGrowingZone>
+	<!-- EN: Any leader role -->
+	<TD.AnyLeaderRole>Любая роль лидера</TD.AnyLeaderRole>
+	<!-- EN: Any non-leader role -->
+	<TD.AnyNonLeaderRole>Любая роль не лидера</TD.AnyNonLeaderRole>
+	<!-- EN: Any -->
+	<TD.AnyOption>Любой</TD.AnyOption>
+	<!-- EN: Any Passion -->
+	<TD.AnyPassion>Любая страсть</TD.AnyPassion>
+	<!-- EN: Any Stockpile -->
+	<TD.AnyStockpile>Любой склад</TD.AnyStockpile>
+	<!-- EN: Any -->
+	<TD.AnyValue>Любое</TD.AnyValue>
+	<!-- EN: .Any x =&gt; x -->
+	<TD.AnyXWhereX>.Any x =&gt; x</TD.AnyXWhereX>
+	<!-- EN: Anything this is holding -->
+	<TD.AnythingThisIsHolding>Всё, что это удерживает</TD.AnythingThisIsHolding>
+	<!-- EN: steps nearby matches -->
+	<TD.AnythingXStepsNearbyMatchesPost>клеток поблизости, подходящий под</TD.AnythingXStepsNearbyMatchesPost>
+	<!-- EN: Anything -->
+	<TD.AnythingXStepsNearbyMatchesPre>Любой объект в пределах</TD.AnythingXStepsNearbyMatchesPre>
+	<!-- EN: as -->
+	<TD.As>как</TD.As>
+	<!-- EN: Available -->
+	<TD.BandwidthFilterType.Available>Доступно</TD.BandwidthFilterType.Available>
+	<!-- EN: Total -->
+	<TD.BandwidthFilterType.Total>Всего</TD.BandwidthFilterType.Total>
+	<!-- EN: Used -->
+	<TD.BandwidthFilterType.Used>Использовано</TD.BandwidthFilterType.Used>
+	<!-- EN: Biological -->
+	<TD.Biological>Биологический</TD.Biological>
+	<!-- EN: Blocked Open -->
+	<TD.BlockedOpen>Открыто, но заблокировано</TD.BlockedOpen>
+	<!-- EN: (Blueprint) -->
+	<TD.BlueprintCategory>(Чертёж)</TD.BlueprintCategory>
+	<!-- EN: (Terrain Blueprint) -->
+	<TD.BlueprintCategoryTerrain>(Чертёж ландшафта)</TD.BlueprintCategoryTerrain>
+	<!-- EN: Can Be -->
+	<TD.CanBe>Может быть</TD.CanBe>
+	<!-- EN: Chosen maps -->
+	<TD.ChosenMaps>Выбранные карты</TD.ChosenMaps>
+	<!-- EN: Chronological -->
+	<TD.Chronological>Хронологический</TD.Chronological>
+	<!-- EN: Cold -->
+	<TD.Cold>Холодно</TD.Cold>
+	<!-- EN: Comfortable -->
+	<TD.Comfortable>Комфортно</TD.Comfortable>
+	<!-- EN: Containers -->
+	<TD.ContainerBuildings>Контейнеры</TD.ContainerBuildings>
+	<!-- EN: Continuous Refresh (about every second) -->
+	<TD.ContinuousRefreshAboutEverySecond>Непрерывное обновление (примерно каждую секунду)</TD.ContinuousRefreshAboutEverySecond>
+	<!-- EN: (Copy) -->
+	<TD.CopyNameSuffix>(Копия)</TD.CopyNameSuffix>
+	<!-- EN: Copy to clipboard -->
+	<TD.CopyToClipboard>Копировать в буфер обмена</TD.CopyToClipboard>
+	<!-- EN: Could not find def {0} for ({1}) {2}.{3} -->
+	<TD.CouldNotFindDef0For123>Не удалось найти def {0} для ({1}) {2}.{3}</TD.CouldNotFindDef0For123>
+	<!-- EN: Couldn't find how to handle {0} -->
+	<TD.CouldntFindHowToHandle0>Не удалось понять, как обработать {0}</TD.CouldntFindHowToHandle0>
+	<!-- EN: Couldn't find Type {0} -->
+	<TD.CouldntFindType0>Не удалось найти тип {0}</TD.CouldntFindType0>
+	<!-- EN: Current map -->
+	<TD.CurrentMap>Текущая карта</TD.CurrentMap>
+	<!-- EN: Days -->
+	<TD.Days>Дни</TD.Days>
+	<!-- EN: Remove Paint From Building -->
+	<TD.DefLabel.RemovePaintBuilding>Убрать краску со здания</TD.DefLabel.RemovePaintBuilding>
+	<!-- EN: Remove Paint From Floor -->
+	<TD.DefLabel.RemovePaintFloor>Убрать краску с пола</TD.DefLabel.RemovePaintFloor>
+	<!-- EN: Delete {0}? -->
+	<TD.Delete0>Удалить {0}?</TD.Delete0>
+	<!-- EN: Delete this filter -->
+	<TD.DeleteThisQuery>Удалить этот фильтр</TD.DeleteThisQuery>
+	<!-- EN: Controllable -->
+	<TD.DraftQuery.Controllable>Управляемые</TD.DraftQuery.Controllable>
+	<!-- EN: Drafted -->
+	<TD.DraftQuery.Drafted>Призваны</TD.DraftQuery.Drafted>
+	<!-- EN: Undrafted -->
+	<TD.DraftQuery.Undrafted>Не призваны</TD.DraftQuery.Undrafted>
+	<!-- EN: ALL OPTIONS -->
+	<TD.DropwdownAllOptions>ВСЕ ВАРИАНТЫ</TD.DropwdownAllOptions>
+	<!-- EN: Edit this search -->
+	<TD.EditThisSearch>Редактировать этот поиск</TD.EditThisSearch>
+	<!-- EN: Editing -->
+	<TD.Editing>Редактирование</TD.Editing>
+	<!-- EN: Enable this filter -->
+	<TD.EnableThisQuery>Включить этот фильтр</TD.EnableThisQuery>
+	<!-- EN: equipped or worn -->
+	<TD.EquipmentFilterType.Any>надето или экипировано</TD.EquipmentFilterType.Any>
+	<!-- EN: apparel -->
+	<TD.EquipmentFilterType.Apparel>одежда</TD.EquipmentFilterType.Apparel>
+	<!-- EN: carried in hand -->
+	<TD.EquipmentFilterType.Carried>несётся в руке</TD.EquipmentFilterType.Carried>
+	<!-- EN: other equipment -->
+	<TD.EquipmentFilterType.Equipment>прочее снаряжение</TD.EquipmentFilterType.Equipment>
+	<!-- EN: inventory -->
+	<TD.EquipmentFilterType.Inventory>инвентарь</TD.EquipmentFilterType.Inventory>
+	<!-- EN: equipped weapon -->
+	<TD.EquipmentFilterType.Primary>экипированное оружие</TD.EquipmentFilterType.Primary>
+	<!-- EN: carried or inventory -->
+	<TD.EquipmentFilterType.Unused>несётся или в инвентаре</TD.EquipmentFilterType.Unused>
+	<!-- EN: Every {0} ticks -->
+	<TD.Every0Ticks>Каждые {0} тиков</TD.Every0Ticks>
+	<!-- EN: Exc -->
+	<TD.ExcludeShort>Искл.</TD.ExcludeShort>
+	<!-- EN: Exclude things that match -->
+	<TD.ExcludeThingsThatMatch>Исключать подходящие объекты</TD.ExcludeThingsThatMatch>
+	<!-- EN: Export group to... -->
+	<TD.ExportGroupTo>Экспортировать группу в...</TD.ExportGroupTo>
+	<!-- EN: Export library to... -->
+	<TD.ExportLibraryTo>Экспортировать библиотеку в...</TD.ExportLibraryTo>
+	<!-- EN: Export search to... -->
+	<TD.ExportSearchTo>Экспортировать поиск в...</TD.ExportSearchTo>
+	<!-- EN: Is -->
+	<TD.FactionIs>Это</TD.FactionIs>
+	<!-- EN: Filter {0}: {1} needs a map - was given null map? -->
+	<TD.Filter01NeedsAMap>Фильтр {0}: {1} требует карту — была передана пустая карта?</TD.Filter01NeedsAMap>
+	<!-- EN: For example, When selecting filter options, don't show the option 'Made from Plasteel' if nothing is made from plasteel.  Shift-click the option to reverse this setting for that click. -->
+	<TD.ForExampleDontShowTheOptionMadeFromPlasteelIfNothingIsMadeFromPlasteel>Например, при выборе параметров фильтра не показывать вариант «Изготовлено из пластстали», если ничего не изготовлено из пластстали. Щёлкните вариант с зажатым Shift, чтобы изменить это поведение для этого щелчка.</TD.ForExampleDontShowTheOptionMadeFromPlasteelIfNothingIsMadeFromPlasteel>
+	<!-- EN: Allowed -->
+	<TD.ForbiddenType.Allowed>Разрешено</TD.ForbiddenType.Allowed>
+	<!-- EN: Forbiddable -->
+	<TD.ForbiddenType.Forbiddable>Можно запрещать</TD.ForbiddenType.Forbiddable>
+	<!-- EN: Forbidden -->
+	<TD.ForbiddenType.Forbidden>Запрещено</TD.ForbiddenType.Forbidden>
+	<!-- EN: (Frame) -->
+	<TD.FrameCategory>(Каркас)</TD.FrameCategory>
+	<!-- EN: (Terrain Frame) -->
+	<TD.FrameCategoryTerrain>(Каркас ландшафта)</TD.FrameCategoryTerrain>
+	<!-- EN: From -->
+	<TD.From>Из</TD.From>
+	<!-- EN: Frozen -->
+	<TD.Frozen>Заморожено</TD.Frozen>
+	<!-- EN: Is Connected -->
+	<TD.GauranlenFilterType.Connection>Подключено</TD.GauranlenFilterType.Connection>
+	<!-- EN: Dryad Count -->
+	<TD.GauranlenFilterType.CurDryads>Число дриад</TD.GauranlenFilterType.CurDryads>
+	<!-- EN: Max Dryads -->
+	<TD.GauranlenFilterType.MaxDryads>Макс. дриад</TD.GauranlenFilterType.MaxDryads>
+	<!-- EN: Dryad Caste Is -->
+	<TD.GauranlenFilterType.Mode>Каста дриады</TD.GauranlenFilterType.Mode>
+	<!-- EN: Connection Strength -->
+	<TD.GauranlenFilterType.Strength>Сила подключения</TD.GauranlenFilterType.Strength>
+	<!-- EN: Desired Strength -->
+	<TD.GauranlenFilterType.StrengthDesired>Желаемая сила</TD.GauranlenFilterType.StrengthDesired>
+	<!-- EN: Days until new Dryad -->
+	<TD.GauranlenFilterType.TimeToDryad>Дней до новой дриады</TD.GauranlenFilterType.TimeToDryad>
+	<!-- EN: Female -->
+	<TD.Gender.Female>Женский</TD.Gender.Female>
+	<!-- EN: Male -->
+	<TD.Gender.Male>Мужской</TD.Gender.Male>
+	<!-- EN: Genderless -->
+	<TD.Gender.None>Без пола</TD.Gender.None>
+	<!-- EN: active -->
+	<TD.GeneHavingType.Active>активен</TD.GeneHavingType.Active>
+	<!-- EN: held -->
+	<TD.GeneHavingType.Has>есть</TD.GeneHavingType.Has>
+	<!-- EN: inactive -->
+	<TD.GeneHavingType.Inactive>неактивен</TD.GeneHavingType.Inactive>
+	<!-- EN: any gene -->
+	<TD.GeneType.Either>любой ген</TD.GeneType.Either>
+	<!-- EN: endogene -->
+	<TD.GeneType.Endogene>эндоген</TD.GeneType.Endogene>
+	<!-- EN: xenogene -->
+	<TD.GeneType.Xenogene>ксеноген</TD.GeneType.Xenogene>
+	<!-- EN: God mode is allowing you to see things in fogged areas, things you can't normally know, and various other weird things -->
+	<TD.GodModeIsAllowingYouToSeeThingsInFoggedAreasThingsYouCantNormallyKnowAndVariousOtherWeirdThings>Режим бога позволяет вам видеть объекты в областях под туманом войны, вещи, о которых нельзя было бы знать обычным путём, и всякие прочие странности</TD.GodModeIsAllowingYouToSeeThingsInFoggedAreasThingsYouCantNormallyKnowAndVariousOtherWeirdThings>
+	<!-- EN: Has Role -->
+	<TD.HasRole>Имеет роль</TD.HasRole>
+	<!-- EN: Hey man we have to search somewhere -->
+	<TD.HeyManWeHaveToSearchSomewhere>Эй, друг, искать-то где-то надо</TD.HeyManWeHaveToSearchSomewhere>
+	<!-- EN: High -->
+	<TD.High>Опьянение</TD.High>
+	<!-- EN: Holds Permit -->
+	<TD.HoldsPermit>Имеет разрешение</TD.HoldsPermit>
+	<!-- EN: Host Is -->
+	<TD.HostIs>Владелец</TD.HostIs>
+	<!-- EN: Hot -->
+	<TD.Hot>Жарко</TD.Hot>
+	<!-- EN: Hours -->
+	<TD.Hours>Часы</TD.Hours>
+	<!-- EN: Disliked -->
+	<TD.IdeoXenotypeFilterType.Disliked>Неприязненное</TD.IdeoXenotypeFilterType.Disliked>
+	<!-- EN: No Opinion -->
+	<TD.IdeoXenotypeFilterType.NoOpinion>Без мнения</TD.IdeoXenotypeFilterType.NoOpinion>
+	<!-- EN: Preferred -->
+	<TD.IdeoXenotypeFilterType.Preferred>Предпочитаемое</TD.IdeoXenotypeFilterType.Preferred>
+	<!-- EN: Ignore Passion -->
+	<TD.IgnorePassion>Игнорировать страсть</TD.IgnorePassion>
+	<!-- EN: Implant -->
+	<TD.Implant>Имплант</TD.Implant>
+	<!-- EN: Import group from... -->
+	<TD.ImportGroupFrom>Импортировать группу из...</TD.ImportGroupFrom>
+	<!-- EN: Import library from... -->
+	<TD.ImportLibraryFrom>Импортировать библиотеку из...</TD.ImportLibraryFrom>
+	<!-- EN: Import search from... -->
+	<TD.ImportSearchFrom>Импортировать поиск из...</TD.ImportSearchFrom>
+	<!-- EN: In Cell -->
+	<TD.InCell>В камере</TD.InCell>
+	<!-- EN: Include or Exclude things matching this filter -->
+	<TD.IncludeOrExcludeThingsMatchingThisQuery>Включать или исключать объекты, подходящие под этот фильтр</TD.IncludeOrExcludeThingsMatchingThisQuery>
+	<!-- EN: Inc -->
+	<TD.IncludeShort>Вкл.</TD.IncludeShort>
+	<!-- EN: Include things that match -->
+	<TD.IncludeThingsThatMatch>Включать подходящие объекты</TD.IncludeThingsThatMatch>
+	<!-- EN: Injury -->
+	<TD.Injury>Травма</TD.Injury>
+	<!-- EN: Insectoid -->
+	<TD.Insectoid>Насекомоид</TD.Insectoid>
+	<!-- EN: (Installing) -->
+	<TD.InstallingCategory>(Установка)</TD.InstallingCategory>
+	<!-- EN: Animal -->
+	<TD.Intelligence.Animal>Животное</TD.Intelligence.Animal>
+	<!-- EN: Humanlike -->
+	<TD.Intelligence.Humanlike>Человекоподобное</TD.Intelligence.Humanlike>
+	<!-- EN: Tool User -->
+	<TD.Intelligence.ToolUser>Пользователь инструментов</TD.Intelligence.ToolUser>
+	<!-- EN: (invisible) -->
+	<TD.Invisible>(невидимо)</TD.Invisible>
+	<!-- EN: is -->
+	<TD.Is>это</TD.Is>
+	<!-- EN: Is Helper -->
+	<TD.IsHelper>Это помощник</TD.IsHelper>
+	<!-- EN: Is Lodger -->
+	<TD.IsLodger>Это постоялец</TD.IsLodger>
+	<!-- EN: Is Prisoner -->
+	<TD.IsPrisoner>Это заключённый</TD.IsPrisoner>
+	<!-- EN: Is Reserved -->
+	<TD.IsReserved>Зарезервировано</TD.IsReserved>
+	<!-- EN: Keep changes? -->
+	<TD.KeepChanges>Сохранить изменения?</TD.KeepChanges>
+	<!-- EN: {0} thing(s) -->
+	<TD.LabelCountThings>объектов: {0}</TD.LabelCountThings>
+	<!-- EN: Level {0}: {1} -->
+	<TD.Level01>Уровень {0}: {1}</TD.Level01>
+	<!-- EN: Animal -->
+	<TD.ListCategory.Animal>Животное</TD.ListCategory.Animal>
+	<!-- EN: Building -->
+	<TD.ListCategory.Building>Здание</TD.ListCategory.Building>
+	<!-- EN: Item -->
+	<TD.ListCategory.Item>Предмет</TD.ListCategory.Item>
+	<!-- EN: Natural -->
+	<TD.ListCategory.Natural>Природное</TD.ListCategory.Natural>
+	<!-- EN: Other -->
+	<TD.ListCategory.Other>Прочее</TD.ListCategory.Other>
+	<!-- EN: Person -->
+	<TD.ListCategory.Person>Пешка</TD.ListCategory.Person>
+	<!-- EN: Plant -->
+	<TD.ListCategory.Plant>Растение</TD.ListCategory.Plant>
+	<!-- EN: List things matching this search -->
+	<TD.ListThingsMatchingThisSearch>Список объектов, подходящих под этот поиск</TD.ListThingsMatchingThisSearch>
+	<!-- EN: Searching Through: -->
+	<TD.Listing>Поиск по:</TD.Listing>
+	<!-- EN: Living -->
+	<TD.LivingCategory>Живое</TD.LivingCategory>
+	<!-- EN: Load From Library -->
+	<TD.LoadSearches>Загрузить из библиотеки</TD.LoadSearches>
+	<!-- EN: Lock Editing -->
+	<TD.LockEditing>Заблокировать редактирование</TD.LockEditing>
+	<!-- EN: matches -->
+	<TD.Matches>подходит под</TD.Matches>
+	<!-- EN: Matching all filters -->
+	<TD.MatchingAllFilters>Подходит под все фильтры</TD.MatchingAllFilters>
+	<!-- EN: Matching any filter -->
+	<TD.MatchingAnyFilter>Подходит под любой фильтр</TD.MatchingAnyFilter>
+	<!-- EN: Mechanitor's mechs -->
+	<TD.MechanitorsMechs>Механоиды механотора</TD.MechanitorsMechs>
+	<!-- EN: Mechanoid -->
+	<TD.Mechanoid>Механоид</TD.Mechanoid>
+	<!-- EN: Mech's overseer -->
+	<TD.MechsOverseer>Надзиратель механоида</TD.MechsOverseer>
+	<!-- EN: Mineable -->
+	<TD.Mineable>Добываемое</TD.Mineable>
+	<!-- EN: Mineable -->
+	<TD.MineableCategory>Добываемое</TD.MineableCategory>
+	<!-- EN: All -->
+	<TD.MineableType.All>Всё</TD.MineableType.All>
+	<!-- EN: Resource -->
+	<TD.MineableType.Resource>Ресурс</TD.MineableType.Resource>
+	<!-- EN: Rock -->
+	<TD.MineableType.Rock>Камень</TD.MineableType.Rock>
+	<!-- EN: Misc -->
+	<TD.MiscCategory>Разное</TD.MiscCategory>
+	<!-- EN: Missing {0}: {1}? -->
+	<TD.Missing01>Отсутствует {0}: {1}?</TD.Missing01>
+	<!-- EN: Missing {0}: {1} in {2}? -->
+	<TD.Missing01On2>Отсутствует {0}: {1} в {2}?</TD.Missing01On2>
+	<!-- EN: mood -->
+	<TD.Mood>настроение</TD.Mood>
+	<!-- EN: NOT -->
+	<TD.NOT>НЕ</TD.NOT>
+	<!-- EN: Name: -->
+	<TD.Name>Имя:</TD.Name>
+	<!-- EN: Name for New Group -->
+	<TD.NameForNewGroup>Имя новой группы</TD.NameForNewGroup>
+	<!-- EN: Name for New Search -->
+	<TD.NameForNewSearch>Имя нового поиска</TD.NameForNewSearch>
+	<!-- EN: Named: -->
+	<TD.Named>Названо:</TD.Named>
+	<!-- EN: New Group -->
+	<TD.NewGroup>Новая группа</TD.NewGroup>
+	<!-- EN: New Search -->
+	<TD.NewSearch>Новый поиск</TD.NewSearch>
+	<!-- EN: No Faction -->
+	<TD.NoFaction>Без фракции</TD.NoFaction>
+	<!-- EN: No gene -->
+	<TD.NoGene>Нет гена</TD.NoGene>
+	<!-- EN: No options! -->
+	<TD.NoOptions>Нет вариантов!</TD.NoOptions>
+	<!-- EN: Not made from stuff -->
+	<TD.NotMadeFromStuff>Не изготовлено из материала</TD.NotMadeFromStuff>
+	<!-- EN: OR -->
+	<TD.OR>ИЛИ</TD.OR>
+	<!-- EN: of: -->
+	<TD.Of>из:</TD.Of>
+	<!-- EN: of these filters: -->
+	<TD.OfTheseQueries>из этих фильтров:</TD.OfTheseQueries>
+	<!-- EN: Only show existing things as an option (shift invert) -->
+	<TD.OnlyShowQueryOptionsForAvailableThings>Показывать только существующие объекты в качестве варианта (Shift меняет наоборот)</TD.OnlyShowQueryOptionsForAvailableThings>
+	<!-- EN: Open the library of searches -->
+	<TD.OpenTheLibraryOfSearches>Открыть библиотеку поисков</TD.OpenTheLibraryOfSearches>
+	<!-- EN: Open the mod controlling this search -->
+	<TD.OpenTheModControllingThisSearch>Открыть мод, управляющий этим поиском</TD.OpenTheModControllingThisSearch>
+	<!-- EN: Opened -->
+	<TD.Opened>Открыто</TD.Opened>
+	<!-- EN: opinion -->
+	<TD.Opinion>мнение</TD.Opinion>
+	<!-- EN: (Other) -->
+	<TD.OtherCategory>(Прочее)</TD.OtherCategory>
+	<!-- EN: Other Ideoligion -->
+	<TD.OtherIdeoligion>Другая идеология</TD.OtherIdeoligion>
+	<!-- EN: Overwrite Search -->
+	<TD.OverwriteSearch>Перезаписать поиск</TD.OverwriteSearch>
+	<!-- EN: Owner's Ideoligion -->
+	<TD.OwnersIdeoligion>Идеология владельца</TD.OwnersIdeoligion>
+	<!-- EN: Paste from clipboard -->
+	<TD.PasteFromClipboard>Вставить из буфера обмена</TD.PasteFromClipboard>
+	<!-- EN: Permit is Ready -->
+	<TD.PermitIsReady>Разрешение готово</TD.PermitIsReady>
+	<!-- EN: Their Ideoligion -->
+	<TD.PersonsIdeoligion>Их идеология</TD.PersonsIdeoligion>
+	<!-- EN: Player -->
+	<TD.Player>Игрок</TD.Player>
+	<!-- EN: Player's Ideoligion -->
+	<TD.PlayersIdeoligion>Идеология игрока</TD.PlayersIdeoligion>
+	<!-- EN: Hatching progress -->
+	<TD.ProgressType.EggHatch>Прогресс вылупления</TD.ProgressType.EggHatch>
+	<!-- EN: Milk ready -->
+	<TD.ProgressType.Milkable>Молоко готово</TD.ProgressType.Milkable>
+	<!-- EN: Wool ready -->
+	<TD.ProgressType.Shearable>Шерсть готова</TD.ProgressType.Shearable>
+	<!-- EN: Is Dead -->
+	<TD.QueryPawnProperty.Dead>Мёртв</TD.QueryPawnProperty.Dead>
+	<!-- EN: Is Downed -->
+	<TD.QueryPawnProperty.Downed>Выведен из строя</TD.QueryPawnProperty.Downed>
+	<!-- EN: Has Psylink -->
+	<TD.QueryPawnProperty.HasPsylink>Имеет псилинк</TD.QueryPawnProperty.HasPsylink>
+	<!-- EN: Is Colonist -->
+	<TD.QueryPawnProperty.IsColonist>Это колонист</TD.QueryPawnProperty.IsColonist>
+	<!-- EN: Is Your Mech -->
+	<TD.QueryPawnProperty.IsColonyMech>Это ваш механоид</TD.QueryPawnProperty.IsColonyMech>
+	<!-- EN: Is Free Colonist -->
+	<TD.QueryPawnProperty.IsFreeColonist>Это свободный колонист</TD.QueryPawnProperty.IsFreeColonist>
+	<!-- EN: Is A Prisoner -->
+	<TD.QueryPawnProperty.IsPrisoner>Это заключённый</TD.QueryPawnProperty.IsPrisoner>
+	<!-- EN: Is Your Prisoner -->
+	<TD.QueryPawnProperty.IsPrisonerOfColony>Это ваш заключённый</TD.QueryPawnProperty.IsPrisonerOfColony>
+	<!-- EN: Is A Slave -->
+	<TD.QueryPawnProperty.IsSlave>Это раб</TD.QueryPawnProperty.IsSlave>
+	<!-- EN: Is Your Slave -->
+	<TD.QueryPawnProperty.IsSlaveOfColony>Это ваш раб</TD.QueryPawnProperty.IsSlaveOfColony>
+	<!-- EN: Herd -->
+	<TD.RacePropsQuery.Herd>Стадо</TD.RacePropsQuery.Herd>
+	<!-- EN: Intelligence -->
+	<TD.RacePropsQuery.Intelligence>Интеллект</TD.RacePropsQuery.Intelligence>
+	<!-- EN: Pack -->
+	<TD.RacePropsQuery.Pack>Стая</TD.RacePropsQuery.Pack>
+	<!-- EN: Petness -->
+	<TD.RacePropsQuery.Petness>Ручность</TD.RacePropsQuery.Petness>
+	<!-- EN: Predator -->
+	<TD.RacePropsQuery.Predator>Хищник</TD.RacePropsQuery.Predator>
+	<!-- EN: Prey -->
+	<TD.RacePropsQuery.Prey>Добыча</TD.RacePropsQuery.Prey>
+	<!-- EN: Revenge on harm -->
+	<TD.RacePropsQuery.RevengeHarm>Месть за вред</TD.RacePropsQuery.RevengeHarm>
+	<!-- EN: Revenge on tame fail -->
+	<TD.RacePropsQuery.RevengeTame>Месть при неудачном приручении</TD.RacePropsQuery.RevengeTame>
+	<!-- EN: Trainability -->
+	<TD.RacePropsQuery.Trainability>Обучаемость</TD.RacePropsQuery.Trainability>
+	<!-- EN: Wildness -->
+	<TD.RacePropsQuery.Wildness>Дикость</TD.RacePropsQuery.Wildness>
+	<!-- EN: Refresh -->
+	<TD.Refresh>Обновить</TD.Refresh>
+	<!-- EN: Refrigerated -->
+	<TD.Refrigerated>Охлаждено</TD.Refrigerated>
+	<!-- EN: Rename {0} -->
+	<TD.Rename0>Переименовать {0}</TD.Rename0>
+	<!-- EN: Reserver matches -->
+	<TD.ReserverMatches>Резервирующий подходит</TD.ReserverMatches>
+	<!-- EN: Resource -->
+	<TD.Resource>Ресурс</TD.Resource>
+	<!-- EN: Rock -->
+	<TD.Rock>Камень</TD.Rock>
+	<!-- EN: Save as Copy -->
+	<TD.SaveAsCopy>Сохранить как копию</TD.SaveAsCopy>
+	<!-- EN: Save changes to {0}? -->
+	<TD.SaveChangesTo0>Сохранить изменения в {0}?</TD.SaveChangesTo0>
+	<!-- EN: Save To Library -->
+	<TD.SaveSearches>Сохранить в библиотеку</TD.SaveSearches>
+	<!-- EN: Save to {0} -->
+	<TD.SaveTo0>Сохранить в {0}</TD.SaveTo0>
+	<!-- EN: Saved Searches -->
+	<TD.SavedSearches>Сохранённые поиски</TD.SavedSearches>
+	<!-- EN: Schedule matches -->
+	<TD.ScheduleFilterType.AllScheduleIs>Расписание совпадает</TD.ScheduleFilterType.AllScheduleIs>
+	<!-- EN: Schedule doesn't match -->
+	<TD.ScheduleFilterType.AnyScheduleNot>Расписание не совпадает</TD.ScheduleFilterType.AnyScheduleNot>
+	<!-- EN: Current is -->
+	<TD.ScheduleFilterType.Current>Текущее</TD.ScheduleFilterType.Current>
+	<!-- EN: Search {0} tried to load {1} filter but no map was given to find {2} -->
+	<TD.Search0TriedToLoad1FilterButNoMapToFind2>Поиск {0} пытался загрузить фильтр {1}, но карта для поиска {2} не была передана</TD.Search0TriedToLoad1FilterButNoMapToFind2>
+	<!-- EN: Search all maps -->
+	<TD.SearchAllMaps>Искать по всем картам</TD.SearchAllMaps>
+	<!-- EN: Search chosen maps (once loaded) -->
+	<TD.SearchChosenMapsOnceLoaded>Искать по выбранным картам (после загрузки)</TD.SearchChosenMapsOnceLoaded>
+	<!-- EN: Search current map only -->
+	<TD.SearchCurrentMapOnly>Искать только по текущей карте</TD.SearchCurrentMapOnly>
+	<!-- EN: Literally Everything -->
+	<TD.SearchListType.All>Буквально всё</TD.SearchListType.All>
+	<!-- EN: Buildings -->
+	<TD.SearchListType.Buildings>Здания</TD.SearchListType.Buildings>
+	<!-- EN: Everyone -->
+	<TD.SearchListType.Everyone>Все пешки</TD.SearchListType.Everyone>
+	<!-- EN: Filth In Home Area -->
+	<TD.SearchListType.FilthInHomeArea>Грязь в домашней зоне</TD.SearchListType.FilthInHomeArea>
+	<!-- EN: Haulables -->
+	<TD.SearchListType.Haulables>Перетаскиваемое</TD.SearchListType.Haulables>
+	<!-- EN: Inventory -->
+	<TD.SearchListType.Inventory>Инвентарь</TD.SearchListType.Inventory>
+	<!-- EN: Items -->
+	<TD.SearchListType.Items>Предметы</TD.SearchListType.Items>
+	<!-- EN: Junk -->
+	<TD.SearchListType.Junk>Хлам</TD.SearchListType.Junk>
+	<!-- EN: Mergables -->
+	<TD.SearchListType.Mergables>Складываемое</TD.SearchListType.Mergables>
+	<!-- EN: Natural -->
+	<TD.SearchListType.Natural>Природное</TD.SearchListType.Natural>
+	<!-- EN: Plants -->
+	<TD.SearchListType.Plants>Растения</TD.SearchListType.Plants>
+	<!-- EN: Everything -->
+	<TD.SearchListType.Selectable>Всё выбираемое</TD.SearchListType.Selectable>
+	<!-- EN: TDFindLib problem! Search "{0}" tried to load "{1}" filter named "{2}" but none could be found -->
+	<TD.SearchTriedToLoad>Проблема TD Find Lib! Поиск «{0}» пытался загрузить фильтр «{1}» с именем «{2}», но ничего не нашлось</TD.SearchTriedToLoad>
+	<!-- EN: Search "{0}" tried to load "{1}" filter named "{2}" on {3} but none could be found -->
+	<TD.SearchTriedToLoadOnMap>Поиск «{0}» пытался загрузить фильтр «{1}» с именем «{2}» на {3}, но ничего не нашлось</TD.SearchTriedToLoadOnMap>
+	<!-- EN: Searching: -->
+	<TD.Searching>Поиск:</TD.Searching>
+	<!-- EN: Seconds -->
+	<TD.Seconds>Секунды</TD.Seconds>
+	<!-- EN: Secure Prisoner -->
+	<TD.SecurePrisoner>Надёжный заключённый</TD.SecurePrisoner>
+	<!-- EN: Secure Slave -->
+	<TD.SecureSlave>Надёжный раб</TD.SecureSlave>
+	<!-- EN: Select All ( game allows up to {0} ) -->
+	<TD.SelectAllGameAllowsUpTo>Выбрать все (игра разрешает до {0})</TD.SelectAllGameAllowsUpTo>
+	<!-- EN: Set refresh period in ticks -->
+	<TD.SetRefreshPeriodInTicks>Задать период обновления в тиках</TD.SetRefreshPeriodInTicks>
+	<!-- EN: Settings: -->
+	<TD.Settings>Настройки:</TD.Settings>
+	<!-- EN: Setup Custom Query on startup -->
+	<TD.SetupCustomQueryOnStartup>Настраивать пользовательские запросы при запуске</TD.SetupCustomQueryOnStartup>
+	<!-- EN: Generating Custom Query Fields -->
+	<TD.SetupCustomQueryOnStartupLongEvent>Генерация полей пользовательского запроса</TD.SetupCustomQueryOnStartupLongEvent>
+	<!-- EN: Custom Queries require a lot of reflection, which takes a long time to generate on startup. -->
+	<TD.SetupCustomQueryOnStartupTooltip>Пользовательским запросам нужно много рефлексии, генерация которой при запуске занимает много времени.</TD.SetupCustomQueryOnStartupTooltip>
+	<!-- EN: Sickness -->
+	<TD.Sickness>Болезнь</TD.Sickness>
+	<!-- EN: Spoils -->
+	<TD.Spoils>Порча</TD.Spoils>
+	<!-- EN: Stop refreshing {0}? -->
+	<TD.StopRefresh0>Остановить обновление {0}?</TD.StopRefresh0>
+	<!-- EN: Stop this search from running (I trust you know what you're doing) -->
+	<TD.StopThisSearchFromRunningITrustYouKnowWhatYoureDoing>Остановить выполнение этого поиска (надеюсь, вы знаете, что делаете)</TD.StopThisSearchFromRunningITrustYouKnowWhatYoureDoing>
+	<!-- EN: Structures -->
+	<TD.Structures>Сооружения</TD.Structures>
+	<!-- EN: All -->
+	<TD.SubmatchType.All>Все</TD.SubmatchType.All>
+	<!-- EN: Any -->
+	<TD.SubmatchType.Any>Любой</TD.SubmatchType.Any>
+	<!-- EN: Has any -->
+	<TD.SubmatchType.Has>Есть любой</TD.SubmatchType.Has>
+	<!-- EN: TD Find Lib -->
+	<TD.TDFindLib>TD Find Lib</TD.TDFindLib>
+	<!-- EN: TD Find Lib: Search Library -->
+	<TD.TDFindLibSearchLibrary>TD Find Lib: библиотека поисков</TD.TDFindLibSearchLibrary>
+	<!-- EN: TD Find Library -->
+	<TD.TDFindLibrary>TD Find Library</TD.TDFindLibrary>
+	<!-- EN: The thing holding this -->
+	<TD.TheThingHoldingThis>Объект, удерживающий это</TD.TheThingHoldingThis>
+	<!-- EN: There are no options available (Perhaps you should hold shift when clicking to show all options) -->
+	<TD.ThereAreNoOptionsAvailablePerhapsYouShouldUncheckOnlyAvailableThings>Нет доступных вариантов (возможно, стоит снять отметку «показывать только доступное» при зажатом Shift, чтобы увидеть все варианты)</TD.ThereAreNoOptionsAvailablePerhapsYouShouldUncheckOnlyAvailableThings>
+	<!-- EN: Unknown Mod -->
+	<TD.UnknownModHediff>Неизвестный мод</TD.UnknownModHediff>
+	<!-- EN: Want royal-quality apparel -->
+	<TD.UnmetRequirementType.ApparelMinQualityNotMet>Нужна одежда королевского качества</TD.UnmetRequirementType.ApparelMinQualityNotMet>
+	<!-- EN: Want royal-specific apparel -->
+	<TD.UnmetRequirementType.ApparelRequirementNotMet>Нужна королевская одежда</TD.UnmetRequirementType.ApparelRequirementNotMet>
+	<!-- EN: View -->
+	<TD.View>Просмотр</TD.View>
+	<!-- EN: Open the Saved Search Library -->
+	<TD.ViewQuerySearchLibrary>Открыть библиотеку сохранённых поисков</TD.ViewQuerySearchLibrary>
+	<!-- EN: View this search -->
+	<TD.ViewThisSearch>Просмотреть этот поиск</TD.ViewThisSearch>
+	<!-- EN: Viewing -->
+	<TD.Viewing>Просмотр</TD.Viewing>
+	<!-- EN: Wants apparel for role -->
+	<TD.WantsApparelForRole>Хочет одежду для роли</TD.WantsApparelForRole>
+	<!-- EN: This Custom Filter is advanced, requiring knowledge of game code. It lets the search access any C# field or property to compare its value. Nearly everything is accessible, even mod content.  Now, I'm not providing a guide on how to navigate the game's code, because holy cow, is it too big to explain. In short, you should know what you're looking for instead of just browsing the endless possibilities. A lot of the options are simply not useful, and some are slow, and some are supposed to be hidden in-game. It's a thorough list, not filtered for ease of use. -->
+	<TD.WarnCustom>Этот пользовательский фильтр расширенный и требует знания кода игры. Он позволяет поиску обращаться к любому полю или свойству C#, чтобы сравнивать его значение. Доступно почти всё, даже содержимое модов. Я не буду давать руководство по навигации в коде игры, потому что, чёрт возьми, он слишком большой, чтобы объяснять. Коротко: вы должны знать, что ищете, а не просто листать бесконечные возможности. Многие варианты просто бесполезны, некоторые медленные, а некоторые вообще должны быть скрыты в игре. Это полный список, не отфильтрованный для удобства использования.</TD.WarnCustom>
+	<!-- EN: Look, the Custom Filter is advanced enough, but this is an extension method.  You should only use this if you know what the code does. Usually, Custom Filter only lets you access fields and properties - code that doesn't change anything. Extension methods might modify things. You don't want a search to modify things. So you should know what method you're using, and that it only accesses data. -->
+	<TD.WarnExtension>Слушайте, пользовательский фильтр и так достаточно сложен, а это метод-расширение. Использовать его стоит только если вы знаете, что делает код. Обычно пользовательский фильтр позволяет обращаться только к полям и свойствам — коду, который ничего не меняет. Методы-расширения могут что-то менять. Вам не нужно, чтобы поиск что-то менял. Поэтому вы должны знать, какой метод используете, и что он только читает данные.</TD.WarnExtension>
+	<!-- EN: Work Mechanoid -->
+	<TD.WorkMechanoid>Рабочий механоид</TD.WorkMechanoid>
+	<!-- EN: Years -->
+	<TD.Years>Годы</TD.Years>
+</LanguageData>
