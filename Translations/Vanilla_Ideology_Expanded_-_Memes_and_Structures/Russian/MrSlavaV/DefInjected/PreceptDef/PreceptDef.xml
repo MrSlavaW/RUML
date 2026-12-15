@@ -1,0 +1,723 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Changed ideoligion -->
+	<Apostasy_Despicable.comps.0.description>Сменил идеологию</Apostasy_Despicable.comps.0.description>
+	<!-- EN: Being coerced or otherwise manipulated into following a different belief is a despicable act.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<Apostasy_Despicable.description>Быть принуждённым или иным образом манипулируемым к следованию иному убеждению — презренный поступок.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</Apostasy_Despicable.description>
+	<!-- EN: despicable -->
+	<Apostasy_Despicable.label>презренно</Apostasy_Despicable.label>
+	<!-- EN: We should never allow ourselves to be recruited by another faction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VFEA_BeingRecruited_Forbidden.description>Мы никогда не должны позволять себе быть завербованными другой фракцией.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VFEA_BeingRecruited_Forbidden.description>
+	<!-- EN: forbidden -->
+	<VFEA_BeingRecruited_Forbidden.label>запрещено</VFEA_BeingRecruited_Forbidden.label>
+	<!-- EN: It is wrong to accept any outsiders into our ranks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VFEA_Recruiting_Forbidden.description>Неправильно принимать кого-либо из посторонних в свои ряды.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VFEA_Recruiting_Forbidden.description>
+	<!-- EN: forbidden -->
+	<VFEA_Recruiting_Forbidden.label>запрещено</VFEA_Recruiting_Forbidden.label>
+	<!-- EN: Missing alcohol (3 days) -->
+	<VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions>Нехватка алкоголя (3 дня)</VME_Alcohol_Demanded.comps.0.thoughtStageDescriptions>
+	<!-- EN: Inebriation is central to a good life.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Alcohol_Demanded.description>Опьянение — основа хорошей жизни.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Alcohol_Demanded.description>
+	<!-- EN: demanded -->
+	<VME_Alcohol_Demanded.label>требуется</VME_Alcohol_Demanded.label>
+	<!-- EN: Missing alcohol (3 days) -->
+	<VME_Alcohol_Desired.comps.0.thoughtStageDescriptions>Нехватка алкоголя (3 дня)</VME_Alcohol_Desired.comps.0.thoughtStageDescriptions>
+	<!-- EN: Drinking is just plain fun, though not in excess.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Alcohol_Desired.description>Пить просто весело, хотя и не чрезмерно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Alcohol_Desired.description>
+	<!-- EN: desired -->
+	<VME_Alcohol_Desired.label>желателен</VME_Alcohol_Desired.label>
+	<!-- EN: Consumed alcohol -->
+	<VME_Alcohol_MildAbstinence.comps.0.thoughtStageDescriptions>Употреблял алкоголь</VME_Alcohol_MildAbstinence.comps.0.thoughtStageDescriptions>
+	<!-- EN: Alcohol is okay when consumed in small dosages, but it is better to stay away from it as long as possible.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Alcohol_MildAbstinence.description>Алкоголь допустим в малых дозах, но лучше держаться от него подальше как можно дольше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Alcohol_MildAbstinence.description>
+	<!-- EN: mild abstinence -->
+	<VME_Alcohol_MildAbstinence.label>мягкое воздержание</VME_Alcohol_MildAbstinence.label>
+	<!-- EN: Through true anonymity we can achieve great things.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Anonymity_Required.description>Через истинную анонимность мы можем достичь великих дел.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Anonymity_Required.description>
+	<!-- EN: required -->
+	<VME_Anonymity_Required.label>требуется</VME_Anonymity_Required.label>
+	<!-- EN: We should not feel bound to our current ideology.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Apostasy_Accepted.description>Мы не должны чувствовать себя связанными нашей нынешней идеологией.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Apostasy_Accepted.description>
+	<!-- EN: accepted -->
+	<VME_Apostasy_Accepted.label>принимается</VME_Apostasy_Accepted.label>
+	<!-- EN: Auroras are a beautiful and divine phenomenon.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Aurora_Amazing.description>Полярные сияния — прекрасное и божественное явление.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Aurora_Amazing.description>
+	<!-- EN: amazing -->
+	<VME_Aurora_Amazing.label>великолепно</VME_Aurora_Amazing.label>
+	<!-- EN: Those blinding lights in the night sky give us nasty headaches.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Aurora_Despised.description>Эти ослепительные огни в ночном небе вызывают у нас неприятные головные боли.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Aurora_Despised.description>
+	<!-- EN: despised -->
+	<VME_Aurora_Despised.label>презираемо</VME_Aurora_Despised.label>
+	<!-- EN: Automation is despicable. Working by hand is true craftsmanship.  &lt;color=#E5E54C&gt;Stats:&lt;/color&gt;  - Electric work table speed: x50%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_AutomationEfficiency_Decreased.description>Автоматизация презренна. Ручная работа — истинное мастерство.  &lt;color=#E5E54C&gt;Характеристики:&lt;/color&gt;  — Скорость электрического рабочего стола: x50%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_AutomationEfficiency_Decreased.description>
+	<!-- EN: decreased -->
+	<VME_AutomationEfficiency_Decreased.label>понижена</VME_AutomationEfficiency_Decreased.label>
+	<!-- EN: We should embrace automation, working by hand is primitive.  &lt;color=#E5E54C&gt;Stats:&lt;/color&gt;  - Electric work table speed: x150%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_AutomationEfficiency_Increased.description>Мы должны принимать автоматизацию, ручная работа примитивна.  &lt;color=#E5E54C&gt;Характеристики:&lt;/color&gt;  — Скорость электрического рабочего стола: x150%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_AutomationEfficiency_Increased.description>
+	<!-- EN: increased -->
+	<VME_AutomationEfficiency_Increased.label>повышена</VME_AutomationEfficiency_Increased.label>
+	<!-- EN: Automated turret in colony -->
+	<VME_AutonomousWeapons_Accepted.comps.0.description>Автоматизированная турель в колонии</VME_AutonomousWeapons_Accepted.comps.0.description>
+	<!-- EN: Automated defenses are a good way to defend our colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_AutonomousWeapons_Accepted.description>Автоматизированная оборона — хороший способ защитить нашу колонию.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_AutonomousWeapons_Accepted.description>
+	<!-- EN: accepted -->
+	<VME_AutonomousWeapons_Accepted.label>принимается</VME_AutonomousWeapons_Accepted.label>
+	<!-- EN: Automated turret in colony -->
+	<VME_AutonomousWeapons_Exalted.comps.0.description>Автоматизированная турель в колонии</VME_AutonomousWeapons_Exalted.comps.0.description>
+	<!-- EN: Automated defenses are key to a proper defense of what is ours.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_AutonomousWeapons_Exalted.description>Автоматизированная оборона — ключ к надлежащей защите нашего.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_AutonomousWeapons_Exalted.description>
+	<!-- EN: exalted -->
+	<VME_AutonomousWeapons_Exalted.label>возвышено</VME_AutonomousWeapons_Exalted.label>
+	<!-- EN: Flesh should only be replaced by flesh, to replace a body with a machine is forbidden.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - This covers fleshcrafted limbs, natural limbs, mutant limbs from Anomaly, Vanilla Genetics Expanded implants and Alpha Animals "ocular" implants.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_BodyMod_OnlyBiological.description>Плоть должна заменяться только плотью, заменять тело машиной запрещено.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Это охватывает сотворённые из плоти конечности, естественные конечности, конечности мутантов из Anomaly, импланты Vanilla Genetics Expanded и «глазные» импланты Alpha Animals.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_BodyMod_OnlyBiological.description>
+	<!-- EN: only biological -->
+	<VME_BodyMod_OnlyBiological.label>только биологическое</VME_BodyMod_OnlyBiological.label>
+	<!-- EN: A huge ritual bonfire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_BonfirePrecept.description>Огромный ритуальный костёр.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_BonfirePrecept.description>
+	<!-- EN: bonfire -->
+	<VME_BonfirePrecept.label>костёр</VME_BonfirePrecept.label>
+	<!-- EN: A single legendary book -->
+	<VME_BookQuality_Desired.comps.0.thoughtStageDescriptions>Одна легендарная книга</VME_BookQuality_Desired.comps.0.thoughtStageDescriptions>
+	<!-- EN: There is nothing that would make us happier than acquiring legendary books for our colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_BookQuality_Desired.description>Ничто не сделает нас счастливее, чем приобретение легендарных книг для нашей колонии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_BookQuality_Desired.description>
+	<!-- EN: desired -->
+	<VME_BookQuality_Desired.label>желательно</VME_BookQuality_Desired.label>
+	<!-- EN: Reading is not something that can be rushed. It is important to spend a lot of time on each page, absorbing all the little details.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_BookReadingSpeed_Decreased.description>Чтение нельзя торопить. Важно проводить много времени на каждой странице, впитывая все мелкие детали.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_BookReadingSpeed_Decreased.description>
+	<!-- EN: decreased -->
+	<VME_BookReadingSpeed_Decreased.label>уменьшена</VME_BookReadingSpeed_Decreased.label>
+	<!-- EN: Books are an open window to a world filled with wonders, we will quickly read any texts we come across.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_BookReadingSpeed_Increased.description>Книги — открытое окно в мир, полный чудес, мы быстро читаем любые встречающиеся тексты.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_BookReadingSpeed_Increased.description>
+	<!-- EN: increased -->
+	<VME_BookReadingSpeed_Increased.label>увеличена</VME_BookReadingSpeed_Increased.label>
+	<!-- EN: A ceremonial suicide.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_CeremonialSuicidePrecept.description>Церемониальное самоубийство.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_CeremonialSuicidePrecept.description>
+	<!-- EN: ceremonial suicide -->
+	<VME_CeremonialSuicidePrecept.label>церемониальное самоубийство</VME_CeremonialSuicidePrecept.label>
+	<!-- EN: It is important to embrace the gifts of our dark god.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Corruption_Essential.description>Важно принимать дары нашего тёмного бога.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Corruption_Essential.description>
+	<!-- EN: essential -->
+	<VME_Corruption_Essential.label>необходимо</VME_Corruption_Essential.label>
+	<!-- EN: We don't care about artisanal work. Why create something when you can buy it or steal it from others?  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Decreases quality of items created on a worktable by 1, down to Awful.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_CraftingQuality_Decreased.description>Мы не заботимся о ремесленной работе. Зачем создавать что-то, когда можно купить это или украсть у других?  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Понижает качество предметов, созданных на рабочем столе, на 1, вплоть до Ужасного.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_CraftingQuality_Decreased.description>
+	<!-- EN: decreased -->
+	<VME_CraftingQuality_Decreased.label>понижено</VME_CraftingQuality_Decreased.label>
+	<!-- EN: We pride ourselves in our work, and take no shortcuts in achieving perfection.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Increases quality of items created on a worktable by 1, up to Legendary.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_CraftingQuality_Increased.description>Мы гордимся своей работой и не идём на ухищрения в достижении совершенства.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Повышает качество предметов, созданных на рабочем столе, на 1, вплоть до Легендарного.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_CraftingQuality_Increased.description>
+	<!-- EN: increased -->
+	<VME_CraftingQuality_Increased.label>повышено</VME_CraftingQuality_Increased.label>
+	<!-- EN: Manual labour is our expertise and we enjoy engaging in it.  &lt;color=#E5E54C&gt;Stats:&lt;/color&gt;  - Non-electric work table speed: x125%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_CraftingSpeed_FasterForManual.description>Ручной труд — наша экспертиза, и мы с удовольствием им занимаемся.  &lt;color=#E5E54C&gt;Характеристики:&lt;/color&gt;  — Скорость неэлектрического рабочего стола: x125%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_CraftingSpeed_FasterForManual.description>
+	<!-- EN: faster for manual -->
+	<VME_CraftingSpeed_FasterForManual.label>быстрее для ручного</VME_CraftingSpeed_FasterForManual.label>
+	<!-- EN: A craftmaster must never rush, lest the quality of the product suffer.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_CraftingSpeed_Slower.description>Мастер-ремесленник никогда не должен торопиться, иначе качество изделия пострадает.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_CraftingSpeed_Slower.description>
+	<!-- EN: slower -->
+	<VME_CraftingSpeed_Slower.label>медленнее</VME_CraftingSpeed_Slower.label>
+	<!-- EN: We should not waste our precious lives toiling away in mindless manual labour.  &lt;color=#E5E54C&gt;Stats:&lt;/color&gt;  - Non-electric work table speed: x75%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_CraftingSpeed_SlowerForManual.description>Мы не должны тратить драгоценные жизни на бессмысленный ручной труд.  &lt;color=#E5E54C&gt;Характеристики:&lt;/color&gt;  — Скорость неэлектрического рабочего стола: x75%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_CraftingSpeed_SlowerForManual.description>
+	<!-- EN: slower for manual -->
+	<VME_CraftingSpeed_SlowerForManual.label>медленнее для ручного</VME_CraftingSpeed_SlowerForManual.label>
+	<!-- EN: Darklight is an unnatural and cheap imitation of true light, and should be avoided.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Darklight_NormalPreferred.description>Тёмный свет — неестественная и дешёвая имитация настоящего света, и его следует избегать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Darklight_NormalPreferred.description>
+	<!-- EN: normal preferred -->
+	<VME_Darklight_NormalPreferred.label>обычно предпочтительно</VME_Darklight_NormalPreferred.label>
+	<!-- EN: Beyond being difficult to fight in, bloodshed should never take place in darkness.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_DarknessCombat_Despised.description>Помимо того, что в темноте трудно сражаться, кровопролитие никогда не должно происходить во тьме.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_DarknessCombat_Despised.description>
+	<!-- EN: despised -->
+	<VME_DarknessCombat_Despised.label>презираемо</VME_DarknessCombat_Despised.label>
+	<!-- EN: Death is inevitable, it is best not to mourn losses of life.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Colonists won't get any mood effects for losing other colonists.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Death_DontCare.description>Смерть неизбежна, лучше не скорбеть о потерях жизни.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Колонисты не получат никаких эффектов настроения за потерю других колонистов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Death_DontCare.description>
+	<!-- EN: don't care -->
+	<VME_Death_DontCare.label>безразлично</VME_Death_DontCare.label>
+	<!-- EN: Death is inevitable, an incredibly sad fact of life.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Death_Normal.description>Смерть неизбежна, невероятно печальный факт жизни.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Death_Normal.description>
+	<!-- EN: normal -->
+	<VME_Death_Normal.label>обычно</VME_Death_Normal.label>
+	<!-- EN: Death is inevitable, but we prefer not to dwell on it and not be reminded of its reality as much as possible.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Death_Troubling.description>Смерть неизбежна, но мы предпочитаем не задерживаться на ней и как можно меньше напоминать себе о её реальности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Death_Troubling.description>
+	<!-- EN: troubling -->
+	<VME_Death_Troubling.label>тревожно</VME_Death_Troubling.label>
+	<!-- EN: Suffering a setback on the battlefield is an insult to body, mind, and spirit.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - A colonist that is downed in combat by a humanlike enemy twice in less than 30 days will start requiring a ceremonial suicide ritual to cleanse his dishonor. Mechanoids and animals don't count for this.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Defeat_Dishonorable.description>Неудача на поле боя — оскорбление тела, ума и духа.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Колонист, дважды за менее чем 30 дней выведенный из строя в бою гуманоидным врагом, начнёт нуждаться в церемониальном ритуале самоубийства, чтобы смыть свой позор. Механоиды и животные в этом не учитываются.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Defeat_Dishonorable.description>
+	<!-- EN: dishonorable -->
+	<VME_Defeat_Dishonorable.label>бесчестно</VME_Defeat_Dishonorable.label>
+	<!-- EN: A divination ritual.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_DivineStarsPrecept.description>Ритуал гадания.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_DivineStarsPrecept.description>
+	<!-- EN: divine the stars -->
+	<VME_DivineStarsPrecept.label>божественные звёзды</VME_DivineStarsPrecept.label>
+	<!-- EN: We'd rather not do cleaning and hauling tasks, as they are incredibly exhausting, but they are necessary.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_DumbLabor_Disliked.description>Мы предпочли бы не выполнять задачи по уборке и переноске, поскольку они невероятно изнурительны, но они необходимы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_DumbLabor_Disliked.description>
+	<!-- EN: disliked -->
+	<VME_DumbLabor_Disliked.label>не нравится</VME_DumbLabor_Disliked.label>
+	<!-- EN: A day of hard work cleaning or hauling is to be respected.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_DumbLabor_Exalted.description>День тяжёлой работы по уборке или переноске следует уважать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_DumbLabor_Exalted.description>
+	<!-- EN: exalted -->
+	<VME_DumbLabor_Exalted.label>возвышен</VME_DumbLabor_Exalted.label>
+	<!-- EN: We should not suffer the the dishonor of dumb labor.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Leader and Moralist roles will be incapable of Dumb Labor.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_DumbLabor_Horrible.description>Мы не должны терпеть позор чёрного труда.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Роли Лидера и Моралиста будут не способны к чёрному труду.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_DumbLabor_Horrible.description>
+	<!-- EN: horrible -->
+	<VME_DumbLabor_Horrible.label>ужасно</VME_DumbLabor_Horrible.label>
+	<!-- EN: Dumb tasks are necessary. That's all there is to it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_DumbLabor_Indifferent.description>Чёрные задачи необходимы. Вот и всё.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_DumbLabor_Indifferent.description>
+	<!-- EN: indifferent -->
+	<VME_DumbLabor_Indifferent.label>безразлично</VME_DumbLabor_Indifferent.label>
+	<!-- EN: Hard work is good for your body and for your mind.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_DumbLabor_Liked.description>Тяжёлая работа полезна для вашего тела и ума.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_DumbLabor_Liked.description>
+	<!-- EN: liked -->
+	<VME_DumbLabor_Liked.label>нравится</VME_DumbLabor_Liked.label>
+	<!-- EN: Eclipses are scary, surely a sign of worse things to come.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Eclipse_Despised.description>Затмения страшны, наверняка знак худшего, что грядёт.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Eclipse_Despised.description>
+	<!-- EN: despised -->
+	<VME_Eclipse_Despised.label>презираемо</VME_Eclipse_Despised.label>
+	<!-- EN: Elder (more than 65 years) -->
+	<VME_Elders_Despised.comps.0.thoughtStageDescriptions>Старейшина (старше 65 лет)</VME_Elders_Despised.comps.0.thoughtStageDescriptions>
+	<!-- EN: What is this, a retirement home?  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Elders_Despised.description>Что это, дом престарелых?  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Elders_Despised.description>
+	<!-- EN: despised -->
+	<VME_Elders_Despised.label>презираемо</VME_Elders_Despised.label>
+	<!-- EN: Elder (more than 65 years) -->
+	<VME_Elders_Holy.comps.0.thoughtStageDescriptions>Старейшина (старше 65 лет)</VME_Elders_Holy.comps.0.thoughtStageDescriptions>
+	<!-- EN: Our elders are to be respected and revered, and never shall we expect them to do hard work.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Colonists older than 65 will not do dumb labor.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Elders_Holy.description>Наших старейшин следует уважать и почитать, и мы никогда не должны ожидать, что они будут выполнять тяжёлую работу.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Колонисты старше 65 лет не будут выполнять чёрный труд.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Elders_Holy.description>
+	<!-- EN: holy -->
+	<VME_Elders_Holy.label>свято</VME_Elders_Holy.label>
+	<!-- EN: Elder (more than 65 years) -->
+	<VME_Elders_Respected.comps.0.thoughtStageDescriptions>Старейшина (старше 65 лет)</VME_Elders_Respected.comps.0.thoughtStageDescriptions>
+	<!-- EN: Our elders are to be respected.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Elders_Respected.description>Наших старейшин следует уважать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Elders_Respected.description>
+	<!-- EN: respected -->
+	<VME_Elders_Respected.label>уважаемо</VME_Elders_Respected.label>
+	<!-- EN: It's important to live good life on the rimworlds and relax from time to time.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Expectations increased by 1 for everyone in the colony, except elite and supreme, which are unaffected for balance reasons.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Expectations_High.description>Важно хорошо жить на окраинных мирах и время от времени расслабляться.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Ожидания повышены на 1 для всех в колонии, кроме элиты и высшей, на которые баланс не влияет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Expectations_High.description>
+	<!-- EN: high -->
+	<VME_Expectations_High.label>высокие</VME_Expectations_High.label>
+	<!-- EN: The rimworlds are inhospitable. We shouldn't expect comfortable lives.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Expectations lowered by 1 for everyone in the colony, except elite and supreme, which are unaffected for balance reasons.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Expectations_Low.description>Окраинные миры негостеприимны. Не следует ожидать комфортной жизни.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Ожидания понижены на 1 для всех в колонии, кроме элиты и высшей, на которые баланс не влияет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Expectations_Low.description>
+	<!-- EN: low -->
+	<VME_Expectations_Low.label>низкие</VME_Expectations_Low.label>
+	<!-- EN: Woodcutting is so important that we do it with great focus and respect, and we get more resources because of that.  &lt;color=#E5E54C&gt;Stats:&lt;/color&gt;  - Farming yield: +10%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_FarmingYield_High.description>Рубка леса так важна, что мы делаем её с большим сосредоточием и уважением, и потому получаем больше ресурсов.  &lt;color=#E5E54C&gt;Характеристики:&lt;/color&gt;  — Урожайность: +10%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_FarmingYield_High.description>
+	<!-- EN: high -->
+	<VME_FarmingYield_High.label>высокая</VME_FarmingYield_High.label>
+	<!-- EN: No fires nearby -->
+	<VME_Fire_Desired.comps.0.thoughtStageDescriptions>Нет огней поблизости</VME_Fire_Desired.comps.0.thoughtStageDescriptions>
+	<!-- EN: Flame is an awesome sight to behold.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Colonists get moods bonuses depending on the number of active fires on the map. Campfires, torches, other vanilla fire sources and Stone Campfires from Vanilla Furniture Expanded - Core also count.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Fire_Desired.description>Пламя — потрясающее зрелище.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Колонисты получают бонусы к настроению в зависимости от числа активных огней на карте. Костры, факелы, другие ванильные источники огня и Каменные костры из Vanilla Furniture Expanded - Core также учитываются.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Fire_Desired.description>
+	<!-- EN: desired -->
+	<VME_Fire_Desired.label>желателен</VME_Fire_Desired.label>
+	<!-- EN: No fires nearby -->
+	<VME_Fire_Despised.comps.0.thoughtStageDescriptions>Нет огней поблизости</VME_Fire_Despised.comps.0.thoughtStageDescriptions>
+	<!-- EN: There is nothing as dangerous as an out of control fire. Fires should be prevented by any means necessary.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Colonists get negative moods depending on the number of active fires on the map. Campfires, torches, other vanilla fire sources and Stone Campfires from Vanilla Furniture Expanded - Core also count.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Fire_Despised.description>Нет ничего опаснее неконтролируемого огня. Огни следует предотвращать любыми необходимыми средствами.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Колонисты получают штраф к настроению в зависимости от числа активных огней на карте. Костры, факелы, другие ванильные источники огня и Каменные костры из Vanilla Furniture Expanded - Core также учитываются.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Fire_Despised.description>
+	<!-- EN: despised -->
+	<VME_Fire_Despised.label>презираемо</VME_Fire_Despised.label>
+	<!-- EN: To snuff an open flame is a disgusting act.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Firefighting_Abhorrent.description>Гасить открытое пламя — отвратительное деяние.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Firefighting_Abhorrent.description>
+	<!-- EN: abhorrent -->
+	<VME_Firefighting_Abhorrent.label>отвратительно</VME_Firefighting_Abhorrent.label>
+	<!-- EN: There is nothing more exhilarating than extinguishing a dangerous fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Firefighting_Preferred.description>Нет ничего более захватывающего, чем тушить опасный пожар.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Firefighting_Preferred.description>
+	<!-- EN: preferred -->
+	<VME_Firefighting_Preferred.label>предпочтительно</VME_Firefighting_Preferred.label>
+	<!-- EN: Our adoration for the water and all life within has led us to employ new and subtle techniques for catching as many fish as possible.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Adept fishermen will be able to catch additional fish from fishing zones. These "adept fish" will be caught 20% of the time in a stack of 10, increasing the overall yield of fishing.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Fishing_Adept.description>Наше поклонение воде и всей жизни в ней привело нас к применению новых и тонких техник ловли как можно большего количества рыбы.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Умелые рыбаки смогут вылавливать дополнительную рыбу из рыболовных зон. Эта «умёлая рыба» будет вылавливаться в 20% случаев стопкой по 10, увеличивая общий выход рыбалки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Fishing_Adept.description>
+	<!-- EN: adept -->
+	<VME_Fishing_Adept.label>умелый</VME_Fishing_Adept.label>
+	<!-- EN: Fungus goes well with lasagna.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_FungusEating_DontCare.description>Гриб хорошо сочетается с лазаньей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_FungusEating_DontCare.description>
+	<!-- EN: don't care -->
+	<VME_FungusEating_DontCare.label>безразлично</VME_FungusEating_DontCare.label>
+	<!-- EN: Need hospital -->
+	<VME_Hospital_Required.comps.0.thoughtStageDescriptions>Нужна больница</VME_Hospital_Required.comps.0.thoughtStageDescriptions>
+	<!-- EN: A clean hospital is essential for the long-term health of any community.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Colonists gets mood penalties / bonuses depending on size of hospital rooms found in the map. Only hospital rooms with an impressiveness of "decent" or higher will count for this calculation. Hospitals will need to be clean or colonists will complain too!  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Hospital_Required.description>Чистая больница необходима для долгосрочного здоровья любого сообщества.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Колонисты получают штрафы/бонусы к настроению в зависимости от размера больничных помещений на карте. Для этого расчёта учитываются только больничные помещения с впечатляемостью «приличная» или выше. Больницы должны быть чистыми, иначе колонисты будут жаловаться!  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Hospital_Required.description>
+	<!-- EN: required -->
+	<VME_Hospital_Required.label>требуется</VME_Hospital_Required.label>
+	<!-- EN: A brave and ruthless military tactician who specializes in leading by means of fear and threats. Capable of executing insubordinate pawns in order to motivate the rest.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_Commissar.description>Храбрый и безжалостный военный тактик, специализирующийся на руководстве через страх и угрозы. Способен казнить непокорных пешек, чтобы мотивировать остальных.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_Commissar.description>
+	<!-- EN: commissar -->
+	<VME_IdeoRole_Commissar.label>комиссар</VME_IdeoRole_Commissar.label>
+	<!-- EN: A keeper of sacred flame whose primary job is to control pyres, bonfires, and kilns. Respected unanimously by their disciples, they have no qualms extinguishing fires and followers will respect their decisions to do so. All Firekeepers possess the ability to ignite flame sources and cause an explosion.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_FireKeeper.description>Хранитель священного пламени, чья основная работа — контролировать костры, пожары и печи для обжига. Единогласно уважаемые своими учениками, они без колебаний тушат пожары, и последователи будут уважать их решения делать это. Все Хранители Огня обладают способностью воспламенять источники огня и вызывать взрыв.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_FireKeeper.description>
+	<!-- EN: fire keeper -->
+	<VME_IdeoRole_FireKeeper.label>хранитель огня</VME_IdeoRole_FireKeeper.label>
+	<!-- EN: A veritable anatomical expert capable of excising organs from recently deceased cadavers. Because of organ damage and decay only between one and three organs will be harvested at random and the rest of the corpse will be reduced to meat.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_Fleshcrafter.description>Настоящий анатомический эксперт, способный извлекать органы из недавно умерших трупов. Из-за повреждений органов и разложения будет извлечено случайным образом от одного до трёх органов, а остаток трупа превратится в мясо.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_Fleshcrafter.description>
+	<!-- EN: fleshcrafter -->
+	<VME_IdeoRole_Fleshcrafter.label>сотворяющий из плоти</VME_IdeoRole_Fleshcrafter.label>
+	<!-- EN: A talented tamer of insectoids. Through study or natural talent these leaders are capable of immediately understanding and controlling insectoid creatures, however, as a sacred bond they are not allowed to partake in any other kinds of work. Insectoid herders can erect insectoid hives as part of a short ritual.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_InsectoidHerder.description>Талантливый укротитель насекомоподобных. Благодаря учёбе или природному таланту эти лидеры способны немедленно понимать и контролировать насекомоподобных существ, однако, как священная связь, им не разрешено заниматься любой другой работой. Пастухи насекомоподобных могут возводить насекомоподобные ульи в рамках короткого ритуала.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_InsectoidHerder.description>
+	<!-- EN: insectoid herder -->
+	<VME_IdeoRole_InsectoidHerder.label>пастух насекомоподобных</VME_IdeoRole_InsectoidHerder.label>
+	<!-- EN: A leader who holds the group together and represents your faction in diplomatic interactions.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_LeaderSecond.description>Лидер, который удерживает группу вместе и представляет вашу фракцию в дипломатических взаимодействиях.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_LeaderSecond.description>
+	<!-- EN: second triumvir -->
+	<VME_IdeoRole_LeaderSecond.label>второй триумвир</VME_IdeoRole_LeaderSecond.label>
+	<!-- EN: A leader who holds the group together and represents your faction in diplomatic interactions.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_LeaderThird.description>Лидер, который удерживает группу вместе и представляет вашу фракцию в дипломатических взаимодействиях.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_LeaderThird.description>
+	<!-- EN: third triumvir -->
+	<VME_IdeoRole_LeaderThird.label>третий триумвир</VME_IdeoRole_LeaderThird.label>
+	<!-- EN: A management specialist, Majordomo is the steward of nobility and overseer of estates. They wield authority to organize, manage, and ensure the seamless operation of every aspect of aristocratic life, but are unable to hold titles themselves. They possess an ability to inspire everyone around them to go an extra mile, at the cost of greatly lowering their recreation.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Gains recreation from any work.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_Majordomo.description>Специалист по управлению, Мажордом — управляющий знати и надзиратель имений. Он обладает властью организовывать, управлять и обеспечивать бесперебойную работу каждого аспекта аристократической жизни, но сам не может иметь титулов. Он обладает способностью вдохновлять всех вокруг на лишнюю милю, ценой сильного снижения их отдыха.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Получает отдых от любой работы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_Majordomo.description>
+	<!-- EN: majordomo -->
+	<VME_IdeoRole_Majordomo.label>мажордом</VME_IdeoRole_Majordomo.label>
+	<!-- EN: A brilliant engineer capable of assembling mechanoid effigies. Unlike their lazy counterparts, Mechackers are willing to do all work types. All Mechackers possess the ability to overload and detonate turrets or hostile mechanoids, causing an explosion.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_Mechacker.description>Блестящий инженер, способный собирать механоидные чучела. В отличие от своих ленивых собратьев, Меха-взломщики готовы выполнять все виды работ. Все Меха-взломщики обладают способностью перегружать и взрывать турели или враждебных механоидов, вызывая взрыв.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_Mechacker.description>
+	<!-- EN: mechacker -->
+	<VME_IdeoRole_Mechacker.label>меха-взломщик</VME_IdeoRole_Mechacker.label>
+	<!-- EN: A welcoming and charismatic, though somewhat cutthroat trader, specializes in establishing mercantile routes with other colonies. Can signal for a random friendly faction trade caravan to make a detour directly to the colony every 5 days. Also receives a small bonus to trading prices through sheer charisma.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_Merchant.description>Приветливый и харизматичный, хотя несколько беспощадный торговец, специализируется на установлении торговых маршрутов с другими колониями. Может сигнализировать случайному дружественному фракционному торговому каравану сделать крюк прямо к колонии каждые 5 дней. Также получает небольшой бонус к торговым ценам благодаря чистой харизме.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_Merchant.description>
+	<!-- EN: merchant -->
+	<VME_IdeoRole_Merchant.label>торговец</VME_IdeoRole_Merchant.label>
+	<!-- EN: A dedicated medical professional able to tend to wounds with surgical precision. Possesses the unique ability to hyperfocus on their doctoring patients in times of mass trauma, temporarily suppressing their needs for rest, recreation, or hunger.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_Nurse.description>Преданный медицинский работник, способный обрабатывать раны с хирургической точностью. Обладает уникальной способностью гиперфокусироваться на своих пациентах во времена массовой травмы, временно подавляя свои потребности в отдыхе, развлечениях или еде.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_Nurse.description>
+	<!-- EN: nurse -->
+	<VME_IdeoRole_Nurse.label>сиделка</VME_IdeoRole_Nurse.label>
+	<!-- EN: A most jovial hooligan incapable of understanding that not all times can be party time. A party leader is able to throw an amazing party at any time. However, they will find themselves needing about twice the recreation time as the normal person to be happy on a day-to-day basis.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_PartyHost.description>Самый весёлый хулиган, неспособный понять, что не каждое время может быть временем вечеринки. Ведущий вечеринки способен устраивать удивительную вечеринку в любое время. Однако ему потребуется примерно вдвое больше времени отдыха, чем обычному человеку, чтобы быть счастливым изо дня в день.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_PartyHost.description>
+	<!-- EN: party host -->
+	<VME_IdeoRole_PartyHost.label>ведущий вечеринок</VME_IdeoRole_PartyHost.label>
+	<!-- EN: A talented and epicurious provisioner of all things sweet. Capable of deftly altering any variety of meal into a most tantalizing dessert. Remarkably swift at cooking regardless of meal type.  &lt;color=#E5E54C&gt;Stats:&lt;/color&gt;  - The pâtissier receives a +20% Cooking speed bonus.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IdeoRole_Patissier.description>Талантливый и любознательный поставщик всего сладкого. Способен ловко превращать любое блюдо в самый соблазнительный десерт. Замечательно быстр в готовке независимо от типа блюда.  &lt;color=#E5E54C&gt;Характеристики:&lt;/color&gt;  — Кондитер получает бонус +20% к скорости готовки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IdeoRole_Patissier.description>
+	<!-- EN: pâtissier -->
+	<VME_IdeoRole_Patissier.label>кондитер</VME_IdeoRole_Patissier.label>
+	<!-- EN: To be sick is to be blessed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Illness_Exalted.description>Быть больным — значит быть благословенным.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Illness_Exalted.description>
+	<!-- EN: exalted -->
+	<VME_Illness_Exalted.label>возвышено</VME_Illness_Exalted.label>
+	<!-- EN: Illness is just another fact of life.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Illness_Indifferent.description>Болезнь — просто ещё один факт жизни.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Illness_Indifferent.description>
+	<!-- EN: indifferent -->
+	<VME_Illness_Indifferent.label>безразлично</VME_Illness_Indifferent.label>
+	<!-- EN: Being sick gives you an excuse to lie down and work less.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Illness_Preferred.description>Быть больным — повод лечь и меньше работать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Illness_Preferred.description>
+	<!-- EN: preferred -->
+	<VME_Illness_Preferred.label>предпочтительно</VME_Illness_Preferred.label>
+	<!-- EN: Plague, suffering, pain, these can all be overcome.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Immunity_Enhanced.description>Чума, страдание, боль — всё это можно преодолеть.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Immunity_Enhanced.description>
+	<!-- EN: enhanced -->
+	<VME_Immunity_Enhanced.label>усилен</VME_Immunity_Enhanced.label>
+	<!-- EN: An incantation. A dark chant to appease the eldritch entities that defy all natural laws.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IncantationPrecept.description>Заклинание. Тёмное песнопение, чтобы умилостивить эльдричские сущности, отрицающие все естественные законы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IncantationPrecept.description>
+	<!-- EN: incantation -->
+	<VME_IncantationPrecept.label>заклинание</VME_IncantationPrecept.label>
+	<!-- EN: Insect jelly is disgusting.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_InsectJellyEaten_Despised.description>Инсектое желе отвратительно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_InsectJellyEaten_Despised.description>
+	<!-- EN: despised -->
+	<VME_InsectJellyEaten_Despised.label>презираемо</VME_InsectJellyEaten_Despised.label>
+	<!-- EN: Insect jelly is divine ambrosia, a gift from perfect creatures.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_InsectJellyEaten_Loved_Classic.description>Инсектое желе — божественная амброзия, дар совершенных созданий.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_InsectJellyEaten_Loved_Classic.description>
+	<!-- EN: loved -->
+	<VME_InsectJellyEaten_Loved_Classic.label>любимо</VME_InsectJellyEaten_Loved_Classic.label>
+	<!-- EN: Insect jelly is smooth, rich and nourishing.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_InsectJellyEaten_Neutral_Classic.description>Инсектое желе гладкое, насыщенное и питательное.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_InsectJellyEaten_Neutral_Classic.description>
+	<!-- EN: neutral -->
+	<VME_InsectJellyEaten_Neutral_Classic.label>нейтрально</VME_InsectJellyEaten_Neutral_Classic.label>
+	<!-- EN: Insect meat is just another type of meat.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_InsectMeatEating_DontCare.description>Мясо насекомых — просто ещё один вид мяса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_InsectMeatEating_DontCare.description>
+	<!-- EN: don't care -->
+	<VME_InsectMeatEating_DontCare.label>безразлично</VME_InsectMeatEating_DontCare.label>
+	<!-- EN: Eating the flesh of insects is vile and disgusting.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_InsectMeatEating_Sacrilegious.description>Есть плоть насекомых подло и отвратительно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_InsectMeatEating_Sacrilegious.description>
+	<!-- EN: abhorrent -->
+	<VME_InsectMeatEating_Sacrilegious.label>отвратительно</VME_InsectMeatEating_Sacrilegious.label>
+	<!-- EN: An insectoid hymn. The ritual will refresh the cooldown of the insectoid herder's "Construct a Nest" ability. If the ritual gets the best possible result it will make any insectoids currently assaulting the colony flee. Except the Black HIve, those want your blood.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_InsectoidHymnPrecept.description>Гимн насекомоподобных. Ритуал обновит перезарядку способности пастуха насекомоподобных «Построить гнездо». Если ритуал получит наилучший возможный результат, он заставит всех насекомоподобных, штурмующих колонию, бежать. Кроме Чёрного Улья, те жаждут вашей крови.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_InsectoidHymnPrecept.description>
+	<!-- EN: insectoid hymn -->
+	<VME_InsectoidHymnPrecept.label>гимн насекомоподобных</VME_InsectoidHymnPrecept.label>
+	<!-- EN: Insects are our enemies, a plague that deserves to be exterminated.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Insectoids_Despised.description>Насекомые — наши враги, чума, заслуживающая истребления.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Insectoids_Despised.description>
+	<!-- EN: despised -->
+	<VME_Insectoids_Despised.label>презираемо</VME_Insectoids_Despised.label>
+	<!-- EN: Insects are not our enemies, only misunderstood.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Insectoids_Exalted.description>Насекомые — не наши враги, их просто неправильно поняли.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Insectoids_Exalted.description>
+	<!-- EN: exalted -->
+	<VME_Insectoids_Exalted.label>возвышено</VME_Insectoids_Exalted.label>
+	<!-- EN: To throw away that which could be reused is utterly wasteful, everything can be repurposed.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Deconstructing a building returns 100% of its original materials. This also applies to destroying a building (as long as the building produces resources when destroyed), and when failing to construct it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_JunkDeconstructionYield_High.description>Выбрасывать то, что можно использовать повторно, совершенно расточительно, всё можно перепрофилировать.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Разборка строения возвращает 100% его исходных материалов. Это также относится к уничтожению строения (пока строение даёт ресурсы при уничтожении) и к неудавшемуся строительству.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_JunkDeconstructionYield_High.description>
+	<!-- EN: high -->
+	<VME_JunkDeconstructionYield_High.label>высокий</VME_JunkDeconstructionYield_High.label>
+	<!-- EN: No junk -->
+	<VME_Junk_Beautiful.comps.0.thoughtStageDescriptions>Нет хлама</VME_Junk_Beautiful.comps.0.thoughtStageDescriptions>
+	<!-- EN: It's wonderful to live surrounded by things discarded by others.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Ancient junk buildings can be uninstalled and placed again as needed.  - Colonists get mood penalties / bonuses depending on amount of ancient junk buildings in a 20 tiles radius around them. Effect checks approximately once every 5 hours.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Junk_Beautiful.description>Замечательно жить в окружении вещей, выброшенных другими.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Древние строения из хлама можно демонтировать и устанавливать заново по мере необходимости.  — Колонисты получают штрафы/бонусы к настроению в зависимости от количества древних строений из хлама в радиусе 20 клеток вокруг них. Эффект проверяется примерно раз в 5 часов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Junk_Beautiful.description>
+	<!-- EN: beautiful -->
+	<VME_Junk_Beautiful.label>прекрасно</VME_Junk_Beautiful.label>
+	<!-- EN: No junk -->
+	<VME_Junk_Preferred.comps.0.thoughtStageDescriptions>Нет хлама</VME_Junk_Preferred.comps.0.thoughtStageDescriptions>
+	<!-- EN: Ancient junk reminds us of the tribulations of our forefathers, subject to the eternal struggle of humanity among the stars. We can learn a great deal from studying this discarded tech.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Ancient junk buildings can be uninstalled and placed again as needed.  - Colonists get moderate mood penalties / bonuses depending on amount of ancient junk buildings in a 20 tiles radius around them. Effect checks approximately once every 5 hours.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Junk_Preferred.description>Древний хлам напоминает нам о невзгодах наших предков, подверженных вечной борьбе человечества среди звёзд. Мы можем многому научиться, изучая эту выброшенную технологию.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Древние строения из хлама можно демонтировать и устанавливать заново по мере необходимости.  — Колонисты получают умеренные штрафы/бонусы к настроению в зависимости от количества древних строений из хлама в радиусе 20 клеток вокруг них. Эффект проверяется примерно раз в 5 часов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Junk_Preferred.description>
+	<!-- EN: preferred -->
+	<VME_Junk_Preferred.label>предпочтительно</VME_Junk_Preferred.label>
+	<!-- EN: Watching a person burn to death is horrible.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_KillingWithFire_Abhorrent.description>Наблюдать, как человек сгорает до смерти, ужасно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_KillingWithFire_Abhorrent.description>
+	<!-- EN: abhorrent -->
+	<VME_KillingWithFire_Abhorrent.label>отвратительно</VME_KillingWithFire_Abhorrent.label>
+	<!-- EN: Enemies should be burnt to death.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_KillingWithFire_Preferred.description>Врагов следует сжигать до смерти.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_KillingWithFire_Preferred.description>
+	<!-- EN: preferred -->
+	<VME_KillingWithFire_Preferred.label>предпочтительно</VME_KillingWithFire_Preferred.label>
+	<!-- EN: The leader tries to persuade someone into joining your ideoligion.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_LeaderConversion.description>Лидер пытается убедить кого-то присоединиться к вашей идеологии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_LeaderConversion.description>
+	<!-- EN: conversion ritual (leader) -->
+	<VME_LeaderConversion.label>ритуал обращения (лидер)</VME_LeaderConversion.label>
+	<!-- EN: Our most skilled artisan is our leader.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - The leader role will periodically be forced upon the highest level crafter in the colony (this will only work if the ideology is the primary one).  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Leader_BestCrafter.description>Наш самый искусный мастер — наш лидер.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Роль лидера будет периодически принудительно назначаться ремесленнику наивысшего уровня в колонии (это сработает только если идеология является основной).  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Leader_BestCrafter.description>
+	<!-- EN: best crafter -->
+	<VME_Leader_BestCrafter.label>лучший ремесленник</VME_Leader_BestCrafter.label>
+	<!-- EN: Our most talented fighter will be our leader.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Leader_BestFighter.description>Наш самый талантливый боец будет нашим лидером.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Leader_BestFighter.description>
+	<!-- EN: best fighter -->
+	<VME_Leader_BestFighter.label>лучший боец</VME_Leader_BestFighter.label>
+	<!-- EN: We will only be led by one who’s proven themselves to be our most powerful psyker among us.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - The leader role will periodically be forced upon the highest level psycaster in the colony (this will only work if the ideology is the primary one). Leader role will be assigned to the last pawn who achieved highest psylink level in your colony. Even if the current leader has the same level.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Leader_BestPsycaster.description>Нас должен вести только тот, кто доказал, что он наш самый могущественный псайкер.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Роль лидера будет периодически принудительно назначаться псайкеру наивысшего уровня в колонии (это сработает только если идеология является основной). Роль лидера будет назначена последней пешке, достигшей наивысшего уровня псилинка в вашей колонии. Даже если текущий лидер имеет тот же уровень.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Leader_BestPsycaster.description>
+	<!-- EN: best psycaster -->
+	<VME_Leader_BestPsycaster.label>лучший псайкер</VME_Leader_BestPsycaster.label>
+	<!-- EN: Supreme god emperor (certainty above 75%) -->
+	<VME_Leader_Godlike.comps.0.thoughtStageDescriptions>Верховный бог-император (уверенность выше 75%)</VME_Leader_Godlike.comps.0.thoughtStageDescriptions>
+	<!-- EN: Our leader should be exalted as a god.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Opinion of the leader depends on a person's certainty in its ideoligion.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Leader_Godlike.description>Нашего лидера следует возвышать как бога.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Мнение о лидере зависит от уверенности человека в его идеологии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Leader_Godlike.description>
+	<!-- EN: godlike -->
+	<VME_Leader_Godlike.label>божественно</VME_Leader_Godlike.label>
+	<!-- EN: Standing at imperial court is the most significant trait a leader can have.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - The leader role will periodically be forced upon the highest royalty title in the colony (this will only work if the ideology is the primary one). Leader role will be assigned to the last pawn who achieved highest royalty title in your colony. Even if the current leader has the same level.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Leader_HighestTitle.description>Положение при императорском дворе — самая значимая черта, которую может иметь лидер.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Роль лидера будет периодически принудительно назначаться носителю высшего королевского титула в колонии (это сработает только если идеология является основной). Роль лидера будет назначена последней пешке, достигшей высшего королевского титула в вашей колонии. Даже если текущий лидер имеет тот же уровень.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Leader_HighestTitle.description>
+	<!-- EN: highest title -->
+	<VME_Leader_HighestTitle.label>высший титул</VME_Leader_HighestTitle.label>
+	<!-- EN: Our leader is also a morale guide.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - The colony's leader can use moralist abilities too.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Leader_Moralist.description>Наш лидер также является моральным наставником.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Лидер колонии также может использовать способности моралиста.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Leader_Moralist.description>
+	<!-- EN: moralist -->
+	<VME_Leader_Moralist.label>моралист</VME_Leader_Moralist.label>
+	<!-- EN: We should put our trust in the hands of few rather than the hand of one.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Up to three people can be designated as leader.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Leader_Three.description>Мы должны вверять доверие рукам немногих, а не одной руки.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Лидером может быть назначено до трёх человек.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Leader_Three.description>
+	<!-- EN: three -->
+	<VME_Leader_Three.label>три</VME_Leader_Three.label>
+	<!-- EN: A leadership challenge.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_LeadershipChallengePrecept.description>Вызов лидерства.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_LeadershipChallengePrecept.description>
+	<!-- EN: leadership challenge -->
+	<VME_LeadershipChallengePrecept.label>вызов лидерства</VME_LeadershipChallengePrecept.label>
+	<!-- EN: Slaughtering an animal to use its skin as apparel is cruel and inhumane.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_LeatherApparel_Abhorrent.description>Убивать животное, чтобы использовать его кожу как одежду, жестоко и бесчеловечно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_LeatherApparel_Abhorrent.description>
+	<!-- EN: abhorrent -->
+	<VME_LeatherApparel_Abhorrent.label>отвратительно</VME_LeatherApparel_Abhorrent.label>
+	<!-- EN: Using animal leathers is something that should be avoided.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_LeatherApparel_Disliked.description>Использования животных кож следует избегать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_LeatherApparel_Disliked.description>
+	<!-- EN: disliked -->
+	<VME_LeatherApparel_Disliked.label>не нравится</VME_LeatherApparel_Disliked.label>
+	<!-- EN: Eating meat of any kind is deeply evil. Consuming any animal product is immoral.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_MeatEating_Abhorrent_Strict.description>Есть мясо любого рода глубоко порочно. Употребление любого продукта животного происхождения аморально.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_MeatEating_Abhorrent_Strict.description>
+	<!-- EN: abhorrent (strict) -->
+	<VME_MeatEating_Abhorrent_Strict.label>отвратительно (строго)</VME_MeatEating_Abhorrent_Strict.label>
+	<!-- EN: Mechanoids are an abomination, a reminder of man's hubris.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Mechanoids_Despised.description>Механоиды — мерзость, напоминание о гордыне человека.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Mechanoids_Despised.description>
+	<!-- EN: despised -->
+	<VME_Mechanoids_Despised.label>презираемо</VME_Mechanoids_Despised.label>
+	<!-- EN: To destroy a mechanoid is a short-sighted and foolish act.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Mechanoids_Exalted.description>Уничтожать механоида — близорукий и глупый поступок.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Mechanoids_Exalted.description>
+	<!-- EN: exalted -->
+	<VME_Mechanoids_Exalted.label>возвышено</VME_Mechanoids_Exalted.label>
+	<!-- EN: Hear, feel, think… Beyond meditation, enter trance and surrender yourself to your own soul and those souls around it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Meditation_Exquisite.description>Слушайте, чувствуйте, думайте… За пределами медитации войдите в транс и отдайтесь своей душе и душам вокруг неё.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Meditation_Exquisite.description>
+	<!-- EN: exquisite -->
+	<VME_Meditation_Exquisite.label>изысканная</VME_Meditation_Exquisite.label>
+	<!-- EN: Stars are aligned -->
+	<VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions>Звёзды выровнялись</VME_Mood_DictatedByStars.comps.0.thoughtStageDescriptions>
+	<!-- EN: The stars will guide us.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - After every Divine the Stars ritual, a solar eclipse or an aurora, mood will randomly change between -30 and +30.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Mood_DictatedByStars.description>Звёзды будут вести нас.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — После каждого ритуала «Божественные звёзды», солнечного затмения или полярного сияния настроение случайно изменится между -30 и +30.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Mood_DictatedByStars.description>
+	<!-- EN: dictated by stars -->
+	<VME_Mood_DictatedByStars.label>диктуется звёздами</VME_Mood_DictatedByStars.label>
+	<!-- EN: The whole world is ours to explore and enjoy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Mood_HighExpectations.description>Весь мир наш, чтобы исследовать и наслаждаться.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Mood_HighExpectations.description>
+	<!-- EN: high spirits -->
+	<VME_Mood_HighExpectations.label>высокий дух</VME_Mood_HighExpectations.label>
+	<!-- EN: We are stranded on a lost, forgotten planet on the Rim. Things can hardly get worse.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Mood_LowExpectations.description>Мы застряли на потерянной, забытой планете на Окраине. Хуже едва ли может быть.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Mood_LowExpectations.description>
+	<!-- EN: low spirits -->
+	<VME_Mood_LowExpectations.label>низкий дух</VME_Mood_LowExpectations.label>
+	<!-- EN: I'm fine, thanks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Mood_Normal.description>У меня всё хорошо, спасибо.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Mood_Normal.description>
+	<!-- EN: normal -->
+	<VME_Mood_Normal.label>обычное</VME_Mood_Normal.label>
+	<!-- EN: Average colony mood is positive -->
+	<VME_Mood_Shared.comps.0.thoughtStageDescriptions>Среднее настроение колонии положительное</VME_Mood_Shared.comps.0.thoughtStageDescriptions>
+	<!-- EN: Empathy is a quality we must all strive to possess. We bear each other's burdens as well as each other's jubilations.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - If the average colony mood is happy, colonists receive a positive thought, and vice versa.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Mood_Shared.description>Эмпатия — качество, которым мы все должны стремиться обладать. Мы несём бремена друг друга, а также радости друг друга.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Если среднее настроение колонии счастливое, колонисты получают положительную мысль, и наоборот.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Mood_Shared.description>
+	<!-- EN: shared -->
+	<VME_Mood_Shared.label>разделяемое</VME_Mood_Shared.label>
+	<!-- EN: Organs should never go to waste.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Through the fleshcrafter role, the colony can butcher fresh humanoid bodies to acquire fleshcrafted organs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_OrganUse_PostMortem.description>Органы никогда не должны пропадать впустую.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Через роль сотворяющего из плоти колония может разделывать свежие гуманоидные тела для получения сотворённых из плоти органов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_OrganUse_PostMortem.description>
+	<!-- EN: post mortem -->
+	<VME_OrganUse_PostMortem.label>посмертно</VME_OrganUse_PostMortem.label>
+	<!-- EN: An orgy. Participants will ignore any sexual preferences during the event's duration.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_OrgyPrecept.description>Оргия. Участники будут игнорировать любые сексуальные предпочтения во время события.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_OrgyPrecept.description>
+	<!-- EN: orgy -->
+	<VME_OrgyPrecept.label>оргия</VME_OrgyPrecept.label>
+	<!-- EN: Pain is only in your mind, it can be endured.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Pain_DontCare.description>Боль только в вашем сознании, её можно вытерпеть.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Pain_DontCare.description>
+	<!-- EN: don't care -->
+	<VME_Pain_DontCare.label>безразлично</VME_Pain_DontCare.label>
+	<!-- EN: Magnificent city (more than 20 buildings) -->
+	<VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions>Великолепный город (более 20 строений)</VME_PermanentBases_Desired.comps.0.thoughtStageDescriptions>
+	<!-- EN: Our home should have many rooms and facilities, and we should never abandon it.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Colonists gets mood penalties / bonuses depending on amount of buildings on the map. "Building" is a completely enclosed structure with at least 25 tiles size.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PermanentBases_Desired.description>Наш дом должен иметь много комнат и удобств, и мы никогда не должны его покидать.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Колонисты получают штрафы/бонусы к настроению в зависимости от количества строений на карте. «Строение» — это полностью замкнутая структура размером не менее 25 клеток.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PermanentBases_Desired.description>
+	<!-- EN: desired -->
+	<VME_PermanentBases_Desired.label>желаемо</VME_PermanentBases_Desired.label>
+	<!-- EN: Wanderlust (15 days) -->
+	<VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions>Жажда странствий (15 дней)</VME_PermanentBases_Despised.comps.0.thoughtStageDescriptions>
+	<!-- EN: Our home is only temporary, it's important to keep moving.  &lt;color=#E5E54C&gt;Stats:&lt;/color&gt;  - Farming yield: -10%.  - Gathering yield: +40%.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - This precept will only work when using the vanilla game world system. Vehicles for example won't interact with it. Using other mods such as Caravan Adventure to leave the map won't work either. You need to use vanilla systems.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PermanentBases_Despised.description>Наш дом лишь временное пристанище, важно продолжать движение.  &lt;color=#E5E54C&gt;Характеристики:&lt;/color&gt;  — Урожайность: -10%.  — Выход сбора: +40%.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Это предписание работает только при использовании ванильной мировой системы игры. Транспорт, например, не будет с ним взаимодействовать. Использование других модов, таких как Caravan Adventure, чтобы покинуть карту, тоже не сработает. Нужно использовать ванильные системы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PermanentBases_Despised.description>
+	<!-- EN: despised -->
+	<VME_PermanentBases_Despised.label>презираемо</VME_PermanentBases_Despised.label>
+	<!-- EN: Patience is a virtue, and now a necessity, as the cooldown of permits is doubled. Time crawls as the court awaits the next invocation of royal privilege.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PermitCooldown_Increased.description>Терпение — добродетель, а теперь и необходимость, поскольку перезарядка разрешений удвоена. Время ползёт, пока двор ожидает следующего призыва королевской привилегии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PermitCooldown_Increased.description>
+	<!-- EN: increased -->
+	<VME_PermitCooldown_Increased.label>увеличена</VME_PermitCooldown_Increased.label>
+	<!-- EN: Royalty demands swift action; thus, the cooldown of permits is lessened, allowing for a more rapid response to the ever-changing whims of noble desire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PermitCooldown_Lowered.description>Королевская власть требует быстрых действий; поэтому перезарядка разрешений сокращена, что позволяет быстрее реагировать на вечно меняющиеся прихоти знатных желаний.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PermitCooldown_Lowered.description>
+	<!-- EN: lowered -->
+	<VME_PermitCooldown_Lowered.label>снижена</VME_PermitCooldown_Lowered.label>
+	<!-- EN: Every call for aid is a heavy toll, a demand of honor twice the usual rate. Such is the price of urgency, a cost only to be borne when the need is direst.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PermitHonorCost_Doubled.description>Каждый призыв о помощи — тяжёлая пошлина, требование чести по двойной обычной ставке. Такова цена срочности, стоимость, которую следует нести только тогда, когда нужда крайняя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PermitHonorCost_Doubled.description>
+	<!-- EN: doubled -->
+	<VME_PermitHonorCost_Doubled.label>вдвое выше</VME_PermitHonorCost_Doubled.label>
+	<!-- EN: The honored have the privilege of calling upon their allies more frequently, their requests for aid met with a nod and a half a cost, easing the burden of leadership.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PermitHonorCost_Halved.description>Почётные имеют привилегию чаще призывать своих союзников, их просьбы о помощи встречают кивком и половинной стоимостью, облегчая бремя лидерства.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PermitHonorCost_Halved.description>
+	<!-- EN: halved -->
+	<VME_PermitHonorCost_Halved.label>вдвое ниже</VME_PermitHonorCost_Halved.label>
+	<!-- EN: A plague festival.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PlagueFestivalPrecept.description>Чума-фестиваль.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PlagueFestivalPrecept.description>
+	<!-- EN: plague festival -->
+	<VME_PlagueFestivalPrecept.label>чума-фестиваль</VME_PlagueFestivalPrecept.label>
+	<!-- EN: Leader and moralist -->
+	<VME_Power_Desired.comps.0.thoughtStageDescriptions>Лидер и моралист</VME_Power_Desired.comps.0.thoughtStageDescriptions>
+	<!-- EN: Seeking power is an understandable desire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Power_Desired.description>Стремление к власти — понятное желание.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Power_Desired.description>
+	<!-- EN: desired -->
+	<VME_Power_Desired.label>желаемо</VME_Power_Desired.label>
+	<!-- EN: Leader -->
+	<VME_Power_Exalted.comps.0.thoughtStageDescriptions>Лидер</VME_Power_Exalted.comps.0.thoughtStageDescriptions>
+	<!-- EN: Power should always be sought after.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Power_Exalted.description>Власть всегда следует искать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Power_Exalted.description>
+	<!-- EN: exalted -->
+	<VME_Power_Exalted.label>возвышено</VME_Power_Exalted.label>
+	<!-- EN: Any ideo role -->
+	<VME_Power_Preferred.comps.0.thoughtStageDescriptions>Любая роль идеологии</VME_Power_Preferred.comps.0.thoughtStageDescriptions>
+	<!-- EN: It's preferable to be in a position of power.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Power_Preferred.description>Предпочтительно находиться в положении власти.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Power_Preferred.description>
+	<!-- EN: preferred -->
+	<VME_Power_Preferred.label>предпочтительно</VME_Power_Preferred.label>
+	<!-- EN: People should be forced to follow our beliefs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Proselytizing_Forceful.description>Людей следует принуждать следовать нашим убеждениям.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Proselytizing_Forceful.description>
+	<!-- EN: forceful -->
+	<VME_Proselytizing_Forceful.label>принудительное</VME_Proselytizing_Forceful.label>
+	<!-- EN: We should never attempt to convert others.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Disables conversion rituals and the convert ability of the moralist role.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Proselytizing_Never.description>Мы никогда не должны пытаться обращать других.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Отключает ритуалы обращения и способность обращения роли моралиста.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Proselytizing_Never.description>
+	<!-- EN: never -->
+	<VME_Proselytizing_Never.label>никогда</VME_Proselytizing_Never.label>
+	<!-- EN: Reach with your mind to encompass the whole world. Let your mind be a swift weapon of psychic retribution.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PsychicSensitivity_Heightened.description>Протяните разумом, чтобы охватить весь мир. Пусть ваш разум будет быстрым оружием психического возмездия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PsychicSensitivity_Heightened.description>
+	<!-- EN: heightened -->
+	<VME_PsychicSensitivity_Heightened.label>повышена</VME_PsychicSensitivity_Heightened.label>
+	<!-- EN: Barricade your mind to all thoughts that aren’t your own. Let your mind be a veritable fortress of unwavering mental constitution.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PsychicSensitivity_Lowered.description>Баррикадируйте свой разум от всех мыслей, которые не ваши. Пусть ваш разум будет настоящей крепостью непоколебимой ментальной стойкости.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PsychicSensitivity_Lowered.description>
+	<!-- EN: lowered -->
+	<VME_PsychicSensitivity_Lowered.label>снижена</VME_PsychicSensitivity_Lowered.label>
+	<!-- EN: By inducing trance on oneself and reaching erudition you cast away the shackles of the physical and find the ability to manipulate the world just as trivial as breathing.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PsyfocusGain_Doubled.description>Введя себя в транс и достигнув эрудиции, вы сбрасываете оковы физического и находите способность манипулировать миром столь же тривиальной, как дыхание.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PsyfocusGain_Doubled.description>
+	<!-- EN: doubled -->
+	<VME_PsyfocusGain_Doubled.label>удвоен</VME_PsyfocusGain_Doubled.label>
+	<!-- EN: Less than {DAYSSINCELASTRAIDTHRESHOLD} days since our last raid -->
+	<VME_Raiding_Abhorrent.comps.3.thoughtStageDescriptions>Менее {DAYSSINCELASTRAIDTHRESHOLD} дней с нашего последнего рейда</VME_Raiding_Abhorrent.comps.3.thoughtStageDescriptions>
+	<!-- EN: It is shameful to attack or take from those weaker than you.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Any raid will trigger this precept. Even those with a defensive focus such as problem causers. Yes, it's tough.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Raiding_Abhorrent.description>Позорно нападать или отнимать у тех, кто слабее вас.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Любой рейд запускает это предписание. Даже те, у кого защитный фокус, такие как нарушители спокойствия. Да, это сурово.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Raiding_Abhorrent.description>
+	<!-- EN: abhorrent -->
+	<VME_Raiding_Abhorrent.label>отвратительно</VME_Raiding_Abhorrent.label>
+	<!-- EN: Less than {DAYSSINCELASTRAIDTHRESHOLD} days since our last raid -->
+	<VME_Raiding_Honorable.comps.3.thoughtStageDescriptions>Менее {DAYSSINCELASTRAIDTHRESHOLD} дней с нашего последнего рейда</VME_Raiding_Honorable.comps.3.thoughtStageDescriptions>
+	<!-- EN: Strength and honor can be achieved by raiding other settlements.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Raiding_Honorable.description>Сила и честь могут быть достигнуты рейдами на другие поселения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Raiding_Honorable.description>
+	<!-- EN: honorable -->
+	<VME_Raiding_Honorable.label>почётно</VME_Raiding_Honorable.label>
+	<!-- EN: Why would we raise land animals or hunt, waste our time training and butchering them when we can get all the meat we need from the sea?  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Ranching_Discouraged.description>Зачем выращивать наземных животных или охотиться, тратить время на их дрессировку и разделку, когда всё нужное мясо мы можем получить из моря?  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Ranching_Discouraged.description>
+	<!-- EN: discouraged -->
+	<VME_Ranching_Discouraged.label>не одобряется</VME_Ranching_Discouraged.label>
+	<!-- EN: No pen markers around -->
+	<VME_Ranching_Disliked.comps.0.thoughtStageDescriptions>Нет маркеров загона поблизости</VME_Ranching_Disliked.comps.0.thoughtStageDescriptions>
+	<!-- EN: Keeping animals captive to consume their flesh and their resources is deeply immoral and should be avoided at all costs. Growing our own fruits and vegetables is a much nobler pursuit.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Ranching_Disliked.description>Содержать животных в неволе, чтобы потреблять их плоть и ресурсы, глубоко аморально и этого следует избегать любой ценой. Выращивать собственные фрукты и овощи — гораздо более благородное занятие.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Ranching_Disliked.description>
+	<!-- EN: disliked -->
+	<VME_Ranching_Disliked.label>не нравится</VME_Ranching_Disliked.label>
+	<!-- EN: A nomad is nothing without their trusty steed. Developing a bond with beasts of burden means traveling this world will never be a lonely endeavour.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Ranching_Nomadic.description>Кочевник — ничто без своего верного скакуна. Развитие связи с вьючными животными означает, что путешествия по этому миру никогда не будут одиноким занятием.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Ranching_Nomadic.description>
+	<!-- EN: nomadic -->
+	<VME_Ranching_Nomadic.label>кочевое</VME_Ranching_Nomadic.label>
+	<!-- EN: Recreation is a waste of time.  &lt;color=#E5E54C&gt;Stats:&lt;/color&gt;  - Colonists get -5 mood for half a day after doing a recreation job.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Recreation_Disapproved.description>Отдых — пустая трата времени.  &lt;color=#E5E54C&gt;Характеристики:&lt;/color&gt;  — Колонисты получают -5 к настроению на полдня после работы по отдыху.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Recreation_Disapproved.description>
+	<!-- EN: disapproved -->
+	<VME_Recreation_Disapproved.label>порицается</VME_Recreation_Disapproved.label>
+	<!-- EN: Fishing is one of the most relaxing and fulfilling activities you could possibly spend your free time doing.  &lt;color=#E5E54C&gt;Stats:&lt;/color&gt;  - Colonists gain recreation when fishing.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Recreation_Fishing.description>Рыбалка — одно из самых расслабляющих и приносящих удовлетворение занятий, которым вы могли бы проводить свободное время.  &lt;color=#E5E54C&gt;Характеристики:&lt;/color&gt;  — Колонисты получают отдых во время рыбалки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Recreation_Fishing.description>
+	<!-- EN: fishing -->
+	<VME_Recreation_Fishing.label>рыбалка</VME_Recreation_Fishing.label>
+	<!-- EN: Recreation should be enjoyed to the fullest.  &lt;color=#E5E54C&gt;Stats:&lt;/color&gt;  - Colonists gain recreation at 50% the speed when using any Joy buildings.  - Increases by 50% the mood buff acquired by colonists after a party.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Recreation_Loved.description>Отдыху следует наслаждаться в полной мере.  &lt;color=#E5E54C&gt;Характеристики:&lt;/color&gt;  — Колонисты получают отдых со скоростью 50% при использовании любых зданий Радости.  — Увеличивает на 50% бафф настроения, получаемый колонистами после вечеринки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Recreation_Loved.description>
+	<!-- EN: loved -->
+	<VME_Recreation_Loved.label>любимо</VME_Recreation_Loved.label>
+	<!-- EN: Recreation is an important part of life.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Recreation_Normal.description>Отдых — важная часть жизни.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Recreation_Normal.description>
+	<!-- EN: normal -->
+	<VME_Recreation_Normal.label>обычно</VME_Recreation_Normal.label>
+	<!-- EN: Titles and crowns, relics of a bygone era, draw ire more than admiration. Those who flaunt their noble status find themselves at the receiving end of equal disdain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Royalty_Disliked.description>Титулы и короны, реликвии ушедшей эпохи, вызывают скорее гнев, чем восхищение. Те, кто выставляет напоказ свой знатный статус, оказываются объектом равного презрения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Royalty_Disliked.description>
+	<!-- EN: disliked -->
+	<VME_Royalty_Disliked.label>не нравится</VME_Royalty_Disliked.label>
+	<!-- EN: Those who drape themselves in the vestments of royalty ascend beyond mere mortals. Each step up the ladder of nobility brings greater veneration from the common folk, from a respectful nod for a Yeoman to awestruck reverence for a High Stellarch.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Royalty_Exalted.description>Те, кто облачается в одежды королевской власти, восходят за пределы простых смертных. Каждая ступень по лестнице знати приносит больше благоговения от простого люда, от уважительного кивка йомену до благоговейного трепета перед Высоким Стеллархом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Royalty_Exalted.description>
+	<!-- EN: exalted -->
+	<VME_Royalty_Exalted.label>возвышена</VME_Royalty_Exalted.label>
+	<!-- EN: Royal titles are chains that bind freedom, and each title is a shackle more cursed than the last. From Yeoman to High Stellarch, the disdain grows with the weight of the crown, heavy is the head that wears it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Royalty_Hated.description>Королевские титулы — цепи, сковывающие свободу, и каждый титул — кандалы проклятее предыдущего. От йомена до Высокого Стелларха презрение растёт с весом короны, тяжёлая голова у того, кто её носит.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Royalty_Hated.description>
+	<!-- EN: hated -->
+	<VME_Royalty_Hated.label>ненавистна</VME_Royalty_Hated.label>
+	<!-- EN: Every crown and every title is a symbol of burdens shouldered for the good of all. Regardless of the rank, a title earns a uniform respect, an acknowledgment of the wearer's elevated place in our order.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Royalty_Respected.description>Каждая корона и каждый титул — символ бремён, взятых на себя ради блага всех. Независимо от ранга, титул заслуживает одинакового уважения, признания возвышенного места носителя в нашем порядке.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Royalty_Respected.description>
+	<!-- EN: respected -->
+	<VME_Royalty_Respected.label>уважаема</VME_Royalty_Respected.label>
+	<!-- EN: Faintly scarred (1 scarification scar) -->
+	<VME_Scars_Disgusting.comps.0.thoughtStageDescriptions>Слабо покрыт шрамами (1 шрам от скарификации)</VME_Scars_Disgusting.comps.0.thoughtStageDescriptions>
+	<!-- EN: A body marked with scars is disgusting.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Scars_Disgusting.description>Тело, отмеченное шрамами, отвратительно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Scars_Disgusting.description>
+	<!-- EN: disgusting -->
+	<VME_Scars_Disgusting.label>отвратительно</VME_Scars_Disgusting.label>
+	<!-- EN: Faintly scarred (1 scarification scar) -->
+	<VME_Scars_Honorable.comps.0.thoughtStageDescriptions>Слабо покрыт шрамами (1 шрам от скарификации)</VME_Scars_Honorable.comps.0.thoughtStageDescriptions>
+	<!-- EN: To be scarred and continue on is nothing short of an incredible act.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Scars_Honorable.description>Быть покрытым шрамами и продолжать идти — не что иное, как невероятный поступок.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Scars_Honorable.description>
+	<!-- EN: honorable -->
+	<VME_Scars_Honorable.label>почётно</VME_Scars_Honorable.label>
+	<!-- EN: Skilled labour should be approached with care and time.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_SkilledLabor_Relaxed.description>К квалифицированному труду следует подходить с заботой и временем.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_SkilledLabor_Relaxed.description>
+	<!-- EN: relaxed -->
+	<VME_SkilledLabor_Relaxed.label>расслабленно</VME_SkilledLabor_Relaxed.label>
+	<!-- EN: Skilled labor is meticulous and time-consuming, it is better to focus elsewhere.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_SkilledLabor_Slow.description>Квалифицированный труд требует тщательности и много времени, лучше сосредоточиться на другом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_SkilledLabor_Slow.description>
+	<!-- EN: slow -->
+	<VME_SkilledLabor_Slow.label>медленно</VME_SkilledLabor_Slow.label>
+	<!-- EN: Cast off your shackles, and should you find us suitable, be welcomed within our community as kin and kith alike. Should you find your new home ill-suited for your needs, we wish you a warm, albeit melancholy goodbye.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_SlaveEmancipationPrecept.description>Сбросьте свои оковы, и если вы сочтёте нас подходящими, будьте приняты в наше сообщество как родня и близкие. Если вы сочтёте свой новый дом непригодным для ваших нужд, мы желаем вам тёплого, хоть и меланхоличного прощания.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_SlaveEmancipationPrecept.description>
+	<!-- EN: slave emancipation -->
+	<VME_SlaveEmancipationPrecept.label>эмансипация рабов</VME_SlaveEmancipationPrecept.label>
+	<!-- EN: Someone bought a slave -->
+	<VME_SlaveTrading_OnlyBuying.comps.2.description>Кто-то купил раба</VME_SlaveTrading_OnlyBuying.comps.2.description>
+	<!-- EN: Someone sold a slave -->
+	<VME_SlaveTrading_OnlyBuying.comps.3.description>Кто-то продал раба</VME_SlaveTrading_OnlyBuying.comps.3.description>
+	<!-- EN: Slaves should only be bought, not sold.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_SlaveTrading_OnlyBuying.description>Рабов следует только покупать, а не продавать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_SlaveTrading_OnlyBuying.description>
+	<!-- EN: only buying -->
+	<VME_SlaveTrading_OnlyBuying.label>только покупка</VME_SlaveTrading_OnlyBuying.label>
+	<!-- EN: Any slave in colony (until emancipated) -->
+	<VME_Slavery_Forbidden.comps.0.description>Любой раб в колонии (до эмансипации)</VME_Slavery_Forbidden.comps.0.description>
+	<!-- EN: Slavery is a forbidden practice, and slaves deserve our respect. The only reason to purchase a slave is with intent to immediately free them.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Slavery_Forbidden.description>Рабство — запрещённая практика, и рабы заслуживают нашего уважения. Единственная причина купить раба — с намерением немедленно его освободить.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Slavery_Forbidden.description>
+	<!-- EN: forbidden -->
+	<VME_Slavery_Forbidden.label>запрещено</VME_Slavery_Forbidden.label>
+	<!-- EN: Socializing should be forbidden, forgoing achieves a greater understanding.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_SocialInteractions_Disallowed.description>Общение следует запретить, отказ от него даёт большее понимание.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_SocialInteractions_Disallowed.description>
+	<!-- EN: disallowed -->
+	<VME_SocialInteractions_Disallowed.label>запрещено</VME_SocialInteractions_Disallowed.label>
+	<!-- EN: Desserts and treats shouldn’t be withheld, sugary confections should be eaten at least every couple days.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Bear in mind this precept has a minimum expectation required. Moderate expectations or higher are needed for the "Desserts" need to show up.   - Desserts that increase the need: Chocolate (15%), Simple dessert (30%), Fine dessert (40%), Lavish dessert (50%), Gourmet dessert (75%)  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Sweets_Craved.description>Десерты и сладости не следует удерживать, сладкие кондитерские изделия следует есть по крайней мере каждые несколько дней.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Учтите, что это предписание требует минимальных ожиданий. Для появления потребности «Десерты» нужны умеренные ожидания или выше.   — Десерты, увеличивающие потребность: Шоколад (15%), Простой десерт (30%), Изысканный десерт (40%), Роскошный десерт (50%), Гурманский десерт (75%)  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Sweets_Craved.description>
+	<!-- EN: craved -->
+	<VME_Sweets_Craved.label>желаемы</VME_Sweets_Craved.label>
+	<!-- EN: Sweets aren’t that great, they can easily be left behind.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Sweets_Impartial.description>Сладости не так уж хороши, их легко можно оставить позади.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Sweets_Impartial.description>
+	<!-- EN: impartial -->
+	<VME_Sweets_Impartial.label>безразлично</VME_Sweets_Impartial.label>
+	<!-- EN: Wearing tainted clothing is a horrible practice.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TaintedApparel_Abhorrent.description>Ношение испачканной одежды — ужасная практика.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TaintedApparel_Abhorrent.description>
+	<!-- EN: abhorrent -->
+	<VME_TaintedApparel_Abhorrent.label>отвратительно</VME_TaintedApparel_Abhorrent.label>
+	<!-- EN: Wearing tainted clothing is disgusting.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TaintedApparel_Disapproved.description>Ношение испачканной одежды отвратительно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TaintedApparel_Disapproved.description>
+	<!-- EN: disapproved -->
+	<VME_TaintedApparel_Disapproved.label>порицается</VME_TaintedApparel_Disapproved.label>
+	<!-- EN: There is nothing wrong about wearing tainted clothing.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TaintedApparel_DontCare.description>Нет ничего плохого в ношении испачканной одежды.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TaintedApparel_DontCare.description>
+	<!-- EN: don't care -->
+	<VME_TaintedApparel_DontCare.label>безразлично</VME_TaintedApparel_DontCare.label>
+	<!-- EN: Wearing tattered clothing is an incredibly trashy practice.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TatteredApparel_Abhorrent.description>Ношение рваной одежды — невероятно пошлятинная практика.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TatteredApparel_Abhorrent.description>
+	<!-- EN: abhorrent -->
+	<VME_TatteredApparel_Abhorrent.label>отвратительно</VME_TatteredApparel_Abhorrent.label>
+	<!-- EN: Wearing tattered clothing is a trashy practice.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TatteredApparel_Disapproved.description>Ношение рваной одежды — пошлятина.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TatteredApparel_Disapproved.description>
+	<!-- EN: disapproved -->
+	<VME_TatteredApparel_Disapproved.label>порицается</VME_TatteredApparel_Disapproved.label>
+	<!-- EN: There is nothing wrong about wearing tattered clothing.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TatteredApparel_DontCare.description>Нет ничего плохого в ношении рваной одежды.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TatteredApparel_DontCare.description>
+	<!-- EN: don't care -->
+	<VME_TatteredApparel_DontCare.label>безразлично</VME_TatteredApparel_DontCare.label>
+	<!-- EN: Tending wounds should be taken seriously.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TendQuality_Increased.description>К обработке ран следует относиться серьёзно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TendQuality_Increased.description>
+	<!-- EN: increased -->
+	<VME_TendQuality_Increased.label>повышено</VME_TendQuality_Increased.label>
+	<!-- EN: Nobility flows through blood, as titles pass from the fallen to their kin. A parent's demise elevates the firstborn, inheriting the mantle of leadership.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TitleInheritance_Inherited.description>Дворянство течёт по крови, титулы переходят от павших к их родне. Смерть родителя возвышает первенца, наследующего мантию лидерства.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TitleInheritance_Inherited.description>
+	<!-- EN: inherited -->
+	<VME_TitleInheritance_Inherited.label>наследуется</VME_TitleInheritance_Inherited.label>
+	<!-- EN: A trading fair.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TradingFairPrecept.description>Торговая ярмарка.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TradingFairPrecept.description>
+	<!-- EN: trading fair -->
+	<VME_TradingFairPrecept.label>торговая ярмарка</VME_TradingFairPrecept.label>
+	<!-- EN: It is important to trade and get the best deals possible.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TradingPrice_Improved.description>Важно торговать и получать максимально выгодные сделки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TradingPrice_Improved.description>
+	<!-- EN: improved -->
+	<VME_TradingPrice_Improved.label>улучшено</VME_TradingPrice_Improved.label>
+	<!-- EN: Recently traded -->
+	<VME_Trading_Required.comps.0.thoughtStageDescriptions>Недавно торговал</VME_Trading_Required.comps.0.thoughtStageDescriptions>
+	<!-- EN: It's important to trade and obtain wealth.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Trading_Required.description>Важно торговать и добывать богатство.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Trading_Required.description>
+	<!-- EN: required -->
+	<VME_Trading_Required.label>требуется</VME_Trading_Required.label>
+	<!-- EN: Traveled (less than 5 days ago) -->
+	<VME_Travel_Desired.comps.0.thoughtStageDescriptions>Путешествовал (менее 5 дней назад)</VME_Travel_Desired.comps.0.thoughtStageDescriptions>
+	<!-- EN: It's important to travel the planet and never stay anywhere for too long.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Travel_Desired.description>Важно путешествовать по планете и никогда не оставаться где-либо слишком долго.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Travel_Desired.description>
+	<!-- EN: desired -->
+	<VME_Travel_Desired.label>желаемо</VME_Travel_Desired.label>
+	<!-- EN: Traveled (less than 5 days ago) -->
+	<VME_Travel_Despised.comps.0.thoughtStageDescriptions>Путешествовал (менее 5 дней назад)</VME_Travel_Despised.comps.0.thoughtStageDescriptions>
+	<!-- EN: Every moment spent away from home is a waste of time, traveling is pointless.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Travel_Despised.description>Каждое мгновение вне дома — трата времени, путешествия бессмысленны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Travel_Despised.description>
+	<!-- EN: despised -->
+	<VME_Travel_Despised.label>презираемо</VME_Travel_Despised.label>
+	<!-- EN: To resort to deadly forcee is barbaric and disgusting, it should never be allowed.   &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Colonists will receive a substantial negative mood if they are forced to attack non-hostile humanoid targets.  - The only mental break allowed is psychotic wander.  - All drafted colonists will undraft if an attacking enemy starts fleeing.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Violence_Abhorrent.description>Прибегать к смертоносной силе варварски и отвратительно, никогда не следует разрешать.   &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Колонисты получат существенный отрицательный настрой, если их принудят атаковать не враждебные гуманоидные цели.  — Единственный допустимый срыв — психотические скитания.  — Все призванные колонисты снимутся с призыва, если атакующий враг начнёт бежать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Violence_Abhorrent.description>
+	<!-- EN: abhorrent -->
+	<VME_Violence_Abhorrent.label>отвратительно</VME_Violence_Abhorrent.label>
+	<!-- EN: Violence is just a fact of life.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Violence_Acceptable.description>Насилие — просто факт жизни.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Violence_Acceptable.description>
+	<!-- EN: acceptable -->
+	<VME_Violence_Acceptable.label>допустимо</VME_Violence_Acceptable.label>
+	<!-- EN: Attacking a harmless person is immoral.   &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Colonists will receive a negative mood if they are forced to attack non-hostile humanoid targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Violence_Disapproved.description>Нападение на безобидного человека аморально.   &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Колонисты получат отрицательный настрой, если их принудят атаковать не враждебные гуманоидные цели.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Violence_Disapproved.description>
+	<!-- EN: disapproved -->
+	<VME_Violence_Disapproved.label>порицаемо</VME_Violence_Disapproved.label>
+	<!-- EN: Committing acts of violence is honorable.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Colonists will receive a positive mood if they are forced to attack non-hostile humanoid targets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Violence_Honorable.description>Совершение актов насилия почётно.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Колонисты получат положительный настрой, если их принудят атаковать не враждебные гуманоидные цели.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Violence_Honorable.description>
+	<!-- EN: honorable -->
+	<VME_Violence_Honorable.label>почётно</VME_Violence_Honorable.label>
+	<!-- EN: Infidels must either join our cause, or their skulls shall be caved in with a thousand hammers.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_ViolentConversionPrecept.description>Неверные должны либо присоединиться к нашему делу, либо их черепа будут проломлены тысячей молотов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_ViolentConversionPrecept.description>
+	<!-- EN: violent conversion -->
+	<VME_ViolentConversionPrecept.label>насильственное обращение</VME_ViolentConversionPrecept.label>
+	<!-- EN: A wicker man burning.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_WickerManBurningPrecept.description>Сжигание плетёного человека.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_WickerManBurningPrecept.description>
+	<!-- EN: wicker man burning -->
+	<VME_WickerManBurningPrecept.label>сжигание плетёного человека</VME_WickerManBurningPrecept.label>
+	<!-- EN: Woodcutting is so important that we do it with great focus and respect, and we get more resources because of that..  &lt;color=#E5E54C&gt;Stats:&lt;/color&gt;  - Woodcutting yield: +10%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_WoodcuttingYield_High.description>Рубка леса так важна, что мы делаем её с большим сосредоточием и уважением, и потому получаем больше ресурсов.  &lt;color=#E5E54C&gt;Характеристики:&lt;/color&gt;  — Выход рубки леса: +10%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_WoodcuttingYield_High.description>
+	<!-- EN: high -->
+	<VME_WoodcuttingYield_High.label>высокий</VME_WoodcuttingYield_High.label>
+</LanguageData>

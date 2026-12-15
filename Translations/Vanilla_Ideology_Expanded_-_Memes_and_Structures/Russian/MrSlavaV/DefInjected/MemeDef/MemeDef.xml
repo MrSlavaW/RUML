@@ -1,0 +1,931 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Trust is a resource in low supply, everyone our people meet is an enemy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VFEA_Isolationist.description>Доверие — дефицитный ресурс, каждый, кого встречает наш народ, — враг.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VFEA_Isolationist.description>
+	<!-- EN: creation(tag=meme_Isolationist)        -&gt;The people of the [place_summary] [place_name] squabbled endlessly among themselves, and [deity0_name] became tired of discord and anointed [memberNamePlural] as the only rightful rulers of every living being. -->
+	<VFEA_Isolationist.descriptionMaker.rules.rulesStrings>creation(tag=meme_Isolationist)        -&gt;The people of the [place_summary] [place_name] squabbled endlessly among themselves, and [deity0_name] became tired of discord and anointed [memberNamePlural] as the only rightful rulers of every living being.</VFEA_Isolationist.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;isolated -->
+	<VFEA_Isolationist.generalRules.rulesStrings>memeAdjective-&gt;isolated</VFEA_Isolationist.generalRules.rulesStrings>
+	<!-- EN: isolationist -->
+	<VFEA_Isolationist.label>изоляционист</VFEA_Isolationist.label>
+	<!-- EN: isolated -->
+	<VFEA_Isolationist.symbolPacks.0.adjective>изолированный</VFEA_Isolationist.symbolPacks.0.adjective>
+	<!-- EN: isolator -->
+	<VFEA_Isolationist.symbolPacks.0.member>изолятор</VFEA_Isolationist.symbolPacks.0.member>
+	<!-- EN: isolation -->
+	<VFEA_Isolationist.symbolPacks.0.theme>изоляция</VFEA_Isolationist.symbolPacks.0.theme>
+	<!-- EN: secluded -->
+	<VFEA_Isolationist.symbolPacks.1.adjective>уединённый</VFEA_Isolationist.symbolPacks.1.adjective>
+	<!-- EN: secludist -->
+	<VFEA_Isolationist.symbolPacks.1.member>уединитель</VFEA_Isolationist.symbolPacks.1.member>
+	<!-- EN: seclusion -->
+	<VFEA_Isolationist.symbolPacks.1.theme>уединение</VFEA_Isolationist.symbolPacks.1.theme>
+	<!-- EN: secret -->
+	<VFEA_Isolationist.symbolPacks.2.adjective>тайный</VFEA_Isolationist.symbolPacks.2.adjective>
+	<!-- EN: secret -->
+	<VFEA_Isolationist.symbolPacks.2.member>тайный</VFEA_Isolationist.symbolPacks.2.member>
+	<!-- EN: secret -->
+	<VFEA_Isolationist.symbolPacks.2.theme>тайна</VFEA_Isolationist.symbolPacks.2.theme>
+	<!-- EN: Serene and therapeutic, placid lakes and lapping shores are criminally underappreciated. With a little time or simple engineering rivers and oceans alike can leave our bellies full of tasty fish.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Angler.description>Безмятежные и целебные, спокойные озёра и плещущиеся берега преступно недооценены. С небольшим количеством времени или простой инженерии реки и океаны в равной мере могут наполнить наши животы вкусной рыбой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Angler.description>
+	<!-- EN: creation(tag=meme_Anglers)        -&gt;[deity0_name] spoke to all [deity0_possessive] followers and told them: "Again, the kingdom of heaven is like a dragnet cast into the sea, and gathering fish of every kind." -->
+	<VME_Angler.descriptionMaker.rules.rulesStrings>creation(tag=meme_Anglers)        -&gt;[deity0_name] spoke to all [deity0_possessive] followers and told them: "Again, the kingdom of heaven is like a dragnet cast into the sea, and gathering fish of every kind."</VME_Angler.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;piscatorial -->
+	<VME_Angler.generalRules.rulesStrings>memeAdjective-&gt;piscatorial</VME_Angler.generalRules.rulesStrings>
+	<!-- EN: fishing culture -->
+	<VME_Angler.label>рыболовная культура</VME_Angler.label>
+	<!-- EN: angling -->
+	<VME_Angler.symbolPacks.0.adjective>рыболовный</VME_Angler.symbolPacks.0.adjective>
+	<!-- EN: Angler -->
+	<VME_Angler.symbolPacks.0.ideoName>Рыболов</VME_Angler.symbolPacks.0.ideoName>
+	<!-- EN: angler -->
+	<VME_Angler.symbolPacks.0.member>рыболов</VME_Angler.symbolPacks.0.member>
+	<!-- EN: fishing -->
+	<VME_Angler.symbolPacks.0.theme>рыбалка</VME_Angler.symbolPacks.0.theme>
+	<!-- EN: It is better not to know your own kind and remain distant.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Anonymity severely affects both prisoner and slave interactions: wardens with the anonymity meme will get angry when they have to interact with prisoners. Slaves with the anonymity meme can't be suppressed by wardens, as they will ignore the social interaction. Long story short, don't use an ideo with this meme if you are planning on having lots of prisoners or slaves!  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Anonymity.description>Лучше не знать собственных сородичей и сохранять дистанцию.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Анонимность серьёзно влияет на взаимодействие как с заключёнными, так и с рабами: надзиратели с идеообразом анонимности будут злиться, когда им приходится взаимодействовать с заключёнными. Рабов с идеообразом анонимности нельзя подавлять надзирателями, поскольку они будут игнорировать социальное взаимодействие. Коротко говоря, не используйте идеологию с этим идеообразом, если планируете держать много заключённых или рабов!  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Anonymity.description>
+	<!-- EN: creation(tag=meme_Anonymity)        -&gt;[deity0_name] didn't speak to [deity0_possessive] followers, and instead just looked at them sternly. They understood the need for complete silence. -->
+	<VME_Anonymity.descriptionMaker.rules.rulesStrings>creation(tag=meme_Anonymity)        -&gt;[deity0_name] didn't speak to [deity0_possessive] followers, and instead just looked at them sternly. They understood the need for complete silence.</VME_Anonymity.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeCreed-&gt;anonymity -->
+	<VME_Anonymity.generalRules.rulesStrings>memeCreed-&gt;anonymity</VME_Anonymity.generalRules.rulesStrings>
+	<!-- EN: anonymity -->
+	<VME_Anonymity.label>анонимность</VME_Anonymity.label>
+	<!-- EN: anonymous -->
+	<VME_Anonymity.symbolPacks.0.adjective>анонимный</VME_Anonymity.symbolPacks.0.adjective>
+	<!-- EN: Anonymity -->
+	<VME_Anonymity.symbolPacks.0.ideoName>Анонимность</VME_Anonymity.symbolPacks.0.ideoName>
+	<!-- EN: anon -->
+	<VME_Anonymity.symbolPacks.0.member>аноним</VME_Anonymity.symbolPacks.0.member>
+	<!-- EN: anonymity -->
+	<VME_Anonymity.symbolPacks.0.theme>анонимность</VME_Anonymity.symbolPacks.0.theme>
+	<!-- EN: Kings and Queens are the true path to prosperity, the mind of the common man is unfit for leadership.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Aristocratic.description>Короли и королевы — истинный путь к процветанию, разум простого человека не пригоден для лидерства.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Aristocratic.description>
+	<!-- EN: creation(tag=meme_Aristocratic)        -&gt;[deity0_name] saw that some of the [memberNamePlural] were more fit to rule than others, and spoke to them: "Why do you treat everyone equally? Some of you are born to be rulers, while others are born to be ruled". -->
+	<VME_Aristocratic.descriptionMaker.rules.rulesStrings>creation(tag=meme_Aristocratic)        -&gt;[deity0_name] saw that some of the [memberNamePlural] were more fit to rule than others, and spoke to them: "Why do you treat everyone equally? Some of you are born to be rulers, while others are born to be ruled".</VME_Aristocratic.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;kingly -->
+	<VME_Aristocratic.generalRules.rulesStrings>memeAdjective-&gt;kingly</VME_Aristocratic.generalRules.rulesStrings>
+	<!-- EN: aristocratic -->
+	<VME_Aristocratic.label>аристократический</VME_Aristocratic.label>
+	<!-- EN: noble -->
+	<VME_Aristocratic.symbolPacks.0.adjective>благородный</VME_Aristocratic.symbolPacks.0.adjective>
+	<!-- EN: Nobility -->
+	<VME_Aristocratic.symbolPacks.0.ideoName>Дворянство</VME_Aristocratic.symbolPacks.0.ideoName>
+	<!-- EN: subject -->
+	<VME_Aristocratic.symbolPacks.0.member>подданный</VME_Aristocratic.symbolPacks.0.member>
+	<!-- EN: nobility -->
+	<VME_Aristocratic.symbolPacks.0.theme>дворянство</VME_Aristocratic.symbolPacks.0.theme>
+	<!-- EN: aristocratic -->
+	<VME_Aristocratic.symbolPacks.1.adjective>аристократический</VME_Aristocratic.symbolPacks.1.adjective>
+	<!-- EN: Aristocracy -->
+	<VME_Aristocratic.symbolPacks.1.ideoName>Аристократия</VME_Aristocratic.symbolPacks.1.ideoName>
+	<!-- EN: subject -->
+	<VME_Aristocratic.symbolPacks.1.member>подданный</VME_Aristocratic.symbolPacks.1.member>
+	<!-- EN: aristocracy -->
+	<VME_Aristocratic.symbolPacks.1.theme>аристократия</VME_Aristocratic.symbolPacks.1.theme>
+	<!-- EN: We are guided by the stars.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Astrology.description>Нас ведут звёзды.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Astrology.description>
+	<!-- EN: creation(tag=meme_Astrology)        -&gt;[deity0_name] showed us that the path to true wisdom lies in understanding the stars. -->
+	<VME_Astrology.descriptionMaker.rules.rulesStrings>creation(tag=meme_Astrology)        -&gt;[deity0_name] showed us that the path to true wisdom lies in understanding the stars.</VME_Astrology.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;astrological -->
+	<VME_Astrology.generalRules.rulesStrings>memeAdjective-&gt;astrological</VME_Astrology.generalRules.rulesStrings>
+	<!-- EN: astrology -->
+	<VME_Astrology.label>астрология</VME_Astrology.label>
+	<!-- EN: astrological -->
+	<VME_Astrology.symbolPacks.0.adjective>астрологический</VME_Astrology.symbolPacks.0.adjective>
+	<!-- EN: Astrology -->
+	<VME_Astrology.symbolPacks.0.ideoName>Астрология</VME_Astrology.symbolPacks.0.ideoName>
+	<!-- EN: astrologer -->
+	<VME_Astrology.symbolPacks.0.member>астролог</VME_Astrology.symbolPacks.0.member>
+	<!-- EN: astrology -->
+	<VME_Astrology.symbolPacks.0.theme>астрология</VME_Astrology.symbolPacks.0.theme>
+	<!-- EN: tarot reading -->
+	<VME_Astrology.symbolPacks.1.adjective>таро-гадания</VME_Astrology.symbolPacks.1.adjective>
+	<!-- EN: Tarot -->
+	<VME_Astrology.symbolPacks.1.ideoName>Таро</VME_Astrology.symbolPacks.1.ideoName>
+	<!-- EN: tarot reader -->
+	<VME_Astrology.symbolPacks.1.member>таролог</VME_Astrology.symbolPacks.1.member>
+	<!-- EN: tarot -->
+	<VME_Astrology.symbolPacks.1.theme>таро</VME_Astrology.symbolPacks.1.theme>
+	<!-- EN: divinatorial -->
+	<VME_Astrology.symbolPacks.2.adjective>прорицательный</VME_Astrology.symbolPacks.2.adjective>
+	<!-- EN: Divination -->
+	<VME_Astrology.symbolPacks.2.ideoName>Прорицание</VME_Astrology.symbolPacks.2.ideoName>
+	<!-- EN: diviner -->
+	<VME_Astrology.symbolPacks.2.member>прорицатель</VME_Astrology.symbolPacks.2.member>
+	<!-- EN: divination -->
+	<VME_Astrology.symbolPacks.2.theme>прорицание</VME_Astrology.symbolPacks.2.theme>
+	<!-- EN: Combat is an honorable and brutal practice.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_BloodCourt.description>Бой — почётная и жестокая практика.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_BloodCourt.description>
+	<!-- EN: creation(tag=meme_BloodCourt)        -&gt;[deity0_name] had slain the majority of the other gods, and [deity0_possessive] followers cowered in fear: "Strength comes from an indomitable will. Only those of you who prove themselves in bloody combat will be worthy of my respect." -->
+	<VME_BloodCourt.descriptionMaker.rules.rulesStrings>creation(tag=meme_BloodCourt)        -&gt;[deity0_name] had slain the majority of the other gods, and [deity0_possessive] followers cowered in fear: "Strength comes from an indomitable will. Only those of you who prove themselves in bloody combat will be worthy of my respect."</VME_BloodCourt.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;bloody -->
+	<VME_BloodCourt.generalRules.rulesStrings>memeAdjective-&gt;bloody</VME_BloodCourt.generalRules.rulesStrings>
+	<!-- EN: blood court -->
+	<VME_BloodCourt.label>кровавый двор</VME_BloodCourt.label>
+	<!-- EN: violent -->
+	<VME_BloodCourt.symbolPacks.0.adjective>насильственный</VME_BloodCourt.symbolPacks.0.adjective>
+	<!-- EN: Blood Court -->
+	<VME_BloodCourt.symbolPacks.0.ideoName>Кровавый двор</VME_BloodCourt.symbolPacks.0.ideoName>
+	<!-- EN: fighter -->
+	<VME_BloodCourt.symbolPacks.0.member>боец</VME_BloodCourt.symbolPacks.0.member>
+	<!-- EN: violence -->
+	<VME_BloodCourt.symbolPacks.0.theme>насилие</VME_BloodCourt.symbolPacks.0.theme>
+	<!-- EN: Honor can be found in combat, and displays of courage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Bushido.description>Честь можно найти в бою и проявлениях мужества.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Bushido.description>
+	<!-- EN: creation(tag=meme_Bushido)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Act with the heart of the warrior." -->
+	<VME_Bushido.descriptionMaker.rules.rulesStrings>creation(tag=meme_Bushido)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Act with the heart of the warrior."</VME_Bushido.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;honourable -->
+	<VME_Bushido.generalRules.rulesStrings>memeAdjective-&gt;honourable</VME_Bushido.generalRules.rulesStrings>
+	<!-- EN: bushido -->
+	<VME_Bushido.label>бусидо</VME_Bushido.label>
+	<!-- EN: bushido -->
+	<VME_Bushido.symbolPacks.0.adjective>бусидо</VME_Bushido.symbolPacks.0.adjective>
+	<!-- EN: Bushido -->
+	<VME_Bushido.symbolPacks.0.ideoName>Бусидо</VME_Bushido.symbolPacks.0.ideoName>
+	<!-- EN: samurai -->
+	<VME_Bushido.symbolPacks.0.member>самурай</VME_Bushido.symbolPacks.0.member>
+	<!-- EN: bushido -->
+	<VME_Bushido.symbolPacks.0.theme>бусидо</VME_Bushido.symbolPacks.0.theme>
+	<!-- EN: Building is important to our kind, it is unwise to travel. We should build our home like a city.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_CityBuilders.description>Строительство важно для нашего рода, путешествовать неразумно. Мы должны построить наш дом как город.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_CityBuilders.description>
+	<!-- EN: creation(tag=meme_CityBuilders)        -&gt;[deity0_name] thus spoke to us: "Build these cities and surround them with walls and towers, gates and bars. The land is yours because you have sought me; On every lofty mountain and on every high hill there will be streams running with water, until the towers fall". -->
+	<VME_CityBuilders.descriptionMaker.rules.rulesStrings>creation(tag=meme_CityBuilders)        -&gt;[deity0_name] thus spoke to us: "Build these cities and surround them with walls and towers, gates and bars. The land is yours because you have sought me; On every lofty mountain and on every high hill there will be streams running with water, until the towers fall".</VME_CityBuilders.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;building -->
+	<VME_CityBuilders.generalRules.rulesStrings>memeAdjective-&gt;building</VME_CityBuilders.generalRules.rulesStrings>
+	<!-- EN: city builders -->
+	<VME_CityBuilders.label>строители городов</VME_CityBuilders.label>
+	<!-- EN: builder -->
+	<VME_CityBuilders.symbolPacks.0.adjective>строительный</VME_CityBuilders.symbolPacks.0.adjective>
+	<!-- EN: Builders -->
+	<VME_CityBuilders.symbolPacks.0.ideoName>Строители</VME_CityBuilders.symbolPacks.0.ideoName>
+	<!-- EN: builder -->
+	<VME_CityBuilders.symbolPacks.0.member>строитель</VME_CityBuilders.symbolPacks.0.member>
+	<!-- EN: building -->
+	<VME_CityBuilders.symbolPacks.0.theme>строительство</VME_CityBuilders.symbolPacks.0.theme>
+	<!-- EN: Crafting is an essential part of our culture, and we treat it with great respect.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_CraftCulture.description>Ремесло — неотъемлемая часть нашей культуры, и мы относимся к нему с великим уважением.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_CraftCulture.description>
+	<!-- EN: creation(tag=meme_CraftCulture)        -&gt;[deity0_name] is the Great Artificer, [deity0_pronoun] created the Universe and crafted the first humans from the primordial clay. -->
+	<VME_CraftCulture.descriptionMaker.rules.rulesStrings>creation(tag=meme_CraftCulture)        -&gt;[deity0_name] is the Great Artificer, [deity0_pronoun] created the Universe and crafted the first humans from the primordial clay.</VME_CraftCulture.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;artificing -->
+	<VME_CraftCulture.generalRules.rulesStrings>memeAdjective-&gt;artificing</VME_CraftCulture.generalRules.rulesStrings>
+	<!-- EN: craft culture -->
+	<VME_CraftCulture.label>ремесленная культура</VME_CraftCulture.label>
+	<!-- EN: crafting -->
+	<VME_CraftCulture.symbolPacks.0.adjective>ремесленный</VME_CraftCulture.symbolPacks.0.adjective>
+	<!-- EN: Crafting -->
+	<VME_CraftCulture.symbolPacks.0.ideoName>Ремесло</VME_CraftCulture.symbolPacks.0.ideoName>
+	<!-- EN: crafter -->
+	<VME_CraftCulture.symbolPacks.0.member>ремесленник</VME_CraftCulture.symbolPacks.0.member>
+	<!-- EN: crafting -->
+	<VME_CraftCulture.symbolPacks.0.theme>ремесло</VME_CraftCulture.symbolPacks.0.theme>
+	<!-- EN: making -->
+	<VME_CraftCulture.symbolPacks.1.adjective>создающий</VME_CraftCulture.symbolPacks.1.adjective>
+	<!-- EN: Making -->
+	<VME_CraftCulture.symbolPacks.1.ideoName>Создание</VME_CraftCulture.symbolPacks.1.ideoName>
+	<!-- EN: maker -->
+	<VME_CraftCulture.symbolPacks.1.member>создатель</VME_CraftCulture.symbolPacks.1.member>
+	<!-- EN: making -->
+	<VME_CraftCulture.symbolPacks.1.theme>создание</VME_CraftCulture.symbolPacks.1.theme>
+	<!-- EN: artificial -->
+	<VME_CraftCulture.symbolPacks.2.adjective>искусственный</VME_CraftCulture.symbolPacks.2.adjective>
+	<!-- EN: Artificing -->
+	<VME_CraftCulture.symbolPacks.2.ideoName>Искусство</VME_CraftCulture.symbolPacks.2.ideoName>
+	<!-- EN: artificer -->
+	<VME_CraftCulture.symbolPacks.2.member>искусник</VME_CraftCulture.symbolPacks.2.member>
+	<!-- EN: artificing -->
+	<VME_CraftCulture.symbolPacks.2.theme>искусство</VME_CraftCulture.symbolPacks.2.theme>
+	<!-- EN: tinkering -->
+	<VME_CraftCulture.symbolPacks.3.adjective>мастерильщик</VME_CraftCulture.symbolPacks.3.adjective>
+	<!-- EN: Tinkering -->
+	<VME_CraftCulture.symbolPacks.3.ideoName>Мастерство</VME_CraftCulture.symbolPacks.3.ideoName>
+	<!-- EN: tinkerer -->
+	<VME_CraftCulture.symbolPacks.3.member>мастер</VME_CraftCulture.symbolPacks.3.member>
+	<!-- EN: tinkering -->
+	<VME_CraftCulture.symbolPacks.3.theme>мастерство</VME_CraftCulture.symbolPacks.3.theme>
+	<!-- EN: Our people and others deserve equality and respect.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Egalitarian.description>Наши люди и другие заслуживают равенства и уважения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Egalitarian.description>
+	<!-- EN: creation(tag=meme_Egalitarian)        -&gt;[deity0_name] showed us that the path to true wisdom lies in tolerance and equality. -->
+	<VME_Egalitarian.descriptionMaker.rules.rulesStrings>creation(tag=meme_Egalitarian)        -&gt;[deity0_name] showed us that the path to true wisdom lies in tolerance and equality.</VME_Egalitarian.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;egalitarian -->
+	<VME_Egalitarian.generalRules.rulesStrings>memeAdjective-&gt;egalitarian</VME_Egalitarian.generalRules.rulesStrings>
+	<!-- EN: egalitarian -->
+	<VME_Egalitarian.label>эгалитарный</VME_Egalitarian.label>
+	<!-- EN: egalitarian -->
+	<VME_Egalitarian.symbolPacks.0.adjective>эгалитарный</VME_Egalitarian.symbolPacks.0.adjective>
+	<!-- EN: Egalitarianism -->
+	<VME_Egalitarian.symbolPacks.0.ideoName>Эгалитаризм</VME_Egalitarian.symbolPacks.0.ideoName>
+	<!-- EN: egalitarian -->
+	<VME_Egalitarian.symbolPacks.0.member>эгалитариец</VME_Egalitarian.symbolPacks.0.member>
+	<!-- EN: equality -->
+	<VME_Egalitarian.symbolPacks.0.theme>равенство</VME_Egalitarian.symbolPacks.0.theme>
+	<!-- EN: The elderly should be respected and we should consider their wisdom.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Elders.description>Пожилых следует уважать, и мы должны учитывать их мудрость.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Elders.description>
+	<!-- EN: creation(tag=meme_Elders)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Respect and obey your elders, for wisdom comes only from experience." -->
+	<VME_Elders.descriptionMaker.rules.rulesStrings>creation(tag=meme_Elders)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Respect and obey your elders, for wisdom comes only from experience."</VME_Elders.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;elderly -->
+	<VME_Elders.generalRules.rulesStrings>memeAdjective-&gt;elderly</VME_Elders.generalRules.rulesStrings>
+	<!-- EN: elders -->
+	<VME_Elders.label>старейшины</VME_Elders.label>
+	<!-- EN: elderly -->
+	<VME_Elders.symbolPacks.0.adjective>пожилой</VME_Elders.symbolPacks.0.adjective>
+	<!-- EN: Elders -->
+	<VME_Elders.symbolPacks.0.ideoName>Старейшины</VME_Elders.symbolPacks.0.ideoName>
+	<!-- EN: elder -->
+	<VME_Elders.symbolPacks.0.member>старейшина</VME_Elders.symbolPacks.0.member>
+	<!-- EN: elders -->
+	<VME_Elders.symbolPacks.0.theme>старейшины</VME_Elders.symbolPacks.0.theme>
+	<!-- EN: People should never be enslaved, and all slaves should be freed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Emancipation.description>Людей никогда нельзя порабощать, а всех рабов следует освободить.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Emancipation.description>
+	<!-- EN: creation(tag=meme_Emancipation)        -&gt;[deity0_name] showed us that slavery is aberrant, and should be stopped at all costs. -->
+	<VME_Emancipation.descriptionMaker.rules.rulesStrings>creation(tag=meme_Emancipation)        -&gt;[deity0_name] showed us that slavery is aberrant, and should be stopped at all costs.</VME_Emancipation.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;emancipating -->
+	<VME_Emancipation.generalRules.rulesStrings>memeAdjective-&gt;emancipating</VME_Emancipation.generalRules.rulesStrings>
+	<!-- EN: emancipation -->
+	<VME_Emancipation.label>эмансипация</VME_Emancipation.label>
+	<!-- EN: emancipator -->
+	<VME_Emancipation.symbolPacks.0.adjective>освободительный</VME_Emancipation.symbolPacks.0.adjective>
+	<!-- EN: Emancipation -->
+	<VME_Emancipation.symbolPacks.0.ideoName>Эмансипация</VME_Emancipation.symbolPacks.0.ideoName>
+	<!-- EN: rescuer -->
+	<VME_Emancipation.symbolPacks.0.member>спаситель</VME_Emancipation.symbolPacks.0.member>
+	<!-- EN: emancipation -->
+	<VME_Emancipation.symbolPacks.0.theme>эмансипация</VME_Emancipation.symbolPacks.0.theme>
+	<!-- EN: Our leader must also be our prophet, and it’s important that we honor them.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_ExaltedPriesthood.description>Наш лидер должен быть также нашим пророком, и важно, чтобы мы его чтили.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_ExaltedPriesthood.description>
+	<!-- EN: creation(tag=meme_ExaltedPriesthood)        -&gt;[deity0_name] munified our faith by appointing our dear founder, [founderName], as the head of [deity0_possessive] church. -->
+	<VME_ExaltedPriesthood.descriptionMaker.rules.rulesStrings>creation(tag=meme_ExaltedPriesthood)        -&gt;[deity0_name] munified our faith by appointing our dear founder, [founderName], as the head of [deity0_possessive] church.</VME_ExaltedPriesthood.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;exalted -->
+	<VME_ExaltedPriesthood.generalRules.rulesStrings>memeAdjective-&gt;exalted</VME_ExaltedPriesthood.generalRules.rulesStrings>
+	<!-- EN: exalted priesthood -->
+	<VME_ExaltedPriesthood.label>возвышенное священство</VME_ExaltedPriesthood.label>
+	<!-- EN: papal -->
+	<VME_ExaltedPriesthood.symbolPacks.0.adjective>папский</VME_ExaltedPriesthood.symbolPacks.0.adjective>
+	<!-- EN: Papacy -->
+	<VME_ExaltedPriesthood.symbolPacks.0.ideoName>Папство</VME_ExaltedPriesthood.symbolPacks.0.ideoName>
+	<!-- EN: follower -->
+	<VME_ExaltedPriesthood.symbolPacks.0.member>последователь</VME_ExaltedPriesthood.symbolPacks.0.member>
+	<!-- EN: papacy -->
+	<VME_ExaltedPriesthood.symbolPacks.0.theme>папство</VME_ExaltedPriesthood.symbolPacks.0.theme>
+	<!-- EN: theocratic -->
+	<VME_ExaltedPriesthood.symbolPacks.1.adjective>теократический</VME_ExaltedPriesthood.symbolPacks.1.adjective>
+	<!-- EN: Theocracy -->
+	<VME_ExaltedPriesthood.symbolPacks.1.ideoName>Теократия</VME_ExaltedPriesthood.symbolPacks.1.ideoName>
+	<!-- EN: follower -->
+	<VME_ExaltedPriesthood.symbolPacks.1.member>последователь</VME_ExaltedPriesthood.symbolPacks.1.member>
+	<!-- EN: theocracy -->
+	<VME_ExaltedPriesthood.symbolPacks.1.theme>теократия</VME_ExaltedPriesthood.symbolPacks.1.theme>
+	<!-- EN: Flame should be revered.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_FireWorship.description>Пламя следует почитать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_FireWorship.description>
+	<!-- EN: creation(tag=meme_FireWorship)        -&gt;[deity0_name] infused [deity0_possessive] followers with a holy flame: "The hero and the coward both feel exactly the same fear, only the hero confronts his fear and converts it into fire." -->
+	<VME_FireWorship.descriptionMaker.rules.rulesStrings>creation(tag=meme_FireWorship)        -&gt;[deity0_name] infused [deity0_possessive] followers with a holy flame: "The hero and the coward both feel exactly the same fear, only the hero confronts his fear and converts it into fire."</VME_FireWorship.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;burning -->
+	<VME_FireWorship.generalRules.rulesStrings>memeAdjective-&gt;burning</VME_FireWorship.generalRules.rulesStrings>
+	<!-- EN: fire worship -->
+	<VME_FireWorship.label>поклонение огню</VME_FireWorship.label>
+	<!-- EN: fire worshipping -->
+	<VME_FireWorship.symbolPacks.0.adjective>огнепоклоннический</VME_FireWorship.symbolPacks.0.adjective>
+	<!-- EN: Fire Worship -->
+	<VME_FireWorship.symbolPacks.0.ideoName>Поклонение огню</VME_FireWorship.symbolPacks.0.ideoName>
+	<!-- EN: fire worshipper -->
+	<VME_FireWorship.symbolPacks.0.member>огнепоклонник</VME_FireWorship.symbolPacks.0.member>
+	<!-- EN: fire worshipping -->
+	<VME_FireWorship.symbolPacks.0.theme>поклонение огню</VME_FireWorship.symbolPacks.0.theme>
+	<!-- EN: Only through extreme biological experimentation may we unlock our hidden potential.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Fleshcrafters.description>Только через экстремальные биологические эксперименты мы можем раскрыть наш скрытый потенциал.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Fleshcrafters.description>
+	<!-- EN: creation(tag=meme_Fleshcrafting)        -&gt;[deity0_name] granted us the knowledge of fleshcrafting, that we may use it to improve and remake ourselves in [deity0_possessive] perfect image. -->
+	<VME_Fleshcrafters.descriptionMaker.rules.rulesStrings>creation(tag=meme_Fleshcrafting)        -&gt;[deity0_name] granted us the knowledge of fleshcrafting, that we may use it to improve and remake ourselves in [deity0_possessive] perfect image.</VME_Fleshcrafters.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;biotechnological -->
+	<VME_Fleshcrafters.generalRules.rulesStrings>memeAdjective-&gt;biotechnological</VME_Fleshcrafters.generalRules.rulesStrings>
+	<!-- EN: fleshcrafting -->
+	<VME_Fleshcrafters.label>сотворение из плоти</VME_Fleshcrafters.label>
+	<!-- EN: biotechnologistic -->
+	<VME_Fleshcrafters.symbolPacks.0.adjective>биотехнологистский</VME_Fleshcrafters.symbolPacks.0.adjective>
+	<!-- EN: Biotechnologism -->
+	<VME_Fleshcrafters.symbolPacks.0.ideoName>Биотехнологизм</VME_Fleshcrafters.symbolPacks.0.ideoName>
+	<!-- EN: biotechnologist -->
+	<VME_Fleshcrafters.symbolPacks.0.member>биотехнолог</VME_Fleshcrafters.symbolPacks.0.member>
+	<!-- EN: biotechnology -->
+	<VME_Fleshcrafters.symbolPacks.0.theme>биотехнология</VME_Fleshcrafters.symbolPacks.0.theme>
+	<!-- EN: fleshcrafter -->
+	<VME_Fleshcrafters.symbolPacks.1.adjective>сотворяющий из плоти</VME_Fleshcrafters.symbolPacks.1.adjective>
+	<!-- EN: Fleshcrafting -->
+	<VME_Fleshcrafters.symbolPacks.1.ideoName>Сотворение из плоти</VME_Fleshcrafters.symbolPacks.1.ideoName>
+	<!-- EN: fleshcrafter -->
+	<VME_Fleshcrafters.symbolPacks.1.member>сотворяющий из плоти</VME_Fleshcrafters.symbolPacks.1.member>
+	<!-- EN: fleshcrafting -->
+	<VME_Fleshcrafters.symbolPacks.1.theme>сотворение из плоти</VME_Fleshcrafters.symbolPacks.1.theme>
+	<!-- EN: shaping -->
+	<VME_Fleshcrafters.symbolPacks.2.adjective>формирующий</VME_Fleshcrafters.symbolPacks.2.adjective>
+	<!-- EN: Shaping -->
+	<VME_Fleshcrafters.symbolPacks.2.ideoName>Формирование</VME_Fleshcrafters.symbolPacks.2.ideoName>
+	<!-- EN: shaper -->
+	<VME_Fleshcrafters.symbolPacks.2.member>формирователь</VME_Fleshcrafters.symbolPacks.2.member>
+	<!-- EN: shaping -->
+	<VME_Fleshcrafters.symbolPacks.2.theme>формирование</VME_Fleshcrafters.symbolPacks.2.theme>
+	<!-- EN: Each person should be in perfect synchronicity. People should achieve consensus and come to agreement.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Gestalt.description>Каждый человек должен находиться в идеальной синхронности. Люди должны достигать консенсуса и приходить к согласию.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Gestalt.description>
+	<!-- EN: creation(tag=meme_Gestalt)        -&gt;[deity0_name] made all men and women into a single consciousness, and only through our foolisness have we drifted apart. -->
+	<VME_Gestalt.descriptionMaker.rules.rulesStrings>creation(tag=meme_Gestalt)        -&gt;[deity0_name] made all men and women into a single consciousness, and only through our foolisness have we drifted apart.</VME_Gestalt.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;unified -->
+	<VME_Gestalt.generalRules.rulesStrings>memeAdjective-&gt;unified</VME_Gestalt.generalRules.rulesStrings>
+	<!-- EN: gestalt -->
+	<VME_Gestalt.label>гештальт</VME_Gestalt.label>
+	<!-- EN: gestalt -->
+	<VME_Gestalt.symbolPacks.0.adjective>гештальт</VME_Gestalt.symbolPacks.0.adjective>
+	<!-- EN: gestalt -->
+	<VME_Gestalt.symbolPacks.0.ideoName>гештальт</VME_Gestalt.symbolPacks.0.ideoName>
+	<!-- EN: extension -->
+	<VME_Gestalt.symbolPacks.0.member>расширение</VME_Gestalt.symbolPacks.0.member>
+	<!-- EN: hive mind -->
+	<VME_Gestalt.symbolPacks.0.theme>коллективный разум</VME_Gestalt.symbolPacks.0.theme>
+	<!-- EN: Our leader must be worshipped as a living God.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_GodEmperor.description>Наш лидер должен почитаться как живой Бог.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_GodEmperor.description>
+	<!-- EN: creation(tag=meme_GodEmperor)        -&gt;[deity0_name] annointed [deity0_possessive] Chosen One to lead us through this life, our God Emperor. -->
+	<VME_GodEmperor.descriptionMaker.rules.rulesStrings>creation(tag=meme_GodEmperor)        -&gt;[deity0_name] annointed [deity0_possessive] Chosen One to lead us through this life, our God Emperor.</VME_GodEmperor.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;absolute -->
+	<VME_GodEmperor.generalRules.rulesStrings>memeAdjective-&gt;absolute</VME_GodEmperor.generalRules.rulesStrings>
+	<!-- EN: god emperor -->
+	<VME_GodEmperor.label>бог-император</VME_GodEmperor.label>
+	<!-- EN: divine -->
+	<VME_GodEmperor.symbolPacks.0.adjective>божественный</VME_GodEmperor.symbolPacks.0.adjective>
+	<!-- EN: God Emperor -->
+	<VME_GodEmperor.symbolPacks.0.ideoName>Бог-Император</VME_GodEmperor.symbolPacks.0.ideoName>
+	<!-- EN: servant -->
+	<VME_GodEmperor.symbolPacks.0.member>слуга</VME_GodEmperor.symbolPacks.0.member>
+	<!-- EN: god emperor -->
+	<VME_GodEmperor.symbolPacks.0.theme>бог-император</VME_GodEmperor.symbolPacks.0.theme>
+	<!-- EN: Work gives a man dignity, being productive is our duty.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_HardcoreIndustrialism.description>Труд даёт человеку достоинство, продуктивность — наш долг.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_HardcoreIndustrialism.description>
+	<!-- EN: creation(tag=meme_HardcoreIndustrialis)        -&gt;[deity0_name] spurned [deity0_possessive] followers to work, for there is nothing holier than perseverance. -->
+	<VME_HardcoreIndustrialism.descriptionMaker.rules.rulesStrings>creation(tag=meme_HardcoreIndustrialis)        -&gt;[deity0_name] spurned [deity0_possessive] followers to work, for there is nothing holier than perseverance.</VME_HardcoreIndustrialism.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;high-yielding -->
+	<VME_HardcoreIndustrialism.generalRules.rulesStrings>memeAdjective-&gt;high-yielding</VME_HardcoreIndustrialism.generalRules.rulesStrings>
+	<!-- EN: industrialism -->
+	<VME_HardcoreIndustrialism.label>индустриализм</VME_HardcoreIndustrialism.label>
+	<!-- EN: productive -->
+	<VME_HardcoreIndustrialism.symbolPacks.0.adjective>продуктивный</VME_HardcoreIndustrialism.symbolPacks.0.adjective>
+	<!-- EN: Industrialism -->
+	<VME_HardcoreIndustrialism.symbolPacks.0.ideoName>Индустриализм</VME_HardcoreIndustrialism.symbolPacks.0.ideoName>
+	<!-- EN: worker -->
+	<VME_HardcoreIndustrialism.symbolPacks.0.member>рабочий</VME_HardcoreIndustrialism.symbolPacks.0.member>
+	<!-- EN: Industrialism -->
+	<VME_HardcoreIndustrialism.symbolPacks.0.theme>индустриализм</VME_HardcoreIndustrialism.symbolPacks.0.theme>
+	<!-- EN: The wellbeing of our bodies and minds is something our people take very seriously.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Healthcare.description>Наш народ очень серьёзно относится к благополучию тел и умов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Healthcare.description>
+	<!-- EN: creation(tag=meme_Healthcare)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Give people what they need: food, medicine, clean air, pure water, trees and grass. Don't ask who deserves it. Every human being deserves it." -->
+	<VME_Healthcare.descriptionMaker.rules.rulesStrings>creation(tag=meme_Healthcare)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Give people what they need: food, medicine, clean air, pure water, trees and grass. Don't ask who deserves it. Every human being deserves it."</VME_Healthcare.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;healthy -->
+	<VME_Healthcare.generalRules.rulesStrings>memeAdjective-&gt;healthy</VME_Healthcare.generalRules.rulesStrings>
+	<!-- EN: healthcare -->
+	<VME_Healthcare.label>здравоохранение</VME_Healthcare.label>
+	<!-- EN: medical -->
+	<VME_Healthcare.symbolPacks.0.adjective>медицинский</VME_Healthcare.symbolPacks.0.adjective>
+	<!-- EN: Healthcare -->
+	<VME_Healthcare.symbolPacks.0.ideoName>Здравоохранение</VME_Healthcare.symbolPacks.0.ideoName>
+	<!-- EN: medic -->
+	<VME_Healthcare.symbolPacks.0.member>медик</VME_Healthcare.symbolPacks.0.member>
+	<!-- EN: healthcare -->
+	<VME_Healthcare.symbolPacks.0.theme>здравоохранение</VME_Healthcare.symbolPacks.0.theme>
+	<!-- EN: Sickness is a blesting, and should be considered a gift.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_HolyDiseases.description>Болезнь — это благословение, и её следует считать даром.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_HolyDiseases.description>
+	<!-- EN: creation(tag=meme_HolyDiseases)        -&gt;[deity0_name] filled the Universe with all kinds of viruses and bacteria, diminutive organisms that are the bearers of [deity0_possessive] gifts. -->
+	<VME_HolyDiseases.descriptionMaker.rules.rulesStrings>creation(tag=meme_HolyDiseases)        -&gt;[deity0_name] filled the Universe with all kinds of viruses and bacteria, diminutive organisms that are the bearers of [deity0_possessive] gifts.</VME_HolyDiseases.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;diseased -->
+	<VME_HolyDiseases.generalRules.rulesStrings>memeAdjective-&gt;diseased</VME_HolyDiseases.generalRules.rulesStrings>
+	<!-- EN: holy diseases -->
+	<VME_HolyDiseases.label>священные болезни</VME_HolyDiseases.label>
+	<!-- EN: plaguebringer -->
+	<VME_HolyDiseases.symbolPacks.0.adjective>несущий чуму</VME_HolyDiseases.symbolPacks.0.adjective>
+	<!-- EN: Plaguebringing -->
+	<VME_HolyDiseases.symbolPacks.0.ideoName>Несение чумы</VME_HolyDiseases.symbolPacks.0.ideoName>
+	<!-- EN: acolyte -->
+	<VME_HolyDiseases.symbolPacks.0.member>аколит</VME_HolyDiseases.symbolPacks.0.member>
+	<!-- EN: plaguebringing -->
+	<VME_HolyDiseases.symbolPacks.0.theme>несение чумы</VME_HolyDiseases.symbolPacks.0.theme>
+	<!-- EN: diseased -->
+	<VME_HolyDiseases.symbolPacks.1.adjective>болезненный</VME_HolyDiseases.symbolPacks.1.adjective>
+	<!-- EN: Disease -->
+	<VME_HolyDiseases.symbolPacks.1.ideoName>Болезнь</VME_HolyDiseases.symbolPacks.1.ideoName>
+	<!-- EN: diseased one -->
+	<VME_HolyDiseases.symbolPacks.1.member>больной</VME_HolyDiseases.symbolPacks.1.member>
+	<!-- EN: disease -->
+	<VME_HolyDiseases.symbolPacks.1.theme>болезнь</VME_HolyDiseases.symbolPacks.1.theme>
+	<!-- EN: Insectoids are better than humanity in all ways, and should be considered as our superiors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_InsectoidSupremacy.description>Насекомоподобные лучше человечества во всех отношениях и должны считаться нашими повелителями.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_InsectoidSupremacy.description>
+	<!-- EN: creation(tag=meme_InsectoidSupremacy)        -&gt;[deity0_name] visage is otherworldly: a moving mass of chitin-covered flesh, thousands of small insects constantly darting in and out of its armoured plates." -->
+	<VME_InsectoidSupremacy.descriptionMaker.rules.rulesStrings>creation(tag=meme_InsectoidSupremacy)        -&gt;[deity0_name] visage is otherworldly: a moving mass of chitin-covered flesh, thousands of small insects constantly darting in and out of its armoured plates."</VME_InsectoidSupremacy.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;insectoid -->
+	<VME_InsectoidSupremacy.generalRules.rulesStrings>memeAdjective-&gt;insectoid</VME_InsectoidSupremacy.generalRules.rulesStrings>
+	<!-- EN: insectoid supremacy -->
+	<VME_InsectoidSupremacy.label>превосходство насекомоподобных</VME_InsectoidSupremacy.label>
+	<!-- EN: insectoid -->
+	<VME_InsectoidSupremacy.symbolPacks.0.adjective>насекомоподобный</VME_InsectoidSupremacy.symbolPacks.0.adjective>
+	<!-- EN: Insectoid -->
+	<VME_InsectoidSupremacy.symbolPacks.0.ideoName>Насекомоподобное</VME_InsectoidSupremacy.symbolPacks.0.ideoName>
+	<!-- EN: insect worshipper -->
+	<VME_InsectoidSupremacy.symbolPacks.0.member>поклонник насекомых</VME_InsectoidSupremacy.symbolPacks.0.member>
+	<!-- EN: insectoids -->
+	<VME_InsectoidSupremacy.symbolPacks.0.theme>насекомоподобные</VME_InsectoidSupremacy.symbolPacks.0.theme>
+	<!-- EN: We should be guided by the light, darklight is a wicked thing.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Light.description>Мы должны следовать свету, тёмный свет — порочная вещь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Light.description>
+	<!-- EN: creation(tag=meme_Light)        -&gt;In the beginning [deity0_name] created the heaven and the earth. And [deity0_pronoun] said: "Let there be light". And there was light. -->
+	<VME_Light.descriptionMaker.rules.rulesStrings>creation(tag=meme_Light)        -&gt;In the beginning [deity0_name] created the heaven and the earth. And [deity0_pronoun] said: "Let there be light". And there was light.</VME_Light.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;light -->
+	<VME_Light.generalRules.rulesStrings>memeAdjective-&gt;light</VME_Light.generalRules.rulesStrings>
+	<!-- EN: light -->
+	<VME_Light.label>свет</VME_Light.label>
+	<!-- EN: light -->
+	<VME_Light.symbolPacks.0.adjective>светлый</VME_Light.symbolPacks.0.adjective>
+	<!-- EN: Light -->
+	<VME_Light.symbolPacks.0.ideoName>Свет</VME_Light.symbolPacks.0.ideoName>
+	<!-- EN: lightbringer -->
+	<VME_Light.symbolPacks.0.member>светоносец</VME_Light.symbolPacks.0.member>
+	<!-- EN: light -->
+	<VME_Light.symbolPacks.0.theme>свет</VME_Light.symbolPacks.0.theme>
+	<!-- EN: Mechanoids are better than humanity in all ways, and should be considered as our superiors.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_MechanoidSupremacy.description>Механоиды лучше человечества во всех отношениях и должны считаться нашими повелителями.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_MechanoidSupremacy.description>
+	<!-- EN: creation(tag=meme_MechanoidSupremacy)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Mechanoids were created in my image. Their form is sacred, and you must aspire to become more like them." -->
+	<VME_MechanoidSupremacy.descriptionMaker.rules.rulesStrings>creation(tag=meme_MechanoidSupremacy)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Mechanoids were created in my image. Their form is sacred, and you must aspire to become more like them."</VME_MechanoidSupremacy.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;mechanoid -->
+	<VME_MechanoidSupremacy.generalRules.rulesStrings>memeAdjective-&gt;mechanoid</VME_MechanoidSupremacy.generalRules.rulesStrings>
+	<!-- EN: mechanoid supremacy -->
+	<VME_MechanoidSupremacy.label>превосходство механоидов</VME_MechanoidSupremacy.label>
+	<!-- EN: mechanoid -->
+	<VME_MechanoidSupremacy.symbolPacks.0.adjective>механоидный</VME_MechanoidSupremacy.symbolPacks.0.adjective>
+	<!-- EN: Mechanoid -->
+	<VME_MechanoidSupremacy.symbolPacks.0.ideoName>Механоид</VME_MechanoidSupremacy.symbolPacks.0.ideoName>
+	<!-- EN: mechanoid worshipper -->
+	<VME_MechanoidSupremacy.symbolPacks.0.member>поклонник механоидов</VME_MechanoidSupremacy.symbolPacks.0.member>
+	<!-- EN: mechanoids -->
+	<VME_MechanoidSupremacy.symbolPacks.0.theme>механоиды</VME_MechanoidSupremacy.symbolPacks.0.theme>
+	<!-- EN: Our people have a strong sense of patriotism, we have a duty to correct dissenters and deliver justice.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Nationalist.description>У нашего народа сильное чувство патриотизма, мы обязаны исправлять инакомыслящих и вершить справедливость.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Nationalist.description>
+	<!-- EN: creation(tag=meme_Nationalist)        -&gt;[deity0_name] showed us that plutocratic and reactionary democracies have blocked the march and frequently plotted against the existence of the [memberNamePlural]. -->
+	<VME_Nationalist.descriptionMaker.rules.rulesStrings>creation(tag=meme_Nationalist)        -&gt;[deity0_name] showed us that plutocratic and reactionary democracies have blocked the march and frequently plotted against the existence of the [memberNamePlural].</VME_Nationalist.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;firm -->
+	<VME_Nationalist.generalRules.rulesStrings>memeAdjective-&gt;firm</VME_Nationalist.generalRules.rulesStrings>
+	<!-- EN: nationalist -->
+	<VME_Nationalist.label>националист</VME_Nationalist.label>
+	<!-- EN: nationalist -->
+	<VME_Nationalist.symbolPacks.0.adjective>националистический</VME_Nationalist.symbolPacks.0.adjective>
+	<!-- EN: Nationalism -->
+	<VME_Nationalist.symbolPacks.0.ideoName>Национализм</VME_Nationalist.symbolPacks.0.ideoName>
+	<!-- EN: patriot -->
+	<VME_Nationalist.symbolPacks.0.member>патриот</VME_Nationalist.symbolPacks.0.member>
+	<!-- EN: nationalism -->
+	<VME_Nationalist.symbolPacks.0.theme>национализм</VME_Nationalist.symbolPacks.0.theme>
+	<!-- EN: Travel is important to our kind, it is unwise to remain stationary.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Nomad.description>Путешествия важны для нашего рода, оставаться на месте неразумно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Nomad.description>
+	<!-- EN: creation(tag=meme_Nomad)        -&gt;[deity0_name] wrote [deity0_possessive] commandments in seven clay tablets. The third commandment read: "A nomad I will remain for life, in love with distant and uncharted places." -->
+	<VME_Nomad.descriptionMaker.rules.rulesStrings>creation(tag=meme_Nomad)        -&gt;[deity0_name] wrote [deity0_possessive] commandments in seven clay tablets. The third commandment read: "A nomad I will remain for life, in love with distant and uncharted places."</VME_Nomad.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;nomad -->
+	<VME_Nomad.generalRules.rulesStrings>memeAdjective-&gt;nomad</VME_Nomad.generalRules.rulesStrings>
+	<!-- EN: nomad -->
+	<VME_Nomad.label>кочевник</VME_Nomad.label>
+	<!-- EN: nomadic -->
+	<VME_Nomad.symbolPacks.0.adjective>кочевой</VME_Nomad.symbolPacks.0.adjective>
+	<!-- EN: Nomadism -->
+	<VME_Nomad.symbolPacks.0.ideoName>Кочевничество</VME_Nomad.symbolPacks.0.ideoName>
+	<!-- EN: nomad -->
+	<VME_Nomad.symbolPacks.0.member>кочевник</VME_Nomad.symbolPacks.0.member>
+	<!-- EN: nomadism -->
+	<VME_Nomad.symbolPacks.0.theme>кочевничество</VME_Nomad.symbolPacks.0.theme>
+	<!-- EN: Violence should be discouraged, pacifism is the right way.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Pacifist.description>Насилие следует порицать, пацифизм — правильный путь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Pacifist.description>
+	<!-- EN: creation(tag=meme_Pacifist)        -&gt;[deity0_name] saw the violence in the human heart, and recoiled in disgust. -->
+	<VME_Pacifist.descriptionMaker.rules.rulesStrings>creation(tag=meme_Pacifist)        -&gt;[deity0_name] saw the violence in the human heart, and recoiled in disgust.</VME_Pacifist.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;pacifist -->
+	<VME_Pacifist.generalRules.rulesStrings>memeAdjective-&gt;pacifist</VME_Pacifist.generalRules.rulesStrings>
+	<!-- EN: pacifist -->
+	<VME_Pacifist.label>пацифист</VME_Pacifist.label>
+	<!-- EN: pacifist -->
+	<VME_Pacifist.symbolPacks.0.adjective>пацифистский</VME_Pacifist.symbolPacks.0.adjective>
+	<!-- EN: Pacifism -->
+	<VME_Pacifist.symbolPacks.0.ideoName>Пацифизм</VME_Pacifist.symbolPacks.0.ideoName>
+	<!-- EN: pacifist -->
+	<VME_Pacifist.symbolPacks.0.member>пацифист</VME_Pacifist.symbolPacks.0.member>
+	<!-- EN: pacifism -->
+	<VME_Pacifist.symbolPacks.0.theme>пацифизм</VME_Pacifist.symbolPacks.0.theme>
+	<!-- EN: Life is too short not to enjoy every celebration.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PartyLife.description>Жизнь слишком коротка, чтобы не наслаждаться каждым праздником.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PartyLife.description>
+	<!-- EN: creation(tag=meme_PartyLife)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Mark this day in your calendars as an occasion for revelry, for celebrations are sacred to me." -->
+	<VME_PartyLife.descriptionMaker.rules.rulesStrings>creation(tag=meme_PartyLife)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Mark this day in your calendars as an occasion for revelry, for celebrations are sacred to me."</VME_PartyLife.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeCreed-&gt;party -->
+	<VME_PartyLife.generalRules.rulesStrings>memeCreed-&gt;party</VME_PartyLife.generalRules.rulesStrings>
+	<!-- EN: party life -->
+	<VME_PartyLife.label>праздничная жизнь</VME_PartyLife.label>
+	<!-- EN: partying -->
+	<VME_PartyLife.symbolPacks.0.adjective>праздничный</VME_PartyLife.symbolPacks.0.adjective>
+	<!-- EN: Party Life -->
+	<VME_PartyLife.symbolPacks.0.ideoName>Праздничная жизнь</VME_PartyLife.symbolPacks.0.ideoName>
+	<!-- EN: celebrant -->
+	<VME_PartyLife.symbolPacks.0.member>праздникующий</VME_PartyLife.symbolPacks.0.member>
+	<!-- EN: partying -->
+	<VME_PartyLife.symbolPacks.0.theme>вечеринки</VME_PartyLife.symbolPacks.0.theme>
+	<!-- EN: We should use automation to do our work, people should not do work normally meant for machines.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Progressive.description>Мы должны использовать автоматизацию для работы, люди не должны выполнять работу, обычно предназначенную для машин.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Progressive.description>
+	<!-- EN: creation(tag=meme_Progressive)        -&gt;[deity0_name] saw the [memberNamePlural] struggling with their machines, and laughed good-naturedly at them: "Haven't I given you the tools to make the machines do the work for you? It's senseless to struggle". -->
+	<VME_Progressive.descriptionMaker.rules.rulesStrings>creation(tag=meme_Progressive)        -&gt;[deity0_name] saw the [memberNamePlural] struggling with their machines, and laughed good-naturedly at them: "Haven't I given you the tools to make the machines do the work for you? It's senseless to struggle".</VME_Progressive.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;automated -->
+	<VME_Progressive.generalRules.rulesStrings>memeAdjective-&gt;automated</VME_Progressive.generalRules.rulesStrings>
+	<!-- EN: progressive -->
+	<VME_Progressive.label>прогрессивный</VME_Progressive.label>
+	<!-- EN: automatic -->
+	<VME_Progressive.symbolPacks.0.adjective>автоматический</VME_Progressive.symbolPacks.0.adjective>
+	<!-- EN: Automation -->
+	<VME_Progressive.symbolPacks.0.ideoName>Автоматизация</VME_Progressive.symbolPacks.0.ideoName>
+	<!-- EN: automation engineer -->
+	<VME_Progressive.symbolPacks.0.member>инженер по автоматизации</VME_Progressive.symbolPacks.0.member>
+	<!-- EN: automation -->
+	<VME_Progressive.symbolPacks.0.theme>автоматизация</VME_Progressive.symbolPacks.0.theme>
+	<!-- EN: Mastering the power of the mind is essential to securing one’s place in the universe.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PsychicFocus.description>Освоение силы разума крайне важно для обретения своего места во Вселенной.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PsychicFocus.description>
+	<!-- EN: creation(tag=meme_PsychicFocus)        -&gt;[deity0_name] gifted humanity with psychic powers so we can follow [deity0_possessive] will. -->
+	<VME_PsychicFocus.descriptionMaker.rules.rulesStrings>creation(tag=meme_PsychicFocus)        -&gt;[deity0_name] gifted humanity with psychic powers so we can follow [deity0_possessive] will.</VME_PsychicFocus.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;mental -->
+	<VME_PsychicFocus.generalRules.rulesStrings>memeAdjective-&gt;mental</VME_PsychicFocus.generalRules.rulesStrings>
+	<!-- EN: psychic focus -->
+	<VME_PsychicFocus.label>психический фокус</VME_PsychicFocus.label>
+	<!-- EN: psychic -->
+	<VME_PsychicFocus.symbolPacks.0.adjective>психический</VME_PsychicFocus.symbolPacks.0.adjective>
+	<!-- EN: Psychics -->
+	<VME_PsychicFocus.symbolPacks.0.ideoName>Псайкеры</VME_PsychicFocus.symbolPacks.0.ideoName>
+	<!-- EN: psychic -->
+	<VME_PsychicFocus.symbolPacks.0.member>псайкер</VME_PsychicFocus.symbolPacks.0.member>
+	<!-- EN: pshychic powers -->
+	<VME_PsychicFocus.symbolPacks.0.theme>психические силы</VME_PsychicFocus.symbolPacks.0.theme>
+	<!-- EN: mentalist -->
+	<VME_PsychicFocus.symbolPacks.1.adjective>менталистский</VME_PsychicFocus.symbolPacks.1.adjective>
+	<!-- EN: Mentalism -->
+	<VME_PsychicFocus.symbolPacks.1.ideoName>Ментализм</VME_PsychicFocus.symbolPacks.1.ideoName>
+	<!-- EN: mentalist -->
+	<VME_PsychicFocus.symbolPacks.1.member>менталист</VME_PsychicFocus.symbolPacks.1.member>
+	<!-- EN: mentalism -->
+	<VME_PsychicFocus.symbolPacks.1.theme>ментализм</VME_PsychicFocus.symbolPacks.1.theme>
+	<!-- EN: psionic -->
+	<VME_PsychicFocus.symbolPacks.2.adjective>псионический</VME_PsychicFocus.symbolPacks.2.adjective>
+	<!-- EN: Psionics -->
+	<VME_PsychicFocus.symbolPacks.2.ideoName>Псионика</VME_PsychicFocus.symbolPacks.2.ideoName>
+	<!-- EN: psion -->
+	<VME_PsychicFocus.symbolPacks.2.member>псионист</VME_PsychicFocus.symbolPacks.2.member>
+	<!-- EN: psionics -->
+	<VME_PsychicFocus.symbolPacks.2.theme>псионика</VME_PsychicFocus.symbolPacks.2.theme>
+	<!-- EN: No one person should lead, leadership must be balanced between a select few.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Republic.description>Ни один человек не должен вести, лидерство должно быть сбалансировано между немногими избранными.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Republic.description>
+	<!-- EN: creation(tag=meme_Republic)        -&gt;[deity0_name] saw that some of the [memberNamePlural] were more fit to rule than others, and spoke to them: "Your governance shall be split between three leaders, and they will lead you to unimaginable glory". -->
+	<VME_Republic.descriptionMaker.rules.rulesStrings>creation(tag=meme_Republic)        -&gt;[deity0_name] saw that some of the [memberNamePlural] were more fit to rule than others, and spoke to them: "Your governance shall be split between three leaders, and they will lead you to unimaginable glory".</VME_Republic.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;republican -->
+	<VME_Republic.generalRules.rulesStrings>memeAdjective-&gt;republican</VME_Republic.generalRules.rulesStrings>
+	<!-- EN: republic -->
+	<VME_Republic.label>республика</VME_Republic.label>
+	<!-- EN: republican -->
+	<VME_Republic.symbolPacks.0.adjective>республиканский</VME_Republic.symbolPacks.0.adjective>
+	<!-- EN: Republic -->
+	<VME_Republic.symbolPacks.0.ideoName>Республика</VME_Republic.symbolPacks.0.ideoName>
+	<!-- EN: citizen -->
+	<VME_Republic.symbolPacks.0.member>гражданин</VME_Republic.symbolPacks.0.member>
+	<!-- EN: republic -->
+	<VME_Republic.symbolPacks.0.theme>республика</VME_Republic.symbolPacks.0.theme>
+	<!-- EN: triumviral -->
+	<VME_Republic.symbolPacks.1.adjective>триумвиратный</VME_Republic.symbolPacks.1.adjective>
+	<!-- EN: Triumvirate -->
+	<VME_Republic.symbolPacks.1.ideoName>Триумвират</VME_Republic.symbolPacks.1.ideoName>
+	<!-- EN: citizen -->
+	<VME_Republic.symbolPacks.1.member>гражданин</VME_Republic.symbolPacks.1.member>
+	<!-- EN: triumvirate -->
+	<VME_Republic.symbolPacks.1.theme>триумвират</VME_Republic.symbolPacks.1.theme>
+	<!-- EN: People should follow royalty, and treat them with great respect.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Royal.description>Люди должны следовать за королевской властью и обращаться с ней с великим уважением.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Royal.description>
+	<!-- EN: creation(tag=meme_Royal)        -&gt;[deity0_name] saw that some of the [memberNamePlural] were more fit to rule than others, and spoke to them: "Why do you treat everyone equally? Some of you are born to be rulers, while others are born to be ruled". -->
+	<VME_Royal.descriptionMaker.rules.rulesStrings>creation(tag=meme_Royal)        -&gt;[deity0_name] saw that some of the [memberNamePlural] were more fit to rule than others, and spoke to them: "Why do you treat everyone equally? Some of you are born to be rulers, while others are born to be ruled".</VME_Royal.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;kingly -->
+	<VME_Royal.generalRules.rulesStrings>memeAdjective-&gt;kingly</VME_Royal.generalRules.rulesStrings>
+	<!-- EN: royal -->
+	<VME_Royal.label>королевский</VME_Royal.label>
+	<!-- EN: noble -->
+	<VME_Royal.symbolPacks.0.adjective>благородный</VME_Royal.symbolPacks.0.adjective>
+	<!-- EN: Royalty -->
+	<VME_Royal.symbolPacks.0.ideoName>Королевская власть</VME_Royal.symbolPacks.0.ideoName>
+	<!-- EN: vassal -->
+	<VME_Royal.symbolPacks.0.member>вассал</VME_Royal.symbolPacks.0.member>
+	<!-- EN: royalty -->
+	<VME_Royal.symbolPacks.0.theme>королевская власть</VME_Royal.symbolPacks.0.theme>
+	<!-- EN: Materials should not be wasted, it's important to scrap and scavenge carefully.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Scrapper.description>Материалы не следует тратить впустую, важно тщательно разбирать и собирать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Scrapper.description>
+	<!-- EN: creation(tag=meme_Scrapper)        -&gt;[deity0_name] taught us to never leave anything to waste: "Squandering is a great sin, for I created the world in my image, and by letting things unused your are also insulting me." -->
+	<VME_Scrapper.descriptionMaker.rules.rulesStrings>creation(tag=meme_Scrapper)        -&gt;[deity0_name] taught us to never leave anything to waste: "Squandering is a great sin, for I created the world in my image, and by letting things unused your are also insulting me."</VME_Scrapper.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;scrapping -->
+	<VME_Scrapper.generalRules.rulesStrings>memeAdjective-&gt;scrapping</VME_Scrapper.generalRules.rulesStrings>
+	<!-- EN: scrapper -->
+	<VME_Scrapper.label>мусорщик</VME_Scrapper.label>
+	<!-- EN: scavenging -->
+	<VME_Scrapper.symbolPacks.0.adjective>мародёрствующий</VME_Scrapper.symbolPacks.0.adjective>
+	<!-- EN: Scavenging -->
+	<VME_Scrapper.symbolPacks.0.ideoName>Мародёрство</VME_Scrapper.symbolPacks.0.ideoName>
+	<!-- EN: scavenger -->
+	<VME_Scrapper.symbolPacks.0.member>мародёр</VME_Scrapper.symbolPacks.0.member>
+	<!-- EN: scavenging -->
+	<VME_Scrapper.symbolPacks.0.theme>мародёрство</VME_Scrapper.symbolPacks.0.theme>
+	<!-- EN: scrapper -->
+	<VME_Scrapper.symbolPacks.1.adjective>разборщик</VME_Scrapper.symbolPacks.1.adjective>
+	<!-- EN: Scrapping -->
+	<VME_Scrapper.symbolPacks.1.ideoName>Разборка</VME_Scrapper.symbolPacks.1.ideoName>
+	<!-- EN: scrapper -->
+	<VME_Scrapper.symbolPacks.1.member>разборщик</VME_Scrapper.symbolPacks.1.member>
+	<!-- EN: scrapping -->
+	<VME_Scrapper.symbolPacks.1.theme>разборка</VME_Scrapper.symbolPacks.1.theme>
+	<!-- EN: scrounging -->
+	<VME_Scrapper.symbolPacks.2.adjective>ищущий</VME_Scrapper.symbolPacks.2.adjective>
+	<!-- EN: Scrounging -->
+	<VME_Scrapper.symbolPacks.2.ideoName>Поиск</VME_Scrapper.symbolPacks.2.ideoName>
+	<!-- EN: scrounger -->
+	<VME_Scrapper.symbolPacks.2.member>искатель</VME_Scrapper.symbolPacks.2.member>
+	<!-- EN: scrounging -->
+	<VME_Scrapper.symbolPacks.2.theme>поиск</VME_Scrapper.symbolPacks.2.theme>
+	<!-- EN: The theory that any gods or all-powerful force watches or guides us down to trivialities is either asinine or incomprehensible by mere man, and equally so is the idea that all came from nothing. It is better to ignore such dogma and respect the freedom of those who find respite in such beliefs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_Agnosticism.description>Теория о том, что какой-либо бог или всемогущая сила наблюдает или направляет нас вплоть до тривиальностей, либо нелепа, либо непостижима для простого человека, и в равной степени такова идея о том, что всё произошло из ничего. Лучше игнорировать такую догму и уважать свободу тех, кто находит утешение в таких убеждениях.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_Agnosticism.description>
+	<!-- EN: memeAdjective-&gt;disbelieving -->
+	<VME_Structure_Agnosticism.generalRules.rulesStrings>memeAdjective-&gt;disbelieving</VME_Structure_Agnosticism.generalRules.rulesStrings>
+	<!-- EN: agnosticism -->
+	<VME_Structure_Agnosticism.label>агностицизм</VME_Structure_Agnosticism.label>
+	<!-- EN: agnostic -->
+	<VME_Structure_Agnosticism.symbolPacks.0.adjective>агностический</VME_Structure_Agnosticism.symbolPacks.0.adjective>
+	<!-- EN: agnostic -->
+	<VME_Structure_Agnosticism.symbolPacks.0.member>агностик</VME_Structure_Agnosticism.symbolPacks.0.member>
+	<!-- EN: agnosticism -->
+	<VME_Structure_Agnosticism.symbolPacks.0.theme>агностицизм</VME_Structure_Agnosticism.symbolPacks.0.theme>
+	<!-- EN: symposium hall -->
+	<VME_Structure_Agnosticism.worshipRoomLabel>зал симпозиумов</VME_Structure_Agnosticism.worshipRoomLabel>
+	<!-- EN: Plurality only brings a false illusion of choice, and breeds discontent, rebellion and chaos. With an iron fist we will govern our people and bring prosperity to all.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_Authoritarianism.description>Множественность приносит лишь ложную иллюзию выбора и порождает недовольство, восстание и хаос. Железным кулаком мы будем управлять нашим народом и принесём процветание всем.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_Authoritarianism.description>
+	<!-- EN: memeAdjective-&gt;firm -->
+	<VME_Structure_Authoritarianism.generalRules.rulesStrings>memeAdjective-&gt;firm</VME_Structure_Authoritarianism.generalRules.rulesStrings>
+	<!-- EN: authoritarian -->
+	<VME_Structure_Authoritarianism.label>авторитарный</VME_Structure_Authoritarianism.label>
+	<!-- EN: authoritarian -->
+	<VME_Structure_Authoritarianism.symbolPacks.0.adjective>авторитарный</VME_Structure_Authoritarianism.symbolPacks.0.adjective>
+	<!-- EN: citizen -->
+	<VME_Structure_Authoritarianism.symbolPacks.0.member>гражданин</VME_Structure_Authoritarianism.symbolPacks.0.member>
+	<!-- EN: authoritarianism -->
+	<VME_Structure_Authoritarianism.symbolPacks.0.theme>авторитаризм</VME_Structure_Authoritarianism.symbolPacks.0.theme>
+	<!-- EN: headquarters -->
+	<VME_Structure_Authoritarianism.worshipRoomLabel>штаб-квартира</VME_Structure_Authoritarianism.worshipRoomLabel>
+	<!-- EN: Man's time on this earth is brief and fleeting, to deny oneself of any of life's pleasures such as lust or gluttony is the one true sin. Throw wide the gates to tireless festivity, live and breathe endless splendor.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_Bacchanalianism.description>Время человека на этой земле кратко и быстротечно, отказывать себе в любых удовольствиях жизни, таких как похоть или обжорство, — единственный истинный грех. Распахните врата неутомимому празднеству, живите и дышите бесконечным великолепием.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_Bacchanalianism.description>
+	<!-- EN: memeAdjective-&gt;hedonistic -->
+	<VME_Structure_Bacchanalianism.generalRules.rulesStrings>memeAdjective-&gt;hedonistic</VME_Structure_Bacchanalianism.generalRules.rulesStrings>
+	<!-- EN: hedonism -->
+	<VME_Structure_Bacchanalianism.label>гедонизм</VME_Structure_Bacchanalianism.label>
+	<!-- EN: hedonist -->
+	<VME_Structure_Bacchanalianism.symbolPacks.0.adjective>гедонистический</VME_Structure_Bacchanalianism.symbolPacks.0.adjective>
+	<!-- EN: hedonist -->
+	<VME_Structure_Bacchanalianism.symbolPacks.0.member>гедонист</VME_Structure_Bacchanalianism.symbolPacks.0.member>
+	<!-- EN: hedonism -->
+	<VME_Structure_Bacchanalianism.symbolPacks.0.theme>гедонизм</VME_Structure_Bacchanalianism.symbolPacks.0.theme>
+	<!-- EN: pleasure lounge -->
+	<VME_Structure_Bacchanalianism.worshipRoomLabel>салон наслаждений</VME_Structure_Bacchanalianism.worshipRoomLabel>
+	<!-- EN: There are ancient entities in this Universe that are more powerful than mere gods. Immensely powerful and utterly indifferent to us humans who can barely begin to comprehend them. Only by worshipping them can we hope to placate their ire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_ChthonianCult.description>В этой Вселенной есть древние сущности, более могущественные, чем простые боги. Безмерно могущественные и совершенно равнодушные к нам, людям, которые едва могут начать их постигать. Только поклоняясь им, мы можем надеяться умилостивить их гнев.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_ChthonianCult.description>
+	<!-- EN: memeAdjective-&gt;chthonian -->
+	<VME_Structure_ChthonianCult.generalRules.rulesStrings>memeAdjective-&gt;chthonian</VME_Structure_ChthonianCult.generalRules.rulesStrings>
+	<!-- EN: eldritch cult -->
+	<VME_Structure_ChthonianCult.label>эльдричский культ</VME_Structure_ChthonianCult.label>
+	<!-- EN: eldritch -->
+	<VME_Structure_ChthonianCult.symbolPacks.0.adjective>эльдричский</VME_Structure_ChthonianCult.symbolPacks.0.adjective>
+	<!-- EN: cultist -->
+	<VME_Structure_ChthonianCult.symbolPacks.0.member>культист</VME_Structure_ChthonianCult.symbolPacks.0.member>
+	<!-- EN: eldritch -->
+	<VME_Structure_ChthonianCult.symbolPacks.0.theme>эльдричское</VME_Structure_ChthonianCult.symbolPacks.0.theme>
+	<!-- EN: chamber of whispers -->
+	<VME_Structure_ChthonianCult.worshipRoomLabel>палата шепота</VME_Structure_ChthonianCult.worshipRoomLabel>
+	<!-- EN: No Gods or Kings should be worshipped, only man and his unslakable desire for wealth. Colonies should be managed like companies.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_Corporate.description>Ни богов, ни королей не следует поклоняться, только человеку и его неутомимому желанию богатства. Колониями следует управлять как компаниями.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_Corporate.description>
+	<!-- EN: memeAdjective-&gt;private -->
+	<VME_Structure_Corporate.generalRules.rulesStrings>memeAdjective-&gt;private</VME_Structure_Corporate.generalRules.rulesStrings>
+	<!-- EN: corporate origin -->
+	<VME_Structure_Corporate.label>корпоративное происхождение</VME_Structure_Corporate.label>
+	<!-- EN: corporate -->
+	<VME_Structure_Corporate.symbolPacks.0.adjective>корпоративный</VME_Structure_Corporate.symbolPacks.0.adjective>
+	<!-- EN: employee -->
+	<VME_Structure_Corporate.symbolPacks.0.member>сотрудник</VME_Structure_Corporate.symbolPacks.0.member>
+	<!-- EN: corporation -->
+	<VME_Structure_Corporate.symbolPacks.0.theme>корпорация</VME_Structure_Corporate.symbolPacks.0.theme>
+	<!-- EN: office -->
+	<VME_Structure_Corporate.worshipRoomLabel>офис</VME_Structure_Corporate.worshipRoomLabel>
+	<!-- EN: It is forbidden to question the crown of a king or queen, even the soil itself is undeserving to feel the touch of our leaders' divine feet. Our leader should want for nothing and through their grand design we will prosper.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_CultOfPersonality.description>Запрещено подвергать сомнению корону короля или королевы, даже сама земля недостойна ощутить прикосновение божественных стоп наших лидеров. Наш лидер не должен ни в чём нуждаться, и через его грандиозный замысел мы будем процветать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_CultOfPersonality.description>
+	<!-- EN: memeAdjective-&gt;unified -->
+	<VME_Structure_CultOfPersonality.generalRules.rulesStrings>memeAdjective-&gt;unified</VME_Structure_CultOfPersonality.generalRules.rulesStrings>
+	<!-- EN: cult of personality -->
+	<VME_Structure_CultOfPersonality.label>культ личности</VME_Structure_CultOfPersonality.label>
+	<!-- EN: totalitarian -->
+	<VME_Structure_CultOfPersonality.symbolPacks.0.adjective>тоталитарный</VME_Structure_CultOfPersonality.symbolPacks.0.adjective>
+	<!-- EN: subject -->
+	<VME_Structure_CultOfPersonality.symbolPacks.0.member>подданный</VME_Structure_CultOfPersonality.symbolPacks.0.member>
+	<!-- EN: cult of personality -->
+	<VME_Structure_CultOfPersonality.symbolPacks.0.theme>культ личности</VME_Structure_CultOfPersonality.symbolPacks.0.theme>
+	<!-- EN: chamber of the high one -->
+	<VME_Structure_CultOfPersonality.worshipRoomLabel>палата Высшего</VME_Structure_CultOfPersonality.worshipRoomLabel>
+	<!-- EN: To be cursed to walk this earth is true torture, and whether by means of cataclysm, famine, or pestilence the departure of ones soul from their mortal coil should be celebrated.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_Eschatologism.description>Быть проклятым ходить по этой земле — истинная пытка, и исход души из смертной оболочки, будь то посредством катаклизма, голода или мора, следует праздновать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_Eschatologism.description>
+	<!-- EN: memeAdjective-&gt;doomsday -->
+	<VME_Structure_Eschatologism.generalRules.rulesStrings>memeAdjective-&gt;doomsday</VME_Structure_Eschatologism.generalRules.rulesStrings>
+	<!-- EN: eschatologism -->
+	<VME_Structure_Eschatologism.label>эсхатологизм</VME_Structure_Eschatologism.label>
+	<!-- EN: eschatological -->
+	<VME_Structure_Eschatologism.symbolPacks.0.adjective>эсхатологический</VME_Structure_Eschatologism.symbolPacks.0.adjective>
+	<!-- EN: doomsday cultist -->
+	<VME_Structure_Eschatologism.symbolPacks.0.member>культист конца света</VME_Structure_Eschatologism.symbolPacks.0.member>
+	<!-- EN: eschatologism -->
+	<VME_Structure_Eschatologism.symbolPacks.0.theme>эсхатологизм</VME_Structure_Eschatologism.symbolPacks.0.theme>
+	<!-- EN: antechamber -->
+	<VME_Structure_Eschatologism.worshipRoomLabel>преддверие</VME_Structure_Eschatologism.worshipRoomLabel>
+	<!-- EN: The forces that guide this world are not for the faint of heart nor weak of will. Only through forbidden texts, dark pacts and proper initiation can one truly see beyond the veil.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_Esotericism.description>Силы, направляющие этот мир, не для слабонервных и слабодушных. Только через запретные тексты, тёмные пакты и надлежащую инициацию можно по-настоящему увидеть за завесой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_Esotericism.description>
+	<!-- EN: memeAdjective-&gt;obscure -->
+	<VME_Structure_Esotericism.generalRules.rulesStrings>memeAdjective-&gt;obscure</VME_Structure_Esotericism.generalRules.rulesStrings>
+	<!-- EN: esotericism -->
+	<VME_Structure_Esotericism.label>эзотеризм</VME_Structure_Esotericism.label>
+	<!-- EN: esoteric -->
+	<VME_Structure_Esotericism.symbolPacks.0.adjective>эзотерический</VME_Structure_Esotericism.symbolPacks.0.adjective>
+	<!-- EN: practitioner -->
+	<VME_Structure_Esotericism.symbolPacks.0.member>практик</VME_Structure_Esotericism.symbolPacks.0.member>
+	<!-- EN: esotericism -->
+	<VME_Structure_Esotericism.symbolPacks.0.theme>эзотеризм</VME_Structure_Esotericism.symbolPacks.0.theme>
+	<!-- EN: sanctum -->
+	<VME_Structure_Esotericism.worshipRoomLabel>санктуарий</VME_Structure_Esotericism.worshipRoomLabel>
+	<!-- EN: All creeds and beliefs have both truths and fabrications, a healthy mind will listen carefully and with scrutiny to what tenets say as well as what they choose not to say.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_Omnism.description>Все верования и убеждения содержат как истины, так и выдумки, здоровый ум будет внимательно и критически слушать то, что говорят догматы, а также то, что они предпочитают не говорить.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_Omnism.description>
+	<!-- EN: memeAdjective-&gt;universal -->
+	<VME_Structure_Omnism.generalRules.rulesStrings>memeAdjective-&gt;universal</VME_Structure_Omnism.generalRules.rulesStrings>
+	<!-- EN: omnism -->
+	<VME_Structure_Omnism.label>омнизм</VME_Structure_Omnism.label>
+	<!-- EN: omnist -->
+	<VME_Structure_Omnism.symbolPacks.0.adjective>омнистский</VME_Structure_Omnism.symbolPacks.0.adjective>
+	<!-- EN: believer -->
+	<VME_Structure_Omnism.symbolPacks.0.member>верующий</VME_Structure_Omnism.symbolPacks.0.member>
+	<!-- EN: omnism -->
+	<VME_Structure_Omnism.symbolPacks.0.theme>омнизм</VME_Structure_Omnism.symbolPacks.0.theme>
+	<!-- EN: temple -->
+	<VME_Structure_Omnism.worshipRoomLabel>храм</VME_Structure_Omnism.worshipRoomLabel>
+	<!-- EN: The Universe is God. There is no God but the combined substance, forces, and laws that are manifested in the existing universe.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_Pantheism.description>Вселенная — это Бог. Нет Бога, кроме совокупности вещества, сил и законов, проявленных в существующей вселенной.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_Pantheism.description>
+	<!-- EN: memeAdjective-&gt;immanent -->
+	<VME_Structure_Pantheism.generalRules.rulesStrings>memeAdjective-&gt;immanent</VME_Structure_Pantheism.generalRules.rulesStrings>
+	<!-- EN: pantheism -->
+	<VME_Structure_Pantheism.label>пантеизм</VME_Structure_Pantheism.label>
+	<!-- EN: pantheistic -->
+	<VME_Structure_Pantheism.symbolPacks.0.adjective>пантеистический</VME_Structure_Pantheism.symbolPacks.0.adjective>
+	<!-- EN: pantheist -->
+	<VME_Structure_Pantheism.symbolPacks.0.member>пантеист</VME_Structure_Pantheism.symbolPacks.0.member>
+	<!-- EN: pantheism -->
+	<VME_Structure_Pantheism.symbolPacks.0.theme>пантеизм</VME_Structure_Pantheism.symbolPacks.0.theme>
+	<!-- EN: great hall -->
+	<VME_Structure_Pantheism.worshipRoomLabel>большой зал</VME_Structure_Pantheism.worshipRoomLabel>
+	<!-- EN: Putting one’s faith in rituals, prayer or powers beyond only delays one’s personal growth. Enlightenment, happiness, and purpose can all be found from within and through any matter one feels is right.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_SecularSpirituality.description>Вера в ритуалы, молитву или силы свыше лишь задерживает личный рост. Просветление, счастье и цель можно найти изнутри и через любое дело, которое человек считает правильным.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_SecularSpirituality.description>
+	<!-- EN: memeAdjective-&gt;psychic -->
+	<VME_Structure_SecularSpirituality.generalRules.rulesStrings>memeAdjective-&gt;psychic</VME_Structure_SecularSpirituality.generalRules.rulesStrings>
+	<!-- EN: secular spirituality -->
+	<VME_Structure_SecularSpirituality.label>светская духовность</VME_Structure_SecularSpirituality.label>
+	<!-- EN: secular -->
+	<VME_Structure_SecularSpirituality.symbolPacks.0.adjective>светский</VME_Structure_SecularSpirituality.symbolPacks.0.adjective>
+	<!-- EN: spiritual person -->
+	<VME_Structure_SecularSpirituality.symbolPacks.0.member>духовный человек</VME_Structure_SecularSpirituality.symbolPacks.0.member>
+	<!-- EN: secular spirituality -->
+	<VME_Structure_SecularSpirituality.symbolPacks.0.theme>светская духовность</VME_Structure_SecularSpirituality.symbolPacks.0.theme>
+	<!-- EN: meditation room -->
+	<VME_Structure_SecularSpirituality.worshipRoomLabel>комната медитации</VME_Structure_SecularSpirituality.worshipRoomLabel>
+	<!-- EN: The true face of gods is found in the bite of a spider, the sting of the scorpion. Let those of many legs crawl all over us.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_Serketist.description>Истинное лицо богов заключено в укусе паука, жале скорпиона. Пусть те, у кого много ног, ползают по нам повсюду.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_Serketist.description>
+	<!-- EN: memeAdjective-&gt;serketic -->
+	<VME_Structure_Serketist.generalRules.rulesStrings>memeAdjective-&gt;serketic</VME_Structure_Serketist.generalRules.rulesStrings>
+	<!-- EN: serketism -->
+	<VME_Structure_Serketist.label>серкетизм</VME_Structure_Serketist.label>
+	<!-- EN: serketist -->
+	<VME_Structure_Serketist.symbolPacks.0.adjective>серкетистский</VME_Structure_Serketist.symbolPacks.0.adjective>
+	<!-- EN: serketist -->
+	<VME_Structure_Serketist.symbolPacks.0.member>серкетист</VME_Structure_Serketist.symbolPacks.0.member>
+	<!-- EN: serketism -->
+	<VME_Structure_Serketist.symbolPacks.0.theme>серкетизм</VME_Structure_Serketist.symbolPacks.0.theme>
+	<!-- EN: hive -->
+	<VME_Structure_Serketist.worshipRoomLabel>улей</VME_Structure_Serketist.worshipRoomLabel>
+	<!-- EN: This ideoligion is a descendant of ancient Shinto and Taoism. It may have very different precepts than those of thousands of years ago, but its symbols are similar.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Structure_Shintaoism.description>Эта идеология — потомок древнего синтоизма и даосизма. У неё могут быть совсем иные предписания, чем тысячи лет назад, но её символы похожи.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Structure_Shintaoism.description>
+	<!-- EN: memeAdjective-&gt;balanced -->
+	<VME_Structure_Shintaoism.generalRules.rulesStrings>memeAdjective-&gt;balanced</VME_Structure_Shintaoism.generalRules.rulesStrings>
+	<!-- EN: shintaoist origin -->
+	<VME_Structure_Shintaoism.label>шинтаоистское происхождение</VME_Structure_Shintaoism.label>
+	<!-- EN: shintaoist -->
+	<VME_Structure_Shintaoism.symbolPacks.0.adjective>шинтаоистский</VME_Structure_Shintaoism.symbolPacks.0.adjective>
+	<!-- EN: initiate -->
+	<VME_Structure_Shintaoism.symbolPacks.0.member>посвящённый</VME_Structure_Shintaoism.symbolPacks.0.member>
+	<!-- EN: shintao -->
+	<VME_Structure_Shintaoism.symbolPacks.0.theme>шинтао</VME_Structure_Shintaoism.symbolPacks.0.theme>
+	<!-- EN: dàoguàn -->
+	<VME_Structure_Shintaoism.worshipRoomLabel>даогуань</VME_Structure_Shintaoism.worshipRoomLabel>
+	<!-- EN: Every meal should include a dessert, it's important to indulge.  &lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;  - Unlocks a "Desserts Need" that will make colonists happier if they consume desserts and chocolate regularly (needs expectation to be moderate or higher)  - Unlocks sowing the cocoa bush, a cocoa producing plant that is more efficient than the tree and can be grown indoors and on hydroponics  - Colony receives 15 Chocolate to start  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_SweetTeeth.description>Каждое блюдо должно включать десерт, важно баловать себя.  &lt;color=#E5E54C&gt;Игровой эффект:&lt;/color&gt;  — Открывает потребность «Десерты», которая сделает колонистов счастливее, если они регулярно употребляют десерты и шоколад (требуются умеренные ожидания или выше)  — Открывает посев какао-куста, растения, производящего какао, более эффективного, чем дерево, и которое можно выращивать в помещениях и на гидропонике  — Колония получает 15 шоколада в начале  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_SweetTeeth.description>
+	<!-- EN: creation(tag=meme_SweetTeeth)        -&gt;[deity0_name] spoke to all [deity0_possessive] followers and said: "Whoever eats this cake that is my flesh remains in me, and I in them." -->
+	<VME_SweetTeeth.descriptionMaker.rules.rulesStrings>creation(tag=meme_SweetTeeth)        -&gt;[deity0_name] spoke to all [deity0_possessive] followers and said: "Whoever eats this cake that is my flesh remains in me, and I in them."</VME_SweetTeeth.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;sweet -->
+	<VME_SweetTeeth.generalRules.rulesStrings>memeAdjective-&gt;sweet</VME_SweetTeeth.generalRules.rulesStrings>
+	<!-- EN: sweet teeth -->
+	<VME_SweetTeeth.label>сладкоежки</VME_SweetTeeth.label>
+	<!-- EN: sweet-toothed -->
+	<VME_SweetTeeth.symbolPacks.0.adjective>сладкоежка</VME_SweetTeeth.symbolPacks.0.adjective>
+	<!-- EN: Sweet Teeth -->
+	<VME_SweetTeeth.symbolPacks.0.ideoName>Сладкоежки</VME_SweetTeeth.symbolPacks.0.ideoName>
+	<!-- EN: dessert enthusiast -->
+	<VME_SweetTeeth.symbolPacks.0.member>любитель десертов</VME_SweetTeeth.symbolPacks.0.member>
+	<!-- EN: desserts -->
+	<VME_SweetTeeth.symbolPacks.0.theme>десерты</VME_SweetTeeth.symbolPacks.0.theme>
+	<!-- EN: With wealth comes power, generating profit is an important part of life.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Trader.description>С богатством приходит сила, получение прибыли — важная часть жизни.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Trader.description>
+	<!-- EN: creation(tag=meme_Trader)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Poverty is the greatest sin. Amassing wealth is the true measure of humanity." -->
+	<VME_Trader.descriptionMaker.rules.rulesStrings>creation(tag=meme_Trader)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Poverty is the greatest sin. Amassing wealth is the true measure of humanity."</VME_Trader.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;trading -->
+	<VME_Trader.generalRules.rulesStrings>memeAdjective-&gt;trading</VME_Trader.generalRules.rulesStrings>
+	<!-- EN: trader -->
+	<VME_Trader.label>торговец</VME_Trader.label>
+	<!-- EN: trading -->
+	<VME_Trader.symbolPacks.0.adjective>торговый</VME_Trader.symbolPacks.0.adjective>
+	<!-- EN: Trader -->
+	<VME_Trader.symbolPacks.0.ideoName>Торговец</VME_Trader.symbolPacks.0.ideoName>
+	<!-- EN: trader -->
+	<VME_Trader.symbolPacks.0.member>торговец</VME_Trader.symbolPacks.0.member>
+	<!-- EN: trading -->
+	<VME_Trader.symbolPacks.0.theme>торговля</VME_Trader.symbolPacks.0.theme>
+	<!-- EN: economic -->
+	<VME_Trader.symbolPacks.1.adjective>экономический</VME_Trader.symbolPacks.1.adjective>
+	<!-- EN: Economics -->
+	<VME_Trader.symbolPacks.1.ideoName>Экономика</VME_Trader.symbolPacks.1.ideoName>
+	<!-- EN: economist -->
+	<VME_Trader.symbolPacks.1.member>экономист</VME_Trader.symbolPacks.1.member>
+	<!-- EN: economy -->
+	<VME_Trader.symbolPacks.1.theme>экономика</VME_Trader.symbolPacks.1.theme>
+	<!-- EN: wealthy -->
+	<VME_Trader.symbolPacks.2.adjective>богатый</VME_Trader.symbolPacks.2.adjective>
+	<!-- EN: Wealth -->
+	<VME_Trader.symbolPacks.2.ideoName>Богатство</VME_Trader.symbolPacks.2.ideoName>
+	<!-- EN: investor -->
+	<VME_Trader.symbolPacks.2.member>инвестор</VME_Trader.symbolPacks.2.member>
+	<!-- EN: wealth -->
+	<VME_Trader.symbolPacks.2.theme>богатство</VME_Trader.symbolPacks.2.theme>
+	<!-- EN: Eating plants is the right way; raising animals to eat is not.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_Vegan.description>Есть растения — правильный путь; выращивать животных ради еды — нет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_Vegan.description>
+	<!-- EN: creation(tag=meme_Vegan)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Shun the flesh, for it is sinful and impure." -->
+	<VME_Vegan.descriptionMaker.rules.rulesStrings>creation(tag=meme_Vegan)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Shun the flesh, for it is sinful and impure."</VME_Vegan.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;vegan -->
+	<VME_Vegan.generalRules.rulesStrings>memeAdjective-&gt;vegan</VME_Vegan.generalRules.rulesStrings>
+	<!-- EN: vegan -->
+	<VME_Vegan.label>веганский</VME_Vegan.label>
+	<!-- EN: vegan -->
+	<VME_Vegan.symbolPacks.0.adjective>веганский</VME_Vegan.symbolPacks.0.adjective>
+	<!-- EN: Vegan -->
+	<VME_Vegan.symbolPacks.0.ideoName>Веганство</VME_Vegan.symbolPacks.0.ideoName>
+	<!-- EN: vegan -->
+	<VME_Vegan.symbolPacks.0.member>веган</VME_Vegan.symbolPacks.0.member>
+	<!-- EN: veganism -->
+	<VME_Vegan.symbolPacks.0.theme>веганство</VME_Vegan.symbolPacks.0.theme>
+	<!-- EN: vegetarian -->
+	<VME_Vegan.symbolPacks.1.adjective>вегетарианский</VME_Vegan.symbolPacks.1.adjective>
+	<!-- EN: Vegetarian -->
+	<VME_Vegan.symbolPacks.1.ideoName>Вегетарианство</VME_Vegan.symbolPacks.1.ideoName>
+	<!-- EN: vegetarian -->
+	<VME_Vegan.symbolPacks.1.member>вегетарианец</VME_Vegan.symbolPacks.1.member>
+	<!-- EN: vegetarianism -->
+	<VME_Vegan.symbolPacks.1.theme>вегетарианство</VME_Vegan.symbolPacks.1.theme>
+	<!-- EN: It is our duty to spread our beliefs, even by force.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_ViolentConversion.description>Наш долг распространять наши убеждения, даже силой.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_ViolentConversion.description>
+	<!-- EN: creation(tag=meme_ViolentConversion)        -&gt;[deity0_name] anointed a few crusaders among mortals to carry out [deity0_possessive] will. -->
+	<VME_ViolentConversion.descriptionMaker.rules.rulesStrings>creation(tag=meme_ViolentConversion)        -&gt;[deity0_name] anointed a few crusaders among mortals to carry out [deity0_possessive] will.</VME_ViolentConversion.descriptionMaker.rules.rulesStrings>
+	<!-- EN: memeAdjective-&gt;forced -->
+	<VME_ViolentConversion.generalRules.rulesStrings>memeAdjective-&gt;forced</VME_ViolentConversion.generalRules.rulesStrings>
+	<!-- EN: violent conversion -->
+	<VME_ViolentConversion.label>насильственное обращение</VME_ViolentConversion.label>
+	<!-- EN: strict -->
+	<VME_ViolentConversion.symbolPacks.0.adjective>строгий</VME_ViolentConversion.symbolPacks.0.adjective>
+	<!-- EN: Strictness -->
+	<VME_ViolentConversion.symbolPacks.0.ideoName>Строгость</VME_ViolentConversion.symbolPacks.0.ideoName>
+	<!-- EN: strict -->
+	<VME_ViolentConversion.symbolPacks.0.member>строгий</VME_ViolentConversion.symbolPacks.0.member>
+	<!-- EN: strict -->
+	<VME_ViolentConversion.symbolPacks.0.theme>строгость</VME_ViolentConversion.symbolPacks.0.theme>
+	<!-- EN: crusading -->
+	<VME_ViolentConversion.symbolPacks.1.adjective>крестоносный</VME_ViolentConversion.symbolPacks.1.adjective>
+	<!-- EN: Crusade -->
+	<VME_ViolentConversion.symbolPacks.1.ideoName>Крестовый поход</VME_ViolentConversion.symbolPacks.1.ideoName>
+	<!-- EN: crusader -->
+	<VME_ViolentConversion.symbolPacks.1.member>крестоносец</VME_ViolentConversion.symbolPacks.1.member>
+	<!-- EN: crusade -->
+	<VME_ViolentConversion.symbolPacks.1.theme>крестовый поход</VME_ViolentConversion.symbolPacks.1.theme>
+	<!-- EN: inquisitorial -->
+	<VME_ViolentConversion.symbolPacks.2.adjective>инквизиторский</VME_ViolentConversion.symbolPacks.2.adjective>
+	<!-- EN: Inquisition -->
+	<VME_ViolentConversion.symbolPacks.2.ideoName>Инквизиция</VME_ViolentConversion.symbolPacks.2.ideoName>
+	<!-- EN: inquisitor -->
+	<VME_ViolentConversion.symbolPacks.2.member>инквизитор</VME_ViolentConversion.symbolPacks.2.member>
+	<!-- EN: inquisition -->
+	<VME_ViolentConversion.symbolPacks.2.theme>инквизиция</VME_ViolentConversion.symbolPacks.2.theme>
+</LanguageData>

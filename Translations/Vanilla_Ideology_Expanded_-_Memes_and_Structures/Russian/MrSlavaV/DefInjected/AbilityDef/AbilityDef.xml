@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Summon a trade caravan.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_CallTradeCaravan.description>Призывает торговый караван.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_CallTradeCaravan.description>
+	<!-- EN: call trade caravan -->
+	<VME_CallTradeCaravan.label>вызвать торговый караван</VME_CallTradeCaravan.label>
+	<!-- EN: Constructs an insectoid nest that produces insect jelly. A sucessful insectoid hymn ritual must be conducted to reduce the cooldown of this ability.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_ConstructANest.description>Строит насекомоподобное гнездо, производящее инсектое желе. Для сокращения времени перезарядки этой способности необходимо успешно провести ритуал насекомоподобного гимна.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_ConstructANest.description>
+	<!-- EN: construct a nest -->
+	<VME_ConstructANest.label>построить гнездо</VME_ConstructANest.label>
+	<!-- EN: An ability to command a turret or mechanoid to self-destruct. The mechacker can target any turret, even enemy ones, as well as any mechanoid.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_EnableSelfDestruct.description>Способность приказать турели или механоиду самоуничтожиться. Механик-взломщик может нацеливаться на любую турель, даже вражескую, а также на любого механоида.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_EnableSelfDestruct.description>
+	<!-- EN: enable self-destruct -->
+	<VME_EnableSelfDestruct.label>включить самоуничтожение</VME_EnableSelfDestruct.label>
+	<!-- EN: Executes a colonist. Every colonist sharing the Commissar's ideoligion receives a positive mood bonus.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_EnforceCompliance.description>Казнит колониста. Каждый колонист, разделяющий идеологию Комиссара, получает бонус к настроению.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_EnforceCompliance.description>
+	<!-- EN: enforce compliance -->
+	<VME_EnforceCompliance.label>обеспечить повиновение</VME_EnforceCompliance.label>
+	<!-- EN: Harvests a fleshcrafted body part from a corpse.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_HarvestBodyParts.description>Извлекает плоть сотворённую часть тела из трупа.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_HarvestBodyParts.description>
+	<!-- EN: harvest body parts -->
+	<VME_HarvestBodyParts.label>извлечь части тела</VME_HarvestBodyParts.label>
+	<!-- EN: Try to persuade someone to adopt your beliefs. If it goes well, they will lose some certainty in their ideoligion and may convert. If it backfires, they will gain certainty in their old beliefs.  To start this ritual at a specific place, select a ritual spot or matching altar/ideogram.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_LeaderConversionRitual.description>Попытайтесь убедить кого-то принять ваши убеждения. Если всё пройдёт хорошо, он потеряет часть уверенности в своей идеологии и может обратиться. Если всё пойдёт наоборот, он укрепится в своих прежних убеждениях. Чтобы начать этот ритуал в определённом месте, выберите место для ритуала или подходящий алтарь/идеограмму.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_LeaderConversionRitual.description>
+	<!-- EN: conversion ritual (leader) -->
+	<VME_LeaderConversionRitual.label>ритуал обращения (лидер)</VME_LeaderConversionRitual.label>
+	<!-- EN: {INITIATOR_labelShort} failed to convert {RECIPIENT_labelShort}. {RECIPIENT_labelShort} was upset by the attempt, but {RECIPIENT_possessive} certainty fell from {CERTAINTYBEFORE} to {CERTAINTYAFTER}. -->
+	<VME_LeaderConvert.comps.CompAbilityEffect_Convert.failMessage>{INITIATOR_labelShort} не удалось обратить {RECIPIENT_labelShort}. {RECIPIENT_labelShort} расстроился из-за попытки, но уверенность {RECIPIENT_possessive} упала с {CERTAINTYBEFORE} до {CERTAINTYAFTER}.</VME_LeaderConvert.comps.CompAbilityEffect_Convert.failMessage>
+	<!-- EN: {INITIATOR_labelShort} has converted {RECIPIENT_labelShort} to {IDEO}. -->
+	<VME_LeaderConvert.comps.CompAbilityEffect_Convert.successMessage>{INITIATOR_labelShort} обратил {RECIPIENT_labelShort} в {IDEO}.</VME_LeaderConvert.comps.CompAbilityEffect_Convert.successMessage>
+	<!-- EN: Attempt to convert someone to the speaker's ideoligion. This will reduce the target's certainty in their own beliefs. The certainty reduction depends on the speaker's negotiation ability.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_LeaderConvert.description>Попытка обратить кого-то в идеологию говорящего. Это снизит уверенность цели в своих убеждениях. Снижение уверенности зависит от способности говорящего к переговорам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_LeaderConvert.description>
+	<!-- EN: convert (leader) -->
+	<VME_LeaderConvert.label>обратить (лидер)</VME_LeaderConvert.label>
+	<!-- EN: {INITIATOR_labelShort} botched the attempt to counsel {RECIPIENT_labelShort}. {RECIPIENT_labelShort} has become upset. -->
+	<VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.failMessage>{INITIATOR_labelShort} испортил попытку наставить {RECIPIENT_labelShort}. {RECIPIENT_labelShort} расстроился.</VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.failMessage>
+	<!-- EN: {INITIATOR_labelShort} successfully counselled {RECIPIENT_labelShort}, canceling the mood impact of {2}. -->
+	<VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.successMessage>{INITIATOR_labelShort} успешно наставил {RECIPIENT_labelShort}, отменив влияние на настроение от {2}.</VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.successMessage>
+	<!-- EN: {INITIATOR_labelShort} successfully counselled {RECIPIENT_labelShort}, increasing {RECIPIENT_possessive} mood by {MOODBONUS}. -->
+	<VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.successMessageNoNegativeThought>{INITIATOR_labelShort} успешно наставил {RECIPIENT_labelShort}, повысив настроение {RECIPIENT_possessive} на {MOODBONUS}.</VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.successMessageNoNegativeThought>
+	<!-- EN: Offer counsel to a person to cancel the effect of a sad memory. The chance of success depends on the speaker's social skills and their relationship with the listener.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_LeaderCounsel.description>Предложите человеку наставление, чтобы отменить действие грустного воспоминания. Шанс успеха зависит от социальных навыков говорящего и его отношений со слушателем.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_LeaderCounsel.description>
+	<!-- EN: Counsel (leader) -->
+	<VME_LeaderCounsel.label>наставление (лидер)</VME_LeaderCounsel.label>
+	<!-- EN: Preach moral strength to a sick or wounded person through the concepts of your ideology. This will improve their rate of wound healing and immunity gain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_LeaderPreachHealth.description>Проповедуйте больному или раненому человеку моральную стойкость через понятия вашей идеологии. Это улучшит скорость заживления ран и набора иммунитета.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_LeaderPreachHealth.description>
+	<!-- EN: preach health (leader) -->
+	<VME_LeaderPreachHealth.label>проповедовать здоровье (лидер)</VME_LeaderPreachHealth.label>
+	<!-- EN: {INITIATOR_labelShort} has reassured {RECIPIENT_labelShort}, increasing {RECIPIENT_possessive} certainty in {IDEO} from {BEFORECERTAINTY} to {AFTERCERTAINTY}. -->
+	<VME_LeaderReassure.comps.CompAbilityEffect_Reassure.successMessage>{INITIATOR_labelShort} подбодрил {RECIPIENT_labelShort}, увеличив уверенность {RECIPIENT_possessive} в {IDEO} с {BEFORECERTAINTY} до {AFTERCERTAINTY}.</VME_LeaderReassure.comps.CompAbilityEffect_Reassure.successMessage>
+	<!-- EN: Increase someone's certainty in their own beliefs. The regained certainty is based on the speaker's negotiation ability.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_LeaderReassure.description>Увеличивает уверенность человека в своих убеждениях. Восстановленная уверенность зависит от способности говорящего к переговорам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_LeaderReassure.description>
+	<!-- EN: reassure (leader) -->
+	<VME_LeaderReassure.label>подбодрить (лидер)</VME_LeaderReassure.label>
+	<!-- EN: Targets a meal to turn it into a dessert.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_MakeADessert.description>Нацеливается на блюдо, чтобы превратить его в десерт.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_MakeADessert.description>
+	<!-- EN: make a dessert -->
+	<VME_MakeADessert.label>приготовить десерт</VME_MakeADessert.label>
+	<!-- EN: Stops the Nurse’s Rest, Recreation and Hunger from dropping for 12 hours. During this time, Nurse can only do Doctoring jobs properly.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_MedicalEmergency.description>На 12 часов останавливает падение Отдыха, Отдыха и Сытости Сиделки. В это время Сиделка может должным образом выполнять только работу Врача.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_MedicalEmergency.description>
+	<!-- EN: medical emergency -->
+	<VME_MedicalEmergency.label>медицинская экстренная помощь</VME_MedicalEmergency.label>
+	<!-- EN: An ability to ignite flame sources and cause an explosion. Only works on wild fires, not on man-made fire structures.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_StrengthenFlame.description>Способность воспламенять источники огня и вызывать взрыв. Действует только на лесные пожары, а не на рукотворные огненные строения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_StrengthenFlame.description>
+	<!-- EN: strengthen flame -->
+	<VME_StrengthenFlame.label>усилить пламя</VME_StrengthenFlame.label>
+	<!-- EN: Targets an insectoid creature and tames it instantly.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TameInsectoid.description>Нацеливается на насекомоподобное существо и мгновенно приручает его.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TameInsectoid.description>
+	<!-- EN: tame insectoid -->
+	<VME_TameInsectoid.label>приручить насекомоподобное</VME_TameInsectoid.label>
+	<!-- EN: Throws a party.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_ThrowParty.description>Устраивает вечеринку.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_ThrowParty.description>
+	<!-- EN: throw party -->
+	<VME_ThrowParty.label>устроить вечеринку</VME_ThrowParty.label>
+	<!-- EN: Instruct everyone around to work harder and be more diligent, boosting global work speed and the cost of depleting recreation. The effect remains attached to the caster for 24 hours.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_WorkCommand.description>Приказывает всем вокруг работать усерднее и прилежнее, повышая общую скорость работы и цену истощения отдыха. Эффект остаётся на заклинателе в течение 24 часов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_WorkCommand.description>
+	<!-- EN: work command -->
+	<VME_WorkCommand.label>трудовая команда</VME_WorkCommand.label>
+</LanguageData>

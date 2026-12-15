@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: High corruption -->
+	<VEM_HighCorruption>Высокая порча</VEM_HighCorruption>
+	<!-- EN: These people have a too high corruption need (more than 90%). If they reach 100% corruption they will get an extreme level mental break:  {0} -->
+	<VEM_HighCorruptionDesc>У этих людей слишком высокая потребность в порче (более 90%). Если они достигнут 100% порчи, у них будет экстремальный психический срыв:  {0}</VEM_HighCorruptionDesc>
+	<!-- EN: Low corruption -->
+	<VEM_LowCorruption>Низкая порча</VEM_LowCorruption>
+	<!-- EN: These people have a too low corruption need (less than 10%). If they reach 0% corruption they will be easily swayed to a different ideoligion. Build obelisks to maintain their corruption need or perform Incantation rituals to increase it by 10%:  {0} -->
+	<VEM_LowCorruptionDesc>У этих людей слишком низкая потребность в порче (менее 10%). Если они достигнут 0% порчи, их легко будет склонить к другой идеорелигии. Стройте обелиски, чтобы поддерживать их потребность в порче, или проводите ритуалы заклинания, чтобы увеличить её на 10%:  {0}</VEM_LowCorruptionDesc>
+	<!-- EN: Interrogation failed! -->
+	<VFEAncients.InterrogationFailure>Допрос провален!</VFEAncients.InterrogationFailure>
+	<!-- EN: Interrogation Success -->
+	<VFEAncients.InterrogationSuccess>Допрос успешен</VFEAncients.InterrogationSuccess>
+	<!-- EN: {0} has successfully interrogated {1}, who has revealed the location of {2}. -->
+	<VFEAncients.InterrogationSuccessDetail>{0} успешно допросил {1}, который раскрыл расположение {2}.</VFEAncients.InterrogationSuccessDetail>
+	<!-- EN: No warden is capable of this recruitment. -->
+	<VFEAncients.MessageNoWardenCapableOfRecruitment>Нет надзирателя, способного на это обращение.</VFEAncients.MessageNoWardenCapableOfRecruitment>
+	<!-- EN: Meal is already a dessert. This ability needs to target a meal that isn't a dessert. -->
+	<VME_AbilityAlreadyADessert>Блюдо уже является десертом. Эта способность должна быть нацелена на блюдо, которое не является десертом.</VME_AbilityAlreadyADessert>
+	<!-- EN: A trader caravan has been attracted to your settlement and will arrive in approximately a day. -->
+	<VME_AbilityCaravanWillArrive>Торговый караван был привлечён к вашему поселению и прибудет примерно через день.</VME_AbilityCaravanWillArrive>
+	<!-- EN: No reachable wicker man. -->
+	<VME_AbilityDisabledNoWickerMan>Нет достижимого плетёного человека.</VME_AbilityDisabledNoWickerMan>
+	<!-- EN: This ability needs to target a free colonist. -->
+	<VME_AbilityNeedsAColonist>Эта способность должна быть нацелена на свободного колониста.</VME_AbilityNeedsAColonist>
+	<!-- EN: This ability needs to target a turret or mechanoid. -->
+	<VME_AbilityNeedsATurret>Эта способность должна быть нацелена на турель или механоида.</VME_AbilityNeedsATurret>
+	<!-- EN: This ability needs to target a fresh humanoid corpse. -->
+	<VME_AbilityNeedsCorpse>Эта способность должна быть нацелена на свежий гуманоидный труп.</VME_AbilityNeedsCorpse>
+	<!-- EN: This ability needs to target a wild or hostile insectoid. -->
+	<VME_AbilityNeedsInsect>Эта способность должна быть нацелена на дикого или враждебного инсектоида.</VME_AbilityNeedsInsect>
+	<!-- EN: This ability needs to target food categorized as a meal. -->
+	<VME_AbilityNeedsMeal>Эта способность должна быть нацелена на еду, классифицируемую как блюдо.</VME_AbilityNeedsMeal>
+	<!-- EN: {0}'s ideo lacks the Organ use: post mortem precept. Ability can't be used without it -->
+	<VME_AbilityNeedsOrganPostMortemPrecept>Идеорелигии {0} не хватает предписания «Использование органов: посмертное». Способность нельзя использовать без него</VME_AbilityNeedsOrganPostMortemPrecept>
+	<!-- EN: This ability needs to target an empty spot under mountain roof. -->
+	<VME_AbilityNeedsRoof>Эта способность должна быть нацелена на пустое место под горной крышей.</VME_AbilityNeedsRoof>
+	<!-- EN: This ability needs to target an empty spot. -->
+	<VME_AbilityNeedsSpotEmpty>Эта способность должна быть нацелена на пустое место.</VME_AbilityNeedsSpotEmpty>
+	<!-- EN: Allow high impact memes for fluid ideos -->
+	<VME_AllowHighImpactMemesForFluidIdeos>Разрешить идеообразы с высоким воздействием для текучих идеорелигий</VME_AllowHighImpactMemesForFluidIdeos>
+	<!-- EN: By default, fluid ideos only let you choose one meme with impact 1 or 2, blocking impact 3 memes from being chosen. With this option toggle you can make it so impact 3 memes are available too. -->
+	<VME_AllowHighImpactMemesForFluidIdeos_Tooltip>По умолчанию текучие идеорелигии позволяют выбрать только один идеообраз с воздействием 1 или 2, блокируя идеообразы с воздействием 3. С помощью этой опции можно сделать доступными и идеообразы с воздействием 3.</VME_AllowHighImpactMemesForFluidIdeos_Tooltip>
+	<!-- EN: Automation efficiency: increased precept -->
+	<VME_Automation>Эффективность автоматизации: предписание увеличено</VME_Automation>
+	<!-- EN: Automation efficiency: decreased precept -->
+	<VME_AutomationDecreased>Эффективность автоматизации: предписание уменьшено</VME_AutomationDecreased>
+	<!-- EN: Crafting speed: slower for manual precept -->
+	<VME_AutomationManual>Скорость крафта: медленнее для ручного предписания</VME_AutomationManual>
+	<!-- EN: Crafting speed: faster for manual precept -->
+	<VME_AutomationManualFaster>Скорость крафта: быстрее для ручного предписания</VME_AutomationManualFaster>
+	<!-- EN: Bonfire at {0}% strength -->
+	<VME_BonfireDyingIn>Костёр с силой {0}%</VME_BonfireDyingIn>
+	<!-- EN: Last straw: cosmic horror -->
+	<VME_BreakCorruption>Последняя капля: космический ужас</VME_BreakCorruption>
+	<!-- EN: max buildings -->
+	<VME_Buildings>макс. строений</VME_Buildings>
+	<!-- EN: Max number of ideo buildings allowed (default is 2) -->
+	<VME_BuildingsAmount>Макс. число разрешённых строений идеорелигии (по умолчанию 2)</VME_BuildingsAmount>
+	<!-- EN: Max number of ideo buildings allowed. This includes altars, pictograms and such, but not buildings added through memes. -->
+	<VME_BuildingsAmountTooltip>Макс. число разрешённых строений идеорелигии. Это включает алтари, пиктограммы и тому подобное, но не строения, добавляемые через идеообразы.</VME_BuildingsAmountTooltip>
+	<!-- EN: Cancel uninstall building -->
+	<VME_CancelDeconstructBuildingDesc>Отменить демонтаж строения</VME_CancelDeconstructBuildingDesc>
+	<!-- EN: Cancel uninstall building -->
+	<VME_CancelDeconstructBuildingLabel>Отменить демонтаж строения</VME_CancelDeconstructBuildingLabel>
+	<!-- EN: You need a reasonably healthy prisoner to start the ritual -->
+	<VME_CantStartRitualNoConvertee>Вам нужен достаточно здоровый заключённый, чтобы начать ритуал</VME_CantStartRitualNoConvertee>
+	<!-- EN: You need a prisoner to start the wicker man ritual. -->
+	<VME_CantStartWickerManRitual>Вам нужен заключённый, чтобы начать ритуал плетёного человека.</VME_CantStartWickerManRitual>
+	<!-- EN: 200 silver needs to be found in stockpiles near a trading beacon for the fair to bot be considered "cheap" -->
+	<VME_CheapTradingFair>200 серебра нужно найти на складах рядом с торговым маяком, чтобы ярмарка не считалась «дешёвой»</VME_CheapTradingFair>
+	<!-- EN: Uninstall junk building to be able to move and reintall it. These can be caravaned out of a map, making "junk expeditions" possible -->
+	<VME_DeconstructBuildingDesc>Демонтировать строение из мусора, чтобы его можно было переместить и переустановить. Их можно вывозить караваном с карты, что делает возможными «мусорные экспедиции»</VME_DeconstructBuildingDesc>
+	<!-- EN: Uninstall building -->
+	<VME_DeconstructBuildingLabel>Демонтировать строение</VME_DeconstructBuildingLabel>
+	<!-- EN: Eldritch Corruption too low -->
+	<VME_ExtraCertaintyLoss>Слишком низкая неземная порча</VME_ExtraCertaintyLoss>
+	<!-- EN: Recreation: loved precept -->
+	<VME_ExtraJoyGain>Отдых: любимое предписание</VME_ExtraJoyGain>
+	<!-- EN: Pâtissier role -->
+	<VME_ExtraPatissierCooking>Роль кондитера</VME_ExtraPatissierCooking>
+	<!-- EN: Heir changed -->
+	<VME_HeirChange>Наследник изменён</VME_HeirChange>
+	<!-- EN: Due to royal inheritance, {1} has been automatically designated as the heir of {0} -->
+	<VME_HeirChangeDesc>В силу королевского наследования {1} был автоматически назначен наследником {0}</VME_HeirChangeDesc>
+	<!-- EN: Next large fish caught in -->
+	<VME_LargeFishCaughtIn>Следующая крупная рыба будет поймана через</VME_LargeFishCaughtIn>
+	<!-- EN: This fish trap can catch large fish: -->
+	<VME_LargeFishTrapDescriptionInspect>Эта рыболовная ловушка может ловить крупную рыбу:</VME_LargeFishTrapDescriptionInspect>
+	<!-- EN: Insect nest maintenance: {0}% -->
+	<VME_Maintenance>Обслуживание гнезда инсектоидов: {0}%</VME_Maintenance>
+	<!-- EN: Maintenance needed. If it reaches 0% the nest will be destroyed. -->
+	<VME_MaintenanceNeeded>Нужно обслуживание. Если оно достигнет 0%, гнездо будет уничтожено.</VME_MaintenanceNeeded>
+	<!-- EN: Meditation: exquisite precept -->
+	<VME_MeditationSpotExtra>Медитация: изысканное предписание</VME_MeditationSpotExtra>
+	<!-- EN: Next medium fish caught in -->
+	<VME_MediumFishCaughtIn>Следующая рыба среднего размера будет поймана через</VME_MediumFishCaughtIn>
+	<!-- EN: This fish trap can catch medium fish: -->
+	<VME_MediumFishTrapDescriptionInspect>Эта рыболовная ловушка может ловить рыбу среднего размера:</VME_MediumFishTrapDescriptionInspect>
+	<!-- EN: max memes -->
+	<VME_Meme>макс. идеообразов</VME_Meme>
+	<!-- EN: Max number of memes allowed (default is 4) -->
+	<VME_MemeAmount>Макс. число разрешённых идеообразов (по умолчанию 4)</VME_MemeAmount>
+	<!-- EN: Max number of memes allowed. Note that this only applies to player ideoligions. -->
+	<VME_MemeAmountTooltip>Макс. число разрешённых идеообразов. Обратите внимание, что это применимо только к игрокским идеорелигиям.</VME_MemeAmountTooltip>
+	<!-- EN: Chunks of ancient space junk have impacted nearby. You can uninstall and move them to build your junkyard.  This event happens if you have any colonists with an ideo using the Scrapper meme. -->
+	<VME_MessageJunkChunkDrop>Обломки древнего космического мусора упали неподалёку. Вы можете демонтировать и переместить их, чтобы построить свою свалку.  Это событие происходит, если у вас есть колонисты с идеорелигией, использующей идеообраз мусорщика.</VME_MessageJunkChunkDrop>
+	<!-- EN: Colonist must be capable of Talking -->
+	<VME_MessageRitualRoleMustBeCapableOfSocial>Колонист должен быть способен разговаривать</VME_MessageRitualRoleMustBeCapableOfSocial>
+	<!-- EN: Participant must be a slave. -->
+	<VME_MessageRitualRoleMustBeSlave>Участник должен быть рабом.</VME_MessageRitualRoleMustBeSlave>
+	<!-- EN: Organizer and participants must be consenting adults. -->
+	<VME_NeedsAdults>Организатор и участники должны быть совершеннолетними и согласными.</VME_NeedsAdults>
+	<!-- EN: Fish traps must be built at least 10 tiles apart from each other. -->
+	<VME_NeedsDistance>Рыболовные ловушки должны быть построены на расстоянии не менее 10 клеток друг от друга.</VME_NeedsDistance>
+	<!-- EN: Ritual needs the Exalted Priesthood meme -->
+	<VME_NeedsExaltedPriesthood>Ритуалу нужен идеообраз «Возвышенное жречество»</VME_NeedsExaltedPriesthood>
+	<!-- EN: Must be built on passable water. -->
+	<VME_NeedsWater>Должно быть построено на проходимой воде.</VME_NeedsWater>
+	<!-- EN: Could not find any valid party spot or organizer was unavailable. -->
+	<VME_NoValidPartySpot>Не удалось найти подходящее место для вечеринки, или организатор был недоступен.</VME_NoValidPartySpot>
+	<!-- EN: {0} saw our reasonable ways and was converted to our ideoligion. -->
+	<VME_NonViolentOutcome>{0} увидел наши разумные пути и был обращён в нашу идеорелигию.</VME_NonViolentOutcome>
+	<!-- EN: This gigantic insectoid is immune to this ability -->
+	<VME_NotTheQueen>Этот гигантский инсектоид невосприимчив к этой способности</VME_NotTheQueen>
+	<!-- EN: Eldritch Corruption -->
+	<VME_NullCertaintyLoss>Неземная порча</VME_NullCertaintyLoss>
+	<!-- EN: Only adults can participate in this ritual -->
+	<VME_PawnMustBeAnAdult>Только совершеннолетние могут участвовать в этом ритуале</VME_PawnMustBeAnAdult>
+	<!-- EN: {0} must be the best melee fighter in the colony! -->
+	<VME_PawnMustBeBestMelee>{0} должен быть лучшим бойцом ближнего боя в колонии!</VME_PawnMustBeBestMelee>
+	<!-- EN: {0} is not harbouring suicidal thoughts! -->
+	<VME_PawnMustBeSuicidal>{0} не вынашивает самоубийственных мыслей!</VME_PawnMustBeSuicidal>
+	<!-- EN: max relics -->
+	<VME_Relics>макс. реликвий</VME_Relics>
+	<!-- EN: Max number of ideo relics allowed (default is 3) -->
+	<VME_RelicsAmount>Макс. число разрешённых реликвий идеорелигии (по умолчанию 3)</VME_RelicsAmount>
+	<!-- EN: Max number of ideo relics allowed -->
+	<VME_RelicsAmountTooltip>Макс. число разрешённых реликвий идеорелигии</VME_RelicsAmountTooltip>
+	<!-- EN: Reset -->
+	<VME_Reset>Сброс</VME_Reset>
+	<!-- EN: max rituals -->
+	<VME_Ritual>макс. ритуалов</VME_Ritual>
+	<!-- EN: Max number non-meme specific rituals allowed (default is 6) -->
+	<VME_RitualAmount>Макс. число разрешённых ритуалов, не привязанных к идеообразам (по умолчанию 6)</VME_RitualAmount>
+	<!-- EN: Max number non-meme specific rituals allowed. Rituals that are forced by a meme USUALLY don't count towards this limit, though there can be exceptions. -->
+	<VME_RitualAmountTooltip>Макс. число разрешённых ритуалов, не привязанных к идеообразам. Ритуалы, навязываемые идеообразом, ОБЫЧНО не засчитываются в этот лимит, хотя могут быть исключения.</VME_RitualAmountTooltip>
+	<!-- EN: Ritual needs to be done at night, and with clear weather. -->
+	<VME_RitualNeedsClearWeather>Ритуал нужно проводить ночью при ясной погоде.</VME_RitualNeedsClearWeather>
+	<!-- EN: Ritual needs to be done at night, or under any condition that lowers light below 50% globally (eclipses don't count). -->
+	<VME_RitualNeedsNightOrDarkness>Ритуал нужно проводить ночью или при любых условиях, снижающих освещённость ниже 50% глобально (затмения не засчитываются).</VME_RitualNeedsNightOrDarkness>
+	<!-- EN: An unroofed ritual spot at night. Spot must be unroofed with at least 25 unroofed cells in the area. -->
+	<VME_RitualTargetDivineTheStarsInfo>Место ритуала без крыши ночью. Место должно быть без крыши, с не менее чем 25 клетками без крыши в области.</VME_RitualTargetDivineTheStarsInfo>
+	<!-- EN: Next small fish caught in -->
+	<VME_SmallFishCaughtIn>Следующая мелкая рыба будет поймана через</VME_SmallFishCaughtIn>
+	<!-- EN: This fish trap can catch small fish: -->
+	<VME_SmallFishTrapDescriptionInspect>Эта рыболовная ловушка может ловить мелкую рыбу:</VME_SmallFishTrapDescriptionInspect>
+	<!-- EN: max styles -->
+	<VME_Styles>макс. стилей</VME_Styles>
+	<!-- EN: Max number of ideo visual styles allowed (default is 3) -->
+	<VME_StylesAmount>Макс. число разрешённых визуальных стилей идеорелигии (по умолчанию 3)</VME_StylesAmount>
+	<!-- EN: Max number of ideo visual styles allowed. Note that we set this to start in the mod as 5 by default, up from base game's 3, because we add quite a lot of them. -->
+	<VME_StylesAmountTooltip>Макс. число разрешённых визуальных стилей идеорелигии. Обратите внимание, что мод по умолчанию устанавливает это на 5 вместо базовых 3, потому что добавляет довольно много стилей.</VME_StylesAmountTooltip>
+	<!-- EN: Catches until breaking: {0} -->
+	<VME_UsesLeftUntilItBreaks>Уловов до поломки: {0}</VME_UsesLeftUntilItBreaks>
+	<!-- EN: Unfortunately, {0} refused to see our reasonable ways and was sacrificed. -->
+	<VME_ViolentOutcome>К сожалению, {0} отказался видеть наши разумные пути и был принесён в жертву.</VME_ViolentOutcome>
+	<!-- EN: A built wicker man. -->
+	<VME_WickerManInfo>Построенный плетёный человек.</VME_WickerManInfo>
+</LanguageData>

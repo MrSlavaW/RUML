@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: fireKeeper -->
+	<VME_BonfireBehaviour.roles.0.label>хранитель огня</VME_BonfireBehaviour.roles.0.label>
+	<!-- EN: participate -->
+	<VME_BonfireBehaviour.spectatorGerund>участвовать</VME_BonfireBehaviour.spectatorGerund>
+	<!-- EN: Participants -->
+	<VME_BonfireBehaviour.spectatorsLabel>Участники</VME_BonfireBehaviour.spectatorsLabel>
+	<!-- EN: suicidal colonist -->
+	<VME_CeremonialSuicideRitualBehaviour.roles.0.label>колонист-самоубийца</VME_CeremonialSuicideRitualBehaviour.roles.0.label>
+	<!-- EN: participate -->
+	<VME_CeremonialSuicideRitualBehaviour.spectatorGerund>участвовать</VME_CeremonialSuicideRitualBehaviour.spectatorGerund>
+	<!-- EN: Participants -->
+	<VME_CeremonialSuicideRitualBehaviour.spectatorsLabel>Участники</VME_CeremonialSuicideRitualBehaviour.spectatorsLabel>
+	<!-- EN: astrologer -->
+	<VME_DivineStarsRitualBehaviour.roles.0.label>астролог</VME_DivineStarsRitualBehaviour.roles.0.label>
+	<!-- EN: participate -->
+	<VME_DivineStarsRitualBehaviour.spectatorGerund>участвовать</VME_DivineStarsRitualBehaviour.spectatorGerund>
+	<!-- EN: Participants -->
+	<VME_DivineStarsRitualBehaviour.spectatorsLabel>Участники</VME_DivineStarsRitualBehaviour.spectatorsLabel>
+	<!-- EN: speaker -->
+	<VME_IncantationBehavior.roles.0.label>оратор</VME_IncantationBehavior.roles.0.label>
+	<!-- EN: participate -->
+	<VME_IncantationBehavior.spectatorGerund>участвовать</VME_IncantationBehavior.spectatorGerund>
+	<!-- EN: Participants -->
+	<VME_IncantationBehavior.spectatorsLabel>Участники</VME_IncantationBehavior.spectatorsLabel>
+	<!-- EN: chanter -->
+	<VME_InsectoidHymnRitualBehaviour.roles.0.label>певчий</VME_InsectoidHymnRitualBehaviour.roles.0.label>
+	<!-- EN: participate -->
+	<VME_InsectoidHymnRitualBehaviour.spectatorGerund>участвовать</VME_InsectoidHymnRitualBehaviour.spectatorGerund>
+	<!-- EN: Participants -->
+	<VME_InsectoidHymnRitualBehaviour.spectatorsLabel>Участники</VME_InsectoidHymnRitualBehaviour.spectatorsLabel>
+	<!-- EN: speaker -->
+	<VME_LeaderConversionBehavior.roles.0.label>оратор</VME_LeaderConversionBehavior.roles.0.label>
+	<!-- EN: convertee -->
+	<VME_LeaderConversionBehavior.roles.1.label>обращаемый</VME_LeaderConversionBehavior.roles.1.label>
+	<!-- EN: Prisoner is not reachable. -->
+	<VME_LeaderConversionBehavior.stages.0.failTriggers.0.desc>Заключённый недостижим.</VME_LeaderConversionBehavior.stages.0.failTriggers.0.desc>
+	<!-- EN: speaker -->
+	<VME_LeadershipChallengeRitualBehaviour.roles.0.label>оратор</VME_LeadershipChallengeRitualBehaviour.roles.0.label>
+	<!-- EN: duelists -->
+	<VME_LeadershipChallengeRitualBehaviour.roles.1.categoryLabel>дуэлянты</VME_LeadershipChallengeRitualBehaviour.roles.1.categoryLabel>
+	<!-- EN: duelist -->
+	<VME_LeadershipChallengeRitualBehaviour.roles.1.label>дуэлянт</VME_LeadershipChallengeRitualBehaviour.roles.1.label>
+	<!-- EN: the current leader -->
+	<VME_LeadershipChallengeRitualBehaviour.roles.1.missingDesc>нынешний лидер</VME_LeadershipChallengeRitualBehaviour.roles.1.missingDesc>
+	<!-- EN: duelists -->
+	<VME_LeadershipChallengeRitualBehaviour.roles.2.categoryLabel>дуэлянты</VME_LeadershipChallengeRitualBehaviour.roles.2.categoryLabel>
+	<!-- EN: duelist2 -->
+	<VME_LeadershipChallengeRitualBehaviour.roles.2.label>дуэлянт2</VME_LeadershipChallengeRitualBehaviour.roles.2.label>
+	<!-- EN: a colonist with the highest melee skill -->
+	<VME_LeadershipChallengeRitualBehaviour.roles.2.missingDesc>колонист с наивысшим навыком ближнего боя</VME_LeadershipChallengeRitualBehaviour.roles.2.missingDesc>
+	<!-- EN: participate -->
+	<VME_LeadershipChallengeRitualBehaviour.spectatorGerund>участвовать</VME_LeadershipChallengeRitualBehaviour.spectatorGerund>
+	<!-- EN: Spectators -->
+	<VME_LeadershipChallengeRitualBehaviour.spectatorsLabel>Зрители</VME_LeadershipChallengeRitualBehaviour.spectatorsLabel>
+	<!-- EN: orgy organizer -->
+	<VME_OrgyRitualBehaviour.roles.0.label>организатор оргии</VME_OrgyRitualBehaviour.roles.0.label>
+	<!-- EN: Participants must be consenting adults. -->
+	<VME_OrgyRitualBehaviour.spectatorFilter.description>Участники должны быть совершеннолетними и согласными.</VME_OrgyRitualBehaviour.spectatorFilter.description>
+	<!-- EN: participate -->
+	<VME_OrgyRitualBehaviour.spectatorGerund>участвовать</VME_OrgyRitualBehaviour.spectatorGerund>
+	<!-- EN: Participants -->
+	<VME_OrgyRitualBehaviour.spectatorsLabel>Участники</VME_OrgyRitualBehaviour.spectatorsLabel>
+	<!-- EN: cutter -->
+	<VME_PlagueFestivalRitualBehaviour.roles.0.label>резатель</VME_PlagueFestivalRitualBehaviour.roles.0.label>
+	<!-- EN: sacrifice -->
+	<VME_PlagueFestivalRitualBehaviour.roles.1.label>жертва</VME_PlagueFestivalRitualBehaviour.roles.1.label>
+	<!-- EN: an animal with body size of at least 0.8 -->
+	<VME_PlagueFestivalRitualBehaviour.roles.1.missingDesc>животное размером тела не менее 0.8</VME_PlagueFestivalRitualBehaviour.roles.1.missingDesc>
+	<!-- EN: participate -->
+	<VME_PlagueFestivalRitualBehaviour.spectatorGerund>участвовать</VME_PlagueFestivalRitualBehaviour.spectatorGerund>
+	<!-- EN: Participants -->
+	<VME_PlagueFestivalRitualBehaviour.spectatorsLabel>Участники</VME_PlagueFestivalRitualBehaviour.spectatorsLabel>
+	<!-- EN: Animal is not reachable. -->
+	<VME_PlagueFestivalRitualBehaviour.stages.0.failTriggers.0.desc>Животное недостижимо.</VME_PlagueFestivalRitualBehaviour.stages.0.failTriggers.0.desc>
+	<!-- EN: speaker -->
+	<VME_SlaveEmancipationBehavior.roles.0.label>оратор</VME_SlaveEmancipationBehavior.roles.0.label>
+	<!-- EN: slaves -->
+	<VME_SlaveEmancipationBehavior.roles.1.categoryLabel>рабы</VME_SlaveEmancipationBehavior.roles.1.categoryLabel>
+	<!-- EN: slaves -->
+	<VME_SlaveEmancipationBehavior.roles.1.label>рабы</VME_SlaveEmancipationBehavior.roles.1.label>
+	<!-- EN: slaves -->
+	<VME_SlaveEmancipationBehavior.roles.1.missingDesc>рабы</VME_SlaveEmancipationBehavior.roles.1.missingDesc>
+	<!-- EN: participate -->
+	<VME_SlaveEmancipationBehavior.spectatorGerund>участвовать</VME_SlaveEmancipationBehavior.spectatorGerund>
+	<!-- EN: Participants -->
+	<VME_SlaveEmancipationBehavior.spectatorsLabel>Участники</VME_SlaveEmancipationBehavior.spectatorsLabel>
+	<!-- EN: trading fair organizer -->
+	<VME_TradingFairRitualBehaviour.roles.0.label>организатор торговой ярмарки</VME_TradingFairRitualBehaviour.roles.0.label>
+	<!-- EN: participate -->
+	<VME_TradingFairRitualBehaviour.spectatorGerund>участвовать</VME_TradingFairRitualBehaviour.spectatorGerund>
+	<!-- EN: Participants -->
+	<VME_TradingFairRitualBehaviour.spectatorsLabel>Участники</VME_TradingFairRitualBehaviour.spectatorsLabel>
+	<!-- EN: inquisitor -->
+	<VME_ViolentConversionRitualBehaviour.roles.0.label>инквизитор</VME_ViolentConversionRitualBehaviour.roles.0.label>
+	<!-- EN: prisoner -->
+	<VME_ViolentConversionRitualBehaviour.roles.1.label>заключённый</VME_ViolentConversionRitualBehaviour.roles.1.label>
+	<!-- EN: a prisoner -->
+	<VME_ViolentConversionRitualBehaviour.roles.1.missingDesc>заключённый</VME_ViolentConversionRitualBehaviour.roles.1.missingDesc>
+	<!-- EN: Spectators must be willing to watch the violent conversion. -->
+	<VME_ViolentConversionRitualBehaviour.spectatorFilter.description>Зрители должны быть готовы смотреть насильственное обращение.</VME_ViolentConversionRitualBehaviour.spectatorFilter.description>
+	<!-- EN: Prisoner is not reachable. -->
+	<VME_ViolentConversionRitualBehaviour.stages.0.failTriggers.0.desc>Заключённый недостижим.</VME_ViolentConversionRitualBehaviour.stages.0.failTriggers.0.desc>
+	<!-- EN: inquisitor -->
+	<VME_WickerManBurningBehaviour.roles.0.label>инквизитор</VME_WickerManBurningBehaviour.roles.0.label>
+	<!-- EN: prisoner -->
+	<VME_WickerManBurningBehaviour.roles.1.label>заключённый</VME_WickerManBurningBehaviour.roles.1.label>
+	<!-- EN: a prisoner -->
+	<VME_WickerManBurningBehaviour.roles.1.missingDesc>заключённый</VME_WickerManBurningBehaviour.roles.1.missingDesc>
+	<!-- EN: Spectators must be willing to watch the wicker man burning. -->
+	<VME_WickerManBurningBehaviour.spectatorFilter.description>Зрители должны быть готовы смотреть сожжение плетёного человека.</VME_WickerManBurningBehaviour.spectatorFilter.description>
+	<!-- EN: Prisoner is not reachable. -->
+	<VME_WickerManBurningBehaviour.stages.0.failTriggers.0.desc>Заключённый недостижим.</VME_WickerManBurningBehaviour.stages.0.failTriggers.0.desc>
+</LanguageData>

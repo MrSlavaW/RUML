@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: {PAWN_labelShort}'s social impact -->
+	<VME_BonfireOutcome.comps.0.label>социальное влияние {PAWN_labelShort}</VME_BonfireOutcome.comps.0.label>
+	<!-- EN: speaker's social impact -->
+	<VME_BonfireOutcome.comps.0.labelAbstract>социальное влияние оратора</VME_BonfireOutcome.comps.0.labelAbstract>
+	<!-- EN: participant count -->
+	<VME_BonfireOutcome.comps.1.label>число участников</VME_BonfireOutcome.comps.1.label>
+	<!-- EN: Depending on ritual quality, participants will receive a recreation boost that last between 4 hours and 3 days that will raise their recreation bar. They'll also get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.  The ritual bonfire will stay lit for at least two quadrums, providing a beauty bonus nearby and counting towards the number of fires around for the Fire: Desired precept.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_BonfireOutcome.description>В зависимости от качества ритуала участники получат подъём потребности в отдыхе продолжительностью от 4 часов до 3 дней, который повысит их шкалу отдыха. Они также получат настроение от {MINMOOD} до {MAXMOOD} на {MOODDAYS} дн. Ритуальный костёр будет гореть не менее двух кварталов, давая бонус красоты поблизости и засчитываясь как огонь рядом для предписания «Огонь: желателен».  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_BonfireOutcome.description>
+	<!-- EN: The {0} was terrible! Some pathetic little flames drifted around, and they went away too soon (no recreation effect applied). -->
+	<VME_BonfireOutcome.outcomeChances.0.description>{0} был ужасен! Вокруг плавали жалкие маленькие огоньки и быстро погасли (эффект отдыха не применён).</VME_BonfireOutcome.outcomeChances.0.description>
+	<!-- EN: Terrible -->
+	<VME_BonfireOutcome.outcomeChances.0.label>Ужасно</VME_BonfireOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was lackluster. We were expecting a wondrous conflagration, and instead we got an oversized campfire. At least it was kinda entertaining.  Recreation of all participants will be raised for 4 hours. -->
+	<VME_BonfireOutcome.outcomeChances.1.description>{0} прошёл так себе. Мы ожидали чудесного пожара, а получили увеличенный костёр. По крайней мере было довольно занимательно.  Отдых всех участников будет повышен на 4 часа.</VME_BonfireOutcome.outcomeChances.1.description>
+	<!-- EN: Lackluster -->
+	<VME_BonfireOutcome.outcomeChances.1.label>Так себе</VME_BonfireOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was good. The flames rose and crackled majestically over the settlement, and it lifted all our spirits considerably.  Recreation of all participants will be raised for 1 day. -->
+	<VME_BonfireOutcome.outcomeChances.2.description>{0} прошёл хорошо. Пламя величественно поднялось и затрещало над поселением, и это заметно подняло настроение всем нам.  Отдых всех участников будет повышен на 1 день.</VME_BonfireOutcome.outcomeChances.2.description>
+	<!-- EN: Good -->
+	<VME_BonfireOutcome.outcomeChances.2.label>Хорошо</VME_BonfireOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was glorious! It was super fun and we really connected with each other with the shared experience.  Recreation of all participants will be raised for 3 days. -->
+	<VME_BonfireOutcome.outcomeChances.3.description>{0} был славен! Было очень весело, и общий опыт действительно сплотил нас.  Отдых всех участников будет повышен на 3 дня.</VME_BonfireOutcome.outcomeChances.3.description>
+	<!-- EN: Glorious -->
+	<VME_BonfireOutcome.outcomeChances.3.label>Славно</VME_BonfireOutcome.outcomeChances.3.label>
+	<!-- EN: {PAWN_labelShort}'s social impact -->
+	<VME_CeremonialSuicideRitualOutcome.comps.0.label>социальное влияние {PAWN_labelShort}</VME_CeremonialSuicideRitualOutcome.comps.0.label>
+	<!-- EN: speaker's social impact -->
+	<VME_CeremonialSuicideRitualOutcome.comps.0.labelAbstract>социальное влияние оратора</VME_CeremonialSuicideRitualOutcome.comps.0.labelAbstract>
+	<!-- EN: room impressiveness -->
+	<VME_CeremonialSuicideRitualOutcome.comps.1.label>впечатляемость комнаты</VME_CeremonialSuicideRitualOutcome.comps.1.label>
+	<!-- EN: participant count -->
+	<VME_CeremonialSuicideRitualOutcome.comps.2.label>число участников</VME_CeremonialSuicideRitualOutcome.comps.2.label>
+	<!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. All participants must be healthy to attend.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_CeremonialSuicideRitualOutcome.description>В зависимости от качества ритуала участники получат настроение от {MINMOOD} до {MAXMOOD} на {MOODDAYS} дн. Все участники должны быть здоровы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_CeremonialSuicideRitualOutcome.description>
+	<!-- EN: The {0} was terrible! The blade was thrust laterally and there was blood and entrails everywhere. Disgusting! -->
+	<VME_CeremonialSuicideRitualOutcome.outcomeChances.0.description>{0} был ужасен! Клинок воткнули сбоку, и повсюду были кровь и внутренности. Отвратительно!</VME_CeremonialSuicideRitualOutcome.outcomeChances.0.description>
+	<!-- EN: Terrible -->
+	<VME_CeremonialSuicideRitualOutcome.outcomeChances.0.label>Ужасно</VME_CeremonialSuicideRitualOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was boring. The speech seemed forced. At the very least we have restored the honor of our colony. -->
+	<VME_CeremonialSuicideRitualOutcome.outcomeChances.1.description>{0} был скучен. Речь казалась натянутой. По крайней мере честь нашей колонии восстановлена.</VME_CeremonialSuicideRitualOutcome.outcomeChances.1.description>
+	<!-- EN: Boring -->
+	<VME_CeremonialSuicideRitualOutcome.outcomeChances.1.label>Скучно</VME_CeremonialSuicideRitualOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} has restored the honor of our colony. The shadow of defeat no longer clouds our minds. -->
+	<VME_CeremonialSuicideRitualOutcome.outcomeChances.2.description>{0} восстановил честь нашей колонии. Тень поражения больше не омрачает наши умы.</VME_CeremonialSuicideRitualOutcome.outcomeChances.2.description>
+	<!-- EN: Honorable -->
+	<VME_CeremonialSuicideRitualOutcome.outcomeChances.2.label>Почётно</VME_CeremonialSuicideRitualOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was unforgettable! Everyone will remember the courage, self-control, and strong resolve. The honor of our colony is now spotless. -->
+	<VME_CeremonialSuicideRitualOutcome.outcomeChances.3.description>{0} был незабываем! Каждый запомнит мужество, самообладание и твёрдую решимость. Честь нашей колонии теперь безупречна.</VME_CeremonialSuicideRitualOutcome.outcomeChances.3.description>
+	<!-- EN: Unforgettable -->
+	<VME_CeremonialSuicideRitualOutcome.outcomeChances.3.label>Незабываемо</VME_CeremonialSuicideRitualOutcome.outcomeChances.3.label>
+	<!-- EN: {PAWN_labelShort}'s social impact -->
+	<VME_DivineStarsRitualOutcome.comps.0.label>социальное влияние {PAWN_labelShort}</VME_DivineStarsRitualOutcome.comps.0.label>
+	<!-- EN: speaker's social impact -->
+	<VME_DivineStarsRitualOutcome.comps.0.labelAbstract>социальное влияние оратора</VME_DivineStarsRitualOutcome.comps.0.labelAbstract>
+	<!-- EN: participant count -->
+	<VME_DivineStarsRitualOutcome.comps.1.label>число участников</VME_DivineStarsRitualOutcome.comps.1.label>
+	<!-- EN: Participants will get completely random results, with no regard for ritual quality.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_DivineStarsRitualOutcome.description>Участники получат совершенно случайные результаты без учёта качества ритуала.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_DivineStarsRitualOutcome.description>
+	<!-- EN: Our destiny has been revealed by the stars. -->
+	<VME_DivineStarsRitualOutcome.outcomeChances.0.description>Звёзды открыли нам нашу судьбу.</VME_DivineStarsRitualOutcome.outcomeChances.0.description>
+	<!-- EN: Inscrutable -->
+	<VME_DivineStarsRitualOutcome.outcomeChances.0.label>Непостижимо</VME_DivineStarsRitualOutcome.outcomeChances.0.label>
+	<!-- EN: Our destiny has been revealed by the stars. -->
+	<VME_DivineStarsRitualOutcome.outcomeChances.1.description>Звёзды открыли нам нашу судьбу.</VME_DivineStarsRitualOutcome.outcomeChances.1.description>
+	<!-- EN: Inscrutable -->
+	<VME_DivineStarsRitualOutcome.outcomeChances.1.label>Непостижимо</VME_DivineStarsRitualOutcome.outcomeChances.1.label>
+	<!-- EN: room impressiveness -->
+	<VME_IncantationOutcome.comps.0.label>впечатляемость комнаты</VME_IncantationOutcome.comps.0.label>
+	<!-- EN: participant count -->
+	<VME_IncantationOutcome.comps.1.label>число участников</VME_IncantationOutcome.comps.1.label>
+	<!-- EN: {PAWN_labelShort}'s social impact -->
+	<VME_IncantationOutcome.comps.2.label>социальное влияние {PAWN_labelShort}</VME_IncantationOutcome.comps.2.label>
+	<!-- EN: speaker's social impact -->
+	<VME_IncantationOutcome.comps.2.labelAbstract>социальное влияние оратора</VME_IncantationOutcome.comps.2.labelAbstract>
+	<!-- EN: If the incantation ritual goes well (positive outcome) it will increase the corruption need of all participants by 20%, as well as provide a mood bonus.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_IncantationOutcome.description>Если ритуал заклинания пройдёт хорошо (положительный исход), это увеличит потребность участников в порче на 20%, а также даст бонус настроения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_IncantationOutcome.description>
+	<!-- EN: The {0} was abnormal! An indescribably hideous gibbering! We'd even describe it as squamous, but we don't even know what that is! An unutterable word! -->
+	<VME_IncantationOutcome.outcomeChances.0.description>{0} был ненормален! Неописуемо уродливое бормотание! Я бы даже назвал это чешуйчатым, но мы даже не знаем, что это значит! Непроизносимое слово!</VME_IncantationOutcome.outcomeChances.0.description>
+	<!-- EN: Squamous -->
+	<VME_IncantationOutcome.outcomeChances.0.label>Чешуйчато</VME_IncantationOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was suitably accursed. A litany of dark morbidities expressed in crime, perversion, and insanity. -->
+	<VME_IncantationOutcome.outcomeChances.1.description>{0} был должным образом проклят. Литания тёмных болезненностей, выраженная в преступлении, извращении и безумии.</VME_IncantationOutcome.outcomeChances.1.description>
+	<!-- EN: Accursed -->
+	<VME_IncantationOutcome.outcomeChances.1.label>Проклято</VME_IncantationOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was blasphemous. A promise of hidden and fathomless worlds of strange life which pulsate in the gulfs beyond the stars and press hideously upon our own globe in unholy dimensions which only the dead and the moonstruck can glimpse. -->
+	<VME_IncantationOutcome.outcomeChances.2.description>{0} был богохулен. Обещание скрытых и непостижимых миров странной жизни, пульсирующих в безднах за пределами звёзд и чудовищно давящих на наш собственный шар в нечестивых измерениях, которые могут различить лишь мёртвые и лунные безумцы.</VME_IncantationOutcome.outcomeChances.2.description>
+	<!-- EN: Blasphemous -->
+	<VME_IncantationOutcome.outcomeChances.2.label>Богохульно</VME_IncantationOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was loathsome! We live on a placid island of ignorance in the midst of black seas of infinity, and it was not meant that we should voyage far. -->
+	<VME_IncantationOutcome.outcomeChances.3.description>{0} был отвратителен! Мы живём на безмятежном острове неведения посреди чёрных морей бесконечности, и нам не суждено отправляться далеко.</VME_IncantationOutcome.outcomeChances.3.description>
+	<!-- EN: Loathsome -->
+	<VME_IncantationOutcome.outcomeChances.3.label>Отвратительно</VME_IncantationOutcome.outcomeChances.3.label>
+	<!-- EN: chanter present -->
+	<VME_InsectoidHymnRitualOutcome.comps.0.label>певчий присутствует</VME_InsectoidHymnRitualOutcome.comps.0.label>
+	<!-- EN: participant count -->
+	<VME_InsectoidHymnRitualOutcome.comps.1.label>число участников</VME_InsectoidHymnRitualOutcome.comps.1.label>
+	<!-- EN: room impressiveness -->
+	<VME_InsectoidHymnRitualOutcome.comps.2.label>впечатляемость комнаты</VME_InsectoidHymnRitualOutcome.comps.2.label>
+	<!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_InsectoidHymnRitualOutcome.description>В зависимости от качества ритуала участники получат настроение от {MINMOOD} до {MAXMOOD} на {MOODDAYS} дн.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_InsectoidHymnRitualOutcome.description>
+	<!-- EN: The {0} was incredibly uninteresting. Yeah, yeah, insects are cool. Bah.  The ritual had no effect over the insectoid herder's nest building ability. -->
+	<VME_InsectoidHymnRitualOutcome.outcomeChances.0.description>{0} был невероятно неинтересен. Да-да, насекомые круты. Бах.  Ритуал никак не повлиял на способность пастуха инсектоидов строить гнёзда.</VME_InsectoidHymnRitualOutcome.outcomeChances.0.description>
+	<!-- EN: Uninteresting -->
+	<VME_InsectoidHymnRitualOutcome.outcomeChances.0.label>Неинтересно</VME_InsectoidHymnRitualOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was awkward. The speech was repetitive, and it did nothing to convince us of the divinity of our beloved insects.  The ritual had no effect over the insectoid herder's nest building ability. -->
+	<VME_InsectoidHymnRitualOutcome.outcomeChances.1.description>{0} был неловок. Речь была повторяющейся и никак не убедила нас в божественности наших любимых инсектоидов.  Ритуал никак не повлиял на способность пастуха инсектоидов строить гнёзда.</VME_InsectoidHymnRitualOutcome.outcomeChances.1.description>
+	<!-- EN: Awkward -->
+	<VME_InsectoidHymnRitualOutcome.outcomeChances.1.label>Неловко</VME_InsectoidHymnRitualOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was very rousing. The chanter showed impressing skill and the hymn appropriately extolled the virtues of our way of life.  The ritual refreshed the cooldown of the insectoid herder's nest building ability. -->
+	<VME_InsectoidHymnRitualOutcome.outcomeChances.2.description>{0} был очень воодушевляющим. Певчий показал впечатляющее мастерство, и гимн должным образом восхвалял добродетели нашего образа жизни.  Ритуал обновил перезарядку способности пастуха инсектоидов строить гнёзда.</VME_InsectoidHymnRitualOutcome.outcomeChances.2.description>
+	<!-- EN: Rousing -->
+	<VME_InsectoidHymnRitualOutcome.outcomeChances.2.label>Воодушевляюще</VME_InsectoidHymnRitualOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was entrancing! We can still hear the mesmerizing words of the hymn, like a myriad insectile legs crawling all over our bodies.  The ritual refreshed the cooldown of the insectoid herder's nest building ability.  The ritual also made any insectoids that were assaulting the colony flee. -->
+	<VME_InsectoidHymnRitualOutcome.outcomeChances.3.description>{0} был завораживающим! Мы всё ещё слышим гипнотизирующие слова гимна, словно бесчисленные инсектоидные ноги ползут по нашим телам.  Ритуал обновил перезарядку способности пастуха инсектоидов строить гнёзда.  Ритуал также заставил бежать любых инсектоидов, нападавших на колонию.</VME_InsectoidHymnRitualOutcome.outcomeChances.3.description>
+	<!-- EN: Entrancing -->
+	<VME_InsectoidHymnRitualOutcome.outcomeChances.3.label>Завораживающе</VME_InsectoidHymnRitualOutcome.outcomeChances.3.label>
+	<!-- EN: room impressiveness -->
+	<VME_LeaderConversionOutcome.comps.0.label>впечатляемость комнаты</VME_LeaderConversionOutcome.comps.0.label>
+	<!-- EN: participant count -->
+	<VME_LeaderConversionOutcome.comps.1.label>число участников</VME_LeaderConversionOutcome.comps.1.label>
+	<!-- EN: {PAWN_labelShort}'s social impact -->
+	<VME_LeaderConversionOutcome.comps.2.label>социальное влияние {PAWN_labelShort}</VME_LeaderConversionOutcome.comps.2.label>
+	<!-- EN: speaker's social impact -->
+	<VME_LeaderConversionOutcome.comps.2.labelAbstract>социальное влияние оратора</VME_LeaderConversionOutcome.comps.2.labelAbstract>
+	<!-- EN: {PAWN_labelShort}'s expectations -->
+	<VME_LeaderConversionOutcome.comps.3.label>ожидания {PAWN_labelShort}</VME_LeaderConversionOutcome.comps.3.label>
+	<!-- EN: convertee's expectations -->
+	<VME_LeaderConversionOutcome.comps.3.labelAbstract>ожидания обращаемого</VME_LeaderConversionOutcome.comps.3.labelAbstract>
+	<!-- EN: If it goes well, target's ideoligion certainty will be reduced or they will convert. If it goes badly, they will gain certainty in their old beliefs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_LeaderConversionOutcome.description>Если всё пройдёт хорошо, уверенность цели в её идеорелигии снизится или она обратится. Если плохо — она укрепится в старых убеждениях.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_LeaderConversionOutcome.description>
+	<!-- EN: The {0} was terrible! From the first word, it was a fruitless back-and-forth argument. It dragged on for a cringe-inducingly long time. -->
+	<VME_LeaderConversionOutcome.outcomeChances.0.description>{0} был ужасен! С первого слова это был бесплодный спор туда-сюда. Это тянулось нелепо долго.</VME_LeaderConversionOutcome.outcomeChances.0.description>
+	<!-- EN: Terrible -->
+	<VME_LeaderConversionOutcome.outcomeChances.0.label>Ужасно</VME_LeaderConversionOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was ineffective. Most of the arguments were unclear, and the convertee countered those that made sense. -->
+	<VME_LeaderConversionOutcome.outcomeChances.1.description>{0} был неэффективен. Большинство доводов были неясными, а обращаемый опровергал те, что имели смысл.</VME_LeaderConversionOutcome.outcomeChances.1.description>
+	<!-- EN: Ineffective -->
+	<VME_LeaderConversionOutcome.outcomeChances.1.label>Неэффективно</VME_LeaderConversionOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was effective. The speech not only delivered solid arguments and visibly swayed the convertee's thoughts, but kept the crowd entertained as well. -->
+	<VME_LeaderConversionOutcome.outcomeChances.2.description>{0} был эффективен. Речь не только привела веские доводы и заметно поколебала мысли обращаемого, но и развеселила толпу.</VME_LeaderConversionOutcome.outcomeChances.2.description>
+	<!-- EN: Effective -->
+	<VME_LeaderConversionOutcome.outcomeChances.2.label>Эффективно</VME_LeaderConversionOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was masterful! Old beliefs seemed to dissolve effortlessly and inevitably, and our true knowledge was accepted. -->
+	<VME_LeaderConversionOutcome.outcomeChances.3.description>{0} был мастерским! Старые убеждения, казалось, растворились легко и неизбежно, и наше истинное знание было принято.</VME_LeaderConversionOutcome.outcomeChances.3.description>
+	<!-- EN: Masterful -->
+	<VME_LeaderConversionOutcome.outcomeChances.3.label>Мастерски</VME_LeaderConversionOutcome.outcomeChances.3.label>
+	<!-- EN: challenge organizer present -->
+	<VME_LeadershipChallengeRitualOutcome.comps.0.label>организатор вызова присутствует</VME_LeadershipChallengeRitualOutcome.comps.0.label>
+	<!-- EN: room impressiveness -->
+	<VME_LeadershipChallengeRitualOutcome.comps.1.label>впечатляемость комнаты</VME_LeadershipChallengeRitualOutcome.comps.1.label>
+	<!-- EN: {PAWN_labelShort}'s social impact -->
+	<VME_LeadershipChallengeRitualOutcome.comps.2.label>социальное влияние {PAWN_labelShort}</VME_LeadershipChallengeRitualOutcome.comps.2.label>
+	<!-- EN: organizer's social impact -->
+	<VME_LeadershipChallengeRitualOutcome.comps.2.labelAbstract>социальное влияние организатора</VME_LeadershipChallengeRitualOutcome.comps.2.labelAbstract>
+	<!-- EN: participant count -->
+	<VME_LeadershipChallengeRitualOutcome.comps.3.label>число участников</VME_LeadershipChallengeRitualOutcome.comps.3.label>
+	<!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_LeadershipChallengeRitualOutcome.description>В зависимости от качества ритуала участники получат настроение от {MINMOOD} до {MAXMOOD} на {MOODDAYS} дн.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_LeadershipChallengeRitualOutcome.description>
+	<!-- EN: This is a duel to the death. Whoever wins will get (or keep) the leader title. -->
+	<VME_LeadershipChallengeRitualOutcome.extraPredictedOutcomeDescriptions>Это дуэль насмерть. Победитель получит (или сохранит) титул лидера.</VME_LeadershipChallengeRitualOutcome.extraPredictedOutcomeDescriptions>
+	<!-- EN: The leadership challenge was terrible! The fighters bumbled around, ineptly avoiding each other in a extended display of cowardice and weakness. Watching it just made people sad. -->
+	<VME_LeadershipChallengeRitualOutcome.outcomeChances.0.description>Вызов лидерства был ужасен! Бойцы неуклюже топтались, неумело избегая друг друга в затяжной демонстрации трусости и слабости. Смотреть на это было просто грустно.</VME_LeadershipChallengeRitualOutcome.outcomeChances.0.description>
+	<!-- EN: Terrible -->
+	<VME_LeadershipChallengeRitualOutcome.outcomeChances.0.label>Ужасно</VME_LeadershipChallengeRitualOutcome.outcomeChances.0.label>
+	<!-- EN: The leadership challenge was boring. The fighters wouldn't commit, so there were no exciting moments. At least our leader is the strongest. -->
+	<VME_LeadershipChallengeRitualOutcome.outcomeChances.1.description>Вызов лидерства был скучен. Бойцы не решались атаковать, поэтому не было захватывающих моментов. По крайней мере наш лидер — сильнейший.</VME_LeadershipChallengeRitualOutcome.outcomeChances.1.description>
+	<!-- EN: Boring -->
+	<VME_LeadershipChallengeRitualOutcome.outcomeChances.1.label>Скучно</VME_LeadershipChallengeRitualOutcome.outcomeChances.1.label>
+	<!-- EN: The leadership challenge was good. The fighters went for blood and showed real heart. We now know that our leader is the strongest. -->
+	<VME_LeadershipChallengeRitualOutcome.outcomeChances.2.description>Вызов лидерства был хорошим. Бойцы шли до крови и показали настоящее сердце. Теперь мы знаем, что наш лидер — сильнейший.</VME_LeadershipChallengeRitualOutcome.outcomeChances.2.description>
+	<!-- EN: Good -->
+	<VME_LeadershipChallengeRitualOutcome.outcomeChances.2.label>Хорошо</VME_LeadershipChallengeRitualOutcome.outcomeChances.2.label>
+	<!-- EN: The leadership challenge was unforgettable! Both fighters gave all they had, and we know that our leader is now the strongest among us! -->
+	<VME_LeadershipChallengeRitualOutcome.outcomeChances.3.description>Вызов лидерства был незабываем! Оба бойца отдали всё, что могли, и мы знаем, что наш лидер теперь сильнейший среди нас!</VME_LeadershipChallengeRitualOutcome.outcomeChances.3.description>
+	<!-- EN: Unforgettable -->
+	<VME_LeadershipChallengeRitualOutcome.outcomeChances.3.label>Незабываемо</VME_LeadershipChallengeRitualOutcome.outcomeChances.3.label>
+	<!-- EN: orgy organizer present -->
+	<VME_OrgyRitualOutcome.comps.0.label>организатор оргии присутствует</VME_OrgyRitualOutcome.comps.0.label>
+	<!-- EN: room impressiveness -->
+	<VME_OrgyRitualOutcome.comps.1.label>впечатляемость комнаты</VME_OrgyRitualOutcome.comps.1.label>
+	<!-- EN: {PAWN_labelShort}'s social impact -->
+	<VME_OrgyRitualOutcome.comps.2.label>социальное влияние {PAWN_labelShort}</VME_OrgyRitualOutcome.comps.2.label>
+	<!-- EN: organizer's social impact -->
+	<VME_OrgyRitualOutcome.comps.2.labelAbstract>социальное влияние организатора</VME_OrgyRitualOutcome.comps.2.labelAbstract>
+	<!-- EN: participant count -->
+	<VME_OrgyRitualOutcome.comps.3.label>число участников</VME_OrgyRitualOutcome.comps.3.label>
+	<!-- EN: Every participant will get a "got some lovin'" memory, but the negative effects of a bad quality orgy will be much more severe than usual. Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. Note that all participants must be consenting adults. If the moral guide is not an adult the ritual will appear as blocked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_OrgyRitualOutcome.description>Каждый участник получит воспоминание «позабавились любовью», но негативные эффекты плохой оргии будут гораздо тяжелее обычных. В зависимости от качества ритуала участники получат настроение от {MINMOOD} до {MAXMOOD} на {MOODDAYS} дн. Все участники должны быть совершеннолетними и согласными. Если моральный наставник не является совершеннолетним, ритуал будет выглядеть заблокированным.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_OrgyRitualOutcome.description>
+	<!-- EN: The {0} was grotesque! When you think of an orgy, you tend to imagine attractive people. This was... the entire opposite. The mental images will take a while to go away. -->
+	<VME_OrgyRitualOutcome.outcomeChances.0.description>{0} был гротескен! Когда думаешь об оргии, обычно представляешь привлекательных людей. Это было... полная противоположность. Эти ментальные образы будут долго не отпускать.</VME_OrgyRitualOutcome.outcomeChances.0.description>
+	<!-- EN: Grotesque -->
+	<VME_OrgyRitualOutcome.outcomeChances.0.label>Гротескно</VME_OrgyRitualOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was awkward. Everyone sat around not knowing exactly what to do, naked bodies laying everywhere. Quite disappointing. -->
+	<VME_OrgyRitualOutcome.outcomeChances.1.description>{0} был неловок. Все сидели вокруг, не зная точно, что делать, обнажённые тела лежали повсюду. Весьма разочаровывающе.</VME_OrgyRitualOutcome.outcomeChances.1.description>
+	<!-- EN: Awkward -->
+	<VME_OrgyRitualOutcome.outcomeChances.1.label>Неловко</VME_OrgyRitualOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was very sexy. We gave ourselves to each other in a communal expression of our deepest passions. -->
+	<VME_OrgyRitualOutcome.outcomeChances.2.description>{0} был очень сексуален. Мы отдавались друг другу в общинном выражении наших глубочайших страстей.</VME_OrgyRitualOutcome.outcomeChances.2.description>
+	<!-- EN: Sexy -->
+	<VME_OrgyRitualOutcome.outcomeChances.2.label>Сексуально</VME_OrgyRitualOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was exhilarating! We all donned our high-society masquerade masks and uncovered our bodies. A barrage of ecstasy unlike no other made our bodies tremble with barely concealed excitement. -->
+	<VME_OrgyRitualOutcome.outcomeChances.3.description>{0} был волнующим! Все мы надели маскарадные маски высшего общества и обнажили тела. Шквал экстаза, не сравнимый ни с чем другим, заставил наши тела дрожать от едва сдерживаемого возбуждения.</VME_OrgyRitualOutcome.outcomeChances.3.description>
+	<!-- EN: Exhilarating -->
+	<VME_OrgyRitualOutcome.outcomeChances.3.label>Волнующе</VME_OrgyRitualOutcome.outcomeChances.3.label>
+	<!-- EN: moral guide present -->
+	<VME_PlagueFestivalRitualOutcome.comps.2.label>моральный наставник присутствует</VME_PlagueFestivalRitualOutcome.comps.2.label>
+	<!-- EN: participant count -->
+	<VME_PlagueFestivalRitualOutcome.comps.3.label>число участников</VME_PlagueFestivalRitualOutcome.comps.3.label>
+	<!-- EN: an altar -->
+	<VME_PlagueFestivalRitualOutcome.comps.4.expectedThingLabelTip>алтарь</VME_PlagueFestivalRitualOutcome.comps.4.expectedThingLabelTip>
+	<!-- EN: started at altar -->
+	<VME_PlagueFestivalRitualOutcome.comps.4.label>начало у алтаря</VME_PlagueFestivalRitualOutcome.comps.4.label>
+	<!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. If the ritual is boring or better, it will reward all participants with the Plague.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_PlagueFestivalRitualOutcome.description>В зависимости от качества ритуала участники получат настроение от {MINMOOD} до {MAXMOOD} на {MOODDAYS} дн. Если ритуал будет скучным или лучше, все участники получат чуму.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_PlagueFestivalRitualOutcome.description>
+	<!-- EN: The {0} was terrible! The speech was stuttering and incoherent, and the killing technique was botched. The corpse laid there, inert, and no holy miasma was liberated from it. What a waste of time! -->
+	<VME_PlagueFestivalRitualOutcome.outcomeChances.0.description>{0} был ужасен! Речь была запинающейся и бессвязной, а техника убийства испорчена. Труп лежал там без движения, и из него не освободилась священная миазма. Какая трата времени!</VME_PlagueFestivalRitualOutcome.outcomeChances.0.description>
+	<!-- EN: Terrible -->
+	<VME_PlagueFestivalRitualOutcome.outcomeChances.0.label>Ужасно</VME_PlagueFestivalRitualOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was boring. The speech was repetitive and the killing technique was noticeably flawed. However the blessed plague is now among us. -->
+	<VME_PlagueFestivalRitualOutcome.outcomeChances.1.description>{0} был скучен. Речь была повторяющейся, а техника убийства заметно ошибочной. Однако благословенная чума теперь среди нас.</VME_PlagueFestivalRitualOutcome.outcomeChances.1.description>
+	<!-- EN: Boring -->
+	<VME_PlagueFestivalRitualOutcome.outcomeChances.1.label>Скучно</VME_PlagueFestivalRitualOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was satisfying. The speech felt meaningful, and a holy miasma was liberated from the corpse, bathing us all in a sacred plague wind. -->
+	<VME_PlagueFestivalRitualOutcome.outcomeChances.2.description>{0} был удовлетворительным. Речь казалась значимой, и из трупа освободилась священная миазма, омыв всех нас священным чумным ветром.</VME_PlagueFestivalRitualOutcome.outcomeChances.2.description>
+	<!-- EN: Satisfying -->
+	<VME_PlagueFestivalRitualOutcome.outcomeChances.2.label>Удовлетворительно</VME_PlagueFestivalRitualOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was spectacular! The speech brought everyone to the edge of a frenzy and a sacred plague wind wafted from the animal's corpse, blessing us. -->
+	<VME_PlagueFestivalRitualOutcome.outcomeChances.3.description>{0} был великолепен! Речь довела всех до грани неистовства, и от трупа животного повеял священный чумной ветер, благословивший нас.</VME_PlagueFestivalRitualOutcome.outcomeChances.3.description>
+	<!-- EN: Spectacular -->
+	<VME_PlagueFestivalRitualOutcome.outcomeChances.3.label>Великолепно</VME_PlagueFestivalRitualOutcome.outcomeChances.3.label>
+	<!-- EN: room impressiveness -->
+	<VME_SlaveEmancipationOutcome.comps.0.label>впечатляемость комнаты</VME_SlaveEmancipationOutcome.comps.0.label>
+	<!-- EN: participant count -->
+	<VME_SlaveEmancipationOutcome.comps.1.label>число участников</VME_SlaveEmancipationOutcome.comps.1.label>
+	<!-- EN: {PAWN_labelShort}'s social impact -->
+	<VME_SlaveEmancipationOutcome.comps.2.label>социальное влияние {PAWN_labelShort}</VME_SlaveEmancipationOutcome.comps.2.label>
+	<!-- EN: speaker's social impact -->
+	<VME_SlaveEmancipationOutcome.comps.2.labelAbstract>социальное влияние оратора</VME_SlaveEmancipationOutcome.comps.2.labelAbstract>
+	<!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_SlaveEmancipationOutcome.description>В зависимости от качества ритуала участники получат настроение от {MINMOOD} до {MAXMOOD} на {MOODDAYS} дн.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_SlaveEmancipationOutcome.description>
+	<!-- EN: The {0} was horribly demagogic! We ended up looking as the evil guys here... With such a display, it's unlikely anyone will freely want to join the colony. -->
+	<VME_SlaveEmancipationOutcome.outcomeChances.0.description>{0} был ужасно демагогичен! Мы в итоге выглядели здесь злодеями... При таком спектакле вряд ли кто-то захочет добровольно присоединиться к колонии.</VME_SlaveEmancipationOutcome.outcomeChances.0.description>
+	<!-- EN: Demagogic -->
+	<VME_SlaveEmancipationOutcome.outcomeChances.0.label>Демагогично</VME_SlaveEmancipationOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was a nice display of freethinking. Our leader's speech was clear and succint, explaining all the evils of slavery in a concise way. Participating slaves have a 25% chance of joining the colony. -->
+	<VME_SlaveEmancipationOutcome.outcomeChances.1.description>{0} был хорошим проявлением свободомыслия. Речь нашего лидера была ясной и краткой, в сжатой форме объясняя все пороки рабства. У участвующих рабов есть шанс 25% присоединиться к колонии.</VME_SlaveEmancipationOutcome.outcomeChances.1.description>
+	<!-- EN: Freethinking -->
+	<VME_SlaveEmancipationOutcome.outcomeChances.1.label>Свободомысленно</VME_SlaveEmancipationOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was unshackling. Our leader's speech was very inspiring, detailing all the evils caused by slavery and the immense advantages of a free society. Participating slaves have a 50% chance of joining the colony. -->
+	<VME_SlaveEmancipationOutcome.outcomeChances.2.description>{0} был раскрепощающим. Речь нашего лидера была очень вдохновляющей, подробно описывая все пороки, причиняемые рабством, и огромные преимущества свободного общества. У участвующих рабов есть шанс 50% присоединиться к колонии.</VME_SlaveEmancipationOutcome.outcomeChances.2.description>
+	<!-- EN: Unshackling -->
+	<VME_SlaveEmancipationOutcome.outcomeChances.2.label>Расковано</VME_SlaveEmancipationOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was liberating! Our leader's speech was a masterclass in extolling the virtues of a free society, liberated for the shackles of slavery. Participating slaves have a 75% chance of joining the colony. -->
+	<VME_SlaveEmancipationOutcome.outcomeChances.3.description>{0} был освобождающим! Речь нашего лидера была мастер-классом по восхвалению добродетелей свободного общества, освобождённого от оков рабства. У участвующих рабов есть шанс 75% присоединиться к колонии.</VME_SlaveEmancipationOutcome.outcomeChances.3.description>
+	<!-- EN: Liberating -->
+	<VME_SlaveEmancipationOutcome.outcomeChances.3.label>Освобождающе</VME_SlaveEmancipationOutcome.outcomeChances.3.label>
+	<!-- EN: The {0} was amazing! Legends will be told about our leader's speech, and how those words will resonate in the future, elevating the cause of emancipation. Participating slaves have a 100% chance of joining the colony. -->
+	<VME_SlaveEmancipationOutcome.outcomeChances.4.description>{0} был потрясающим! О речи нашего лидера будут рассказывать легенды, и о том, как эти слова отзовутся в будущем, возвысив дело освобождения. У участвующих рабов есть шанс 100% присоединиться к колонии.</VME_SlaveEmancipationOutcome.outcomeChances.4.description>
+	<!-- EN: Amazing -->
+	<VME_SlaveEmancipationOutcome.outcomeChances.4.label>Потрясающе</VME_SlaveEmancipationOutcome.outcomeChances.4.label>
+	<!-- EN: trading fair organizer present -->
+	<VME_TradingFairRitualOutcome.comps.0.label>организатор торговой ярмарки присутствует</VME_TradingFairRitualOutcome.comps.0.label>
+	<!-- EN: participant count -->
+	<VME_TradingFairRitualOutcome.comps.1.label>число участников</VME_TradingFairRitualOutcome.comps.1.label>
+	<!-- EN: Depending on ritual quality and as long as it is positive, between 1 and 6 trade caravans arrive from friendly factions. Also, depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.  If Microelectronics has been researched, you will need to have at least 200 silver near a valid trading beacon for the fair to work properly, or else participants will receive a "cheap trading fair" mood penalty.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_TradingFairRitualOutcome.description>В зависимости от качества ритуала и пока оно положительное, от 1 до 6 торговых караванов прибудет от дружественных фракций. Также в зависимости от качества ритуала участники получат настроение от {MINMOOD} до {MAXMOOD} на {MOODDAYS} дн.  Если исследована микроэлектроника, вам нужно иметь не менее 200 серебра рядом с действующим торговым маяком, чтобы ярмарка работала должным образом, иначе участники получат штраф настроения «дешёвая торговая ярмарка».  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_TradingFairRitualOutcome.description>
+	<!-- EN: The {0} was very poorly organized! With such a low quality effort, no additional caravans will be attracted to our settlement... -->
+	<VME_TradingFairRitualOutcome.outcomeChances.0.description>{0} был очень плохо организован! При таком низком качестве усилий никакие дополнительные караваны не будут привлечены к нашему поселению...</VME_TradingFairRitualOutcome.outcomeChances.0.description>
+	<!-- EN: Poorly Organized -->
+	<VME_TradingFairRitualOutcome.outcomeChances.0.label>Плохо организовано</VME_TradingFairRitualOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was unexciting. Some exciting transactions took place, but the majority of it was boring business talk. Luckily, it was interesting enough to attract a caravan to our settlement, which should arrive soon. -->
+	<VME_TradingFairRitualOutcome.outcomeChances.1.description>{0} был не захватывающим. Прошло несколько интересных сделок, но в основном это были скучные деловые разговоры. К счастью, этого хватило, чтобы привлечь караван к нашему поселению, который скоро прибудет.</VME_TradingFairRitualOutcome.outcomeChances.1.description>
+	<!-- EN: Unexciting -->
+	<VME_TradingFairRitualOutcome.outcomeChances.1.label>Незахватывающе</VME_TradingFairRitualOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was very well organized. There was a lot of back and forth and networking. Luckily, at least three caravans will be attracted to our settlement, which should arrive soon. -->
+	<VME_TradingFairRitualOutcome.outcomeChances.2.description>{0} был очень хорошо организован. Было много суеты туда-сюда и налаживания связей. К счастью, не менее трёх караванов будет привлечено к нашему поселению и скоро прибудет.</VME_TradingFairRitualOutcome.outcomeChances.2.description>
+	<!-- EN: Well Organized -->
+	<VME_TradingFairRitualOutcome.outcomeChances.2.label>Хорошо организовано</VME_TradingFairRitualOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was a wondrous event! We discussed exciting and innovative economical paradigms, and our settlement will be renowned as a center of finance learning. With such a display, at least six caravans will be attracted to our settlement, and they should arrive soon. -->
+	<VME_TradingFairRitualOutcome.outcomeChances.3.description>{0} был чудесным событием! Мы обсуждали захватывающие и новаторские экономические парадигмы, и наше поселение прославится как центр финансов. При таком спектакле не менее шести караванов будет привлечено к нашему поселению, и они скоро прибудут.</VME_TradingFairRitualOutcome.outcomeChances.3.description>
+	<!-- EN: Wondrous -->
+	<VME_TradingFairRitualOutcome.outcomeChances.3.label>Чудесно</VME_TradingFairRitualOutcome.outcomeChances.3.label>
+	<!-- EN: participant count -->
+	<VME_ViolentConversionRitualOutcome.comps.0.label>число участников</VME_ViolentConversionRitualOutcome.comps.0.label>
+	<!-- EN: {PAWN_labelShort}'s social impact -->
+	<VME_ViolentConversionRitualOutcome.comps.1.label>социальное влияние {PAWN_labelShort}</VME_ViolentConversionRitualOutcome.comps.1.label>
+	<!-- EN: speaker's social impact -->
+	<VME_ViolentConversionRitualOutcome.comps.1.labelAbstract>социальное влияние оратора</VME_ViolentConversionRitualOutcome.comps.1.labelAbstract>
+	<!-- EN: an altar or an ideogram -->
+	<VME_ViolentConversionRitualOutcome.comps.2.expectedThingLabelTip>алтарь или идеограмма</VME_ViolentConversionRitualOutcome.comps.2.expectedThingLabelTip>
+	<!-- EN: started at altar or ideogram -->
+	<VME_ViolentConversionRitualOutcome.comps.2.label>начало у алтаря или идеограммы</VME_ViolentConversionRitualOutcome.comps.2.label>
+	<!-- EN: Violent conversion has a 50% chance of either completely converting the participant to your ideoligion or just being executed. Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_ViolentConversionRitualOutcome.description>Насильственное обращение имеет шанс 50% либо полностью обратить участника в вашу идеорелигию, либо его просто казнят. В зависимости от качества ритуала участники получат настроение от {MINMOOD} до {MAXMOOD} на {MOODDAYS} дн.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_ViolentConversionRitualOutcome.description>
+	<!-- EN: The {0} was awkward. The speech dragged on and it was a fruitless back-and-forth argument. The words were vague and unconvincing. -->
+	<VME_ViolentConversionRitualOutcome.outcomeChances.0.description>{0} был неловок. Речь затянулась, и это был бесплодный спор туда-сюда. Слова были расплывчатыми и неубедительными.</VME_ViolentConversionRitualOutcome.outcomeChances.0.description>
+	<!-- EN: Awkward -->
+	<VME_ViolentConversionRitualOutcome.outcomeChances.0.label>Неловко</VME_ViolentConversionRitualOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was satisfying. The speech was stirring and enjoyable to listen to. -->
+	<VME_ViolentConversionRitualOutcome.outcomeChances.1.description>{0} был удовлетворительным. Речь была воодушевляющей и приятной для слуха.</VME_ViolentConversionRitualOutcome.outcomeChances.1.description>
+	<!-- EN: Satisfying -->
+	<VME_ViolentConversionRitualOutcome.outcomeChances.1.label>Удовлетворительно</VME_ViolentConversionRitualOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was spectacular! Surely our beliefs will prevail over any others! -->
+	<VME_ViolentConversionRitualOutcome.outcomeChances.2.description>{0} был великолепен! Наверняка наши убеждения восторжествуют над любыми другими!</VME_ViolentConversionRitualOutcome.outcomeChances.2.description>
+	<!-- EN: Spectacular -->
+	<VME_ViolentConversionRitualOutcome.outcomeChances.2.label>Великолепно</VME_ViolentConversionRitualOutcome.outcomeChances.2.label>
+	<!-- EN: participant count -->
+	<VME_WickerManBurningOutcome.comps.0.label>число участников</VME_WickerManBurningOutcome.comps.0.label>
+	<!-- EN: {PAWN_labelShort}'s social impact -->
+	<VME_WickerManBurningOutcome.comps.1.label>социальное влияние {PAWN_labelShort}</VME_WickerManBurningOutcome.comps.1.label>
+	<!-- EN: speaker's social impact -->
+	<VME_WickerManBurningOutcome.comps.1.labelAbstract>социальное влияние оратора</VME_WickerManBurningOutcome.comps.1.labelAbstract>
+	<!-- EN: A prisoner of the colony will be locked in a cage, and set fire, killing the prisoner in the process. Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt; -->
+	<VME_WickerManBurningOutcome.description>Заключённого колонии запрут в клетке и подожгут, убив его в процессе. В зависимости от качества ритуала участники получат настроение от {MINMOOD} до {MAXMOOD} на {MOODDAYS} дн.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Ideology Expanded - Memes and Structures&lt;/color&gt;&lt;/i&gt;</VME_WickerManBurningOutcome.description>
+	<!-- EN: The {0} was terrible! The prisoner rattled the cage all the time and it smelled like rotten bacon. -->
+	<VME_WickerManBurningOutcome.outcomeChances.0.description>{0} был ужасен! Заключённый всё время гремел клеткой, и пахло гнилым беконом.</VME_WickerManBurningOutcome.outcomeChances.0.description>
+	<!-- EN: Terrible -->
+	<VME_WickerManBurningOutcome.outcomeChances.0.label>Ужасно</VME_WickerManBurningOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was lackluster. The prisoner just burned to death too fast, and the fire didn't even lift our spirits much. -->
+	<VME_WickerManBurningOutcome.outcomeChances.1.description>{0} прошёл так себе. Заключённый просто слишком быстро сгорел, и огонь даже не поднял нам настроение.</VME_WickerManBurningOutcome.outcomeChances.1.description>
+	<!-- EN: Lackluster -->
+	<VME_WickerManBurningOutcome.outcomeChances.1.label>Так себе</VME_WickerManBurningOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was good. The anguished cries of the prisoner will resonate with us for a long time, another soul consumed by the flames. -->
+	<VME_WickerManBurningOutcome.outcomeChances.2.description>{0} прошёл хорошо. Мучительные крики заключённого будут резонировать с нами долгое время, ещё одна душа, поглощённая пламенем.</VME_WickerManBurningOutcome.outcomeChances.2.description>
+	<!-- EN: Good -->
+	<VME_WickerManBurningOutcome.outcomeChances.2.label>Хорошо</VME_WickerManBurningOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was glorious! We will forever remember the thrashing of the prisoner, the frightened crescendo of screams as another soul was consumed by the holy flames. -->
+	<VME_WickerManBurningOutcome.outcomeChances.3.description>{0} был славен! Мы навсегда запомним метания заключённого, испуганное крещендо криков, когда ещё одна душа была поглощена святым пламенем.</VME_WickerManBurningOutcome.outcomeChances.3.description>
+	<!-- EN: Glorious -->
+	<VME_WickerManBurningOutcome.outcomeChances.3.label>Славно</VME_WickerManBurningOutcome.outcomeChances.3.label>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Once a {IDEO} member is defeated twice in honorable combat with a hostile enemy, other {MEMBERS} expect {RITUAL_labelDef} to take place to cleanse the dishonor upon the colony. -->
+	<VME_CeremonialSuicideRitual.ritualExpectedDesc>Когда участника {IDEO} дважды потерпит поражение в честном бою с враждебным врагом, другие {MEMBERS} ожидают, что состоится {RITUAL_labelDef} для очищения бесчестья колонии.</VME_CeremonialSuicideRitual.ritualExpectedDesc>
+	<!-- EN: Ritual will increase the participants' corruption need by 10%. If the need gets over 100%, they risk going mad from the eldritch incantations. -->
+	<VME_IncantationPattern.ritualExplanation>Ритуал увеличит потребность участников в порче на 10%. Если потребность превысит 100%, они рискуют сойти с ума от неземных заклинаний.</VME_IncantationPattern.ritualExplanation>
+	<!-- EN: In case of success, their certainty will be reduced or they will convert immediately. If it backfires, their certainty in own beliefs will increase. -->
+	<VME_LeaderConversionPattern.ritualExplanation>В случае успеха их уверенность снизится или они немедленно обратятся. Если попытка обернётся против них, их уверенность в собственных убеждениях возрастёт.</VME_LeaderConversionPattern.ritualExplanation>
+	<!-- EN: A {IDEO} member has better melee skill than the current leader, other {MEMBERS} expect {RITUAL_labelDef} to take place so only the strongest leader can rule them. -->
+	<VME_LeadershipChallengeRitual.ritualExpectedDesc>Участник {IDEO} обладает лучшим навыком ближнего боя, чем нынешний лидер; другие {MEMBERS} ожидают, что состоится {RITUAL_labelDef}, чтобы ими правил только сильнейший лидер.</VME_LeadershipChallengeRitual.ritualExpectedDesc>
+	<!-- EN: Ritual will emancipate all participating slaves. Depending on outcome, a growing percentage of slaves will decide to join the colony, or leave. -->
+	<VME_SlaveEmancipationPattern.ritualExplanation>Ритуал освободит всех участвующих рабов. В зависимости от исхода растущий процент рабов решит присоединиться к колонии или уйти.</VME_SlaveEmancipationPattern.ritualExplanation>
+</LanguageData>
