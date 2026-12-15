@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Two armies fighting over the same ground.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_BandBattle.description>Две армии сражаются за одну и ту же землю.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_BandBattle.description>
+	<!-- EN: battle -->
+	<TAOP_BandBattle.label>битва</TAOP_BandBattle.label>
+	<!-- EN: An army gathering before it marches. It will break camp within a few days.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_BandCamp.description>Армия собирается перед маршем. Она снимется с лагеря через несколько дней.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_BandCamp.description>
+	<!-- EN: war camp -->
+	<TAOP_BandCamp.label>военный лагерь</TAOP_BandCamp.label>
+	<!-- EN: An armed group on the move.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_BandMarker.description>Воружённая группа в движении.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_BandMarker.description>
+	<!-- EN: band -->
+	<TAOP_BandMarker.label>отряд</TAOP_BandMarker.label>
+	<!-- EN: A camp outside a settlement, trying to force its surrender.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_BandSiege.description>Лагерь у поселения, пытающийся заставить его сдаться.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_BandSiege.description>
+	<!-- EN: siege camp -->
+	<TAOP_BandSiege.label>осадный лагерь</TAOP_BandSiege.label>
+	<!-- EN: Two champions settling a dispute in single combat.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_DuelGround.description>Два чемпиона разрешают спор поединком.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_DuelGround.description>
+	<!-- EN: duel -->
+	<TAOP_DuelGround.label>поединок</TAOP_DuelGround.label>
+	<!-- EN: A gravship flying under a faction's flag.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_FleetMarker.description>Гравикорабль, летящий под флагом фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_FleetMarker.description>
+	<!-- EN: gravship -->
+	<TAOP_FleetMarker.label>гравикорабль</TAOP_FleetMarker.label>
+	<!-- EN: A place your colony took and settled. While it is inactive, the colonists there run it and send home what it produces. Make it active to walk its map as you left it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_Holding.description>Место, которое ваша колония захватила и освоила. Пока она неактивна, колонисты там управляют ею и отправляют домой произведённое. Сделайте её активной, чтобы пройти по её карте такой, какой вы её оставили.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_Holding.description>
+	<!-- EN: settled map -->
+	<TAOP_Holding.label>освоенная карта</TAOP_Holding.label>
+	<!-- EN: Places a permanent workshop that makes guns and flak armor for your soldiers. Every 15 days, a delivery arrives at your primary colony with one item for each colonist stationed here. Revolvers and autopistols need no skill. Rifles and shotguns need a total Crafting skill of 10, flak armor 15, heavy SMGs 20 and assault rifles 30. Costs 100 steel and 5 components to set up.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_Outpost_Armory.description>Ставит постоянную мастерскую, производящую оружие и броню из флака для ваших солдат. Каждые 15 дней в вашу главную колонию прибывает доставка с одним предметом на каждого размещённого здесь колониста. Револьверы и автопистолеты не требуют навыка. Винтовки и дробовики требуют суммарного навыка Crafting 10, броня из флака — 15, тяжёлые ПП — 20 и штурмовые винтовки — 30. Создание стоит 100 стали и 5 компонентов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_Outpost_Armory.description>
+	<!-- EN: armory -->
+	<TAOP_Outpost_Armory.label>оружейная</TAOP_Outpost_Armory.label>
+	<!-- EN: Choose what this outpost makes. -->
+	<TAOP_Outpost_Armory.modExtensions.0.ChooseDesc>Выберите, что производит этот аванпост.</TAOP_Outpost_Armory.modExtensions.0.ChooseDesc>
+	<!-- EN: Making {0} -->
+	<TAOP_Outpost_Armory.modExtensions.0.ChooseLabel>Производство: {0}</TAOP_Outpost_Armory.modExtensions.0.ChooseLabel>
+	<!-- EN: Places a permanent camp where soldiers drill. Every 5 days, each colonist stationed here gains Shooting and Melee experience. It produces nothing. Needs at least 2 colonists with a total Shooting skill of 8.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_Outpost_Barracks.description>Ставит постоянный лагерь, где солдаты муштруются. Каждые 5 дней каждый размещённый здесь колонист получает опыт Shooting и Melee. Он ничего не производит. Нужно не менее 2 колонистов с суммарным навыком Shooting 8.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_Outpost_Barracks.description>
+	<!-- EN: barracks -->
+	<TAOP_Outpost_Barracks.label>казармы</TAOP_Outpost_Barracks.label>
+	<!-- EN: Places a permanent watch post on your border. Colonists stationed here report enemy columns within 15 tiles, skirmish with hostile bands and collect tolls from passing traders. One colonist who can fight is enough to hold it. Border posts must stand at least 8 tiles apart.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_Outpost_BorderPost.description>Ставит постоянный сторожевой пост на вашей границе. Колонисты, размещённые здесь, сообщают о вражеских колоннах в пределах 15 клеток, вступают в стычки с враждебными отрядами и взимают пошлины с проезжающих торговцев. Для его удержания достаточно одного способного сражаться колониста. Пограничные посты должны стоять не ближе 8 клеток друг от друга.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_Outpost_BorderPost.description>
+	<!-- EN: border post -->
+	<TAOP_Outpost_BorderPost.label>пограничный пост</TAOP_Outpost_BorderPost.label>
+	<!-- EN: Places a permanent camp that packs food for your soldiers and caravans. Every 15 days, a delivery arrives at your primary colony. More total Cooking skill means more in each delivery. Pemmican and simple meals need no extra skill. Survival meals need a total Cooking skill of 15.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_Outpost_Commissary.description>Ставит постоянный лагерь, упаковывающий еду для ваших солдат и караванов. Каждые 15 дней в вашу главную колонию прибывает доставка. Чем больше суммарный навык Cooking, тем больше в каждой доставке. Пеммикан и простые блюда не требуют дополнительного навыка. Сухпайки требуют суммарного навыка Cooking 15.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_Outpost_Commissary.description>
+	<!-- EN: commissary -->
+	<TAOP_Outpost_Commissary.label>продовольственная база</TAOP_Outpost_Commissary.label>
+	<!-- EN: Choose what this outpost packs. -->
+	<TAOP_Outpost_Commissary.modExtensions.0.ChooseDesc>Выберите, что упаковывает этот аванпост.</TAOP_Outpost_Commissary.modExtensions.0.ChooseDesc>
+	<!-- EN: Packing {0} -->
+	<TAOP_Outpost_Commissary.modExtensions.0.ChooseLabel>Упаковка: {0}</TAOP_Outpost_Commissary.modExtensions.0.ChooseLabel>
+	<!-- EN: Places a permanent outpost that holds the region within 10 tiles for your colony. Day by day it learns the garrisons of every settlement and outpost in the region. Holders in the region warm to you. Your own outpost leaders there are slower to revolt. One colonist is enough to hold it. You can hold one, plus one for every 5 influence, up to 8.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_Outpost_ControlCentre.description>Ставит постоянный аванпост, удерживающий регион в пределах 10 клеток для вашей колонии. День за днём он узнаёт гарнизоны каждого поселения и аванпоста в регионе. Держатели в регионе теплеют к вам. Ваши собственные лидеры аванпостов там медленнее восстают. Для его удержания достаточно одного колониста. Вы можете удерживать один, плюс по одному за каждые 5 влияния, до 8.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_Outpost_ControlCentre.description>
+	<!-- EN: regional control center -->
+	<TAOP_Outpost_ControlCentre.label>региональный центр контроля</TAOP_Outpost_ControlCentre.label>
+	<!-- EN: Places a permanent camp that prepares medicine for your colony. Every 15 days, a delivery arrives at your primary colony. More total Medicine skill means more in each delivery. Herbal medicine needs no extra skill. Penoxycyline needs a total Medicine skill of 10 and industrial medicine 20.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_Outpost_Infirmary.description>Ставит постоянный лагерь, готовящий лекарства для вашей колонии. Каждые 15 дней в вашу главную колонию прибывает доставка. Чем больше суммарный навык Medicine, тем больше в каждой доставке. Травяные лекарства не требуют дополнительного навыка. Penoxycyline требует суммарного навыка Medicine 10, а промышленные лекарства — 20.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_Outpost_Infirmary.description>
+	<!-- EN: infirmary -->
+	<TAOP_Outpost_Infirmary.label>лазарет</TAOP_Outpost_Infirmary.label>
+	<!-- EN: Choose what this outpost makes. -->
+	<TAOP_Outpost_Infirmary.modExtensions.0.ChooseDesc>Выберите, что производит этот аванпост.</TAOP_Outpost_Infirmary.modExtensions.0.ChooseDesc>
+	<!-- EN: Making {0} -->
+	<TAOP_Outpost_Infirmary.modExtensions.0.ChooseLabel>Производство: {0}</TAOP_Outpost_Infirmary.modExtensions.0.ChooseLabel>
+	<!-- EN: Places a permanent mission that keeps envoys with one faction of your choice. Every 15 days, a round of talks raises your goodwill with that faction and reveals their columns for 6 days. More total Social skill means more goodwill, up to 15 each round.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_Outpost_Legation.description>Ставит постоянную миссию, содержащую посланников при одной фракции по вашему выбору. Каждые 15 дней раунд переговоров повышает вашу доброжелательность к этой фракции и раскрывает её колонны на 6 дней. Чем больше суммарный навык Social, тем больше доброжелательности, до 15 за раунд.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_Outpost_Legation.description>
+	<!-- EN: legation -->
+	<TAOP_Outpost_Legation.label>дипломатическое представительство</TAOP_Outpost_Legation.label>
+	<!-- EN: A camp next to a hostile settlement. While you hold it, the settlement sends out no columns. Colonists stationed here can attack it. One colonist who can fight is enough to hold it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_Outpost_WarCamp.description>Лагерь рядом с враждебным поселением. Пока вы его удерживаете, поселение не отправляет колонн. Колонисты, размещённые здесь, могут атаковать его. Для его удержания достаточно одного способного сражаться колониста.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_Outpost_WarCamp.description>
+	<!-- EN: siege camp -->
+	<TAOP_Outpost_WarCamp.label>осадный лагерь</TAOP_Outpost_WarCamp.label>
+	<!-- EN: A camp set up for talks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_PoliticalMeeting.description>Лагерь, устроенный для переговоров.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_PoliticalMeeting.description>
+	<!-- EN: talks -->
+	<TAOP_PoliticalMeeting.label>переговоры</TAOP_PoliticalMeeting.label>
+	<!-- EN: People who have rebelled against their lord. They hold no settlements yet.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_RebelCamp.description>Люди, восставшие против своего господина. У них ещё нет поселений.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_RebelCamp.description>
+	<!-- EN: rebel camp -->
+	<TAOP_RebelCamp.label>лагерь повстанцев</TAOP_RebelCamp.label>
+</LanguageData>

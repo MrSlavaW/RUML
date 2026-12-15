@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: A map that shows the way to a location held by another faction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<PI_ScrawledMap.description>Карта, показывающая путь к месту, удерживаемому другой фракцией.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</PI_ScrawledMap.description>
+	<!-- EN: scrawled map -->
+	<PI_ScrawledMap.label>нацарапанная карта</PI_ScrawledMap.label>
+	<!-- EN: A note recording a secret about another faction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<PI_ScrawledNote.description>Записка с секретом о другой фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</PI_ScrawledNote.description>
+	<!-- EN: confession note -->
+	<PI_ScrawledNote.label>записка с признанием</PI_ScrawledNote.label>
+	<!-- EN: A board for posting news of wars, sieges and who took what from whom. Read it to see the chronicle. When placed near a runner's post or comms listener, listening there is 20% more likely to hear something. When placed near an envoy's desk or cipher desk, each session there adds 2 council standing instead of 1.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_BulletinBoard.description>Доска для новостей о войнах, осадах и о том, кто что у кого отнял. Прочтите её, чтобы увидеть хронику. Если размещена рядом с постом гонца или прослушки связи, прослушивание там на 20% чаще даёт результат. Если размещена рядом со столом посланника или шифровальным столом, каждая сессия там добавляет 2 положения в совете вместо 1.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_BulletinBoard.description>
+	<!-- EN: bulletin board -->
+	<TAOP_BulletinBoard.label>доска объявлений</TAOP_BulletinBoard.label>
+	<!-- EN: plotting patrols. -->
+	<TAOP_CampaignMap.comps.CompWarRoomPost.jobReport>планирование патрулей.</TAOP_CampaignMap.comps.CompWarRoomPost.jobReport>
+	<!-- EN: A case of campaign maps. When placed near a planning table, briefings and war votes held there go better. Once a day, a colonist can plot patrols here to renew the standing orders of every gravship on patrol for 6 days.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_CampaignMap.description>Ящик с картами кампаний. Если размещена рядом со столом планирования, брифинги и военные голосования там проходят лучше. Раз в день колонист может планировать патрули здесь, чтобы возобновить постоянные приказы каждого гравикорабля на патруле на 6 дней.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_CampaignMap.description>
+	<!-- EN: campaign map -->
+	<TAOP_CampaignMap.label>карта кампаний</TAOP_CampaignMap.label>
+	<!-- EN: writing dispatches. -->
+	<TAOP_ChanceryDesk.comps.CompWarRoomPost.jobReport>составление депеш.</TAOP_ChanceryDesk.comps.CompWarRoomPost.jobReport>
+	<!-- EN: A writing desk for letters to other factions. Once a day, a colonist can write here to add 1 council standing. Standing caps at 10, fades slowly and counts toward influence, which decides how many regions you can hold. Dossiers on other factions are written here too. A colonist can also write to a faction's leader to negotiate.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_ChanceryDesk.description>Письменный стол для писем другим фракциям. Раз в день колонист может написать здесь, чтобы добавить 1 положение в совете. Положение ограничено 10, медленно угасает и засчитывается во влияние, которое определяет, сколько регионов вы можете удерживать. Здесь также пишутся досье на другие фракции. Колонист также может написать лидеру фракции для переговоров.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_ChanceryDesk.description>
+	<!-- EN: envoy's desk -->
+	<TAOP_ChanceryDesk.label>стол посланника</TAOP_ChanceryDesk.label>
+	<!-- EN: encoding messages. -->
+	<TAOP_CipherDesk.comps.CompWarRoomPost.jobReport>кодирование сообщений.</TAOP_CipherDesk.comps.CompWarRoomPost.jobReport>
+	<!-- EN: A desk with a cipher machine for coded letters. Works like an envoy's desk. Each session also encodes messages to your agents abroad, halving their chance of being caught for 6 days. Can be built over an envoy's desk.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_CipherDesk.description>Стол с шифровальной машиной для закодированных писем. Работает как стол посланника. Каждая сессия также кодирует сообщения вашим агентам за рубежом, вдвое снижая их шанс быть пойманными на 6 дней. Можно построить поверх стола посланника.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_CipherDesk.description>
+	<!-- EN: cipher desk -->
+	<TAOP_CipherDesk.label>шифровальный стол</TAOP_CipherDesk.label>
+	<!-- EN: A radio set for listening in on faction traffic. Works like a runner's post, but hears every faction on the planet. Sessions are shorter and can be held every 6 hours. Can be built over a runner's post. Linked to a comms console, it gives leverage in talks held over that console.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_CommsListener.description>Радиоустановка для прослушивания фракционного трафика. Работает как пост гонца, но слышит каждую фракцию на планете. Сессии короче и могут проводиться каждые 6 часов. Можно построить поверх поста гонца. Связанная с консолью связи, она даёт рычаг влияния в переговорах через эту консоль.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_CommsListener.description>
+	<!-- EN: comms listener -->
+	<TAOP_CommsListener.label>прослушка связи</TAOP_CommsListener.label>
+	<!-- EN: A rack of sorted letters for your outposts. When placed near a planning table, outpost leaders wait 10 days for supplies instead of 7. They also lose half as much standing when ignored.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_DispatchRack.description>Стеллаж с сортированными письмами для ваших аванпостов. Если размещён рядом со столом планирования, лидеры аванпостов ждут припасы 10 дней вместо 7. Они также теряют вдвое меньше положения, когда их игнорируют.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_DispatchRack.description>
+	<!-- EN: dispatch rack -->
+	<TAOP_DispatchRack.label>стеллаж депеш</TAOP_DispatchRack.label>
+	<!-- EN: A book of reports on one faction and the people in it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_Dossier.description>Книга отчётов об одной фракции и её людях.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_Dossier.description>
+	<!-- EN: dossier -->
+	<TAOP_Dossier.label>досье</TAOP_Dossier.label>
+	<!-- EN: The center of the war room. Write the colony's charter, appoint people to its posts, and hold briefings, war votes and summits here. Plan roads here too. Campaign maps and dispatch racks placed nearby link to it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_PlanningTable.description>Центр военного кабинета. Пишите здесь устав колонии, назначайте людей на посты и проводите брифинги, военные голосования и саммиты. Здесь же планируйте дороги. Карты кампаний и стеллажи депеш, размещённые рядом, связываются с ним.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_PlanningTable.description>
+	<!-- EN: planning table -->
+	<TAOP_PlanningTable.label>стол планирования</TAOP_PlanningTable.label>
+	<!-- EN: A bench where a runner gathers news from passing travelers. Once a day, a colonist can listen here. If they hear something, one faction's column plans and council are revealed for 6 days. Sometimes they also learn of land you can claim. Only hears factions with a settlement within 40 tiles. Social skill and a war room make hearing something more likely.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_RunnersPost.description>Скамья, где гонец собирает вести от проезжающих путников. Раз в день колонист может слушать здесь. Если он что-то услышит, планы и совет одной фракции будут раскрыты на 6 дней. Иногда он также узнаёт о земле, которую можно заявить. Слышит только фракции с поселением в пределах 40 клеток. Навык Social и военный кабинет повышают шанс что-то услышать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_RunnersPost.description>
+	<!-- EN: runner's post -->
+	<TAOP_RunnersPost.label>пост гонца</TAOP_RunnersPost.label>
+</LanguageData>

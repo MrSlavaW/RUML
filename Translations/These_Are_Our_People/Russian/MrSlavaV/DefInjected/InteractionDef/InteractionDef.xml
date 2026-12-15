@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: broadcast -->
+	<PI_BroadcastInteraction.label>трансляция</PI_BroadcastInteraction.label>
+	<!-- EN: r_logentry-&gt;[INITIATOR_nameDef] told the whole band that [claim]. -->
+	<PI_BroadcastInteraction.logRulesInitiator.rulesStrings>r_logentry-&gt;[INITIATOR_nameDef] told the whole band that [claim].</PI_BroadcastInteraction.logRulesInitiator.rulesStrings>
+	<!-- EN: warn -->
+	<PI_LeakInteraction.label>предупредить</PI_LeakInteraction.label>
+	<!-- EN: r_logentry-&gt;[INITIATOR_nameDef] got to the radio. "They know. They know all of it." -->
+	<PI_LeakInteraction.logRulesInitiator.rulesStrings>r_logentry-&gt;[INITIATOR_nameDef] got to the radio. "They know. They know all of it."</PI_LeakInteraction.logRulesInitiator.rulesStrings>
+	<!-- EN: question -->
+	<PI_QuestionPrisonerInteraction.label>допрос</PI_QuestionPrisonerInteraction.label>
+	<!-- EN: r_logentry-&gt;[INITIATOR_nameDef] pressed [RECIPIENT_nameDef] about [subject]. -->
+	<PI_QuestionPrisonerInteraction.logRulesInitiator.rulesStrings>r_logentry-&gt;[INITIATOR_nameDef] pressed [RECIPIENT_nameDef] about [subject].</PI_QuestionPrisonerInteraction.logRulesInitiator.rulesStrings>
+</LanguageData>

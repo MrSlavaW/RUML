@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: required spectator count -->
+	<TAOP_Appointment.comps.0.label>требуемое число зрителей</TAOP_Appointment.comps.0.label>
+	<!-- EN: A factional post will be assigned to a colonist.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_Appointment.description>Фракционный пост будет назначен колонисту.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_Appointment.description>
+	<!-- EN: The required number of spectators must attend for the appointment to apply. -->
+	<TAOP_Appointment.extraPredictedOutcomeDescriptions>Для назначения должно присутствовать требуемое число зрителей.</TAOP_Appointment.extraPredictedOutcomeDescriptions>
+	<!-- EN: Not enough people attended the appointment. -->
+	<TAOP_Appointment.outcomeChances.0.description>На назначение пришло недостаточно людей.</TAOP_Appointment.outcomeChances.0.description>
+	<!-- EN: Failed -->
+	<TAOP_Appointment.outcomeChances.0.label>Провал</TAOP_Appointment.outcomeChances.0.label>
+	<!-- EN: The appointment was completed. -->
+	<TAOP_Appointment.outcomeChances.1.description>Назначение завершено.</TAOP_Appointment.outcomeChances.1.description>
+	<!-- EN: Successful -->
+	<TAOP_Appointment.outcomeChances.1.label>Успех</TAOP_Appointment.outcomeChances.1.label>
+	<!-- EN: participant count -->
+	<TAOP_AudienceOutcome.comps.0.label>число участников</TAOP_AudienceOutcome.comps.0.label>
+	<!-- EN: leader present -->
+	<TAOP_AudienceOutcome.comps.1.label>лидер присутствует</TAOP_AudienceOutcome.comps.1.label>
+	<!-- EN: war room quality -->
+	<TAOP_AudienceOutcome.comps.2.label>качество военного кабинета</TAOP_AudienceOutcome.comps.2.label>
+	<!-- EN: The result depends on who attended, whether the colony's leader was there, and how good the war room is.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_AudienceOutcome.description>Результат зависит от того, кто присутствовал, был ли там лидер колонии, и от качества военного кабинета.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_AudienceOutcome.description>
+	<!-- EN: The {0} failed. The guest left the table offended. -->
+	<TAOP_AudienceOutcome.outcomeChances.0.description>{0} провалилась. Гость оскорблённо покинул стол.</TAOP_AudienceOutcome.outcomeChances.0.description>
+	<!-- EN: Failed -->
+	<TAOP_AudienceOutcome.outcomeChances.0.label>Провал</TAOP_AudienceOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was dull. The guest was polite and nothing more. -->
+	<TAOP_AudienceOutcome.outcomeChances.1.description>{0} была скучной. Гость был вежлив, и не более.</TAOP_AudienceOutcome.outcomeChances.1.description>
+	<!-- EN: Dull -->
+	<TAOP_AudienceOutcome.outcomeChances.1.label>Скучно</TAOP_AudienceOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was warm. The guest will remember it. -->
+	<TAOP_AudienceOutcome.outcomeChances.2.description>{0} была тёплой. Гость это запомнит.</TAOP_AudienceOutcome.outcomeChances.2.description>
+	<!-- EN: Warm -->
+	<TAOP_AudienceOutcome.outcomeChances.2.label>Тёпло</TAOP_AudienceOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was memorable. The guest will speak well of the colony at home. -->
+	<TAOP_AudienceOutcome.outcomeChances.3.description>{0} запомнилась. Гость будет хорошо отзываться о колонии дома.</TAOP_AudienceOutcome.outcomeChances.3.description>
+	<!-- EN: Memorable -->
+	<TAOP_AudienceOutcome.outcomeChances.3.label>Запоминающееся</TAOP_AudienceOutcome.outcomeChances.3.label>
+	<!-- EN: participant count -->
+	<TAOP_GovRitualOutcome.comps.0.label>число участников</TAOP_GovRitualOutcome.comps.0.label>
+	<!-- EN: room impressiveness -->
+	<TAOP_GovRitualOutcome.comps.1.label>впечатляемость помещения</TAOP_GovRitualOutcome.comps.1.label>
+	<!-- EN: The new head takes the seat unless the ceremony collapses. Turnout and the room decide how it is remembered.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_GovRitualOutcome.description>Новый глава занимает место, если церемония не рухнет. Явка и помещение определяют, как её запомнят.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_GovRitualOutcome.description>
+	<!-- EN: The {0} collapsed before anyone took the seat. -->
+	<TAOP_GovRitualOutcome.outcomeChances.0.description>{0} рухнула прежде, чем кто-либо занял место.</TAOP_GovRitualOutcome.outcomeChances.0.description>
+	<!-- EN: Collapsed -->
+	<TAOP_GovRitualOutcome.outcomeChances.0.label>Рухнула</TAOP_GovRitualOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was plain. The seat changed hands without much fuss. -->
+	<TAOP_GovRitualOutcome.outcomeChances.1.description>{0} была обычной. Место сменило владельца без особого шума.</TAOP_GovRitualOutcome.outcomeChances.1.description>
+	<!-- EN: Plain -->
+	<TAOP_GovRitualOutcome.outcomeChances.1.label>Обычная</TAOP_GovRitualOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was fine. Everyone saw power change hands properly. -->
+	<TAOP_GovRitualOutcome.outcomeChances.2.description>{0} была хорошей. Все видели, как власть перешла надлежащим образом.</TAOP_GovRitualOutcome.outcomeChances.2.description>
+	<!-- EN: Fine -->
+	<TAOP_GovRitualOutcome.outcomeChances.2.label>Хорошая</TAOP_GovRitualOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was historic. People will talk about it for years. -->
+	<TAOP_GovRitualOutcome.outcomeChances.3.description>{0} была исторической. Люди будут говорить о ней годами.</TAOP_GovRitualOutcome.outcomeChances.3.description>
+	<!-- EN: Historic -->
+	<TAOP_GovRitualOutcome.outcomeChances.3.label>Историческая</TAOP_GovRitualOutcome.outcomeChances.3.label>
+	<!-- EN: participant count -->
+	<TAOP_PeaceSummitOutcome.comps.0.label>число участников</TAOP_PeaceSummitOutcome.comps.0.label>
+	<!-- EN: leader present -->
+	<TAOP_PeaceSummitOutcome.comps.1.label>лидер присутствует</TAOP_PeaceSummitOutcome.comps.1.label>
+	<!-- EN: war room quality -->
+	<TAOP_PeaceSummitOutcome.comps.2.label>качество военного кабинета</TAOP_PeaceSummitOutcome.comps.2.label>
+	<!-- EN: The result depends on who attended, whether the colony's leader was there, and how good the war room is.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_PeaceSummitOutcome.description>Результат зависит от того, кто присутствовал, был ли там лидер колонии, и от качества военного кабинета.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_PeaceSummitOutcome.description>
+	<!-- EN: The {0} failed. The talks collapsed before anyone finished speaking. -->
+	<TAOP_PeaceSummitOutcome.outcomeChances.0.description>{0} провалился. Переговоры рухнули прежде, чем кто-либо договорил.</TAOP_PeaceSummitOutcome.outcomeChances.0.description>
+	<!-- EN: Failed -->
+	<TAOP_PeaceSummitOutcome.outcomeChances.0.label>Провал</TAOP_PeaceSummitOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was fruitless. Neither side moved. -->
+	<TAOP_PeaceSummitOutcome.outcomeChances.1.description>{0} был бесплодным. Ни одна сторона не сдвинулась.</TAOP_PeaceSummitOutcome.outcomeChances.1.description>
+	<!-- EN: Fruitless -->
+	<TAOP_PeaceSummitOutcome.outcomeChances.1.label>Бесплодный</TAOP_PeaceSummitOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was fruitful. Terms were reached. -->
+	<TAOP_PeaceSummitOutcome.outcomeChances.2.description>{0} был плодотворным. Условия достигнуты.</TAOP_PeaceSummitOutcome.outcomeChances.2.description>
+	<!-- EN: Fruitful -->
+	<TAOP_PeaceSummitOutcome.outcomeChances.2.label>Плодотворный</TAOP_PeaceSummitOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was historic. Terms were reached and both sides are satisfied. -->
+	<TAOP_PeaceSummitOutcome.outcomeChances.3.description>{0} был историческим. Условия достигнуты, и обе стороны удовлетворены.</TAOP_PeaceSummitOutcome.outcomeChances.3.description>
+	<!-- EN: Historic -->
+	<TAOP_PeaceSummitOutcome.outcomeChances.3.label>Исторический</TAOP_PeaceSummitOutcome.outcomeChances.3.label>
+	<!-- EN: participant count -->
+	<TAOP_RedemptionOutcome.comps.0.label>число участников</TAOP_RedemptionOutcome.comps.0.label>
+	<!-- EN: leader present -->
+	<TAOP_RedemptionOutcome.comps.1.label>лидер присутствует</TAOP_RedemptionOutcome.comps.1.label>
+	<!-- EN: war room quality -->
+	<TAOP_RedemptionOutcome.comps.2.label>качество военного кабинета</TAOP_RedemptionOutcome.comps.2.label>
+	<!-- EN: The result depends on who attended, whether the colony's leader was there, and how good the war room is.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_RedemptionOutcome.description>Результат зависит от того, кто присутствовал, был ли там лидер колонии, и от качества военного кабинета.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_RedemptionOutcome.description>
+	<!-- EN: If the spymaster speaks, the spy becomes a double agent. Otherwise they cut ties with their handlers. -->
+	<TAOP_RedemptionOutcome.extraPredictedOutcomeDescriptions>Если выступит глава разведки, шпион станет двойным агентом. Иначе он порвёт связи со своими кураторами.</TAOP_RedemptionOutcome.extraPredictedOutcomeDescriptions>
+	<!-- EN: The {0} failed. The spy went back to their handlers. -->
+	<TAOP_RedemptionOutcome.outcomeChances.0.description>{0} провалилось. Шпион вернулся к своим кураторам.</TAOP_RedemptionOutcome.outcomeChances.0.description>
+	<!-- EN: Failed -->
+	<TAOP_RedemptionOutcome.outcomeChances.0.label>Провал</TAOP_RedemptionOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was fruitless. The spy would not give an answer. -->
+	<TAOP_RedemptionOutcome.outcomeChances.1.description>{0} было бесплодным. Шпион не дал ответа.</TAOP_RedemptionOutcome.outcomeChances.1.description>
+	<!-- EN: Fruitless -->
+	<TAOP_RedemptionOutcome.outcomeChances.1.label>Бесплодно</TAOP_RedemptionOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was successful. The spy broke with their handlers. -->
+	<TAOP_RedemptionOutcome.outcomeChances.2.description>{0} было успешным. Шпион порвал со своими кураторами.</TAOP_RedemptionOutcome.outcomeChances.2.description>
+	<!-- EN: Successful -->
+	<TAOP_RedemptionOutcome.outcomeChances.2.label>Успех</TAOP_RedemptionOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was sincere. The spy broke with their handlers. The colony has forgiven them. -->
+	<TAOP_RedemptionOutcome.outcomeChances.3.description>{0} было искренним. Шпион порвал со своими кураторами. Колония простила его.</TAOP_RedemptionOutcome.outcomeChances.3.description>
+	<!-- EN: Sincere -->
+	<TAOP_RedemptionOutcome.outcomeChances.3.label>Искренне</TAOP_RedemptionOutcome.outcomeChances.3.label>
+	<!-- EN: participant count -->
+	<TAOP_UnionOathOutcome.comps.0.label>число участников</TAOP_UnionOathOutcome.comps.0.label>
+	<!-- EN: members represented -->
+	<TAOP_UnionOathOutcome.comps.1.label>представленные члены</TAOP_UnionOathOutcome.comps.1.label>
+	<!-- EN: leader present -->
+	<TAOP_UnionOathOutcome.comps.2.label>лидер присутствует</TAOP_UnionOathOutcome.comps.2.label>
+	<!-- EN: war room quality -->
+	<TAOP_UnionOathOutcome.comps.3.label>качество военного кабинета</TAOP_UnionOathOutcome.comps.3.label>
+	<!-- EN: A good oath makes the union. Envoys from more members, more attendees, the leader and a fine war room all help.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_UnionOathOutcome.description>Хорошая клятва создаёт союз. Помогают посланники от большего числа членов, больше присутствующих, лидер и хороший военный кабинет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_UnionOathOutcome.description>
+	<!-- EN: The {0} failed. The envoys refused to swear. -->
+	<TAOP_UnionOathOutcome.outcomeChances.0.description>{0} провалилась. Посланники отказались клясться.</TAOP_UnionOathOutcome.outcomeChances.0.description>
+	<!-- EN: Refused -->
+	<TAOP_UnionOathOutcome.outcomeChances.0.label>Отказ</TAOP_UnionOathOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} faltered. The envoys left without swearing. -->
+	<TAOP_UnionOathOutcome.outcomeChances.1.description>{0} дрогнула. Посланники ушли, не поклявшись.</TAOP_UnionOathOutcome.outcomeChances.1.description>
+	<!-- EN: Hesitant -->
+	<TAOP_UnionOathOutcome.outcomeChances.1.label>Нерешительно</TAOP_UnionOathOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was sworn. The union is made. -->
+	<TAOP_UnionOathOutcome.outcomeChances.2.description>{0} была принесена. Союз заключён.</TAOP_UnionOathOutcome.outcomeChances.2.description>
+	<!-- EN: Sworn -->
+	<TAOP_UnionOathOutcome.outcomeChances.2.label>Принесена</TAOP_UnionOathOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was historic. The union is made and every member is proud of it. -->
+	<TAOP_UnionOathOutcome.outcomeChances.3.description>{0} была исторической. Союз заключён, и каждый член гордится им.</TAOP_UnionOathOutcome.outcomeChances.3.description>
+	<!-- EN: Historic -->
+	<TAOP_UnionOathOutcome.outcomeChances.3.label>Историческая</TAOP_UnionOathOutcome.outcomeChances.3.label>
+	<!-- EN: participant count -->
+	<TAOP_WarCouncilOutcome.comps.0.label>число участников</TAOP_WarCouncilOutcome.comps.0.label>
+	<!-- EN: leader present -->
+	<TAOP_WarCouncilOutcome.comps.1.label>лидер присутствует</TAOP_WarCouncilOutcome.comps.1.label>
+	<!-- EN: war room quality -->
+	<TAOP_WarCouncilOutcome.comps.2.label>качество военного кабинета</TAOP_WarCouncilOutcome.comps.2.label>
+	<!-- EN: The quality of the meeting depends on who attended, whether the colony's leader was there, and how good the war room is.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_WarCouncilOutcome.description>Качество встречи зависит от того, кто присутствовал, был ли там лидер колонии, и от качества военного кабинета.  &lt;i&gt;&lt;color=#66E0E4FF&gt;These Are Our People&lt;/color&gt;&lt;/i&gt;</TAOP_WarCouncilOutcome.description>
+	<!-- EN: A useful or decisive result raises council standing. -->
+	<TAOP_WarCouncilOutcome.extraPredictedOutcomeDescriptions>Полезный или решающий результат повышает положение в совете.</TAOP_WarCouncilOutcome.extraPredictedOutcomeDescriptions>
+	<!-- EN: The {0} was pointless. Nothing was settled. -->
+	<TAOP_WarCouncilOutcome.outcomeChances.0.description>{0} было бессмысленным. Ничего не решено.</TAOP_WarCouncilOutcome.outcomeChances.0.description>
+	<!-- EN: Pointless -->
+	<TAOP_WarCouncilOutcome.outcomeChances.0.label>Бессмысленно</TAOP_WarCouncilOutcome.outcomeChances.0.label>
+	<!-- EN: The {0} was rambling. Everyone repeated the same points. -->
+	<TAOP_WarCouncilOutcome.outcomeChances.1.description>{0} было многословным. Все повторяли одни и те же доводы.</TAOP_WarCouncilOutcome.outcomeChances.1.description>
+	<!-- EN: Rambling -->
+	<TAOP_WarCouncilOutcome.outcomeChances.1.label>Многословно</TAOP_WarCouncilOutcome.outcomeChances.1.label>
+	<!-- EN: The {0} was useful. A decision came out of it. -->
+	<TAOP_WarCouncilOutcome.outcomeChances.2.description>{0} было полезным. Из него вышло решение.</TAOP_WarCouncilOutcome.outcomeChances.2.description>
+	<!-- EN: Useful -->
+	<TAOP_WarCouncilOutcome.outcomeChances.2.label>Полезно</TAOP_WarCouncilOutcome.outcomeChances.2.label>
+	<!-- EN: The {0} was decisive. Everyone left with clear orders. -->
+	<TAOP_WarCouncilOutcome.outcomeChances.3.description>{0} было решительным. Все ушли с ясными приказами.</TAOP_WarCouncilOutcome.outcomeChances.3.description>
+	<!-- EN: Decisive -->
+	<TAOP_WarCouncilOutcome.outcomeChances.3.label>Решительно</TAOP_WarCouncilOutcome.outcomeChances.3.label>
+</LanguageData>

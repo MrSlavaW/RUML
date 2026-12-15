@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: appointee -->
+	<TAOP_Appointment.roles.0.label>назначаемый</TAOP_Appointment.roles.0.label>
+	<!-- EN: an appointee -->
+	<TAOP_Appointment.roles.0.missingDesc>назначаемый человек</TAOP_Appointment.roles.0.missingDesc>
+	<!-- EN: spectate -->
+	<TAOP_Appointment.spectatorGerund>наблюдать</TAOP_Appointment.spectatorGerund>
+	<!-- EN: Spectators -->
+	<TAOP_Appointment.spectatorsLabel>Зрители</TAOP_Appointment.spectatorsLabel>
+	<!-- EN: The guest has been shown to the table. -->
+	<TAOP_Audience.letterText>Гостя проводили к столу.</TAOP_Audience.letterText>
+	<!-- EN: {RITUAL_labelCap} -->
+	<TAOP_Audience.letterTitle>{RITUAL_labelCap}</TAOP_Audience.letterTitle>
+	<!-- EN: guest -->
+	<TAOP_Audience.roles.0.label>гость</TAOP_Audience.roles.0.label>
+	<!-- EN: an invited guest -->
+	<TAOP_Audience.roles.0.missingDesc>приглашённый гость</TAOP_Audience.roles.0.missingDesc>
+	<!-- EN: host -->
+	<TAOP_Audience.roles.1.label>хозяин</TAOP_Audience.roles.1.label>
+	<!-- EN: duelists -->
+	<TAOP_DuelRitual.roles.0.categoryLabel>дуэлянты</TAOP_DuelRitual.roles.0.categoryLabel>
+	<!-- EN: duelist -->
+	<TAOP_DuelRitual.roles.0.label>дуэлянт</TAOP_DuelRitual.roles.0.label>
+	<!-- EN: duelists -->
+	<TAOP_DuelRitual.roles.1.categoryLabel>дуэлянты</TAOP_DuelRitual.roles.1.categoryLabel>
+	<!-- EN: duelist -->
+	<TAOP_DuelRitual.roles.1.label>дуэлянт</TAOP_DuelRitual.roles.1.label>
+	<!-- EN: witness -->
+	<TAOP_DuelRitual.spectatorGerund>присутствовать</TAOP_DuelRitual.spectatorGerund>
+	<!-- EN: Witnesses -->
+	<TAOP_DuelRitual.spectatorsLabel>Свидетели</TAOP_DuelRitual.spectatorsLabel>
+	<!-- EN: candidate -->
+	<TAOP_GovRitualMulti.roles.0.label>кандидат</TAOP_GovRitualMulti.roles.0.label>
+	<!-- EN: a candidate -->
+	<TAOP_GovRitualMulti.roles.0.missingDesc>кандидат</TAOP_GovRitualMulti.roles.0.missingDesc>
+	<!-- EN: spectate -->
+	<TAOP_GovRitualMulti.spectatorGerund>наблюдать</TAOP_GovRitualMulti.spectatorGerund>
+	<!-- EN: Spectators -->
+	<TAOP_GovRitualMulti.spectatorsLabel>Зрители</TAOP_GovRitualMulti.spectatorsLabel>
+	<!-- EN: successor -->
+	<TAOP_GovRitualPair.roles.0.label>преемник</TAOP_GovRitualPair.roles.0.label>
+	<!-- EN: a successor -->
+	<TAOP_GovRitualPair.roles.0.missingDesc>преемник</TAOP_GovRitualPair.roles.0.missingDesc>
+	<!-- EN: co-ruler -->
+	<TAOP_GovRitualPair.roles.1.label>соправитель</TAOP_GovRitualPair.roles.1.label>
+	<!-- EN: spectate -->
+	<TAOP_GovRitualPair.spectatorGerund>наблюдать</TAOP_GovRitualPair.spectatorGerund>
+	<!-- EN: Spectators -->
+	<TAOP_GovRitualPair.spectatorsLabel>Зрители</TAOP_GovRitualPair.spectatorsLabel>
+	<!-- EN: successor -->
+	<TAOP_GovRitualSingle.roles.0.label>преемник</TAOP_GovRitualSingle.roles.0.label>
+	<!-- EN: a successor -->
+	<TAOP_GovRitualSingle.roles.0.missingDesc>преемник</TAOP_GovRitualSingle.roles.0.missingDesc>
+	<!-- EN: spectate -->
+	<TAOP_GovRitualSingle.spectatorGerund>наблюдать</TAOP_GovRitualSingle.spectatorGerund>
+	<!-- EN: Spectators -->
+	<TAOP_GovRitualSingle.spectatorsLabel>Зрители</TAOP_GovRitualSingle.spectatorsLabel>
+	<!-- EN: The delegation has been shown to the table. -->
+	<TAOP_PeaceSummit.letterText>Делегацию проводили к столу.</TAOP_PeaceSummit.letterText>
+	<!-- EN: {RITUAL_labelCap} -->
+	<TAOP_PeaceSummit.letterTitle>{RITUAL_labelCap}</TAOP_PeaceSummit.letterTitle>
+	<!-- EN: envoy -->
+	<TAOP_PeaceSummit.roles.0.label>посланник</TAOP_PeaceSummit.roles.0.label>
+	<!-- EN: an envoy -->
+	<TAOP_PeaceSummit.roles.0.missingDesc>посланник</TAOP_PeaceSummit.roles.0.missingDesc>
+	<!-- EN: second envoy -->
+	<TAOP_PeaceSummit.roles.1.label>второй посланник</TAOP_PeaceSummit.roles.1.label>
+	<!-- EN: speaker -->
+	<TAOP_PeaceSummit.roles.2.label>докладчик</TAOP_PeaceSummit.roles.2.label>
+	<!-- EN: {SPEAKER_labelShort} is asking a spy to break with their handlers. -->
+	<TAOP_Redemption.letterText>{SPEAKER_labelShort} просит шпиона порвать со своими кураторами.</TAOP_Redemption.letterText>
+	<!-- EN: {RITUAL_labelCap} -->
+	<TAOP_Redemption.letterTitle>{RITUAL_labelCap}</TAOP_Redemption.letterTitle>
+	<!-- EN: speaker -->
+	<TAOP_Redemption.roles.0.label>докладчик</TAOP_Redemption.roles.0.label>
+	<!-- EN: spy -->
+	<TAOP_Redemption.roles.1.label>шпион</TAOP_Redemption.roles.1.label>
+	<!-- EN: a known spy -->
+	<TAOP_Redemption.roles.1.missingDesc>известный шпион</TAOP_Redemption.roles.1.missingDesc>
+	<!-- EN: The envoys have been shown to the table to swear the oath. -->
+	<TAOP_UnionOath.letterText>Посланников проводили к столу для принесения клятвы.</TAOP_UnionOath.letterText>
+	<!-- EN: {RITUAL_labelCap} -->
+	<TAOP_UnionOath.letterTitle>{RITUAL_labelCap}</TAOP_UnionOath.letterTitle>
+	<!-- EN: envoy -->
+	<TAOP_UnionOath.roles.0.label>посланник</TAOP_UnionOath.roles.0.label>
+	<!-- EN: an envoy -->
+	<TAOP_UnionOath.roles.0.missingDesc>посланник</TAOP_UnionOath.roles.0.missingDesc>
+	<!-- EN: speaker -->
+	<TAOP_UnionOath.roles.1.label>докладчик</TAOP_UnionOath.roles.1.label>
+	<!-- EN: {SPEAKER_labelShort} is running through what the colony knows. -->
+	<TAOP_WarBriefing.letterText>{SPEAKER_labelShort} повторяет, что знает колония.</TAOP_WarBriefing.letterText>
+	<!-- EN: {RITUAL_labelCap} -->
+	<TAOP_WarBriefing.letterTitle>{RITUAL_labelCap}</TAOP_WarBriefing.letterTitle>
+	<!-- EN: speaker -->
+	<TAOP_WarBriefing.roles.0.label>докладчик</TAOP_WarBriefing.roles.0.label>
+	<!-- EN: {SPEAKER_labelShort} has called everyone in to decide something. -->
+	<TAOP_WarCouncil.letterText>{SPEAKER_labelShort} собрал всех, чтобы что-то решить.</TAOP_WarCouncil.letterText>
+	<!-- EN: {RITUAL_labelCap} -->
+	<TAOP_WarCouncil.letterTitle>{RITUAL_labelCap}</TAOP_WarCouncil.letterTitle>
+	<!-- EN: speaker -->
+	<TAOP_WarCouncil.roles.0.label>докладчик</TAOP_WarCouncil.roles.0.label>
+</LanguageData>
