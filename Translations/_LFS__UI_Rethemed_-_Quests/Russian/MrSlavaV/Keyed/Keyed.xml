@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Accept for this reward -->
+	<UIRethemedQuests_AcceptForThis>Принять за эту награду</UIRethemedQuests_AcceptForThis>
+	<!-- EN: Accept the quest. If it needs one of your colonists to take it on, you'll pick who. -->
+	<UIRethemedQuests_AcceptTip>Принять задание. Если ему нужен один из ваших колонистов, вы выберете кого.</UIRethemedQuests_AcceptTip>
+	<!-- EN: Accepted -->
+	<UIRethemedQuests_Accepted>Принято</UIRethemedQuests_Accepted>
+	<!-- EN: Accepted by {0} -->
+	<UIRethemedQuests_AcceptedBy>Принято: {0}</UIRethemedQuests_AcceptedBy>
+	<!-- EN: {0} ago -->
+	<UIRethemedQuests_Ago>{0} назад</UIRethemedQuests_Ago>
+	<!-- EN: Appeared -->
+	<UIRethemedQuests_Appeared>Появилось</UIRethemedQuests_Appeared>
+	<!-- EN: Description -->
+	<UIRethemedQuests_Card_Description>Описание</UIRethemedQuests_Card_Description>
+	<!-- EN: Factions -->
+	<UIRethemedQuests_Card_Factions>Фракции</UIRethemedQuests_Card_Factions>
+	<!-- EN: Related -->
+	<UIRethemedQuests_Card_Links>Связанное</UIRethemedQuests_Card_Links>
+	<!-- EN: Reward -->
+	<UIRethemedQuests_Card_Reward>Награда</UIRethemedQuests_Card_Reward>
+	<!-- EN: Where -->
+	<UIRethemedQuests_Card_Where>Где</UIRethemedQuests_Card_Where>
+	<!-- EN: Charity -->
+	<UIRethemedQuests_Charity>Благотворительность</UIRethemedQuests_Charity>
+	<!-- EN: Factions -->
+	<UIRethemedQuests_Col_Factions>Фракции</UIRethemedQuests_Col_Factions>
+	<!-- EN: The factions the quest involves. -->
+	<UIRethemedQuests_Col_FactionsTip>Фракции, вовлечённые в задание.</UIRethemedQuests_Col_FactionsTip>
+	<!-- EN: Quest -->
+	<UIRethemedQuests_Col_Quest>Задание</UIRethemedQuests_Col_Quest>
+	<!-- EN: The quest, in the colour of where it stands, with what it's worth, who took it on or how it ended under its name. -->
+	<UIRethemedQuests_Col_QuestTip>Задание, цветом своего положения, с его ценностью, принявшим его или тем, как оно закончилось, под названием.</UIRethemedQuests_Col_QuestTip>
+	<!-- EN: Rating -->
+	<UIRethemedQuests_Col_Rating>Рейтинг</UIRethemedQuests_Col_Rating>
+	<!-- EN: How challenging the quest is, from one star to four. -->
+	<UIRethemedQuests_Col_RatingTip>Насколько сложно задание, от одной звезды до четырёх.</UIRethemedQuests_Col_RatingTip>
+	<!-- EN: Time -->
+	<UIRethemedQuests_Col_Time>Время</UIRethemedQuests_Col_Time>
+	<!-- EN: How long until its deadline, in red, or how long ago it was accepted. -->
+	<UIRethemedQuests_Col_TimeTip_Active>Сколько до его дедлайна, красным, или как давно оно было принято.</UIRethemedQuests_Col_TimeTip_Active>
+	<!-- EN: How long until the offer runs out. The bar under it runs down with the time left. -->
+	<UIRethemedQuests_Col_TimeTip_Available>Сколько до истечения предложения. Полоса под ним убывает с оставшимся временем.</UIRethemedQuests_Col_TimeTip_Available>
+	<!-- EN: How long ago the quest ended. -->
+	<UIRethemedQuests_Col_TimeTip_Historical>Как давно задание завершилось.</UIRethemedQuests_Col_TimeTip_Historical>
+	<!-- EN: Delete {0} finished -->
+	<UIRethemedQuests_DeleteFinished>Удалить завершённых: {0}</UIRethemedQuests_DeleteFinished>
+	<!-- EN: Delete {0} finished quests from the history? They can't be brought back. -->
+	<UIRethemedQuests_DeleteFinished_Confirm>Удалить {0} завершённых заданий из истории? Их нельзя вернуть.</UIRethemedQuests_DeleteFinished_Confirm>
+	<!-- EN: Delete the {0} finished quests the search found. The rest of the history and dismissed quests that are still running stay.  Shift-click to skip the confirmation. -->
+	<UIRethemedQuests_DeleteFinished_FoundTip>Удалить {0} завершённых заданий, найденных поиском. Остальная история и отклонённые всё ещё идущие задания останутся.  Shift+клик пропускает подтверждение.</UIRethemedQuests_DeleteFinished_FoundTip>
+	<!-- EN: There are no finished quests here to delete. Dismissed quests that are still running can only be brought back. -->
+	<UIRethemedQuests_DeleteFinished_NoneTip>Здесь нет завершённых заданий для удаления. Отклонённые всё ещё идущие задания можно только вернуть.</UIRethemedQuests_DeleteFinished_NoneTip>
+	<!-- EN: Delete all {0} finished quests from the history at once. Dismissed quests that are still running stay.  Shift-click to skip the confirmation. -->
+	<UIRethemedQuests_DeleteFinished_Tip>Удалить все {0} завершённых заданий из истории разом. Отклонённые задания, всё ещё идущие, останутся.  Shift+клик пропускает подтверждение.</UIRethemedQuests_DeleteFinished_Tip>
+	<!-- EN: Delete finished quests -->
+	<UIRethemedQuests_DeleteFinished_Title>Удалить завершённые задания</UIRethemedQuests_DeleteFinished_Title>
+	<!-- EN: Details -->
+	<UIRethemedQuests_Details>Детали</UIRethemedQuests_Details>
+	<!-- EN: Jump -->
+	<UIRethemedQuests_Jump>Перейти</UIRethemedQuests_Jump>
+	<!-- EN: Click to jump to them. -->
+	<UIRethemedQuests_JumpToAccepterTip>Клик — перейти к нему.</UIRethemedQuests_JumpToAccepterTip>
+	<!-- EN: UI Rethemed - Quests -->
+	<UIRethemedQuests_ModName>UI Rethemed - Quests</UIRethemedQuests_ModName>
+	<!-- EN: No quests match the search. -->
+	<UIRethemedQuests_NoneFound>Ни одно задание не соответствует поиску.</UIRethemedQuests_NoneFound>
+	<!-- EN: No quests under way. -->
+	<UIRethemedQuests_None_Active>Нет идущих заданий.</UIRethemedQuests_None_Active>
+	<!-- EN: No quests on offer right now. -->
+	<UIRethemedQuests_None_Available>Сейчас нет заданий в предложении.</UIRethemedQuests_None_Available>
+	<!-- EN: No finished quests yet. -->
+	<UIRethemedQuests_None_Historical>Завершённых заданий ещё нет.</UIRethemedQuests_None_Historical>
+	<!-- EN: {0} isn't in any list right now. -->
+	<UIRethemedQuests_NotListed>{0} сейчас не в ни одном списке.</UIRethemedQuests_NotListed>
+	<!-- EN: Offer runs out in -->
+	<UIRethemedQuests_OfferExpires>Предложение истекает через</UIRethemedQuests_OfferExpires>
+	<!-- EN: Click to open this quest. -->
+	<UIRethemedQuests_OpenQuestTip>Клик — открыть это задание.</UIRethemedQuests_OpenQuestTip>
+	<!-- EN: Size the Quests tab and its panels, and choose which parts are themed. -->
+	<UIRethemedQuests_OpenSettingsTip>Задайте размер вкладки заданий и её панелей и выберите, какие части тематизируются.</UIRethemedQuests_OpenSettingsTip>
+	<!-- EN: Quests you've accepted that are still under way. -->
+	<UIRethemedQuests_Page_ActiveTip>Задания, принятые вами и всё ещё идущие.</UIRethemedQuests_Page_ActiveTip>
+	<!-- EN: Quests on offer: accept one before its offer runs out, or dismiss it. -->
+	<UIRethemedQuests_Page_AvailableTip>Задания в предложении: примите одно до истечения предложения или отклоните.</UIRethemedQuests_Page_AvailableTip>
+	<!-- EN: Finished quests, and quests you dismissed. -->
+	<UIRethemedQuests_Page_HistoricalTip>Завершённые задания и задания, отклонённые вами.</UIRethemedQuests_Page_HistoricalTip>
+	<!-- EN: {0} quests -->
+	<UIRethemedQuests_QuestCount>Заданий: {0}</UIRethemedQuests_QuestCount>
+	<!-- EN: Challenge rating: {0} of 4 stars. -->
+	<UIRethemedQuests_RatingTip>Рейтинг сложности: {0} из 4 звёзд.</UIRethemedQuests_RatingTip>
+	<!-- EN: Challenge rating -->
+	<UIRethemedQuests_RatingTitle>Рейтинг сложности</UIRethemedQuests_RatingTitle>
+	<!-- EN: Normal -->
+	<UIRethemedQuests_Rating_1>Обычный</UIRethemedQuests_Rating_1>
+	<!-- EN: Hard -->
+	<UIRethemedQuests_Rating_2>Сложный</UIRethemedQuests_Rating_2>
+	<!-- EN: Extreme -->
+	<UIRethemedQuests_Rating_3>Экстремальный</UIRethemedQuests_Rating_3>
+	<!-- EN: Ultimate -->
+	<UIRethemedQuests_Rating_4>Абсолютный</UIRethemedQuests_Rating_4>
+	<!-- EN: Joins -->
+	<UIRethemedQuests_RewardJoins>Присоединяется</UIRethemedQuests_RewardJoins>
+	<!-- EN: Reward option {0} -->
+	<UIRethemedQuests_RewardOption>Вариант награды {0}</UIRethemedQuests_RewardOption>
+	<!-- EN: The reward preferences window -->
+	<UIRethemedQuests_RewardPrefsPart>Окно настроек наград</UIRethemedQuests_RewardPrefsPart>
+	<!-- EN: Choose which kinds of reward quests should offer you. -->
+	<UIRethemedQuests_RewardPrefsTip>Выберите, какие виды наград должны предлагать вам задания.</UIRethemedQuests_RewardPrefsTip>
+	<!-- EN: Rewards worth up to {0} -->
+	<UIRethemedQuests_RewardUpTo>Награды ценностью до {0}</UIRethemedQuests_RewardUpTo>
+	<!-- EN: What everything in this reward is worth, in silver. -->
+	<UIRethemedQuests_RewardValueTip>Сколько стоит всё в этой награде, в серебре.</UIRethemedQuests_RewardValueTip>
+	<!-- EN: Rewards worth {0} -->
+	<UIRethemedQuests_RewardWorth>Награды ценностью {0}</UIRethemedQuests_RewardWorth>
+	<!-- EN: Click to want this from every faction. -->
+	<UIRethemedQuests_Rewards_AllTip>Клик — хотеть это от каждой фракции.</UIRethemedQuests_Rewards_AllTip>
+	<!-- EN: Faction -->
+	<UIRethemedQuests_Rewards_Col_Faction>Фракция</UIRethemedQuests_Rewards_Col_Faction>
+	<!-- EN: Goodwill -->
+	<UIRethemedQuests_Rewards_Col_Goodwill>Репутация</UIRethemedQuests_Rewards_Col_Goodwill>
+	<!-- EN: Whether quests from each faction may offer goodwill with them as a reward. -->
+	<UIRethemedQuests_Rewards_Col_GoodwillTip>Могут ли задания каждой фракции предлагать репутацию с ней как награду.</UIRethemedQuests_Rewards_Col_GoodwillTip>
+	<!-- EN: Honor -->
+	<UIRethemedQuests_Rewards_Col_Honor>Честь</UIRethemedQuests_Rewards_Col_Honor>
+	<!-- EN: Whether quests from factions with royal titles may offer honor as a reward. -->
+	<UIRethemedQuests_Rewards_Col_HonorTip>Могут ли задания фракций с королевскими титулами предлагать честь как награду.</UIRethemedQuests_Rewards_Col_HonorTip>
+	<!-- EN: Standing -->
+	<UIRethemedQuests_Rewards_Col_Standing>Положение</UIRethemedQuests_Rewards_Col_Standing>
+	<!-- EN: {0} factions -->
+	<UIRethemedQuests_Rewards_Count>Фракций: {0}</UIRethemedQuests_Rewards_Count>
+	<!-- EN: Factions -->
+	<UIRethemedQuests_Rewards_Factions>Фракции</UIRethemedQuests_Rewards_Factions>
+	<!-- EN: Click to want this from no faction. -->
+	<UIRethemedQuests_Rewards_NoneTip>Клик — не хотеть это ни от одной фракции.</UIRethemedQuests_Rewards_NoneTip>
+	<!-- EN: Not wanted -->
+	<UIRethemedQuests_Rewards_NotWanted>Не желается</UIRethemedQuests_Rewards_NotWanted>
+	<!-- EN: Wanted -->
+	<UIRethemedQuests_Rewards_Wanted>Желается</UIRethemedQuests_Rewards_Wanted>
+	<!-- EN: {0} found -->
+	<UIRethemedQuests_SearchFound>Найдено: {0}</UIRethemedQuests_SearchFound>
+	<!-- EN: Search quests, factions, colonists... -->
+	<UIRethemedQuests_SearchHint>Поиск заданий, фракций, колонистов…</UIRethemedQuests_SearchHint>
+	<!-- EN: Click to select them all on the map. -->
+	<UIRethemedQuests_SelectTip>Клик — выделить всех на карте.</UIRethemedQuests_SelectTip>
+	<!-- EN: details -->
+	<UIRethemedQuests_Settings_DetailsName>детали</UIRethemedQuests_Settings_DetailsName>
+	<!-- EN: quest list -->
+	<UIRethemedQuests_Settings_ListName>список заданий</UIRethemedQuests_Settings_ListName>
+	<!-- EN: Themed parts -->
+	<UIRethemedQuests_Settings_Parts>Тематизированные части</UIRethemedQuests_Settings_Parts>
+	<!-- EN: Untick a part to use the vanilla one. The Quests tab's own options only show while it's themed. -->
+	<UIRethemedQuests_Settings_PartsHint>Снимите галочку с части, чтобы использовать ванильную. Собственные опции вкладки заданий показываются только пока она тематизирована.</UIRethemedQuests_Settings_PartsHint>
+	<!-- EN: {0} of {1} themed -->
+	<UIRethemedQuests_Settings_PartsSummary>Тематизировано: {0} из {1}</UIRethemedQuests_Settings_PartsSummary>
+	<!-- EN: Quests tab -->
+	<UIRethemedQuests_Settings_QuestsTab>Вкладка заданий</UIRethemedQuests_Settings_QuestsTab>
+	<!-- EN: Replaces the Quests tab with a bigger themed window: every quest with its stage, factions, challenge and time at a glance, sorting and search, and details on the quest picked in tidy cards. Untick to get vanilla's tab back. -->
+	<UIRethemedQuests_Settings_QuestsTabTip>Заменяет вкладку заданий большим тематизированным окном: каждое задание со стадией, фракциями, сложностью и временем с одного взгляда, сортировка и поиск, и детали выбранного задания в аккуратных карточках. Снимите галочку, чтобы вернуть ванильную вкладку.</UIRethemedQuests_Settings_QuestsTabTip>
+	<!-- EN: Reset window size -->
+	<UIRethemedQuests_Settings_ResetSize>Сбросить размер окна</UIRethemedQuests_Settings_ResetSize>
+	<!-- EN: Put the Quests tab back to its usual size? The width and height you set will be lost. -->
+	<UIRethemedQuests_Settings_ResetSizeConfirm>Вернуть вкладку заданий к обычному размеру? Заданные вами ширина и высота будут потеряны.</UIRethemedQuests_Settings_ResetSizeConfirm>
+	<!-- EN: The Quests tab is already its usual size. -->
+	<UIRethemedQuests_Settings_ResetSizeNothing>Вкладка заданий уже обычного размера.</UIRethemedQuests_Settings_ResetSizeNothing>
+	<!-- EN: Puts the Quests tab back to its usual width and height, not fit to the screen. -->
+	<UIRethemedQuests_Settings_ResetSizeTip>Возвращает вкладку заданий к обычной ширине и высоте, не под экран.</UIRethemedQuests_Settings_ResetSizeTip>
+	<!-- EN: Reward preferences -->
+	<UIRethemedQuests_Settings_RewardPrefs>Настройки наград</UIRethemedQuests_Settings_RewardPrefs>
+	<!-- EN: Restyles the reward preferences window to match: one row per faction with goodwill and honor as switches side by side, and a click on a column's heading to switch it for every faction. Untick to get vanilla's window back. -->
+	<UIRethemedQuests_Settings_RewardPrefsTip>Перестилизует окно настроек наград в соответствие: одна строка на фракцию с репутацией и честью переключателями рядом, и клик по заголовку колонки переключает её для каждой фракции. Снимите галочку, чтобы вернуть ванильное окно.</UIRethemedQuests_Settings_RewardPrefsTip>
+	<!-- EN: Window -->
+	<UIRethemedQuests_Settings_Window>Окно</UIRethemedQuests_Settings_Window>
+	<!-- EN: Vanilla's dev "Show all": lists hidden quests too. -->
+	<UIRethemedQuests_ShowAllTip>Ванильное dev «Показать всё»: также перечисляет скрытые задания.</UIRethemedQuests_ShowAllTip>
+	<!-- EN: Showing {0} of {1} -->
+	<UIRethemedQuests_ShownOf>Показано {0} из {1}</UIRethemedQuests_ShownOf>
+	<!-- EN: Click to sort by this, again to reverse, and again for the usual order. -->
+	<UIRethemedQuests_SortTip>Клик — сортировать по этому, ещё раз — обратная сортировка, и ещё раз — обычный порядок.</UIRethemedQuests_SortTip>
+	<!-- EN: Dismissed -->
+	<UIRethemedQuests_Stage_Dismissed>Отклонено</UIRethemedQuests_Stage_Dismissed>
+	<!-- EN: Dismissed to the history. It still runs as usual; bring it back with the eye button. -->
+	<UIRethemedQuests_Stage_DismissedTip>Отклонено в историю. Всё ещё идёт как обычно; верните кнопкой глаза.</UIRethemedQuests_Stage_DismissedTip>
+	<!-- EN: Ended -->
+	<UIRethemedQuests_Stage_Ended>Завершено</UIRethemedQuests_Stage_Ended>
+	<!-- EN: Over, with no clear success or failure. -->
+	<UIRethemedQuests_Stage_EndedTip>Окончено без явного успеха или провала.</UIRethemedQuests_Stage_EndedTip>
+	<!-- EN: Offer expired -->
+	<UIRethemedQuests_Stage_Expired>Предложение истекло</UIRethemedQuests_Stage_Expired>
+	<!-- EN: The offer ran out before anyone accepted it. -->
+	<UIRethemedQuests_Stage_ExpiredTip>Предложение истекло до принятия кем-либо.</UIRethemedQuests_Stage_ExpiredTip>
+	<!-- EN: Failed -->
+	<UIRethemedQuests_Stage_Failed>Провалено</UIRethemedQuests_Stage_Failed>
+	<!-- EN: Ended in failure. -->
+	<UIRethemedQuests_Stage_FailedTip>Завершилось провалом.</UIRethemedQuests_Stage_FailedTip>
+	<!-- EN: Cancelled -->
+	<UIRethemedQuests_Stage_Invalid>Отменено</UIRethemedQuests_Stage_Invalid>
+	<!-- EN: Ended because it could no longer go on. -->
+	<UIRethemedQuests_Stage_InvalidTip>Завершилось, поскольку больше не могло продолжаться.</UIRethemedQuests_Stage_InvalidTip>
+	<!-- EN: On offer -->
+	<UIRethemedQuests_Stage_Offered>Доступно</UIRethemedQuests_Stage_Offered>
+	<!-- EN: Offered and waiting for you to accept it. -->
+	<UIRethemedQuests_Stage_OfferedTip>Предложено и ждёт вашего принятия.</UIRethemedQuests_Stage_OfferedTip>
+	<!-- EN: Succeeded -->
+	<UIRethemedQuests_Stage_Succeeded>Успешно</UIRethemedQuests_Stage_Succeeded>
+	<!-- EN: Ended in success. -->
+	<UIRethemedQuests_Stage_SucceededTip>Завершилось успешно.</UIRethemedQuests_Stage_SucceededTip>
+	<!-- EN: Under way -->
+	<UIRethemedQuests_Stage_UnderWay>В работе</UIRethemedQuests_Stage_UnderWay>
+	<!-- EN: Accepted and still going. -->
+	<UIRethemedQuests_Stage_UnderWayTip>Принято и всё ещё идёт.</UIRethemedQuests_Stage_UnderWayTip>
+	<!-- EN: Offers that ran out before anyone accepted them. -->
+	<UIRethemedQuests_Sum_ExpiredTip>Предложения, истёкшие до принятия кем-либо.</UIRethemedQuests_Sum_ExpiredTip>
+	<!-- EN: Quests that ended in failure. -->
+	<UIRethemedQuests_Sum_FailedTip>Задания, завершившиеся провалом.</UIRethemedQuests_Sum_FailedTip>
+	<!-- EN: Needs seeing to -->
+	<UIRethemedQuests_Sum_Soon>Нужна реакция</UIRethemedQuests_Sum_Soon>
+	<!-- EN: Offers that run out, or deadlines on quests under way that come up, within a day. -->
+	<UIRethemedQuests_Sum_SoonTip>Предложения, истекающие в течение дня, или наступающие дедлайны идущих заданий.</UIRethemedQuests_Sum_SoonTip>
+	<!-- EN: Quests that ended in success. -->
+	<UIRethemedQuests_Sum_SucceededTip>Задания, завершившиеся успешно.</UIRethemedQuests_Sum_SucceededTip>
+	<!-- EN: The Quests tab -->
+	<UIRethemedQuests_TabPart>Вкладка заданий</UIRethemedQuests_TabPart>
+	<!-- EN: Quests -->
+	<UIRethemedQuests_Title>Задания</UIRethemedQuests_Title>
+</LanguageData>

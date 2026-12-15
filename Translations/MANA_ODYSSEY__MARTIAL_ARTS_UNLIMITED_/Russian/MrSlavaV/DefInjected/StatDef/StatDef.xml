@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Time before the next martial order. Each stage cuts 0.1 seconds. Finishing a combo can shorten the wait to a minimum of 0.4 seconds. Stamina refills throughout.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY: MARTIAL ARTS UNLIMITED™&lt;/color&gt;&lt;/i&gt; -->
+	<IOK_MartialRecovery.description>Время до следующего боевого приказа. Каждая стадия срезает 0.1 секунды. Завершение комбо может сократить ожидание до минимума 0.4 секунды. Выносливость пополняется всё время.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY: MARTIAL ARTS UNLIMITED™&lt;/color&gt;&lt;/i&gt;</IOK_MartialRecovery.description>
+	<!-- EN: {0} s -->
+	<IOK_MartialRecovery.formatString>{0} с</IOK_MartialRecovery.formatString>
+	<!-- EN: base move recovery -->
+	<IOK_MartialRecovery.label>базовое восстановление движений</IOK_MartialRecovery.label>
+	<!-- EN: Stamina restored each second at normal game speed, even during combat. Each body stage adds 0.12 per second. Pausing stops recovery.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY: MARTIAL ARTS UNLIMITED™&lt;/color&gt;&lt;/i&gt; -->
+	<IOK_StaminaRegen.description>Выносливость, восстанавливающаяся каждую секунду на обычной скорости игры, даже в бою. Каждая стадия тела добавляет 0.12 в секунду. Пауза останавливает восстановление.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY: MARTIAL ARTS UNLIMITED™&lt;/color&gt;&lt;/i&gt;</IOK_StaminaRegen.description>
+	<!-- EN: {0}/s -->
+	<IOK_StaminaRegen.formatString>{0}/с</IOK_StaminaRegen.formatString>
+	<!-- EN: stamina recovery -->
+	<IOK_StaminaRegen.label>восстановление выносливости</IOK_StaminaRegen.label>
+	<!-- EN: The maximum stamina available for martial moves. Each stage adds 6. With ISEKAI Leveling, every point above 5 in Vitality adds 2 and Strength adds 1, up to 120 extra.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY: MARTIAL ARTS UNLIMITED™&lt;/color&gt;&lt;/i&gt; -->
+	<IOK_StaminaReserve.description>Максимальная выносливость, доступная для боевых движений. Каждая стадия добавляет 6. С ISEKAI Leveling каждое очко сверх 5 в Vitality добавляет 2, а в Strength — 1, максимум +120.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY: MARTIAL ARTS UNLIMITED™&lt;/color&gt;&lt;/i&gt;</IOK_StaminaReserve.description>
+	<!-- EN: stamina capacity -->
+	<IOK_StaminaReserve.label>запас выносливости</IOK_StaminaReserve.label>
+	<!-- EN: Refinement gained from training and combat. With ISEKAI Leveling, combined Strength, Dexterity and Vitality above 15 add 0.3% per point, up to 150% extra. Insight uses its own training and combat milestones.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY: MARTIAL ARTS UNLIMITED™&lt;/color&gt;&lt;/i&gt; -->
+	<IOK_TemperingSpeed.description>Уточнение, получаемое от тренировок и боя. С ISEKAI Leveling суммарные Strength, Dexterity и Vitality сверх 15 добавляют 0.3% за очко, максимум +150%. Insight использует собственные этапы тренировок и боя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY: MARTIAL ARTS UNLIMITED™&lt;/color&gt;&lt;/i&gt;</IOK_TemperingSpeed.description>
+	<!-- EN: tempering speed -->
+	<IOK_TemperingSpeed.label>скорость закалки</IOK_TemperingSpeed.label>
+</LanguageData>

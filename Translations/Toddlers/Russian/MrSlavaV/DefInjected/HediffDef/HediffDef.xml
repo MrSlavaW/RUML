@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: learning manipulation description  &lt;i&gt;&lt;color=#66E0E4FF&gt;Toddlers&lt;/color&gt;&lt;/i&gt; -->
+	<LearningManipulation.description>учиться манипуляции описание  &lt;i&gt;&lt;color=#66E0E4FF&gt;Toddlers&lt;/color&gt;&lt;/i&gt;</LearningManipulation.description>
+	<!-- EN: learning manipulation -->
+	<LearningManipulation.label>учиться манипуляции</LearningManipulation.label>
+	<!-- EN: clumsy -->
+	<LearningManipulation.stages.clumsy.label>неуклюжий</LearningManipulation.stages.clumsy.label>
+	<!-- EN: {0} is growing more capable. {PAWN_pronoun} can get food - more or less - into {PAWN_possessive} mouth and can undress. Putting clothes back on is more of a challenge. -->
+	<LearningManipulation.stages.clumsy.overrideTooltip>{0} становится способнее. {PAWN_pronoun} может попасть едой — более или менее — в {PAWN_possessive} рот и может раздеваться. Одеваться обратно — сложнее задача.</LearningManipulation.stages.clumsy.overrideTooltip>
+	<!-- EN: confident -->
+	<LearningManipulation.stages.confident.label>уверенный</LearningManipulation.stages.confident.label>
+	<!-- EN: {0} has mastered most everyday manual tasks, and is eager to show off {PAWN_possessive} new capabilities. -->
+	<LearningManipulation.stages.confident.overrideTooltip>{0} освоил большинство повседневных ручных задач и рвётся показать свои новые возможности.</LearningManipulation.stages.confident.overrideTooltip>
+	<!-- EN: inept -->
+	<LearningManipulation.stages.inept.label>неумелый</LearningManipulation.stages.inept.label>
+	<!-- EN: {0} still struggles with picking up and handling simple objects - like food and clothes. -->
+	<LearningManipulation.stages.inept.overrideTooltip>{0} всё ещё с трудом поднимает и удерживает простые предметы — такие как еда и одежда.</LearningManipulation.stages.inept.overrideTooltip>
+	<!-- EN: learning to walk description  &lt;i&gt;&lt;color=#66E0E4FF&gt;Toddlers&lt;/color&gt;&lt;/i&gt; -->
+	<LearningToWalk.description>учиться ходить описание  &lt;i&gt;&lt;color=#66E0E4FF&gt;Toddlers&lt;/color&gt;&lt;/i&gt;</LearningToWalk.description>
+	<!-- EN: learning to walk -->
+	<LearningToWalk.label>учиться ходить</LearningToWalk.label>
+	<!-- EN: crawling -->
+	<LearningToWalk.stages.crawling.label>ползание</LearningToWalk.stages.crawling.label>
+	<!-- EN: {0} gets around by crawling. Doors are an impassable barrier, and the crib is an effective prison. -->
+	<LearningToWalk.stages.crawling.overrideTooltip>{0} передвигается ползком. Двери — непроходимый барьер, а кроватка — эффективная тюрьма.</LearningToWalk.stages.crawling.overrideTooltip>
+	<!-- EN: wobbly -->
+	<LearningToWalk.stages.wobbly.label>шаткий</LearningToWalk.stages.wobbly.label>
+	<!-- EN: {0} is still slow and unsteady on {0_possessive} feet, but {0_pronoun} gains confidence every day. -->
+	<LearningToWalk.stages.wobbly.overrideTooltip>{0} всё ещё медлен и неустойчив на {0_possessive} ногах, но {0_pronoun} обретает уверенность каждый день.</LearningToWalk.stages.wobbly.overrideTooltip>
+	<!-- EN: Without regular attention, toddlers become lonely and find it harder and harder to keep themselves entertained.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Toddlers&lt;/color&gt;&lt;/i&gt; -->
+	<ToddlerLonely.description>Без регулярного внимания малыши становятся одинокими и всё труднее сами себя развлекают.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Toddlers&lt;/color&gt;&lt;/i&gt;</ToddlerLonely.description>
+	<!-- EN: lonely -->
+	<ToddlerLonely.label>одиноко</ToddlerLonely.label>
+	<!-- EN: mild -->
+	<ToddlerLonely.stages.mild.label>лёгкое</ToddlerLonely.stages.mild.label>
+	<!-- EN: severe -->
+	<ToddlerLonely.stages.severe.label>сильное</ToddlerLonely.stages.severe.label>
+</LanguageData>

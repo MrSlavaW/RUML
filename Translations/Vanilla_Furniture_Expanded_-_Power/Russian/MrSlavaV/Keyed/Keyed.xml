@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Gas storage turned off. -->
+	<Fluffy.GasNetwork.BufferOff>Хранилище газа выключено.</Fluffy.GasNetwork.BufferOff>
+	<!-- EN: Designate gas flow to be toggle on or off. A colonist will come soon to flick the switch. -->
+	<Fluffy.GasNetwork.CommandToggleGas.Desc>Назначить включение или выключение потока газа. Колонист скоро придёт щёлкнуть переключатель.</Fluffy.GasNetwork.CommandToggleGas.Desc>
+	<!-- EN: Toggle gas flow -->
+	<Fluffy.GasNetwork.CommandToggleGas.Label>Переключить поток газа</Fluffy.GasNetwork.CommandToggleGas.Label>
+	<!-- EN: Gas consumed: {0} -->
+	<Fluffy.GasNetwork.Consumption>Потреблено газа: {0}</Fluffy.GasNetwork.Consumption>
+	<!-- EN: Target gas storage: {0}/{1} -->
+	<Fluffy.GasNetwork.DesiredBuffer>Целевое хранилище газа: {0}/{1}</Fluffy.GasNetwork.DesiredBuffer>
+	<!-- EN: Gas excess (stored) in network: {0} ({1}) -->
+	<Fluffy.GasNetwork.GasNetworkInspectString>Излишек газа (накоплено) в сети: {0} ({1})</Fluffy.GasNetwork.GasNetworkInspectString>
+	<!-- EN: Gas turned off. -->
+	<Fluffy.GasNetwork.GasOff>Газ выключен.</Fluffy.GasNetwork.GasOff>
+	<!-- EN: Not connected to gas network. -->
+	<Fluffy.GasNetwork.NoNetwork>Не соединено с газовой сетью.</Fluffy.GasNetwork.NoNetwork>
+	<!-- EN: Gas produced: {0} -->
+	<Fluffy.GasNetwork.Production>Произведено газа: {0}</Fluffy.GasNetwork.Production>
+	<!-- EN: Wind Simulation -->
+	<Fluffy.GasNetwork.Settings.Wind.Category>Симуляция ветра</Fluffy.GasNetwork.Settings.Wind.Category>
+	<!-- EN: Preferred unit of wind speed -->
+	<Fluffy.GasNetwork.Settings.Wind.WindSpeedUnit>Предпочитаемая единица скорости ветра</Fluffy.GasNetwork.Settings.Wind.WindSpeedUnit>
+	<!-- EN: Gas stored: {0}/{1} -->
+	<Fluffy.GasNetwork.Stored>Накоплено газа: {0}/{1}</Fluffy.GasNetwork.Stored>
+	<!-- EN: Valve is closed. -->
+	<Fluffy.GasNetwork.ValveClosed>Клапан закрыт.</Fluffy.GasNetwork.ValveClosed>
+	<!-- EN: Valve is open. -->
+	<Fluffy.GasNetwork.ValveOpen>Клапан открыт.</Fluffy.GasNetwork.ValveOpen>
+	<!-- EN: a gas pipe -->
+	<VPE_AGasPipe>газовая труба</VPE_AGasPipe>
+	<!-- EN: Advanced geothermal generator -->
+	<VPE_AdvGeoHeader>Продвинутый геотермальный генератор</VPE_AdvGeoHeader>
+	<!-- EN: Advanced geothermal generator output multiplier -->
+	<VPE_AdvGeoOutputMultiplier>Множитель выхода продвинутого геотермального генератора</VPE_AdvGeoOutputMultiplier>
+	<!-- EN: The amount of power produced by an advanced geothermal generator will be multiplied by this amount. -->
+	<VPE_AdvGeoOutputMultiplierTooltip>Количество энергии, производимой продвинутым геотермальным генератором, будет умножено на это значение.</VPE_AdvGeoOutputMultiplierTooltip>
+	<!-- EN: Adv. Solar output multiplier -->
+	<VPE_AdvSolarOutputMultiplier>Множитель выхода продвинутой солнечной</VPE_AdvSolarOutputMultiplier>
+	<!-- EN: The amount of power produced by an advanced solar generator will be multiplied by this amount. -->
+	<VPE_AdvSolarOutputMultiplierTooltip>Количество энергии, производимой продвинутым солнечным генератором, будет умножено на это значение.</VPE_AdvSolarOutputMultiplierTooltip>
+	<!-- EN: Advanced watermill generator output multiplier -->
+	<VPE_AdvWatermillOutputMultiplier>Множитель выхода продвинутого водяного генератора</VPE_AdvWatermillOutputMultiplier>
+	<!-- EN: The amount of power produced by an advanced watermill generator will be multiplied by this amount. -->
+	<VPE_AdvWatermillOutputMultiplierTooltip>Количество энергии, производимой продвинутым водяным генератором, будет умножено на это значение.</VPE_AdvWatermillOutputMultiplierTooltip>
+	<!-- EN: Advanced wind turbine output multiplier -->
+	<VPE_AdvWindmillOutputMultiplier>Множитель выхода продвинутого ветрогенератора</VPE_AdvWindmillOutputMultiplier>
+	<!-- EN: The amount of power produced by an advanced wind turbine will be multiplied by this amount. -->
+	<VPE_AdvWindmillOutputMultiplierTooltip>Количество энергии, производимой продвинутым ветрогенератором, будет умножено на это значение.</VPE_AdvWindmillOutputMultiplierTooltip>
+	<!-- EN: Cancel fill hole -->
+	<VPE_CancelPlugHole>Отмена засыпания дыры</VPE_CancelPlugHole>
+	<!-- EN: Cancels the hole filling job. -->
+	<VPE_CancelPlugHoleDesc>Отменяет работу засыпания дыры.</VPE_CancelPlugHoleDesc>
+	<!-- EN: Deconstruct Gas Network -->
+	<VPE_DeconstructGasPipes>Разобрать газовую сеть</VPE_DeconstructGasPipes>
+	<!-- EN: Deconstruct only gas pipes and subterranean gas pipes -->
+	<VPE_DeconstructGasPipesDesc>Разобрать только газовые трубы и подземные газовые трубы</VPE_DeconstructGasPipesDesc>
+	<!-- EN: Disable Helixien gas path calculations (use to reduce lag) -->
+	<VPE_DisableGasPathCalculations>Отключить расчёты путей газа геликсиена (для снижения лагов)</VPE_DisableGasPathCalculations>
+	<!-- EN: Disable Nuclear Meltdowns -->
+	<VPE_DisableNuclearMeltdowns>Отключить расплавления ядерных реакторов</VPE_DisableNuclearMeltdowns>
+	<!-- EN: If activated, nuclear plants won't ever meltdown, even if reaching critical temperature. -->
+	<VPE_DisableNuclearMeltdownsDesc>Если активировано, атомные станции никогда не расплавятся, даже при критической температуре.</VPE_DisableNuclearMeltdownsDesc>
+	<!-- EN: A fault in {0} has caused a gas explosion. -->
+	<VPE_GasExplosion>Неисправность в {0} вызвала взрыв газа.</VPE_GasExplosion>
+	<!-- EN: That really is a huge explosion. Wow. -->
+	<VPE_GasExplosionLWasHuge>Это действительно огромный взрыв. Вау.</VPE_GasExplosionLWasHuge>
+	<!-- EN: This large amount of gas has created an explosion of considerable size. -->
+	<VPE_GasExplosionLWasLarge>Это большое количество газа создало взрыв значительного размера.</VPE_GasExplosionLWasLarge>
+	<!-- EN: All {0} l-d of gas in the connected gas tanks has been discharged in a violent explosion. -->
+	<VPE_GasExplosionLostGas>Весь газ ({0} л-д) в подключённых газовых баках разряжен насильственным взрывом.</VPE_GasExplosionLostGas>
+	<!-- EN: A fault in {0} has caused a gas explosion which started a fire. -->
+	<VPE_GasExplosionStartedFire>Неисправность в {0} вызвала взрыв газа, начавший пожар.</VPE_GasExplosionStartedFire>
+	<!-- EN: Power Mod Update -->
+	<VPE_GasUpdateNoticeLetterLabel>Обновление мода энергии</VPE_GasUpdateNoticeLetterLabel>
+	<!-- EN: The Vanilla Furniture Expanded: Power mod has been updated with a very important update regarding the Helixien Gas Network.  The original code was made by me (Sarg Bjornson) and it was quite sloppy, causing a lot of bugs and inconsistent behaviour. Thanks to the amazing Fluffy, the whole gas network code has been rewritten, and it should work perfectly now.  NOTE: since most of the classes controlling the Gas Network have changed, you should re-make any gas network components you have on an existing save. You can replace buildings without cost by accessing dev mode and turning on God mode. Then simply deconstruct your current gas network (with all gas-based objects), and replace it, for free. -->
+	<VPE_GasUpdateNoticeLetterText>Мод Vanilla Furniture Expanded: Power обновлён очень важным обновлением сети газа геликсиена.  Оригинальный код написал я (Sarg Bjornson), и он был довольно неряшлив, вызывая множество багов и несогласованное поведение. Благодаря замечательному Fluffy весь код газовой сети переписан, и теперь всё должно работать идеально.  Примечание: поскольку большинство классов, управляющих газовой сетью, изменилось, вам стоит переделать любые компоненты газовой сети на существующем сейве. Здания можно заменить бесплатно через режим разработчика и God mode. Затем просто разберите текущую газовую сеть (со всеми газовыми объектами) и замените её бесплатно.</VPE_GasUpdateNoticeLetterText>
+	<!-- EN: Violence generator is toggled off and inactive right now -->
+	<VPE_GeneratorIsOff>Генератор насилия сейчас переключён выключенным и неактивным</VPE_GeneratorIsOff>
+	<!-- EN: Kaboom! -->
+	<VPE_LetterLabelGasExplosion>Бум!</VPE_LetterLabelGasExplosion>
+	<!-- EN: Lightning energy stored for: -->
+	<VPE_LightningTime>Энергии молний сохранено на:</VPE_LightningTime>
+	<!-- EN: Gas output -->
+	<VPE_LiquidOutput>Выход газа</VPE_LiquidOutput>
+	<!-- EN: Tank efficiency -->
+	<VPE_LiquidTankEfficiency>Эффективность бака</VPE_LiquidTankEfficiency>
+	<!-- EN: Gas stored -->
+	<VPE_LiquidTankStored>Накопленный газ</VPE_LiquidTankStored>
+	<!-- EN: Warning: Meltdown due to high temperature. Until repaired, reactor will kill all life in a radius of -->
+	<VPE_Meltdown>Предупреждение: расплавление из-за высокой температуры. До ремонта реактор убьёт всё живое в радиусе</VPE_Meltdown>
+	<!-- EN: A partial reactor meltdown has occured due to high temperature in the reactor room! Until repaired, this reactor will be extremely harmful to life in an extended radius.  Ignoring this may very well be the end of your colony in a few hours. -->
+	<VPE_MeltdownLetter>Произошло частичное расплавление реактора из-за высокой температуры в реакторной! До ремонта этот реактор будет чрезвычайно вреден для жизни в расширенном радиусе.  Игнорирование может весьма вероятно стать концом вашей колонии через несколько часов.</VPE_MeltdownLetter>
+	<!-- EN: Reactor Meltdown -->
+	<VPE_MeltdownLetterLabel>Расплавление реактора</VPE_MeltdownLetterLabel>
+	<!-- EN: Gas powered buildings must be placed adjacent to gas pipes, not on top -->
+	<VPE_MustPlaceAdjacentToPipe>Газовые здания нужно ставить рядом с газовыми трубами, а не на них</VPE_MustPlaceAdjacentToPipe>
+	<!-- EN: The chemfuel pump needs to be built on top of a chemfuel pond -->
+	<VPE_MustPlaceOnChemfuelPond>Насос химтоплива нужно строить на пруду химтоплива</VPE_MustPlaceOnChemfuelPond>
+	<!-- EN: This building must be placed on top of a helixien gas geyser -->
+	<VPE_MustPlaceOnGasGeyser>Это здание нужно ставить на гейзер газа геликсиена</VPE_MustPlaceOnGasGeyser>
+	<!-- EN: This building needs to be placed in an indoors, roofed area -->
+	<VPE_MustPlaceRoofed>Это здание нужно ставить в помещении под крышей</VPE_MustPlaceRoofed>
+	<!-- EN: Tidal power plants must be built with at least 40 tiles of separation of each other -->
+	<VPE_NeedsDistance>Приливные электростанции нужно строить с разделением минимум 40 клеток друг от друга</VPE_NeedsDistance>
+	<!-- EN: This power plant must be built on water -->
+	<VPE_NeedsWater>Эта электростанция должна быть построена на воде</VPE_NeedsWater>
+	<!-- EN: Reactor room must be a roofed, enclosed space -->
+	<VPE_NoReactorRoom>Реакторная должна быть крытым замкнутым помещением</VPE_NoReactorRoom>
+	<!-- EN: Lightning electricity depleted. Looks like you'll have to wait for the next thunderstorm. -->
+	<VPE_NotLightningProducing>Электричество молний исчерпано. Похоже, придётся ждать следующей грозы.</VPE_NotLightningProducing>
+	<!-- EN: No souls absorbed. The Machine Gods are hungry for human souls. -->
+	<VPE_NotProducing>Души не поглощены. Машинные боги жаждут человеческих душ.</VPE_NotProducing>
+	<!-- EN: Nuclear Plant -->
+	<VPE_NuclearPlantHeader>Атомная станция</VPE_NuclearPlantHeader>
+	<!-- EN: Nuclear plant output multiplier -->
+	<VPE_NuclearPlantMultiplier>Множитель выхода атомной станции</VPE_NuclearPlantMultiplier>
+	<!-- EN: The amount of power produced by a nuclear plant will be multiplied by this amount. -->
+	<VPE_NuclearPlantMultiplierTooltip>Количество энергии, производимой атомной станцией, будет умножено на это значение.</VPE_NuclearPlantMultiplierTooltip>
+	<!-- EN: Radiation radius multiplier -->
+	<VPE_NuclearPlantRadiationMultiplier>Множитель радиуса радиации</VPE_NuclearPlantRadiationMultiplier>
+	<!-- EN: The radius of the radiation produced by the nuclear plant if fuel is over 50% or if in meltdown will be multiplied by this amount. -->
+	<VPE_NuclearPlantRadiationMultiplierTooltip>Радиус радиации атомной станции при топливе свыше 50% или при расплавлении будет умножен на это значение.</VPE_NuclearPlantRadiationMultiplierTooltip>
+	<!-- EN: Gas needed -->
+	<VPE_NutrientNeeded>Нужный газ</VPE_NutrientNeeded>
+	<!-- EN: Pipe grid excess/stored: {0} ml / {1} ml-d -->
+	<VPE_PipeConnectedRateStored>Излишек/накоплено в газовой сети: {0} мл / {1} мл-д</VPE_PipeConnectedRateStored>
+	<!-- EN: Pipes not connected to generator or tanks -->
+	<VPE_PipesNotConnected>Трубы не соединены с генератором или баками</VPE_PipesNotConnected>
+	<!-- EN: Fill hole -->
+	<VPE_PlugHole>Засыпать дыру</VPE_PlugHole>
+	<!-- EN: Fill hole with dirt. WARNING: this will destroy the geyser or pond. Only do this if it is no longer useable or if you need the space. -->
+	<VPE_PlugHoleDesc>Засыпать дыру землёй. Предупреждение: это уничтожит гейзер или пруд. Делайте только если он больше не пригоден или нужно место.</VPE_PlugHoleDesc>
+	<!-- EN: This chemfuel pond has {0} units of chemfuel left -->
+	<VPE_PondHasFuel>У этого пруда химтоплива осталось {0} единиц химтоплива</VPE_PondHasFuel>
+	<!-- EN: This chemfuel pond is depleted -->
+	<VPE_PondNoFuel>Этот пруд химтоплива исчерпан</VPE_PondNoFuel>
+	<!-- EN: Producing {0} W of electricity -->
+	<VPE_Producing>Производит {0} Вт электричества</VPE_Producing>
+	<!-- EN: The pump will produce {0} units of chemfuel in {1} -->
+	<VPE_PumpProducing>Насос произведёт {0} единиц химтоплива за {1}</VPE_PumpProducing>
+	<!-- EN: Warning: Reactor producing radiation in a {0} meters radius -->
+	<VPE_RadiationProduced>Предупреждение: реактор производит радиацию в радиусе {0} метров</VPE_RadiationProduced>
+	<!-- EN: Reset -->
+	<VPE_Reset>Сбросить</VPE_Reset>
+	<!-- EN: Advanced Solar -->
+	<VPE_SolarHeader>Продвинутая солнечная энергия</VPE_SolarHeader>
+	<!-- EN: Archotech violence generator -->
+	<VPE_SoulHeader>Архотех-генератор насилия</VPE_SoulHeader>
+	<!-- EN: Hours of power per corpse consumed -->
+	<VPE_SoulMultiplier>Часов энергии за потреблённый труп</VPE_SoulMultiplier>
+	<!-- EN: By default, every corpse consumed by the reactor produces 2 hours of power. This will be multiplied by this factor. -->
+	<VPE_SoulMultiplierTooltip>По умолчанию каждый труп, потребляемый реактором, производит 2 часа энергии. Это будет умножено на этот фактор.</VPE_SoulMultiplierTooltip>
+	<!-- EN: Souls stored for: -->
+	<VPE_SoulsTime>Сохранено душ на:</VPE_SoulsTime>
+	<!-- EN: Minimum sealant leakage -->
+	<VPE_TankLeakage>Минимальная утечка уплотнителя</VPE_TankLeakage>
+	<!-- EN: Temperature in reactor room: {0}ºC -->
+	<VPE_TempInReactorRoom>Температура в реакторной: {0}ºC</VPE_TempInReactorRoom>
+	<!-- EN: Warning: Temperature in reactor room: {0}ºC -->
+	<VPE_TempInReactorRoomCritical>Предупреждение: температура в реакторной: {0}ºC</VPE_TempInReactorRoomCritical>
+	<!-- EN: Tidal generator -->
+	<VPE_TidalHeader>Приливной генератор</VPE_TidalHeader>
+	<!-- EN: Tidal generator output multiplier -->
+	<VPE_TidalMultiplier>Множитель выхода приливного генератора</VPE_TidalMultiplier>
+	<!-- EN: The amount of power produced by a tidal generator will be multiplied by this amount. -->
+	<VPE_TidalMultiplierTooltip>Количество энергии, производимой приливным генератором, будет умножено на это значение.</VPE_TidalMultiplierTooltip>
+	<!-- EN: Tidal generator separation -->
+	<VPE_TidalSeparation>Разделение приливных генераторов</VPE_TidalSeparation>
+	<!-- EN: By default tidal generators need 40 tiles between them, but this can be changed with this setting. -->
+	<VPE_TidalSeparationTooltip>По умолчанию приливным генераторам нужно 40 клеток между ними, но это можно изменить настройкой.</VPE_TidalSeparationTooltip>
+	<!-- EN: Switch Generator -->
+	<VPE_ToggleViolenceGenerator>Переключить генератор</VPE_ToggleViolenceGenerator>
+	<!-- EN: Switch Generator between a working and an inactive state -->
+	<VPE_ToggleViolenceGeneratorDesc>Переключить генератор между рабочим и неактивным состоянием</VPE_ToggleViolenceGeneratorDesc>
+	<!-- EN: Advanced watermill generator -->
+	<VPE_WatermillHeader>Продвинутый водяной генератор</VPE_WatermillHeader>
+	<!-- EN: Advanced wind turbine -->
+	<VPE_WindmillHeader>Продвинутый ветрогенератор</VPE_WindmillHeader>
+</LanguageData>

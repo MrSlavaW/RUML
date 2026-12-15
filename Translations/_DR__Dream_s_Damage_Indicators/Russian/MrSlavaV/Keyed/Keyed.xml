@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Initial scale multiplier -->
+	<DDI_BasePopScale>Множитель начального масштаба</DDI_BasePopScale>
+	<!-- EN: Blunt (Blunt/Crush) -->
+	<DDI_Cat_Blunt>Тупой (Тупой/Давление)</DDI_Cat_Blunt>
+	<!-- EN: Bullet -->
+	<DDI_Cat_Bullet>Пули</DDI_Cat_Bullet>
+	<!-- EN: Cold (Frostbite) -->
+	<DDI_Cat_Cold>Холод (Обморожение)</DDI_Cat_Cold>
+	<!-- EN: EMP -->
+	<DDI_Cat_Emp>EMP</DDI_Cat_Emp>
+	<!-- EN: Explosive (Bomb) -->
+	<DDI_Cat_Explosive>Взрывной (Бомба)</DDI_Cat_Explosive>
+	<!-- EN: Heat (Flame/Burn/Vaporize) -->
+	<DDI_Cat_Heat>Жар (Пламя/Ожог/Испарение)</DDI_Cat_Heat>
+	<!-- EN: Other -->
+	<DDI_Cat_Other>Прочее</DDI_Cat_Other>
+	<!-- EN: Sharp slash (Cut/Scratch) -->
+	<DDI_Cat_SharpCut>Острый режущий (Рез/Царапина)</DDI_Cat_SharpCut>
+	<!-- EN: Sharp pierce (Stab/Bite/Arrow) -->
+	<DDI_Cat_SharpPierce>Острый колющий (Укол/Укус/Стрела)</DDI_Cat_SharpPierce>
+	<!-- EN: Stun -->
+	<DDI_Cat_Stun>Оглушение</DDI_Cat_Stun>
+	<!-- EN: Toxic -->
+	<DDI_Cat_Toxic>Токсичный</DDI_Cat_Toxic>
+	<!-- EN: Cyan -->
+	<DDI_ColorCyan>Циан</DDI_ColorCyan>
+	<!-- EN: LightBlue -->
+	<DDI_ColorLightBlue>Светло-синий</DDI_ColorLightBlue>
+	<!-- EN: LightPurple -->
+	<DDI_ColorLightPurple>Светло-фиолетовый</DDI_ColorLightPurple>
+	<!-- EN: Max color level damage threshold (enter a value) -->
+	<DDI_ColorMaxThreshold>Порог урона макс. цветового уровня (введите значение)</DDI_ColorMaxThreshold>
+	<!-- EN: By damage type -->
+	<DDI_ColorModeByType>По типу урона</DDI_ColorModeByType>
+	<!-- EN: By damage value -->
+	<DDI_ColorModeByValue>По величине урона</DDI_ColorModeByValue>
+	<!-- EN: Digit color mode -->
+	<DDI_ColorModeLabel>Режим цвета цифр</DDI_ColorModeLabel>
+	<!-- EN: Plain white -->
+	<DDI_ColorModeWhite>Обычный белый</DDI_ColorModeWhite>
+	<!-- EN: Orange -->
+	<DDI_ColorOrange>Оранжевый</DDI_ColorOrange>
+	<!-- EN: Red -->
+	<DDI_ColorRed>Красный</DDI_ColorRed>
+	<!-- EN: White -->
+	<DDI_ColorWhite>Белый</DDI_ColorWhite>
+	<!-- EN: Yellow -->
+	<DDI_ColorYellow>Жёлтый</DDI_ColorYellow>
+	<!-- EN: Current: {0} px -->
+	<DDI_DigitSizeCurrent>Текущий: {0} px</DDI_DigitSizeCurrent>
+	<!-- EN: Digit pixel size (single digit height) -->
+	<DDI_DigitSizeLabel>Размер цифры в пикселях (высота одной цифры)</DDI_DigitSizeLabel>
+	<!-- EN: Downward drift distance (pixels) -->
+	<DDI_DriftDistance>Дистанция дрейфа вниз (в пикселях)</DDI_DriftDistance>
+	<!-- EN: Use a different color for allied units -->
+	<DDI_EnableFriendlyColor>Использовать другой цвет для союзных юнитов</DDI_EnableFriendlyColor>
+	<!-- EN: Color digits by damage amount -->
+	<DDI_EnableNumberColoring>Окрашивать цифры по величине урона</DDI_EnableNumberColoring>
+	<!-- EN: Enable per-hit flying numbers -->
+	<DDI_EnablePerHitFlying>Включить летящие цифры за каждое попадание</DDI_EnablePerHitFlying>
+	<!-- EN: On each hit, additionally launches a single-hit damage number in a random direction, letting you see both short-term total damage (aggregated) and individual hits (flying). -->
+	<DDI_EnablePerHitFlying_Desc>При каждом попадании дополнительно запускает цифру урона одного попадания в случайном направлении, позволяя видеть и краткосрочный суммарный урон (агрегированный), и отдельные попадания (летящие).</DDI_EnablePerHitFlying_Desc>
+	<!-- EN: Fade-out duration (seconds) -->
+	<DDI_FadeOut>Длительность затухания (в секундах)</DDI_FadeOut>
+	<!-- EN: Per-hit flying number color -->
+	<DDI_FlyingNumberColor>Цвет летящих цифр за попадание</DDI_FlyingNumberColor>
+	<!-- EN: Height above target -->
+	<DDI_FollowHeight>Высота над целью</DDI_FollowHeight>
+	<!-- EN: Font file not found: {0} -->
+	<DDI_FontFileMissing>Файл шрифта не найден: {0}</DDI_FontFileMissing>
+	<!-- EN: Fonts found in the mod root folder: -->
+	<DDI_FontListLabel>Шрифты, найденные в корневой папке мода:</DDI_FontListLabel>
+	<!-- EN: Place a .ttf or .otf font file in the mod's root folder (next to About, Assemblies and Textures). Select it below and generate the 0-9 digit textures. The files are written to a writable data folder and take effect after restarting the game. -->
+	<DDI_FontTutorial>Положите файл шрифта .ttf или .otf в корневую папку мода (рядом с About, Assemblies и Textures). Выберите его ниже и сгенерируйте текстуры цифр 0-9. Файлы записываются в доступную для записи папку данных и действуют после перезапуска игры.</DDI_FontTutorial>
+	<!-- EN: Allied unit digit color -->
+	<DDI_FriendlyColor>Цвет цифр союзных юнитов</DDI_FriendlyColor>
+	<!-- EN: Generate 0-9 textures -->
+	<DDI_GenerateButton>Сгенерировать текстуры 0-9</DDI_GenerateButton>
+	<!-- EN: Generation failed: {0} -->
+	<DDI_GenerateFailed>Генерация не удалась: {0}</DDI_GenerateFailed>
+	<!-- EN: Generated 0-9 textures to: {0}. Restart the game to apply. -->
+	<DDI_GenerateSuccess>Сгенерированы текстуры 0-9 в: {0}. Перезапустите игру для применения.</DDI_GenerateSuccess>
+	<!-- EN: An exception occurred during generation: {0} -->
+	<DDI_GenerateThrew>Исключение при генерации: {0}</DDI_GenerateThrew>
+	<!-- EN: - On the "Display Filter" page of the mod settings, you can separately toggle damage numbers for player units, non-player units, buildings, and other objects (plants, rocks, items, etc.).  - Mining/digging damage is hidden by default; enable it separately on the "Display Filter" page if you want it. -->
+	<DDI_IntroTipsAnswer1>- На странице «Фильтр отображения» настроек мода можно отдельно переключать цифры урона для юнитов игрока, неигровых юнитов, зданий и других объектов (растения, камни, предметы и т.д.).  - Урон от добычи скрыт по умолчанию; включите отдельно на странице «Фильтр отображения», если хотите его.</DDI_IntroTipsAnswer1>
+	<!-- EN: - On the "Appearance" page of the mod settings, choose one of the three modes: Plain white / By damage value / By damage type.  - In By damage type mode, you can assign a color to each category (slash, pierce, bullet, blunt, heat, cold, explosive, toxic, stun, EMP, etc.). -->
+	<DDI_IntroTipsAnswer2>- На странице «Внешний вид» настроек мода выберите один из трёх режимов: Обычный белый / По величине урона / По типу урона.  - В режиме по типу урона можно назначить цвет каждой категории (режущий, колющий, пули, тупой, жар, холод, взрывной, токсичный, оглушение, EMP и т.д.).</DDI_IntroTipsAnswer2>
+	<!-- EN: - On the "Effects" page of the mod settings, one-click presets (Gentle / Calm / Dynamic / Wild) are available - click one to apply it.  - You can also fine-tune the sliders for initial hit scale, per-hit increment, aggregation window, fade-out duration, and more. -->
+	<DDI_IntroTipsAnswer3>- На странице «Эффекты» настроек мода доступны пресеты в один клик (Нежный / Спокойный / Динамичный / Дикий) — кликните, чтобы применить.  - Также можно точно настроить ползунки начального масштаба попадания, приращения за попадание, окна агрегации, длительности затухания и прочего.</DDI_IntroTipsAnswer3>
+	<!-- EN: - On the "Font" page of the mod settings, put a .ttf or .otf font file in the mod's root folder, select it, click "Generate 0-9 textures", and restart the game to apply. -->
+	<DDI_IntroTipsAnswer4>- На странице «Шрифт» настроек мода положите файл шрифта .ttf или .otf в корневую папку мода, выберите его, нажмите «Сгенерировать текстуры 0-9» и перезапустите игру для применения.</DDI_IntroTipsAnswer4>
+	<!-- EN: How do I adjust what is shown? -->
+	<DDI_IntroTipsButton1>Как настроить показ?</DDI_IntroTipsButton1>
+	<!-- EN: How do I change the colors? -->
+	<DDI_IntroTipsButton2>Как сменить цвета?</DDI_IntroTipsButton2>
+	<!-- EN: How do I adjust the effects? -->
+	<DDI_IntroTipsButton3>Как настроить эффекты?</DDI_IntroTipsButton3>
+	<!-- EN: How do I use a custom font? -->
+	<DDI_IntroTipsButton4>Как использовать свой шрифт?</DDI_IntroTipsButton4>
+	<!-- EN: Disable the "Show intro tips when entering the game" option in the mod settings. -->
+	<DDI_IntroTipsCloseAnswer>Отключите опцию «Показывать вступительные подсказки при входе в игру» в настройках мода.</DDI_IntroTipsCloseAnswer>
+	<!-- EN: You may be playing the "[DR] Dream's Damage Indicators" mod for the first time! Here are a few tips to help you get started: -->
+	<DDI_IntroTipsIntro>Возможно, вы впервые играете с модом «[DR] Dream's Damage Indicators»! Вот несколько советов для старта:</DDI_IntroTipsIntro>
+	<!-- EN: 1. By default, units and buildings pop a floating damage number above them when hit. -->
+	<DDI_IntroTipsPoint1>1. По умолчанию юниты и здания показывают всплывающую цифру урона над собой при попадании.</DDI_IntroTipsPoint1>
+	<!-- EN: 2. Damage number colors can be distinguished by damage amount or by damage type. -->
+	<DDI_IntroTipsPoint2>2. Цвета цифр урона можно различать по величине урона или по типу урона.</DDI_IntroTipsPoint2>
+	<!-- EN: 3. The size, pop, aggregation, and fade-out speed of the damage numbers can all be adjusted. -->
+	<DDI_IntroTipsPoint3>3. Размер, всплеск, агрегацию и скорость затухания цифр урона можно настроить.</DDI_IntroTipsPoint3>
+	<!-- EN: 4. The digits use a built-in font by default, and you can also generate custom digit textures. -->
+	<DDI_IntroTipsPoint4>4. Цифры по умолчанию используют встроенный шрифт, также можно генерировать собственные текстуры цифр.</DDI_IntroTipsPoint4>
+	<!-- EN: 5. How do I turn off this popup? -->
+	<DDI_IntroTipsPoint5>5. Как отключить это окно?</DDI_IntroTipsPoint5>
+	<!-- EN: How do I adjust what is shown? -->
+	<DDI_IntroTipsQuestion1>Как настроить показ?</DDI_IntroTipsQuestion1>
+	<!-- EN: How do I change the colors? -->
+	<DDI_IntroTipsQuestion2>Как сменить цвета?</DDI_IntroTipsQuestion2>
+	<!-- EN: How do I adjust the effects? -->
+	<DDI_IntroTipsQuestion3>Как настроить эффекты?</DDI_IntroTipsQuestion3>
+	<!-- EN: How do I use a custom font? -->
+	<DDI_IntroTipsQuestion4>Как использовать свой шрифт?</DDI_IntroTipsQuestion4>
+	<!-- EN: [DR] Dream's Damage Indicators - Intro Tips -->
+	<DDI_IntroTipsTitle>[DR] Dream's Damage Indicators — Вступительные подсказки</DDI_IntroTipsTitle>
+	<!-- EN: Could not load that font (format may be unsupported). -->
+	<DDI_LoadFontFailed>Не удалось загрузить этот шрифт (формат может не поддерживаться).</DDI_LoadFontFailed>
+	<!-- EN: "Load custom font" is enabled but a complete set of 0-9 textures was not found in the data folder. Falling back to the built-in digit textures. Generate them on the Font page first, or disable this option. -->
+	<DDI_LogCustomFontMissing>Включено «Загрузить пользовательский шрифт», но полный комплект текстур 0-9 не найден в папке данных. Откат к встроенным текстурам цифр. Сначала сгенерируйте их на странице «Шрифт» или отключите эту опцию.</DDI_LogCustomFontMissing>
+	<!-- EN: Could not find all digit textures. Place 0.png~9.png in the mod's Textures/DRDamageIndicators/UI/Numbers/ folder. Damage numbers will be hidden until then. -->
+	<DDI_LogDigitsMissing>Не удалось найти все текстуры цифр. Положите 0.png~9.png в папку мода Textures/DRDamageIndicators/UI/Numbers/. До этого цифры урона скрыты.</DDI_LogDigitsMissing>
+	<!-- EN: You can also make your own 0-9 digit textures (named 0.png through 9.png) and place them at: {0} -->
+	<DDI_ManualTexturesHint>Также можно сделать собственные текстуры цифр 0-9 (0.png–9.png) и положить их сюда: {0}</DDI_ManualTexturesHint>
+	<!-- EN: Max scale multiplier -->
+	<DDI_MaxPopScale>Макс. множитель масштаба</DDI_MaxPopScale>
+	<!-- EN: Random offset on consecutive hits (pixels) -->
+	<DDI_MaxRandomOffset>Случайное смещение при последовательных попаданиях (в пикселях)</DDI_MaxRandomOffset>
+	<!-- EN: Move consecutive-hit numbers to front -->
+	<DDI_MoveToFront>Перемещать цифры последовательных попаданий на передний план</DDI_MoveToFront>
+	<!-- EN: Reorders the number to the top layer on each consecutive hit so it is not covered by others. Reordering requires respawning the mote and costs a little performance; disable it if performance is a concern. -->
+	<DDI_MoveToFront_Desc>Переупорядочивает цифру на верхний слой при каждом последовательном попадании, чтобы её не перекрывали другие. Переупорядочивание требует переспавна моты и стоит немного производительности; отключите, если производительность важна.</DDI_MoveToFront_Desc>
+	<!-- EN: No font file found in the mod root folder. Drop a .ttf or .otf file there and try again. -->
+	<DDI_NoFontsFound>Файл шрифта не найден в корневой папке мода. Положите туда файл .ttf или .otf и попробуйте снова.</DDI_NoFontsFound>
+	<!-- EN: That font has no glyph for digit {0}. -->
+	<DDI_NoGlyph>В этом шрифте нет глифа цифры {0}.</DDI_NoGlyph>
+	<!-- EN: Could not find the engine's internal rasterization method. The engine version may be incompatible. -->
+	<DDI_NoInternalMethod>Не найден внутренний метод растеризации движка. Версия движка может быть несовместима.</DDI_NoInternalMethod>
+	<!-- EN: Black outline width (pixels, 0 = none) -->
+	<DDI_OutlineWidthLabel>Ширина чёрной обводки (в пикселях, 0 = нет)</DDI_OutlineWidthLabel>
+	<!-- EN: Peak hold time (seconds) -->
+	<DDI_PopHoldTime>Время удержания пика (в секундах)</DDI_PopHoldTime>
+	<!-- EN: Scale multiplier per consecutive hit -->
+	<DDI_PopScaleIncrement>Множитель масштаба за последовательное попадание</DDI_PopScaleIncrement>
+	<!-- EN: Time to shrink back to 1x (seconds) -->
+	<DDI_PopShrinkTime>Время возврата к 1x (в секундах)</DDI_PopShrinkTime>
+	<!-- EN: Calm -->
+	<DDI_PresetCalm>Спокойный</DDI_PresetCalm>
+	<!-- EN: Dynamic -->
+	<DDI_PresetDynamic>Динамичный</DDI_PresetDynamic>
+	<!-- EN: Gentle -->
+	<DDI_PresetGentle>Нежный</DDI_PresetGentle>
+	<!-- EN: Effect presets (click to override current settings) -->
+	<DDI_PresetLabel>Пресеты эффектов (клик переопределяет текущие настройки)</DDI_PresetLabel>
+	<!-- EN: Wild -->
+	<DDI_PresetWild>Дикий</DDI_PresetWild>
+	<!-- EN: Random offset on spawn (text size multiplier) -->
+	<DDI_RandomOffsetOnSpawn>Случайное смещение при появлении (множитель размера текста)</DDI_RandomOffsetOnSpawn>
+	<!-- EN: Could not rasterize the glyph for digit {0}. -->
+	<DDI_RasterizeGlyphFailed>Не удалось растеризовать глиф цифры {0}.</DDI_RasterizeGlyphFailed>
+	<!-- EN: Failed to render digit {0}: {1} -->
+	<DDI_RenderFailed>Не удалось отрисовать цифру {0}: {1}</DDI_RenderFailed>
+	<!-- EN: Aggregation / repeat window (seconds) -->
+	<DDI_RepeatWindow>Окно агрегации / повтора (в секундах)</DDI_RepeatWindow>
+	<!-- EN: Reset to defaults -->
+	<DDI_ResetDefaults>Сбросить по умолчанию</DDI_ResetDefaults>
+	<!-- EN: Digits follow map zoom -->
+	<DDI_ScaleWithZoom>Цифры следуют зуму карты</DDI_ScaleWithZoom>
+	<!-- EN: When enabled, damage numbers are drawn in world space and scale with the map when you zoom in or out (like vanilla motes). When disabled, they keep a fixed pixel size. -->
+	<DDI_ScaleWithZoom_Desc>Когда включено, цифры урона рисуются в мировом пространстве и масштабируются с картой при зуме (как ванильные моты). Когда выключено, сохраняют фиксированный пиксельный размер.</DDI_ScaleWithZoom_Desc>
+	<!-- EN: — Drift Effect — -->
+	<DDI_SectionDrift>— Эффект дрейфа —</DDI_SectionDrift>
+	<!-- EN: — Hit Pop — -->
+	<DDI_SectionPop>— Всплеск попадания —</DDI_SectionPop>
+	<!-- EN: — Timing — -->
+	<DDI_SectionTiming>— Тайминг —</DDI_SectionTiming>
+	<!-- EN: Open intro tips -->
+	<DDI_SettingOpenIntroTips>Открыть вступительные подсказки</DDI_SettingOpenIntroTips>
+	<!-- EN: Open welcome window -->
+	<DDI_SettingOpenWelcome>Открыть окно приветствия</DDI_SettingOpenWelcome>
+	<!-- EN: Show intro tips when entering the game -->
+	<DDI_SettingShowIntroTips>Показывать вступительные подсказки при входе в игру</DDI_SettingShowIntroTips>
+	<!-- EN: Show the welcome window when entering the game -->
+	<DDI_SettingShowWelcome>Показывать окно приветствия при входе в игру</DDI_SettingShowWelcome>
+	<!-- EN: Shield broken -->
+	<DDI_ShieldBroken>Щит сломан</DDI_ShieldBroken>
+	<!-- EN: Show damage on buildings -->
+	<DDI_ShowBuildings>Показывать урон на зданиях</DDI_ShowBuildings>
+	<!-- EN: Show 0 on melee dodge -->
+	<DDI_ShowDodgeZero>Показывать 0 при уклонении в ближнем бою</DDI_ShowDodgeZero>
+	<!-- EN: Show damage while mining/digging -->
+	<DDI_ShowMiningDamage>Показывать урон при добыче/копке</DDI_ShowMiningDamage>
+	<!-- EN: Show 0 on melee miss -->
+	<DDI_ShowMissZero>Показывать 0 при промахе в ближнем бою</DDI_ShowMissZero>
+	<!-- EN: Show damage on non-player units -->
+	<DDI_ShowNonPlayerPawns>Показывать урон на неигровых юнитах</DDI_ShowNonPlayerPawns>
+	<!-- EN: Show damage on other objects -->
+	<DDI_ShowOther>Показывать урон на других объектах</DDI_ShowOther>
+	<!-- EN: Show damage on player units -->
+	<DDI_ShowPlayerPawns>Показывать урон на юнитах игрока</DDI_ShowPlayerPawns>
+	<!-- EN: Show shield-break notification -->
+	<DDI_ShowShieldBreakText>Показывать уведомление о поломке щита</DDI_ShowShieldBreakText>
+	<!-- EN: Shield numbers show actual energy lost (off = raw damage) -->
+	<DDI_ShowShieldEnergyLost>Цифры щита показывают фактическую потерянную энергию (выкл. = сырой урон)</DDI_ShowShieldEnergyLost>
+	<!-- EN: Spawn random offset amount (multiplier of text size) -->
+	<DDI_SpawnRandomOffsetScale>Величина случайного смещения при появлении (множитель размера текста)</DDI_SpawnRandomOffsetScale>
+	<!-- EN: Appearance -->
+	<DDI_TabAppearance>Внешний вид</DDI_TabAppearance>
+	<!-- EN: Effects -->
+	<DDI_TabEffects>Эффекты</DDI_TabEffects>
+	<!-- EN: Display Filter -->
+	<DDI_TabFilter>Фильтр отображения</DDI_TabFilter>
+	<!-- EN: Font -->
+	<DDI_TabFont>Шрифт</DDI_TabFont>
+	<!-- EN: Text opacity -->
+	<DDI_TextOpacity>Непрозрачность текста</DDI_TextOpacity>
+	<!-- EN: Trim erroneous border -->
+	<DDI_TrimBorderLabel>Обрезать ошибочную границу</DDI_TrimBorderLabel>
+	<!-- EN: Version -->
+	<DDI_UpdateNotice_VersionPrefix>Версия</DDI_UpdateNotice_VersionPrefix>
+	<!-- EN: Load custom font -->
+	<DDI_UseCustomFont>Загрузить пользовательский шрифт</DDI_UseCustomFont>
+	<!-- EN: Load the custom 0-9 digit textures you generate on this page. A game restart is required for this to take effect. -->
+	<DDI_UseCustomFontTooltip>Загрузить сгенерированные на этой странице пользовательские текстуры цифр 0-9. Требуется перезапуск игры.</DDI_UseCustomFontTooltip>
+	<!-- EN: Exponential tiering (powers of 2) -->
+	<DDI_UseExponentialColors>Экспоненциальное деление на уровни (степени двойки)</DDI_UseExponentialColors>
+	<!-- EN: Use a separate color for per-hit flying numbers -->
+	<DDI_UseFlyingNumberColor>Использовать отдельный цвет для летящих цифр за попадание</DDI_UseFlyingNumberColor>
+	<!-- EN: When enabled, per-hit flying numbers always use the color set below. When disabled, they follow the coloring mode above. -->
+	<DDI_UseFlyingNumberColor_Desc>Когда включено, летящие цифры за попадание всегда используют цвет ниже. Когда выключено, следуют режиму окраски выше.</DDI_UseFlyingNumberColor_Desc>
+	<!-- EN: C7 -->
+	<DDI_ValueTier_Cyan>C7</DDI_ValueTier_Cyan>
+	<!-- EN: C6 -->
+	<DDI_ValueTier_LightBlue>C6</DDI_ValueTier_LightBlue>
+	<!-- EN: C5 -->
+	<DDI_ValueTier_LightPurple>C5</DDI_ValueTier_LightPurple>
+	<!-- EN: C3 -->
+	<DDI_ValueTier_Orange>C3</DDI_ValueTier_Orange>
+	<!-- EN: C4 -->
+	<DDI_ValueTier_Red>C4</DDI_ValueTier_Red>
+	<!-- EN: C1 -->
+	<DDI_ValueTier_White>C1</DDI_ValueTier_White>
+	<!-- EN: C2 -->
+	<DDI_ValueTier_Yellow>C2</DDI_ValueTier_Yellow>
+	<!-- EN: You can adjust many features in the mod settings. If you want to change how the damage indicators look or behave, open the mod settings or leave a suggestion on the Steam Workshop! -->
+	<DDI_WelcomeBody>Многие функции можно настроить в настройках мода. Если хотите изменить вид или поведение индикаторов урона, откройте настройки мода или оставьте предложение в Steam Workshop!</DDI_WelcomeBody>
+	<!-- EN: Don't show again -->
+	<DDI_WelcomeDismiss>Больше не показывать</DDI_WelcomeDismiss>
+	<!-- EN: Open mod settings -->
+	<DDI_WelcomeOpenSettings>Открыть настройки мода</DDI_WelcomeOpenSettings>
+	<!-- EN: Welcome to Dream's Damage Indicators! -->
+	<DDI_WelcomeTitle>Добро пожаловать в Dream's Damage Indicators!</DDI_WelcomeTitle>
+	<!-- EN: Plain white mode digit color -->
+	<DDI_WhiteModeColor>Цвет цифр в обычном белом режиме</DDI_WhiteModeColor>
+</LanguageData>

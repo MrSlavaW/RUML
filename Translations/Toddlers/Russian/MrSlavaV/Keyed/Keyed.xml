@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: All Babywear Neolithic -->
+	<ApparelSettingLabelAllTribal>Вся детская одежда неолитическая</ApparelSettingLabelAllTribal>
+	<!-- EN: Babies Wear Child Apparel -->
+	<ApparelSettingLabelAnyChildApparel>Младенцы носят детскую одежду</ApparelSettingLabelAnyChildApparel>
+	<!-- EN: Default -->
+	<ApparelSettingLabelBabyTribalwear>По умолчанию</ApparelSettingLabelBabyTribalwear>
+	<!-- EN: No Babywear -->
+	<ApparelSettingLabelNoBabyApparel>Без детской одежды</ApparelSettingLabelNoBabyApparel>
+	<!-- EN: No Neolithic Babywear -->
+	<ApparelSettingLabelNoTribal>Без неолитической детской одежды</ApparelSettingLabelNoTribal>
+	<!-- EN: Baby clothes including onesies require no tech. -->
+	<ApparelSettingTooltipAllTribal>Детская одежда включая боди не требует технологий.</ApparelSettingTooltipAllTribal>
+	<!-- EN: Babies can wear any apparel children can. -->
+	<ApparelSettingTooltipAnyChildApparel>Младенцы могут носить любую одежду, которую могут дети.</ApparelSettingTooltipAnyChildApparel>
+	<!-- EN: Baby tribalwear for tribals, onesies for medieval and up. -->
+	<ApparelSettingTooltipBabyTribalwear>Племенная детская одежда для племён, боди для средневековья и выше.</ApparelSettingTooltipBabyTribalwear>
+	<!-- EN: Babies and toddlers must go naked. -->
+	<ApparelSettingTooltipNoBabyApparel>Младенцы и малыши должны ходить голыми.</ApparelSettingTooltipNoBabyApparel>
+	<!-- EN: Onesies are a medieval tech. Tribal babies go naked. -->
+	<ApparelSettingTooltipNoTribal>Боди — средневековая технология. Племенные младенцы ходят голыми.</ApparelSettingTooltipNoTribal>
+	<!-- EN: Dress {0_labelShort} -->
+	<DressBaby>Одеть {0_labelShort}</DressBaby>
+	<!-- EN: climbing out of crib. -->
+	<JobStringClimbingOutOfCrib>вылезает из кроватки.</JobStringClimbingOutOfCrib>
+	<!-- EN: wiggling. -->
+	<JobStringWiggling>ёрзает.</JobStringWiggling>
+	<!-- EN: Let {0_labelShort} out of crib -->
+	<LetOutOfCrib>Выпустить {0_labelShort} из кроватки</LetOutOfCrib>
+	<!-- EN: {PAWN_nameFull} is ready to start exploring the world. {PAWN_pronoun} can't work yet, but {PAWN_pronoun} needs less adult attention and over time {PAWN_pronoun} will become more mobile and more capable of attending to {PAWN_possessive} own needs. -->
+	<LetterTextBecameToddler>{PAWN_nameFull} готов начать исследовать мир. {PAWN_pronoun} ещё не может работать, но {PAWN_pronoun} нужно меньше взрослого внимания, и со временем {PAWN_pronoun} станет подвижнее и способнее удовлетворять {PAWN_possessive} собственные нужды.</LetterTextBecameToddler>
+	<!-- EN: {PAWN_labelShort} is ready to take {PAWN_possessive} first steps. {PAWN_pronoun} can now open doors and escape from {PAWN_possessive} crib. -->
+	<LetterTextFirstSteps>{PAWN_labelShort} готов сделать {PAWN_possessive} первые шаги. {PAWN_pronoun} теперь может открывать двери и сбегать из {PAWN_possessive} кроватки.</LetterTextFirstSteps>
+	<!-- EN: {PAWN_labelShort} became a toddler -->
+	<LetterTitleBecameToddler>{PAWN_labelShort} стал малышом</LetterTitleBecameToddler>
+	<!-- EN: First Steps -->
+	<LetterTitleFirstSteps>Первые шаги</LetterTitleFirstSteps>
+	<!-- EN: Loneliness -->
+	<Loneliness>Одиночество</Loneliness>
+	<!-- EN: {BABY_labelShort} is already in the best available location. -->
+	<MessageBabySafetyAlreadyBestLocation>{BABY_labelShort} уже в лучшем доступном месте.</MessageBabySafetyAlreadyBestLocation>
+	<!-- EN: {ADULT_labelShort} is putting {BABY_labelShort} down. -->
+	<MessageBabySafetyHeld>{ADULT_labelShort} кладёт {BABY_labelShort} вниз.</MessageBabySafetyHeld>
+	<!-- EN: {ADULT_labelShort} is moving {BABY_labelShort} to a medical bed. -->
+	<MessageBabySafetyMedical>{ADULT_labelShort} переносит {BABY_labelShort} на медицинскую кровать.</MessageBabySafetyMedical>
+	<!-- EN: {ADULT_labelShort} is moving {BABY_labelShort} back to {BABY_possessive} allowed zone. -->
+	<MessageBabySafetyOutsideZone>{ADULT_labelShort} возвращает {BABY_labelShort} в {BABY_possessive} разрешённую зону.</MessageBabySafetyOutsideZone>
+	<!-- EN: {ADULT_labelShort} is putting {BABY_labelShort} to bed. -->
+	<MessageBabySafetyReturnToBed>{ADULT_labelShort} укладывает {BABY_labelShort} в кровать.</MessageBabySafetyReturnToBed>
+	<!-- EN: {ADULT_labelShort} is moving {BABY_labelShort} away from dangeous temperature. -->
+	<MessageBabySafetyTemperatureDanger>{ADULT_labelShort} уносит {BABY_labelShort} от опасной температуры.</MessageBabySafetyTemperatureDanger>
+	<!-- EN: {ADULT_labelShort} is moving {BABY_labelShort} to a safer temperature. -->
+	<MessageBabySafetyTemperatureNonUrgent>{ADULT_labelShort} переносит {BABY_labelShort} в более безопасную температуру.</MessageBabySafetyTemperatureNonUrgent>
+	<!-- EN: {ADULT_labelShort} is trying to move {BABY_labelShort} for an unknown reason. -->
+	<MesssageBabySafetyUnknown>{ADULT_labelShort} пытается переместить {BABY_labelShort} по неизвестной причине.</MesssageBabySafetyUnknown>
+	<!-- EN: All -->
+	<MoveMessageSettingLabelAll>Все</MoveMessageSettingLabelAll>
+	<!-- EN: Danger only -->
+	<MoveMessageSettingLabelDanger>Только опасность</MoveMessageSettingLabelDanger>
+	<!-- EN: Danger/Unknown -->
+	<MoveMessageSettingLabelDangerAndUnknown>Опасность/неизвестно</MoveMessageSettingLabelDangerAndUnknown>
+	<!-- EN: Baby move feedback -->
+	<MoveMessageSettingLabelMain>Обратная связь о перемещениях младенцев</MoveMessageSettingLabelMain>
+	<!-- EN: None -->
+	<MoveMessageSettingLabelNone>Нет</MoveMessageSettingLabelNone>
+	<!-- EN: Unknown only -->
+	<MoveMessageSettingLabelUnknown>Только неизвестно</MoveMessageSettingLabelUnknown>
+	<!-- EN: Receive messages whenever an adult decides to move a baby or return them to their bed. -->
+	<MoveMessageSettingTooltipAll>Получать сообщения всякий раз, когда взрослый решает переместить младенца или вернуть его в кровать.</MoveMessageSettingTooltipAll>
+	<!-- EN: Receive messages when adults move babies for medical or temperature reasons. -->
+	<MoveMessageSettingTooltipDanger>Получать сообщения, когда взрослые перемещают младенцев по медицинским или температурным причинам.</MoveMessageSettingTooltipDanger>
+	<!-- EN: Receive messages when adults move babies for medical or temperature reasons, and when the AI is unsure why it's moving the baby. (It helps the developer out if you report these instances.) -->
+	<MoveMessageSettingTooltipDangerAndUnknown>Получать сообщения, когда взрослые перемещают младенцев по медицинским или температурным причинам, и когда AI не уверен, почему перемещает младенца. (Это помогает разработчику, если вы сообщите о таких случаях.)</MoveMessageSettingTooltipDangerAndUnknown>
+	<!-- EN: Never receive messages about adults deciding to move babies -->
+	<MoveMessageSettingTooltipNone>Никогда не получать сообщения о взрослых, решающих переместить младенцев</MoveMessageSettingTooltipNone>
+	<!-- EN: Receive messages when adults move babies and the AI isn't sure why. (It helps the developer out if you report these instances.) -->
+	<MoveMessageSettingTooltipUnknown>Получать сообщения, когда взрослые перемещают младенцев, а AI не уверен почему. (Это помогает разработчику, если вы сообщите о таких случаях.)</MoveMessageSettingTooltipUnknown>
+	<!-- EN: Toddlers can entertain themselves for a while, but without regular attention they become lonely and unable to fulfil their own need for play. -->
+	<NeedTipStringPlay>Малыши могут сами себя развлекать некоторое время, но без регулярного внимания становятся одиноки и неспособны удовлетворить собственную потребность в игре.</NeedTipStringPlay>
+	<!-- EN: No crib -->
+	<NoCrib>Нет кроватки</NoCrib>
+	<!-- EN: Not old enough to dress self -->
+	<NotOldEnoughToDressSelf>Недостаточно взрослый, чтобы одеваться самому</NotOldEnoughToDressSelf>
+	<!-- EN: Not old enough to feed self -->
+	<NotOldEnoughToFeedSelf>Недостаточно взрослый, чтобы кормиться самому</NotOldEnoughToFeedSelf>
+	<!-- EN: Put {0_labelShort} in crib -->
+	<PutInCrib>Положить {0_labelShort} в кроватку</PutInCrib>
+	<!-- EN: Baby talk for toddlers -->
+	<SettingLabelBabyTalk>Лепет малышей</SettingLabelBabyTalk>
+	<!-- EN: Can draft toddlers -->
+	<SettingLabelCanDraftToddlers>Можно призывать малышей</SettingLabelCanDraftToddlers>
+	<!-- EN: Pawns care about babies' Sleep schedue -->
+	<SettingLabelCareAboutBedtime>Пешки заботятся о графике сна младенцев</SettingLabelCareAboutBedtime>
+	<!-- EN: Pawns care about babies sleeping on floor -->
+	<SettingLabelCareAboutFloorSleep>Пешки заботятся о младенцах, спящих на полу</SettingLabelCareAboutFloorSleep>
+	<!-- EN: Custom renderer -->
+	<SettingLabelCustomRenderer>Пользовательский рендерер</SettingLabelCustomRenderer>
+	<!-- EN: DEBUG: Baby safety logging -->
+	<SettingLabelDebugBabySafety>ОТЛАДКА: лог безопасности младенцев</SettingLabelDebugBabySafety>
+	<!-- EN: Pawns feed toddlers who could feed themselves -->
+	<SettingLabelFeedCapableToddlers>Пешки кормят малышей, способных кормиться самим</SettingLabelFeedCapableToddlers>
+	<!-- EN: Feeding makes mess -->
+	<SettingLabelFeedingMakesMess>Кормление создаёт беспорядок</SettingLabelFeedingMakesMess>
+	<!-- EN: Loneliness gain rate factor -->
+	<SettingLabelLonelinessFactor>Фактор скорости накопления одиночества</SettingLabelLonelinessFactor>
+	<!-- EN: Mood impact of '{0}' -->
+	<SettingLabelMoodImpact>Влияние '{0}' на настроение</SettingLabelMoodImpact>
+	<!-- EN: Play need fall factor -->
+	<SettingLabelPlayFallFactor>Фактор падения потребности в игре</SettingLabelPlayFallFactor>
+	<!-- EN: Time to fully learn (as a % of the toddler lifestage) -->
+	<SettingLabelTimeToLearn>Время полного обучения (как % стадии малыша)</SettingLabelTimeToLearn>
+	<!-- EN: Whether toddler thoughts should be translated to "goo goo ba gee". -->
+	<SettingTooltipBabyTalk>Переводить ли мысли малышей в «гу-гу ба-ги».</SettingTooltipBabyTalk>
+	<!-- EN: Toddlers remain incapable of violence, but with this setting on they can be drafted and given orders. -->
+	<SettingTooltipCanDraftToddlers>Малыши остаются неспособны к насилию, но с этой настройкой их можно призывать и давать приказы.</SettingTooltipCanDraftToddlers>
+	<!-- EN: Pawns will return babies/toddlers to their cribs when they're scheduled to Sleep. -->
+	<SettingTooltipCareAboutBedtime>Пешки будут возвращать младенцев/малышей в кроватки, когда им положено спать.</SettingTooltipCareAboutBedtime>
+	<!-- EN: Pawns will return babies/toddlers to their cribs if they notice them sleeping on the floor. -->
+	<SettingTooltipCareAboutFloorSleep>Пешки будут возвращать младенцев/малышей в кроватки, если заметят их спящими на полу.</SettingTooltipCareAboutFloorSleep>
+	<!-- EN: Custom (minor) animations for crawling babies, wiggling, wobbling, etc. Turn off if you are having a compatibility issue with other mods that affect rendering. -->
+	<SettingTooltipCustomRenderer>Пользовательские (небольшие) анимации для ползающих младенцев, ёрзания, шатания и т.д. Выключите при проблемах совместимости с другими модами, влияющими на рендер.</SettingTooltipCustomRenderer>
+	<!-- EN: Enable writing to log all the debug info for adults trying to "take baby to safety". Be warned, this will dump vast quantities of text into your log. Only turn on if you really need it. -->
+	<SettingTooltipDebugBabySafety>Включить запись в лог всей отладочной информации о взрослых, пытающихся «унести младенца в безопасность». Учтите, это вывалит огромное количество текста в ваш лог. Включайте только если действительно нужно.</SettingTooltipDebugBabySafety>
+	<!-- EN: Pawns will feed toddlers even if they are able to feed themselves. -->
+	<SettingTooltipFeedCapableToddlers>Пешки будут кормить малышей, даже если те способны кормиться сами.</SettingTooltipFeedCapableToddlers>
+	<!-- EN: Toddlers feeding themselves or being fed makes mess (less in the latter case). -->
+	<SettingTooltipFeedingMakesMess>Малыши, кормящиеся сами или которых кормят, создают беспорядок (меньше во втором случае).</SettingTooltipFeedingMakesMess>
+	<!-- EN: Controls how often toddlers need adult attention. Turn it up for more attention needed and down for less. -->
+	<SettingTooltipLonelinessFactor>Управляет тем, как часто малышам нужно взрослое внимание. Поднимите для большей нужды во внимании и опустите для меньшей.</SettingTooltipLonelinessFactor>
+	<!-- EN: How fast the Play need falls -->
+	<SettingTooltipPlayFallFactor>Как быстро падает потребность в игре</SettingTooltipPlayFallFactor>
+	<!-- EN: Playing in the dirt -->
+	<StatsReport_BabyHygiene_DirtyPlayOffset>Игра в грязи</StatsReport_BabyHygiene_DirtyPlayOffset>
+	<!-- EN: walking -->
+	<walking>ходьба</walking>
+</LanguageData>

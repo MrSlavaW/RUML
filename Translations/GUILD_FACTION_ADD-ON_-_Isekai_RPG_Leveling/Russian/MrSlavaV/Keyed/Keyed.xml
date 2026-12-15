@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Not now -->
+	<GuildFaction_AddMissingFaction_Cancel>Не сейчас</GuildFaction_AddMissingFaction_Cancel>
+	<!-- EN: Spawn the Guild -->
+	<GuildFaction_AddMissingFaction_Confirm>Заспавнить Гильдию</GuildFaction_AddMissingFaction_Confirm>
+	<!-- EN: The Guild Faction add-on is loaded, but the Adventurers' Guild doesn't exist in this world — likely because the mod was installed after the world was generated.  Spawn the Guild now? This will create the Guild Hall settlement, generate the 40-pawn roster (Arthur, Magnus, and the rest), and place the Guild Hall on a random temperate tile.  You can decline and add it later by reloading. -->
+	<GuildFaction_AddMissingFaction_Desc>Аддон фракции Гильдии загружен, но Гильдии искателей приключений не существует в этом мире — вероятно, мод был установлен после генерации мира.  Заспавнить Гильдию сейчас? Это создаст поселение Зал Гильдии, сгенерирует состав из 40 пешек (Артур, Магнус и остальные) и поместит Зал Гильдии на случайной умеренной клетке.  Можно отказаться и добавить позже перезагрузкой.</GuildFaction_AddMissingFaction_Desc>
+	<!-- EN: Adventurers' Guild is missing -->
+	<GuildFaction_AddMissingFaction_Title>Отсутствует Гильдия искателей приключений</GuildFaction_AddMissingFaction_Title>
+	<!-- EN: adventurers' guild -->
+	<GuildFaction_AdventurersGuild.label>гильдия искателей приключений</GuildFaction_AdventurersGuild.label>
+	<!-- EN: Arthur Excalibur, the legendary SSS-rank hero of the Adventurer's Guild, has been spotted nearby. His presence alone is said to shift the tide of any battle — approach with caution. -->
+	<GuildFaction_ArthurSighted_Desc>Arthur Excalibur, легендарный герой ранга SSS Гильдии искателей приключений, был замечен поблизости. Говорят, одного его присутствия достаточно, чтобы переломить ход любой битвы, — приближайтесь осторожно.</GuildFaction_ArthurSighted_Desc>
+	<!-- EN: Hero Sighted: Arthur Excalibur -->
+	<GuildFaction_ArthurSighted_Title>Герой замечен: Arthur Excalibur</GuildFaction_ArthurSighted_Title>
+	<!-- EN: The Adventurers' Guild is hostile to your colony — they no longer post contracts for you. -->
+	<GuildFaction_Board_GuildHostile>Гильдия искателей приключений враждебна вашей колонии — она больше не публикует для вас контракты.</GuildFaction_Board_GuildHostile>
+	<!-- EN: The Adventurers' Guild does not exist in this world, so the board carries no contracts. -->
+	<GuildFaction_Board_NoGuild>Гильдии искателей приключений не существует в этом мире, поэтому доска не несёт контрактов.</GuildFaction_Board_NoGuild>
+	<!-- EN: Failed to spawn the Adventurers' Guild — see log for details. -->
+	<GuildFaction_FactionAddFailed>Не удалось заспавнить Гильдию искателей приключений — подробности в логе.</GuildFaction_FactionAddFailed>
+	<!-- EN: The Adventurers' Guild has arrived in your world. -->
+	<GuildFaction_FactionAdded>Гильдия искателей приключений прибыла в ваш мир.</GuildFaction_FactionAdded>
+	<!-- EN: &lt;color=#FF4444&gt;━━━ HERO HARMED ━━━&lt;/color&gt;  &lt;color=#FF8888&gt;{0}&lt;/color&gt; has been wounded under your roof. By Guild custom, no harm should ever befall a hero in the home of an ally.  The hero and his party leave the map. Your standing with the Guild has suffered greatly.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<GuildFaction_HeroVisit_Attacked_Desc>&lt;color=#FF4444&gt;━━━ ГЕРОЮ НАВРЕЖДЕНО ━━━&lt;/color&gt;  &lt;color=#FF8888&gt;{0}&lt;/color&gt; был ранен под вашей крышей. По обычаю Гильдии в доме союзника герою никогда не должен причиняться вред.  Герой и его партия покидают карту. Ваше положение у Гильдии сильно пострадало.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt;</GuildFaction_HeroVisit_Attacked_Desc>
+	<!-- EN: The Hero Was Attacked -->
+	<GuildFaction_HeroVisit_Attacked_Title>На Героя напали</GuildFaction_HeroVisit_Attacked_Title>
+	<!-- EN: &lt;color=#FFD700&gt;Status:&lt;/color&gt; The Hero &lt;color=#FFD700&gt;{0}&lt;/color&gt; is staying at your colony. Time remaining: &lt;color=#88FF88&gt;{1}&lt;/color&gt;. -->
+	<GuildFaction_HeroVisit_DescPart_Active>&lt;color=#FFD700&gt;Статус:&lt;/color&gt; Герой &lt;color=#FFD700&gt;{0}&lt;/color&gt; останавливается в вашей колонии. Осталось времени: &lt;color=#88FF88&gt;{1}&lt;/color&gt;.</GuildFaction_HeroVisit_DescPart_Active>
+	<!-- EN: &lt;color=#FFD700&gt;Status:&lt;/color&gt; Awaiting acceptance — the Hero and his three companions are ready to travel to your colony. -->
+	<GuildFaction_HeroVisit_DescPart_Pending>&lt;color=#FFD700&gt;Статус:&lt;/color&gt; Ожидается принятие — Герой и его три спутника готовы отправиться в вашу колонию.</GuildFaction_HeroVisit_DescPart_Pending>
+	<!-- EN: &lt;color=#888888&gt;Visit resolved.&lt;/color&gt; -->
+	<GuildFaction_HeroVisit_DescPart_Resolved>&lt;color=#888888&gt;Визит разрешён.&lt;/color&gt;</GuildFaction_HeroVisit_DescPart_Resolved>
+	<!-- EN: &lt;color=#FF0000&gt;━━━ THE HERO IS DEAD ━━━&lt;/color&gt;  &lt;color=#FF0000&gt;{0}&lt;/color&gt; lies dead at your colony.  The Adventurer's Guild swears blood vengeance. Every chapter house will know your name by sunrise. The Guild has declared &lt;color=#FF0000&gt;permanent war&lt;/color&gt; on your colony.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<GuildFaction_HeroVisit_Killed_Desc>&lt;color=#FF0000&gt;━━━ ГЕРОЙ МЁРТВ ━━━&lt;/color&gt;  &lt;color=#FF0000&gt;{0}&lt;/color&gt; лежит мёртвым в вашей колонии.  Гильдия искателей приключений клянётся в кровной мести. Каждое отделение будет знать ваше имя к рассвету. Гильдия объявила &lt;color=#FF0000&gt;постоянную войну&lt;/color&gt; вашей колонии.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt;</GuildFaction_HeroVisit_Killed_Desc>
+	<!-- EN: THE HERO HAS FALLEN -->
+	<GuildFaction_HeroVisit_Killed_Title>ГЕРОЙ ПАЛ</GuildFaction_HeroVisit_Killed_Title>
+	<!-- EN: &lt;color=#FFAA66&gt;━━━ VISIT CUT SHORT ━━━&lt;/color&gt;  &lt;color=#FFAA66&gt;{0}&lt;/color&gt; and his companions left your settlement before their stay was over.  The Guild takes no offence — but with the visit unfinished, there is no reward to collect.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<GuildFaction_HeroVisit_LeftEarly_Desc>&lt;color=#FFAA66&gt;━━━ ВИЗИТ ПРЕРВАН ━━━&lt;/color&gt;  &lt;color=#FFAA66&gt;{0}&lt;/color&gt; и его спутники покинули ваше поселение до конца пребывания.  Гильдия не обижается — но при незавершённом визите вознаграждения нет.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt;</GuildFaction_HeroVisit_LeftEarly_Desc>
+	<!-- EN: The Hero's Party Departed Early -->
+	<GuildFaction_HeroVisit_LeftEarly_Title>Партия Героя уехала раньше</GuildFaction_HeroVisit_LeftEarly_Title>
+	<!-- EN: &lt;color=#FF8888&gt;━━━ HERO DEPARTS EARLY ━━━&lt;/color&gt;  &lt;color=#FF8888&gt;{0}&lt;/color&gt; can no longer abide the conditions of his stay. The food, the lodging, the squalor — whatever the cause, his patience is at an end.  He gathers his companions and leaves the map without another word. Your standing with the Guild has dropped.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<GuildFaction_HeroVisit_MoodFail_Desc>&lt;color=#FF8888&gt;━━━ ГЕРОЙ УХОДИТ РАНЬШЕ ━━━&lt;/color&gt;  &lt;color=#FF8888&gt;{0}&lt;/color&gt; больше не может терпеть условия пребывания. Еда, жильё, грязь — каковы бы ни были причины, его терпение закончилось.  Он собирает спутников и уходит с карты без слова. Ваше положение у Гильдии упало.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt;</GuildFaction_HeroVisit_MoodFail_Desc>
+	<!-- EN: The Hero Leaves in Disgust -->
+	<GuildFaction_HeroVisit_MoodFail_Title>Герой уходит с отвращением</GuildFaction_HeroVisit_MoodFail_Title>
+	<!-- EN: No suitable settlement was available to host the Hero's visit. -->
+	<GuildFaction_HeroVisit_NoMap_Desc>Не было доступно подходящего поселения для Визита Героя.</GuildFaction_HeroVisit_NoMap_Desc>
+	<!-- EN: Hero's Visit Cancelled -->
+	<GuildFaction_HeroVisit_NoMap_Title>Визит Героя отменён</GuildFaction_HeroVisit_NoMap_Title>
+	<!-- EN: Offer expires in -->
+	<GuildFaction_HeroVisit_OfferExpiry>Предложение истекает через</GuildFaction_HeroVisit_OfferExpiry>
+	<!-- EN: If not accepted before this timer runs out, the Hero's party will postpone their visit. -->
+	<GuildFaction_HeroVisit_OfferExpiry_Tip>Если не принять до истечения этого таймера, партия Героя отложит свой визит.</GuildFaction_HeroVisit_OfferExpiry_Tip>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ HERO'S COURIER ━━━&lt;/color&gt;  &lt;color=#FFD700&gt;Arthur Excalibur&lt;/color&gt;, the SSS-rank hero of the Adventurer's Guild, asks to spend three days at your colony as your honored guest, accompanied by the Guild Master and two of his S-rank companions.  Keep him content for the duration and you will be richly rewarded. Allow him to come to harm and the Guild will not forget.  Open the quest tab to review the full briefing and accept the contract.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<GuildFaction_HeroVisit_Offer_Desc>&lt;color=#FFD700&gt;━━━ КУРЬЕР ГЕРОЯ ━━━&lt;/color&gt;  &lt;color=#FFD700&gt;Arthur Excalibur&lt;/color&gt;, герой ранга SSS Гильдии искателей приключений, просит провести три дня в вашей колонии как ваш почётный гость в сопровождении Мастера Гильдии и двух его спутников ранга S.  Держите его довольным всё время, и вы будете богато вознаграждены. Позволите нанести ему вред — Гильдия не забудет.  Откройте вкладку заданий, чтобы ознакомиться с полным брифингом и принять контракт.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt;</GuildFaction_HeroVisit_Offer_Desc>
+	<!-- EN: [Guild] The Hero Requests a Visit -->
+	<GuildFaction_HeroVisit_Offer_Title>[Гильдия] Герой просит посетить</GuildFaction_HeroVisit_Offer_Title>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ HERO'S COURIER ━━━&lt;/color&gt;  The Adventurer's Guild requests the honor of a stay at your colony.  &lt;color=#FFD700&gt;Arthur Excalibur&lt;/color&gt;, the legendary SSS-rank hero of the Guild, will travel to your settlement accompanied by three of his closest companions — the Guild Master and two of his S-rank brothers-in-arms. They wish to rest, share stories, and witness firsthand the rise of the colony their Guild now calls ally.  The visit will last &lt;color=#88FF88&gt;3 days&lt;/color&gt;. During that time: • The Hero and his party will live as &lt;color=#88FF88&gt;guests&lt;/color&gt; — they will eat your food, sleep in your beds, and walk freely. • &lt;color=#FFD700&gt;Keep the Hero in good spirits.&lt;/color&gt; If his mood collapses, he will leave in disgust. • &lt;color=#FF4444&gt;Do not raise a hand against him.&lt;/color&gt; If the Hero is harmed, the Guild will respond. • &lt;color=#FF0000&gt;Do not let him die.&lt;/color&gt; The Guild will swear blood vengeance.  If the visit ends well, the Hero will reward you generously and your standing with the Guild will rise considerably.  &lt;color=#666666&gt;— Adventurer's Guild, Office of the Hero&lt;/color&gt; -->
+	<GuildFaction_HeroVisit_QuestDesc>&lt;color=#FFD700&gt;━━━ КУРЬЕР ГЕРОЯ ━━━&lt;/color&gt;  Гильдия искателей приключений просит честь остановиться в вашей колонии.  &lt;color=#FFD700&gt;Arthur Excalibur&lt;/color&gt;, легендарный герой ранга SSS Гильдии, отправится в ваше поселение в сопровождении трёх ближайших спутников — Мастера Гильдии и двух его собратьев ранга S. Они хотят отдохнуть, поделиться историями и воочию увидеть рост колонии, которую их Гильдия теперь зовёт союзником.  Визит продлится &lt;color=#88FF88&gt;3 дня&lt;/color&gt;. В это время: • Герой и его партия будут жить как &lt;color=#88FF88&gt;гости&lt;/color&gt; — есть вашу еду, спать в ваших кроватях и свободно ходить. • &lt;color=#FFD700&gt;Держите Героя в хорошем расположении духа.&lt;/color&gt; Если его настроение упадёт, он уйдёт с отвращением. • &lt;color=#FF4444&gt;Не поднимайте на него руку.&lt;/color&gt; Если Герою навредят, Гильдия ответит. • &lt;color=#FF0000&gt;Не дайте ему умереть.&lt;/color&gt; Гильдия поклянётся в кровной мести.  Если визит закончится хорошо, Герой щедро наградит вас, и ваше положение у Гильдии значительно вырастет.  &lt;color=#666666&gt;— Adventurer's Guild, Office of the Hero&lt;/color&gt;</GuildFaction_HeroVisit_QuestDesc>
+	<!-- EN: [Guild] The Hero's Visit -->
+	<GuildFaction_HeroVisit_QuestName>[Гильдия] Визит героя</GuildFaction_HeroVisit_QuestName>
+	<!-- EN: The Hero's party could not reach your colony. The visit has been cancelled. -->
+	<GuildFaction_HeroVisit_SpawnFailed_Desc>Партия Героя не могла достичь вашей колонии. Визит отменён.</GuildFaction_HeroVisit_SpawnFailed_Desc>
+	<!-- EN: Hero's Visit Cancelled -->
+	<GuildFaction_HeroVisit_SpawnFailed_Title>Визит Героя отменён</GuildFaction_HeroVisit_SpawnFailed_Title>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ HERO'S VISIT BEGINS ━━━&lt;/color&gt;  &lt;color=#FFD700&gt;{0}&lt;/color&gt; and his three companions have arrived at the edge of your settlement. They will stay for &lt;color=#88FF88&gt;3 days&lt;/color&gt;.  Keep the Hero happy, fed, and safe. Provide guest beds, decent food, and a clean place to rest.  &lt;color=#FF8888&gt;If his mood collapses, or if he is harmed, the Guild will hear of it.&lt;/color&gt; -->
+	<GuildFaction_HeroVisit_Started_Desc>&lt;color=#FFD700&gt;━━━ ВИЗИТ ГЕРОЯ НАЧАЛСЯ ━━━&lt;/color&gt;  &lt;color=#FFD700&gt;{0}&lt;/color&gt; и его три спутника прибыли к краю вашего поселения. Они останутся на &lt;color=#88FF88&gt;3 дня&lt;/color&gt;.  Держите Героя счастливым, сытым и в безопасности. Предоставьте гостевые кровати, приличную еду и чистое место для отдыха.  &lt;color=#FF8888&gt;Если его настроение рухнет или ему навредят, Гильдия услышит об этом.&lt;/color&gt;</GuildFaction_HeroVisit_Started_Desc>
+	<!-- EN: The Hero Arrives -->
+	<GuildFaction_HeroVisit_Started_Title>Герой прибыл</GuildFaction_HeroVisit_Started_Title>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ VISIT CONCLUDED ━━━&lt;/color&gt;  The three days are over. &lt;color=#88FF88&gt;{0}&lt;/color&gt; bows to your colony before turning to leave.  "You have honored us. The Guild will remember this colony as we remember the great houses of old. Until we meet again, friends."  A heavy purse of &lt;color=#88FF88&gt;silver&lt;/color&gt; and a parting gift have been left in your care. Your standing with the Adventurer's Guild has risen considerably.  &lt;color=#666666&gt;— Adventurer's Guild, Office of the Hero&lt;/color&gt; -->
+	<GuildFaction_HeroVisit_Won_Desc>&lt;color=#FFD700&gt;━━━ ВИЗИТ ЗАВЕРШЁН ━━━&lt;/color&gt;  Три дня окончены. &lt;color=#88FF88&gt;{0}&lt;/color&gt; кланяется вашей колонии, прежде чем уйти.  «Вы оказали нам честь. Гильдия запомнит эту колонию, как мы помним великие дома древности. До новой встречи, друзья».  Тяжёлый кошель &lt;color=#88FF88&gt;серебра&lt;/color&gt; и прощальный подарок оставлены в вашей заботе. Ваше положение у Гильдии искателей приключений значительно выросло.  &lt;color=#666666&gt;— Adventurer's Guild, Office of the Hero&lt;/color&gt;</GuildFaction_HeroVisit_Won_Desc>
+	<!-- EN: The Hero Departs Satisfied -->
+	<GuildFaction_HeroVisit_Won_Title>Герой уезжает удовлетворённый</GuildFaction_HeroVisit_Won_Title>
+	<!-- EN: Accept -->
+	<GuildFaction_QuestBoard_Accept>Принять</GuildFaction_QuestBoard_Accept>
+	<!-- EN: The board is empty. Come back tomorrow. -->
+	<GuildFaction_QuestBoard_Empty>Доска пуста. Загляните завтра.</GuildFaction_QuestBoard_Empty>
+	<!-- EN: Could not post the contract — see log for details. -->
+	<GuildFaction_QuestBoard_Failed>Не удалось вывесить контракт — подробности в логе.</GuildFaction_QuestBoard_Failed>
+	<!-- EN: A bounty has been posted: bring proof of the {0}'s death and claim your reward. -->
+	<GuildFaction_QuestBoard_FlavorBounty>Объявлена награда: принесите доказательство смерти {0} и заберите вознаграждение.</GuildFaction_QuestBoard_FlavorBounty>
+	<!-- EN: Mount an expedition against a {0} that has grown bold enough to challenge seasoned adventurers. -->
+	<GuildFaction_QuestBoard_FlavorExpedition>Отправить экспедицию против {0}, ставшего достаточно дерзким, чтобы бросать вызов опытным искателям приключений.</GuildFaction_QuestBoard_FlavorExpedition>
+	<!-- EN: Track and dispatch a {0} that's been harassing trade routes near the colony. -->
+	<GuildFaction_QuestBoard_FlavorHunt>Выследить и уничтожить {0}, беспокоящего торговые маршруты у колонии.</GuildFaction_QuestBoard_FlavorHunt>
+	<!-- EN: Only the strongest may answer this contract — a {0} of legendary fame stalks the wilds. -->
+	<GuildFaction_QuestBoard_FlavorRaid>Отвечать на этот контракт могут только сильнейшие — {0} легендарной славы бродит по диким землям.</GuildFaction_QuestBoard_FlavorRaid>
+	<!-- EN: Complete quests to earn XP, silver, and enhance your reputation. -->
+	<GuildFaction_QuestBoard_Footer>Выполняйте задания, чтобы получать XP, серебро и улучшать репутацию.</GuildFaction_QuestBoard_Footer>
+	<!-- EN: Browse the contracts posted on the Adventurer's Guild quest board. Pinned listings refresh once per day. -->
+	<GuildFaction_QuestBoard_GizmoDesc>Просматривать контракты, вывешенные на доске заданий Гильдии искателей приключений. Закреплённые объявления обновляются раз в день.</GuildFaction_QuestBoard_GizmoDesc>
+	<!-- EN: Quest Board -->
+	<GuildFaction_QuestBoard_GizmoLabel>Доска заданий</GuildFaction_QuestBoard_GizmoLabel>
+	<!-- EN: Bounty -->
+	<GuildFaction_QuestBoard_KindBounty>Награда</GuildFaction_QuestBoard_KindBounty>
+	<!-- EN: Expedition -->
+	<GuildFaction_QuestBoard_KindExpedition>Экспедиция</GuildFaction_QuestBoard_KindExpedition>
+	<!-- EN: Hunt -->
+	<GuildFaction_QuestBoard_KindHunt>Охота</GuildFaction_QuestBoard_KindHunt>
+	<!-- EN: The contract target is no longer available. -->
+	<GuildFaction_QuestBoard_KindMissing>Цель контракта больше недоступна.</GuildFaction_QuestBoard_KindMissing>
+	<!-- EN: Raid -->
+	<GuildFaction_QuestBoard_KindRaid>Рейд</GuildFaction_QuestBoard_KindRaid>
+	<!-- EN: No suitable settlement was found to host the quest. -->
+	<GuildFaction_QuestBoard_NoMap>Не найдено подходящего поселения для задания.</GuildFaction_QuestBoard_NoMap>
+	<!-- EN: {0} ({1}-Rank) has been posted to your quest log. -->
+	<GuildFaction_QuestBoard_Posted>{0} (Ранг {1}) вывешено в ваш журнал заданий.</GuildFaction_QuestBoard_Posted>
+	<!-- EN: Reward: -->
+	<GuildFaction_QuestBoard_Reward>Вознаграждение:</GuildFaction_QuestBoard_Reward>
+	<!-- EN: {0} silver -->
+	<GuildFaction_QuestBoard_RewardSilver>{0} серебра</GuildFaction_QuestBoard_RewardSilver>
+	<!-- EN: {0} XP -->
+	<GuildFaction_QuestBoard_RewardXP>{0} XP</GuildFaction_QuestBoard_RewardXP>
+	<!-- EN: Reward: {0} XP, {1} silver -->
+	<GuildFaction_QuestBoard_RowReward>Вознаграждение: {0} XP, {1} серебра</GuildFaction_QuestBoard_RowReward>
+	<!-- EN: {0} — {1}-Rank {2} -->
+	<GuildFaction_QuestBoard_RowTitle>{0} — Ранг {1}: {2}</GuildFaction_QuestBoard_RowTitle>
+	<!-- EN: Listings refresh in approximately &lt;color=#E9B14C&gt;{0} hours&lt;/color&gt;. -->
+	<GuildFaction_QuestBoard_Subtitle>Объявления обновятся примерно через &lt;color=#E9B14C&gt;{0} часов&lt;/color&gt;.</GuildFaction_QuestBoard_Subtitle>
+	<!-- EN: Adventurer's Guild — Quest Board -->
+	<GuildFaction_QuestBoard_Title>Adventurer's Guild — Доска заданий</GuildFaction_QuestBoard_Title>
+	<!-- EN: The Adventurer's Guild has become hostile toward your colony. They will no longer post hunt quests for you.  Restore your standing with the Guild to resume receiving quests. -->
+	<GuildFaction_QuestsBlocked_Desc>Гильдия искателей приключений стала враждебна вашей колонии. Она больше не будет публиковать для вас охотничьи задания.  Восстановите положение у Гильдии, чтобы снова получать задания.</GuildFaction_QuestsBlocked_Desc>
+	<!-- EN: Guild Quests Suspended -->
+	<GuildFaction_QuestsBlocked_Title>Задания Гильдии приостановлены</GuildFaction_QuestsBlocked_Title>
+	<!-- EN: Rank A -->
+	<GuildFaction_Rank_A>Ранг A</GuildFaction_Rank_A>
+	<!-- EN: Rank B -->
+	<GuildFaction_Rank_B>Ранг B</GuildFaction_Rank_B>
+	<!-- EN: Rank C -->
+	<GuildFaction_Rank_C>Ранг C</GuildFaction_Rank_C>
+	<!-- EN: Rank D -->
+	<GuildFaction_Rank_D>Ранг D</GuildFaction_Rank_D>
+	<!-- EN: Rank E -->
+	<GuildFaction_Rank_E>Ранг E</GuildFaction_Rank_E>
+	<!-- EN: Rank F -->
+	<GuildFaction_Rank_F>Ранг F</GuildFaction_Rank_F>
+	<!-- EN: Rank S -->
+	<GuildFaction_Rank_S>Ранг S</GuildFaction_Rank_S>
+	<!-- EN: Rank SS -->
+	<GuildFaction_Rank_SS>Ранг SS</GuildFaction_Rank_SS>
+	<!-- EN: Rank SSS -->
+	<GuildFaction_Rank_SSS>Ранг SSS</GuildFaction_Rank_SSS>
+	<!-- EN: Time to defeat the duelist -->
+	<GuildFaction_RecruitmentDuel_CompletionExpiry>Время на победу над дуэлянтом</GuildFaction_RecruitmentDuel_CompletionExpiry>
+	<!-- EN: If the duelist is not defeated within this time, the contract is forfeit and your standing with the Guild will suffer. -->
+	<GuildFaction_RecruitmentDuel_CompletionExpiry_Tip>Если дуэлянт не будет побеждён в это время, контракт потерян, и ваше положение у Гильдии пострадает.</GuildFaction_RecruitmentDuel_CompletionExpiry_Tip>
+	<!-- EN: &lt;color=#FFD700&gt;Status:&lt;/color&gt; Active duel — &lt;color=#FFD700&gt;{0}&lt;/color&gt; ({1}-rank). Bring them below 40% health, or knock them down, to recruit. -->
+	<GuildFaction_RecruitmentDuel_DescPart_Active>&lt;color=#FFD700&gt;Статус:&lt;/color&gt; Активная дуэль — &lt;color=#FFD700&gt;{0}&lt;/color&gt; (ранг {1}). Доведите его ниже 40% здоровья или сбейте с ног, чтобы завербовать.</GuildFaction_RecruitmentDuel_DescPart_Active>
+	<!-- EN: &lt;color=#FF8888&gt;Status:&lt;/color&gt; The duelist was killed before yielding. Standing with the Guild has suffered. -->
+	<GuildFaction_RecruitmentDuel_DescPart_Lost>&lt;color=#FF8888&gt;Статус:&lt;/color&gt; Дуэлянт был убит до уступки. Положение у Гильдии пострадало.</GuildFaction_RecruitmentDuel_DescPart_Lost>
+	<!-- EN: &lt;color=#FFD700&gt;Status:&lt;/color&gt; Awaiting acceptance — a {0}-rank Guild candidate stands ready to travel to your colony. -->
+	<GuildFaction_RecruitmentDuel_DescPart_Pending>&lt;color=#FFD700&gt;Статус:&lt;/color&gt; Ожидается принятие — кандидат Гильдии ранга {0} готов отправиться в вашу колонию.</GuildFaction_RecruitmentDuel_DescPart_Pending>
+	<!-- EN: &lt;color=#888888&gt;Duel resolved.&lt;/color&gt; -->
+	<GuildFaction_RecruitmentDuel_DescPart_Resolved>&lt;color=#888888&gt;Дуэль разрешена.&lt;/color&gt;</GuildFaction_RecruitmentDuel_DescPart_Resolved>
+	<!-- EN: &lt;color=#FFAA66&gt;━━━ DUEL ABANDONED ━━━&lt;/color&gt;  {0} disengaged and left the map before the duel was decided.  The Guild is mildly disappointed — a Guild adventurer is expected to see a contract through. Your standing with the Guild has dropped slightly.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<GuildFaction_RecruitmentDuel_Fled_Desc>&lt;color=#FFAA66&gt;━━━ ДУЭЛЬ ОСТАВЛЕНА ━━━&lt;/color&gt;  {0} отключился и покинул карту до решения дуэли.  Гильдия слегка разочарована — от искателя приключений Гильдии ожидается довести контракт до конца. Ваше положение у Гильдии слегка упало.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt;</GuildFaction_RecruitmentDuel_Fled_Desc>
+	<!-- EN: Duelist Withdrew -->
+	<GuildFaction_RecruitmentDuel_Fled_Title>Дуэлянт отступил</GuildFaction_RecruitmentDuel_Fled_Title>
+	<!-- EN: &lt;color=#FFAA66&gt;━━━ DUEL INTERRUPTED ━━━&lt;/color&gt;  &lt;color=#FFAA66&gt;{0}&lt;/color&gt; was cut down by {1} before the duel could be decided.  The Guild mourns a lost candidate, but it saw whose hand struck the blow. Your standing with the Guild is unchanged.  &lt;color=#666666&gt;— Adventurer's Guild, Recruitment Bureau&lt;/color&gt; -->
+	<GuildFaction_RecruitmentDuel_KilledByOthers_Desc>&lt;color=#FFAA66&gt;━━━ ДУЭЛЬ ПРЕРВАНА ━━━&lt;/color&gt;  &lt;color=#FFAA66&gt;{0}&lt;/color&gt; был срублен {1} до того, как дуэль могла быть решена.  Гильдия скорбит по потерянному кандидату, но видела, чья рука нанесла удар. Ваше положение у Гильдии неизменным.  &lt;color=#666666&gt;— Adventurer's Guild, Recruitment Bureau&lt;/color&gt;</GuildFaction_RecruitmentDuel_KilledByOthers_Desc>
+	<!-- EN: Candidate Lost -->
+	<GuildFaction_RecruitmentDuel_KilledByOthers_Title>Кандидат потерян</GuildFaction_RecruitmentDuel_KilledByOthers_Title>
+	<!-- EN: &lt;color=#FF4444&gt;━━━ CANDIDATE KILLED ━━━&lt;/color&gt;  &lt;color=#FF8888&gt;{0}&lt;/color&gt; lies dead — slain before they could yield.  The Adventurer's Guild does not take the loss of a candidate lightly. Word of the killing will spread through every chapter house. Your standing with the Guild has dropped by &lt;color=#FF8888&gt;{1}&lt;/color&gt;.  &lt;color=#666666&gt;— Adventurer's Guild, Recruitment Bureau&lt;/color&gt; -->
+	<GuildFaction_RecruitmentDuel_Killed_Desc>&lt;color=#FF4444&gt;━━━ КАНДИДАТ УБИТ ━━━&lt;/color&gt;  &lt;color=#FF8888&gt;{0}&lt;/color&gt; лежит мёртвым — убит до того, как мог уступить.  Гильдия искателей приключений не относится к потере кандидата легкомысленно. Весть об убийстве распространится по каждому отделению. Ваше положение у Гильдии упало на &lt;color=#FF8888&gt;{1}&lt;/color&gt;.  &lt;color=#666666&gt;— Adventurer's Guild, Recruitment Bureau&lt;/color&gt;</GuildFaction_RecruitmentDuel_Killed_Desc>
+	<!-- EN: Recruit Slain -->
+	<GuildFaction_RecruitmentDuel_Killed_Title>Вербовка убита</GuildFaction_RecruitmentDuel_Killed_Title>
+	<!-- EN: No suitable settlement was available to host the recruitment duel. -->
+	<GuildFaction_RecruitmentDuel_NoMap_Desc>Не было доступно подходящего поселения для вербовочной дуэли.</GuildFaction_RecruitmentDuel_NoMap_Desc>
+	<!-- EN: Recruitment Duel Cancelled -->
+	<GuildFaction_RecruitmentDuel_NoMap_Title>Вербовочная дуэль отменена</GuildFaction_RecruitmentDuel_NoMap_Title>
+	<!-- EN: Offer expires in -->
+	<GuildFaction_RecruitmentDuel_OfferExpiry>Предложение истекает через</GuildFaction_RecruitmentDuel_OfferExpiry>
+	<!-- EN: If not accepted before this timer runs out, the candidate will return to the Guild and the recruitment opportunity will be lost. -->
+	<GuildFaction_RecruitmentDuel_OfferExpiry_Tip>Если не принять до истечения этого таймера, кандидат вернётся в Гильдию, и возможность вербовки будет потеряна.</GuildFaction_RecruitmentDuel_OfferExpiry_Tip>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ CANDIDATE NOMINATED ━━━&lt;/color&gt;  A &lt;color=#FFD700&gt;{0}-rank&lt;/color&gt; {1} of the Adventurer's Guild has volunteered to test themselves against your colony.  If you can defeat them in honorable combat — bringing them below &lt;color=#88FF88&gt;{2}% health&lt;/color&gt; or simply knocking them down — they will &lt;color=#88FF88&gt;yield and join you&lt;/color&gt;.  &lt;color=#FF8888&gt;Killing the candidate will damage your standing with the Guild.&lt;/color&gt;  Open the quest tab to review the full briefing and accept the contract.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<GuildFaction_RecruitmentDuel_Offer_Desc>&lt;color=#FFD700&gt;━━━ КАНДИДАТ ВЫДВИНУТ ━━━&lt;/color&gt;  &lt;color=#FFD700&gt;{0}-ранга&lt;/color&gt; {1} из Adventurer's Guild вызвался проверить себя против вашей колонии.  Если вы сможете победить его в честном бою — доведя его ниже &lt;color=#88FF88&gt;{2}% здоровья&lt;/color&gt; или просто сбив с ног, — он &lt;color=#88FF88&gt;уступит и присоединится к вам&lt;/color&gt;.  &lt;color=#FF8888&gt;Убийство кандидата повредит ваше положение у Гильдии.&lt;/color&gt;  Откройте вкладку заданий, чтобы ознакомиться с полным брифингом и принять контракт.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt;</GuildFaction_RecruitmentDuel_Offer_Desc>
+	<!-- EN: [Guild] Recruitment Duel: {0}-Rank Candidate -->
+	<GuildFaction_RecruitmentDuel_Offer_Title>[Гильдия] Вербовочная дуэль: кандидат ранга {0}</GuildFaction_RecruitmentDuel_Offer_Title>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ RECRUITMENT CONTRACT ━━━&lt;/color&gt;  Candidate: &lt;color=#FFD700&gt;{0}-Rank&lt;/color&gt; {1}  &lt;color=#888888&gt;⚔ A duel of honor — not a death match. The Guild expects their candidate returned alive, defeated but not destroyed.&lt;/color&gt;  Mission Briefing: The Adventurer's Guild has heard of your colony's growing renown. They have nominated one of their own — an aspiring &lt;color=#FFD700&gt;{0}-rank&lt;/color&gt; {1} — to test their mettle against your champions. The candidate will travel to your settlement and challenge you to single combat.  Victory Conditions: • Reduce the duelist's overall health below &lt;color=#88FF88&gt;{2}%&lt;/color&gt; — they will yield. • Or simply knock them down — a downed adventurer concedes the match.  Upon a successful duel, the candidate will &lt;color=#88FF88&gt;abandon the Guild&lt;/color&gt; and join your faction, recognizing your colony as their new home.  &lt;color=#FF8888&gt;⚠ Warning:&lt;/color&gt; Killing the duelist outright will &lt;color=#FF8888&gt;damage your standing&lt;/color&gt; with the Guild. They came in good faith. Show restraint.  &lt;color=#666666&gt;— Adventurer's Guild, Recruitment Bureau&lt;/color&gt; -->
+	<GuildFaction_RecruitmentDuel_QuestDesc>&lt;color=#FFD700&gt;━━━ КОНТРАКТ ВЕРБОВКИ ━━━&lt;/color&gt;  Кандидат: &lt;color=#FFD700&gt;{0}-Ранг&lt;/color&gt; {1}  &lt;color=#888888&gt;⚔ Дуэль чести — не бой насмерть. Гильдия ожидает, что кандидата вернут живым, побеждённым, но не уничтоженным.&lt;/color&gt;  Брифинг миссии: Гильдия искателей приключений слышала о растущей славе вашей колонии. Они выдвинули одного из своих — стремящийся &lt;color=#FFD700&gt;{0}-ранга&lt;/color&gt; {1} — проверить себя против ваших чемпионов. Кандидат прибудет в ваше поселение и вызовет вас на единоборство.  Условия победы: • Снизьте общее здоровье дуэлянта ниже &lt;color=#88FF88&gt;{2}%&lt;/color&gt; — он уступит. • Или просто сбейте его с ног — сбитый искатель приключений признаёт поражение в матче.  После успешной дуэли кандидат &lt;color=#88FF88&gt;покинет Гильдию&lt;/color&gt; и присоединится к вашей фракции, признав вашу колонию своим новым домом.  &lt;color=#FF8888&gt;⚠ Предупреждение:&lt;/color&gt; Убийство дуэлянта сразу &lt;color=#FF8888&gt;повредит ваше положение&lt;/color&gt; у Гильдии. Они пришли добросовестно. Проявите сдержанность.  &lt;color=#666666&gt;— Adventurer's Guild, Recruitment Bureau&lt;/color&gt;</GuildFaction_RecruitmentDuel_QuestDesc>
+	<!-- EN: [Guild] {0}-Rank Recruitment Duel -->
+	<GuildFaction_RecruitmentDuel_QuestName>[Гильдия] Вербовочная дуэль ранга {0}</GuildFaction_RecruitmentDuel_QuestName>
+	<!-- EN: The Guild duelist could not reach your colony. The recruitment opportunity has been cancelled. -->
+	<GuildFaction_RecruitmentDuel_SpawnFailed_Desc>Дуэлянт Гильдии не мог достичь вашей колонии. Возможность вербовки отменена.</GuildFaction_RecruitmentDuel_SpawnFailed_Desc>
+	<!-- EN: Recruitment Duel Cancelled -->
+	<GuildFaction_RecruitmentDuel_SpawnFailed_Title>Вербовочная дуэль отменена</GuildFaction_RecruitmentDuel_SpawnFailed_Title>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ DUEL ENGAGED ━━━&lt;/color&gt;  &lt;color=#FFD700&gt;{0}&lt;/color&gt; ({1}-Rank) has arrived at the edge of your map and now advances toward your colony, weapon drawn.  Bring them &lt;color=#88FF88&gt;below {2}% health&lt;/color&gt; or knock them &lt;color=#88FF88&gt;down&lt;/color&gt;, and they will yield.  &lt;color=#FF8888&gt;Do not kill them.&lt;/color&gt; The Guild is watching. -->
+	<GuildFaction_RecruitmentDuel_Started_Desc>&lt;color=#FFD700&gt;━━━ ДУЭЛЬ НАЧАЛАСЬ ━━━&lt;/color&gt;  &lt;color=#FFD700&gt;{0}&lt;/color&gt; (Ранг {1}) прибыл к краю вашей карты и теперь продвигается к вашей колонии с поднятым оружием.  Доведите его &lt;color=#88FF88&gt;ниже {2}% здоровья&lt;/color&gt; или сбейте &lt;color=#88FF88&gt;с ног&lt;/color&gt;, и он уступит.  &lt;color=#FF8888&gt;Не убивайте его.&lt;/color&gt; Гильдия наблюдает.</GuildFaction_RecruitmentDuel_Started_Desc>
+	<!-- EN: The Duelist Arrives -->
+	<GuildFaction_RecruitmentDuel_Started_Title>Дуэлянт прибыл</GuildFaction_RecruitmentDuel_Started_Title>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ DUEL WON ━━━&lt;/color&gt;  &lt;color=#88FF88&gt;{0}&lt;/color&gt; lowers their weapon and bows their head.  "You have bested me. By Guild custom, I forsake my prior allegiance and join your colony as your sworn companion."  The &lt;color=#FFD700&gt;{1}-rank&lt;/color&gt; adventurer has &lt;color=#88FF88&gt;abandoned the Adventurer's Guild&lt;/color&gt; and joined your faction. The Guild itself has taken note of your colony's strength — your standing has improved.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<GuildFaction_RecruitmentDuel_Won_Desc>&lt;color=#FFD700&gt;━━━ ДУЭЛЬ ВЫИГРАНА ━━━&lt;/color&gt;  &lt;color=#88FF88&gt;{0}&lt;/color&gt; опускает оружие и склоняет голову.  «Вы победили меня. По обычаю Гильдии я отрекаюсь от прежней верности и присоединяюсь к вашей колонии как ваш присяжный спутник».  Искатель приключений &lt;color=#FFD700&gt;{1}-ранга&lt;/color&gt; &lt;color=#88FF88&gt;покинул Гильдию искателей приключений&lt;/color&gt; и присоединился к вашей фракции. Сама Гильдия приняла к сведению силу вашей колонии — ваше положение улучшилось.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt;</GuildFaction_RecruitmentDuel_Won_Desc>
+	<!-- EN: The Duelist Yields -->
+	<GuildFaction_RecruitmentDuel_Won_Title>Дуэлянт уступил</GuildFaction_RecruitmentDuel_Won_Title>
+	<!-- EN: &lt;color=#FF8888&gt;━━━ VERSION MISMATCH ━━━&lt;/color&gt;  The Guild Faction add-on and Isekai RPG Leveling are out of sync, so the quest could not start.  &lt;color=#88FF88&gt;Update both mods to their latest versions&lt;/color&gt;, then restart RimWorld. Guild quests will work again once they match.  &lt;color=#666666&gt;This is not a problem with your colony or your map.&lt;/color&gt; -->
+	<GuildFaction_VersionMismatch_Desc>&lt;color=#FF8888&gt;━━━ НЕСООТВЕТСТВИЕ ВЕРСИЙ ━━━&lt;/color&gt;  Аддон фракции Гильдии и Isekai RPG Leveling не синхронизированы, поэтому задание не могло начаться.  &lt;color=#88FF88&gt;Обновите оба мода до последних версий&lt;/color&gt;, затем перезапустите RimWorld. Задания Гильдии заработают, когда версии совпадут.  &lt;color=#666666&gt;Это не проблема вашей колонии или карты.&lt;/color&gt;</GuildFaction_VersionMismatch_Desc>
+	<!-- EN: Guild Add-on Out Of Date -->
+	<GuildFaction_VersionMismatch_Title>Аддон Гильдии устарел</GuildFaction_VersionMismatch_Title>
+</LanguageData>
