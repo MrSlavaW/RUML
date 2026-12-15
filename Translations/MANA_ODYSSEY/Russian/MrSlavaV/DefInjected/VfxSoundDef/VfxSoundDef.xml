@@ -1,0 +1,705 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: 1.01:MO_Sfx_AntiMagic_Release_S, loop:MO_Sfx_AntiMagic_Charge_S -->
+	<MO_AntiMagic_Cast_Adept.cues>1.01:MO_Sfx_AntiMagic_Release_S, loop:MO_Sfx_AntiMagic_Charge_S</MO_AntiMagic_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_AntiMagic_Circle_L, 4.01:MO_Sfx_AntiMagic_Release_L, loop:MO_Sfx_AntiMagic_Charge_L -->
+	<MO_AntiMagic_Cast_Emperor.cues>0:MO_Sfx_AntiMagic_Circle_L, 4.01:MO_Sfx_AntiMagic_Release_L, loop:MO_Sfx_AntiMagic_Charge_L</MO_AntiMagic_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_AntiMagic_Circle_M, 1.61:MO_Sfx_AntiMagic_Release_M, loop:MO_Sfx_AntiMagic_Charge_M -->
+	<MO_AntiMagic_Cast_Expert.cues>0:MO_Sfx_AntiMagic_Circle_M, 1.61:MO_Sfx_AntiMagic_Release_M, loop:MO_Sfx_AntiMagic_Charge_M</MO_AntiMagic_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_AntiMagic_Circle_XL, 6.51:MO_Sfx_AntiMagic_Release_XL, loop:MO_Sfx_AntiMagic_Charge_XL -->
+	<MO_AntiMagic_Cast_God.cues>0:MO_Sfx_AntiMagic_Circle_XL, 6.51:MO_Sfx_AntiMagic_Release_XL, loop:MO_Sfx_AntiMagic_Charge_XL</MO_AntiMagic_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_AntiMagic_Circle_L, 3.01:MO_Sfx_AntiMagic_Release_L, loop:MO_Sfx_AntiMagic_Charge_L -->
+	<MO_AntiMagic_Cast_King.cues>0:MO_Sfx_AntiMagic_Circle_L, 3.01:MO_Sfx_AntiMagic_Release_L, loop:MO_Sfx_AntiMagic_Charge_L</MO_AntiMagic_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_AntiMagic_Release_S, loop:MO_Sfx_AntiMagic_Charge_S -->
+	<MO_AntiMagic_Cast_Novice.cues>0.61:MO_Sfx_AntiMagic_Release_S, loop:MO_Sfx_AntiMagic_Charge_S</MO_AntiMagic_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_AntiMagic_Circle_M, 2.41:MO_Sfx_AntiMagic_Release_M, loop:MO_Sfx_AntiMagic_Charge_M -->
+	<MO_AntiMagic_Cast_Saint.cues>0:MO_Sfx_AntiMagic_Circle_M, 2.41:MO_Sfx_AntiMagic_Release_M, loop:MO_Sfx_AntiMagic_Charge_M</MO_AntiMagic_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_L, 0.5:MO_Sfx_Generic_Frame_L -->
+	<MO_AntiMagic_CoreSeal.cues>0:MO_Sfx_Generic_Debuff_L, 0.5:MO_Sfx_Generic_Frame_L</MO_AntiMagic_CoreSeal.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_AntiMagic_Impact_L -->
+	<MO_AntiMagic_GiveBack_Hit.cues>0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_AntiMagic_Impact_L</MO_AntiMagic_GiveBack_Hit.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_AntiMagic_Impact_L -->
+	<MO_AntiMagic_HollowFall.cues>0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_AntiMagic_Impact_L</MO_AntiMagic_HollowFall.cues>
+	<!-- EN: 0:MO_Sfx_AntiMagic_Swing_S, 0.06:MO_Sfx_AntiMagic_Blow_S -->
+	<MO_AntiMagic_Palm.cues>0:MO_Sfx_AntiMagic_Swing_S, 0.06:MO_Sfx_AntiMagic_Blow_S</MO_AntiMagic_Palm.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_M, 0.3:MO_Sfx_Generic_Frame_M -->
+	<MO_AntiMagic_Severance.cues>0:MO_Sfx_Generic_Debuff_M, 0.3:MO_Sfx_Generic_Frame_M</MO_AntiMagic_Severance.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_M, 0.1:MO_Sfx_Generic_Frame_M -->
+	<MO_AntiMagic_Unmade.cues>0:MO_Sfx_Generic_Debuff_M, 0.1:MO_Sfx_Generic_Frame_M</MO_AntiMagic_Unmade.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_XL, 1.6:MO_Sfx_Generic_Frame_XL -->
+	<MO_AntiMagic_WorldWithoutMagic.cues>0:MO_Sfx_Generic_Debuff_XL, 1.6:MO_Sfx_Generic_Frame_XL</MO_AntiMagic_WorldWithoutMagic.cues>
+	<!-- EN: 0:MO_Sfx_AntiMagic_Buff_XL, 1.2:MO_Sfx_Generic_Frame_XL -->
+	<MO_AntiMagic_ZeroCall.cues>0:MO_Sfx_AntiMagic_Buff_XL, 1.2:MO_Sfx_Generic_Frame_XL</MO_AntiMagic_ZeroCall.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Blood_Impact_S -->
+	<MO_Blood_BloodNeedle_Hit.cues>0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Blood_Impact_S</MO_Blood_BloodNeedle_Hit.cues>
+	<!-- EN: 5.66:MO_Sfx_Generic_Frame_XL, 5.66:MO_Sfx_Blood_Impact_XL, 1.66:MO_Sfx_Build_B4 -->
+	<MO_Blood_BloodOfAges.cues>5.66:MO_Sfx_Generic_Frame_XL, 5.66:MO_Sfx_Blood_Impact_XL, 1.66:MO_Sfx_Build_B4</MO_Blood_BloodOfAges.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_XL, 4.7:MO_Sfx_Generic_Frame_XL -->
+	<MO_Blood_BloodOfAges_Youth.cues>0:MO_Sfx_Generic_Debuff_XL, 4.7:MO_Sfx_Generic_Frame_XL</MO_Blood_BloodOfAges_Youth.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Beamstart_S, 0.42:MO_Sfx_Generic_Frame_S -->
+	<MO_Blood_BloodWhip.cues>0:MO_Sfx_Blood_Beamstart_S, 0.42:MO_Sfx_Generic_Frame_S</MO_Blood_BloodWhip.cues>
+	<!-- EN: 1.01:MO_Sfx_Blood_Release_S, loop:MO_Sfx_Blood_Charge_S -->
+	<MO_Blood_Cast_Adept.cues>1.01:MO_Sfx_Blood_Release_S, loop:MO_Sfx_Blood_Charge_S</MO_Blood_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Circle_L, 4.01:MO_Sfx_Blood_Release_L, loop:MO_Sfx_Blood_Charge_L -->
+	<MO_Blood_Cast_Emperor.cues>0:MO_Sfx_Blood_Circle_L, 4.01:MO_Sfx_Blood_Release_L, loop:MO_Sfx_Blood_Charge_L</MO_Blood_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Circle_M, 1.61:MO_Sfx_Blood_Release_M, loop:MO_Sfx_Blood_Charge_M -->
+	<MO_Blood_Cast_Expert.cues>0:MO_Sfx_Blood_Circle_M, 1.61:MO_Sfx_Blood_Release_M, loop:MO_Sfx_Blood_Charge_M</MO_Blood_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Circle_XL, 6.51:MO_Sfx_Blood_Release_XL, loop:MO_Sfx_Blood_Charge_XL -->
+	<MO_Blood_Cast_God.cues>0:MO_Sfx_Blood_Circle_XL, 6.51:MO_Sfx_Blood_Release_XL, loop:MO_Sfx_Blood_Charge_XL</MO_Blood_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Circle_L, 3.01:MO_Sfx_Blood_Release_L, loop:MO_Sfx_Blood_Charge_L -->
+	<MO_Blood_Cast_King.cues>0:MO_Sfx_Blood_Circle_L, 3.01:MO_Sfx_Blood_Release_L, loop:MO_Sfx_Blood_Charge_L</MO_Blood_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Blood_Release_S, loop:MO_Sfx_Blood_Charge_S -->
+	<MO_Blood_Cast_Novice.cues>0.61:MO_Sfx_Blood_Release_S, loop:MO_Sfx_Blood_Charge_S</MO_Blood_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Circle_M, 2.41:MO_Sfx_Blood_Release_M, loop:MO_Sfx_Blood_Charge_M -->
+	<MO_Blood_Cast_Saint.cues>0:MO_Sfx_Blood_Circle_M, 2.41:MO_Sfx_Blood_Release_M, loop:MO_Sfx_Blood_Charge_M</MO_Blood_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Heal_XL, 5.3:MO_Sfx_Generic_Frame_XL -->
+	<MO_Blood_CrimsonHeart.cues>0:MO_Sfx_Blood_Heal_XL, 5.3:MO_Sfx_Generic_Frame_XL</MO_Blood_CrimsonHeart.cues>
+	<!-- EN: 0.45:MO_Sfx_Blood_Impact_M, 0.55:MO_Sfx_Generic_Frame_M -->
+	<MO_Blood_CrimsonScythe.cues>0.45:MO_Sfx_Blood_Impact_M, 0.55:MO_Sfx_Generic_Frame_M</MO_Blood_CrimsonScythe.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Beamstart_L, 0.9:MO_Sfx_Generic_Frame_L -->
+	<MO_Blood_CrimsonSerpent.cues>0:MO_Sfx_Blood_Beamstart_L, 0.9:MO_Sfx_Generic_Frame_L</MO_Blood_CrimsonSerpent.cues>
+	<!-- EN: 0.85:MO_Sfx_Generic_Frame_M, 0.85:MO_Sfx_Blood_Impact_M -->
+	<MO_Blood_Hemoburst.cues>0.85:MO_Sfx_Generic_Frame_M, 0.85:MO_Sfx_Blood_Impact_M</MO_Blood_Hemoburst.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Beamstart_S, loop:MO_Sfx_Blood_Beam_S -->
+	<MO_Blood_Leech.cues>0:MO_Sfx_Blood_Beamstart_S, loop:MO_Sfx_Blood_Beam_S</MO_Blood_Leech.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Swing_S, 0.06:MO_Sfx_Blood_Blow_S, 0.06:MO_Sfx_Generic_Frame_S -->
+	<MO_Blood_Rend.cues>0:MO_Sfx_Blood_Swing_S, 0.06:MO_Sfx_Blood_Blow_S, 0.06:MO_Sfx_Generic_Frame_S</MO_Blood_Rend.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_Blood_Impact_L -->
+	<MO_Blood_Rupture.cues>0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_Blood_Impact_L</MO_Blood_Rupture.cues>
+	<!-- EN: 1:MO_Sfx_Generic_Frame_L, 1:MO_Sfx_Blood_Zonestart_L -->
+	<MO_Blood_ThornGarden.cues>1:MO_Sfx_Generic_Frame_L, 1:MO_Sfx_Blood_Zonestart_L</MO_Blood_ThornGarden.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Beamstart_S, loop:MO_Sfx_Blood_Beam_S -->
+	<MO_Blood_Transfuse.cues>0:MO_Sfx_Blood_Beamstart_S, loop:MO_Sfx_Blood_Beam_S</MO_Blood_Transfuse.cues>
+	<!-- EN: 0:MO_Sfx_Blood_Buff_L, 3.2:MO_Sfx_Generic_Frame_L -->
+	<MO_Blood_Undying.cues>0:MO_Sfx_Blood_Buff_L, 3.2:MO_Sfx_Generic_Frame_L</MO_Blood_Undying.cues>
+	<!-- EN: 1.01:MO_Sfx_Cloud_Release_S, loop:MO_Sfx_Cloud_Charge_S -->
+	<MO_Cloud_Cast_Adept.cues>1.01:MO_Sfx_Cloud_Release_S, loop:MO_Sfx_Cloud_Charge_S</MO_Cloud_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Cloud_Circle_L, 4.01:MO_Sfx_Cloud_Release_L, loop:MO_Sfx_Cloud_Charge_L -->
+	<MO_Cloud_Cast_Emperor.cues>0:MO_Sfx_Cloud_Circle_L, 4.01:MO_Sfx_Cloud_Release_L, loop:MO_Sfx_Cloud_Charge_L</MO_Cloud_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Cloud_Circle_M, 1.61:MO_Sfx_Cloud_Release_M, loop:MO_Sfx_Cloud_Charge_M -->
+	<MO_Cloud_Cast_Expert.cues>0:MO_Sfx_Cloud_Circle_M, 1.61:MO_Sfx_Cloud_Release_M, loop:MO_Sfx_Cloud_Charge_M</MO_Cloud_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Cloud_Circle_XL, 6.51:MO_Sfx_Cloud_Release_XL, loop:MO_Sfx_Cloud_Charge_XL -->
+	<MO_Cloud_Cast_God.cues>0:MO_Sfx_Cloud_Circle_XL, 6.51:MO_Sfx_Cloud_Release_XL, loop:MO_Sfx_Cloud_Charge_XL</MO_Cloud_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Cloud_Circle_L, 3.01:MO_Sfx_Cloud_Release_L, loop:MO_Sfx_Cloud_Charge_L -->
+	<MO_Cloud_Cast_King.cues>0:MO_Sfx_Cloud_Circle_L, 3.01:MO_Sfx_Cloud_Release_L, loop:MO_Sfx_Cloud_Charge_L</MO_Cloud_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Cloud_Release_S, loop:MO_Sfx_Cloud_Charge_S -->
+	<MO_Cloud_Cast_Novice.cues>0.61:MO_Sfx_Cloud_Release_S, loop:MO_Sfx_Cloud_Charge_S</MO_Cloud_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Cloud_Circle_M, 2.41:MO_Sfx_Cloud_Release_M, loop:MO_Sfx_Cloud_Charge_M -->
+	<MO_Cloud_Cast_Saint.cues>0:MO_Sfx_Cloud_Circle_M, 2.41:MO_Sfx_Cloud_Release_M, loop:MO_Sfx_Cloud_Charge_M</MO_Cloud_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_M, 0:MO_Sfx_Cloud_Impact_M -->
+	<MO_Cloud_CloudFist_Impact.cues>0:MO_Sfx_Generic_Frame_M, 0:MO_Sfx_Cloud_Impact_M</MO_Cloud_CloudFist_Impact.cues>
+	<!-- EN: 0:MO_Sfx_Cloud_Beamstart_L, 1.27:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Cloud_Beam_L -->
+	<MO_Cloud_CloudTitan.cues>0:MO_Sfx_Cloud_Beamstart_L, 1.27:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Cloud_Beam_L</MO_Cloud_CloudTitan.cues>
+	<!-- EN: 1.6:MO_Sfx_Generic_Frame_M, 1.6:MO_Sfx_Cloud_Impact_M, 0.6:MO_Sfx_Build_B1 -->
+	<MO_Cloud_Downburst.cues>1.6:MO_Sfx_Generic_Frame_M, 1.6:MO_Sfx_Cloud_Impact_M, 0.6:MO_Sfx_Build_B1</MO_Cloud_Downburst.cues>
+	<!-- EN: 0.9:MO_Sfx_Cloud_Zonestart_L, 0.95:MO_Sfx_Generic_Frame_L -->
+	<MO_Cloud_Hailstorm.cues>0.9:MO_Sfx_Cloud_Zonestart_L, 0.95:MO_Sfx_Generic_Frame_L</MO_Cloud_Hailstorm.cues>
+	<!-- EN: 5.2:MO_Sfx_Generic_Frame_XL, 5.2:MO_Sfx_Cloud_Zonestart_XL -->
+	<MO_Cloud_Heavenfall.cues>5.2:MO_Sfx_Generic_Frame_XL, 5.2:MO_Sfx_Cloud_Zonestart_XL</MO_Cloud_Heavenfall.cues>
+	<!-- EN: 3.3:MO_Sfx_Generic_Frame_L, 3.3:MO_Sfx_Cloud_Impact_L, 1.3:MO_Sfx_Build_B2 -->
+	<MO_Cloud_Skywalk.cues>3.3:MO_Sfx_Generic_Frame_L, 3.3:MO_Sfx_Cloud_Impact_L, 1.3:MO_Sfx_Build_B2</MO_Cloud_Skywalk.cues>
+	<!-- EN: 0:MO_Sfx_Cloud_Zonestart_M, loop:MO_Sfx_Cloud_Zone_M -->
+	<MO_Cloud_Whiteout.cues>0:MO_Sfx_Cloud_Zonestart_M, loop:MO_Sfx_Cloud_Zone_M</MO_Cloud_Whiteout.cues>
+	<!-- EN: 2.8:MO_Sfx_Generic_Frame_XL, 3.4:MO_Sfx_Generic_Frame_XL, 4.4:MO_Sfx_Generic_Frame_XL, 5.4:MO_Sfx_Generic_Frame_XL, 7.5:MO_Sfx_Generic_Frame_XL, 7.6:MO_Sfx_Dark_Impact_XL, 3.6:MO_Sfx_Build_B4, 7.79:MO_Sfx_Generic_Frame_XL -->
+	<MO_Dark_BlackHole.cues>2.8:MO_Sfx_Generic_Frame_XL, 3.4:MO_Sfx_Generic_Frame_XL, 4.4:MO_Sfx_Generic_Frame_XL, 5.4:MO_Sfx_Generic_Frame_XL, 7.5:MO_Sfx_Generic_Frame_XL, 7.6:MO_Sfx_Dark_Impact_XL, 3.6:MO_Sfx_Build_B4, 7.79:MO_Sfx_Generic_Frame_XL</MO_Dark_BlackHole.cues>
+	<!-- EN: 1.9:MO_Sfx_Generic_Frame_M, 1.9:MO_Sfx_Dark_Impact_M, 0.9:MO_Sfx_Build_B1 -->
+	<MO_Dark_BlackSun.cues>1.9:MO_Sfx_Generic_Frame_M, 1.9:MO_Sfx_Dark_Impact_M, 0.9:MO_Sfx_Build_B1</MO_Dark_BlackSun.cues>
+	<!-- EN: 1.01:MO_Sfx_Dark_Release_S, loop:MO_Sfx_Dark_Charge_S -->
+	<MO_Dark_Cast_Adept.cues>1.01:MO_Sfx_Dark_Release_S, loop:MO_Sfx_Dark_Charge_S</MO_Dark_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Dark_Circle_L, 4.01:MO_Sfx_Dark_Release_L, loop:MO_Sfx_Dark_Charge_L -->
+	<MO_Dark_Cast_Emperor.cues>0:MO_Sfx_Dark_Circle_L, 4.01:MO_Sfx_Dark_Release_L, loop:MO_Sfx_Dark_Charge_L</MO_Dark_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Dark_Circle_M, 1.61:MO_Sfx_Dark_Release_M, loop:MO_Sfx_Dark_Charge_M -->
+	<MO_Dark_Cast_Expert.cues>0:MO_Sfx_Dark_Circle_M, 1.61:MO_Sfx_Dark_Release_M, loop:MO_Sfx_Dark_Charge_M</MO_Dark_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Dark_Circle_XL, 6.51:MO_Sfx_Dark_Release_XL, loop:MO_Sfx_Dark_Charge_XL -->
+	<MO_Dark_Cast_God.cues>0:MO_Sfx_Dark_Circle_XL, 6.51:MO_Sfx_Dark_Release_XL, loop:MO_Sfx_Dark_Charge_XL</MO_Dark_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Dark_Circle_L, 3.01:MO_Sfx_Dark_Release_L, loop:MO_Sfx_Dark_Charge_L -->
+	<MO_Dark_Cast_King.cues>0:MO_Sfx_Dark_Circle_L, 3.01:MO_Sfx_Dark_Release_L, loop:MO_Sfx_Dark_Charge_L</MO_Dark_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Dark_Release_S, loop:MO_Sfx_Dark_Charge_S -->
+	<MO_Dark_Cast_Novice.cues>0.61:MO_Sfx_Dark_Release_S, loop:MO_Sfx_Dark_Charge_S</MO_Dark_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Dark_Circle_M, 2.41:MO_Sfx_Dark_Release_M, loop:MO_Sfx_Dark_Charge_M -->
+	<MO_Dark_Cast_Saint.cues>0:MO_Sfx_Dark_Circle_M, 2.41:MO_Sfx_Dark_Release_M, loop:MO_Sfx_Dark_Charge_M</MO_Dark_Cast_Saint.cues>
+	<!-- EN: 0.22:MO_Sfx_Generic_Frame_S, 0.22:MO_Sfx_Dark_Impact_S -->
+	<MO_Dark_DarkEmber_Hit.cues>0.22:MO_Sfx_Generic_Frame_S, 0.22:MO_Sfx_Dark_Impact_S</MO_Dark_DarkEmber_Hit.cues>
+	<!-- EN: 1.95:MO_Sfx_Dark_Impact_S, 0.95:MO_Sfx_Build_B1 -->
+	<MO_Dark_Devour.cues>1.95:MO_Sfx_Dark_Impact_S, 0.95:MO_Sfx_Build_B1</MO_Dark_Devour.cues>
+	<!-- EN: 1.6:MO_Sfx_Generic_Frame_L, 1.6:MO_Sfx_Dark_Zonestart_L -->
+	<MO_Dark_Eclipse.cues>1.6:MO_Sfx_Generic_Frame_L, 1.6:MO_Sfx_Dark_Zonestart_L</MO_Dark_Eclipse.cues>
+	<!-- EN: 1.3:MO_Sfx_Generic_Frame_L, 1.3:MO_Sfx_Dark_Zonestart_L, loop:MO_Sfx_Dark_Zone_L -->
+	<MO_Dark_EventHorizon.cues>1.3:MO_Sfx_Generic_Frame_L, 1.3:MO_Sfx_Dark_Zonestart_L, loop:MO_Sfx_Dark_Zone_L</MO_Dark_EventHorizon.cues>
+	<!-- EN: 1.9:MO_Sfx_Generic_Frame_M, 1.9:MO_Sfx_Dark_Impact_M, 0.9:MO_Sfx_Build_B1 -->
+	<MO_Dark_GravityWell.cues>1.9:MO_Sfx_Generic_Frame_M, 1.9:MO_Sfx_Dark_Impact_M, 0.9:MO_Sfx_Build_B1</MO_Dark_GravityWell.cues>
+	<!-- EN: 0.9:MO_Sfx_Generic_Frame_M, 0.9:MO_Sfx_Dark_Zonestart_M, loop:MO_Sfx_Dark_Zone_M -->
+	<MO_Dark_HeavyGround.cues>0.9:MO_Sfx_Generic_Frame_M, 0.9:MO_Sfx_Dark_Zonestart_M, loop:MO_Sfx_Dark_Zone_M</MO_Dark_HeavyGround.cues>
+	<!-- EN: 0.85:MO_Sfx_Dark_Impact_XL, 3.04:MO_Sfx_Generic_Frame_XL -->
+	<MO_Dark_Hollowing.cues>0.85:MO_Sfx_Dark_Impact_XL, 3.04:MO_Sfx_Generic_Frame_XL</MO_Dark_Hollowing.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_XL, 2.85:MO_Sfx_Generic_Frame_XL -->
+	<MO_Dark_Hollowing_Maw.cues>0:MO_Sfx_Generic_Debuff_XL, 2.85:MO_Sfx_Generic_Frame_XL</MO_Dark_Hollowing_Maw.cues>
+	<!-- EN: 1.2:MO_Sfx_Generic_Frame_L, 1.2:MO_Sfx_Dark_Zonestart_L -->
+	<MO_Dark_Liberation.cues>1.2:MO_Sfx_Generic_Frame_L, 1.2:MO_Sfx_Dark_Zonestart_L</MO_Dark_Liberation.cues>
+	<!-- EN: 0:MO_Sfx_Dark_Swing_S, 0.14:MO_Sfx_Dark_Blow_S, 0.14:MO_Sfx_Generic_Frame_S -->
+	<MO_Dark_ShadowClaw.cues>0:MO_Sfx_Dark_Swing_S, 0.14:MO_Sfx_Dark_Blow_S, 0.14:MO_Sfx_Generic_Frame_S</MO_Dark_ShadowClaw.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_XL, 1:MO_Sfx_Generic_Frame_XL -->
+	<MO_Death_Ankhseram.cues>0:MO_Sfx_Generic_Debuff_XL, 1:MO_Sfx_Generic_Frame_XL</MO_Death_Ankhseram.cues>
+	<!-- EN: 1.01:MO_Sfx_Death_Release_S, loop:MO_Sfx_Death_Charge_S -->
+	<MO_Death_Cast_Adept.cues>1.01:MO_Sfx_Death_Release_S, loop:MO_Sfx_Death_Charge_S</MO_Death_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Death_Circle_L, 4.01:MO_Sfx_Death_Release_L, loop:MO_Sfx_Death_Charge_L -->
+	<MO_Death_Cast_Emperor.cues>0:MO_Sfx_Death_Circle_L, 4.01:MO_Sfx_Death_Release_L, loop:MO_Sfx_Death_Charge_L</MO_Death_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Death_Circle_M, 1.61:MO_Sfx_Death_Release_M, loop:MO_Sfx_Death_Charge_M -->
+	<MO_Death_Cast_Expert.cues>0:MO_Sfx_Death_Circle_M, 1.61:MO_Sfx_Death_Release_M, loop:MO_Sfx_Death_Charge_M</MO_Death_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Death_Circle_XL, 6.51:MO_Sfx_Death_Release_XL, loop:MO_Sfx_Death_Charge_XL -->
+	<MO_Death_Cast_God.cues>0:MO_Sfx_Death_Circle_XL, 6.51:MO_Sfx_Death_Release_XL, loop:MO_Sfx_Death_Charge_XL</MO_Death_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Death_Circle_L, 3.01:MO_Sfx_Death_Release_L, loop:MO_Sfx_Death_Charge_L -->
+	<MO_Death_Cast_King.cues>0:MO_Sfx_Death_Circle_L, 3.01:MO_Sfx_Death_Release_L, loop:MO_Sfx_Death_Charge_L</MO_Death_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Death_Release_S, loop:MO_Sfx_Death_Charge_S -->
+	<MO_Death_Cast_Novice.cues>0.61:MO_Sfx_Death_Release_S, loop:MO_Sfx_Death_Charge_S</MO_Death_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Death_Circle_M, 2.41:MO_Sfx_Death_Release_M, loop:MO_Sfx_Death_Charge_M -->
+	<MO_Death_Cast_Saint.cues>0:MO_Sfx_Death_Circle_M, 2.41:MO_Sfx_Death_Release_M, loop:MO_Sfx_Death_Charge_M</MO_Death_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Death_Zonestart_S, loop:MO_Sfx_Death_Zone_S -->
+	<MO_Death_DeadGround.cues>0:MO_Sfx_Death_Zonestart_S, loop:MO_Sfx_Death_Zone_S</MO_Death_DeadGround.cues>
+	<!-- EN: 0:MO_Sfx_Death_Zonestart_L, loop:MO_Sfx_Death_Zone_L -->
+	<MO_Death_Domain.cues>0:MO_Sfx_Death_Zonestart_L, loop:MO_Sfx_Death_Zone_L</MO_Death_Domain.cues>
+	<!-- EN: 0:MO_Sfx_Death_Move_L, 0.35:MO_Sfx_Death_Land_L -->
+	<MO_Death_Exchange.cues>0:MO_Sfx_Death_Move_L, 0.35:MO_Sfx_Death_Land_L</MO_Death_Exchange.cues>
+	<!-- EN: 0.25:MO_Sfx_Generic_Frame_L, 0.25:MO_Sfx_Death_Impact_L -->
+	<MO_Death_GrimHarvest.cues>0.25:MO_Sfx_Generic_Frame_L, 0.25:MO_Sfx_Death_Impact_L</MO_Death_GrimHarvest.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_XL, 1.6:MO_Sfx_Generic_Frame_XL -->
+	<MO_Death_Legion.cues>0:MO_Sfx_Generic_Debuff_XL, 1.6:MO_Sfx_Generic_Frame_XL</MO_Death_Legion.cues>
+	<!-- EN: 0:MO_Sfx_Death_Swing_M, 0.1:MO_Sfx_Death_Blow_M -->
+	<MO_Death_Reap.cues>0:MO_Sfx_Death_Swing_M, 0.1:MO_Sfx_Death_Blow_M</MO_Death_Reap.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_L, 0.7:MO_Sfx_Generic_Frame_L -->
+	<MO_Death_SoulBurst.cues>0:MO_Sfx_Generic_Debuff_L, 0.7:MO_Sfx_Generic_Frame_L</MO_Death_SoulBurst.cues>
+	<!-- EN: 0:MO_Sfx_Death_Swing_S, 0.08:MO_Sfx_Death_Blow_S -->
+	<MO_Death_Touch.cues>0:MO_Sfx_Death_Swing_S, 0.08:MO_Sfx_Death_Blow_S</MO_Death_Touch.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Earth_Impact_S -->
+	<MO_Earth_Boulder_Impact.cues>0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Earth_Impact_S</MO_Earth_Boulder_Impact.cues>
+	<!-- EN: 1.01:MO_Sfx_Earth_Release_S, loop:MO_Sfx_Earth_Charge_S -->
+	<MO_Earth_Cast_Adept.cues>1.01:MO_Sfx_Earth_Release_S, loop:MO_Sfx_Earth_Charge_S</MO_Earth_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Earth_Circle_L, 4.01:MO_Sfx_Earth_Release_L, loop:MO_Sfx_Earth_Charge_L -->
+	<MO_Earth_Cast_Emperor.cues>0:MO_Sfx_Earth_Circle_L, 4.01:MO_Sfx_Earth_Release_L, loop:MO_Sfx_Earth_Charge_L</MO_Earth_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Earth_Circle_M, 1.61:MO_Sfx_Earth_Release_M, loop:MO_Sfx_Earth_Charge_M -->
+	<MO_Earth_Cast_Expert.cues>0:MO_Sfx_Earth_Circle_M, 1.61:MO_Sfx_Earth_Release_M, loop:MO_Sfx_Earth_Charge_M</MO_Earth_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Earth_Circle_XL, 6.51:MO_Sfx_Earth_Release_XL, loop:MO_Sfx_Earth_Charge_XL -->
+	<MO_Earth_Cast_God.cues>0:MO_Sfx_Earth_Circle_XL, 6.51:MO_Sfx_Earth_Release_XL, loop:MO_Sfx_Earth_Charge_XL</MO_Earth_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Earth_Circle_L, 3.01:MO_Sfx_Earth_Release_L, loop:MO_Sfx_Earth_Charge_L -->
+	<MO_Earth_Cast_King.cues>0:MO_Sfx_Earth_Circle_L, 3.01:MO_Sfx_Earth_Release_L, loop:MO_Sfx_Earth_Charge_L</MO_Earth_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Earth_Release_S, loop:MO_Sfx_Earth_Charge_S -->
+	<MO_Earth_Cast_Novice.cues>0.61:MO_Sfx_Earth_Release_S, loop:MO_Sfx_Earth_Charge_S</MO_Earth_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Earth_Circle_M, 2.41:MO_Sfx_Earth_Release_M, loop:MO_Sfx_Earth_Charge_M -->
+	<MO_Earth_Cast_Saint.cues>0:MO_Sfx_Earth_Circle_M, 2.41:MO_Sfx_Earth_Release_M, loop:MO_Sfx_Earth_Charge_M</MO_Earth_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Earth_Zonestart_L, 0.7:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Earth_Zone_L -->
+	<MO_Earth_Earthquake.cues>0:MO_Sfx_Earth_Zonestart_L, 0.7:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Earth_Zone_L</MO_Earth_Earthquake.cues>
+	<!-- EN: 0:MO_Sfx_Earth_Zonestart_S, loop:MO_Sfx_Earth_Zone_S -->
+	<MO_Earth_Quagmire.cues>0:MO_Sfx_Earth_Zonestart_S, loop:MO_Sfx_Earth_Zone_S</MO_Earth_Quagmire.cues>
+	<!-- EN: 0:MO_Sfx_Earth_Zonestart_M, loop:MO_Sfx_Earth_Zone_M -->
+	<MO_Earth_Sandstorm.cues>0:MO_Sfx_Earth_Zonestart_M, loop:MO_Sfx_Earth_Zone_M</MO_Earth_Sandstorm.cues>
+	<!-- EN: 3.4:MO_Sfx_Generic_Frame_L, 3.4:MO_Sfx_Earth_Impact_L, 1.4:MO_Sfx_Build_B2 -->
+	<MO_Earth_StoneForm.cues>3.4:MO_Sfx_Generic_Frame_L, 3.4:MO_Sfx_Earth_Impact_L, 1.4:MO_Sfx_Build_B2</MO_Earth_StoneForm.cues>
+	<!-- EN: 0:MO_Sfx_Earth_Swing_S, 0.3:MO_Sfx_Earth_Blow_S, 0.3:MO_Sfx_Generic_Frame_S -->
+	<MO_Earth_StoneGauntlet.cues>0:MO_Sfx_Earth_Swing_S, 0.3:MO_Sfx_Earth_Blow_S, 0.3:MO_Sfx_Generic_Frame_S</MO_Earth_StoneGauntlet.cues>
+	<!-- EN: 1.5:MO_Sfx_Generic_Frame_M, 1.5:MO_Sfx_Earth_Impact_M, 0.5:MO_Sfx_Build_B1 -->
+	<MO_Earth_StoneSpire.cues>1.5:MO_Sfx_Generic_Frame_M, 1.5:MO_Sfx_Earth_Impact_M, 0.5:MO_Sfx_Build_B1</MO_Earth_StoneSpire.cues>
+	<!-- EN: 5.2:MO_Sfx_Generic_Frame_XL, 5.2:MO_Sfx_Earth_Zonestart_XL -->
+	<MO_Earth_Worldbreaker.cues>5.2:MO_Sfx_Generic_Frame_XL, 5.2:MO_Sfx_Earth_Zonestart_XL</MO_Earth_Worldbreaker.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Explosion_Impact_S -->
+	<MO_Explosion_BlastBead_Hit.cues>0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Explosion_Impact_S</MO_Explosion_BlastBead_Hit.cues>
+	<!-- EN: 0:MO_Sfx_Explosion_Swing_S, 0.05:MO_Sfx_Explosion_Blow_S, 0.05:MO_Sfx_Generic_Frame_S -->
+	<MO_Explosion_BlastKnuckle.cues>0:MO_Sfx_Explosion_Swing_S, 0.05:MO_Sfx_Explosion_Blow_S, 0.05:MO_Sfx_Generic_Frame_S</MO_Explosion_BlastKnuckle.cues>
+	<!-- EN: 0:MO_Sfx_Explosion_Summon_S, 1.3:MO_Sfx_Generic_Frame_S -->
+	<MO_Explosion_BlastMine.cues>0:MO_Sfx_Explosion_Summon_S, 1.3:MO_Sfx_Generic_Frame_S</MO_Explosion_BlastMine.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Explosion_Move_S -->
+	<MO_Explosion_BlastStep_Land.cues>0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Explosion_Move_S</MO_Explosion_BlastStep_Land.cues>
+	<!-- EN: 1.2:MO_Sfx_Explosion_Impact_L, 0.2:MO_Sfx_Build_B1 -->
+	<MO_Explosion_Bombardment.cues>1.2:MO_Sfx_Explosion_Impact_L, 0.2:MO_Sfx_Build_B1</MO_Explosion_Bombardment.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_M, 0:MO_Sfx_Explosion_Impact_M -->
+	<MO_Explosion_Breach.cues>0:MO_Sfx_Generic_Frame_M, 0:MO_Sfx_Explosion_Impact_M</MO_Explosion_Breach.cues>
+	<!-- EN: 1.01:MO_Sfx_Explosion_Release_S, loop:MO_Sfx_Explosion_Charge_S -->
+	<MO_Explosion_Cast_Adept.cues>1.01:MO_Sfx_Explosion_Release_S, loop:MO_Sfx_Explosion_Charge_S</MO_Explosion_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Explosion_Circle_L, 4.01:MO_Sfx_Explosion_Release_L, loop:MO_Sfx_Explosion_Charge_L -->
+	<MO_Explosion_Cast_Emperor.cues>0:MO_Sfx_Explosion_Circle_L, 4.01:MO_Sfx_Explosion_Release_L, loop:MO_Sfx_Explosion_Charge_L</MO_Explosion_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Explosion_Circle_M, 1.61:MO_Sfx_Explosion_Release_M, loop:MO_Sfx_Explosion_Charge_M -->
+	<MO_Explosion_Cast_Expert.cues>0:MO_Sfx_Explosion_Circle_M, 1.61:MO_Sfx_Explosion_Release_M, loop:MO_Sfx_Explosion_Charge_M</MO_Explosion_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Explosion_Circle_XL, 6.51:MO_Sfx_Explosion_Release_XL, loop:MO_Sfx_Explosion_Charge_XL -->
+	<MO_Explosion_Cast_God.cues>0:MO_Sfx_Explosion_Circle_XL, 6.51:MO_Sfx_Explosion_Release_XL, loop:MO_Sfx_Explosion_Charge_XL</MO_Explosion_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Explosion_Circle_L, 3.01:MO_Sfx_Explosion_Release_L, loop:MO_Sfx_Explosion_Charge_L -->
+	<MO_Explosion_Cast_King.cues>0:MO_Sfx_Explosion_Circle_L, 3.01:MO_Sfx_Explosion_Release_L, loop:MO_Sfx_Explosion_Charge_L</MO_Explosion_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Explosion_Release_S, loop:MO_Sfx_Explosion_Charge_S -->
+	<MO_Explosion_Cast_Novice.cues>0.61:MO_Sfx_Explosion_Release_S, loop:MO_Sfx_Explosion_Charge_S</MO_Explosion_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Explosion_Circle_M, 2.41:MO_Sfx_Explosion_Release_M, loop:MO_Sfx_Explosion_Charge_M -->
+	<MO_Explosion_Cast_Saint.cues>0:MO_Sfx_Explosion_Circle_M, 2.41:MO_Sfx_Explosion_Release_M, loop:MO_Sfx_Explosion_Charge_M</MO_Explosion_Cast_Saint.cues>
+	<!-- EN: 3.6:MO_Sfx_Generic_Frame_XL, 3.6:MO_Sfx_Explosion_Impact_XL, 1.6:MO_Sfx_Build_B2 -->
+	<MO_Explosion_Cataclysm.cues>3.6:MO_Sfx_Generic_Frame_XL, 3.6:MO_Sfx_Explosion_Impact_XL, 1.6:MO_Sfx_Build_B2</MO_Explosion_Cataclysm.cues>
+	<!-- EN: 0:MO_Sfx_Explosion_Beamstart_S, 0.75:MO_Sfx_Generic_Frame_S -->
+	<MO_Explosion_ChainBlast.cues>0:MO_Sfx_Explosion_Beamstart_S, 0.75:MO_Sfx_Generic_Frame_S</MO_Explosion_ChainBlast.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_Explosion_Impact_L -->
+	<MO_Explosion_ChainReaction.cues>0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_Explosion_Impact_L</MO_Explosion_ChainReaction.cues>
+	<!-- EN: 0.5:MO_Sfx_Explosion_Impact_M, 0.75:MO_Sfx_Generic_Frame_M -->
+	<MO_Explosion_ClusterStar_Burst.cues>0.5:MO_Sfx_Explosion_Impact_M, 0.75:MO_Sfx_Generic_Frame_M</MO_Explosion_ClusterStar_Burst.cues>
+	<!-- EN: 0.9:MO_Sfx_Generic_Frame_L, 0.9:MO_Sfx_Explosion_Impact_L -->
+	<MO_Explosion_GroundZero.cues>0.9:MO_Sfx_Generic_Frame_L, 0.9:MO_Sfx_Explosion_Impact_L</MO_Explosion_GroundZero.cues>
+	<!-- EN: 2.52:MO_Sfx_Generic_Frame_M, 2.55:MO_Sfx_Explosion_Impact_M, 0.55:MO_Sfx_Build_B2 -->
+	<MO_Explosion_IgnitionMist.cues>2.52:MO_Sfx_Generic_Frame_M, 2.55:MO_Sfx_Explosion_Impact_M, 0.55:MO_Sfx_Build_B2</MO_Explosion_IgnitionMist.cues>
+	<!-- EN: 1:MO_Sfx_Generic_Frame_M, 1:MO_Sfx_Explosion_Impact_M -->
+	<MO_Explosion_Implosion.cues>1:MO_Sfx_Generic_Frame_M, 1:MO_Sfx_Explosion_Impact_M</MO_Explosion_Implosion.cues>
+	<!-- EN: 2.7:MO_Sfx_Generic_Frame_L, 2.7:MO_Sfx_Explosion_Impact_L, 0.7:MO_Sfx_Build_B2 -->
+	<MO_Explosion_ManaBomb.cues>2.7:MO_Sfx_Generic_Frame_L, 2.7:MO_Sfx_Explosion_Impact_L, 0.7:MO_Sfx_Build_B2</MO_Explosion_ManaBomb.cues>
+	<!-- EN: 1.45:MO_Sfx_Generic_Frame_S, 3.45:MO_Sfx_Explosion_Impact_S, 1.45:MO_Sfx_Build_B2 -->
+	<MO_Explosion_StickyCharge.cues>1.45:MO_Sfx_Generic_Frame_S, 3.45:MO_Sfx_Explosion_Impact_S, 1.45:MO_Sfx_Build_B2</MO_Explosion_StickyCharge.cues>
+	<!-- EN: 1.01:MO_Sfx_Fire_Release_S, loop:MO_Sfx_Fire_Charge_S -->
+	<MO_Fire_Cast_Adept.cues>1.01:MO_Sfx_Fire_Release_S, loop:MO_Sfx_Fire_Charge_S</MO_Fire_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Circle_L, 4.01:MO_Sfx_Fire_Release_L, loop:MO_Sfx_Fire_Charge_L -->
+	<MO_Fire_Cast_Emperor.cues>0:MO_Sfx_Fire_Circle_L, 4.01:MO_Sfx_Fire_Release_L, loop:MO_Sfx_Fire_Charge_L</MO_Fire_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Circle_M, 1.61:MO_Sfx_Fire_Release_M, loop:MO_Sfx_Fire_Charge_M -->
+	<MO_Fire_Cast_Expert.cues>0:MO_Sfx_Fire_Circle_M, 1.61:MO_Sfx_Fire_Release_M, loop:MO_Sfx_Fire_Charge_M</MO_Fire_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Circle_XL, 6.51:MO_Sfx_Fire_Release_XL, loop:MO_Sfx_Fire_Charge_XL -->
+	<MO_Fire_Cast_God.cues>0:MO_Sfx_Fire_Circle_XL, 6.51:MO_Sfx_Fire_Release_XL, loop:MO_Sfx_Fire_Charge_XL</MO_Fire_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Circle_L, 3.01:MO_Sfx_Fire_Release_L, loop:MO_Sfx_Fire_Charge_L -->
+	<MO_Fire_Cast_King.cues>0:MO_Sfx_Fire_Circle_L, 3.01:MO_Sfx_Fire_Release_L, loop:MO_Sfx_Fire_Charge_L</MO_Fire_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Fire_Release_S, loop:MO_Sfx_Fire_Charge_S -->
+	<MO_Fire_Cast_Novice.cues>0.61:MO_Sfx_Fire_Release_S, loop:MO_Sfx_Fire_Charge_S</MO_Fire_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Circle_M, 2.41:MO_Sfx_Fire_Release_M, loop:MO_Sfx_Fire_Charge_M -->
+	<MO_Fire_Cast_Saint.cues>0:MO_Sfx_Fire_Circle_M, 2.41:MO_Sfx_Fire_Release_M, loop:MO_Sfx_Fire_Charge_M</MO_Fire_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Swing_S, 0.09:MO_Sfx_Fire_Blow_S, 0.09:MO_Sfx_Generic_Frame_S -->
+	<MO_Fire_EmberFist.cues>0:MO_Sfx_Fire_Swing_S, 0.09:MO_Sfx_Fire_Blow_S, 0.09:MO_Sfx_Generic_Frame_S</MO_Fire_EmberFist.cues>
+	<!-- EN: 4.8:MO_Sfx_Generic_Frame_XL, 4.8:MO_Sfx_Fire_Impact_XL, 0.8:MO_Sfx_Build_B4, 5.06:MO_Sfx_Generic_Frame_XL -->
+	<MO_Fire_FallenSun.cues>4.8:MO_Sfx_Generic_Frame_XL, 4.8:MO_Sfx_Fire_Impact_XL, 0.8:MO_Sfx_Build_B4, 5.06:MO_Sfx_Generic_Frame_XL</MO_Fire_FallenSun.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_Fire_Zonestart_L, loop:MO_Sfx_Fire_Zone_L -->
+	<MO_Fire_Firestorm.cues>0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_Fire_Zonestart_L, loop:MO_Sfx_Fire_Zone_L</MO_Fire_Firestorm.cues>
+	<!-- EN: 1.5:MO_Sfx_Generic_Frame_M, 1.5:MO_Sfx_Fire_Impact_M, 0.5:MO_Sfx_Build_B1 -->
+	<MO_Fire_FlamePillar.cues>1.5:MO_Sfx_Generic_Frame_M, 1.5:MO_Sfx_Fire_Impact_M, 0.5:MO_Sfx_Build_B1</MO_Fire_FlamePillar.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Swing_S, 0.12:MO_Sfx_Fire_Blow_S -->
+	<MO_Fire_FlameSlash.cues>0:MO_Sfx_Fire_Swing_S, 0.12:MO_Sfx_Fire_Blow_S</MO_Fire_FlameSlash.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Beamstart_S, loop:MO_Sfx_Fire_Beam_S -->
+	<MO_Fire_FlameSpray.cues>0:MO_Sfx_Fire_Beamstart_S, loop:MO_Sfx_Fire_Beam_S</MO_Fire_FlameSpray.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Zonestart_M, loop:MO_Sfx_Fire_Zone_M -->
+	<MO_Fire_HeatHaze.cues>0:MO_Sfx_Fire_Zonestart_M, loop:MO_Sfx_Fire_Zone_M</MO_Fire_HeatHaze.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Blow_M, 0:MO_Sfx_Fire_Swing_M -->
+	<MO_Fire_HundredEmbers.cues>0:MO_Sfx_Fire_Blow_M, 0:MO_Sfx_Fire_Swing_M</MO_Fire_HundredEmbers.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_M, 0:MO_Sfx_Fire_Impact_M -->
+	<MO_Fire_Impact.cues>0:MO_Sfx_Generic_Frame_M, 0:MO_Sfx_Fire_Impact_M</MO_Fire_Impact.cues>
+	<!-- EN: 1.8:MO_Sfx_Fire_Impact_L, 0.8:MO_Sfx_Build_B1 -->
+	<MO_Fire_Meteor.cues>1.8:MO_Sfx_Fire_Impact_L, 0.8:MO_Sfx_Build_B1</MO_Fire_Meteor.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_L, 1.7:MO_Sfx_Generic_Frame_L -->
+	<MO_Fire_PhoenixRebirth.cues>0:MO_Sfx_Generic_Frame_L, 1.7:MO_Sfx_Generic_Frame_L</MO_Fire_PhoenixRebirth.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Swing_S, 0.1:MO_Sfx_Fire_Blow_S -->
+	<MO_Fire_RisingSun.cues>0:MO_Sfx_Fire_Swing_S, 0.1:MO_Sfx_Fire_Blow_S</MO_Fire_RisingSun.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Swing_M, 0.12:MO_Sfx_Fire_Blow_M -->
+	<MO_Fire_SearingThrust.cues>0:MO_Sfx_Fire_Swing_M, 0.12:MO_Sfx_Fire_Blow_M</MO_Fire_SearingThrust.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Beamstart_L, 0.35:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Fire_Beam_L -->
+	<MO_Fire_SunLance.cues>0:MO_Sfx_Fire_Beamstart_L, 0.35:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Fire_Beam_L</MO_Fire_SunLance.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Zonestart_M, loop:MO_Sfx_Fire_Zone_M -->
+	<MO_Fire_WallOfFire.cues>0:MO_Sfx_Fire_Zonestart_M, loop:MO_Sfx_Fire_Zone_M</MO_Fire_WallOfFire.cues>
+	<!-- EN: 0:MO_Sfx_Fire_Swing_M, 0.18:MO_Sfx_Fire_Blow_M -->
+	<MO_Fire_WhirlOfFlame.cues>0:MO_Sfx_Fire_Swing_M, 0.18:MO_Sfx_Fire_Blow_M</MO_Fire_WhirlOfFlame.cues>
+	<!-- EN: 3.6:MO_Sfx_Generic_Frame_XL, 6:MO_Sfx_Generic_Frame_XL, 6:MO_Sfx_Ice_Zonestart_XL -->
+	<MO_Ice_AbsoluteZero.cues>3.6:MO_Sfx_Generic_Frame_XL, 6:MO_Sfx_Generic_Frame_XL, 6:MO_Sfx_Ice_Zonestart_XL</MO_Ice_AbsoluteZero.cues>
+	<!-- EN: 0.6:MO_Sfx_Ice_Zonestart_L, loop:MO_Sfx_Ice_Zone_L -->
+	<MO_Ice_Blizzard.cues>0.6:MO_Sfx_Ice_Zonestart_L, loop:MO_Sfx_Ice_Zone_L</MO_Ice_Blizzard.cues>
+	<!-- EN: 1.01:MO_Sfx_Ice_Release_S, loop:MO_Sfx_Ice_Charge_S -->
+	<MO_Ice_Cast_Adept.cues>1.01:MO_Sfx_Ice_Release_S, loop:MO_Sfx_Ice_Charge_S</MO_Ice_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Ice_Circle_L, 4.01:MO_Sfx_Ice_Release_L, loop:MO_Sfx_Ice_Charge_L -->
+	<MO_Ice_Cast_Emperor.cues>0:MO_Sfx_Ice_Circle_L, 4.01:MO_Sfx_Ice_Release_L, loop:MO_Sfx_Ice_Charge_L</MO_Ice_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Ice_Circle_M, 1.61:MO_Sfx_Ice_Release_M, loop:MO_Sfx_Ice_Charge_M -->
+	<MO_Ice_Cast_Expert.cues>0:MO_Sfx_Ice_Circle_M, 1.61:MO_Sfx_Ice_Release_M, loop:MO_Sfx_Ice_Charge_M</MO_Ice_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Ice_Circle_XL, 6.51:MO_Sfx_Ice_Release_XL, loop:MO_Sfx_Ice_Charge_XL -->
+	<MO_Ice_Cast_God.cues>0:MO_Sfx_Ice_Circle_XL, 6.51:MO_Sfx_Ice_Release_XL, loop:MO_Sfx_Ice_Charge_XL</MO_Ice_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Ice_Circle_L, 3.01:MO_Sfx_Ice_Release_L, loop:MO_Sfx_Ice_Charge_L -->
+	<MO_Ice_Cast_King.cues>0:MO_Sfx_Ice_Circle_L, 3.01:MO_Sfx_Ice_Release_L, loop:MO_Sfx_Ice_Charge_L</MO_Ice_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Ice_Release_S, loop:MO_Sfx_Ice_Charge_S -->
+	<MO_Ice_Cast_Novice.cues>0.61:MO_Sfx_Ice_Release_S, loop:MO_Sfx_Ice_Charge_S</MO_Ice_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Ice_Circle_M, 2.41:MO_Sfx_Ice_Release_M, loop:MO_Sfx_Ice_Charge_M -->
+	<MO_Ice_Cast_Saint.cues>0:MO_Sfx_Ice_Circle_M, 2.41:MO_Sfx_Ice_Release_M, loop:MO_Sfx_Ice_Charge_M</MO_Ice_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Ice_Swing_S, 0.06:MO_Sfx_Ice_Blow_S -->
+	<MO_Ice_FrozenGrasp.cues>0:MO_Sfx_Ice_Swing_S, 0.06:MO_Sfx_Ice_Blow_S</MO_Ice_FrozenGrasp.cues>
+	<!-- EN: 0:MO_Sfx_Ice_Beamstart_L, 0.76:MO_Sfx_Generic_Frame_L -->
+	<MO_Ice_GlacierRush.cues>0:MO_Sfx_Ice_Beamstart_L, 0.76:MO_Sfx_Generic_Frame_L</MO_Ice_GlacierRush.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_Ice_Impact_L -->
+	<MO_Ice_Glissade_Arrive.cues>0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_Ice_Impact_L</MO_Ice_Glissade_Arrive.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_M, 0.07:MO_Sfx_Generic_Frame_M -->
+	<MO_Ice_IcePrison.cues>0:MO_Sfx_Generic_Debuff_M, 0.07:MO_Sfx_Generic_Frame_M</MO_Ice_IcePrison.cues>
+	<!-- EN: 0:MO_Sfx_Ice_Zonestart_S, loop:MO_Sfx_Ice_Zone_S -->
+	<MO_Ice_IceSheet.cues>0:MO_Sfx_Ice_Zonestart_S, loop:MO_Sfx_Ice_Zone_S</MO_Ice_IceSheet.cues>
+	<!-- EN: 1.5:MO_Sfx_Generic_Frame_M, 1.5:MO_Sfx_Ice_Impact_M, 0.5:MO_Sfx_Build_B1 -->
+	<MO_Ice_Icefall.cues>1.5:MO_Sfx_Generic_Frame_M, 1.5:MO_Sfx_Ice_Impact_M, 0.5:MO_Sfx_Build_B1</MO_Ice_Icefall.cues>
+	<!-- EN: 0:MO_Sfx_Light_Heal_XL, 3.2:MO_Sfx_Generic_Frame_XL -->
+	<MO_Light_Advent.cues>0:MO_Sfx_Light_Heal_XL, 3.2:MO_Sfx_Generic_Frame_XL</MO_Light_Advent.cues>
+	<!-- EN: 0:MO_Sfx_Light_Zonestart_M, loop:MO_Sfx_Light_Zone_M -->
+	<MO_Light_Aegis.cues>0:MO_Sfx_Light_Zonestart_M, loop:MO_Sfx_Light_Zone_M</MO_Light_Aegis.cues>
+	<!-- EN: 0.7:MO_Sfx_Light_Impact_M, 0.72:MO_Sfx_Generic_Frame_M -->
+	<MO_Light_ArrowsOfDawn.cues>0.7:MO_Sfx_Light_Impact_M, 0.72:MO_Sfx_Generic_Frame_M</MO_Light_ArrowsOfDawn.cues>
+	<!-- EN: 1.01:MO_Sfx_Light_Release_S, loop:MO_Sfx_Light_Charge_S -->
+	<MO_Light_Cast_Adept.cues>1.01:MO_Sfx_Light_Release_S, loop:MO_Sfx_Light_Charge_S</MO_Light_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Light_Circle_L, 4.01:MO_Sfx_Light_Release_L, loop:MO_Sfx_Light_Charge_L -->
+	<MO_Light_Cast_Emperor.cues>0:MO_Sfx_Light_Circle_L, 4.01:MO_Sfx_Light_Release_L, loop:MO_Sfx_Light_Charge_L</MO_Light_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Light_Circle_M, 1.61:MO_Sfx_Light_Release_M, loop:MO_Sfx_Light_Charge_M -->
+	<MO_Light_Cast_Expert.cues>0:MO_Sfx_Light_Circle_M, 1.61:MO_Sfx_Light_Release_M, loop:MO_Sfx_Light_Charge_M</MO_Light_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Light_Circle_XL, 6.51:MO_Sfx_Light_Release_XL, loop:MO_Sfx_Light_Charge_XL -->
+	<MO_Light_Cast_God.cues>0:MO_Sfx_Light_Circle_XL, 6.51:MO_Sfx_Light_Release_XL, loop:MO_Sfx_Light_Charge_XL</MO_Light_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Light_Circle_L, 3.01:MO_Sfx_Light_Release_L, loop:MO_Sfx_Light_Charge_L -->
+	<MO_Light_Cast_King.cues>0:MO_Sfx_Light_Circle_L, 3.01:MO_Sfx_Light_Release_L, loop:MO_Sfx_Light_Charge_L</MO_Light_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Light_Release_S, loop:MO_Sfx_Light_Charge_S -->
+	<MO_Light_Cast_Novice.cues>0.61:MO_Sfx_Light_Release_S, loop:MO_Sfx_Light_Charge_S</MO_Light_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Light_Circle_M, 2.41:MO_Sfx_Light_Release_M, loop:MO_Sfx_Light_Charge_M -->
+	<MO_Light_Cast_Saint.cues>0:MO_Sfx_Light_Circle_M, 2.41:MO_Sfx_Light_Release_M, loop:MO_Sfx_Light_Charge_M</MO_Light_Cast_Saint.cues>
+	<!-- EN: 0.45:MO_Sfx_Generic_Frame_M, 0.45:MO_Sfx_Light_Impact_M -->
+	<MO_Light_Judgment.cues>0.45:MO_Sfx_Generic_Frame_M, 0.45:MO_Sfx_Light_Impact_M</MO_Light_Judgment.cues>
+	<!-- EN: 0:MO_Sfx_Light_Move_L, 0.1:MO_Sfx_Light_Land_L -->
+	<MO_Light_Lightstep_Leave.cues>0:MO_Sfx_Light_Move_L, 0.1:MO_Sfx_Light_Land_L</MO_Light_Lightstep_Leave.cues>
+	<!-- EN: 1.2:MO_Sfx_Generic_Frame_L, 1.2:MO_Sfx_Light_Zonestart_L, loop:MO_Sfx_Light_Zone_L -->
+	<MO_Light_PrismaticCage.cues>1.2:MO_Sfx_Generic_Frame_L, 1.2:MO_Sfx_Light_Zonestart_L, loop:MO_Sfx_Light_Zone_L</MO_Light_PrismaticCage.cues>
+	<!-- EN: 0:MO_Sfx_Light_Swing_S, 0.07:MO_Sfx_Light_Blow_S, 0.07:MO_Sfx_Generic_Frame_S -->
+	<MO_Light_RadiantBlade.cues>0:MO_Sfx_Light_Swing_S, 0.07:MO_Sfx_Light_Blow_S, 0.07:MO_Sfx_Generic_Frame_S</MO_Light_RadiantBlade.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Light_Impact_S -->
+	<MO_Light_RadiantLance_Hit.cues>0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Light_Impact_S</MO_Light_RadiantLance_Hit.cues>
+	<!-- EN: 1.2:MO_Sfx_Light_Zonestart_M, loop:MO_Sfx_Light_Zone_M -->
+	<MO_Light_Sanctuary.cues>1.2:MO_Sfx_Light_Zonestart_M, loop:MO_Sfx_Light_Zone_M</MO_Light_Sanctuary.cues>
+	<!-- EN: 0:MO_Sfx_Light_Heal_XL, 3.6:MO_Sfx_Generic_Frame_XL -->
+	<MO_Light_SecondDawn.cues>0:MO_Sfx_Light_Heal_XL, 3.6:MO_Sfx_Generic_Frame_XL</MO_Light_SecondDawn.cues>
+	<!-- EN: 1.8:MO_Sfx_Generic_Frame_L, 1.8:MO_Sfx_Light_Zonestart_L -->
+	<MO_Light_Sunburst.cues>1.8:MO_Sfx_Generic_Frame_L, 1.8:MO_Sfx_Light_Zonestart_L</MO_Light_Sunburst.cues>
+	<!-- EN: 1.5:MO_Sfx_Generic_Frame_L, 1.5:MO_Sfx_Light_Impact_L, 0.5:MO_Sfx_Build_B1 -->
+	<MO_Light_SwordOfHeaven.cues>1.5:MO_Sfx_Generic_Frame_L, 1.5:MO_Sfx_Light_Impact_L, 0.5:MO_Sfx_Build_B1</MO_Light_SwordOfHeaven.cues>
+	<!-- EN: 0:MO_Sfx_Lightning_Beamstart_S, loop:MO_Sfx_Lightning_Beam_S -->
+	<MO_Lightning_ArcSpray.cues>0:MO_Sfx_Lightning_Beamstart_S, loop:MO_Sfx_Lightning_Beam_S</MO_Lightning_ArcSpray.cues>
+	<!-- EN: 4:MO_Sfx_Lightning_Impact_M, 2:MO_Sfx_Build_B2 -->
+	<MO_Lightning_BallLightning.cues>4:MO_Sfx_Lightning_Impact_M, 2:MO_Sfx_Build_B2</MO_Lightning_BallLightning.cues>
+	<!-- EN: 1.01:MO_Sfx_Lightning_Release_S, loop:MO_Sfx_Lightning_Charge_S -->
+	<MO_Lightning_Cast_Adept.cues>1.01:MO_Sfx_Lightning_Release_S, loop:MO_Sfx_Lightning_Charge_S</MO_Lightning_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Lightning_Circle_L, 4.01:MO_Sfx_Lightning_Release_L, loop:MO_Sfx_Lightning_Charge_L -->
+	<MO_Lightning_Cast_Emperor.cues>0:MO_Sfx_Lightning_Circle_L, 4.01:MO_Sfx_Lightning_Release_L, loop:MO_Sfx_Lightning_Charge_L</MO_Lightning_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Lightning_Circle_M, 1.61:MO_Sfx_Lightning_Release_M, loop:MO_Sfx_Lightning_Charge_M -->
+	<MO_Lightning_Cast_Expert.cues>0:MO_Sfx_Lightning_Circle_M, 1.61:MO_Sfx_Lightning_Release_M, loop:MO_Sfx_Lightning_Charge_M</MO_Lightning_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Lightning_Circle_XL, 6.51:MO_Sfx_Lightning_Release_XL, loop:MO_Sfx_Lightning_Charge_XL -->
+	<MO_Lightning_Cast_God.cues>0:MO_Sfx_Lightning_Circle_XL, 6.51:MO_Sfx_Lightning_Release_XL, loop:MO_Sfx_Lightning_Charge_XL</MO_Lightning_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Lightning_Circle_L, 3.01:MO_Sfx_Lightning_Release_L, loop:MO_Sfx_Lightning_Charge_L -->
+	<MO_Lightning_Cast_King.cues>0:MO_Sfx_Lightning_Circle_L, 3.01:MO_Sfx_Lightning_Release_L, loop:MO_Sfx_Lightning_Charge_L</MO_Lightning_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Lightning_Release_S, loop:MO_Sfx_Lightning_Charge_S -->
+	<MO_Lightning_Cast_Novice.cues>0.61:MO_Sfx_Lightning_Release_S, loop:MO_Sfx_Lightning_Charge_S</MO_Lightning_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Lightning_Circle_M, 2.41:MO_Sfx_Lightning_Release_M, loop:MO_Sfx_Lightning_Charge_M -->
+	<MO_Lightning_Cast_Saint.cues>0:MO_Sfx_Lightning_Circle_M, 2.41:MO_Sfx_Lightning_Release_M, loop:MO_Sfx_Lightning_Charge_M</MO_Lightning_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Lightning_Impact_S -->
+	<MO_Lightning_ChainLightning_Jump.cues>0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Lightning_Impact_S</MO_Lightning_ChainLightning_Jump.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Lightning_Move_S -->
+	<MO_Lightning_FlashStep_Arrive.cues>0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Lightning_Move_S</MO_Lightning_FlashStep_Arrive.cues>
+	<!-- EN: 0:MO_Sfx_Lightning_Move_S, 0.05:MO_Sfx_Generic_Frame_S, 0.05:MO_Sfx_Lightning_Land_S -->
+	<MO_Lightning_FlashStrike_Cut.cues>0:MO_Sfx_Lightning_Move_S, 0.05:MO_Sfx_Generic_Frame_S, 0.05:MO_Sfx_Lightning_Land_S</MO_Lightning_FlashStrike_Cut.cues>
+	<!-- EN: 4.6:MO_Sfx_Generic_Frame_XL, 4.6:MO_Sfx_Lightning_Zonestart_XL -->
+	<MO_Lightning_Judgement.cues>4.6:MO_Sfx_Generic_Frame_XL, 4.6:MO_Sfx_Lightning_Zonestart_XL</MO_Lightning_Judgement.cues>
+	<!-- EN: 0.3:MO_Sfx_Generic_Frame_M, 0.3:MO_Sfx_Lightning_Impact_M -->
+	<MO_Lightning_LightningSpear_Hit.cues>0.3:MO_Sfx_Generic_Frame_M, 0.3:MO_Sfx_Lightning_Impact_M</MO_Lightning_LightningSpear_Hit.cues>
+	<!-- EN: 0:MO_Sfx_Lightning_Move_L, 0.14:MO_Sfx_Generic_Frame_L, 0.14:MO_Sfx_Lightning_Land_L -->
+	<MO_Lightning_StormAscension_Down.cues>0:MO_Sfx_Lightning_Move_L, 0.14:MO_Sfx_Generic_Frame_L, 0.14:MO_Sfx_Lightning_Land_L</MO_Lightning_StormAscension_Down.cues>
+	<!-- EN: 1.7:MO_Sfx_Generic_Frame_L, 1.7:MO_Sfx_Lightning_Zonestart_L -->
+	<MO_Lightning_ThunderDragon.cues>1.7:MO_Sfx_Generic_Frame_L, 1.7:MO_Sfx_Lightning_Zonestart_L</MO_Lightning_ThunderDragon.cues>
+	<!-- EN: 0.42:MO_Sfx_Generic_Frame_M, 0.42:MO_Sfx_Lightning_Impact_M -->
+	<MO_Lightning_Thunderbolt.cues>0.42:MO_Sfx_Generic_Frame_M, 0.42:MO_Sfx_Lightning_Impact_M</MO_Lightning_Thunderbolt.cues>
+	<!-- EN: 0.9:MO_Sfx_Generic_Frame_L, 0.9:MO_Sfx_Lightning_Impact_L -->
+	<MO_Lightning_Thunderclap.cues>0.9:MO_Sfx_Generic_Frame_L, 0.9:MO_Sfx_Lightning_Impact_L</MO_Lightning_Thunderclap.cues>
+	<!-- EN: 1.01:MO_Sfx_Love_Release_Adept, loop:MO_Sfx_Love_Charge -->
+	<MO_Love_Cast_Adept.cues>1.01:MO_Sfx_Love_Release_Adept, loop:MO_Sfx_Love_Charge</MO_Love_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Love_Circle_L, 4.01:MO_Sfx_Love_Release_Emperor, loop:MO_Sfx_Love_Charge_Great -->
+	<MO_Love_Cast_Emperor.cues>0:MO_Sfx_Love_Circle_L, 4.01:MO_Sfx_Love_Release_Emperor, loop:MO_Sfx_Love_Charge_Great</MO_Love_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Love_Circle_M, 1.61:MO_Sfx_Love_Release_Expert, loop:MO_Sfx_Love_Charge -->
+	<MO_Love_Cast_Expert.cues>0:MO_Sfx_Love_Circle_M, 1.61:MO_Sfx_Love_Release_Expert, loop:MO_Sfx_Love_Charge</MO_Love_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Love_Circle_XL, 6.51:MO_Sfx_Love_Release_God, loop:MO_Sfx_Love_Charge_Great -->
+	<MO_Love_Cast_God.cues>0:MO_Sfx_Love_Circle_XL, 6.51:MO_Sfx_Love_Release_God, loop:MO_Sfx_Love_Charge_Great</MO_Love_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Love_Circle_L, 3.01:MO_Sfx_Love_Release_King, loop:MO_Sfx_Love_Charge_Great -->
+	<MO_Love_Cast_King.cues>0:MO_Sfx_Love_Circle_L, 3.01:MO_Sfx_Love_Release_King, loop:MO_Sfx_Love_Charge_Great</MO_Love_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Love_Release_Novice, loop:MO_Sfx_Love_Charge -->
+	<MO_Love_Cast_Novice.cues>0.61:MO_Sfx_Love_Release_Novice, loop:MO_Sfx_Love_Charge</MO_Love_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Love_Circle_M, 2.41:MO_Sfx_Love_Release_Saint, loop:MO_Sfx_Love_Charge -->
+	<MO_Love_Cast_Saint.cues>0:MO_Sfx_Love_Circle_M, 2.41:MO_Sfx_Love_Release_Saint, loop:MO_Sfx_Love_Charge</MO_Love_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Love_EveryonesWish, 2.2:MO_Sfx_Generic_Frame_M -->
+	<MO_Love_EveryonesWish.cues>0:MO_Sfx_Love_EveryonesWish, 2.2:MO_Sfx_Generic_Frame_M</MO_Love_EveryonesWish.cues>
+	<!-- EN: 0:MO_Sfx_Love_FinalForm, 1:MO_Sfx_Generic_Frame_M -->
+	<MO_Love_FinalForm.cues>0:MO_Sfx_Love_FinalForm, 1:MO_Sfx_Generic_Frame_M</MO_Love_FinalForm.cues>
+	<!-- EN: 0:MO_Sfx_Love_HappyEnding, 3.4:MO_Sfx_Generic_Frame_M -->
+	<MO_Love_HappyEnding.cues>0:MO_Sfx_Love_HappyEnding, 3.4:MO_Sfx_Generic_Frame_M</MO_Love_HappyEnding.cues>
+	<!-- EN: 0:MO_Sfx_Love_HarmonyBeam, loop:MO_Sfx_Love_Beam -->
+	<MO_Love_HarmonyBeam.cues>0:MO_Sfx_Love_HarmonyBeam, loop:MO_Sfx_Love_Beam</MO_Love_HarmonyBeam.cues>
+	<!-- EN: 0:MO_Sfx_Love_PureHeart, 2.55:MO_Sfx_Generic_Frame_M -->
+	<MO_Love_PureHeart.cues>0:MO_Sfx_Love_PureHeart, 2.55:MO_Sfx_Generic_Frame_M</MO_Love_PureHeart.cues>
+	<!-- EN: 0.34:MO_Sfx_Generic_Frame_L, 0.34:MO_Sfx_Mana_Impact_L -->
+	<MO_Mana_Burst.cues>0.34:MO_Sfx_Generic_Frame_L, 0.34:MO_Sfx_Mana_Impact_L</MO_Mana_Burst.cues>
+	<!-- EN: 1.01:MO_Sfx_Mana_Release_S, loop:MO_Sfx_Mana_Charge_S -->
+	<MO_Mana_Cast_Adept.cues>1.01:MO_Sfx_Mana_Release_S, loop:MO_Sfx_Mana_Charge_S</MO_Mana_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Mana_Circle_L, 4.01:MO_Sfx_Mana_Release_L, loop:MO_Sfx_Mana_Charge_L -->
+	<MO_Mana_Cast_Emperor.cues>0:MO_Sfx_Mana_Circle_L, 4.01:MO_Sfx_Mana_Release_L, loop:MO_Sfx_Mana_Charge_L</MO_Mana_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Mana_Circle_M, 1.61:MO_Sfx_Mana_Release_M, loop:MO_Sfx_Mana_Charge_M -->
+	<MO_Mana_Cast_Expert.cues>0:MO_Sfx_Mana_Circle_M, 1.61:MO_Sfx_Mana_Release_M, loop:MO_Sfx_Mana_Charge_M</MO_Mana_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Mana_Circle_XL, 6.51:MO_Sfx_Mana_Release_XL, loop:MO_Sfx_Mana_Charge_XL -->
+	<MO_Mana_Cast_God.cues>0:MO_Sfx_Mana_Circle_XL, 6.51:MO_Sfx_Mana_Release_XL, loop:MO_Sfx_Mana_Charge_XL</MO_Mana_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Mana_Circle_L, 3.01:MO_Sfx_Mana_Release_L, loop:MO_Sfx_Mana_Charge_L -->
+	<MO_Mana_Cast_King.cues>0:MO_Sfx_Mana_Circle_L, 3.01:MO_Sfx_Mana_Release_L, loop:MO_Sfx_Mana_Charge_L</MO_Mana_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Mana_Release_S, loop:MO_Sfx_Mana_Charge_S -->
+	<MO_Mana_Cast_Novice.cues>0.61:MO_Sfx_Mana_Release_S, loop:MO_Sfx_Mana_Charge_S</MO_Mana_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Mana_Circle_M, 2.41:MO_Sfx_Mana_Release_M, loop:MO_Sfx_Mana_Charge_M -->
+	<MO_Mana_Cast_Saint.cues>0:MO_Sfx_Mana_Circle_M, 2.41:MO_Sfx_Mana_Release_M, loop:MO_Sfx_Mana_Charge_M</MO_Mana_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_L, 0.17:MO_Sfx_Generic_Frame_L -->
+	<MO_Mana_Counterspell.cues>0:MO_Sfx_Generic_Debuff_L, 0.17:MO_Sfx_Generic_Frame_L</MO_Mana_Counterspell.cues>
+	<!-- EN: 0.88:MO_Sfx_Mana_Zonestart_M, loop:MO_Sfx_Mana_Zone_M -->
+	<MO_Mana_Dome.cues>0.88:MO_Sfx_Mana_Zonestart_M, loop:MO_Sfx_Mana_Zone_M</MO_Mana_Dome.cues>
+	<!-- EN: 0:MO_Sfx_Mana_Beamstart_M, loop:MO_Sfx_Mana_Beam_M -->
+	<MO_Mana_Drain.cues>0:MO_Sfx_Mana_Beamstart_M, loop:MO_Sfx_Mana_Beam_M</MO_Mana_Drain.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_L, 0:MO_Sfx_Mana_Move_L -->
+	<MO_Mana_Gate.cues>0:MO_Sfx_Generic_Debuff_L, 0:MO_Sfx_Mana_Move_L</MO_Mana_Gate.cues>
+	<!-- EN: 0:MO_Sfx_Mana_Beamstart_S, loop:MO_Sfx_Mana_Beam_S -->
+	<MO_Mana_Transfer.cues>0:MO_Sfx_Mana_Beamstart_S, loop:MO_Sfx_Mana_Beam_S</MO_Mana_Transfer.cues>
+	<!-- EN: 0:MO_Sfx_Mana_Buff_XL, 0.45:MO_Sfx_Generic_Frame_XL -->
+	<MO_Mana_Unbound.cues>0:MO_Sfx_Mana_Buff_XL, 0.45:MO_Sfx_Generic_Frame_XL</MO_Mana_Unbound.cues>
+	<!-- EN: 1.28:MO_Sfx_Generic_Frame_L, 1.28:MO_Sfx_Metal_Impact_L, 0.28:MO_Sfx_Build_B1 -->
+	<MO_Metal_BladeRain.cues>1.28:MO_Sfx_Generic_Frame_L, 1.28:MO_Sfx_Metal_Impact_L, 0.28:MO_Sfx_Build_B1</MO_Metal_BladeRain.cues>
+	<!-- EN: 1.01:MO_Sfx_Metal_Release_S, loop:MO_Sfx_Metal_Charge_S -->
+	<MO_Metal_Cast_Adept.cues>1.01:MO_Sfx_Metal_Release_S, loop:MO_Sfx_Metal_Charge_S</MO_Metal_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Metal_Circle_L, 4.01:MO_Sfx_Metal_Release_L, loop:MO_Sfx_Metal_Charge_L -->
+	<MO_Metal_Cast_Emperor.cues>0:MO_Sfx_Metal_Circle_L, 4.01:MO_Sfx_Metal_Release_L, loop:MO_Sfx_Metal_Charge_L</MO_Metal_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Metal_Circle_M, 1.61:MO_Sfx_Metal_Release_M, loop:MO_Sfx_Metal_Charge_M -->
+	<MO_Metal_Cast_Expert.cues>0:MO_Sfx_Metal_Circle_M, 1.61:MO_Sfx_Metal_Release_M, loop:MO_Sfx_Metal_Charge_M</MO_Metal_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Metal_Circle_XL, 6.51:MO_Sfx_Metal_Release_XL, loop:MO_Sfx_Metal_Charge_XL -->
+	<MO_Metal_Cast_God.cues>0:MO_Sfx_Metal_Circle_XL, 6.51:MO_Sfx_Metal_Release_XL, loop:MO_Sfx_Metal_Charge_XL</MO_Metal_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Metal_Circle_L, 3.01:MO_Sfx_Metal_Release_L, loop:MO_Sfx_Metal_Charge_L -->
+	<MO_Metal_Cast_King.cues>0:MO_Sfx_Metal_Circle_L, 3.01:MO_Sfx_Metal_Release_L, loop:MO_Sfx_Metal_Charge_L</MO_Metal_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Metal_Release_S, loop:MO_Sfx_Metal_Charge_S -->
+	<MO_Metal_Cast_Novice.cues>0.61:MO_Sfx_Metal_Release_S, loop:MO_Sfx_Metal_Charge_S</MO_Metal_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Metal_Circle_M, 2.41:MO_Sfx_Metal_Release_M, loop:MO_Sfx_Metal_Charge_M -->
+	<MO_Metal_Cast_Saint.cues>0:MO_Sfx_Metal_Circle_M, 2.41:MO_Sfx_Metal_Release_M, loop:MO_Sfx_Metal_Charge_M</MO_Metal_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Metal_Swing_S, 0.3:MO_Sfx_Metal_Blow_S, 0.3:MO_Sfx_Generic_Frame_S -->
+	<MO_Metal_HammerBlow.cues>0:MO_Sfx_Metal_Swing_S, 0.3:MO_Sfx_Metal_Blow_S, 0.3:MO_Sfx_Generic_Frame_S</MO_Metal_HammerBlow.cues>
+	<!-- EN: 2:MO_Sfx_Generic_Frame_XL, 2:MO_Sfx_Metal_Summon_XL -->
+	<MO_Metal_MachineGod.cues>2:MO_Sfx_Generic_Frame_XL, 2:MO_Sfx_Metal_Summon_XL</MO_Metal_MachineGod.cues>
+	<!-- EN: 1.5:MO_Sfx_Generic_Frame_L, 1.5:MO_Sfx_Metal_Summon_L -->
+	<MO_Metal_Reforge.cues>1.5:MO_Sfx_Generic_Frame_L, 1.5:MO_Sfx_Metal_Summon_L</MO_Metal_Reforge.cues>
+	<!-- EN: 1.4:MO_Sfx_Generic_Frame_L, 1.4:MO_Sfx_Metal_Summon_L -->
+	<MO_Metal_Scrapborn.cues>1.4:MO_Sfx_Generic_Frame_L, 1.4:MO_Sfx_Metal_Summon_L</MO_Metal_Scrapborn.cues>
+	<!-- EN: 3:MO_Sfx_Generic_Frame_XL, 3:MO_Sfx_Metal_Impact_XL, 1:MO_Sfx_Build_B2 -->
+	<MO_Metal_SwordOfHeaven.cues>3:MO_Sfx_Generic_Frame_XL, 3:MO_Sfx_Metal_Impact_XL, 1:MO_Sfx_Build_B2</MO_Metal_SwordOfHeaven.cues>
+	<!-- EN: 1.01:MO_Sfx_Sound_Release_Adept, loop:MO_Sfx_Sound_Charge -->
+	<MO_Sound_Cast_Adept.cues>1.01:MO_Sfx_Sound_Release_Adept, loop:MO_Sfx_Sound_Charge</MO_Sound_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Circle_L, 4.01:MO_Sfx_Sound_Release_Emperor, loop:MO_Sfx_Sound_Charge_Great -->
+	<MO_Sound_Cast_Emperor.cues>0:MO_Sfx_Sound_Circle_L, 4.01:MO_Sfx_Sound_Release_Emperor, loop:MO_Sfx_Sound_Charge_Great</MO_Sound_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Circle_M, 1.61:MO_Sfx_Sound_Release_Expert, loop:MO_Sfx_Sound_Charge -->
+	<MO_Sound_Cast_Expert.cues>0:MO_Sfx_Sound_Circle_M, 1.61:MO_Sfx_Sound_Release_Expert, loop:MO_Sfx_Sound_Charge</MO_Sound_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Circle_XL, 6.51:MO_Sfx_Sound_Release_God, loop:MO_Sfx_Sound_Charge_Great -->
+	<MO_Sound_Cast_God.cues>0:MO_Sfx_Sound_Circle_XL, 6.51:MO_Sfx_Sound_Release_God, loop:MO_Sfx_Sound_Charge_Great</MO_Sound_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Circle_L, 3.01:MO_Sfx_Sound_Release_King, loop:MO_Sfx_Sound_Charge_Great -->
+	<MO_Sound_Cast_King.cues>0:MO_Sfx_Sound_Circle_L, 3.01:MO_Sfx_Sound_Release_King, loop:MO_Sfx_Sound_Charge_Great</MO_Sound_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Sound_Release_Novice, loop:MO_Sfx_Sound_Charge -->
+	<MO_Sound_Cast_Novice.cues>0.61:MO_Sfx_Sound_Release_Novice, loop:MO_Sfx_Sound_Charge</MO_Sound_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Circle_M, 2.41:MO_Sfx_Sound_Release_Saint, loop:MO_Sfx_Sound_Charge -->
+	<MO_Sound_Cast_Saint.cues>0:MO_Sfx_Sound_Circle_M, 2.41:MO_Sfx_Sound_Release_Saint, loop:MO_Sfx_Sound_Charge</MO_Sound_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Sound_DeepNote, 0.5:MO_Sfx_Generic_Frame_L -->
+	<MO_Sound_DeepNote.cues>0:MO_Sfx_Sound_DeepNote, 0.5:MO_Sfx_Generic_Frame_L</MO_Sound_DeepNote.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Finale, 0.42:MO_Sfx_Generic_Frame_M -->
+	<MO_Sound_Finale.cues>0:MO_Sfx_Sound_Finale, 0.42:MO_Sfx_Generic_Frame_M</MO_Sound_Finale.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Begin_Great, loop:MO_Sfx_Sound_IronHymn, 2.61:MO_Sfx_Sound_End -->
+	<MO_Sound_IronHymn.cues>0:MO_Sfx_Sound_Begin_Great, loop:MO_Sfx_Sound_IronHymn, 2.61:MO_Sfx_Sound_End</MO_Sound_IronHymn.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Jericho, 4.45:MO_Sfx_Generic_Frame_XL -->
+	<MO_Sound_Jericho.cues>0:MO_Sfx_Sound_Jericho, 4.45:MO_Sfx_Generic_Frame_XL</MO_Sound_Jericho.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Kneel, 0.46:MO_Sfx_Generic_Frame_L -->
+	<MO_Sound_Kneel.cues>0:MO_Sfx_Sound_Kneel, 0.46:MO_Sfx_Generic_Frame_L</MO_Sound_Kneel.cues>
+	<!-- EN: 0:MO_Sfx_Sound_MagnumOpus, 3.25:MO_Sfx_Generic_Frame_XL, loop:MO_Sfx_Sound_MagnumOpus_Song, 6.91:MO_Sfx_Sound_End -->
+	<MO_Sound_MagnumOpus.cues>0:MO_Sfx_Sound_MagnumOpus, 3.25:MO_Sfx_Generic_Frame_XL, loop:MO_Sfx_Sound_MagnumOpus_Song, 6.91:MO_Sfx_Sound_End</MO_Sound_MagnumOpus.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Begin, loop:MO_Sfx_Sound_MarchingSong, 2.21:MO_Sfx_Sound_End -->
+	<MO_Sound_MarchingSong.cues>0:MO_Sfx_Sound_Begin, loop:MO_Sfx_Sound_MarchingSong, 2.21:MO_Sfx_Sound_End</MO_Sound_MarchingSong.cues>
+	<!-- EN: loop:MO_Sfx_Sound_PiedPiper, 1.81:MO_Sfx_Sound_End -->
+	<MO_Sound_PiedPiper.cues>loop:MO_Sfx_Sound_PiedPiper, 1.81:MO_Sfx_Sound_End</MO_Sound_PiedPiper.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Shatterpoint, 0.95:MO_Sfx_Generic_Frame_M -->
+	<MO_Sound_Shatterpoint.cues>0:MO_Sfx_Sound_Shatterpoint, 0.95:MO_Sfx_Generic_Frame_M</MO_Sound_Shatterpoint.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Charmed, loop:MO_Sfx_Sound_SirenSong, 1.81:MO_Sfx_Sound_End -->
+	<MO_Sound_SirenSong.cues>0:MO_Sfx_Sound_Charmed, loop:MO_Sfx_Sound_SirenSong, 1.81:MO_Sfx_Sound_End</MO_Sound_SirenSong.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Knot, loop:MO_Sfx_Sound_Thread -->
+	<MO_Sound_Sympathy_Thread.cues>0:MO_Sfx_Sound_Knot, loop:MO_Sfx_Sound_Thread</MO_Sound_Sympathy_Thread.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Begin_Great, 0:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Sound_TheShow, 3.01:MO_Sfx_Sound_End -->
+	<MO_Sound_TheShow.cues>0:MO_Sfx_Sound_Begin_Great, 0:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Sound_TheShow, 3.01:MO_Sfx_Sound_End</MO_Sound_TheShow.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Begin_Great, loop:MO_Sfx_Sound_WarSong, 3.01:MO_Sfx_Sound_End -->
+	<MO_Sound_WarSong.cues>0:MO_Sfx_Sound_Begin_Great, loop:MO_Sfx_Sound_WarSong, 3.01:MO_Sfx_Sound_End</MO_Sound_WarSong.cues>
+	<!-- EN: 0:MO_Sfx_Sound_Begin, loop:MO_Sfx_Sound_WorkSong, 2.61:MO_Sfx_Sound_End -->
+	<MO_Sound_WorkSong.cues>0:MO_Sfx_Sound_Begin, loop:MO_Sfx_Sound_WorkSong, 2.61:MO_Sfx_Sound_End</MO_Sound_WorkSong.cues>
+	<!-- EN: 1.1:MO_Sfx_Generic_Frame_M, 1.3:MO_Sfx_Star_Summon_M -->
+	<MO_Star_Asteria_Summon.cues>1.1:MO_Sfx_Generic_Frame_M, 1.3:MO_Sfx_Star_Summon_M</MO_Star_Asteria_Summon.cues>
+	<!-- EN: 2.5:MO_Sfx_Generic_Frame_L, 2.5:MO_Sfx_Star_Impact_L, 0.5:MO_Sfx_Build_B2 -->
+	<MO_Star_Binary.cues>2.5:MO_Sfx_Generic_Frame_L, 2.5:MO_Sfx_Star_Impact_L, 0.5:MO_Sfx_Build_B2</MO_Star_Binary.cues>
+	<!-- EN: 1.01:MO_Sfx_Star_Release_S, loop:MO_Sfx_Star_Charge_S -->
+	<MO_Star_Cast_Adept.cues>1.01:MO_Sfx_Star_Release_S, loop:MO_Sfx_Star_Charge_S</MO_Star_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Star_Circle_L, 4.01:MO_Sfx_Star_Release_L, loop:MO_Sfx_Star_Charge_L -->
+	<MO_Star_Cast_Emperor.cues>0:MO_Sfx_Star_Circle_L, 4.01:MO_Sfx_Star_Release_L, loop:MO_Sfx_Star_Charge_L</MO_Star_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Star_Circle_M, 1.61:MO_Sfx_Star_Release_M, loop:MO_Sfx_Star_Charge_M -->
+	<MO_Star_Cast_Expert.cues>0:MO_Sfx_Star_Circle_M, 1.61:MO_Sfx_Star_Release_M, loop:MO_Sfx_Star_Charge_M</MO_Star_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Star_Circle_XL, 6.51:MO_Sfx_Star_Release_XL, loop:MO_Sfx_Star_Charge_XL -->
+	<MO_Star_Cast_God.cues>0:MO_Sfx_Star_Circle_XL, 6.51:MO_Sfx_Star_Release_XL, loop:MO_Sfx_Star_Charge_XL</MO_Star_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Star_Circle_L, 3.01:MO_Sfx_Star_Release_L, loop:MO_Sfx_Star_Charge_L -->
+	<MO_Star_Cast_King.cues>0:MO_Sfx_Star_Circle_L, 3.01:MO_Sfx_Star_Release_L, loop:MO_Sfx_Star_Charge_L</MO_Star_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Star_Release_S, loop:MO_Sfx_Star_Charge_S -->
+	<MO_Star_Cast_Novice.cues>0.61:MO_Sfx_Star_Release_S, loop:MO_Sfx_Star_Charge_S</MO_Star_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Star_Circle_M, 2.41:MO_Sfx_Star_Release_M, loop:MO_Sfx_Star_Charge_M -->
+	<MO_Star_Cast_Saint.cues>0:MO_Sfx_Star_Circle_M, 2.41:MO_Sfx_Star_Release_M, loop:MO_Sfx_Star_Charge_M</MO_Star_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_M, 1.9:MO_Sfx_Generic_Frame_M -->
+	<MO_Star_Connect.cues>0:MO_Sfx_Generic_Debuff_M, 1.9:MO_Sfx_Generic_Frame_M</MO_Star_Connect.cues>
+	<!-- EN: 1.42:MO_Sfx_Generic_Frame_S, 1.42:MO_Sfx_Star_Impact_S, 0.42:MO_Sfx_Build_B1 -->
+	<MO_Star_Cygnus.cues>1.42:MO_Sfx_Generic_Frame_S, 1.42:MO_Sfx_Star_Impact_S, 0.42:MO_Sfx_Build_B1</MO_Star_Cygnus.cues>
+	<!-- EN: 2.54:MO_Sfx_Generic_Frame_L, 2.54:MO_Sfx_Star_Impact_L, 0.54:MO_Sfx_Build_B2 -->
+	<MO_Star_Draco.cues>2.54:MO_Sfx_Generic_Frame_L, 2.54:MO_Sfx_Star_Impact_L, 0.54:MO_Sfx_Build_B2</MO_Star_Draco.cues>
+	<!-- EN: 2.04:MO_Sfx_Generic_Frame_L, 2.04:MO_Sfx_Star_Impact_L, 1.04:MO_Sfx_Build_B1 -->
+	<MO_Star_Hunter.cues>2.04:MO_Sfx_Generic_Frame_L, 2.04:MO_Sfx_Star_Impact_L, 1.04:MO_Sfx_Build_B1</MO_Star_Hunter.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_XL, 4.67:MO_Sfx_Generic_Frame_XL, 5.01:MO_Sfx_Generic_Frame_XL -->
+	<MO_Star_LastConstellation.cues>0:MO_Sfx_Generic_Debuff_XL, 4.67:MO_Sfx_Generic_Frame_XL, 5.01:MO_Sfx_Generic_Frame_XL</MO_Star_LastConstellation.cues>
+	<!-- EN: 1.178:MO_Sfx_Generic_Frame_S, 1.18:MO_Sfx_Star_Impact_S, 0.18:MO_Sfx_Build_B1 -->
+	<MO_Star_OrionsBelt.cues>1.178:MO_Sfx_Generic_Frame_S, 1.18:MO_Sfx_Star_Impact_S, 0.18:MO_Sfx_Build_B1</MO_Star_OrionsBelt.cues>
+	<!-- EN: 0:MO_Sfx_Star_Swing_S, 0.04:MO_Sfx_Star_Blow_S, 0.04:MO_Sfx_Generic_Frame_S -->
+	<MO_Star_Palm.cues>0:MO_Sfx_Star_Swing_S, 0.04:MO_Sfx_Star_Blow_S, 0.04:MO_Sfx_Generic_Frame_S</MO_Star_Palm.cues>
+	<!-- EN: 1.488:MO_Sfx_Generic_Frame_M, 1.49:MO_Sfx_Star_Impact_M, 0.49:MO_Sfx_Build_B1 -->
+	<MO_Star_Pleiades.cues>1.488:MO_Sfx_Generic_Frame_M, 1.49:MO_Sfx_Star_Impact_M, 0.49:MO_Sfx_Build_B1</MO_Star_Pleiades.cues>
+	<!-- EN: 1.2:MO_Sfx_Generic_Frame_M, 1.2:MO_Sfx_Star_Zonestart_M -->
+	<MO_Star_Protostar.cues>1.2:MO_Sfx_Generic_Frame_M, 1.2:MO_Sfx_Star_Zonestart_M</MO_Star_Protostar.cues>
+	<!-- EN: 0:MO_Sfx_Star_Zonestart_L, loop:MO_Sfx_Star_Zone_L -->
+	<MO_Star_Pulsar.cues>0:MO_Sfx_Star_Zonestart_L, loop:MO_Sfx_Star_Zone_L</MO_Star_Pulsar.cues>
+	<!-- EN: 2.7:MO_Sfx_Generic_Frame_M, 2.7:MO_Sfx_Star_Zonestart_M -->
+	<MO_Star_RedGiant.cues>2.7:MO_Sfx_Generic_Frame_M, 2.7:MO_Sfx_Star_Zonestart_M</MO_Star_RedGiant.cues>
+	<!-- EN: 1.56:MO_Sfx_Star_Impact_M, 0.56:MO_Sfx_Build_B1, 1.562:MO_Sfx_Generic_Frame_M -->
+	<MO_Star_Scorpius.cues>1.56:MO_Sfx_Star_Impact_M, 0.56:MO_Sfx_Build_B1, 1.562:MO_Sfx_Generic_Frame_M</MO_Star_Scorpius.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Star_Impact_S -->
+	<MO_Star_Stardust_Hit.cues>0:MO_Sfx_Generic_Frame_S, 0:MO_Sfx_Star_Impact_S</MO_Star_Stardust_Hit.cues>
+	<!-- EN: 0:MO_Sfx_Star_Zonestart_L, loop:MO_Sfx_Star_Zone_L -->
+	<MO_Star_StarryNight.cues>0:MO_Sfx_Star_Zonestart_L, loop:MO_Sfx_Star_Zone_L</MO_Star_StarryNight.cues>
+	<!-- EN: 0:MO_Sfx_Star_Move_M, 0.3:MO_Sfx_Star_Land_M -->
+	<MO_Star_Starwalk_Leave.cues>0:MO_Sfx_Star_Move_M, 0.3:MO_Sfx_Star_Land_M</MO_Star_Starwalk_Leave.cues>
+	<!-- EN: 3.6:MO_Sfx_Generic_Frame_XL, 3.75:MO_Sfx_Star_Impact_XL, 1.75:MO_Sfx_Build_B2, 3.91:MO_Sfx_Generic_Frame_XL -->
+	<MO_Star_Supernova.cues>3.6:MO_Sfx_Generic_Frame_XL, 3.75:MO_Sfx_Star_Impact_XL, 1.75:MO_Sfx_Build_B2, 3.91:MO_Sfx_Generic_Frame_XL</MO_Star_Supernova.cues>
+	<!-- EN: 2.95:MO_Sfx_Generic_Frame_L, 2.95:MO_Sfx_Time_Zonestart_L, loop:MO_Sfx_Time_Zone_L -->
+	<MO_Time_Accelerando.cues>2.95:MO_Sfx_Generic_Frame_L, 2.95:MO_Sfx_Time_Zonestart_L, loop:MO_Sfx_Time_Zone_L</MO_Time_Accelerando.cues>
+	<!-- EN: 0:MO_Sfx_Time_Buff_L, 0.98:MO_Sfx_Generic_Frame_L -->
+	<MO_Time_Afterimage.cues>0:MO_Sfx_Time_Buff_L, 0.98:MO_Sfx_Generic_Frame_L</MO_Time_Afterimage.cues>
+	<!-- EN: 2.1:MO_Sfx_Generic_Frame_M, 2.1:MO_Sfx_Time_Impact_M, 0.1:MO_Sfx_Build_B2 -->
+	<MO_Time_Age.cues>2.1:MO_Sfx_Generic_Frame_M, 2.1:MO_Sfx_Time_Impact_M, 0.1:MO_Sfx_Build_B2</MO_Time_Age.cues>
+	<!-- EN: 1.01:MO_Sfx_Time_Release_S, loop:MO_Sfx_Time_Charge_S -->
+	<MO_Time_Cast_Adept.cues>1.01:MO_Sfx_Time_Release_S, loop:MO_Sfx_Time_Charge_S</MO_Time_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Time_Circle_L, 4.01:MO_Sfx_Time_Release_L, loop:MO_Sfx_Time_Charge_L -->
+	<MO_Time_Cast_Emperor.cues>0:MO_Sfx_Time_Circle_L, 4.01:MO_Sfx_Time_Release_L, loop:MO_Sfx_Time_Charge_L</MO_Time_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Time_Circle_M, 1.61:MO_Sfx_Time_Release_M, loop:MO_Sfx_Time_Charge_M -->
+	<MO_Time_Cast_Expert.cues>0:MO_Sfx_Time_Circle_M, 1.61:MO_Sfx_Time_Release_M, loop:MO_Sfx_Time_Charge_M</MO_Time_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Time_Circle_XL, 6.51:MO_Sfx_Time_Release_XL, loop:MO_Sfx_Time_Charge_XL -->
+	<MO_Time_Cast_God.cues>0:MO_Sfx_Time_Circle_XL, 6.51:MO_Sfx_Time_Release_XL, loop:MO_Sfx_Time_Charge_XL</MO_Time_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Time_Circle_L, 3.01:MO_Sfx_Time_Release_L, loop:MO_Sfx_Time_Charge_L -->
+	<MO_Time_Cast_King.cues>0:MO_Sfx_Time_Circle_L, 3.01:MO_Sfx_Time_Release_L, loop:MO_Sfx_Time_Charge_L</MO_Time_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Time_Release_S, loop:MO_Sfx_Time_Charge_S -->
+	<MO_Time_Cast_Novice.cues>0.61:MO_Sfx_Time_Release_S, loop:MO_Sfx_Time_Charge_S</MO_Time_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Time_Circle_M, 2.41:MO_Sfx_Time_Release_M, loop:MO_Sfx_Time_Charge_M -->
+	<MO_Time_Cast_Saint.cues>0:MO_Sfx_Time_Circle_M, 2.41:MO_Sfx_Time_Release_M, loop:MO_Sfx_Time_Charge_M</MO_Time_Cast_Saint.cues>
+	<!-- EN: 2.33:MO_Sfx_Generic_Frame_M, 2.33:MO_Sfx_Time_Impact_M, 0.33:MO_Sfx_Build_B2 -->
+	<MO_Time_ChronoBreak.cues>2.33:MO_Sfx_Generic_Frame_M, 2.33:MO_Sfx_Time_Impact_M, 0.33:MO_Sfx_Build_B2</MO_Time_ChronoBreak.cues>
+	<!-- EN: 3.38:MO_Sfx_Generic_Frame_L, 7.3:MO_Sfx_Generic_Frame_L, 7.3:MO_Sfx_Time_Impact_L, 3.3:MO_Sfx_Build_B4 -->
+	<MO_Time_DustOfAges.cues>3.38:MO_Sfx_Generic_Frame_L, 7.3:MO_Sfx_Generic_Frame_L, 7.3:MO_Sfx_Time_Impact_L, 3.3:MO_Sfx_Build_B4</MO_Time_DustOfAges.cues>
+	<!-- EN: 1.02:MO_Sfx_Generic_Frame_M, 1.02:MO_Sfx_Time_Impact_M, 2.22:MO_Sfx_Generic_Frame_M -->
+	<MO_Time_FastForward.cues>1.02:MO_Sfx_Generic_Frame_M, 1.02:MO_Sfx_Time_Impact_M, 2.22:MO_Sfx_Generic_Frame_M</MO_Time_FastForward.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_M, 0.26:MO_Sfx_Generic_Frame_M -->
+	<MO_Time_FreezeFrame.cues>0:MO_Sfx_Generic_Debuff_M, 0.26:MO_Sfx_Generic_Frame_M</MO_Time_FreezeFrame.cues>
+	<!-- EN: 0:MO_Sfx_Time_Buff_L, 3:MO_Sfx_Generic_Frame_L -->
+	<MO_Time_FutureSelf.cues>0:MO_Sfx_Time_Buff_L, 3:MO_Sfx_Generic_Frame_L</MO_Time_FutureSelf.cues>
+	<!-- EN: 2.9:MO_Sfx_Generic_Frame_L, 2.9:MO_Sfx_Time_Impact_L, 0.9:MO_Sfx_Build_B2 -->
+	<MO_Time_LeapOfYears.cues>2.9:MO_Sfx_Generic_Frame_L, 2.9:MO_Sfx_Time_Impact_L, 0.9:MO_Sfx_Build_B2</MO_Time_LeapOfYears.cues>
+	<!-- EN: 1.3:MO_Sfx_Generic_Frame_L, 1.3:MO_Sfx_Time_Impact_L, 0.3:MO_Sfx_Build_B1 -->
+	<MO_Time_Rejuvenate.cues>1.3:MO_Sfx_Generic_Frame_L, 1.3:MO_Sfx_Time_Impact_L, 0.3:MO_Sfx_Build_B1</MO_Time_Rejuvenate.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Debuff_L, 3.35:MO_Sfx_Generic_Frame_L -->
+	<MO_Time_Return.cues>0:MO_Sfx_Generic_Debuff_L, 3.35:MO_Sfx_Generic_Frame_L</MO_Time_Return.cues>
+	<!-- EN: 0:MO_Sfx_Time_Heal_XL, 8.8:MO_Sfx_Generic_Frame_XL -->
+	<MO_Time_Rewind.cues>0:MO_Sfx_Time_Heal_XL, 8.8:MO_Sfx_Generic_Frame_XL</MO_Time_Rewind.cues>
+	<!-- EN: 0:MO_Sfx_Time_Impact_S, 0.11:MO_Sfx_Generic_Frame_S -->
+	<MO_Time_SecondHand_Hit.cues>0:MO_Sfx_Time_Impact_S, 0.11:MO_Sfx_Generic_Frame_S</MO_Time_SecondHand_Hit.cues>
+	<!-- EN: 2.55:MO_Sfx_Generic_Frame_L, 2.55:MO_Sfx_Time_Zonestart_L, 5.38:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Time_Zone_L -->
+	<MO_Time_StasisField.cues>2.55:MO_Sfx_Generic_Frame_L, 2.55:MO_Sfx_Time_Zonestart_L, 5.38:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Time_Zone_L</MO_Time_StasisField.cues>
+	<!-- EN: 0:MO_Sfx_Time_Swing_S, 0.03:MO_Sfx_Generic_Frame_S, 0.48:MO_Sfx_Time_Blow_S, 0.48:MO_Sfx_Generic_Frame_S -->
+	<MO_Time_StoppedSecond.cues>0:MO_Sfx_Time_Swing_S, 0.03:MO_Sfx_Generic_Frame_S, 0.48:MO_Sfx_Time_Blow_S, 0.48:MO_Sfx_Generic_Frame_S</MO_Time_StoppedSecond.cues>
+	<!-- EN: 0.62:MO_Sfx_Generic_Frame_L, 3.38:MO_Sfx_Generic_Frame_L, 3.38:MO_Sfx_Time_Impact_L, 1.38:MO_Sfx_Build_B2 -->
+	<MO_Time_ThousandMoments.cues>0.62:MO_Sfx_Generic_Frame_L, 3.38:MO_Sfx_Generic_Frame_L, 3.38:MO_Sfx_Time_Impact_L, 1.38:MO_Sfx_Build_B2</MO_Time_ThousandMoments.cues>
+	<!-- EN: 0:MO_Sfx_Time_Beamstart_S, loop:MO_Sfx_Time_Beam_S -->
+	<MO_Time_TimeSteal.cues>0:MO_Sfx_Time_Beamstart_S, loop:MO_Sfx_Time_Beam_S</MO_Time_TimeSteal.cues>
+	<!-- EN: 3.55:MO_Sfx_Generic_Frame_XL, 3.55:MO_Sfx_Time_Impact_XL, 1.55:MO_Sfx_Build_B2, 5.95:MO_Sfx_Generic_Frame_XL -->
+	<MO_Time_TimeStop.cues>3.55:MO_Sfx_Generic_Frame_XL, 3.55:MO_Sfx_Time_Impact_XL, 1.55:MO_Sfx_Build_B2, 5.95:MO_Sfx_Generic_Frame_XL</MO_Time_TimeStop.cues>
+	<!-- EN: 1.55:MO_Sfx_Time_Impact_S, 0.55:MO_Sfx_Build_B1 -->
+	<MO_Time_Wither.cues>1.55:MO_Sfx_Time_Impact_S, 0.55:MO_Sfx_Build_B1</MO_Time_Wither.cues>
+	<!-- EN: 1.01:MO_Sfx_Water_Release_S, loop:MO_Sfx_Water_Charge_S -->
+	<MO_Water_Cast_Adept.cues>1.01:MO_Sfx_Water_Release_S, loop:MO_Sfx_Water_Charge_S</MO_Water_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Water_Circle_L, 4.01:MO_Sfx_Water_Release_L, loop:MO_Sfx_Water_Charge_L -->
+	<MO_Water_Cast_Emperor.cues>0:MO_Sfx_Water_Circle_L, 4.01:MO_Sfx_Water_Release_L, loop:MO_Sfx_Water_Charge_L</MO_Water_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Water_Circle_M, 1.61:MO_Sfx_Water_Release_M, loop:MO_Sfx_Water_Charge_M -->
+	<MO_Water_Cast_Expert.cues>0:MO_Sfx_Water_Circle_M, 1.61:MO_Sfx_Water_Release_M, loop:MO_Sfx_Water_Charge_M</MO_Water_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Water_Circle_XL, 6.51:MO_Sfx_Water_Release_XL, loop:MO_Sfx_Water_Charge_XL -->
+	<MO_Water_Cast_God.cues>0:MO_Sfx_Water_Circle_XL, 6.51:MO_Sfx_Water_Release_XL, loop:MO_Sfx_Water_Charge_XL</MO_Water_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Water_Circle_L, 3.01:MO_Sfx_Water_Release_L, loop:MO_Sfx_Water_Charge_L -->
+	<MO_Water_Cast_King.cues>0:MO_Sfx_Water_Circle_L, 3.01:MO_Sfx_Water_Release_L, loop:MO_Sfx_Water_Charge_L</MO_Water_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Water_Release_S, loop:MO_Sfx_Water_Charge_S -->
+	<MO_Water_Cast_Novice.cues>0.61:MO_Sfx_Water_Release_S, loop:MO_Sfx_Water_Charge_S</MO_Water_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Water_Circle_M, 2.41:MO_Sfx_Water_Release_M, loop:MO_Sfx_Water_Charge_M -->
+	<MO_Water_Cast_Saint.cues>0:MO_Sfx_Water_Circle_M, 2.41:MO_Sfx_Water_Release_M, loop:MO_Sfx_Water_Charge_M</MO_Water_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Water_Swing_S, 0.1:MO_Sfx_Water_Blow_S -->
+	<MO_Water_FlowingPalm.cues>0:MO_Sfx_Water_Swing_S, 0.1:MO_Sfx_Water_Blow_S</MO_Water_FlowingPalm.cues>
+	<!-- EN: 1.5:MO_Sfx_Generic_Frame_M, 1.5:MO_Sfx_Water_Zonestart_M -->
+	<MO_Water_Geyser.cues>1.5:MO_Sfx_Generic_Frame_M, 1.5:MO_Sfx_Water_Zonestart_M</MO_Water_Geyser.cues>
+	<!-- EN: 0:MO_Sfx_Water_Heal_L, 1.9:MO_Sfx_Generic_Frame_L -->
+	<MO_Water_LiquidForm.cues>0:MO_Sfx_Water_Heal_L, 1.9:MO_Sfx_Generic_Frame_L</MO_Water_LiquidForm.cues>
+	<!-- EN: 0:MO_Sfx_Water_Zonestart_M, loop:MO_Sfx_Water_Zone_M -->
+	<MO_Water_MistVeil.cues>0:MO_Sfx_Water_Zonestart_M, loop:MO_Sfx_Water_Zone_M</MO_Water_MistVeil.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_M, 0:MO_Sfx_Water_Impact_M -->
+	<MO_Water_Splash.cues>0:MO_Sfx_Generic_Frame_M, 0:MO_Sfx_Water_Impact_M</MO_Water_Splash.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_Water_Impact_L -->
+	<MO_Water_TidalWave_Crash.cues>0:MO_Sfx_Generic_Frame_L, 0:MO_Sfx_Water_Impact_L</MO_Water_TidalWave_Crash.cues>
+	<!-- EN: 4.6:MO_Sfx_Generic_Frame_XL, 4.6:MO_Sfx_Water_Zonestart_XL -->
+	<MO_Water_Tsunami.cues>4.6:MO_Sfx_Generic_Frame_XL, 4.6:MO_Sfx_Water_Zonestart_XL</MO_Water_Tsunami.cues>
+	<!-- EN: 0:MO_Sfx_Generic_Frame_M, 0:MO_Sfx_Wind_Impact_M -->
+	<MO_Wind_AirBurst.cues>0:MO_Sfx_Generic_Frame_M, 0:MO_Sfx_Wind_Impact_M</MO_Wind_AirBurst.cues>
+	<!-- EN: 1.01:MO_Sfx_Wind_Release_S, loop:MO_Sfx_Wind_Charge_S -->
+	<MO_Wind_Cast_Adept.cues>1.01:MO_Sfx_Wind_Release_S, loop:MO_Sfx_Wind_Charge_S</MO_Wind_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Wind_Circle_L, 4.01:MO_Sfx_Wind_Release_L, loop:MO_Sfx_Wind_Charge_L -->
+	<MO_Wind_Cast_Emperor.cues>0:MO_Sfx_Wind_Circle_L, 4.01:MO_Sfx_Wind_Release_L, loop:MO_Sfx_Wind_Charge_L</MO_Wind_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Wind_Circle_M, 1.61:MO_Sfx_Wind_Release_M, loop:MO_Sfx_Wind_Charge_M -->
+	<MO_Wind_Cast_Expert.cues>0:MO_Sfx_Wind_Circle_M, 1.61:MO_Sfx_Wind_Release_M, loop:MO_Sfx_Wind_Charge_M</MO_Wind_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Wind_Circle_XL, 6.51:MO_Sfx_Wind_Release_XL, loop:MO_Sfx_Wind_Charge_XL -->
+	<MO_Wind_Cast_God.cues>0:MO_Sfx_Wind_Circle_XL, 6.51:MO_Sfx_Wind_Release_XL, loop:MO_Sfx_Wind_Charge_XL</MO_Wind_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Wind_Circle_L, 3.01:MO_Sfx_Wind_Release_L, loop:MO_Sfx_Wind_Charge_L -->
+	<MO_Wind_Cast_King.cues>0:MO_Sfx_Wind_Circle_L, 3.01:MO_Sfx_Wind_Release_L, loop:MO_Sfx_Wind_Charge_L</MO_Wind_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Wind_Release_S, loop:MO_Sfx_Wind_Charge_S -->
+	<MO_Wind_Cast_Novice.cues>0.61:MO_Sfx_Wind_Release_S, loop:MO_Sfx_Wind_Charge_S</MO_Wind_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Wind_Circle_M, 2.41:MO_Sfx_Wind_Release_M, loop:MO_Sfx_Wind_Charge_M -->
+	<MO_Wind_Cast_Saint.cues>0:MO_Sfx_Wind_Circle_M, 2.41:MO_Sfx_Wind_Release_M, loop:MO_Sfx_Wind_Charge_M</MO_Wind_Cast_Saint.cues>
+	<!-- EN: 0:MO_Sfx_Wind_Swing_S, 0.12:MO_Sfx_Wind_Blow_S -->
+	<MO_Wind_GalePalm.cues>0:MO_Sfx_Wind_Swing_S, 0.12:MO_Sfx_Wind_Blow_S</MO_Wind_GalePalm.cues>
+	<!-- EN: 0:MO_Sfx_Wind_Beamstart_S, loop:MO_Sfx_Wind_Beam_S -->
+	<MO_Wind_Gust.cues>0:MO_Sfx_Wind_Beamstart_S, loop:MO_Sfx_Wind_Beam_S</MO_Wind_Gust.cues>
+	<!-- EN: 0:MO_Sfx_Wind_Zonestart_M, loop:MO_Sfx_Wind_Zone_M -->
+	<MO_Wind_Headwind.cues>0:MO_Sfx_Wind_Zonestart_M, loop:MO_Sfx_Wind_Zone_M</MO_Wind_Headwind.cues>
+	<!-- EN: 5.6:MO_Sfx_Generic_Frame_XL, 5.6:MO_Sfx_Wind_Zonestart_XL -->
+	<MO_Wind_Hurricane.cues>5.6:MO_Sfx_Generic_Frame_XL, 5.6:MO_Sfx_Wind_Zonestart_XL</MO_Wind_Hurricane.cues>
+	<!-- EN: 3.2:MO_Sfx_Generic_Frame_L, 3.2:MO_Sfx_Wind_Impact_L, 1.2:MO_Sfx_Build_B2 -->
+	<MO_Wind_OneWithWind.cues>3.2:MO_Sfx_Generic_Frame_L, 3.2:MO_Sfx_Wind_Impact_L, 1.2:MO_Sfx_Build_B2</MO_Wind_OneWithWind.cues>
+	<!-- EN: 0:MO_Sfx_Wind_Zonestart_L, 0.7:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Wind_Zone_L -->
+	<MO_Wind_Tempest.cues>0:MO_Sfx_Wind_Zonestart_L, 0.7:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Wind_Zone_L</MO_Wind_Tempest.cues>
+	<!-- EN: 2.3:MO_Sfx_Wind_Impact_L, 0.3:MO_Sfx_Build_B2, 2.36:MO_Sfx_Generic_Frame_L -->
+	<MO_Wind_ThousandCuts.cues>2.3:MO_Sfx_Wind_Impact_L, 0.3:MO_Sfx_Build_B2, 2.36:MO_Sfx_Generic_Frame_L</MO_Wind_ThousandCuts.cues>
+	<!-- EN: 0:MO_Sfx_Wind_Beamstart_L, 0.45:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Wind_Beam_L -->
+	<MO_Wind_Tornado.cues>0:MO_Sfx_Wind_Beamstart_L, 0.45:MO_Sfx_Generic_Frame_L, loop:MO_Sfx_Wind_Beam_L</MO_Wind_Tornado.cues>
+	<!-- EN: 1.2:MO_Sfx_Generic_Frame_M, 1.2:MO_Sfx_Wind_Impact_M, 0.2:MO_Sfx_Build_B1 -->
+	<MO_Wind_Updraft.cues>1.2:MO_Sfx_Generic_Frame_M, 1.2:MO_Sfx_Wind_Impact_M, 0.2:MO_Sfx_Build_B1</MO_Wind_Updraft.cues>
+	<!-- EN: 0:MO_Sfx_Wind_Zonestart_M, loop:MO_Sfx_Wind_Zone_M -->
+	<MO_Wind_WindWall.cues>0:MO_Sfx_Wind_Zonestart_M, loop:MO_Sfx_Wind_Zone_M</MO_Wind_WindWall.cues>
+	<!-- EN: 1.01:MO_Sfx_Wood_Release_S, loop:MO_Sfx_Wood_Charge_S -->
+	<MO_Wood_Cast_Adept.cues>1.01:MO_Sfx_Wood_Release_S, loop:MO_Sfx_Wood_Charge_S</MO_Wood_Cast_Adept.cues>
+	<!-- EN: 0:MO_Sfx_Wood_Circle_L, 4.01:MO_Sfx_Wood_Release_L, loop:MO_Sfx_Wood_Charge_L -->
+	<MO_Wood_Cast_Emperor.cues>0:MO_Sfx_Wood_Circle_L, 4.01:MO_Sfx_Wood_Release_L, loop:MO_Sfx_Wood_Charge_L</MO_Wood_Cast_Emperor.cues>
+	<!-- EN: 0:MO_Sfx_Wood_Circle_M, 1.61:MO_Sfx_Wood_Release_M, loop:MO_Sfx_Wood_Charge_M -->
+	<MO_Wood_Cast_Expert.cues>0:MO_Sfx_Wood_Circle_M, 1.61:MO_Sfx_Wood_Release_M, loop:MO_Sfx_Wood_Charge_M</MO_Wood_Cast_Expert.cues>
+	<!-- EN: 0:MO_Sfx_Wood_Circle_XL, 6.51:MO_Sfx_Wood_Release_XL, loop:MO_Sfx_Wood_Charge_XL -->
+	<MO_Wood_Cast_God.cues>0:MO_Sfx_Wood_Circle_XL, 6.51:MO_Sfx_Wood_Release_XL, loop:MO_Sfx_Wood_Charge_XL</MO_Wood_Cast_God.cues>
+	<!-- EN: 0:MO_Sfx_Wood_Circle_L, 3.01:MO_Sfx_Wood_Release_L, loop:MO_Sfx_Wood_Charge_L -->
+	<MO_Wood_Cast_King.cues>0:MO_Sfx_Wood_Circle_L, 3.01:MO_Sfx_Wood_Release_L, loop:MO_Sfx_Wood_Charge_L</MO_Wood_Cast_King.cues>
+	<!-- EN: 0.61:MO_Sfx_Wood_Release_S, loop:MO_Sfx_Wood_Charge_S -->
+	<MO_Wood_Cast_Novice.cues>0.61:MO_Sfx_Wood_Release_S, loop:MO_Sfx_Wood_Charge_S</MO_Wood_Cast_Novice.cues>
+	<!-- EN: 0:MO_Sfx_Wood_Circle_M, 2.41:MO_Sfx_Wood_Release_M, loop:MO_Sfx_Wood_Charge_M -->
+	<MO_Wood_Cast_Saint.cues>0:MO_Sfx_Wood_Circle_M, 2.41:MO_Sfx_Wood_Release_M, loop:MO_Sfx_Wood_Charge_M</MO_Wood_Cast_Saint.cues>
+	<!-- EN: 0.6:MO_Sfx_Generic_Frame_L, 0.6:MO_Sfx_Wood_Summon_L -->
+	<MO_Wood_DeepForest.cues>0.6:MO_Sfx_Generic_Frame_L, 0.6:MO_Sfx_Wood_Summon_L</MO_Wood_DeepForest.cues>
+	<!-- EN: 0:MO_Sfx_Wood_Swing_S, 0.14:MO_Sfx_Wood_Blow_S -->
+	<MO_Wood_RootFist.cues>0:MO_Sfx_Wood_Swing_S, 0.14:MO_Sfx_Wood_Blow_S</MO_Wood_RootFist.cues>
+	<!-- EN: 1.028:MO_Sfx_Generic_Frame_M, 1.03:MO_Sfx_Wood_Summon_M -->
+	<MO_Wood_Thornbloom.cues>1.028:MO_Sfx_Generic_Frame_M, 1.03:MO_Sfx_Wood_Summon_M</MO_Wood_Thornbloom.cues>
+	<!-- EN: 0:MO_Sfx_Wood_Summon_XL, 1.2:MO_Sfx_Generic_Frame_XL -->
+	<MO_Wood_WorldTree.cues>0:MO_Sfx_Wood_Summon_XL, 1.2:MO_Sfx_Generic_Frame_XL</MO_Wood_WorldTree.cues>
+</LanguageData>

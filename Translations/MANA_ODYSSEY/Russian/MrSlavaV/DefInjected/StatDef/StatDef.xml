@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: How far this mage casts: the range of every spell is multiplied by it (a touch spell keeps its reach).  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt; -->
+	<MO_CastRange.description>Насколько далеко этот маг творит: дальность каждого заклинания умножается на это (касательное заклинание сохраняет свою досягаемость).  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt;</MO_CastRange.description>
+	<!-- EN: cast range -->
+	<MO_CastRange.label>дальность творения</MO_CastRange.label>
+	<!-- EN: How quickly this mage casts: a spell's cast time is divided by it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt; -->
+	<MO_CastSpeed.description>Насколько быстро этот маг творит: время творения заклинания делится на это.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt;</MO_CastSpeed.description>
+	<!-- EN: casting speed -->
+	<MO_CastSpeed.label>скорость творения</MO_CastSpeed.label>
+	<!-- EN: How long this mage waits before casting a spell again: every cooldown is multiplied by it. Lower is better.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt; -->
+	<MO_CooldownFactor.description>Сколько этот маг ждёт, прежде чем снова творить заклинание: каждый откат умножается на это. Меньше — лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt;</MO_CooldownFactor.description>
+	<!-- EN: spell cooldown -->
+	<MO_CooldownFactor.label>откат заклинаний</MO_CooldownFactor.label>
+	<!-- EN: How hard this mage's spells hit: the damage of every spell is multiplied by it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt; -->
+	<MO_MagicDamage.description>Насколько сильно бьют заклинания этого мага: урон каждого заклинания умножается на это.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt;</MO_MagicDamage.description>
+	<!-- EN: magic damage -->
+	<MO_MagicDamage.label>магический урон</MO_MagicDamage.label>
+	<!-- EN: What this mage's spells cost in mana, held spells included: their cost is multiplied by it. Lower is better.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt; -->
+	<MO_ManaCostFactor.description>Во что обходятся заклинания этого мага в мане, включая удерживаемые: их стоимость умножается на это. Меньше — лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt;</MO_ManaCostFactor.description>
+	<!-- EN: mana cost -->
+	<MO_ManaCostFactor.label>стоимость маны</MO_ManaCostFactor.label>
+	<!-- EN: How much mana this mage's core gives back a second. Meditating gives it back six times as fast.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt; -->
+	<MO_ManaRegen.description>Сколько маны ядро этого мага отдаёт в секунду. Медитация отдаёт её в шесть раз быстрее.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt;</MO_ManaRegen.description>
+	<!-- EN: {0}/s -->
+	<MO_ManaRegen.formatString>{0}/с</MO_ManaRegen.formatString>
+	<!-- EN: mana regeneration -->
+	<MO_ManaRegen.label>регенерация маны</MO_ManaRegen.label>
+	<!-- EN: How much mana this mage can hold.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt; -->
+	<MO_ManaReserve.description>Сколько маны этот маг может держать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt;</MO_ManaReserve.description>
+	<!-- EN: mana reserve -->
+	<MO_ManaReserve.label>запас маны</MO_ManaReserve.label>
+	<!-- EN: How large this mage's spells are: their areas, reach and pictures grow with its fourth root (a potency of 2 makes them 1.19 times as large, 5 makes them 1.5 times), how long they last with its square root, and the strength of what they mend, ward or give grows with it too. Born of the mage's mana sensitivity and their core.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt; -->
+	<MO_SpellPotency.description>Насколько велики заклинания этого мага: их области, дальность и картины растут с четвёртым корнем этого (сила 2 делает их в 1,19 раза больше, 5 — в 1,5 раза), длительность — с квадратным корнем, и сила того, что они исцеляют, оберегают или дают, тоже растёт с этим. Рождена чувствительностью мага к мане и его ядром.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt;</MO_SpellPotency.description>
+	<!-- EN: spell potency -->
+	<MO_SpellPotency.label>сила заклинаний</MO_SpellPotency.label>
+	<!-- EN: What spells that cost the body take from this mage: the years Time takes, the curse Death lays, the collapse after Mana Unbound. Lower is better.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt; -->
+	<MO_SpellPrice.description>Что заклинания, платящие телом, забирают у этого мага: годы, которые берёт Время, проклятие, которое накладывает Смерть, коллапс после «Мана без границ». Меньше — лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt;</MO_SpellPrice.description>
+	<!-- EN: spell price -->
+	<MO_SpellPrice.label>цена заклинаний</MO_SpellPrice.label>
+	<!-- EN: How hard this mage's spells struck by hand hit, on top of their magic damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt; -->
+	<MO_SpellStrikeDamage.description>Насколько сильно бьют рукопашные заклинания этого мага, сверх его магического урона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt;</MO_SpellStrikeDamage.description>
+	<!-- EN: spell strike damage -->
+	<MO_SpellStrikeDamage.label>урон удара заклинаний</MO_SpellStrikeDamage.label>
+	<!-- EN: How long this mage's summons, spirits and risen last, how far the buffs they share with allies reach, and how many soldiers they can bind.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt; -->
+	<MO_SummonPower.description>Как долго длятся призывы, духи и поднятые этого мага, как далеко простираются усиления, которые они делят с союзниками, и сколько солдат он может привязать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;MANA ODYSSEY&lt;/color&gt;&lt;/i&gt;</MO_SummonPower.description>
+	<!-- EN: summon power -->
+	<MO_SummonPower.label>сила призыва</MO_SummonPower.label>
+</LanguageData>

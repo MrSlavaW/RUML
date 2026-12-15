@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: [PAWN_nameDef]'s core can hold two affinities, where most hold one. -->
+	<MO_DualAttuned.degreeDatas.dualattuned.description>Ядро [PAWN_nameDef] может удерживать две склонности, тогда как у большинства — одну.</MO_DualAttuned.degreeDatas.dualattuned.description>
+	<!-- EN: dual-attuned -->
+	<MO_DualAttuned.degreeDatas.dualattuned.label>двойная настройка</MO_DualAttuned.degreeDatas.dualattuned.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with no affinity: their magic is raw mana, which every mage can learn. They can still unlock one affinity later. -->
+	<MO_Mage.degreeDatas.mage.description>[PAWN_nameDef] родился магом без склонности: его магия — сырая мана, которую может выучить любой маг. Он всё равно может позже открыть одну склонность.</MO_Mage.degreeDatas.mage.description>
+	<!-- EN: mage -->
+	<MO_Mage.degreeDatas.mage.label>маг</MO_Mage.degreeDatas.mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the acid affinity, a rare divergent of water, and can learn acid spells as well as raw mana. Also a gentle hand with wounds.  Compared with water:   · Deals acid burns   · Corrodes whoever it hits for 15 seconds: -20% armor, +15% damage taken   · -40% healing -->
+	<MO_Mage_Acid.degreeDatas.acid_mage.description>[PAWN_nameDef] родился магом со склонностью к кислоте, редким ответвлением воды, и может изучать заклинания кислоты так же, как и сырую ману. Также бережно обращается с ранами.  По сравнению с водой:   · Наносит кислотные ожоги   · Разъедает того, кого ударит, на 15 секунд: −20% брони, +15% получаемого урона   · −40% исцеления</MO_Mage_Acid.degreeDatas.acid_mage.description>
+	<!-- EN: acid mage -->
+	<MO_Mage_Acid.degreeDatas.acid_mage.label>маг кислоты</MO_Mage_Acid.degreeDatas.acid_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the amaterasu affinity, a rare divergent of fire, and can learn amaterasu spells as well as raw mana. Also comfortable in heat.  Compared with fire:   · Whoever it hits burns until they die, 2 damage a second: only Closed Eye or the mage's death puts it out   · Lasting areas stay twice as long   · Never starts fires   · +25% mana cost -->
+	<MO_Mage_Amaterasu.degreeDatas.amaterasu_mage.description>[PAWN_nameDef] родился магом со склонностью к аматэрасу, редким ответвлением огня, и может изучать заклинания аматэрасу так же, как и сырую ману. Также комфортно переносит жару.  По сравнению с огнём:   · Тот, кого он ударит, горит до самой смерти, по 2 урона в секунду: погасить это могут лишь «Закрытый глаз» или смерть мага   · Стойкие области остаются вдвое дольше   · Никогда не вызывает пожаров   · +25% стоимости маны</MO_Mage_Amaterasu.degreeDatas.amaterasu_mage.description>
+	<!-- EN: amaterasu mage -->
+	<MO_Mage_Amaterasu.degreeDatas.amaterasu_mage.label>маг Аматэрасу</MO_Mage_Amaterasu.degreeDatas.amaterasu_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the amethyst affinity, a rare divergent of earth, and can learn amethyst spells as well as raw mana. Also a quick builder.  Compared with earth:   · Every blow cuts, so wounds bleed -->
+	<MO_Mage_Amethyst.degreeDatas.amethyst_mage.description>[PAWN_nameDef] родился магом со склонностью к аметисту, редким ответвлением земли, и может изучать заклинания аметиста так же, как и сырую ману. Также быстро строит.  По сравнению с землёй:   · Каждый удар режет, поэтому раны кровоточат</MO_Mage_Amethyst.degreeDatas.amethyst_mage.description>
+	<!-- EN: amethyst mage -->
+	<MO_Mage_Amethyst.degreeDatas.amethyst_mage.label>маг аметиста</MO_Mage_Amethyst.degreeDatas.amethyst_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the ancient ice affinity, a rare divergent of ice, and can learn ancient ice spells as well as raw mana. Also comfortable in the cold.  Compared with ice:   · +30% damage   · +50% knockback   · +25% cast time   · +15% mana cost -->
+	<MO_Mage_AncientIce.degreeDatas.ancient_ice_mage.description>[PAWN_nameDef] родился магом со склонностью к древнему льду, редким ответвлением льда, и может изучать заклинания древнего льда так же, как и сырую ману. Также комфортно переносит холод.  По сравнению с льдом:   · +30% урона   · +50% отброса   · +25% времени сотворения   · +15% стоимости маны</MO_Mage_AncientIce.degreeDatas.ancient_ice_mage.description>
+	<!-- EN: ancient ice mage -->
+	<MO_Mage_AncientIce.degreeDatas.ancient_ice_mage.label>маг древнего льда</MO_Mage_AncientIce.degreeDatas.ancient_ice_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with an anti-magic affinity, and can learn anti-magic spells as well as raw mana. Also strong with their bare hands. -->
+	<MO_Mage_AntiMagic.degreeDatas.antimagic_mage.description>[PAWN_nameDef] родился магом со склонностью к антимагии, и может изучать заклинания антимагии так же, как и сырую ману. Также силён в бою голыми руками.</MO_Mage_AntiMagic.degreeDatas.antimagic_mage.description>
+	<!-- EN: anti-magic mage -->
+	<MO_Mage_AntiMagic.degreeDatas.antimagic_mage.label>маг антимагии</MO_Mage_AntiMagic.degreeDatas.antimagic_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the banshee affinity, a rare divergent of sound, and can learn banshee spells as well as raw mana. Also a voice people listen to.  Compared with sound:   · Foes who hear its songs are shaken: -6% consciousness a crescendo step, up to -18%   · Its songs cost 50% more mana to keep up -->
+	<MO_Mage_Banshee.degreeDatas.banshee_mage.description>[PAWN_nameDef] родился магом со склонностью к банши, редким ответвлением звука, и может изучать заклинания банши так же, как и сырую ману. Также его голос слушают.  По сравнению с звуком:   · Враги, слышащие его песни, сотрясаются: −6% сознания за ступень крещендо, до −18%   · Его песни стоят на 50% больше маны, чтобы их поддерживать</MO_Mage_Banshee.degreeDatas.banshee_mage.description>
+	<!-- EN: banshee mage -->
+	<MO_Mage_Banshee.degreeDatas.banshee_mage.label>маг банши</MO_Mage_Banshee.degreeDatas.banshee_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the black blood affinity, a rare divergent of blood, and can learn black blood spells as well as raw mana. Also heals quickly.  Compared with blood:   · Leaves a puddle of fuel under whoever it hits   · -50% leech -->
+	<MO_Mage_BlackBlood.degreeDatas.black_blood_mage.description>[PAWN_nameDef] родился магом со склонностью к чёрной крови, редким ответвлением крови, и может изучать заклинания чёрной крови так же, как и сырую ману. Также быстро исцеляется.  По сравнению с кровью:   · Оставляет под тем, кого ударит, лужу топлива   · −50% высасывания</MO_Mage_BlackBlood.degreeDatas.black_blood_mage.description>
+	<!-- EN: black blood mage -->
+	<MO_Mage_BlackBlood.degreeDatas.black_blood_mage.label>маг чёрной крови</MO_Mage_BlackBlood.degreeDatas.black_blood_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the black flash affinity, a rare divergent of lightning, and can learn black flash spells as well as raw mana. Also quick on their feet.  Compared with lightning:   · Every hit has a 15% chance of a Black Flash: 2.5 times the damage   · After one, the next spell cast within 5 seconds is free   · Black Cut is always a Black Flash   · -20% damage -->
+	<MO_Mage_BlackFlash.degreeDatas.black_flash_mage.description>[PAWN_nameDef] родился магом со склонностью к чёрной вспышке, редким ответвлением молнии, и может изучать заклинания чёрной вспышки так же, как и сырую ману. Также быстр на ногах.  По сравнению с молнией:   · Каждый удар имеет 15% шанс «Чёрной вспышки»: в 2,5 раза больше урона   · После одной следующее сотворение заклинания в пределах 5 секунд бесплатно   · «Чёрный разрез» всегда является «Чёрной вспышкой»   · −20% урона</MO_Mage_BlackFlash.degreeDatas.black_flash_mage.description>
+	<!-- EN: black flash mage -->
+	<MO_Mage_BlackFlash.degreeDatas.black_flash_mage.label>маг чёрной вспышки</MO_Mage_BlackFlash.degreeDatas.black_flash_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the black ice affinity, a rare divergent of ice, and can learn black ice spells as well as raw mana. Also comfortable in the cold.  Compared with ice:   · Slick and Glaze Storm make whoever stands in them fall: a 1.5-second stun   · -15% damage -->
+	<MO_Mage_BlackIce.degreeDatas.black_ice_mage.description>[PAWN_nameDef] родился магом со склонностью к чёрному льду, редким ответвлением льда, и может изучать заклинания чёрного льда так же, как и сырую ману. Также комфортно переносит холод.  По сравнению с льдом:   · «Скольжение» и «Ледяная буря» роняют каждого, кто в них стоит: оглушение на 1,5 секунды   · −15% урона</MO_Mage_BlackIce.degreeDatas.black_ice_mage.description>
+	<!-- EN: black ice mage -->
+	<MO_Mage_BlackIce.degreeDatas.black_ice_mage.label>маг чёрного льда</MO_Mage_BlackIce.degreeDatas.black_ice_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the black powder affinity, a rare divergent of explosion, and can learn black powder spells as well as raw mana. Also a quick miner.  Compared with explosion:   · Every blast leaves blinding smoke   · +30% knockback   · -20% damage -->
+	<MO_Mage_BlackPowder.degreeDatas.black_powder_mage.description>[PAWN_nameDef] родился магом со склонностью к чёрному пороху, редким ответвлением взрыва, и может изучать заклинания чёрного пороха так же, как и сырую ману. Также быстро добывает руду.  По сравнению с взрывом:   · Каждый взрыв оставляет ослепляющий дым   · +30% отброса   · −20% урона</MO_Mage_BlackPowder.degreeDatas.black_powder_mage.description>
+	<!-- EN: black powder mage -->
+	<MO_Mage_BlackPowder.degreeDatas.black_powder_mage.label>маг чёрного пороха</MO_Mage_BlackPowder.degreeDatas.black_powder_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a blood affinity, and can learn blood spells as well as raw mana. Also heals quickly. -->
+	<MO_Mage_Blood.degreeDatas.blood_mage.description>[PAWN_nameDef] родился магом со склонностью к крови, и может изучать заклинания крови так же, как и сырую ману. Также быстро исцеляется.</MO_Mage_Blood.degreeDatas.blood_mage.description>
+	<!-- EN: blood mage -->
+	<MO_Mage_Blood.degreeDatas.blood_mage.label>маг крови</MO_Mage_Blood.degreeDatas.blood_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the blossom affinity, a rare divergent of wood, and can learn blossom spells as well as raw mana. Also quick with plants.  Compared with wood:   · +25% healing   · +50% growth, trees and wood from its plant spells   · -30% damage -->
+	<MO_Mage_Blossom.degreeDatas.blossom_mage.description>[PAWN_nameDef] родился магом со склонностью к цветению, редким ответвлением дерева, и может изучать заклинания цветения так же, как и сырую ману. Также быстро работает с растениями.  По сравнению с деревом:   · +25% исцеления   · +50% роста, деревьев и древесины от его растительных заклинаний   · −30% урона</MO_Mage_Blossom.degreeDatas.blossom_mage.description>
+	<!-- EN: blossom mage -->
+	<MO_Mage_Blossom.degreeDatas.blossom_mage.label>маг цветения</MO_Mage_Blossom.degreeDatas.blossom_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the choir affinity, a rare divergent of sound, and can learn choir spells as well as raw mana. Also a voice people listen to.  Compared with sound:   · Sings two songs at once; Finale ends both   · -30% damage -->
+	<MO_Mage_Choir.degreeDatas.choir_mage.description>[PAWN_nameDef] родился магом со склонностью к хору, редким ответвлением звука, и может изучать заклинания хора так же, как и сырую ману. Также его голос слушают.  По сравнению с звуком:   · Поёт две песни одновременно; «Финал» завершает обе   · −30% урона</MO_Mage_Choir.degreeDatas.choir_mage.description>
+	<!-- EN: choir mage -->
+	<MO_Mage_Choir.degreeDatas.choir_mage.label>маг хора</MO_Mage_Choir.degreeDatas.choir_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a cloud affinity, and can learn cloud spells as well as raw mana. Also rests well. -->
+	<MO_Mage_Cloud.degreeDatas.cloud_mage.description>[PAWN_nameDef] родился магом со склонностью к облаку, и может изучать заклинания облака так же, как и сырую ману. Также хорошо отдыхает.</MO_Mage_Cloud.degreeDatas.cloud_mage.description>
+	<!-- EN: cloud mage -->
+	<MO_Mage_Cloud.degreeDatas.cloud_mage.label>маг облака</MO_Mage_Cloud.degreeDatas.cloud_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the cobalt lightning affinity, a rare divergent of lightning, and can learn cobalt lightning spells as well as raw mana. Also quick on their feet.  Compared with lightning:   · Bodkin and Cobalt Spear go through everyone in their way   · Running Stitch jumps to 2 more targets   · Sky Piercer runs on past its target   · -15% damage -->
+	<MO_Mage_CobaltLightning.degreeDatas.cobalt_lightning_mage.description>[PAWN_nameDef] родился магом со склонностью к кобальтовой молнии, редким ответвлением молнии, и может изучать заклинания кобальтовой молнии так же, как и сырую ману. Также быстр на ногах.  По сравнению с молнией:   · «Бодкин» и «Кобальтовое копьё» проходят сквозь всех на пути   · «Бегущий шов» прыгает ещё на 2 цели   · «Небопробивец» идёт дальше своей цели   · −15% урона</MO_Mage_CobaltLightning.degreeDatas.cobalt_lightning_mage.description>
+	<!-- EN: cobalt lightning mage -->
+	<MO_Mage_CobaltLightning.degreeDatas.cobalt_lightning_mage.label>маг кобальтовой молнии</MO_Mage_CobaltLightning.degreeDatas.cobalt_lightning_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the damascus affinity, a rare divergent of metal, and can learn damascus spells as well as raw mana. Also quick at smithing and labour.  Compared with metal:   · +40% armor penetration   · +25% cast time -->
+	<MO_Mage_Damascus.degreeDatas.damascus_mage.description>[PAWN_nameDef] родился магом со склонностью к дамасской стали, редким ответвлением металла, и может изучать заклинания дамасской стали так же, как и сырую ману. Также быстро куёт и выполняет чёрную работу.  По сравнению с металлом:   · +40% бронепробития   · +25% времени сотворения</MO_Mage_Damascus.degreeDatas.damascus_mage.description>
+	<!-- EN: damascus mage -->
+	<MO_Mage_Damascus.degreeDatas.damascus_mage.label>маг дамасской стали</MO_Mage_Damascus.degreeDatas.damascus_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a dark affinity, and can learn dark spells as well as raw mana. Also hard to notice. -->
+	<MO_Mage_Dark.degreeDatas.dark_mage.description>[PAWN_nameDef] родился магом со склонностью к тьме, и может изучать заклинания тьмы так же, как и сырую ману. Также его трудно заметить.</MO_Mage_Dark.degreeDatas.dark_mage.description>
+	<!-- EN: dark mage -->
+	<MO_Mage_Dark.degreeDatas.dark_mage.label>маг тьмы</MO_Mage_Dark.degreeDatas.dark_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the dawn cloud affinity, a rare divergent of cloud, and can learn dawn cloud spells as well as raw mana. Also rests well.  Compared with cloud:   · Everything it makes lasts twice as long   · -30% damage -->
+	<MO_Mage_DawnCloud.degreeDatas.dawn_cloud_mage.description>[PAWN_nameDef] родился магом со склонностью к рассветному облаку, редким ответвлением облака, и может изучать заклинания рассветного облака так же, как и сырую ману. Также хорошо отдыхает.  По сравнению с облаком:   · Всё, что он создаёт, длится вдвое дольше   · −30% урона</MO_Mage_DawnCloud.degreeDatas.dawn_cloud_mage.description>
+	<!-- EN: dawn cloud mage -->
+	<MO_Mage_DawnCloud.degreeDatas.dawn_cloud_mage.label>маг рассветного облака</MO_Mage_DawnCloud.degreeDatas.dawn_cloud_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a death affinity, and can learn death spells as well as raw mana. Also hard to put down by pain. -->
+	<MO_Mage_Death.degreeDatas.death_mage.description>[PAWN_nameDef] родился магом со склонностью к смерти, и может изучать заклинания смерти так же, как и сырую ману. Также его трудно свалить болью.</MO_Mage_Death.degreeDatas.death_mage.description>
+	<!-- EN: death mage -->
+	<MO_Mage_Death.degreeDatas.death_mage.label>маг смерти</MO_Mage_Death.degreeDatas.death_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the despair affinity, a rare divergent of love, and can learn despair spells as well as raw mana. Also hard to say no to.  Compared with love:   · Its hearts cut instead of winning anyone over   · +6% damage and potency for every sad or grieving soul within 12 cells, up to +60%   · Grief makes it stronger, not weaker   · -30% damage -->
+	<MO_Mage_Despair.degreeDatas.despair_mage.description>[PAWN_nameDef] родился магом со склонностью к отчаянию, редким ответвлением любви, и может изучать заклинания отчаяния так же, как и сырую ману. Также ему трудно отказать.  По сравнению с любовью:   · Его сердца режут, а не склоняют кого-либо   · +6% урона и силы за каждую печальную или скорбящую душу в пределах 12 клеток, до +60%   · Горе делает его сильнее, а не слабее   · −30% урона</MO_Mage_Despair.degreeDatas.despair_mage.description>
+	<!-- EN: despair mage -->
+	<MO_Mage_Despair.degreeDatas.despair_mage.label>маг отчаяния</MO_Mage_Despair.degreeDatas.despair_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the devotion affinity, a rare divergent of love, and can learn devotion spells as well as raw mana. Also hard to say no to.  Compared with love:   · Twice as many promises at once   · Promises count wherever the promised one is, not only within 12 cells   · -40% damage: its hearts fill slower -->
+	<MO_Mage_Devotion.degreeDatas.devotion_mage.description>[PAWN_nameDef] родился магом со склонностью к преданности, редким ответвлением любви, и может изучать заклинания преданности так же, как и сырую ману. Также ему трудно отказать.  По сравнению с любовью:   · Вдвое больше одновременных обещаний   · Обещания действуют, где бы ни находился обещанный, а не только в пределах 12 клеток   · −40% урона: его сердца наполняются медленнее</MO_Mage_Devotion.degreeDatas.devotion_mage.description>
+	<!-- EN: devotion mage -->
+	<MO_Mage_Devotion.degreeDatas.devotion_mage.label>маг преданности</MO_Mage_Devotion.degreeDatas.devotion_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the diamond dust affinity, a rare divergent of ice, and can learn diamond dust spells as well as raw mana. Also comfortable in the cold.  Compared with ice:   · +25% radius   · -40% damage -->
+	<MO_Mage_DiamondDust.degreeDatas.diamond_dust_mage.description>[PAWN_nameDef] родился магом со склонностью к алмазной пыли, редким ответвлением льда, и может изучать заклинания алмазной пыли так же, как и сырую ману. Также комфортно переносит холод.  По сравнению с льдом:   · +25% радиуса   · −40% урона</MO_Mage_DiamondDust.degreeDatas.diamond_dust_mage.description>
+	<!-- EN: diamond dust mage -->
+	<MO_Mage_DiamondDust.degreeDatas.diamond_dust_mage.label>маг алмазной пыли</MO_Mage_DiamondDust.degreeDatas.diamond_dust_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the duat affinity, a rare divergent of death, and can learn duat spells as well as raw mana. Also hard to put down by pain.  Compared with death:   · Up to +50% potency and damage as the curse grows   · The curse grows twice as fast -->
+	<MO_Mage_Duat.degreeDatas.duat_mage.description>[PAWN_nameDef] родился магом со склонностью к дуату, редким ответвлением смерти, и может изучать заклинания дуата так же, как и сырую ману. Также его трудно свалить болью.  По сравнению с смертью:   · До +50% силы и урона по мере роста проклятия   · Проклятие растёт вдвое быстрее</MO_Mage_Duat.degreeDatas.duat_mage.description>
+	<!-- EN: duat mage -->
+	<MO_Mage_Duat.degreeDatas.duat_mage.label>маг Дуата</MO_Mage_Duat.degreeDatas.duat_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with an earth affinity, and can learn earth spells as well as raw mana. Also a quick builder. -->
+	<MO_Mage_Earth.degreeDatas.earth_mage.description>[PAWN_nameDef] родился магом со склонностью к земле, и может изучать заклинания земли так же, как и сырую ману. Также быстро строит.</MO_Mage_Earth.degreeDatas.earth_mage.description>
+	<!-- EN: earth mage -->
+	<MO_Mage_Earth.degreeDatas.earth_mage.label>маг земли</MO_Mage_Earth.degreeDatas.earth_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with an explosion affinity, and can learn explosion spells as well as raw mana. Also a quick miner. -->
+	<MO_Mage_Explosion.degreeDatas.explosion_mage.description>[PAWN_nameDef] родился магом со склонностью к взрыву, и может изучать заклинания взрыва так же, как и сырую ману. Также быстро добывает руду.</MO_Mage_Explosion.degreeDatas.explosion_mage.description>
+	<!-- EN: explosion mage -->
+	<MO_Mage_Explosion.degreeDatas.explosion_mage.label>маг взрыва</MO_Mage_Explosion.degreeDatas.explosion_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a fire affinity, and can learn fire spells as well as raw mana. Also comfortable in heat. -->
+	<MO_Mage_Fire.degreeDatas.fire_mage.description>[PAWN_nameDef] родился магом со склонностью к огню, и может изучать заклинания огня так же, как и сырую ману. Также комфортно переносит жару.</MO_Mage_Fire.degreeDatas.fire_mage.description>
+	<!-- EN: fire mage -->
+	<MO_Mage_Fire.degreeDatas.fire_mage.label>маг огня</MO_Mage_Fire.degreeDatas.fire_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the frozen fire affinity, a rare divergent of fire, and can learn frozen fire spells as well as raw mana. Also comfortable in heat.  Compared with fire:   · Deals frost damage instead of fire   · Chills whoever it hits: slower movement and work for 6 seconds, stacks 3 times   · Never starts fires   · -15% damage -->
+	<MO_Mage_FrozenFire.degreeDatas.frozen_fire_mage.description>[PAWN_nameDef] родился магом со склонностью к замороженному огню, редким ответвлением огня, и может изучать заклинания замороженного огня так же, как и сырую ману. Также комфортно переносит жару.  По сравнению с огнём:   · Наносит урон морозом вместо огня   · Охлаждает того, кого ударит: замедляет движение и работу на 6 секунд, складывается 3 раза   · Никогда не вызывает пожаров   · −15% урона</MO_Mage_FrozenFire.degreeDatas.frozen_fire_mage.description>
+	<!-- EN: frozen fire mage -->
+	<MO_Mage_FrozenFire.degreeDatas.frozen_fire_mage.label>маг замороженного огня</MO_Mage_FrozenFire.degreeDatas.frozen_fire_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the ghostfire affinity, a rare divergent of fire, and can learn ghostfire spells as well as raw mana. Also comfortable in heat.  Compared with fire:   · Whoever it hits, or any enemy in its lasting areas, may panic and flee for 10 seconds   · Never starts fires   · Mechanoids feel no fear   · -60% damage -->
+	<MO_Mage_Ghostfire.degreeDatas.ghostfire_mage.description>[PAWN_nameDef] родился магом со склонностью к призрачному огню, редким ответвлением огня, и может изучать заклинания призрачного огня так же, как и сырую ману. Также комфортно переносит жару.  По сравнению с огнём:   · Тот, кого он ударит, или любой враг в его стойких областях может запаниковать и бежать 10 секунд   · Никогда не вызывает пожаров   · Механоиды не чувствуют страха   · −60% урона</MO_Mage_Ghostfire.degreeDatas.ghostfire_mage.description>
+	<!-- EN: ghostfire mage -->
+	<MO_Mage_Ghostfire.degreeDatas.ghostfire_mage.label>маг призрачного огня</MO_Mage_Ghostfire.degreeDatas.ghostfire_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the gold affinity, a rare divergent of metal, and can learn gold spells as well as raw mana. Also quick at smithing and labour.  Compared with metal:   · Golden Blade is made of gold   · Gild turns slag into gold   · -25% damage -->
+	<MO_Mage_Gold.degreeDatas.gold_mage.description>[PAWN_nameDef] родился магом со склонностью к золоту, редким ответвлением металла, и может изучать заклинания золота так же, как и сырую ману. Также быстро куёт и выполняет чёрную работу.  По сравнению с металлом:   · «Золотой клинок» сделан из золота   · «Позолота» превращает шлак в золото   · −25% урона</MO_Mage_Gold.degreeDatas.gold_mage.description>
+	<!-- EN: gold mage -->
+	<MO_Mage_Gold.degreeDatas.gold_mage.label>маг золота</MO_Mage_Gold.degreeDatas.gold_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the hadal water affinity, a rare divergent of water, and can learn hadal water spells as well as raw mana. Also a gentle hand with wounds.  Compared with water:   · Deals blunt damage   · +50% knockback and stun   · Hadal Prison smothers its target: -50% breathing   · -30% healing -->
+	<MO_Mage_HadalWater.degreeDatas.hadal_water_mage.description>[PAWN_nameDef] родился магом со склонностью к хадальской воде, редким ответвлением воды, и может изучать заклинания хадальской воды так же, как и сырую ману. Также бережно обращается с ранами.  По сравнению с водой:   · Наносит дробящий урон   · +50% отброса и оглушения   · «Хадальская тюрьма» душит свою цель: −50% дыхания   · −30% исцеления</MO_Mage_HadalWater.degreeDatas.hadal_water_mage.description>
+	<!-- EN: hadal water mage -->
+	<MO_Mage_HadalWater.degreeDatas.hadal_water_mage.label>маг хадальской воды</MO_Mage_HadalWater.degreeDatas.hadal_water_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the hanabi affinity, a rare divergent of explosion, and can learn hanabi spells as well as raw mana. Also a quick miner.  Compared with explosion:   · Blasts dazzle instead of tearing apart: a 1-second stun and small burns   · -50% damage -->
+	<MO_Mage_Hanabi.degreeDatas.hanabi_mage.description>[PAWN_nameDef] родился магом со склонностью к ханаби, редким ответвлением взрыва, и может изучать заклинания ханаби так же, как и сырую ману. Также быстро добывает руду.  По сравнению с взрывом:   · Взрывы ослепляют вместо того, чтобы разрывать: оглушение на 1 секунду и малые ожоги   · −50% урона</MO_Mage_Hanabi.degreeDatas.hanabi_mage.description>
+	<!-- EN: hanabi mage -->
+	<MO_Mage_Hanabi.degreeDatas.hanabi_mage.label>маг ханаби</MO_Mage_Hanabi.degreeDatas.hanabi_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the holy water affinity, a rare divergent of water, and can learn holy water spells as well as raw mana. Also a gentle hand with wounds.  Compared with water:   · Lasting areas touch allies only: their wounds close 3 times as fast   · -30% damage -->
+	<MO_Mage_HolyWater.degreeDatas.holy_water_mage.description>[PAWN_nameDef] родился магом со склонностью к святой воде, редким ответвлением воды, и может изучать заклинания святой воды так же, как и сырую ману. Также бережно обращается с ранами.  По сравнению с водой:   · Стойкие области касаются только союзников: их раны закрываются в 3 раза быстрее   · −30% урона</MO_Mage_HolyWater.degreeDatas.holy_water_mage.description>
+	<!-- EN: holy water mage -->
+	<MO_Mage_HolyWater.degreeDatas.holy_water_mage.label>маг святой воды</MO_Mage_HolyWater.degreeDatas.holy_water_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with an ice affinity, and can learn ice spells as well as raw mana. Also comfortable in the cold. -->
+	<MO_Mage_Ice.degreeDatas.ice_mage.description>[PAWN_nameDef] родился магом со склонностью к льду, и может изучать заклинания льда так же, как и сырую ману. Также комфортно переносит холод.</MO_Mage_Ice.degreeDatas.ice_mage.description>
+	<!-- EN: ice mage -->
+	<MO_Mage_Ice.degreeDatas.ice_mage.label>маг льда</MO_Mage_Ice.degreeDatas.ice_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the ichor affinity, a rare divergent of blood, and can learn ichor spells as well as raw mana. Also heals quickly.  Compared with blood:   · +50% healing   · Its spells cost the caster half the blood   · -30% damage -->
+	<MO_Mage_Ichor.degreeDatas.ichor_mage.description>[PAWN_nameDef] родился магом со склонностью к ихору, редким ответвлением крови, и может изучать заклинания ихора так же, как и сырую ману. Также быстро исцеляется.  По сравнению с кровью:   · +50% исцеления   · Его заклинания стоят заклинателю вдвое меньше крови   · −30% урона</MO_Mage_Ichor.degreeDatas.ichor_mage.description>
+	<!-- EN: ichor mage -->
+	<MO_Mage_Ichor.degreeDatas.ichor_mage.label>маг ихора</MO_Mage_Ichor.degreeDatas.ichor_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the idol affinity, a rare divergent of love, and can learn idol spells as well as raw mana. Also hard to say no to.  Compared with love:   · Every spell cheers the friends who see it: +3 mood for a day, 3 at most   · +4% damage and potency for every friend watching within 15 cells, up to +40%   · -25% damage -->
+	<MO_Mage_Idol.degreeDatas.idol_mage.description>[PAWN_nameDef] родился магом со склонностью к кумиру, редким ответвлением любви, и может изучать заклинания кумира так же, как и сырую ману. Также ему трудно отказать.  По сравнению с любовью:   · Каждое заклинание подбадривает видевших его друзей: +3 настроения на день, не более 3   · +4% урона и силы за каждого друга, наблюдающего в пределах 15 клеток, до +40%   · −25% урона</MO_Mage_Idol.degreeDatas.idol_mage.description>
+	<!-- EN: idol mage -->
+	<MO_Mage_Idol.degreeDatas.idol_mage.label>маг кумира</MO_Mage_Idol.degreeDatas.idol_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the ion affinity, a rare divergent of explosion, and can learn ion spells as well as raw mana. Also a quick miner.  Compared with explosion:   · Blasts are EMP: they stun mechanoids and turrets and break shields   · Does not hurt people or animals   · Never starts fires -->
+	<MO_Mage_Ion.degreeDatas.ion_mage.description>[PAWN_nameDef] родился магом со склонностью к иону, редким ответвлением взрыва, и может изучать заклинания иона так же, как и сырую ману. Также быстро добывает руду.  По сравнению с взрывом:   · Взрывы — ЭМИ: они оглушают механоидов и турели и разрушают щиты   · Не вредит людям и животным   · Никогда не вызывает пожаров</MO_Mage_Ion.degreeDatas.ion_mage.description>
+	<!-- EN: ion mage -->
+	<MO_Mage_Ion.degreeDatas.ion_mage.label>маг иона</MO_Mage_Ion.degreeDatas.ion_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a light affinity, and can learn light spells as well as raw mana. Also steady of mind. -->
+	<MO_Mage_Light.degreeDatas.light_mage.description>[PAWN_nameDef] родился магом со склонностью к свету, и может изучать заклинания света так же, как и сырую ману. Также устойчив духом.</MO_Mage_Light.degreeDatas.light_mage.description>
+	<!-- EN: light mage -->
+	<MO_Mage_Light.degreeDatas.light_mage.label>маг света</MO_Mage_Light.degreeDatas.light_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a lightning affinity, and can learn lightning spells as well as raw mana. Also quick on their feet. -->
+	<MO_Mage_Lightning.degreeDatas.lightning_mage.description>[PAWN_nameDef] родился магом со склонностью к молнии, и может изучать заклинания молнии так же, как и сырую ману. Также быстр на ногах.</MO_Mage_Lightning.degreeDatas.lightning_mage.description>
+	<!-- EN: lightning mage -->
+	<MO_Mage_Lightning.degreeDatas.lightning_mage.label>маг молнии</MO_Mage_Lightning.degreeDatas.lightning_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a love affinity, and can learn love spells as well as raw mana. Also hard to say no to. -->
+	<MO_Mage_Love.degreeDatas.love_mage.description>[PAWN_nameDef] родился магом со склонностью к любви, и может изучать заклинания любви так же, как и сырую ману. Также ему трудно отказать.</MO_Mage_Love.degreeDatas.love_mage.description>
+	<!-- EN: love mage -->
+	<MO_Mage_Love.degreeDatas.love_mage.label>маг любви</MO_Mage_Love.degreeDatas.love_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the magma affinity, a rare divergent of earth, and can learn magma spells as well as raw mana. Also a quick builder.  Compared with earth:   · +30% chance to set whoever it hits on fire   · Ash Cloud burns -->
+	<MO_Mage_Magma.degreeDatas.magma_mage.description>[PAWN_nameDef] родился магом со склонностью к магме, редким ответвлением земли, и может изучать заклинания магмы так же, как и сырую ману. Также быстро строит.  По сравнению с землёй:   · +30% шанс поджечь того, кого ударит   · «Пепельное облако» горит</MO_Mage_Magma.degreeDatas.magma_mage.description>
+	<!-- EN: magma mage -->
+	<MO_Mage_Magma.degreeDatas.magma_mage.label>маг магмы</MO_Mage_Magma.degreeDatas.magma_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a metal affinity, and can learn metal spells as well as raw mana. Also quick at smithing and labour. -->
+	<MO_Mage_Metal.degreeDatas.metal_mage.description>[PAWN_nameDef] родился магом со склонностью к металлу, и может изучать заклинания металла так же, как и сырую ману. Также быстро куёт и выполняет чёрную работу.</MO_Mage_Metal.degreeDatas.metal_mage.description>
+	<!-- EN: metal mage -->
+	<MO_Mage_Metal.degreeDatas.metal_mage.label>маг металла</MO_Mage_Metal.degreeDatas.metal_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the miasma affinity, a rare divergent of wind, and can learn miasma spells as well as raw mana. Also quick to aim.  Compared with wind:   · Poisons whoever it hits: +4% toxic buildup a hit   · -30% damage   · -50% knockback -->
+	<MO_Mage_Miasma.degreeDatas.miasma_mage.description>[PAWN_nameDef] родился магом со склонностью к миазмам, редким ответвлением ветра, и может изучать заклинания миазмов так же, как и сырую ману. Также быстро целится.  По сравнению с ветром:   · Отравляет того, кого ударит: +4% токсического накопления за удар   · −30% урона   · −50% отброса</MO_Mage_Miasma.degreeDatas.miasma_mage.description>
+	<!-- EN: miasma mage -->
+	<MO_Mage_Miasma.degreeDatas.miasma_mage.label>маг миазмов</MO_Mage_Miasma.degreeDatas.miasma_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the monarch affinity, a rare divergent of death, and can learn monarch spells as well as raw mana. Also hard to put down by pain.  Compared with death:   · 4 times as many soldiers   · -15% damage -->
+	<MO_Mage_Monarch.degreeDatas.monarch_mage.description>[PAWN_nameDef] родился магом со склонностью к монарху, редким ответвлением смерти, и может изучать заклинания монарха так же, как и сырую ману. Также его трудно свалить болью.  По сравнению с смертью:   · В 4 раза больше солдат   · −15% урона</MO_Mage_Monarch.degreeDatas.monarch_mage.description>
+	<!-- EN: monarch mage -->
+	<MO_Mage_Monarch.degreeDatas.monarch_mage.label>маг монарха</MO_Mage_Monarch.degreeDatas.monarch_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the moonlight affinity, a rare divergent of light, and can learn moonlight spells as well as raw mana. Also steady of mind.  Compared with light:   · +40% spell potency at night or in the dark   · -20% spell potency in daylight -->
+	<MO_Mage_Moonlight.degreeDatas.moonlight_mage.description>[PAWN_nameDef] родился магом со склонностью к лунному свету, редким ответвлением света, и может изучать заклинания лунного света так же, как и сырую ману. Также устойчив духом.  По сравнению с светом:   · +40% силы заклинаний ночью или в темноте   · −20% силы заклинаний при дневном свете</MO_Mage_Moonlight.degreeDatas.moonlight_mage.description>
+	<!-- EN: moonlight mage -->
+	<MO_Mage_Moonlight.degreeDatas.moonlight_mage.label>маг лунного света</MO_Mage_Moonlight.degreeDatas.moonlight_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the mycelium affinity, a rare divergent of wood, and can learn mycelium spells as well as raw mana. Also quick with plants.  Compared with wood:   · Whoever it hits is drowsy for 10 seconds: -30% moving, -10% consciousness   · Fairy Ring makes its target drowsy too   · Spore Bloom is wider; it and Great Mycelium put people to sleep until they are hurt   · -20% healing -->
+	<MO_Mage_Mycelium.degreeDatas.mycelium_mage.description>[PAWN_nameDef] родился магом со склонностью к мицелию, редким ответвлением дерева, и может изучать заклинания мицелия так же, как и сырую ману. Также быстро работает с растениями.  По сравнению с деревом:   · Тот, кого он ударит, сонлив на 10 секунд: −30% движения, −10% сознания   · «Волшебное кольцо» также делает свою цель сонливой   · «Цветок спор» шире; он и «Великий мицелий» усыпляют людей, пока их не ранят   · −20% исцеления</MO_Mage_Mycelium.degreeDatas.mycelium_mage.description>
+	<!-- EN: mycelium mage -->
+	<MO_Mage_Mycelium.degreeDatas.mycelium_mage.label>маг мицелия</MO_Mage_Mycelium.degreeDatas.mycelium_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the necrotic affinity, a rare divergent of dark, and can learn necrotic spells as well as raw mana. Also hard to notice.  Compared with dark:   · Rots whoever it hits for a day: they bleed twice as much and heal 5 times slower -->
+	<MO_Mage_Necrotic.degreeDatas.necrotic_mage.description>[PAWN_nameDef] родился магом со склонностью к некрозу, редким ответвлением тьмы, и может изучать заклинания некроза так же, как и сырую ману. Также его трудно заметить.  По сравнению с тьмой:   · Гноит того, кого ударит, на день: он истекает кровью вдвое сильнее и исцеляется в 5 раз медленнее</MO_Mage_Necrotic.degreeDatas.necrotic_mage.description>
+	<!-- EN: necrotic mage -->
+	<MO_Mage_Necrotic.degreeDatas.necrotic_mage.label>маг некроза</MO_Mage_Necrotic.degreeDatas.necrotic_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the obsidian hours affinity, a rare divergent of time, and can learn obsidian hours spells as well as raw mana. Also a quick learner.  Compared with time:   · Time stops last 50% longer   · Buffs are 50% stronger   · Spells that age the caster age them twice as much -->
+	<MO_Mage_ObsidianHours.degreeDatas.obsidian_hours_mage.description>[PAWN_nameDef] родился магом со склонностью к обсидиановым часам, редким ответвлением времени, и может изучать заклинания обсидиановых часов так же, как и сырую ману. Также быстро учится.  По сравнению с временем:   · Остановки времени длятся на 50% дольше   · Усиления на 50% сильнее   · Заклинания, старящие заклинателя, старят его вдвое сильнее</MO_Mage_ObsidianHours.degreeDatas.obsidian_hours_mage.description>
+	<!-- EN: obsidian hours mage -->
+	<MO_Mage_ObsidianHours.degreeDatas.obsidian_hours_mage.label>маг обсидиановых часов</MO_Mage_ObsidianHours.degreeDatas.obsidian_hours_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the penumbra affinity, a rare divergent of dark, and can learn penumbra spells as well as raw mana. Also hard to notice.  Compared with dark:   · The caster turns invisible after 10 seconds without casting or attacking   · -25% damage -->
+	<MO_Mage_Penumbra.degreeDatas.penumbra_mage.description>[PAWN_nameDef] родился магом со склонностью к полутени, редким ответвлением тьмы, и может изучать заклинания полутени так же, как и сырую ману. Также его трудно заметить.  По сравнению с тьмой:   · Заклинатель становится невидимым после 10 секунд без сотворения заклинаний и атак   · −25% урона</MO_Mage_Penumbra.degreeDatas.penumbra_mage.description>
+	<!-- EN: penumbra mage -->
+	<MO_Mage_Penumbra.degreeDatas.penumbra_mage.label>маг полутени</MO_Mage_Penumbra.degreeDatas.penumbra_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the pestilence affinity, a rare divergent of death, and can learn pestilence spells as well as raw mana. Also hard to put down by pain.  Compared with death:   · Whoever it hits catches a plague for 12 seconds: 2 damage every 2 seconds, and it jumps to others within 3 cells   · -20% damage -->
+	<MO_Mage_Pestilence.degreeDatas.pestilence_mage.description>[PAWN_nameDef] родился магом со склонностью к моровой язве, редким ответвлением смерти, и может изучать заклинания моровой язвы так же, как и сырую ману. Также его трудно свалить болью.  По сравнению с смертью:   · Тот, кого он ударит, заболевает чумой на 12 секунд: 2 урона каждые 2 секунды, и она перескакивает на других в пределах 3 клеток   · −20% урона</MO_Mage_Pestilence.degreeDatas.pestilence_mage.description>
+	<!-- EN: pestilence mage -->
+	<MO_Mage_Pestilence.degreeDatas.pestilence_mage.label>маг моровой язвы</MO_Mage_Pestilence.degreeDatas.pestilence_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the petrified wood affinity, a rare divergent of wood, and can learn petrified wood spells as well as raw mana. Also quick with plants.  Compared with wood:   · Stone Palisade stands until it is taken down   · Palisade and lodge walls have +50% hit points   · Deals blunt damage   · +25% cast time -->
+	<MO_Mage_PetrifiedWood.degreeDatas.petrified_wood_mage.description>[PAWN_nameDef] родился магом со склонностью к окаменелому дереву, редким ответвлением дерева, и может изучать заклинания окаменелого дерева так же, как и сырую ману. Также быстро работает с растениями.  По сравнению с деревом:   · «Каменный палисад» стоит, пока его не уберут   · Палисад и стены построек имеют +50% прочности   · Наносит дробящий урон   · +25% времени сотворения</MO_Mage_PetrifiedWood.degreeDatas.petrified_wood_mage.description>
+	<!-- EN: petrified wood mage -->
+	<MO_Mage_PetrifiedWood.degreeDatas.petrified_wood_mage.label>маг окаменелого дерева</MO_Mage_PetrifiedWood.degreeDatas.petrified_wood_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the plasma affinity, a rare divergent of lightning, and can learn plasma spells as well as raw mana. Also quick on their feet.  Compared with lightning:   · +30% damage and stun   · +50% range   · +30% mana cost   · Plasma Mantle burns its bearer, 1 damage a second -->
+	<MO_Mage_Plasma.degreeDatas.plasma_mage.description>[PAWN_nameDef] родился магом со склонностью к плазме, редким ответвлением молнии, и может изучать заклинания плазмы так же, как и сырую ману. Также быстр на ногах.  По сравнению с молнией:   · +30% урона и оглушения   · +50% дальности   · +30% стоимости маны   · «Плазменная мантия» сжигает своего владельца, по 1 урону в секунду</MO_Mage_Plasma.degreeDatas.plasma_mage.description>
+	<!-- EN: plasma mage -->
+	<MO_Mage_Plasma.degreeDatas.plasma_mage.label>маг плазмы</MO_Mage_Plasma.degreeDatas.plasma_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the prismatic affinity, a rare divergent of light, and can learn prismatic spells as well as raw mana. Also steady of mind.  Compared with light:   · Hits 3 times instead of once, each for 45% of the damage   · Lasting light strikes 3 times as often -->
+	<MO_Mage_Prismatic.degreeDatas.prismatic_mage.description>[PAWN_nameDef] родился магом со склонностью к призматическому свету, редким ответвлением света, и может изучать заклинания призматического света так же, как и сырую ману. Также устойчив духом.  По сравнению с светом:   · Бьёт 3 раза вместо одного, каждый раз на 45% урона   · Стойкие удары света бьют в 3 раза чаще</MO_Mage_Prismatic.degreeDatas.prismatic_mage.description>
+	<!-- EN: prismatic mage -->
+	<MO_Mage_Prismatic.degreeDatas.prismatic_mage.label>маг призматического света</MO_Mage_Prismatic.degreeDatas.prismatic_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the red dwarf affinity, a rare divergent of star, and can learn red dwarf spells as well as raw mana. Also a quick researcher.  Compared with star:   · -40% mana cost   · -50% cooldown -->
+	<MO_Mage_RedDwarf.degreeDatas.red_dwarf_mage.description>[PAWN_nameDef] родился магом со склонностью к красному карлику, редким ответвлением звёзд, и может изучать заклинания красного карлика так же, как и сырую ману. Также быстро исследует.  По сравнению с звёздами:   · −40% стоимости маны   · −50% перезарядки</MO_Mage_RedDwarf.degreeDatas.red_dwarf_mage.description>
+	<!-- EN: red dwarf mage -->
+	<MO_Mage_RedDwarf.degreeDatas.red_dwarf_mage.label>маг красного карлика</MO_Mage_RedDwarf.degreeDatas.red_dwarf_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the red sands affinity, a rare divergent of earth, and can learn red sands spells as well as raw mana. Also a quick builder.  Compared with earth:   · 2.4 times the damage to buildings   · -20% damage to everyone else -->
+	<MO_Mage_RedSands.degreeDatas.red_sands_mage.description>[PAWN_nameDef] родился магом со склонностью к красным пескам, редким ответвлением земли, и может изучать заклинания красных песков так же, как и сырую ману. Также быстро строит.  По сравнению с землёй:   · В 2,4 раза больше урона зданиям   · −20% урона всем остальным</MO_Mage_RedSands.degreeDatas.red_sands_mage.description>
+	<!-- EN: red sands mage -->
+	<MO_Mage_RedSands.degreeDatas.red_sands_mage.label>маг красных песков</MO_Mage_RedSands.degreeDatas.red_sands_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the rust affinity, a rare divergent of metal, and can learn rust spells as well as raw mana. Also quick at smithing and labour.  Compared with metal:   · Rusts whoever it hits for 20 seconds: -10% moving and manipulation, stacks 5 times -->
+	<MO_Mage_Rust.degreeDatas.rust_mage.description>[PAWN_nameDef] родился магом со склонностью к ржавчине, редким ответвлением металла, и может изучать заклинания ржавчины так же, как и сырую ману. Также быстро куёт и выполняет чёрную работу.  По сравнению с металлом:   · Ржавеет того, кого ударит, на 20 секунд: −10% движения и манипуляции, складывается 5 раз</MO_Mage_Rust.degreeDatas.rust_mage.description>
+	<!-- EN: rust mage -->
+	<MO_Mage_Rust.degreeDatas.rust_mage.label>маг ржавчины</MO_Mage_Rust.degreeDatas.rust_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the sakura wind affinity, a rare divergent of wind, and can learn sakura wind spells as well as raw mana. Also quick to aim.  Compared with wind:   · Hits 3 times instead of once, each for a third of the damage   · Every blow cuts, so wounds bleed   · -50% knockback -->
+	<MO_Mage_SakuraWind.degreeDatas.sakura_wind_mage.description>[PAWN_nameDef] родился магом со склонностью к ветру сакуры, редким ответвлением ветра, и может изучать заклинания ветра сакуры так же, как и сырую ману. Также быстро целится.  По сравнению с ветром:   · Бьёт 3 раза вместо одного, каждый раз на треть урона   · Каждый удар режет, поэтому раны кровоточат   · −50% отброса</MO_Mage_SakuraWind.degreeDatas.sakura_wind_mage.description>
+	<!-- EN: sakura wind mage -->
+	<MO_Mage_SakuraWind.degreeDatas.sakura_wind_mage.label>маг ветра сакуры</MO_Mage_SakuraWind.degreeDatas.sakura_wind_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the seismic affinity, a rare divergent of sound, and can learn seismic spells as well as raw mana. Also a voice people listen to.  Compared with sound:   · Its vibrations reach 30% wider and knock down whoever they strike for half a second   · Twice the damage to buildings   · Its songs carry 30% less far -->
+	<MO_Mage_Seismic.degreeDatas.seismic_mage.description>[PAWN_nameDef] родился магом со склонностью к сейсмике, редким ответвлением звука, и может изучать заклинания сейсмики так же, как и сырую ману. Также его голос слушают.  По сравнению с звуком:   · Его вибрации достигают на 30% шире и сбивают с ног тех, кого бьют, на полсекунды   · Вдвое больше урона зданиям   · Его песни несутся на 30% менее далеко</MO_Mage_Seismic.degreeDatas.seismic_mage.description>
+	<!-- EN: seismic mage -->
+	<MO_Mage_Seismic.degreeDatas.seismic_mage.label>маг сейсмики</MO_Mage_Seismic.degreeDatas.seismic_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the silver hours affinity, a rare divergent of time, and can learn silver hours spells as well as raw mana. Also a quick learner.  Compared with time:   · Buffs last 50% longer   · Spells that age the caster age them half as much   · Time stops are 30% shorter -->
+	<MO_Mage_SilverHours.degreeDatas.silver_hours_mage.description>[PAWN_nameDef] родился магом со склонностью к серебряным часам, редким ответвлением времени, и может изучать заклинания серебряных часов так же, как и сырую ману. Также быстро учится.  По сравнению с временем:   · Усиления длятся на 50% дольше   · Заклинания, старящие заклинателя, старят его вдвое меньше   · Остановки времени на 30% короче</MO_Mage_SilverHours.degreeDatas.silver_hours_mage.description>
+	<!-- EN: silver hours mage -->
+	<MO_Mage_SilverHours.degreeDatas.silver_hours_mage.label>маг серебряных часов</MO_Mage_SilverHours.degreeDatas.silver_hours_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the smog affinity, a rare divergent of cloud, and can learn smog spells as well as raw mana. Also rests well.  Compared with cloud:   · Its clouds choke whoever stands in them: -50% sight, -30% breathing   · Those clouds no longer shelter or heal anyone -->
+	<MO_Mage_Smog.degreeDatas.smog_mage.description>[PAWN_nameDef] родился магом со склонностью к смогу, редким ответвлением облака, и может изучать заклинания смога так же, как и сырую ману. Также хорошо отдыхает.  По сравнению с облаком:   · Его облака душат каждого, кто в них стоит: −50% зрения, −30% дыхания   · Эти облака больше никого не укрывают и не исцеляют</MO_Mage_Smog.degreeDatas.smog_mage.description>
+	<!-- EN: smog mage -->
+	<MO_Mage_Smog.degreeDatas.smog_mage.label>маг смога</MO_Mage_Smog.degreeDatas.smog_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the solar flare affinity, a rare divergent of light, and can learn solar flare spells as well as raw mana. Also steady of mind.  Compared with light:   · Deals fire damage   · +20% damage   · +25% chance to set whoever it hits on fire   · -50% healing -->
+	<MO_Mage_SolarFlare.degreeDatas.solar_flare_mage.description>[PAWN_nameDef] родился магом со склонностью к солнечной вспышке, редким ответвлением света, и может изучать заклинания солнечной вспышки так же, как и сырую ману. Также устойчив духом.  По сравнению с светом:   · Наносит урон огнём   · +20% урона   · +25% шанс поджечь того, кого ударит   · −50% исцеления</MO_Mage_SolarFlare.degreeDatas.solar_flare_mage.description>
+	<!-- EN: solar flare mage -->
+	<MO_Mage_SolarFlare.degreeDatas.solar_flare_mage.label>маг солнечной вспышки</MO_Mage_SolarFlare.degreeDatas.solar_flare_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a sound affinity, and can learn sound spells as well as raw mana. Also a voice people listen to. -->
+	<MO_Mage_Sound.degreeDatas.sound_mage.description>[PAWN_nameDef] родился магом со склонностью к звуку, и может изучать заклинания звука так же, как и сырую ману. Также его голос слушают.</MO_Mage_Sound.degreeDatas.sound_mage.description>
+	<!-- EN: sound mage -->
+	<MO_Mage_Sound.degreeDatas.sound_mage.label>маг звука</MO_Mage_Sound.degreeDatas.sound_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a star affinity, and can learn star spells as well as raw mana. Also a quick researcher. -->
+	<MO_Mage_Star.degreeDatas.star_mage.description>[PAWN_nameDef] родился магом со склонностью к звёздам, и может изучать заклинания звёзд так же, как и сырую ману. Также быстро исследует.</MO_Mage_Star.degreeDatas.star_mage.description>
+	<!-- EN: star mage -->
+	<MO_Mage_Star.degreeDatas.star_mage.label>маг звёзд</MO_Mage_Star.degreeDatas.star_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the starcloud affinity, a rare divergent of star, and can learn starcloud spells as well as raw mana. Also a quick researcher.  Compared with star:   · Lasting areas stay 6 times as long and slow whoever is in them: -40% moving   · -20% damage -->
+	<MO_Mage_Starcloud.degreeDatas.starcloud_mage.description>[PAWN_nameDef] родился магом со склонностью к звёздному облаку, редким ответвлением звёзд, и может изучать заклинания звёздного облака так же, как и сырую ману. Также быстро исследует.  По сравнению с звёздами:   · Стойкие области остаются в 6 раз дольше и замедляют каждого внутри них: −40% движения   · −20% урона</MO_Mage_Starcloud.degreeDatas.starcloud_mage.description>
+	<!-- EN: starcloud mage -->
+	<MO_Mage_Starcloud.degreeDatas.starcloud_mage.label>маг звёздного облака</MO_Mage_Starcloud.degreeDatas.starcloud_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the thunderhead affinity, a rare divergent of cloud, and can learn thunderhead spells as well as raw mana. Also rests well.  Compared with cloud:   · Thunder Hail stuns whoever it strikes for half a second   · Its lasting areas act every 2 seconds -->
+	<MO_Mage_Thunderhead.degreeDatas.thunderhead_mage.description>[PAWN_nameDef] родился магом со склонностью к грозовой туче, редким ответвлением облака, и может изучать заклинания грозовой тучи так же, как и сырую ману. Также хорошо отдыхает.  По сравнению с облаком:   · «Грозовой град» оглушает того, кого ударит, на полсекунды   · Его стойкие области действуют каждые 2 секунды</MO_Mage_Thunderhead.degreeDatas.thunderhead_mage.description>
+	<!-- EN: thunderhead mage -->
+	<MO_Mage_Thunderhead.degreeDatas.thunderhead_mage.label>маг грозовой тучи</MO_Mage_Thunderhead.degreeDatas.thunderhead_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a time affinity, and can learn time spells as well as raw mana. Also a quick learner. -->
+	<MO_Mage_Time.degreeDatas.time_mage.description>[PAWN_nameDef] родился магом со склонностью к времени, и может изучать заклинания времени так же, как и сырую ману. Также быстро учится.</MO_Mage_Time.degreeDatas.time_mage.description>
+	<!-- EN: time mage -->
+	<MO_Mage_Time.degreeDatas.time_mage.label>маг времени</MO_Mage_Time.degreeDatas.time_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the vacuum affinity, a rare divergent of wind, and can learn vacuum spells as well as raw mana. Also quick to aim.  Compared with wind:   · Pulls its targets in instead of pushing them away   · Leaves whoever it hits breathless for 6 seconds: -50% breathing, -15% consciousness -->
+	<MO_Mage_Vacuum.degreeDatas.vacuum_mage.description>[PAWN_nameDef] родился магом со склонностью к вакууму, редким ответвлением ветра, и может изучать заклинания вакуума так же, как и сырую ману. Также быстро целится.  По сравнению с ветром:   · Втягивает свои цели вместо того, чтобы отталкивать их   · Оставляет того, кого ударит, без дыхания на 6 секунд: −50% дыхания, −15% сознания</MO_Mage_Vacuum.degreeDatas.vacuum_mage.description>
+	<!-- EN: vacuum mage -->
+	<MO_Mage_Vacuum.degreeDatas.vacuum_mage.label>маг вакуума</MO_Mage_Vacuum.degreeDatas.vacuum_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the vampiric affinity, a rare divergent of blood, and can learn vampiric spells as well as raw mana. Also heals quickly.  Compared with blood:   · Twice the leech   · -40% healing -->
+	<MO_Mage_Vampiric.degreeDatas.vampiric_mage.description>[PAWN_nameDef] родился магом со склонностью к вампиризму, редким ответвлением крови, и может изучать заклинания вампиризма так же, как и сырую ману. Также быстро исцеляется.  По сравнению с кровью:   · Вдвое больше высасывания   · −40% исцеления</MO_Mage_Vampiric.degreeDatas.vampiric_mage.description>
+	<!-- EN: vampiric mage -->
+	<MO_Mage_Vampiric.degreeDatas.vampiric_mage.label>маг вампиризма</MO_Mage_Vampiric.degreeDatas.vampiric_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the verdigris affinity, a rare divergent of time, and can learn verdigris spells as well as raw mana. Also a quick learner.  Compared with time:   · Cannot stop time: it slows to a crawl instead, moving x0.12   · Ages its targets twice as much   · Long Decay and Patina age enemies by 10 years   · -30% rewind and healing -->
+	<MO_Mage_Verdigris.degreeDatas.verdigris_mage.description>[PAWN_nameDef] родился магом со склонностью к патине, редким ответвлением времени, и может изучать заклинания патины так же, как и сырую ману. Также быстро учится.  По сравнению с временем:   · Не может остановить время: вместо этого замедляет его до ползания, движение x0,12   · Старит свои цели вдвое сильнее   · «Долгий распад» и «Патина» старят врагов на 10 лет   · −30% перемотки и исцеления</MO_Mage_Verdigris.degreeDatas.verdigris_mage.description>
+	<!-- EN: verdigris mage -->
+	<MO_Mage_Verdigris.degreeDatas.verdigris_mage.label>маг патины</MO_Mage_Verdigris.degreeDatas.verdigris_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the void affinity, a rare divergent of dark, and can learn void spells as well as raw mana. Also hard to notice.  Compared with dark:   · Ignores armor   · -15% damage -->
+	<MO_Mage_Void.degreeDatas.void_mage.description>[PAWN_nameDef] родился магом со склонностью к пустоте, редким ответвлением тьмы, и может изучать заклинания пустоты так же, как и сырую ману. Также его трудно заметить.  По сравнению с тьмой:   · Игнорирует броню   · −15% урона</MO_Mage_Void.degreeDatas.void_mage.description>
+	<!-- EN: void mage -->
+	<MO_Mage_Void.degreeDatas.void_mage.label>маг пустоты</MO_Mage_Void.degreeDatas.void_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a water affinity, and can learn water spells as well as raw mana. Also a gentle hand with wounds. -->
+	<MO_Mage_Water.degreeDatas.water_mage.description>[PAWN_nameDef] родился магом со склонностью к воде, и может изучать заклинания воды так же, как и сырую ману. Также бережно обращается с ранами.</MO_Mage_Water.degreeDatas.water_mage.description>
+	<!-- EN: water mage -->
+	<MO_Mage_Water.degreeDatas.water_mage.label>маг воды</MO_Mage_Water.degreeDatas.water_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a wind affinity, and can learn wind spells as well as raw mana. Also quick to aim. -->
+	<MO_Mage_Wind.degreeDatas.wind_mage.description>[PAWN_nameDef] родился магом со склонностью к ветру, и может изучать заклинания ветра так же, как и сырую ману. Также быстро целится.</MO_Mage_Wind.degreeDatas.wind_mage.description>
+	<!-- EN: wind mage -->
+	<MO_Mage_Wind.degreeDatas.wind_mage.label>маг ветра</MO_Mage_Wind.degreeDatas.wind_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with a wood affinity, and can learn wood spells as well as raw mana. Also quick with plants. -->
+	<MO_Mage_Wood.degreeDatas.wood_mage.description>[PAWN_nameDef] родился магом со склонностью к дереву, и может изучать заклинания дерева так же, как и сырую ману. Также быстро работает с растениями.</MO_Mage_Wood.degreeDatas.wood_mage.description>
+	<!-- EN: wood mage -->
+	<MO_Mage_Wood.degreeDatas.wood_mage.label>маг дерева</MO_Mage_Wood.degreeDatas.wood_mage.label>
+	<!-- EN: [PAWN_nameDef] was born a mage with the zodiac affinity, a rare divergent of star, and can learn zodiac spells as well as raw mana. Also a quick researcher.  Compared with star:   · Allies inside its constellations are blessed for 30 seconds   · Aries: speed. Scorpio: melee. Taurus: mood. Sagittarius: aim. Capricorn: armor   · The Twelve Houses blesses the caster's whole side for 60 seconds   · -50% damage -->
+	<MO_Mage_Zodiac.degreeDatas.zodiac_mage.description>[PAWN_nameDef] родился магом со склонностью к зодиаку, редким ответвлением звёзд, и может изучать заклинания зодиака так же, как и сырую ману. Также быстро исследует.  По сравнению с звёздами:   · Союзники внутри его созвездий благословлены на 30 секунд   · Овен: скорость. Скорпион: ближний бой. Телец: настроение. Стрелец: прицеливание. Козерог: броня   · «Двенадцать домов» благословляет всю сторону заклинателя на 60 секунд   · −50% урона</MO_Mage_Zodiac.degreeDatas.zodiac_mage.description>
+	<!-- EN: zodiac mage -->
+	<MO_Mage_Zodiac.degreeDatas.zodiac_mage.label>маг зодиака</MO_Mage_Zodiac.degreeDatas.zodiac_mage.label>
+	<!-- EN: [PAWN_nameDef]'s core can hold four affinities, a gift seen once in a generation. -->
+	<MO_QuadraAttuned.degreeDatas.quadraattuned.description>Ядро [PAWN_nameDef] может удерживать четыре склонности, дар, видимый раз в поколение.</MO_QuadraAttuned.degreeDatas.quadraattuned.description>
+	<!-- EN: quadra-attuned -->
+	<MO_QuadraAttuned.degreeDatas.quadraattuned.label>четверная настройка</MO_QuadraAttuned.degreeDatas.quadraattuned.label>
+	<!-- EN: [PAWN_nameDef]'s mana core holds far more than it should. Maximum mana +35%. -->
+	<MO_Trait_DeepWell.degreeDatas.deep_well.description>Ядро маны [PAWN_nameDef] удерживает гораздо больше, чем должно. Максимум маны +35%.</MO_Trait_DeepWell.degreeDatas.deep_well.description>
+	<!-- EN: deep well -->
+	<MO_Trait_DeepWell.degreeDatas.deep_well.label>глубокий колодец</MO_Trait_DeepWell.degreeDatas.deep_well.label>
+	<!-- EN: [PAWN_nameDef] feels mana as if through a wall. Mana sensitivity -0.25. -->
+	<MO_Trait_ManaDeaf.degreeDatas.dim_core.description>[PAWN_nameDef] чувствует ману будто сквозь стену. Чувствительность к мане −0,25.</MO_Trait_ManaDeaf.degreeDatas.dim_core.description>
+	<!-- EN: dim core -->
+	<MO_Trait_ManaDeaf.degreeDatas.dim_core.label>тусклое ядро</MO_Trait_ManaDeaf.degreeDatas.dim_core.label>
+	<!-- EN: [PAWN_nameDef] feels mana far more keenly than most. Mana sensitivity +0.35. -->
+	<MO_Trait_ManaProdigy.degreeDatas.mana_prodigy.description>[PAWN_nameDef] чувствует ману гораздо острее большинства. Чувствительность к мане +0,35.</MO_Trait_ManaProdigy.degreeDatas.mana_prodigy.description>
+	<!-- EN: mana prodigy -->
+	<MO_Trait_ManaProdigy.degreeDatas.mana_prodigy.label>вундеркинд маны</MO_Trait_ManaProdigy.degreeDatas.mana_prodigy.label>
+	<!-- EN: [PAWN_nameDef] can't keep still long enough to refine. Core refinement -35%. -->
+	<MO_Trait_RestlessCore.degreeDatas.restless_core.description>[PAWN_nameDef] не может долго сидеть спокойно, чтобы очищать ядро. Очищение ядра −35%.</MO_Trait_RestlessCore.degreeDatas.restless_core.description>
+	<!-- EN: restless core -->
+	<MO_Trait_RestlessCore.degreeDatas.restless_core.label>беспокойное ядро</MO_Trait_RestlessCore.degreeDatas.restless_core.label>
+	<!-- EN: [PAWN_nameDef]'s mana core fills quickly and holds little. Maximum mana -25%. -->
+	<MO_Trait_ShallowWell.degreeDatas.shallow_well.description>Ядро маны [PAWN_nameDef] быстро наполняется и мало удерживает. Максимум маны −25%.</MO_Trait_ShallowWell.degreeDatas.shallow_well.description>
+	<!-- EN: shallow well -->
+	<MO_Trait_ShallowWell.degreeDatas.shallow_well.label>мелкий колодец</MO_Trait_ShallowWell.degreeDatas.shallow_well.label>
+	<!-- EN: [PAWN_nameDef]'s mana is slow to come back. Mana regeneration -30%. -->
+	<MO_Trait_SluggishFlow.degreeDatas.sluggish_flow.description>Мана [PAWN_nameDef] медленно возвращается. Регенерация маны −30%.</MO_Trait_SluggishFlow.degreeDatas.sluggish_flow.description>
+	<!-- EN: sluggish flow -->
+	<MO_Trait_SluggishFlow.degreeDatas.sluggish_flow.label>вялый ток</MO_Trait_SluggishFlow.degreeDatas.sluggish_flow.label>
+	<!-- EN: [PAWN_nameDef] sinks into meditation easily. Core refinement +40%. -->
+	<MO_Trait_StillMind.degreeDatas.still_mind.description>[PAWN_nameDef] легко погружается в медитацию. Очищение ядра +40%.</MO_Trait_StillMind.degreeDatas.still_mind.description>
+	<!-- EN: still mind -->
+	<MO_Trait_StillMind.degreeDatas.still_mind.label>спокойный разум</MO_Trait_StillMind.degreeDatas.still_mind.label>
+	<!-- EN: [PAWN_nameDef]'s mana comes back quickly. Mana regeneration +40%. -->
+	<MO_Trait_SwiftFlow.degreeDatas.swift_flow.description>Мана [PAWN_nameDef] возвращается быстро. Регенерация маны +40%.</MO_Trait_SwiftFlow.degreeDatas.swift_flow.description>
+	<!-- EN: swift flow -->
+	<MO_Trait_SwiftFlow.degreeDatas.swift_flow.label>быстрый ток</MO_Trait_SwiftFlow.degreeDatas.swift_flow.label>
+	<!-- EN: [PAWN_nameDef]'s core can hold three affinities, where most hold one. -->
+	<MO_TriAttuned.degreeDatas.triattuned.description>Ядро [PAWN_nameDef] может удерживать три склонности, тогда как у большинства — одну.</MO_TriAttuned.degreeDatas.triattuned.description>
+	<!-- EN: tri-attuned -->
+	<MO_TriAttuned.degreeDatas.triattuned.label>тройная настройка</MO_TriAttuned.degreeDatas.triattuned.label>
+	<!-- EN: [PAWN_nameDef]'s mana answers to no affinity: [PAWN_pronoun] can never unlock one, but can learn any spell from a grimoire, whatever its affinity. -->
+	<MO_Unattuned.degreeDatas.unattuned.description>Мана [PAWN_nameDef] не отвечает ни на одну склонность: [PAWN_pronoun] никогда не сможет открыть склонность, но может выучить любое заклинание из гримуара, какой бы склонность оно ни было.</MO_Unattuned.degreeDatas.unattuned.description>
+	<!-- EN: unattuned -->
+	<MO_Unattuned.degreeDatas.unattuned.label>без склонности</MO_Unattuned.degreeDatas.unattuned.label>
+</LanguageData>
