@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: A heavy redirection module built from stacked mutation siphons and counterphase nodules that reroute unstable gene echoes into controlled outcome channels. The device hums as its internal actuators shift to isolate potential aberrations.  Allows choosing between two different negative side genes on a successful injection.  Up to 1 aberration redirector can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AberrationRedirector.description>Тяжёлый модуль перенаправления, построенный из стопок мутационных сифонов и контрфазных узлов, перемаршрутизирующих нестабильные генные эха в контролируемые каналы исходов. Устройство гудит, пока его внутренние актуаторы сдвигаются, изолируя потенциальные аберрации. Позволяет выбирать между двумя разными негативными побочными генами при успешной инъекции. До 1 перенаправителя аберраций может быть связан с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AberrationRedirector.description>
+	<!-- EN: aberration redirector -->
+	<VQEA_AberrationRedirector.label>перенаправитель аберраций</VQEA_AberrationRedirector.label>
+	<!-- EN: An old power vat that dissolves a living creature inside it to generate electricity. The power output varies based on the bodysize of the creature, and the duration depends on the creature’s mass.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientBioBattery.description>Старый энергетический чан, растворяющий живое существо внутри для генерации электричества. Выходная мощность зависит от размера тела существа, а длительность — от его массы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientBioBattery.description>
+	<!-- EN: ancient biobattery -->
+	<VQEA_AncientBioBattery.label>древняя биобатарея</VQEA_AncientBioBattery.label>
+	<!-- EN: An old communications console used to transmit encrypted signals between ancient facilities. Can be used to intercept broadcasts and trace their origin.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientBroadcastingStation.description>Старая коммуникационная консоль для передачи зашифрованных сигналов между древними объектами. Её можно использовать для перехвата передач и отслеживания их происхождения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientBroadcastingStation.description>
+	<!-- EN: ancient broadcasting station -->
+	<VQEA_AncientBroadcastingStation.label>древняя вещательная станция</VQEA_AncientBroadcastingStation.label>
+	<!-- EN: An old communications console used to transmit encrypted signals between ancient facilities. Seems that whatever information it stored is long gone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientBroadcastingStation_Off.description>Старая коммуникационная консоль для передачи зашифрованных сигналов между древними объектами. Похоже, вся хранившаяся в ней информация давно утеряна.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientBroadcastingStation_Off.description>
+	<!-- EN: disabled ancient broadcasting station -->
+	<VQEA_AncientBroadcastingStation_Off.label>отключённая древняя вещательная станция</VQEA_AncientBroadcastingStation_Off.label>
+	<!-- EN: Kick the generator to make it work. Kicking it randomizes the amount of power it will produce. After some time, it will need to be kicked again. -->
+	<VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.activateDescString>Пнуть генератор, чтобы он работал. Пинок рандомизирует количество энергии, которое он выработает. Через некоторое время его нужно будет пнуть снова.</VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.activateDescString>
+	<!-- EN: Kick generator -->
+	<VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.activateLabelString>Пнуть генератор</VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.activateLabelString>
+	<!-- EN: Kicking generator: {1}s -->
+	<VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.activatingString>Пинает генератор: {1} с</VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.activatingString>
+	<!-- EN: Kicking generator -->
+	<VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.activatingStringPending>Пинает генератор</VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.activatingStringPending>
+	<!-- EN: Choose who should do this -->
+	<VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.guiLabelString>Выберите, кто это сделает</VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.guiLabelString>
+	<!-- EN: Kick generator -->
+	<VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.jobString>Пнуть генератор</VQEA_AncientChemfuelGenerator.comps.CompInteractablePowerPlant.jobString>
+	<!-- EN: A bulky chemfuel-powered generator from a bygone era. It produces large amounts of power but needs to be manually “kicked” back into operation when it stalls.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientChemfuelGenerator.description>Громоздкий генератор на химтопливе из ушедшей эпохи. Он производит большое количество энергии, но его нужно вручную «пиннуть» обратно в работу, когда он глохнет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientChemfuelGenerator.description>
+	<!-- EN: ancient chemfuel generator -->
+	<VQEA_AncientChemfuelGenerator.label>древний генератор на химтопливе</VQEA_AncientChemfuelGenerator.label>
+	<!-- EN: An old automatic purifier that releases extreme heat bursts to sterilize contaminated areas. It still activates on a timed cycle.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientEmergencyPurifier.description>Старый автоматический очиститель, выпускающий вспышки экстремального тепла для стерилизации загрязнённых зон. Он всё ещё активируется по таймеру.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientEmergencyPurifier.description>
+	<!-- EN: ancient emergency purifier -->
+	<VQEA_AncientEmergencyPurifier.label>древний аварийный очиститель</VQEA_AncientEmergencyPurifier.label>
+	<!-- EN: An old automatic purifier that releases extreme heat bursts to sterilize contaminated areas. It still activates on a timed cycle.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientEmergencyPurifier_Off.description>Старый автоматический очиститель, выпускающий вспышки экстремального тепла для стерилизации загрязнённых зон. Он всё ещё активируется по таймеру.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientEmergencyPurifier_Off.description>
+	<!-- EN: ancient emergency purifier -->
+	<VQEA_AncientEmergencyPurifier_Off.label>древний аварийный очиститель</VQEA_AncientEmergencyPurifier_Off.label>
+	<!-- EN: A fake decorative plant used to brighten sterile rooms. It’s covered in dust but still adds a bit of color.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientFauxPlant.description>Поддельное декоративное растение, оживлявшее стерильные комнаты. Оно покрыто пылью, но всё ещё добавляет немного цвета.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientFauxPlant.description>
+	<!-- EN: ancient faux plant -->
+	<VQEA_AncientFauxPlant.label>древнее фальшивое растение</VQEA_AncientFauxPlant.label>
+	<!-- EN: A relic from better days. Colonists can play table football here to relax and gain recreation.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientFoosballTable.description>Реликвия лучших дней. Колонисты могут играть здесь в настольный футбол, чтобы расслабиться и получить отдых.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientFoosballTable.description>
+	<!-- EN: ancient foosball table -->
+	<VQEA_AncientFoosballTable.label>древний настольный футбол</VQEA_AncientFoosballTable.label>
+	<!-- EN: A secure storage crate used to hold genetic data packs. It can be hacked open to recover the genepacks inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientGenepackCrate.description>Надёжный ящик для хранения пакетов генетических данных. Его можно взломать, чтобы забрать генопаки внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientGenepackCrate.description>
+	<!-- EN: ancient genepack crate -->
+	<VQEA_AncientGenepackCrate.label>древний ящик с генопаками</VQEA_AncientGenepackCrate.label>
+	<!-- EN: A secure storage crate used to hold genetic data packs. It's empty now.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientGenepackCrate_Empty.description>Надёжный ящик для хранения пакетов генетических данных. Теперь он пуст.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientGenepackCrate_Empty.description>
+	<!-- EN: ancient genepack crate -->
+	<VQEA_AncientGenepackCrate_Empty.label>древний ящик с генопаками</VQEA_AncientGenepackCrate_Empty.label>
+	<!-- EN: A small but very efficient artificial greenbed for growing plants. The nutrients pumps must work continuously; the plants will die if power is cut.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientGreenbed.description>Маленькая, но очень эффективная искусственная грядка для выращивания растений. Насосы питательных веществ должны работать непрерывно; растения погибнут, если выключить питание.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientGreenbed.description>
+	<!-- EN: ancient greenbed -->
+	<VQEA_AncientGreenbed.label>древняя грядка</VQEA_AncientGreenbed.label>
+	<!-- EN: A comfortable chair used in old hospital waiting rooms. The padding is worn but surprisingly intact.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientHospitalArmchair.description>Удобное кресло из старых больничных залов ожидания. Обивка изношена, но на удивление цела.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientHospitalArmchair.description>
+	<!-- EN: ancient hospital armchair -->
+	<VQEA_AncientHospitalArmchair.label>древнее больничное кресло</VQEA_AncientHospitalArmchair.label>
+	<!-- EN: A simple bench used for patients or visitors. It’s old, sturdy, and oddly comfortable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientHospitalBench.description>Простая скамья для пациентов или посетителей. Она старая, прочная и странно удобная.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientHospitalBench.description>
+	<!-- EN: ancient hospital bench -->
+	<VQEA_AncientHospitalBench.label>древняя больничная скамья</VQEA_AncientHospitalBench.label>
+	<!-- EN: A small metal crib once used in the vault’s nursery ward. The frame is rusted and the bedding long decayed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientHospitalCrib.description>Маленькая металлическая кроватка, когда-то использовавшаяся в детском отделении хранилища. Каркас заржавел, а постель давно сгнила.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientHospitalCrib.description>
+	<!-- EN: ancient hospital crib -->
+	<VQEA_AncientHospitalCrib.label>древняя больничная кроватка</VQEA_AncientHospitalCrib.label>
+	<!-- EN: A simple stand with long-empty fluid bags still hanging from it. It once delivered medicine or nutrients to patients.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientIVStand.description>Простая стойка с давно пустыми мешками для жидкостей, всё ещё висящими на ней. Когда-то она доставляла пациентам лекарства или питательные вещества.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientIVStand.description>
+	<!-- EN: ancient IV stand -->
+	<VQEA_AncientIVStand.label>древняя стойка для капельниц</VQEA_AncientIVStand.label>
+	<!-- EN: An ancient incubation unit used for medical research or premature infants. Its systems are dead, but the shell remains mostly intact.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientIncubator.description>Древний инкубатор для медицинских исследований или недоношенных младенцев. Его системы мертвы, но оболочка в основном цела.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientIncubator.description>
+	<!-- EN: ancient incubator -->
+	<VQEA_AncientIncubator.label>древний инкубатор</VQEA_AncientIncubator.label>
+	<!-- EN: A compact cooking unit used by lab staff. The surfaces are corroded and the appliances no longer work.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientKitchenette.description>Компактный варочный блок для персонала лаборатории. Поверхности разъедены коррозией, а приборы больше не работают.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientKitchenette.description>
+	<!-- EN: ancient kitchenette -->
+	<VQEA_AncientKitchenette.label>древняя кухонька</VQEA_AncientKitchenette.label>
+	<!-- EN: A sealed research pod once used to contain human test subjects. Opening it may release whoever or whatever was left inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientLaboratoryCasket.description>Запечатанная исследовательская капсула, когда-то использовавшаяся для удержания человеческих подопытных. Открытие может высвободить того, кто или что было оставлено внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientLaboratoryCasket.description>
+	<!-- EN: ancient laboratory casket -->
+	<VQEA_AncientLaboratoryCasket.label>древний лабораторный саркофаг</VQEA_AncientLaboratoryCasket.label>
+	<!-- EN: An empty research pod once used to contain human test subjects.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientLaboratoryCasket_Empty.description>Пустая исследовательская капсула, когда-то использовавшаяся для удержания человеческих подопытных.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientLaboratoryCasket_Empty.description>
+	<!-- EN: empty ancient laboratory casket -->
+	<VQEA_AncientLaboratoryCasket_Empty.label>пустой древний лабораторный саркофаг</VQEA_AncientLaboratoryCasket_Empty.label>
+	<!-- EN: A folding partition used to divide patient areas for privacy. Its fabric is torn and coated in dust.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientMedicalPartition.description>Складная перегородка для разделения зон пациентов ради приватности. Её ткань порвана и покрыта пылью.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientMedicalPartition.description>
+	<!-- EN: ancient medical partition -->
+	<VQEA_AncientMedicalPartition.label>древняя медицинская перегородка</VQEA_AncientMedicalPartition.label>
+	<!-- EN: A sturdy desk once belonging to a researcher or administrator. Old data slates and papers still clutter the surface.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientOfficeDesk.description>Прочный стол, когда-то принадлежавший исследователю или администратору. Старые планшеты с данными и бумаги всё ещё загромождают поверхность.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientOfficeDesk.description>
+	<!-- EN: ancient office desk -->
+	<VQEA_AncientOfficeDesk.label>древний офисный стол</VQEA_AncientOfficeDesk.label>
+	<!-- EN: A dusty old office printer. It hums quietly, though it’s unlikely to print anything useful anymore.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientOfficePrinter.description>Старый пыльный офисный принтер. Он тихо гудит, хотя вряд ли уже напечатает что-то полезное.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientOfficePrinter.description>
+	<!-- EN: ancient office printer -->
+	<VQEA_AncientOfficePrinter.label>древний офисный принтер</VQEA_AncientOfficePrinter.label>
+	<!-- EN: A secure storage box with a built-in cooling system, typically used to preserve organs over extended durations. Can be hacked open to release whatever remains inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientOrganBox.description>Надёжный ящик для хранения со встроенной системой охлаждения, обычно используемый для длительного сохранения органов. Его можно взломать, чтобы выпустить то, что осталось внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientOrganBox.description>
+	<!-- EN: ancient organ box -->
+	<VQEA_AncientOrganBox.label>древний ящик для органов</VQEA_AncientOrganBox.label>
+	<!-- EN: An empty storage box with a built-in cooling system, typically used to preserve organs over extended durations.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientOrganBox_Empty.description>Пустой ящик для хранения со встроенной системой охлаждения, обычно используемый для длительного сохранения органов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientOrganBox_Empty.description>
+	<!-- EN: empty ancient organ box -->
+	<VQEA_AncientOrganBox_Empty.label>пустой древний ящик для органов</VQEA_AncientOrganBox_Empty.label>
+	<!-- EN: A junction of old chemfuel pipes that still leaks faint fumes. It can be tapped to extract a small amount of chemfuel, though no one knows its source.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientPipelineJunction_Off.description>Соединение старых труб с химтопливом, всё ещё выделяющее слабые испарения. Его можно использовать, чтобы извлечь небольшое количество химтоплива, хотя никто не знает его источника.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientPipelineJunction_Off.description>
+	<!-- EN: ancient pipeline junction -->
+	<VQEA_AncientPipelineJunction_Off.label>древнее соединение трубопровода</VQEA_AncientPipelineJunction_Off.label>
+	<!-- EN: A junction of old chemfuel pipes that still leaks faint fumes. It can be tapped to extract a small amount of chemfuel, though no one knows its source. It can be tapped now.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientPipelineJunction_On.description>Соединение старых труб с химтопливом, всё ещё выделяющее слабые испарения. Его можно использовать, чтобы извлечь небольшое количество химтоплива, хотя никто не знает его источника. Сейчас его можно использовать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientPipelineJunction_On.description>
+	<!-- EN: ancient pipeline junction -->
+	<VQEA_AncientPipelineJunction_On.label>древнее соединение трубопровода</VQEA_AncientPipelineJunction_On.label>
+	<!-- EN: A heavy workbench used to maintain laboratory equipment. The tools are gone, but the grease stains remain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientRepairBench.description>Тяжёлый верстак для обслуживания лабораторного оборудования. Инструменты исчезли, но остались жирные пятна.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientRepairBench.description>
+	<!-- EN: ancient repair desk -->
+	<VQEA_AncientRepairBench.label>древний ремонтный стол</VQEA_AncientRepairBench.label>
+	<!-- EN: A long research table covered in scorched metal and broken instruments. It was used for genetic and chemical experiments.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientResearchCountertop.description>Длинный исследовательский стол, покрытый опалённым металлом и сломанными инструментами. Он использовался для генетических и химических экспериментов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientResearchCountertop.description>
+	<!-- EN: ancient research countertop -->
+	<VQEA_AncientResearchCountertop.label>древняя исследовательская столешница</VQEA_AncientResearchCountertop.label>
+	<!-- EN: A rust-stained sink once used for washing hands or instruments. Water no longer flows through its cracked pipes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientSink.description>Раковина с пятнами ржавчины, когда-то использовавшаяся для мытья рук или инструментов. Вода больше не течёт по её треснувшим трубам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientSink.description>
+	<!-- EN: ancient small sink -->
+	<VQEA_AncientSink.label>древняя маленькая раковина</VQEA_AncientSink.label>
+	<!-- EN: A compact electric heater from the ancient labs. It warms the air to a comfortable level.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientStorageHeater.description>Компактный электрический обогреватель из древних лабораторий. Он нагревает воздух до комфортного уровня.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientStorageHeater.description>
+	<!-- EN: ancient storage heater -->
+	<VQEA_AncientStorageHeater.label>древний складской обогреватель</VQEA_AncientStorageHeater.label>
+	<!-- EN: Off for plant resting period -->
+	<VQEA_AncientSunLamp.comps.CompSchedule.offMessage>Выключена на период покоя растений</VQEA_AncientSunLamp.comps.CompSchedule.offMessage>
+	<!-- EN: An old surgical lamp that shines brightly enough to grow crops when powered.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientSunLamp.description>Старая хирургическая лампа, светящая достаточно ярко, чтобы выращивать культуры при включении.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientSunLamp.description>
+	<!-- EN: ancient sun lamp -->
+	<VQEA_AncientSunLamp.label>древняя солнечная лампа</VQEA_AncientSunLamp.label>
+	<!-- EN: A small toy chest from the nursery wing. It’s filled with broken dolls and faded blocks. Toy boxes can be used to play with babies, satisfying their need for play.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientToyBox.description>Маленький сундучок с игрушками из детского крыла. Он заполнен сломанными куклами и выцветшими кубиками. Ящик для игрушек можно использовать, чтобы играть с младенцами, удовлетворяя их потребность в игре.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientToyBox.description>
+	<!-- EN: ancient toy box -->
+	<VQEA_AncientToyBox.label>древний ящик для игрушек</VQEA_AncientToyBox.label>
+	<!-- EN: A faded caution sign warning of hazards ahead. It serves no real purpose now except decoration.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientTripWarning.description>Выцветший знак предупреждения об опасностях впереди. Теперь он служит лишь украшением.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientTripWarning.description>
+	<!-- EN: trip warning sign -->
+	<VQEA_AncientTripWarning.label>предупреждающий знак</VQEA_AncientTripWarning.label>
+	<!-- EN: A heavily fortified, nearly indestructible door. The door requires walls on either side to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientVaultDoor.description>Сильно укреплённая, почти неразрушимая дверь. Для работы двери требуются стены по обе стороны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientVaultDoor.description>
+	<!-- EN: ancient vault door -->
+	<VQEA_AncientVaultDoor.label>древняя дверь хранилища</VQEA_AncientVaultDoor.label>
+	<!-- EN: A large, heavily fortified, nearly indestructible door. The door requires walls on either side to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientVaultDoor_Large.description>Большая, сильно укреплённая, почти неразрушимая дверь. Для работы двери требуются стены по обе стороны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientVaultDoor_Large.description>
+	<!-- EN: ancient large vault door -->
+	<VQEA_AncientVaultDoor_Large.label>древняя большая дверь хранилища</VQEA_AncientVaultDoor_Large.label>
+	<!-- EN: A standing lamp built for the vaults. It emits a steady, cold light.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientVaultLamp.description>Напольная лампа, построенная для хранилищ. Она испускает ровный холодный свет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientVaultLamp.description>
+	<!-- EN: ancient vault lamp -->
+	<VQEA_AncientVaultLamp.label>древняя лампа хранилища</VQEA_AncientVaultLamp.label>
+	<!-- EN: An impassable, indestructible vault wall. Capable of holding up a roof.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientVaultWall.description>Непроходимая неразрушимая стена хранилища. Способна держать крышу.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientVaultWall.description>
+	<!-- EN: ancient vault wall -->
+	<VQEA_AncientVaultWall.label>древняя стена хранилища</VQEA_AncientVaultWall.label>
+	<!-- EN: A bedside monitor used to track patient health. Its display is now cracked and it’s broken beyond repair.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientVitalsMonitor.description>Прикроватный монитор для отслеживания здоровья пациента. Его экран теперь треснул, и он сломан без ремонта.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientVitalsMonitor.description>
+	<!-- EN: ancient vitals monitor -->
+	<VQEA_AncientVitalsMonitor.label>древний монитор жизненных показателей</VQEA_AncientVitalsMonitor.label>
+	<!-- EN: A dusty water dispenser used by ancient lab staff. It no longer functions but remains as a relic of everyday life.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientWaterCooler.description>Пыльный диспенсер воды, использовавшийся персоналом древней лаборатории. Он больше не работает, но остался как реликвия повседневной жизни.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientWaterCooler.description>
+	<!-- EN: ancient water cooler -->
+	<VQEA_AncientWaterCooler.label>древний кулер для воды</VQEA_AncientWaterCooler.label>
+	<!-- EN: Initiate the bioregeneration wondercycle. This cycle will heal all fresh wounds, heal all permanent injuries, and restore all missing body parts, including limbs.  If a malfunction occurs, the patient will receive random illnesses, which may include carcinoma, as well as severe damage to some of their limbs. -->
+	<VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.0.description>Запустить чудо-цикл био регенерации. Этот цикл вылечит все свежие раны, все постоянные травмы и восстановит все отсутствующие части тела, включая конечности. Если произойдёт сбой, пациент получит случайные болезни, которые могут включать карциному, а также тяжёлые повреждения некоторых конечностей.</VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.0.description>
+	<!-- EN: Bioregeneration wondercycle -->
+	<VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.0.label>Чудо-цикл: био регенерация</VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.0.label>
+	<!-- EN: Initiate the instarehab wondercycle. This cycle will cure all addictions, including a luciferium addiction. If an addiction is caused by a genetic dependency, the responsible gene will also be removed.  If a malfunction occurs, the patient will receive a random genetic drug dependency. -->
+	<VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.1.description>Запустить чудо-цикл мгновенной реабилитации. Этот цикл вылечит все зависимости, включая зависимость от люциферия. Если зависимость вызвана генетической зависимостью, ответственный ген также будет удалён. Если произойдёт сбой, пациент получит случайную генетическую зависимость от препарата.</VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.1.description>
+	<!-- EN: Instarehab wondercycle -->
+	<VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.1.label>Чудо-цикл: мгновенная реабилитация</VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.1.label>
+	<!-- EN: Initiate the time reversal wondercycle. This cycle will de-age the patient by 10 years.  If a malfunction occurs, the patient will either become a toddler again, or will become an elderly. -->
+	<VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.2.description>Запустить чудо-цикл обращения времени. Этот цикл омолодит пациента на 10 лет. Если произойдёт сбой, пациент либо снова станет малышом, либо станет пожилым.</VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.2.description>
+	<!-- EN: Time reversal wondercycle -->
+	<VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.2.label>Чудо-цикл: обращение времени</VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.2.label>
+	<!-- EN: Initiate the skill reformatting wondercycle. This cycle will redistribute the current skill levels equally across all skills the patient is capable of.  If a malfunction occurs, the effect will still occur, but the experience will be distributed randomly. -->
+	<VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.3.description>Запустить чудо-цикл переформатирования навыков. Этот цикл равномерно перераспределит текущие уровни навыков по всем навыкам, на которые способен пациент. Если произойдёт сбой, эффект всё равно произойдёт, но опыт будет распределён случайно.</VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.3.description>
+	<!-- EN: Skill reformatting wondercycle -->
+	<VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.3.label>Чудо-цикл: переформатирование навыков</VQEA_AncientWonderdoc.comps.CompAncientWonderdoc.cycles.3.label>
+	<!-- EN: A mysterious ancient medical machine capable of performing powerful “wondercycles” that heal, reshape, or alter a patient in dramatic ways. Its long-neglected systems can malfunction, and the risk grows with every successful procedure. The technology is difficult to comprehend.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientWonderdoc.description>Таинственная древняя медицинская машина, способная выполнять мощные «чудо-циклы», которые лечат, перестраивают или изменяют пациента драматическим образом. Её долго игнорируемые системы могут давать сбои, и риск растёт с каждой успешной процедурой. Технологию трудно понять.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientWonderdoc.description>
+	<!-- EN: ancient wonderdoc -->
+	<VQEA_AncientWonderdoc.label>древний чудо-доктор</VQEA_AncientWonderdoc.label>
+	<!-- EN: An ancient work station for assembling machinery like guns and ammunition, smithing non-mechanical weapons and tools, or breaking down dead mechanoids.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_AncientWorkshop.description>Древняя рабочая станция для сборки машин, таких как оружие и боеприпасы, ковки немеханического оружия и инструментов или разборки мёртвых механоидов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_AncientWorkshop.description>
+	<!-- EN: ancient workshop -->
+	<VQEA_AncientWorkshop.label>древняя мастерская</VQEA_AncientWorkshop.label>
+	<!-- EN: Old and rugged patient gown. Provides no protection or insulation, but makes the medical procedures on a person wearing one just a little bit easier.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_Apparel_PatientGown.description>Старый и потрёпанный халат пациента. Не даёт защиты или теплоизоляции, но немного облегчает медицинские процедуры для того, кто его носит.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_Apparel_PatientGown.description>
+	<!-- EN: patient gown -->
+	<VQEA_Apparel_PatientGown.label>халат пациента</VQEA_Apparel_PatientGown.label>
+	<!-- EN: A containment unit built to store and release archite capsules for experimentation. It still hums softly when approached. Can be opened to release an archite capsule.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_ArchiteCapsuleContainment.description>Удерживающий блок, построенный для хранения и выпуска архитовых капсул для экспериментов. Он всё ещё тихо гудит при приближении. Его можно открыть, чтобы выпустить архитовую капсулу.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_ArchiteCapsuleContainment.description>
+	<!-- EN: archite capsule containment -->
+	<VQEA_ArchiteCapsuleContainment.label>контейнер для архитовых капсул</VQEA_ArchiteCapsuleContainment.label>
+	<!-- EN: A containment unit built to store and release archite capsules for experimentation. It's empty.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_ArchiteCapsuleContainment_Empty.description>Удерживающий блок, построенный для хранения и выпуска архитовых капсул для экспериментов. Он пуст.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_ArchiteCapsuleContainment_Empty.description>
+	<!-- EN: archite capsule containment -->
+	<VQEA_ArchiteCapsuleContainment_Empty.label>контейнер для архитовых капсул</VQEA_ArchiteCapsuleContainment_Empty.label>
+	<!-- EN: A heavy tri-spire console built with archite-routing conduits and branching nanoflux matrices that split the injection stream into parallel mutagenic pathways. The array’s central node glows with shifting colors as it maps new routes for rogue archite clusters.  Provides a chance to gain a second random archite gene or a second random offset gene after a successful injection.  Up to 1 archite pathing array can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_ArchitePathingArray.description>Тяжёлая трёхшпильная консоль, построенная с архито-маршрутными трубопроводами и ветвящимися нанофлюкс-матрицами, расщепляющими поток инъекции на параллельные мутагенные пути. Центральный узел массива светится сменяющимися цветами, картографируя новые маршруты для нестабильных архитовых кластеров. Даёт шанс получить второй случайный архитовый ген или второй случайный компенсирующий ген после успешной инъекции. До 1 архитового маршрутного массива может быть связан с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_ArchitePathingArray.description>
+	<!-- EN: archite pathing array -->
+	<VQEA_ArchitePathingArray.label>архитовый маршрутный массив</VQEA_ArchitePathingArray.label>
+	<!-- EN: A two-chamber nanite reclamation unit fitted with siphon coils and phase-binding spirals that draw unstable archite residue back into a containment loop. Inside, a dense mesh of microfiltration veins reassembles loose nanite clusters into a usable capsule.  Refunds the archite capsule on a rejected injection when linked to an archogen injector.  Up to 1 archite recycler can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_ArchiteRecycler.description>Блок рекуперации нанитов с двумя камерами, оснащённый сифонными катушками и фазосвязывающими спиралями, втягивающими нестабильный архитовый остаток обратно в удерживающий контур. Внутри плотная сетка микрофильтрационных вен собирает рыхлые кластеры нанитов в пригодную капсулу. Возвращает архитовую капсулу при отторгнутой инъекции при связи с архоген-инжектором. До 1 архитового переработчика может быть связан с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_ArchiteRecycler.description>
+	<!-- EN: archite recycler -->
+	<VQEA_ArchiteRecycler.label>архитовый переработчик</VQEA_ArchiteRecycler.label>
+	<!-- EN: An ancient, hermetically sealed pod designed to induce powerful but chaotic genetic alterations through archovapor immersion. A primary slot seems to feed archite capsules into a destabilization chamber, where they are vaporized and channeled into the host body. Efforts can be made to control the process from there, but perhaps trying to harness this power is what left this machine abandoned in the first place.   Used to inject a colonist with archite capsules, triggering genetic alteration and producing a random archite gene with possible side effects. Success can be improved by linking it with additional ancient equipment.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_ArchogenInjector.description>Древняя герметично запечатанная капсула, предназначенная для вызывания мощных, но хаотичных генетических изменений посредством погружения в архопар. Основной слот, как кажется, подаёт архитовые капсулы в камеру дестабилизации, где они испаряются и направляются в тело хозяина. Можно попытаться контролировать процесс оттуда, но, возможно, именно попытка обуздать эту силу и привела к тому, что эта машина была брошена. Используется для инъекции колонисту архитовых капсул, вызывая генетическое изменение и производя случайный архитовый ген с возможными побочными эффектами. Успех можно улучшить, связав его с дополнительным древним оборудованием.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_ArchogenInjector.description>
+	<!-- EN: archogen injector -->
+	<VQEA_ArchogenInjector.label>архоген-инжектор</VQEA_ArchogenInjector.label>
+	<!-- EN: Once capable of performing powerful wondercycles, this ancient medical machine has fully broken down after a catastrophic malfunction. Its chambers are cracked, its systems dead, and it can no longer be used. Some valuables may still be salvaged from it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_BustedAncientWonderdoc.description>Когда-то способная выполнять мощные чудо-циклы, эта древняя медицинская машина полностью сломалась после катастрофического сбоя. Её камеры треснули, системы мертвы, и использовать её больше нельзя. Из неё ещё можно извлечь некоторые ценности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_BustedAncientWonderdoc.description>
+	<!-- EN: busted ancient wonderdoc -->
+	<VQEA_BustedAncientWonderdoc.label>сломанный древний чудо-доктор</VQEA_BustedAncientWonderdoc.label>
+	<!-- EN: A ruined wall console once connected to the vault’s systems. Sparks still flicker from its shattered screen.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_BustedControlPanel.description>Разрушенная настенная консоль, когда-то соединённая с системами хранилища. Из её разбитого экрана всё ещё мерцают искры.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_BustedControlPanel.description>
+	<!-- EN: busted control panel -->
+	<VQEA_BustedControlPanel.label>сломанная панель управления</VQEA_BustedControlPanel.label>
+	<!-- EN: A specialized cryptosleep chamber once used to preserve designated ideal test subjects for experiments. It still hums faintly with power, holding something dormant inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_CandidateCryptosleepCasket.description>Специализированная криокамера, когда-то использовавшаяся для сохранения назначенных идеальных подопытных для экспериментов. Она всё ещё слабо гудит, удерживая внутри что-то спящее.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_CandidateCryptosleepCasket.description>
+	<!-- EN: candidate cryptosleep casket -->
+	<VQEA_CandidateCryptosleepCasket.label>криокапсула кандидата</VQEA_CandidateCryptosleepCasket.label>
+	<!-- EN: A specialized cryptosleep chamber once used to preserve designated ideal test subjects for experiments. It now sits empty.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_CandidateCryptosleepCasket_Empty.description>Специализированная криокамера, когда-то использовавшаяся для сохранения назначенных идеальных подопытных для экспериментов. Теперь она пуста.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_CandidateCryptosleepCasket_Empty.description>
+	<!-- EN: empty candidate cryptosleep casket -->
+	<VQEA_CandidateCryptosleepCasket_Empty.label>пустой криокапсула кандидата</VQEA_CandidateCryptosleepCasket_Empty.label>
+	<!-- EN: A slim neuro-cascade module lined with mnemonic pulse coils and echo-field dampers that cycle through soft, rhythmic memory stabilization waves. Its internal neurogel reservoir circulates thought-restorative pulses that soothe post-archite neural disruption.  Reduces the duration of the injection coma by 1 day when linked to an archogen injector.. Up to 6 cognitive recovery arrays can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_CognitiveRecoveryArray.description>Тонкий модуль нейронного каскада с мнемоническими импульсными катушками и демпферами эхо-поля, циклично испускающими мягкие ритмичные волны стабилизации памяти. Его внутренний резервуар нейрогеля циркулирует восстанавливающие мышление импульсы, успокаивающие пост-архитовые нейронные нарушения. Сокращает длительность инъекционной комы на 1 день при связи с архоген-инжектором. До 6 массивов когнитивного восстановления могут быть связаны с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_CognitiveRecoveryArray.description>
+	<!-- EN: cognitive recovery array -->
+	<VQEA_CognitiveRecoveryArray.label>массив когнитивного восстановления</VQEA_CognitiveRecoveryArray.label>
+	<!-- EN: A tall stabilization unit filled with layered geno-harmonic plates and oscillating phase regulators that smooth out chaotic complexity spikes within the archite stream. Its internal synchronizer cores emit low rhythmic pulses as they bring tangled genetic pathways into orderly alignment.  Prevents genetic complexity from reducing success chance, but each point of complexity will increase the injection procedure duration by 1 hour.  Up to 1 complexity harmonizer can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_ComplexityHarmonizer.description>Высокий стабилизирующий блок, заполненный слоистыми гено-гармоническими плитами и осциллирующими фазовыми регуляторами, сглаживающими хаотичные скачки сложности в архитовом потоке. Его внутренние синхронные ядра испускают низкие ритмичные импульсы, приводя запутанные генетические пути к упорядоченному выравниванию. Предотвращает снижение шанса успеха из-за генетической сложности, но каждая единица сложности увеличит длительность процедуры инъекции на 1 час. До 1 гармонизатора сложности может быть связан с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_ComplexityHarmonizer.description>
+	<!-- EN: complexity harmonizer -->
+	<VQEA_ComplexityHarmonizer.label>гармонизатор сложности</VQEA_ComplexityHarmonizer.label>
+	<!-- EN: A small, broken toy that once comforted children. Something makes it unsettling to look at. Baby decorations increase the rate at which babies fill their play need when an adult plays with them. Place these around your child play areas.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_CreepyBabyToy.description>Маленькая сломанная игрушка, когда-то утешавшая детей. Что-то делает её тревожащей на вид. Детские украшения увеличивают скорость, с которой младенцы удовлетворяют потребность в игре, когда взрослый играет с ними. Размещайте их вокруг детских игровых зон.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_CreepyBabyToy.description>
+	<!-- EN: creepy baby toy -->
+	<VQEA_CreepyBabyToy.label>жуткая детская игрушка</VQEA_CreepyBabyToy.label>
+	<!-- EN: An empty containment pod. Whatever was inside got out long ago.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_EmptyContainment.description>Пустая капсула удержания. Что бы ни было внутри, давно выбралось наружу.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_EmptyContainment.description>
+	<!-- EN: empty containment -->
+	<VQEA_EmptyContainment.label>пустой контейнер</VQEA_EmptyContainment.label>
+	<!-- EN: dried-up blood -->
+	<VQEA_Filth_DriedBlood.label>засохшая кровь</VQEA_Filth_DriedBlood.label>
+	<!-- EN: old documents -->
+	<VQEA_Filth_OldDocuments.label>старые документы</VQEA_Filth_OldDocuments.label>
+	<!-- EN: A large quad-node stabilizer rig packed with geno-dampening regulators and microphase baffles that mute unstable metabolic signatures. Its internal attenuation plates hum softly as they pare down excessive gene volatility during archite infusion.  Reduces the metabolism strength of the random side-effect gene by 1 when linked to an archogen injector.  Up to 4 genomic attenuators can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_GenomicAttenuator.description>Крупная четырёхузловая стабилизирующая установка с гено-подавляющими регуляторами и микрофазовыми перегородками, приглушающими нестабильные метаболические сигнатуры. Её внутренние аттенюационные плиты тихо гудят, срезая избыточную генную изменчивость во время архитовой инфузии. Снижает силу метаболизма случайного побочного гена на 1 при связи с архоген-инжектором. До 4 геномных аттенюаторов могут быть связаны с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_GenomicAttenuator.description>
+	<!-- EN: genomic attenuator -->
+	<VQEA_GenomicAttenuator.label>геномный аттенюатор</VQEA_GenomicAttenuator.label>
+	<!-- EN: A decaying wooden crate once used for storing military supplies. It’s too rotten to contain anything now.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_LargeWoodenMilitaryCrate.description>Гниющий деревянный ящик, когда-то использовавшийся для хранения военных припасов. Теперь он слишком гнил, чтобы что-то содержать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_LargeWoodenMilitaryCrate.description>
+	<!-- EN: rotten military crate -->
+	<VQEA_LargeWoodenMilitaryCrate.label>гнилой военный ящик</VQEA_LargeWoodenMilitaryCrate.label>
+	<!-- EN: Select a colonist to override the security on this -->
+	<VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.activateDescString>Выберите колониста, чтобы обойти защиту на этой двери</VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.activateDescString>
+	<!-- EN: Override -->
+	<VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.activateLabelString>Обход защиты</VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.activateLabelString>
+	<!-- EN: forcing locked ancient vault door open: {1}s -->
+	<VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.activatingString>взламывает запертую древнюю дверь хранилища: {1} с</VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.activatingString>
+	<!-- EN: forcing locked ancient vault door open -->
+	<VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.activatingStringPending>взламывает запертую древнюю дверь хранилища</VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.activatingStringPending>
+	<!-- EN: Choose who should do this -->
+	<VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.guiLabelString>Выберите, кто это сделает</VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.guiLabelString>
+	<!-- EN: Force this locked ancient vault door open -->
+	<VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.jobString>Взломать эту запертую древнюю дверь хранилища</VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.jobString>
+	<!-- EN: {PAWN_nameDef} has successfully forced the locked ancient vault door open. -->
+	<VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.messageCompletedString>{PAWN_nameDef} успешно взломал запертую древнюю дверь хранилища.</VQEA_LockedAncientVaultDoor.comps.CompJammedAirlock.messageCompletedString>
+	<!-- EN: A heavily fortified, indestructible door. It needs to be hacked in order to open it. The door requires walls on either side to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_LockedAncientVaultDoor.description>Сильно укреплённая неразрушимая дверь. Её нужно взломать, чтобы открыть. Для работы двери требуются стены по обе стороны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_LockedAncientVaultDoor.description>
+	<!-- EN: locked ancient vault door -->
+	<VQEA_LockedAncientVaultDoor.label>запертая древняя дверь хранилища</VQEA_LockedAncientVaultDoor.label>
+	<!-- EN: Select a colonist to override the security on this -->
+	<VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.activateDescString>Выберите колониста, чтобы обойти защиту на этой двери</VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.activateDescString>
+	<!-- EN: Override -->
+	<VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.activateLabelString>Обход защиты</VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.activateLabelString>
+	<!-- EN: forcing locked ancient vault door open: {1}s -->
+	<VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.activatingString>взламывает запертую древнюю дверь хранилища: {1} с</VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.activatingString>
+	<!-- EN: forcing locked ancient vault door open -->
+	<VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.activatingStringPending>взламывает запертую древнюю дверь хранилища</VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.activatingStringPending>
+	<!-- EN: Choose who should do this -->
+	<VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.guiLabelString>Выберите, кто это сделает</VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.guiLabelString>
+	<!-- EN: Force this locked ancient vault door open -->
+	<VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.jobString>Взломать эту запертую древнюю дверь хранилища</VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.jobString>
+	<!-- EN: {PAWN_nameDef} has successfully forced the locked ancient vault door open. -->
+	<VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.messageCompletedString>{PAWN_nameDef} успешно взломал запертую древнюю дверь хранилища.</VQEA_LockedAncientVaultDoor_Large.comps.CompJammedAirlock.messageCompletedString>
+	<!-- EN: A heavily fortified, indestructible door. It needs to be hacked in order to open it. The door requires walls on either side to function.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_LockedAncientVaultDoor_Large.description>Сильно укреплённая неразрушимая дверь. Её нужно взломать, чтобы открыть. Для работы двери требуются стены по обе стороны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_LockedAncientVaultDoor_Large.description>
+	<!-- EN: locked ancient large vault door -->
+	<VQEA_LockedAncientVaultDoor_Large.label>запертая древняя большая дверь хранилища</VQEA_LockedAncientVaultDoor_Large.label>
+	<!-- EN: Choose someone to unseal the vault door, allowing access to the underground vault. -->
+	<VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activateDescString>Выберите, кто распечатает дверь хранилища, обеспечив доступ в подземное хранилище.</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activateDescString>
+	<!-- EN: Unseal vault door -->
+	<VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activateLabelString>Распечатать дверь хранилища</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activateLabelString>
+	<!-- EN: forcing door open: {1}s -->
+	<VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activatingString>взламывает дверь: {1} с</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activatingString>
+	<!-- EN: forcing door open -->
+	<VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activatingStringPending>взламывает дверь</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activatingStringPending>
+	<!-- EN: Choose who should do this -->
+	<VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.guiLabelString>Выберите, кто это сделает</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.guiLabelString>
+	<!-- EN: Force this door open -->
+	<VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.jobString>Взломать эту дверь</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.jobString>
+	<!-- EN: {PAWN_nameDef} has successfully forced the door open. -->
+	<VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.messageCompletedString>{PAWN_nameDef} успешно взломал дверь.</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.messageCompletedString>
+	<!-- EN: A sealed vault entrance leading to an underground laboratory. Still structurally sound, but heavily pressurized. Can be forced open to allow access.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_LockedVaultDoor.description>Запечатанный вход в хранилище, ведущий в подземную лабораторию. Всё ещё конструктивно цел, но сильно герметизирован. Его можно взломать для доступа.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_LockedVaultDoor.description>
+	<!-- EN: sealed vault door -->
+	<VQEA_LockedVaultDoor.label>запечатанная дверь хранилища</VQEA_LockedVaultDoor.label>
+	<!-- EN: A precision-crafted cutting tool designed for delicate work. Despite its size, the scalpel’s razor‑thin blade allows for incisions far more precise than any knife. The damage it can deal with each stab reflects the medical skill of the user.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_MeleeWeapon_Scalpel.description>Прецизионно изготовленный режущий инструмент для тонкой работы. Несмотря на размер, бритвенно тонкое лезвие скальпеля позволяет делать разрезы гораздо точнее, чем любой нож. Урон, который он может нанести каждым ударом, отражает медицинское умение пользователя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_MeleeWeapon_Scalpel.description>
+	<!-- EN: scalpel -->
+	<VQEA_MeleeWeapon_Scalpel.label>скальпель</VQEA_MeleeWeapon_Scalpel.label>
+	<!-- EN: blade -->
+	<VQEA_MeleeWeapon_Scalpel.tools.blade.label>лезвие</VQEA_MeleeWeapon_Scalpel.tools.blade.label>
+	<!-- EN: A massive containment engine built around a tri-core genoquench reactor and layered inhibition plates designed to neutralize runaway mutagenic surges. Thick conduits cycle suppressive counterwaves that smother mutation cascades before they can form.  Removes all mutation outcome chances entirely when linked to an Archogen Injector, but greatly increases the rejection chance.  Up to 1 mutagen inhibitor core can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_MutagenInhibitorCore.description>Массивный удерживающий двигатель, построенный вокруг трёхъядерного гено-подавляющего реактора и слоёв ингибирующих плит, предназначенных нейтрализовать неконтролируемые мутагенные всплески. Толстые трубопроводы циркулируют подавляющие контрволны, удушающие каскады мутаций прежде, чем они сформируются. Полностью убирает все шансы мутационных исходов при связи с архоген-инжектором, но сильно повышает шанс отторжения. До 1 ядра ингибитора мутагена может быть связано с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_MutagenInhibitorCore.description>
+	<!-- EN: mutagen inhibitor core -->
+	<VQEA_MutagenInhibitorCore.label>ядро ингибитора мутагена</VQEA_MutagenInhibitorCore.label>
+	<!-- EN: A compact neural-phase regulator fitted with microtuned synapse coils and a vented cortex lattice that emits a steady hum of stabilizing neurostatic fields. Its core uses drifting neuroflux anchors to calm archite turbulence during injection cycles.  Improves the success chance of archite injections when linked to an archogen injector. Up to 10 neurostabilizer Arrays can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_NeurostabilizerArray.description>Компактный регулятор нейронной фазы с микрофонастроенными синаптическими катушками и вентилируемой кортикальной решёткой, испускающей ровный гул стабилизирующих нейростатических полей. Его ядро использует дрейфующие нейрофлюкс-якоря, чтобы успокаивать архитовую турбулентность во время циклов инъекций. Улучшает шанс успеха архитовых инъекций при связи с архоген-инжектором. До 10 нейростабилизирующих массивов могут быть связаны с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_NeurostabilizerArray.description>
+	<!-- EN: neurostabilizer array -->
+	<VQEA_NeurostabilizerArray.label>нейростабилизирующий массив</VQEA_NeurostabilizerArray.label>
+	<!-- EN: A large transfer station for the ancient pneumatic tube network. It was used to send supply capsules between distant vaults, moving food, tools, and research materials through sealed underground tunnels. Cargo can still be loaded and launched, and a return capsule may arrive from another vault after some time.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_PneumaticTubeLaunchPort.description>Крупная перегрузочная станция древней пневмопочтовой сети. Она использовалась для отправки капсул с припасами между далёкими хранилищами, перемещая еду, инструменты и исследовательские материалы по запечатанным подземным тоннелям. Груз всё ещё можно загрузить и запустить, а через некоторое время из другого хранилища может прибыть ответная капсула.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_PneumaticTubeLaunchPort.description>
+	<!-- EN: pneumatic tube launch port -->
+	<VQEA_PneumaticTubeLaunchPort.label>пусковой порт пневмопочты</VQEA_PneumaticTubeLaunchPort.label>
+	<!-- EN: A network of ancient tubes used to deliver small and medium items between vaults. Some of the capsules remain stuck inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_PneumaticTubes.description>Сеть древних труб для доставки малогабаритных и средних предметов между хранилищами. Некоторые капсулы всё ещё застряли внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_PneumaticTubes.description>
+	<!-- EN: pneumatic tubes -->
+	<VQEA_PneumaticTubes.label>пневматические трубы</VQEA_PneumaticTubes.label>
+	<!-- EN: A network of ancient tubes used to deliver small and medium items between vaults. Some of the capsules remain stuck inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_PneumaticTubes_Corner.description>Сеть древних труб для доставки малогабаритных и средних предметов между хранилищами. Некоторые капсулы всё ещё застряли внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_PneumaticTubes_Corner.description>
+	<!-- EN: pneumatic tubes -->
+	<VQEA_PneumaticTubes_Corner.label>пневматические трубы</VQEA_PneumaticTubes_Corner.label>
+	<!-- EN: A network of ancient tubes used to deliver small and medium items between vaults. Some of the capsules remain stuck inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_PneumaticTubes_Long.description>Сеть древних труб для доставки малогабаритных и средних предметов между хранилищами. Некоторые капсулы всё ещё застряли внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_PneumaticTubes_Long.description>
+	<!-- EN: pneumatic tubes -->
+	<VQEA_PneumaticTubes_Long.label>пневматические трубы</VQEA_PneumaticTubes_Long.label>
+	<!-- EN: The pneumatic tubes network had an exit port here. It is empty.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_PneumaticTubes_Terminus.description>У сети пневматических труб здесь был выходной порт. Он пуст.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_PneumaticTubes_Terminus.description>
+	<!-- EN: empty pneumatic tubes terminus -->
+	<VQEA_PneumaticTubes_Terminus.label>пустой терминус пневматических труб</VQEA_PneumaticTubes_Terminus.label>
+	<!-- EN: The pneumatic tubes network had an exit port here. It can be opened to access its contents.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_PneumaticTubes_Terminus_Closed.description>У сети пневматических труб здесь был выходной порт. Его можно открыть, чтобы получить доступ к содержимому.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_PneumaticTubes_Terminus_Closed.description>
+	<!-- EN: closed pneumatic tubes terminus -->
+	<VQEA_PneumaticTubes_Terminus_Closed.label>закрытый терминус пневматических труб</VQEA_PneumaticTubes_Terminus_Closed.label>
+	<!-- EN: A network of ancient tubes used to deliver small and medium items between vaults. Some of the capsules remain stuck inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_PneumaticTubes_Triple.description>Сеть древних труб для доставки малогабаритных и средних предметов между хранилищами. Некоторые капсулы всё ещё застряли внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_PneumaticTubes_Triple.description>
+	<!-- EN: pneumatic tubes -->
+	<VQEA_PneumaticTubes_Triple.label>пневматические трубы</VQEA_PneumaticTubes_Triple.label>
+	<!-- EN: A network of ancient tubes used to deliver small and medium items between vaults. Some of the capsules remain stuck inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_PneumaticTubes_Underground.description>Сеть древних труб для доставки малогабаритных и средних предметов между хранилищами. Некоторые капсулы всё ещё застряли внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_PneumaticTubes_Underground.description>
+	<!-- EN: underground pneumatic tubes -->
+	<VQEA_PneumaticTubes_Underground.label>подземные пневматические трубы</VQEA_PneumaticTubes_Underground.label>
+	<!-- EN: A network of ancient tubes used to deliver small and medium items between vaults. Some of the capsules remain stuck inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_PneumaticTubes_Wall.description>Сеть древних труб для доставки малогабаритных и средних предметов между хранилищами. Некоторые капсулы всё ещё застряли внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_PneumaticTubes_Wall.description>
+	<!-- EN: pneumatic tubes -->
+	<VQEA_PneumaticTubes_Wall.label>пневматические трубы</VQEA_PneumaticTubes_Wall.label>
+	<!-- EN: A high-pressure archite-flow pump fitted with tri-phase accelerators and microchannel conduits that push volatile nanites through the injector lattice at extreme speed. Stabilizing fins vibrate as the pump regulates infusion pressure across the gene chamber.  Shortens the overall injection time by 12 hours when linked to an archogen injector.  Up to 9 rapid infusion pumps can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RapidInfusionPump.description>Насос высокого давления архитового потока с трёхфазными ускорителями и микроканальными трубопроводами, проталкивающими нестабильные наниты через решётку инжектора с экстремальной скоростью. Стабилизирующие рёбра вибрируют, пока насос регулирует давление инфузии в генной камере. Сокращает общее время инъекции на 12 часов при связи с архоген-инжектором. До 9 быстрых инфузионных насосов могут быть связаны с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RapidInfusionPump.description>
+	<!-- EN: rapid infusion pump -->
+	<VQEA_RapidInfusionPump.label>быстрый инфузионный насос</VQEA_RapidInfusionPump.label>
+	<!-- EN: An insulated coil wrapped in ionized synapse wire and anchored with anti-reflux stabilizers that shield the injector chamber from archite backlash. When active, it emits a soft oscillation designed to suppress rejection-triggering impulses in the nanite stream.  Decreases the rejection chance of the injection procedure when linked to an archogen injector.  Up to 5 rejection buffer coils can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RejectionBufferCoil.description>Изолированная катушка, обмотанная ионизированной синаптической проволокой и закреплённая стабилизаторами против обратного потока, экранирующая камеру инжектора от архитового обратного удара. Когда активна, она испускает мягкую осцилляцию, предназначенную подавлять импульсы отторжения в потоке нанитов. Снижает шанс отторжения процедуры инъекции при связи с архоген-инжектором. До 5 буферных катушек отторжения могут быть связаны с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RejectionBufferCoil.description>
+	<!-- EN: rejection buffer coil -->
+	<VQEA_RejectionBufferCoil.label>буферная катушка отторжения</VQEA_RejectionBufferCoil.label>
+	<!-- EN: Piles of old plastic waste left from the laboratory staff. They smell foul.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RubbishPile.description>Кучи старых пластиковых отходов, оставленных персоналом лаборатории. От них дурно пахнет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RubbishPile.description>
+	<!-- EN: trash bags -->
+	<VQEA_RubbishPile.label>мешки с мусором</VQEA_RubbishPile.label>
+	<!-- EN: Once a mutation-control device, now a heap of caved-in panels and ruined internal channels. Only useless scrap is left.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedAberrationRedirector.description>Когда-то устройство контроля мутаций, теперь — груда вдавленных панелей и разрушенных внутренних каналов. Остался лишь бесполезный лом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedAberrationRedirector.description>
+	<!-- EN: ruined aberration redirector -->
+	<VQEA_RuinedAberrationRedirector.label>разрушенный перенаправитель аберраций</VQEA_RuinedAberrationRedirector.label>
+	<!-- EN: This routing array is now a crushed frame with its circuitry burned out. Only warped scrap can be taken from it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedArchitePathingArray.description>Этот маршрутный массив теперь представляет собой смятый каркас с выгоревшими цепями. Из него можно забрать лишь искривлённый лом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedArchitePathingArray.description>
+	<!-- EN: ruined archite pathing array -->
+	<VQEA_RuinedArchitePathingArray.label>разрушенный архитовый маршрутный массив</VQEA_RuinedArchitePathingArray.label>
+	<!-- EN: Previously a device for reclaiming unused archite capsules, it is now crushed beyond recognition. Nothing useful remains besides twisted metal.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedArchiteRecycler.description>Ранее — устройство для извлечения неиспользованных архитовых капсул, теперь оно расплющено до неузнаваемости. Кроме искорёженного металла ничего полезного не осталось.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedArchiteRecycler.description>
+	<!-- EN: ruined archite recycler -->
+	<VQEA_RuinedArchiteRecycler.label>разрушенный архитовый переработчик</VQEA_RuinedArchiteRecycler.label>
+	<!-- EN: Once a functioning archite injection pod, its chamber and internal systems are completely destroyed. Nothing remains but twisted scrap metal.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedArchogenInjector.description>Когда-то это была исправная капсула архитовых инъекций, но её камера и внутренние системы полностью уничтожены. Остался лишь искорёженный металлолом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedArchogenInjector.description>
+	<!-- EN: ruined archogen injector -->
+	<VQEA_RuinedArchogenInjector.label>разрушенный архоген-инжектор</VQEA_RuinedArchogenInjector.label>
+	<!-- EN: Once used to ease recovery after injections, its circuitry is burned out and the frame is collapsing. All that remains is bent metal and debris.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedCognitiveRecoveryArray.description>Когда-то использовался для облегчения восстановления после инъекций, его цепи перегорели, а каркас рушится. Остались лишь погнутый металл и обломки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedCognitiveRecoveryArray.description>
+	<!-- EN: ruined cognitive recovery array -->
+	<VQEA_RuinedCognitiveRecoveryArray.label>разрушенный массив когнитивного восстановления</VQEA_RuinedCognitiveRecoveryArray.label>
+	<!-- EN: The harmonizer’s cores have collapsed and its chassis is split wide open. Nothing survives except twisted metal fragments.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedComplexityHarmonizer.description>Ядра гармонизатора обрушились, а его шасси расколото настежь. Уцелели лишь фрагменты искорёженного металла.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedComplexityHarmonizer.description>
+	<!-- EN: ruined complexity harmonizer -->
+	<VQEA_RuinedComplexityHarmonizer.label>разрушенный гармонизатор сложности</VQEA_RuinedComplexityHarmonizer.label>
+	<!-- EN: The attenuator’s panels are torn open and its internals melted. Only broken, worthless scrap is left behind.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedGenomicAttenuator.description>Панели аттенюатора вырваны, а внутренности расплавлены. Остался лишь сломанный бесполезный лом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedGenomicAttenuator.description>
+	<!-- EN: ruined genomic attenuator -->
+	<VQEA_RuinedGenomicAttenuator.label>разрушенный геномный аттенюатор</VQEA_RuinedGenomicAttenuator.label>
+	<!-- EN: A massive suppression engine reduced to buckled plating and destroyed conduits. Nothing remains but heavy twisted scrap.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedMutagenInhibitorCore.description>Массивный подавляющий двигатель, сведённый к покоробленной обшивке и разрушенным трубопроводам. Остался лишь тяжёлый искорёженный лом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedMutagenInhibitorCore.description>
+	<!-- EN: ruined mutagen inhibitor core -->
+	<VQEA_RuinedMutagenInhibitorCore.label>разрушенное ядро ингибитора мутагена</VQEA_RuinedMutagenInhibitorCore.label>
+	<!-- EN: This stabilizer module once calmed volatile archite reactions, but now its coils and casing are shattered. Only warped scraps are left.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedNeurostabilizerArray.description>Этот стабилизирующий модуль когда-то успокаивал изменчивые архитовые реакции, но его катушки и корпус теперь разбиты. Остались лишь искривлённые обломки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedNeurostabilizerArray.description>
+	<!-- EN: ruined neurostabilizer array -->
+	<VQEA_RuinedNeurostabilizerArray.label>разрушенный нейростабилизирующий массив</VQEA_RuinedNeurostabilizerArray.label>
+	<!-- EN: The infusion pump’s conduits are ruptured and its inner mechanisms destroyed. Only twisted scrap can be collected from it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedRapidInfusionPump.description>Трубопроводы инфузионного насоса разорваны, а внутренние механизмы уничтожены. Из него можно собрать лишь искорёженный лом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedRapidInfusionPump.description>
+	<!-- EN: ruined rapid infusion pump -->
+	<VQEA_RuinedRapidInfusionPump.label>разрушенный быстрый инфузионный насос</VQEA_RuinedRapidInfusionPump.label>
+	<!-- EN: Once a shielding coil, it is now bent, split, and entirely inert. Only scraps of twisted metal remain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedRejectionBufferCoil.description>Когда-то щитовая катушка, теперь она погнута, расщеплена и полностью инертен. Остались лишь обломки искорёженного металла.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedRejectionBufferCoil.description>
+	<!-- EN: ruined rejection buffer coil -->
+	<VQEA_RuinedRejectionBufferCoil.label>разрушенная буферная катушка отторжения</VQEA_RuinedRejectionBufferCoil.label>
+	<!-- EN: This uplink console has collapsed into a pile of crushed arrays and dead wiring. Only jagged scrap can be recovered.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedSpliceframeUplink.description>Эта аплинк-консоль обрушилась в груду смятых массивов и мёртвой проводки. Можно восстановить лишь зазубренный лом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedSpliceframeUplink.description>
+	<!-- EN: ruined spliceframe uplink -->
+	<VQEA_RuinedSpliceframeUplink.label>разрушенный аплинк сращивания</VQEA_RuinedSpliceframeUplink.label>
+	<!-- EN: The crystal housing is shattered and the prism array completely destroyed. Only splintered debris and warped scrap remain.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RuinedTraitSelectionPrism.description>Кристаллический корпус разбит, а массив призм полностью уничтожен. Остались лишь расколотые обломки и искривлённый лом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RuinedTraitSelectionPrism.description>
+	<!-- EN: ruined trait selection prism -->
+	<VQEA_RuinedTraitSelectionPrism.label>разрушенная призма выбора черты</VQEA_RuinedTraitSelectionPrism.label>
+	<!-- EN: An adjustable medical bed with cracked padding and rusted rails. It was once used for surgeries and recovery.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RustedHospitalBed.description>Регулируемая медицинская кровать с треснувшей обивкой и ржавыми поручнями. Она когда-то использовалась для операций и восстановления.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RustedHospitalBed.description>
+	<!-- EN: rusted hospital bed -->
+	<VQEA_RustedHospitalBed.label>ржавая больничная кровать</VQEA_RustedHospitalBed.label>
+	<!-- EN: A rusted metal tray once used for medical instruments. It squeaks when moved and is covered in grime.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_RustedWheeledTray.description>Ржавый металлический лоток, когда-то использовавшийся для медицинских инструментов. Он скрипит при перемещении и покрыт грязью.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_RustedWheeledTray.description>
+	<!-- EN: rusted wheeled tray -->
+	<VQEA_RustedWheeledTray.label>ржавый столик на колёсах</VQEA_RustedWheeledTray.label>
+	<!-- EN: A towering mutant angered and prodded by its endless agony. Its proportions are wildly distorted, with its arms dragging along the floor. Its bursting chest is stretched open wide with straining cords of flesh, as it walks with legs thick enough to shatter stone underfoot.  Unlike its sluggish kin, the splicefiend moves with alarming speed and precision, overwhelming prey with violent charges and rending strikes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_Splicefiend.description>Высокий мутант, разгневанный и подстёгнутый своей бесконечной агонией. Его пропорции дико искажены, руки волочатся по полу. Его разрывающаяся грудь растянута настежь натянутыми шнурами плоти, а ноги достаточно толсты, чтобы разбивать камень под ногами. В отличие от своих вялых родичей, сращённое исчадие движется с тревожной скоростью и точностью, подавляя добычу яростными рывками и рвущими ударами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_Splicefiend.description>
+	<!-- EN: splicefiend -->
+	<VQEA_Splicefiend.label>сращённое исчадие</VQEA_Splicefiend.label>
+	<!-- EN: left massive fist -->
+	<VQEA_Splicefiend.tools.left_massive_fist.label>левый массивный кулак</VQEA_Splicefiend.tools.left_massive_fist.label>
+	<!-- EN: massive fist -->
+	<VQEA_Splicefiend.tools.left_massive_fist.labelNoLocation>массивный кулак</VQEA_Splicefiend.tools.left_massive_fist.labelNoLocation>
+	<!-- EN: right massive fist -->
+	<VQEA_Splicefiend.tools.right_massive_fist.label>правый массивный кулак</VQEA_Splicefiend.tools.right_massive_fist.label>
+	<!-- EN: massive fist -->
+	<VQEA_Splicefiend.tools.right_massive_fist.labelNoLocation>массивный кулак</VQEA_Splicefiend.tools.right_massive_fist.labelNoLocation>
+	<!-- EN: A containment pod filled with murky liquid. The glass bursts at the seams due to the large splicefiend inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_SplicefiendContainment.description>Капсула удержания, заполненная мутной жидкостью. Стекло трещит по швам из-за большого сращённого исчадия внутри.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_SplicefiendContainment.description>
+	<!-- EN: splicefiend containment -->
+	<VQEA_SplicefiendContainment.label>контейнер сращённого исчадия</VQEA_SplicefiendContainment.label>
+	<!-- EN: A dense uplink pillar fitted with resonance spire arrays and gene-phase telemetry coils that scrape and decode archite fluctuation patterns. Its chroma-linked neural mesh emits faint pulses as it maps unstable outcomes across an ancient spliceframe network.  Reveals all outcome chances in the archogen injector and slightly increases the odds of mutation outcomes.  Up to 1 spliceframe uplink can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_SpliceframeUplink.description>Плотный аплинк-столб с массивами резонансных шпилей и телеметрическими катушками генной фазы, соскребающими и декодирующими модели колебаний архитов. Его нейронная сеть, связанная с хромой, испускает слабые импульсы, картографируя нестабильные исходы по древней сети сращивания. Раскрывает все шансы исходов в архоген-инжекторе и слегка повышает шансы мутационных исходов. До 1 аплинка сращивания может быть связан с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_SpliceframeUplink.description>
+	<!-- EN: spliceframe uplink -->
+	<VQEA_SpliceframeUplink.label>аплинк сращивания</VQEA_SpliceframeUplink.label>
+	<!-- EN: A swollen bloated mutant that quivers with every labored step. Its skin splits under its own weight, oozing yellow fluid from raw seams. Vaguely resembling what was once a human, its limbs of mismatched size flail clumsily at anything nearby. Somehow, it’s able to regenerate all wounds at an unnatural speed.  While slow and ponderous, its immense bulk crushes obstacles with ease leaving little hope for anything caught in its path.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_Splicehulk.description>Опухший вздутый мутант, дрожащий при каждом тяжёлом шаге. Его кожа лопается под собственным весом, сочась жёлтой жидкостью из сырых швов. Смутно напоминающий то, что когда-то было человеком, он неуклюже машет конечностями разного размера во всё  рядом. Каким-то образом он способен регенерировать все раны с неестественной скоростью. Хотя он медлительный и неповоротливый, его огромная масса легко давит препятствия, оставляя мало надежды на то, что попадёт на его пути.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_Splicehulk.description>
+	<!-- EN: splicehulk -->
+	<VQEA_Splicehulk.label>сращённый громила</VQEA_Splicehulk.label>
+	<!-- EN: body slam -->
+	<VQEA_Splicehulk.tools.body_slam.label>удар телом</VQEA_Splicehulk.tools.body_slam.label>
+	<!-- EN: left swollen arm -->
+	<VQEA_Splicehulk.tools.left_swollen_arm.label>левая опухшая рука</VQEA_Splicehulk.tools.left_swollen_arm.label>
+	<!-- EN: swollen arm -->
+	<VQEA_Splicehulk.tools.left_swollen_arm.labelNoLocation>опухшая рука</VQEA_Splicehulk.tools.left_swollen_arm.labelNoLocation>
+	<!-- EN: right swollen arm -->
+	<VQEA_Splicehulk.tools.right_swollen_arm.label>правая опухшая рука</VQEA_Splicehulk.tools.right_swollen_arm.label>
+	<!-- EN: swollen arm -->
+	<VQEA_Splicehulk.tools.right_swollen_arm.labelNoLocation>опухшая рука</VQEA_Splicehulk.tools.right_swollen_arm.labelNoLocation>
+	<!-- EN: A containment pod filled with murky liquid. A large splicehulk fills up almost the entire tube.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_SplicehulkContainment.description>Капсула удержания, заполненная мутной жидкостью. Большой сращённый громила заполняет почти всю трубу.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_SplicehulkContainment.description>
+	<!-- EN: splicehulk containment -->
+	<VQEA_SplicehulkContainment.label>контейнер сращённого громилы</VQEA_SplicehulkContainment.label>
+	<!-- EN: A bent and malformed mutant, vaguely resembling what was once a human. Its gaunt face is a patchwork of assorted features shifting onto itself without purpose. It moves erratically, seemingly driven by sudden bursts of sharp pain and an urge for violence. Though its thin stretched skin looks decently fragile, its unpredictability makes it a dangerous foe.  It is unclear whether a broken human consciousness still lingers inside, or if it is nothing more than a hollow puppet of scrambled genes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_Spliceling.description>Согнутый и деформированный мутант, смутно напоминающий то, что когда-то было человеком. Его истощённое лицо — лоскутное одеяло из различных черт, бесцельно сдвигающихся друг на друга. Он движется беспорядочно, по-видимому ведомый внезапными вспышками острой боли и жаждой насилия. Хотя его тонкая растянутая кожа выглядит довольно хрупкой, его непредсказуемость делает его опасным врагом. Неясно, всё ещё ли внутри сохраняется сломанное человеческое сознание или это лишь пустая кукла перемешанных генов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_Spliceling.description>
+	<!-- EN: spliceling -->
+	<VQEA_Spliceling.label>сращённый</VQEA_Spliceling.label>
+	<!-- EN: flesh club -->
+	<VQEA_Spliceling.tools.flesh_club.label>дубина из плоти</VQEA_Spliceling.tools.flesh_club.label>
+	<!-- EN: head -->
+	<VQEA_Spliceling.tools.head.label>голова</VQEA_Spliceling.tools.head.label>
+	<!-- EN: left mutated fist -->
+	<VQEA_Spliceling.tools.left_mutated_fist.label>левый мутировавший кулак</VQEA_Spliceling.tools.left_mutated_fist.label>
+	<!-- EN: mutated fist -->
+	<VQEA_Spliceling.tools.left_mutated_fist.labelNoLocation>мутировавший кулак</VQEA_Spliceling.tools.left_mutated_fist.labelNoLocation>
+	<!-- EN: A containment pod filled with murky liquid. It seems a sleeping spliceling lies inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_SplicelingContainment.description>Капсула удержания, заполненная мутной жидкостью. Внутри, похоже, спит сращённый.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_SplicelingContainment.description>
+	<!-- EN: spliceling containment -->
+	<VQEA_SplicelingContainment.label>контейнер сращённого</VQEA_SplicelingContainment.label>
+	<!-- EN: A small, bloated mutant that crawls awkwardly on underdeveloped limbs, resembling a grotesque parody of a toddler. Its enlarged belly sloshes with rotstink gas, swelling and trembling with each jerking movement. Upon reaching its victim, the fragile body ruptures in a violent explosion, releasing a choking cloud of dangerous gas. Whether it was once a child or simply shaped to mock one is a cruelty too dreadful to think about.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_Splicetoot.description>Маленький вздутый мутант, неуклюже ползающий на недоразвитых конечностях, напоминающий гротескную пародию на малыша. Его раздутый живот плещет гнилостно-вонючим газом, вздуваясь и дрожа при каждом дёргающемся движении. Достигнув жертвы, хрупкое тело разрывается в яростном взрыве, выпуская удушающее облако опасного газа. Был ли он когда-то ребёнком или просто был сформирован, чтобы передразнивать его, — это жестокость, слишком ужасная, чтобы о ней думать.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_Splicetoot.description>
+	<!-- EN: splicetoot -->
+	<VQEA_Splicetoot.label>сращённый зубоскал</VQEA_Splicetoot.label>
+	<!-- EN: bite -->
+	<VQEA_Splicetoot.tools.bite.label>укус</VQEA_Splicetoot.tools.bite.label>
+	<!-- EN: A containment pod filled with murky liquid. Several small splicetoots float around in it, restlessly.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_SplicetootsContainment.description>Капсула удержания, заполненная мутной жидкостью. В ней беспокойно плавает несколько маленьких сращённых зубоскалов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_SplicetootsContainment.description>
+	<!-- EN: splicetoots containment -->
+	<VQEA_SplicetootsContainment.label>контейнер сращённых зубоскалов</VQEA_SplicetootsContainment.label>
+	<!-- EN: An empty, wobbly storage shelf. Anything of value is long gone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_StorageShelf_Empty.description>Пустая шаткая полка для хранения. Всё ценное давно убрано.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_StorageShelf_Empty.description>
+	<!-- EN: empty storage shelf -->
+	<VQEA_StorageShelf_Empty.label>пустая полка для хранения</VQEA_StorageShelf_Empty.label>
+	<!-- EN: A wobbly storage shelf with stacks of patient gowns.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_StorageShelf_Gowns.description>Шаткая полка для хранения со стопками халатов пациентов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_StorageShelf_Gowns.description>
+	<!-- EN: patient gowns shelf -->
+	<VQEA_StorageShelf_Gowns.label>полка с халатами пациентов</VQEA_StorageShelf_Gowns.label>
+	<!-- EN: A wobbly storage shelf containing packaged survival meals.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_StorageShelf_Meals.description>Шаткая полка для хранения с упакованными выживательными пайками.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_StorageShelf_Meals.description>
+	<!-- EN: survival meals shelf -->
+	<VQEA_StorageShelf_Meals.label>полка с выживательными пайками</VQEA_StorageShelf_Meals.label>
+	<!-- EN: A wobbly storage shelf containing medicine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_StorageShelf_Medicine.description>Шаткая полка для хранения с лекарствами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_StorageShelf_Medicine.description>
+	<!-- EN: medicine shelf -->
+	<VQEA_StorageShelf_Medicine.label>полка с лекарствами</VQEA_StorageShelf_Medicine.label>
+	<!-- EN: A wobbly storage shelf containing bottles of neutroamine.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_StorageShelf_Neutroamine.description>Шаткая полка для хранения с бутылками нейтроамина.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_StorageShelf_Neutroamine.description>
+	<!-- EN: neutroamine shelf -->
+	<VQEA_StorageShelf_Neutroamine.label>полка с нейтроамином</VQEA_StorageShelf_Neutroamine.label>
+	<!-- EN: A crystalline multi-lens console powered by phased neuro-optic conduits and reflective geno-beam sequencers that split archite outcomes into selectable possibility streams. Its prism array glows with shifting spectral patterns when a stable result is detected.  Allows choosing between two different archite genes on a successful injection.  Up to 1 trait selection prism can link to a single archogen injector.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_TraitSelectionPrism.description>Кристаллическая многолинзовая консоль, питаемая фазовыми нейрооптическими трубопроводами и отражающими секвенсорами гено-лучей, расщепляющими архитовые исходы на потоки выбираемых возможностей. Её массив призм светится сменяющимися спектральными узорами при обнаружении стабильного результата. Позволяет выбирать между двумя разными архитовыми генами при успешной инъекции. До 1 призмы выбора черты может быть связано с одним архоген-инжектором.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_TraitSelectionPrism.description>
+	<!-- EN: trait selection prism -->
+	<VQEA_TraitSelectionPrism.label>призма выбора черты</VQEA_TraitSelectionPrism.label>
+	<!-- EN: A heavily reinforced vehicle ramp with personnel access stairway going up, allowing ascending back to the surface.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_VaultExitRamp.description>Сильно усиленная рампа для техники с лестницей для персонала, ведущей вверх, позволяющей подняться обратно на поверхность.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_VaultExitRamp.description>
+	<!-- EN: vault exit ramp -->
+	<VQEA_VaultExitRamp.label>выходная рампа хранилища</VQEA_VaultExitRamp.label>
+	<!-- EN: A heavily reinforced vehicle ramp with personnel access stairway going down the middle. Leads deeper underground, into a sealed ancient vault.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_VaultRamp.description>Сильно усиленная рампа для техники с лестницей для персонала, ведущей вниз по центру. Ведёт глубже под землю, в запечатанное древнее хранилище.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_VaultRamp.description>
+	<!-- EN: vault ramp -->
+	<VQEA_VaultRamp.label>рампа хранилища</VQEA_VaultRamp.label>
+	<!-- EN: An ancient computer terminal used to control vault systems. It’s inactive, but its screen still flickers faintly.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_VaultTerminal.description>Древний компьютерный терминал для управления системами хранилища. Он неактивен, но его экран всё ещё слабо мерцает.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_VaultTerminal.description>
+	<!-- EN: vault terminal -->
+	<VQEA_VaultTerminal.label>терминал хранилища</VQEA_VaultTerminal.label>
+	<!-- EN: A row of old computer terminals used to monitor vault operations. Most are dark, but a few lights still blink faintly.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_VaultTerminalBank.description>Ряд старых компьютерных терминалов для мониторинга операций хранилища. Большинство темны, но несколько лампочек всё ещё слабо мигают.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_VaultTerminalBank.description>
+	<!-- EN: vault terminal bank -->
+	<VQEA_VaultTerminalBank.label>ряд терминалов хранилища</VQEA_VaultTerminalBank.label>
+	<!-- EN: A melted mop bucket left behind by cleaning staff. The handle has fused to the rim, making it useless.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_WarpedMopBucket.description>Расплавленное ведро для швабры, оставленное уборщиками. Ручка приварилась к краю, делая его бесполезным.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_WarpedMopBucket.description>
+	<!-- EN: warped mop bucket -->
+	<VQEA_WarpedMopBucket.label>деформированное ведро для швабры</VQEA_WarpedMopBucket.label>
+	<!-- EN: A simple rolling hospital bed designed to move patients between rooms. The wheels squeal when pushed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_WheeledBed.description>Простая больничная кровать на колёсах для перемещения пациентов между комнатами. Колёса визжат при толкании.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_WheeledBed.description>
+	<!-- EN: wheeled bed -->
+	<VQEA_WheeledBed.label>кровать на колёсах</VQEA_WheeledBed.label>
+	<!-- EN: A small, rusted box that once held munitions or rations. Now it’s empty and falling apart.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VQEA_WoodenMilitaryCrate.description>Маленькая заржавевшая коробка, когда-то хранившая боеприпасы или пайки. Теперь она пуста и разваливается.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VQEA_WoodenMilitaryCrate.description>
+	<!-- EN: rotten military box -->
+	<VQEA_WoodenMilitaryCrate.label>гнилая военная коробка</VQEA_WoodenMilitaryCrate.label>
+	<!-- EN: An electrically-powered stove with an attached countertop for preparing meals. It can also be used for butchering dead creatures into pieces of raw meat.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt; -->
+	<VqEA_AncientCookingStation.description>Электрическая плита с прикреплённой столешницей для приготовления блюд. Её также можно использовать для разделки мёртвых существ на куски сырого мяса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Quests Expanded - Ancients&lt;/color&gt;&lt;/i&gt;</VqEA_AncientCookingStation.description>
+	<!-- EN: ancient cooking station -->
+	<VqEA_AncientCookingStation.label>древняя варочная станция</VqEA_AncientCookingStation.label>
+</LanguageData>

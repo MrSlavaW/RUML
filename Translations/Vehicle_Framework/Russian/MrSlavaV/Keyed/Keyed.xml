@@ -1,0 +1,1075 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Automatic -->
+	<Automatic>Автоматический</Automatic>
+	<!-- EN: Combat -->
+	<Combat>Боевое</Combat>
+	<!-- EN: Colonist Driven -->
+	<DriverNeeded>Требуется водитель-колонист</DriverNeeded>
+	<!-- EN: Manual -->
+	<Manual>Ручной</Manual>
+	<!-- EN: Other -->
+	<Misc>Прочее</Misc>
+	<!-- EN: AI Driven -->
+	<NoDriverNeeded>Автономное управление</NoDriverNeeded>
+	<!-- EN: Opportunistic -->
+	<Opportunistic>Оппортунистический</Opportunistic>
+	<!-- EN: Add event -->
+	<ST_AddAnimationEvent>Добавить событие</ST_AddAnimationEvent>
+	<!-- EN: Add Key -->
+	<ST_AddKey>Добавить ключ</ST_AddKey>
+	<!-- EN: Add keyframe -->
+	<ST_AddKeyFrame>Добавить ключевой кадр</ST_AddKeyFrame>
+	<!-- EN: Add Property -->
+	<ST_AddProperty>Добавить свойство</ST_AddProperty>
+	<!-- EN: Animator -->
+	<ST_AnimationWindow>Аниматор</ST_AnimationWindow>
+	<!-- EN: Conditions -->
+	<ST_Conditions>Условия</ST_Conditions>
+	<!-- EN: Controller -->
+	<ST_ControllerWindow>Контроллер</ST_ControllerWindow>
+	<!-- EN: Copy -->
+	<ST_Copy>Копировать</ST_Copy>
+	<!-- EN: Create new BlendTree in State -->
+	<ST_CreateBlendTree>Создать новый BlendTree в состоянии</ST_CreateBlendTree>
+	<!-- EN: Create New Clip... -->
+	<ST_CreateNewClip>Создать новый клип...</ST_CreateNewClip>
+	<!-- EN: Create State -->
+	<ST_CreateState>Создать состояние</ST_CreateState>
+	<!-- EN: Create Sub-State Machine -->
+	<ST_CreateSubState>Создать подконечный автомат</ST_CreateSubState>
+	<!-- EN: Curves -->
+	<ST_CurvesTab>Кривые</ST_CurvesTab>
+	<!-- EN: Cycle Offset -->
+	<ST_CycleOffset>Смещение цикла</ST_CycleOffset>
+	<!-- EN: Delete -->
+	<ST_Delete>Удалить</ST_Delete>
+	<!-- EN: Dopesheet -->
+	<ST_DopesheetTab>Таймлайн</ST_DopesheetTab>
+	<!-- EN: Injected -->
+	<ST_Injected>Внедрённое</ST_Injected>
+	<!-- EN: Layers -->
+	<ST_Layers>Слои</ST_Layers>
+	<!-- EN: Loop -->
+	<ST_Loop>Зацикливание</ST_Loop>
+	<!-- EN: Make Transition -->
+	<ST_MakeTransition>Создать переход</ST_MakeTransition>
+	<!-- EN: Mirror -->
+	<ST_Mirror>Зеркально</ST_Mirror>
+	<!-- EN: Motion -->
+	<ST_MotionFile>Движение</ST_MotionFile>
+	<!-- EN: Speed -->
+	<ST_MotionSpeed>Скорость</ST_MotionSpeed>
+	<!-- EN: Multiplier -->
+	<ST_MotionSpeedMultiplier>Множитель</ST_MotionSpeedMultiplier>
+	<!-- EN: Motion Time -->
+	<ST_MotionTime>Время движения</ST_MotionTime>
+	<!-- EN: No Controller Parameters -->
+	<ST_NoControllerParameters>Нет параметров контроллера</ST_NoControllerParameters>
+	<!-- EN: No Function Selected -->
+	<ST_NoFunctionSelected>Функция не выбрана</ST_NoFunctionSelected>
+	<!-- EN: Parameters -->
+	<ST_Parameters>Параметры</ST_Parameters>
+	<!-- EN: Paste -->
+	<ST_Paste>Вставить</ST_Paste>
+	<!-- EN: Pause the animation -->
+	<ST_PauseAnimationTooltip>Пауза анимации</ST_PauseAnimationTooltip>
+	<!-- EN: Play the animation -->
+	<ST_PlayAnimationTooltip>Проиграть анимацию</ST_PlayAnimationTooltip>
+	<!-- EN: Preview -->
+	<ST_PreviewAnimation>Предпросмотр</ST_PreviewAnimation>
+	<!-- EN: Enable/disable preview mode of entity's animation in-game -->
+	<ST_PreviewAnimationTooltip>Включить/отключить режим предпросмотра анимации сущности в игре</ST_PreviewAnimationTooltip>
+	<!-- EN: Delete Key -->
+	<ST_RemoveKey>Удалить ключ</ST_RemoveKey>
+	<!-- EN: Remove Properties -->
+	<ST_RemoveProperties>Убрать свойства</ST_RemoveProperties>
+	<!-- EN: Set as Layer Default State -->
+	<ST_SetStateDefault>Установить как состояние слоя по умолчанию</ST_SetStateDefault>
+	<!-- EN: Go to the beginning of the animation -->
+	<ST_SkipFrameBeginningTooltip>Перейти к началу анимации</ST_SkipFrameBeginningTooltip>
+	<!-- EN: Go to the end of the animation -->
+	<ST_SkipFrameEndTooltip>Перейти к концу анимации</ST_SkipFrameEndTooltip>
+	<!-- EN: Go to next keyframe -->
+	<ST_SkipFrameNextTooltip>Перейти к следующему ключевому кадру</ST_SkipFrameNextTooltip>
+	<!-- EN: Go to previous keyframe -->
+	<ST_SkipFramePreviousTooltip>Перейти к предыдущему ключевому кадру</ST_SkipFramePreviousTooltip>
+	<!-- EN: Transitions -->
+	<ST_TransitionList>Переходы</ST_TransitionList>
+	<!-- EN: Mute -->
+	<ST_TransitionMute>Без звука</ST_TransitionMute>
+	<!-- EN: Solo -->
+	<ST_TransitionSolo>Соло</ST_TransitionSolo>
+	<!-- EN: UnsupportedType -->
+	<ST_UnsupportedType>UnsupportedType</ST_UnsupportedType>
+	<!-- EN: Write Defaults -->
+	<ST_WriteDefaults>Записывать значения по умолчанию</ST_WriteDefaults>
+	<!-- EN: Trader -->
+	<Trader>Торговец</Trader>
+	<!-- EN: Transport -->
+	<Transport>Транспорт</Transport>
+	<!-- EN: Onboard {0} -->
+	<VF_ActivityIconOnBoardShip>На борту {0}</VF_ActivityIconOnBoardShip>
+	<!-- EN: Add -->
+	<VF_AddToRole>Добавить</VF_AddToRole>
+	<!-- EN: Coastal weight -->
+	<VF_AdjustCoastWeight>Вес побережья</VF_AdjustCoastWeight>
+	<!-- EN: River weight -->
+	<VF_AdjustRiverWeight>Вес рек</VF_AdjustRiverWeight>
+	<!-- EN: Settlement Relocation -->
+	<VF_AdjustSettlementRadius>Перемещение поселений</VF_AdjustSettlementRadius>
+	<!-- EN: Adjust settlements to nearby features for vehicle travel. -->
+	<VF_AdjustSettlementRadiusTooltip>Сдвигать поселения к близлежащим объектам для путешествий на транспортных средствах.</VF_AdjustSettlementRadiusTooltip>
+	<!-- EN: Recon -->
+	<VF_AerialReconSite>Разведка</VF_AerialReconSite>
+	<!-- EN: {0} has arrived at their destination. -->
+	<VF_AerialVehicleArrived>{0} прибыл в пункт назначения.</VF_AerialVehicleArrived>
+	<!-- EN: Aerial Vehicle Effects -->
+	<VF_AerialVehicleEffects>Эффекты воздушных транспортных средств</VF_AerialVehicleEffects>
+	<!-- EN: When aerial vehicles takeoff and land, spawn flecks and render overlay textures. -->
+	<VF_AerialVehicleEffectsTooltip>Когда воздушные транспортные средства взлетают и садятся, создавать частицы и рисовать наложенные текстуры.</VF_AerialVehicleEffectsTooltip>
+	<!-- EN: Unable to launch, conditions are not suitable. -->
+	<VF_AerialVehicleLaunchNotValid>Не может взлететь, условия неподходящие.</VF_AerialVehicleLaunchNotValid>
+	<!-- EN: {0} has left the map. -->
+	<VF_AerialVehicleLeft>{0} покинул карту.</VF_AerialVehicleLeft>
+	<!-- EN: Aerial -->
+	<VF_AerialVehicles>Воздушные</VF_AerialVehicles>
+	<!-- EN: Air Defenses -->
+	<VF_AirDefensesActive>ПВО</VF_AirDefensesActive>
+	<!-- EN: Certain world objects are able to utilize air defenses to shoot down nearby aircraft. -->
+	<VF_AirDefensesActiveTooltip>Некоторые мировые объекты могут использовать ПВО, чтобы сбивать близкие самолёты.</VF_AirDefensesActiveTooltip>
+	<!-- EN: Ambient Heat -->
+	<VF_AmbientHeat>Выделяемое тепло</VF_AmbientHeat>
+	<!-- EN: Heat emitted when fuel is being consumed. -->
+	<VF_AmbientHeatTooltip>Тепло, выделяемое при потреблении топлива.</VF_AmbientHeatTooltip>
+	<!-- EN: Apply -->
+	<VF_ApplyButton>Применить</VF_ApplyButton>
+	<!-- EN: Failed to assign seats. {0} -->
+	<VF_AssignFailure>Не удалось назначить места. {0}</VF_AssignFailure>
+	<!-- EN: Assigned -->
+	<VF_Assigned>Назначено</VF_Assigned>
+	<!-- EN: Attack {0}: Choose Landing -->
+	<VF_AttackAndTargetLanding>Атаковать {0}: выбрать посадку</VF_AttackAndTargetLanding>
+	<!-- EN: Autofill -->
+	<VF_AutoAssign>Автозаполнение</VF_AutoAssign>
+	<!-- EN: Auto Refuel % -->
+	<VF_AutoRefuelPercent>Автозаправка, %</VF_AutoRefuelPercent>
+	<!-- EN: Colonists will attempt to refuel the vehicle when fuel gets below this percent. -->
+	<VF_AutoRefuelPercentTooltip>Колонисты будут пытаться заправить транспортное средство, когда топлива станет меньше этого процента.</VF_AutoRefuelPercentTooltip>
+	<!-- EN: AutoTargeting is not allowed for this turret. -->
+	<VF_AutoTargetingDisabled>Автоприцеливание запрещено для этой турели.</VF_AutoTargetingDisabled>
+	<!-- EN: Base armor rating: {0} -->
+	<VF_BaseArmorRating>Базовый рейтинг брони: {0}</VF_BaseArmorRating>
+	<!-- EN: Beach Size Multiplier -->
+	<VF_BeachGenMultiplier>Множитель размера пляжей</VF_BeachGenMultiplier>
+	<!-- EN: Increase the amount of water on the coastline. -->
+	<VF_BeachGenMultiplierTooltip>Увеличивает количество воды на побережье.</VF_BeachGenMultiplierTooltip>
+	<!-- EN: {0} is incapable of violence -->
+	<VF_BoardFailureNonCombatant>{0} не способен к насилию</VF_BoardFailureNonCombatant>
+	<!-- EN: Too many selected -->
+	<VF_BoardFailureTooMany>Выбрано слишком много</VF_BoardFailureTooMany>
+	<!-- EN: Board as {0}  [{1}] -->
+	<VF_BoardVehicle>Сесть как {0}  [{1}]</VF_BoardVehicle>
+	<!-- EN: Board {0} -->
+	<VF_BoardVehicleGroup>Сесть в {0}</VF_BoardVehicleGroup>
+	<!-- EN: Cannot board {0}. {1} -->
+	<VF_BoardVehicleGroupFail>Нельзя сесть в {0}. {1}</VF_BoardVehicleGroupFail>
+	<!-- EN: Boat Sunk -->
+	<VF_BoatSunk>Лодка затонула</VF_BoatSunk>
+	<!-- EN: {0} has sunk to the depths of the ocean. -->
+	<VF_BoatSunkDesc>{0} затонул на дно океана.</VF_BoatSunkDesc>
+	<!-- EN: {0} has sunk to the depths of the ocean.   It has taken the following pawns down with it: {1} -->
+	<VF_BoatSunkWithPawnsDesc>{0} затонул на дно океана. Он утащил за собой следующих пешек: {1}</VF_BoatSunkWithPawnsDesc>
+	<!-- EN: RimWorld crashed while attempting to load Vehicle Framework's external burst library.  It has been disabled to prevent further crashes, but can re-enabled from the mod settings.  This won't affect gameplay, the external burst library is only for performance. -->
+	<VF_BurstDisabledFromCrash>RimWorld вылетел при попытке загрузить внешнюю библиотеку burst фреймворка Vehicle Framework. Она отключена, чтобы предотвратить дальнейшие вылеты, но её можно снова включить в настройках мода. Это не повлияет на геймплей, внешняя библиотека burst нужна только для производительности.</VF_BurstDisabledFromCrash>
+	<!-- EN: Can Adapt -->
+	<VF_CanAdaptToEMP>Может адаптироваться</VF_CanAdaptToEMP>
+	<!-- EN: Can adapt to emp damage and become temporarily immune from stuns. -->
+	<VF_CanAdaptToEMPTooltip>Может адаптироваться к урону ЭМИ и временно стать невосприимчивым к оглушению.</VF_CanAdaptToEMPTooltip>
+	<!-- EN: Caravan -->
+	<VF_CanCaravan>Караван</VF_CanCaravan>
+	<!-- EN: Vehicle is able to be taken on caravans. -->
+	<VF_CanCaravanTooltip>Транспортное средство можно брать в караваны.</VF_CanCaravanTooltip>
+	<!-- EN: Can Roof Punch -->
+	<VF_CanRoofPunch>Может пробивать крыши</VF_CanRoofPunch>
+	<!-- EN: Vehicle can punch through roofs when landing. -->
+	<VF_CanRoofPunchTooltip>Транспортное средство может пробивать крыши при посадке.</VF_CanRoofPunchTooltip>
+	<!-- EN: Cancel the upgrade that is in progress for {0}. -->
+	<VF_CancelUpgrade>Отменить текущее улучшение для {0}.</VF_CancelUpgrade>
+	<!-- EN: {0} cannot be added to cargo. -->
+	<VF_CannotAddToCargo>{0} нельзя добавить в груз.</VF_CannotAddToCargo>
+	<!-- EN: {0_labelShort} cannot reach destination. Not enough space. -->
+	<VF_CannotFit>{0_labelShort} не может достичь пункта назначения. Недостаточно места.</VF_CannotFit>
+	<!-- EN: {0} cannot launch without being able to move. -->
+	<VF_CannotLaunchImmobile>{0} не может взлететь без возможности двигаться.</VF_CannotLaunchImmobile>
+	<!-- EN: {0} cannot launch while over-encumbered. -->
+	<VF_CannotLaunchOverEncumbered>{0} не может взлететь с перегрузкой.</VF_CannotLaunchOverEncumbered>
+	<!-- EN: {0} cannot launch at an angle. -->
+	<VF_CannotLaunchRotated>{0} не может взлететь под углом.</VF_CannotLaunchRotated>
+	<!-- EN: Cannot launch while {0} is moving. -->
+	<VF_CannotLaunchWhileMoving>Нельзя взлететь, пока {0} движется.</VF_CannotLaunchWhileMoving>
+	<!-- EN: {0} cannot reach this area. -->
+	<VF_CannotMoveToCell>{0} не может достичь этой области.</VF_CannotMoveToCell>
+	<!-- EN: Not enough pawns for {0}. -->
+	<VF_CantAssignVehicle>Недостаточно пешек для {0}.</VF_CantAssignVehicle>
+	<!-- EN: Can't enter vehicle. Forbidden by ideoligion. -->
+	<VF_CantEnterVehicle_IdeoligionForbids>Не может сесть в транспортное средство. Запрещено идеологией.</VF_CantEnterVehicle_IdeoligionForbids>
+	<!-- EN: Cannot load {0_labelShort} in {1_labelShort} -->
+	<VF_CantLoadInVehicle>Нельзя загрузить {0_labelShort} в {1_labelShort}</VF_CantLoadInVehicle>
+	<!-- EN: Cannot merge aerial vehicles. -->
+	<VF_CantMergeAerialVehicle>Нельзя объединять воздушные транспортные средства.</VF_CantMergeAerialVehicle>
+	<!-- EN: Cannot refuel {0} while inflight. -->
+	<VF_CantRefuelWhileFlying>Нельзя заправить {0} в полёте.</VF_CantRefuelWhileFlying>
+	<!-- EN: Unable to move. -->
+	<VF_CaravanCantMove>Не может двигаться.</VF_CaravanCantMove>
+	<!-- EN: Unable to reach map edge. -->
+	<VF_CaravanCantReachExit>Не может достичь края карты.</VF_CaravanCantReachExit>
+	<!-- EN: Caravaning disabled. -->
+	<VF_CaravanDisabled>Караваны отключены.</VF_CaravanDisabled>
+	<!-- EN: Must have at least 1 vehicle selected in order to choose a route. -->
+	<VF_CaravanMustHaveAtLeastOneVehicle>Нужно выбрать хотя бы 1 транспортное средство, чтобы выбрать маршрут.</VF_CaravanMustHaveAtLeastOneVehicle>
+	<!-- EN: Not enough Pawns selected to set sail. Need {0} -->
+	<VF_CaravanMustHaveEnoughPawnsToOperate>Выбрано недостаточно пешек для отплытия. Нужно {0}</VF_CaravanMustHaveEnoughPawnsToOperate>
+	<!-- EN: Not enough space on ships to house all pawns. -->
+	<VF_CaravanMustHaveEnoughSpaceOnShip>На кораблях недостаточно места, чтобы разместить всех пешек.</VF_CaravanMustHaveEnoughSpaceOnShip>
+	<!-- EN: Caravan process has been terminated. No vehicles remain. -->
+	<VF_CaravanTerminatedNoVehicles>Процесс каравана прерван. Транспортных средств не осталось.</VF_CaravanTerminatedNoVehicles>
+	<!-- EN: Cargo -->
+	<VF_Caravan_Cargo>Груз</VF_Caravan_Cargo>
+	<!-- EN: Dismounted -->
+	<VF_Caravan_Dismounted>Спешился</VF_Caravan_Dismounted>
+	<!-- EN: Amount of tiles traveled in 1 day. -->
+	<VF_Caravan_MoveSpeed>Количество тайлов, проходимых за 1 день.</VF_Caravan_MoveSpeed>
+	<!-- EN: Cargo -->
+	<VF_Cargo>Груз</VF_Cargo>
+	<!-- EN: Carry {0_labelShort} to {1_labelShort} -->
+	<VF_CarryToVehicle>Нести {0_labelShort} в {1_labelShort}</VF_CarryToVehicle>
+	<!-- EN: Friendly Fire Chance -->
+	<VF_ChanceToRunOverFriendlies>Шанс дружественного огня</VF_ChanceToRunOverFriendlies>
+	<!-- EN: Chance to run over friendly pawns. -->
+	<VF_ChanceToRunOverFriendliesTooltip>Шанс переехать дружественных пешек.</VF_ChanceToRunOverFriendliesTooltip>
+	<!-- EN: Clear -->
+	<VF_ClearSeats>Очистить</VF_ClearSeats>
+	<!-- EN: Pawn Damage -->
+	<VF_CollisionMultiplier>Урон пешкам</VF_CollisionMultiplier>
+	<!-- EN: Multiplier for damage applied to pawns being run over by vehicles. -->
+	<VF_CollisionMultiplierTooltip>Множитель урона, наносимого пешкам, переезжаемым транспортными средствами.</VF_CollisionMultiplierTooltip>
+	<!-- EN: Vehicle Damage -->
+	<VF_CollisionVehicleMultiplier>Урон транспортному средству</VF_CollisionVehicleMultiplier>
+	<!-- EN: Multiplier for damage applied to the vehicle when running over a pawn. -->
+	<VF_CollisionVehicleMultiplierTooltip>Множитель урона транспортному средству при переезде пешки.</VF_CollisionVehicleMultiplierTooltip>
+	<!-- EN: Colonists -->
+	<VF_Colonists>Колонисты</VF_Colonists>
+	<!-- EN: Color 1 -->
+	<VF_ColorOne>Цвет 1</VF_ColorOne>
+	<!-- EN: Hex -->
+	<VF_ColorPickerHex>Hex</VF_ColorPickerHex>
+	<!-- EN: Color 3 -->
+	<VF_ColorThree>Цвет 3</VF_ColorThree>
+	<!-- EN: Color 2 -->
+	<VF_ColorTwo>Цвет 2</VF_ColorTwo>
+	<!-- EN: Combat Power -->
+	<VF_CombatPower>Боевая мощь</VF_CombatPower>
+	<!-- EN: Combat points vehicle costs in order to generate in an event. -->
+	<VF_CombatPowerTooltip>Боевые очки, которые стоит транспортное средство для генерации в событии.</VF_CombatPowerTooltip>
+	<!-- EN: Combat -->
+	<VF_CombatSettings>Боевые настройки</VF_CombatSettings>
+	<!-- EN: Cannot attack {0} while docked. -->
+	<VF_CommandAttackDockDisable>Нельзя атаковать {0}, пока пришвартовано.</VF_CommandAttackDockDisable>
+	<!-- EN: Stash vehicles -->
+	<VF_CommandDisembark>Оставить транспортные средства</VF_CommandDisembark>
+	<!-- EN: Leave all vehicles behind and go on foot.  Vehicles will remain on the world map for up to 20-30 days. -->
+	<VF_CommandDisembarkDesc>Оставить все транспортные средства и идти пешком. Транспортные средства останутся на мировой карте на срок до 20-30 дней.</VF_CommandDisembarkDesc>
+	<!-- EN: Cannot disembark, tile is impassable for colonists. -->
+	<VF_CommandDisembarkImpassableBiome>Нельзя спешиться, тайл непроходим для колонистов.</VF_CommandDisembarkImpassableBiome>
+	<!-- EN: Form Vehicle Caravan -->
+	<VF_CommandFormVehicleCaravan>Сформировать караван с транспортными средствами</VF_CommandFormVehicleCaravan>
+	<!-- EN: Form caravan with vehicles included. -->
+	<VF_CommandFormVehicleCaravanDesc>Сформировать караван с включёнными транспортными средствами.</VF_CommandFormVehicleCaravanDesc>
+	<!-- EN: Reform Vehicle Caravan -->
+	<VF_CommandReformVehicleCaravan>Переформировать караван с транспортными средствами</VF_CommandReformVehicleCaravan>
+	<!-- EN: Reform vehicle caravan with vehicles selected. -->
+	<VF_CommandReformVehicleCaravanDesc>Переформировать караван с транспортными средствами с выбранными транспортными средствами.</VF_CommandReformVehicleCaravanDesc>
+	<!-- EN: Cannot trade with {0}. Must dock boat first -->
+	<VF_CommandTradeDockDisable>Нельзя торговать с {0}. Сначала нужно пришвартовать лодку</VF_CommandTradeDockDisable>
+	<!-- EN: Armor -->
+	<VF_ComponentArmor>Броня</VF_ComponentArmor>
+	<!-- EN: Click for detailed information. -->
+	<VF_ComponentClickMoreInfoTooltip>Нажмите для подробной информации.</VF_ComponentClickMoreInfoTooltip>
+	<!-- EN: Efficiency -->
+	<VF_ComponentEfficiency>Эффективность</VF_ComponentEfficiency>
+	<!-- EN: Health -->
+	<VF_ComponentHealth>Здоровье</VF_ComponentHealth>
+	<!-- EN: Cancel landing in this map? Aerial vehicle will be kicked out to the world map. -->
+	<VF_ConfirmationCancelLanding>Отменить посадку на этой карте? Воздушное транспортное средство будет выброшено на мировую карту.</VF_ConfirmationCancelLanding>
+	<!-- EN: Control in Flight -->
+	<VF_ControlInFlight>Управление в полёте</VF_ControlInFlight>
+	<!-- EN: Control the aerial vehicle while it is in flight. Allows for changing of flight paths midflight, choosing your landing after loading a map, and strafing maps that have not yet been loaded. -->
+	<VF_ControlInFlightTooltip>Управлять воздушным транспортным средством во время полёта. Позволяет менять траекторию полёта на лету, выбирать посадку после загрузки карты и штурмовать ещё не загруженные карты.</VF_ControlInFlightTooltip>
+	<!-- EN: Crew -->
+	<VF_CrewCount>Экипаж</VF_CrewCount>
+	<!-- EN: Number of crew and passengers that can fit inside of this vehicle. -->
+	<VF_CrewCountDesc>Количество членов экипажа и пассажиров, которое может поместиться в это транспортное средство.</VF_CrewCountDesc>
+	<!-- EN: Use RGB Shaders -->
+	<VF_CustomShaders>Использовать RGB-шейдеры</VF_CustomShaders>
+	<!-- EN: Enable use of custom shaders provided by the framework. -->
+	<VF_CustomShadersTooltip>Включить использование пользовательских шейдеров, предоставляемых фреймворком.</VF_CustomShadersTooltip>
+	<!-- EN: Disabled for all Vehicles at this time. -->
+	<VF_DebugDisabledTooltip>Сейчас отключено для всех транспортных средств.</VF_DebugDisabledTooltip>
+	<!-- EN: Delay on Landing -->
+	<VF_DelayOnLanding>Задержка при посадке</VF_DelayOnLanding>
+	<!-- EN: When an aerial vehicle lands the deployment of all pawns will be delayed. -->
+	<VF_DelayOnLandingTooltip>Когда воздушное транспортное средство садится, выгрузка всех пешек будет задержана.</VF_DelayOnLandingTooltip>
+	<!-- EN: seconds -->
+	<VF_DelaySeconds>секунд</VF_DelaySeconds>
+	<!-- EN: Deploy -->
+	<VF_Deploy>Развернуть</VF_Deploy>
+	<!-- EN: Deploy vehicle to enable use of turrets. -->
+	<VF_DeployDescription>Развернуть транспортное средство, чтобы можно было использовать турели.</VF_DeployDescription>
+	<!-- EN: Deploy on Landing -->
+	<VF_DeployOnLanding>Разворачивать при посадке</VF_DeployOnLanding>
+	<!-- EN: When an aerial vehicle lands all pawns onboard will be unloaded. -->
+	<VF_DeployOnLandingTooltip>Когда воздушное транспортное средство садится, все пешки на борту будут выгружены.</VF_DeployOnLandingTooltip>
+	<!-- EN: Deploy Time -->
+	<VF_DeployTime>Время развёртывания</VF_DeployTime>
+	<!-- EN: Depth -->
+	<VF_Depth>Глубина</VF_Depth>
+	<!-- EN: External -->
+	<VF_Depth_External>Внешний</VF_Depth_External>
+	<!-- EN: Internal -->
+	<VF_Depth_Internal>Внутренний</VF_Depth_Internal>
+	<!-- EN: Undefined -->
+	<VF_Depth_Undefined>Не определено</VF_Depth_Undefined>
+	<!-- EN: DevMode -->
+	<VF_DevMode>Режим разработчика</VF_DevMode>
+	<!-- EN: Draft Any Vehicle -->
+	<VF_DevMode_DebugDraftAnyVehicle>Призывать любое транспортное средство</VF_DevMode_DebugDraftAnyVehicle>
+	<!-- EN: Be able to draft and move any vehicle regardless of passengers. Useful for empty boats in deep water or if you want to expedite testing. -->
+	<VF_DevMode_DebugDraftAnyVehicleTooltip>Можно призывать и двигать любое транспортное средство независимо от пассажиров. Полезно для пустых лодок в глубокой воде или для ускорения тестирования.</VF_DevMode_DebugDraftAnyVehicleTooltip>
+	<!-- EN: Draw Vehicle Bumpers -->
+	<VF_DevMode_DebugDrawBumpers>Рисовать бамперы транспортного средства</VF_DevMode_DebugDrawBumpers>
+	<!-- EN: Draw cells immediately in front of vehicle that will indicate when the vehicle "bumps" into something and halts pathing. -->
+	<VF_DevMode_DebugDrawBumpersTooltip>Рисовать клетки непосредственно перед транспортным средством, которые укажут, когда транспортное средство «врежется» во что-то и остановит прокладку пути.</VF_DevMode_DebugDrawBumpersTooltip>
+	<!-- EN: Draw Flee Points -->
+	<VF_DevMode_DebugDrawFleePoints>Рисовать точки бегства</VF_DevMode_DebugDrawFleePoints>
+	<!-- EN: Draw pawns' attempts to flee from incoming vehicle collisions. -->
+	<VF_DevMode_DebugDrawFleePointsTooltip>Рисовать попытки пешек убежать от надвигающихся столкновений с транспортными средствами.</VF_DevMode_DebugDrawFleePointsTooltip>
+	<!-- EN: Draw Debug Grid -->
+	<VF_DevMode_DebugDrawGrid>Рисовать отладочную сетку</VF_DevMode_DebugDrawGrid>
+	<!-- EN: Draws debug grid values for the selected type. -->
+	<VF_DevMode_DebugDrawGridTooltip>Рисует значения отладочной сетки для выбранного типа.</VF_DevMode_DebugDrawGridTooltip>
+	<!-- EN: Draw Hitbox -->
+	<VF_DevMode_DebugDrawHitbox>Рисовать хитбокс</VF_DevMode_DebugDrawHitbox>
+	<!-- EN: Draw vehicle's hitbox by highlighting the map cells the vehicle occupies. -->
+	<VF_DevMode_DebugDrawHitboxTooltip>Рисовать хитбокс транспортного средства, подсвечивая клетки карты, занятые транспортным средством.</VF_DevMode_DebugDrawHitboxTooltip>
+	<!-- EN: Draw Lord Meeting Point -->
+	<VF_DevMode_DebugDrawLordMeetingPoint>Рисовать точку встречи лорда</VF_DevMode_DebugDrawLordMeetingPoint>
+	<!-- EN: Highlights the cell where the Form Vehicle Caravan meeting point has been set. -->
+	<VF_DevMode_DebugDrawLordMeetingPointTooltip>Подсвечивает клетку, где установлена точка встречи для формирования каравана с транспортными средствами.</VF_DevMode_DebugDrawLordMeetingPointTooltip>
+	<!-- EN: Draw Pathfinder Search -->
+	<VF_DevMode_DebugDrawPathfinderSearch>Рисовать поиск пути</VF_DevMode_DebugDrawPathfinderSearch>
+	<!-- EN: Draws Pathfinder search as it opens and closes nodes searching for a path.  Will also show chunk search if Hierarchal Pathfinding is enabled. Pathfinder is intentionally slowed down in order to clearly show the process, as the async search is too fast in most cases to view. -->
+	<VF_DevMode_DebugDrawPathfinderSearchTooltip>Рисует поиск пути поисковиком, когда он открывает и закрывает узлы в поисках пути. Также покажет поиск чанков, если включена иерархическая прокладка пути. Поисковик намеренно замедлен, чтобы процесс было видно, так как асинхронный поиск в большинстве случаев слишком быстр для просмотра.</VF_DevMode_DebugDrawPathfinderSearchTooltip>
+	<!-- EN: Draw UpgradeTree Grid -->
+	<VF_DevMode_DebugDrawUpgradeNodeGrid>Рисовать сетку дерева улучшений</VF_DevMode_DebugDrawUpgradeNodeGrid>
+	<!-- EN: Draw UpgradeTree grid for placement on (x,y) axis. -->
+	<VF_DevMode_DebugDrawUpgradeNodeGridTooltip>Рисовать сетку дерева улучшений для размещения по осям (x,y).</VF_DevMode_DebugDrawUpgradeNodeGridTooltip>
+	<!-- EN: Draw Path Costs -->
+	<VF_DevMode_DebugDrawVehiclePathingCosts>Рисовать стоимость пути</VF_DevMode_DebugDrawVehiclePathingCosts>
+	<!-- EN: Draw costs per cell/tile calculated from pathfinder. Shows accumulated path cost. -->
+	<VF_DevMode_DebugDrawVehiclePathingCostsTooltip>Рисовать стоимость по клеткам/тайлам, рассчитанную поисковиком пути. Показывает накопленную стоимость пути.</VF_DevMode_DebugDrawVehiclePathingCostsTooltip>
+	<!-- EN: Draw VehicleTracks -->
+	<VF_DevMode_DebugDrawVehicleTracks>Рисовать VehicleTracks</VF_DevMode_DebugDrawVehicleTracks>
+	<!-- EN: Draw cells occupied by vehicle's "VehicleTracks" which mark what cells will end up being damaged per move action. -->
+	<VF_DevMode_DebugDrawVehicleTracksTooltip>Рисовать клетки, занятые «VehicleTracks» транспортного средства, которые отмечают, какие клетки будут повреждены при каждом движении.</VF_DevMode_DebugDrawVehicleTracksTooltip>
+	<!-- EN: Instant Aerial Launch -->
+	<VF_DevMode_DebugInstantSendOff>Мгновенный воздушный запуск</VF_DevMode_DebugInstantSendOff>
+	<!-- EN: Instantly send aerial vehicles to the map, skipping animations and any other misc. wait time. -->
+	<VF_DevMode_DebugInstantSendOffTooltip>Мгновенно отправлять воздушные транспортные средства на карту, пропуская анимации и прочие задержки.</VF_DevMode_DebugInstantSendOffTooltip>
+	<!-- EN: Log debug information. -->
+	<VF_DevMode_DebugLogging>Записывать отладочную информацию в лог.</VF_DevMode_DebugLogging>
+	<!-- EN: Enable message logging to output specific values and pieces of information useful for debugging Vehicles. Use only if you're making a Vehicle add-on. -->
+	<VF_DevMode_DebugLoggingTooltip>Включить ведение лога с конкретными значениями и информацией, полезной для отладки транспортных средств. Используйте только если вы делаете дополнение для транспортных средств.</VF_DevMode_DebugLoggingTooltip>
+	<!-- EN: Local Pathing -->
+	<VF_DevMode_DebugPathfinderDebugging>Локальная прокладка пути</VF_DevMode_DebugPathfinderDebugging>
+	<!-- EN: Open menu for debugging various outputs of pathfinding (both cell based and region based) -->
+	<VF_DevMode_DebugPathfinderDebuggingTooltip>Открыть меню для отладки различных результатов поиска пути (как по клеткам, так и по регионам)</VF_DevMode_DebugPathfinderDebuggingTooltip>
+	<!-- EN: Shoot Any Turret -->
+	<VF_DevMode_DebugShootAnyTurret>Стрелять из любой турели</VF_DevMode_DebugShootAnyTurret>
+	<!-- EN: Be able to shoot any turret regardless if the turret is being operated. -->
+	<VF_DevMode_DebugShootAnyTurretTooltip>Можно стрелять из любой турели независимо от того, управляется ли она.</VF_DevMode_DebugShootAnyTurretTooltip>
+	<!-- EN: Spawn Vehicle Buildings (god mode) -->
+	<VF_DevMode_DebugSpawnVehiclesGodMode>Создавать постройки транспортных средств (режим бога)</VF_DevMode_DebugSpawnVehiclesGodMode>
+	<!-- EN: Vehicle blueprints being placed in godmode will spawn the Building variant as opposed to generating a VehiclePawn for spawning. -->
+	<VF_DevMode_DebugSpawnVehiclesGodModeTooltip>Чертежи транспортных средств, размещённые в режиме бога, будут создавать вариант постройки, а не VehiclePawn для появления.</VF_DevMode_DebugSpawnVehiclesGodModeTooltip>
+	<!-- EN: World Pathing -->
+	<VF_DevMode_DebugWorldPathfinderDebugging>Прокладка пути по миру</VF_DevMode_DebugWorldPathfinderDebugging>
+	<!-- EN: Open menu for debugging WorldPathGrid for any VehicleDef. -->
+	<VF_DevMode_DebugWorldPathfinderDebuggingTooltip>Открыть меню для отладки WorldPathGrid для любого VehicleDef.</VF_DevMode_DebugWorldPathfinderDebuggingTooltip>
+	<!-- EN: Visual Help -->
+	<VF_DevMode_Drawers>Визуальная помощь</VF_DevMode_Drawers>
+	<!-- EN: Graph Editor -->
+	<VF_DevMode_GraphEditor>Редактор графа</VF_DevMode_GraphEditor>
+	<!-- EN: Log Thread Activity -->
+	<VF_DevMode_LogThreadActivity>Логировать активность потоков</VF_DevMode_LogThreadActivity>
+	<!-- EN: Log ongoing async actions on the dedicated thread of the current map in view. -->
+	<VF_DevMode_LogThreadActivityTooltip>Логировать текущие асинхронные действия в выделенном потоке текущей просматриваемой карты.</VF_DevMode_LogThreadActivityTooltip>
+	<!-- EN: Logging -->
+	<VF_DevMode_Logging>Логирование</VF_DevMode_Logging>
+	<!-- EN: Quick Test Menu -->
+	<VF_DevMode_OpenQuickTestSettings>Меню быстрого теста</VF_DevMode_OpenQuickTestSettings>
+	<!-- EN: Pathing -->
+	<VF_DevMode_Pathing>Прокладка пути</VF_DevMode_Pathing>
+	<!-- EN: Reset All Settings -->
+	<VF_DevMode_ResetAll>Сбросить все настройки</VF_DevMode_ResetAll>
+	<!-- EN: Are you sure you want to reset all settings to original values? If you were locked out of the Mod Settings from an exception, you will need to restart after the reset. -->
+	<VF_DevMode_ResetAllConfirmation>Вы уверены, что хотите сбросить все настройки к исходным значениям? Если настройки мода стали недоступны из-за исключения, после сброса потребуется перезапуск.</VF_DevMode_ResetAllConfirmation>
+	<!-- EN: Reset All Vehicles -->
+	<VF_DevMode_ResetAllVehicles>Сбросить все транспортные средства</VF_DevMode_ResetAllVehicles>
+	<!-- EN: Reset Page -->
+	<VF_DevMode_ResetPage>Сбросить страницу</VF_DevMode_ResetPage>
+	<!-- EN: Reset {0} -->
+	<VF_DevMode_ResetVehicle>Сбросить {0}</VF_DevMode_ResetVehicle>
+	<!-- EN: Show Most Recent News -->
+	<VF_DevMode_ShowRecentNews>Показать последние новости</VF_DevMode_ShowRecentNews>
+	<!-- EN: Troubleshooting -->
+	<VF_DevMode_Troubleshooting>Диагностика</VF_DevMode_Troubleshooting>
+	<!-- EN: Allow Diagonal Rendering -->
+	<VF_DiagonalVehicleRendering>Разрешить диагональный рендер</VF_DiagonalVehicleRendering>
+	<!-- EN: Vehicles that support diagonal rendering will do so when set to diagonal rotations (NorthEast, SouthEast, SouthWest, NorthWest) -->
+	<VF_DiagonalVehicleRenderingTooltip>Транспортные средства с поддержкой диагонального рендера будут использовать его при диагональных поворотах (NorthEast, SouthEast, SouthWest, NorthWest)</VF_DiagonalVehicleRenderingTooltip>
+	<!-- EN: {0} is being upgraded. -->
+	<VF_DisabledByVehicleUpgrading>{0} проходит улучшение.</VF_DisabledByVehicleUpgrading>
+	<!-- EN: Inaccessible, disabled from other upgrade. -->
+	<VF_DisabledFromOtherNode>Недоступно, отключено другим улучшением.</VF_DisabledFromOtherNode>
+	<!-- EN: Disabled. Compatible mods not in active mod list: {0} -->
+	<VF_DisabledMultipleModsDependencyTooltip>Отключено. Совместимые моды отсутствуют в активном списке модов: {0}</VF_DisabledMultipleModsDependencyTooltip>
+	<!-- EN: Disabled. Compatible mod not in active mod list: {0} -->
+	<VF_DisabledSingleModDependencyTooltip>Отключено. Совместимый мод отсутствует в активном списке модов: {0}</VF_DisabledSingleModDependencyTooltip>
+	<!-- EN: Discharge Rate -->
+	<VF_DischargePerTick>Скорость разрядки</VF_DischargePerTick>
+	<!-- EN: Amount per tick in which battery loses its charge. -->
+	<VF_DischargePerTickTooltip>Количество заряда, теряемого батареей за тик.</VF_DischargePerTickTooltip>
+	<!-- EN: Unload everyone -->
+	<VF_DisembarkAllPawns>Выгрузить всех</VF_DisembarkAllPawns>
+	<!-- EN: Unable to exit vehicle. No valid cells to exit onto. -->
+	<VF_DisembarkNoExit>Не может выйти из транспортного средства. Нет допустимых клеток для выхода.</VF_DisembarkNoExit>
+	<!-- EN: Unload {0} -->
+	<VF_DisembarkSinglePawn>Выгрузить {0}</VF_DisembarkSinglePawn>
+	<!-- EN: Items to Take -->
+	<VF_DockToCaravan>Предметы для взятия</VF_DockToCaravan>
+	<!-- EN: Click to Confirm Destination -->
+	<VF_DoubleClickShuttleTarget>Нажмите, чтобы подтвердить пункт назначения</VF_DoubleClickShuttleTarget>
+	<!-- EN: Drafts vehicle allowing it to move. This will consume fuel if applicable even if the vehicle is idle. -->
+	<VF_DraftVehicleDesc>Призывает транспортное средство, позволяя ему двигаться. Если применимо, это будет расходовать топливо, даже если транспортное средство простаивает.</VF_DraftVehicleDesc>
+	<!-- EN: Draw Landing Spot -->
+	<VF_DrawLandingGhost>Рисовать место посадки</VF_DrawLandingGhost>
+	<!-- EN: Draws a transparent 'blueprint' where an aerial vehicle is landing. -->
+	<VF_DrawLandingGhostTooltip>Рисует полупрозрачный «чертёж» там, где будет садиться воздушное транспортное средство.</VF_DrawLandingGhostTooltip>
+	<!-- EN: Dynamic Drawing -->
+	<VF_DynamicDrawing>Динамическая отрисовка</VF_DynamicDrawing>
+	<!-- EN: Render aerial vehicles on the world map when zoomed in. -->
+	<VF_DynamicDrawingTooltip>Рисовать воздушные транспортные средства на мировой карте при приближении.</VF_DynamicDrawingTooltip>
+	<!-- EN: EMP Stuns -->
+	<VF_EMPStuns>Оглушение ЭМИ</VF_EMPStuns>
+	<!-- EN: EMP weapons will temporarily disable this vehicle. -->
+	<VF_EMPStunsTooltip>Оружие ЭМИ временно выведет это транспортное средство из строя.</VF_EMPStunsTooltip>
+	<!-- EN: Edit Pawn Overlay -->
+	<VF_EditPawnOverlayRendererTooltip>Редактировать наложение пешки</VF_EditPawnOverlayRendererTooltip>
+	<!-- EN: Stats Effected -->
+	<VF_EfficiencyEffector>Затронутые характеристики</VF_EfficiencyEffector>
+	<!-- EN: Toggle connecting to the power grid. -->
+	<VF_ElectricFlick>Переключить подключение к энергосети.</VF_ElectricFlick>
+	<!-- EN: When on top of a power conduit, this connects to the power grid and transfers energy to recharge its battery.  Currently connected: {0} -->
+	<VF_ElectricFlickDesc>Находясь на силовом кабеле, подключается к энергосети и передаёт энергию для подзарядки батареи. Сейчас подключено: {0}</VF_ElectricFlickDesc>
+	<!-- EN: Electricity -->
+	<VF_Electricity>Электричество</VF_Electricity>
+	<!-- EN: If disabled this vehicle will not be available in-game. Applies to both the player and NPC factions. -->
+	<VF_EnableButtonTooltip>Если отключено, это транспортное средство не будет доступно в игре. Применяется к игроку и фракциям NPC.</VF_EnableButtonTooltip>
+	<!-- EN: Explosive -->
+	<VF_ExplosiveComponent>Взрывоопасно</VF_ExplosiveComponent>
+	<!-- EN: Explosive Damage Multiplier -->
+	<VF_ExplosiveDamageMultiplier>Множитель взрывного урона</VF_ExplosiveDamageMultiplier>
+	<!-- EN: Firing Modes -->
+	<VF_FireModes>Режимы огня</VF_FireModes>
+	<!-- EN: Rates of fire this turret can be set to. -->
+	<VF_FireModesTooltip>Темпы огня, на которые можно установить эту турель.</VF_FireModesTooltip>
+	<!-- EN: Fishing -->
+	<VF_Fishing>Рыбалка</VF_Fishing>
+	<!-- EN: Can Fish -->
+	<VF_FishingEnabled>Может рыбачить</VF_FishingEnabled>
+	<!-- EN: Enables fishing when stationary over water. -->
+	<VF_FishingEnabledTooltip>Включает рыбалку, когда стоит неподвижно над водой.</VF_FishingEnabledTooltip>
+	<!-- EN: Fishing from {0}. -->
+	<VF_FishingInVehicle>Рыбалка с {0}.</VF_FishingInVehicle>
+	<!-- EN: Fishing (Inactive) -->
+	<VF_FishingInactive>Рыбалка (неактивна)</VF_FishingInactive>
+	<!-- EN: Fishing Multiplier -->
+	<VF_FishingMultiplier>Множитель рыбалки</VF_FishingMultiplier>
+	<!-- EN: Adjust the amount of fish gathered from fishing boat. -->
+	<VF_FishingMultiplierTooltip>Изменить количество рыбы, добываемой рыболовной лодкой.</VF_FishingMultiplierTooltip>
+	<!-- EN: Fishing Skill -->
+	<VF_FishingSkill>Навык рыбалки</VF_FishingSkill>
+	<!-- EN: How much exp is given by fishing on a boat -->
+	<VF_FishingSkillTooltip>Сколько опыта даёт рыбалка на лодке</VF_FishingSkillTooltip>
+	<!-- EN: Maximum nodes for {0}'s flight path has been reached. -->
+	<VF_FlightPathMaxNodes>Достигнуто максимальное число узлов траектории полёта для {0}.</VF_FlightPathMaxNodes>
+	<!-- EN: Force to Leave -->
+	<VF_ForceLeaveCaravan>Принудительно уйти</VF_ForceLeaveCaravan>
+	<!-- EN: Force Vehicle Caravan to leave the map. Will skip loading whatever items are not currently onboard -->
+	<VF_ForceLeaveCaravanDesc>Принудительно заставить караван с транспортными средствами покинуть карту. Пропустит загрузку предметов, которые сейчас не на борту</VF_ForceLeaveCaravanDesc>
+	<!-- EN: Crew is preparing to leave. -->
+	<VF_ForceLeaveConfirmation>Экипаж готовится к отправлению.</VF_ForceLeaveConfirmation>
+	<!-- EN: Boarding. -->
+	<VF_FormingCaravanStatus_BoardVehicles>Посадка.</VF_FormingCaravanStatus_BoardVehicles>
+	<!-- EN: Boarding. (waiting) -->
+	<VF_FormingCaravanStatus_BoardVehicles_Pause>Посадка. (ожидание)</VF_FormingCaravanStatus_BoardVehicles_Pause>
+	<!-- EN: Leaving. -->
+	<VF_FormingCaravanStatus_Leaving_Vehicles>Отправление.</VF_FormingCaravanStatus_Leaving_Vehicles>
+	<!-- EN: Leaving. (waiting) -->
+	<VF_FormingCaravanStatus_Leaving_Vehicles_Pause>Отправление. (ожидание)</VF_FormingCaravanStatus_Leaving_Vehicles_Pause>
+	<!-- EN: Roping animals to vehicles. -->
+	<VF_FormingCaravanStatus_RopingAnimals>Привязывание животных к транспортным средствам.</VF_FormingCaravanStatus_RopingAnimals>
+	<!-- EN: Roping animals to vehicles. (waiting) -->
+	<VF_FormingCaravanStatus_RopingAnimals_Pause>Привязывание животных к транспортным средствам. (ожидание)</VF_FormingCaravanStatus_RopingAnimals_Pause>
+	<!-- EN: Fuel -->
+	<VF_Fuel>Топливо</VF_Fuel>
+	<!-- EN: Fuel Capacity -->
+	<VF_FuelCapacity>Вместимость топлива</VF_FuelCapacity>
+	<!-- EN: Amount of fuel that can be stored -->
+	<VF_FuelCapacityTooltip>Количество топлива, которое можно хранить</VF_FuelCapacityTooltip>
+	<!-- EN: Fuel Consumption Rate -->
+	<VF_FuelConsumptionRate>Скорость расхода топлива</VF_FuelConsumptionRate>
+	<!-- EN: Fuel consumed per day.  Idle vehicles consume 50% less fuel. -->
+	<VF_FuelConsumptionRateTooltip>Топливо, потребляемое в день. Простаивающие транспортные средства потребляют на 50% меньше топлива.</VF_FuelConsumptionRateTooltip>
+	<!-- EN: Fuel World % -->
+	<VF_FuelConsumptionRateWorldMultiplier>Топливо в мире, %</VF_FuelConsumptionRateWorldMultiplier>
+	<!-- EN: Fuel consumption multiplier on the world map -->
+	<VF_FuelConsumptionRateWorldMultiplierTooltip>Множитель расхода топлива на мировой карте</VF_FuelConsumptionRateWorldMultiplierTooltip>
+	<!-- EN: Fuel Consumption % -->
+	<VF_FuelConsumptionWorld>Расход топлива, %</VF_FuelConsumptionWorld>
+	<!-- EN: Fuel consumption multiplier on the world map. -->
+	<VF_FuelConsumptionWorldTooltip>Множитель расхода топлива на мировой карте.</VF_FuelConsumptionWorldTooltip>
+	<!-- EN: Fuel Type -->
+	<VF_FuelType>Тип топлива</VF_FuelType>
+	<!-- EN: What resource this vehicle consumes in order to operate. -->
+	<VF_FuelTypeDesc>Ресурс, который это транспортное средство потребляет для работы.</VF_FuelTypeDesc>
+	<!-- EN: Fuel -->
+	<VF_FueledTravelPropertes>Топливо</VF_FueledTravelPropertes>
+	<!-- EN: Forward -->
+	<VF_GearForward>Вперёд</VF_GearForward>
+	<!-- EN: Reverse -->
+	<VF_GearReverse>Назад</VF_GearReverse>
+	<!-- EN: Generating Vehicle PathData -->
+	<VF_GeneratingPathData>Генерация PathData транспортного средства</VF_GeneratingPathData>
+	<!-- EN: Generating PathGrids -->
+	<VF_GeneratingPathGrids>Генерация PathGrids</VF_GeneratingPathGrids>
+	<!-- EN: Generating Vehicle Regions -->
+	<VF_GeneratingRegions>Генерация регионов транспортного средства</VF_GeneratingRegions>
+	<!-- EN: Disabled in the mod settings. -->
+	<VF_GizmoDisabledTooltip>Отключено в настройках мода.</VF_GizmoDisabledTooltip>
+	<!-- EN: Graphics -->
+	<VF_GraphicsSettings>Графика</VF_GraphicsSettings>
+	<!-- EN: Failed to add {0} to {1}. No more space available. -->
+	<VF_HandlerNotEnoughRoom>Не удалось добавить {0} в {1}. Больше нет места.</VF_HandlerNotEnoughRoom>
+	<!-- EN: Load into {0_labelShort} -->
+	<VF_HaulPawnToVehicle>Загрузить в {0_labelShort}</VF_HaulPawnToVehicle>
+	<!-- EN: These colonists are sitting idly in a vehicle: {0}  You should probably find them something productive to do. -->
+	<VF_IdleInVehicle>Эти колонисты без дела сидят в транспортном средстве: {0} Вероятно, стоит найти им что-то продуктивное.</VF_IdleInVehicle>
+	<!-- EN: Biome impassable for this vehicle. -->
+	<VF_ImpassableBiome>Биом непроходим для этого транспортного средства.</VF_ImpassableBiome>
+	<!-- EN: {0} is incapable of fulfilling this role. -->
+	<VF_IncapableStatusForRole>{0} не способен выполнять эту роль.</VF_IncapableStatusForRole>
+	<!-- EN: {0} Crash Landed -->
+	<VF_IncidentCrashedSiteLabel_Crashing>Крушение {0}</VF_IncidentCrashedSiteLabel_Crashing>
+	<!-- EN: {1} Shot Down {0} -->
+	<VF_IncidentCrashedSiteLabel_ShotDown>{1}: сбит {0}</VF_IncidentCrashedSiteLabel_ShotDown>
+	<!-- EN: Lost all flight control -->
+	<VF_IncidentCrashedSiteReason_FlightControl>Потеряно всё управление полётом</VF_IncidentCrashedSiteReason_FlightControl>
+	<!-- EN: Ran out of fuel -->
+	<VF_IncidentCrashedSiteReason_OutOfFuel>Кончилось топливо</VF_IncidentCrashedSiteReason_OutOfFuel>
+	<!-- EN: {0} has crashed. -->
+	<VF_IncidentCrashedSite_Crashing>{0} потерпел крушение.</VF_IncidentCrashedSite_Crashing>
+	<!-- EN: {0} has been shot down by {1}. -->
+	<VF_IncidentCrashedSite_ShotDown>{0} был сбит {1}.</VF_IncidentCrashedSite_ShotDown>
+	<!-- EN: Reason:  {0} -->
+	<VF_IncidentReasonLister>Причина:  {0}</VF_IncidentReasonLister>
+	<!-- EN: Instant -->
+	<VF_Instant>Мгновенно</VF_Instant>
+	<!-- EN: Name invalid for Vehicle. -->
+	<VF_InvalidName>Недопустимое имя транспортного средства.</VF_InvalidName>
+	<!-- EN: Ram {0} -->
+	<VF_IsIncapableOfRamming>Протаранить {0}</VF_IsIncapableOfRamming>
+	<!-- EN: Vehicle Jobs -->
+	<VF_JobLimitations>Работы транспортного средства</VF_JobLimitations>
+	<!-- EN: Job Settings -->
+	<VF_JobSettings>Настройки работы</VF_JobSettings>
+	<!-- EN: Cannot plan route for both Sea and Land vehicles. Paths will not register. -->
+	<VF_LandAndSeaRoutePlannerRestriction>Нельзя планировать маршрут одновременно для морских и наземных транспортных средств. Пути не будут зарегистрированы.</VF_LandAndSeaRoutePlannerRestriction>
+	<!-- EN: Land in {0} in center. -->
+	<VF_LandVehicleCenter>Посадить в {0} в центре.</VF_LandVehicleCenter>
+	<!-- EN: Land in {0} at edge of map. -->
+	<VF_LandVehicleEdge>Посадить в {0} у края карты.</VF_LandVehicleEdge>
+	<!-- EN: Land Vehicle Here -->
+	<VF_LandVehicleHere>Посадить транспортное средство здесь</VF_LandVehicleHere>
+	<!-- EN: Land in {0} and choose landing spot. -->
+	<VF_LandVehicleTargetedLanding>Посадить в {0} и выбрать место посадки.</VF_LandVehicleTargetedLanding>
+	<!-- EN: Fixed Max Distance -->
+	<VF_LaunchFixedMaxDistance>Фиксированная макс. дистанция</VF_LaunchFixedMaxDistance>
+	<!-- EN: None -->
+	<VF_LaunchFixedMaxDistanceDisabled>Нет</VF_LaunchFixedMaxDistanceDisabled>
+	<!-- EN: Set a fixed max distance this vehicle can fly regardless of fuel level. -->
+	<VF_LaunchFixedMaxDistanceTooltip>Установить фиксированную максимальную дистанцию полёта этого транспортного средства независимо от уровня топлива.</VF_LaunchFixedMaxDistanceTooltip>
+	<!-- EN: Cannot launch. Out of Fuel. -->
+	<VF_LaunchOutOfFuel>Не может взлететь. Нет топлива.</VF_LaunchOutOfFuel>
+	<!-- EN: Launch Properties -->
+	<VF_LauncherProperties>Свойства запуска</VF_LauncherProperties>
+	<!-- EN: Are you sure you want to leave Vehicles behind? Vehicles left behind: {0} -->
+	<VF_LeaveVehicleBehindCaravan>Вы уверены, что хотите оставить транспортные средства позади? Оставленные транспортные средства: {0}</VF_LeaveVehicleBehindCaravan>
+	<!-- EN: Search... -->
+	<VF_ListSearchText>Поиск...</VF_ListSearchText>
+	<!-- EN: Load cargo -->
+	<VF_LoadCargo>Загрузить груз</VF_LoadCargo>
+	<!-- EN: Magazine Capacity -->
+	<VF_MagazineCapacity>Вместимость магазина</VF_MagazineCapacity>
+	<!-- EN: How many shots this turret can shoot before having to reload. -->
+	<VF_MagazineCapacityTooltip>Сколько выстрелов эта турель может сделать до перезарядки.</VF_MagazineCapacityTooltip>
+	<!-- EN: Main -->
+	<VF_MainSettings>Основное</VF_MainSettings>
+	<!-- EN: Manhunter Targets -->
+	<VF_ManhunterTargetsVehicle>Цели охотников за людьми</VF_ManhunterTargetsVehicle>
+	<!-- EN: Manhunter animals will target this vehicle if any colonist is inside. If the vehicle is empty, it will not be targeted. -->
+	<VF_ManhunterTargetsVehicleTooltip>Животные-охотники за людьми будут атаковать это транспортное средство, если внутри есть колонист. Если транспортное средство пустое, его не будут атаковать.</VF_ManhunterTargetsVehicleTooltip>
+	<!-- EN: Max Altitude -->
+	<VF_MaxAltitude>Макс. высота</VF_MaxAltitude>
+	<!-- EN: Maximum altitude this vehicle can achieve when in flight. -->
+	<VF_MaxAltitudeTooltip>Максимальная высота, достижимая этим транспортным средством в полёте.</VF_MaxAltitudeTooltip>
+	<!-- EN: Max Fall Rate -->
+	<VF_MaxFallRate>Макс. скорость падения</VF_MaxFallRate>
+	<!-- EN: Max amount this vehicle will descend when shot down or out of fuel. -->
+	<VF_MaxFallRateTooltip>Максимальная скорость снижения этого транспортного средства при сбитии или нехватке топлива.</VF_MaxFallRateTooltip>
+	<!-- EN: Max Range -->
+	<VF_MaxRange>Макс. дальность</VF_MaxRange>
+	<!-- EN: The maximum range of this turret. -->
+	<VF_MaxRangeTooltip>Максимальная дальность этой турели.</VF_MaxRangeTooltip>
+	<!-- EN: Max Workers -->
+	<VF_MaxWorkers>Макс. работников</VF_MaxWorkers>
+	<!-- EN: Melee Damage Multiplier -->
+	<VF_MeleeDamageMultiplier>Множитель ближнего урона</VF_MeleeDamageMultiplier>
+	<!-- EN: Min Range -->
+	<VF_MinRange>Мин. дальность</VF_MinRange>
+	<!-- EN: The minimum range of this turret. -->
+	<VF_MinRangeTooltip>Минимальная дальность этой турели.</VF_MinRangeTooltip>
+	<!-- EN: Missing prerequisites. -->
+	<VF_MissingPrerequisiteUpgrade>Отсутствуют предпосылки.</VF_MissingPrerequisiteUpgrade>
+	<!-- EN: Modifiable Settings -->
+	<VF_ModifiableSettings>Изменяемые настройки</VF_ModifiableSettings>
+	<!-- EN: Toggle Modifiable Settings. Restarting with this disabled will bypass generation of modifiable settings. 	 Determines whether Vehicles should use values from the mod settings or Defs -->
+	<VF_ModifiableSettingsTooltip>Переключить изменяемые настройки. Перезапуск с отключённой опцией пропустит генерацию изменяемых настроек. Определяет, должны ли транспортные средства использовать значения из настроек мода или из определений</VF_ModifiableSettingsTooltip>
+	<!-- EN: Control Type -->
+	<VF_MovementPermissions>Тип управления</VF_MovementPermissions>
+	<!-- EN: Multi-Pawn Jobs -->
+	<VF_MultiplePawnsPerJob>Многопешечные работы</VF_MultiplePawnsPerJob>
+	<!-- EN: Allows vehicle related jobs to allow more than 1 pawn to reserve and work on it. Max allowed pawns determined by modders. -->
+	<VF_MultiplePawnsPerJobTooltip>Позволяет работам, связанным с транспортными средствами, резервироваться и выполняться более чем 1 пешкой. Макс. допустимое число пешек определяют авторы модов.</VF_MultiplePawnsPerJobTooltip>
+	<!-- EN: Multiplier from off road: {0} -->
+	<VF_MultiplierFromOffRoad>Множитель от бездорожья: {0}</VF_MultiplierFromOffRoad>
+	<!-- EN: Multiplier from road: {0} -->
+	<VF_MultiplierFromRoad>Множитель от дороги: {0}</VF_MultiplierFromRoad>
+	<!-- EN: Must assign enough colonists to man vehicle. -->
+	<VF_MustAssignEnoughToVehicle>Нужно назначить достаточно колонистов для управления транспортным средством.</VF_MustAssignEnoughToVehicle>
+	<!-- EN: Must be deployed. -->
+	<VF_MustBeDeployed>Должно быть развёрнуто.</VF_MustBeDeployed>
+	<!-- EN: Must be undeployed. -->
+	<VF_MustBeUndeployed>Должно быть свёрнуто.</VF_MustBeUndeployed>
+	<!-- EN: Must have a palette selected to save over. -->
+	<VF_MustSelectColorPalette>Чтобы сохранить поверх, нужно выбрать палитру.</VF_MustSelectColorPalette>
+	<!-- EN: A landing destination must be chosen. -->
+	<VF_MustTargetLanding>Нужно выбрать пункт посадки.</VF_MustTargetLanding>
+	<!-- EN: Can Assign Name -->
+	<VF_Nameable>Можно назначить имя</VF_Nameable>
+	<!-- EN: Allow naming of this vehicle. Name will appear over the vehicle and will replace the displayed label. -->
+	<VF_NameableTooltip>Разрешить именование этого транспортного средства. Имя будет отображаться над транспортным средством и заменит показываемую метку.</VF_NameableTooltip>
+	<!-- EN: Navigation -->
+	<VF_NavigationType>Навигация</VF_NavigationType>
+	<!-- EN: Navigation category for the World Map. Dictates when the Vehicle may move on the World Map. -->
+	<VF_NavigationTypeTooltip>Категория навигации для мировой карты. Определяет, когда транспортное средство может двигаться по мировой карте.</VF_NavigationTypeTooltip>
+	<!-- EN: No ammo available in inventory. -->
+	<VF_NoAmmoAvailable>Нет доступных боеприпасов в инвентаре.</VF_NoAmmoAvailable>
+	<!-- EN: No ammo loaded. -->
+	<VF_NoAmmoLoadedTurret>Боеприпасы не загружены.</VF_NoAmmoLoadedTurret>
+	<!-- EN: No fish at this location. -->
+	<VF_NoFishAtSpot>В этом месте нет рыбы.</VF_NoFishAtSpot>
+	<!-- EN: No colonists onboard that are capable of fishing. -->
+	<VF_NoFishermenTooltip>На борту нет колонистов, способных рыбачить.</VF_NoFishermenTooltip>
+	<!-- EN: Unable to launch with Flight Speed = 0 -->
+	<VF_NoFlightSpeed>Не может взлететь при скорости полёта = 0</VF_NoFlightSpeed>
+	<!-- EN: No fuel in {0}. -->
+	<VF_NoFuelInVehicle>Нет топлива в {0}.</VF_NoFuelInVehicle>
+	<!-- EN: No return trip -->
+	<VF_NoFuelReturnTrip>Без обратного пути</VF_NoFuelReturnTrip>
+	<!-- EN: {0_labelShort} cannot reach destination. -->
+	<VF_NoPathForVehicle>{0_labelShort} не может достичь пункта назначения.</VF_NoPathForVehicle>
+	<!-- EN: No seat available. -->
+	<VF_NoRoleAvailable>Нет свободного места.</VF_NoRoleAvailable>
+	<!-- EN: {0} is incapable of space flight. -->
+	<VF_NoSpaceFlight>{0} не способен к космическому полёту.</VF_NoSpaceFlight>
+	<!-- EN: This vehicle cannot be upgraded. -->
+	<VF_NonUpgradeableSettingsTooltip>Это транспортное средство нельзя улучшить.</VF_NonUpgradeableSettingsTooltip>
+	<!-- EN: Not electric powered. -->
+	<VF_NotElectricPowered>Нет электрического питания.</VF_NotElectricPowered>
+	<!-- EN: Not enough colonists to operate {0_labelShort}. -->
+	<VF_NotEnoughCrew>Недостаточно колонистов для управления {0_labelShort}.</VF_NotEnoughCrew>
+	<!-- EN: Not enough colonists in {0_labelShort} to operate {1}. -->
+	<VF_NotEnoughCrewFor>Недостаточно колонистов в {0_labelShort} для управления {1}.</VF_NotEnoughCrewFor>
+	<!-- EN: Out of range -->
+	<VF_NotEnoughFuel>Вне радиуса</VF_NotEnoughFuel>
+	<!-- EN: Cannot move. Needs more crew in order to operate. -->
+	<VF_NotEnoughToOperate>Не может двигаться. Нужно больше экипажа для управления.</VF_NotEnoughToOperate>
+	<!-- EN: Off Road Multiplier -->
+	<VF_OffRoadMultiplier>Множитель бездорожья</VF_OffRoadMultiplier>
+	<!-- EN: PathCost multiplier for traveling on roads. -->
+	<VF_OffRoadMultiplierTooltip>Множитель стоимости пути по дорогам.</VF_OffRoadMultiplierTooltip>
+	<!-- EN: Confirm name -->
+	<VF_OkName>Подтвердить имя</VF_OkName>
+	<!-- EN: No food in {0} with Pawns onboard. -->
+	<VF_OutOfFood>Нет еды в {0} с пешками на борту.</VF_OutOfFood>
+	<!-- EN: Cannot move. {0} needs more fuel. -->
+	<VF_OutOfFuel>Не может двигаться. {0} нужно больше топлива.</VF_OutOfFuel>
+	<!-- EN: Override Draw Color -->
+	<VF_OverrideDrawColor>Перезаписывать цвет покраски</VF_OverrideDrawColor>
+	<!-- EN: When any upgrade is applied that comes with a pattern or draw color, the previous paint job will be overridden. -->
+	<VF_OverrideDrawColorTooltip>Когда применяется улучшение с узором или цветом покраски, предыдущая покраска будет перезаписана.</VF_OverrideDrawColorTooltip>
+	<!-- EN: Packing Spot was not found for Vehicle caravan. It is recommended you place a Packing Spot from Misc. -->
+	<VF_PackingSpotNotFound>Не найдено место упаковки для каравана с транспортными средствами. Рекомендуется поставить место упаковки из раздела «Разное».</VF_PackingSpotNotFound>
+	<!-- EN: Vehicle can be painted through color menu. -->
+	<VF_PaintableDesc>Транспортное средство можно красить через меню цветов.</VF_PaintableDesc>
+	<!-- EN: Passive Water Waves -->
+	<VF_PassiveWaterWaves>Пассивные волны на воде</VF_PassiveWaterWaves>
+	<!-- EN: Generate passive waves when boat is idle. -->
+	<VF_PassiveWaterWavesTooltip>Создавать пассивные волны, когда лодка простаивает.</VF_PassiveWaterWavesTooltip>
+	<!-- EN: Displacement X -->
+	<VF_PatternDisplacementX>Смещение X</VF_PatternDisplacementX>
+	<!-- EN: Moves texture along the horizontal axis. -->
+	<VF_PatternDisplacementXTooltip>Сдвигает текстуру по горизонтальной оси.</VF_PatternDisplacementXTooltip>
+	<!-- EN: Displacement Y -->
+	<VF_PatternDisplacementY>Смещение Y</VF_PatternDisplacementY>
+	<!-- EN: Moves texture along the vertical axis. -->
+	<VF_PatternDisplacementYTooltip>Сдвигает текстуру по вертикальной оси.</VF_PatternDisplacementYTooltip>
+	<!-- EN: Zoom -->
+	<VF_PatternZoom>Масштаб</VF_PatternZoom>
+	<!-- EN: Scale the pattern up or down. -->
+	<VF_PatternZoomTooltip>Увеличить или уменьшить узор.</VF_PatternZoomTooltip>
+	<!-- EN: Patterns -->
+	<VF_Patterns>Узоры</VF_Patterns>
+	<!-- EN: {0} has boarded the {1} and is ready for departure. -->
+	<VF_PawnBoardedFormingCaravan>{0} сел в {1} и готов к отправлению.</VF_PawnBoardedFormingCaravan>
+	<!-- EN: Not enough seats -->
+	<VF_PawnsLeftBehindConfirm>Недостаточно мест</VF_PawnsLeftBehindConfirm>
+	<!-- EN: Leave -->
+	<VF_PawnsLeftBehindConfirmDesc>Уйти</VF_PawnsLeftBehindConfirmDesc>
+	<!-- EN: / day -->
+	<VF_PerDay>/ день</VF_PerDay>
+	<!-- EN: Performance -->
+	<VF_PerformanceSettings>Производительность</VF_PerformanceSettings>
+	<!-- EN: Properties -->
+	<VF_Properties>Свойства</VF_Properties>
+	<!-- EN: Random Vehicle -->
+	<VF_RandomVehicle>Случайное транспортное средство</VF_RandomVehicle>
+	<!-- EN: Ranged Damage Multiplier -->
+	<VF_RangedDamageMultiplier>Множитель дальнего урона</VF_RangedDamageMultiplier>
+	<!-- EN: Rate of Climb -->
+	<VF_RateOfClimb>Скорость набора высоты</VF_RateOfClimb>
+	<!-- EN: Amount the vehicle ascends per tick. -->
+	<VF_RateOfClimbTooltip>На сколько транспортное средство поднимается за тик.</VF_RateOfClimbTooltip>
+	<!-- EN: Rate of fire -->
+	<VF_RateOfFire>Темп огня</VF_RateOfFire>
+	<!-- EN: {0} rounds / minute -->
+	<VF_RateOfFireValue>{0} выст./минуту</VF_RateOfFireValue>
+	<!-- EN: Change default pattern -->
+	<VF_RecolorDefaultMaskTooltip>Изменить узор по умолчанию</VF_RecolorDefaultMaskTooltip>
+	<!-- EN: Paint vehicle -->
+	<VF_RecolorTooltip>Покрасить транспортное средство</VF_RecolorTooltip>
+	<!-- EN: Recon Distance -->
+	<VF_ReconDistance>Дистанция разведки</VF_ReconDistance>
+	<!-- EN: Distance in tiles the shuttle will be able to perform recon of a site or settlement. -->
+	<VF_ReconDistanceTooltip>Дистанция в тайлах, на которой шаттл сможет проводить разведку объекта или поселения.</VF_ReconDistanceTooltip>
+	<!-- EN: Recover vehicles -->
+	<VF_RecoverVehicles>Забрать транспортные средства</VF_RecoverVehicles>
+	<!-- EN: Refuel {0}x {1} -->
+	<VF_RefuelFromInventoryCount>Заправить {0}× {1}</VF_RefuelFromInventoryCount>
+	<!-- EN: Refuel {0} using fuel stored in cargo. -->
+	<VF_RefuelFromInventoryDesc>Заправить {0} топливом из груза.</VF_RefuelFromInventoryDesc>
+	<!-- EN: {0} has arrived with reinforcements to investigate the crash site. -->
+	<VF_ReinforcementsArrived>{0} прибыл с подкреплением, чтобы расследовать место крушения.</VF_ReinforcementsArrived>
+	<!-- EN: Reinforcements -->
+	<VF_ReinforcementsArrivedLabel>Подкрепление</VF_ReinforcementsArrivedLabel>
+	<!-- EN: Reload Time -->
+	<VF_ReloadTime>Время перезарядки</VF_ReloadTime>
+	<!-- EN: Amount of time it takes to reload this turret. -->
+	<VF_ReloadTimeTooltip>Время, которое требуется для перезарядки этой турели.</VF_ReloadTimeTooltip>
+	<!-- EN: {0}s -->
+	<VF_ReloadTimeValue>{0} с</VF_ReloadTimeValue>
+	<!-- EN: Reload -->
+	<VF_ReloadVehicleTurret>Перезарядить</VF_ReloadVehicleTurret>
+	<!-- EN: Remove -->
+	<VF_RemoveFromRole>Убрать</VF_RemoveFromRole>
+	<!-- EN: Remove name -->
+	<VF_RemoveName>Убрать имя</VF_RemoveName>
+	<!-- EN: Remove -->
+	<VF_RemoveUpgrade>Убрать</VF_RemoveUpgrade>
+	<!-- EN: Assign or clear name. -->
+	<VF_RenameVehicleTooltip>Назначить или очистить имя.</VF_RenameVehicleTooltip>
+	<!-- EN: Rescue {0_labelShort} to {1_labelShort} -->
+	<VF_RescueToVehicle>Спасти {0_labelShort} в {1_labelShort}</VF_RescueToVehicle>
+	<!-- EN: Reset All Palettes -->
+	<VF_ResetColorPalettes>Сбросить все палитры</VF_ResetColorPalettes>
+	<!-- EN: Are you sure you want to reset all saved palettes back to default settings? This action cannot be undone. -->
+	<VF_ResetColorPalettesConfirmation>Вы уверены, что хотите сбросить все сохранённые палитры к настройкам по умолчанию? Это действие нельзя отменить.</VF_ResetColorPalettesConfirmation>
+	<!-- EN: River Size Multiplier -->
+	<VF_RiverGenMultiplier>Множитель размера рек</VF_RiverGenMultiplier>
+	<!-- EN: Increase the width of rivers on maps. -->
+	<VF_RiverGenMultiplierTooltip>Увеличивает ширину рек на картах.</VF_RiverGenMultiplierTooltip>
+	<!-- EN: Ignore Biomes on Roads -->
+	<VF_RoadBiomeCostPathing>Игнорировать биомы на дорогах</VF_RoadBiomeCostPathing>
+	<!-- EN: Vehicle Caravans moving over roads on the world map ignore biome path costs. -->
+	<VF_RoadBiomeCostPathingTooltip>Караваны с транспортными средствами на дорогах мировой карты игнорируют стоимость биомов при прокладке пути.</VF_RoadBiomeCostPathingTooltip>
+	<!-- EN: Avoid -->
+	<VF_RoadType_Avoid>Избегать</VF_RoadType_Avoid>
+	<!-- EN: Prioritize -->
+	<VF_RoadType_Prioritize>Приоритетно</VF_RoadType_Prioritize>
+	<!-- EN: Clear road area -->
+	<VF_RoadZoneClear>Очистить дорожную зону</VF_RoadZoneClear>
+	<!-- EN: Removes road zone. Vehicles will no longer have modified movement over the area. -->
+	<VF_RoadZoneClearDesc>Удаляет дорожную зону. Транспортные средства больше не будут двигаться по этой области с изменённой скоростью.</VF_RoadZoneClearDesc>
+	<!-- EN: Road area -->
+	<VF_RoadZoneExpand>Дорожная зона</VF_RoadZoneExpand>
+	<!-- EN: Create an area where vehicles will prioritize or avoid moving through.  'Prioritize' areas applied on the edge of the map will designate where vehicle caravans should enter from. -->
+	<VF_RoadZoneExpandDesc>Создать область, где транспортные средства будут приоритетно двигаться или избегать движения. Области «Приоритетно» на краю карты указывают, откуда должны входить караваны с транспортными средствами.</VF_RoadZoneExpandDesc>
+	<!-- EN: Rockets Burn -->
+	<VF_RocketsBurnRadius>Горение ракет</VF_RocketsBurnRadius>
+	<!-- EN: Allow aerial vehicles which support this feature to burn all things within a small radius upon takeoff and landing. -->
+	<VF_RocketsBurnRadiusTooltip>Позволяет воздушным транспортным средствам с этой функцией сжигать всё в небольшом радиусе при взлёте и посадке.</VF_RocketsBurnRadiusTooltip>
+	<!-- EN: Rotatable -->
+	<VF_Rotatable>Вращающаяся</VF_Rotatable>
+	<!-- EN: Whether turret can rotate to aim toward its target, or is static and can only shoot in the direction it's facing. -->
+	<VF_RotatableTooltip>Может ли турель поворачиваться к цели или статична и может стрелять только в направлении своего фронта.</VF_RotatableTooltip>
+	<!-- EN: Rotate vehicle -->
+	<VF_RotateVehicleRendering>Повернуть транспортное средство</VF_RotateVehicleRendering>
+	<!-- EN: Rotation Speed -->
+	<VF_RotationSpeed>Скорость вращения</VF_RotationSpeed>
+	<!-- EN: How quickly this turret rotates to face its target. -->
+	<VF_RotationSpeedTooltip>Как быстро эта турель поворачивается к цели.</VF_RotationSpeedTooltip>
+	<!-- EN: {0} deg/s -->
+	<VF_RotationSpeedValue>{0} °/с</VF_RotationSpeedValue>
+	<!-- EN: Click to enter the planning mode for Vehicles where you can select specific vehicles you own, and plan your journey. Pathing is adjusted based on the vehicles selected. -->
+	<VF_RoutePlannerButtonTip>Нажмите, чтобы войти в режим планирования для транспортных средств, где можно выбрать конкретные свои транспортные средства и спланировать путешествие. Маршрут будет корректироваться в зависимости от выбранных транспортных средств.</VF_RoutePlannerButtonTip>
+	<!-- EN: VehicleDefs -->
+	<VF_RoutePlannerToggleVehicleDefs>Определения транспортных средств</VF_RoutePlannerToggleVehicleDefs>
+	<!-- EN: Vehicles -->
+	<VF_RoutePlannerToggleVehicles>Транспортные средства</VF_RoutePlannerToggleVehicles>
+	<!-- EN: Run Over Pawns -->
+	<VF_RunOverPawns>Переезжать пешек</VF_RunOverPawns>
+	<!-- EN: Vehicles can run over pawns and apply blunt damage based on mass and speed. -->
+	<VF_RunOverPawnsTooltip>Транспортные средства могут переезжать пешек и наносить тупой урон в зависимости от массы и скорости.</VF_RunOverPawnsTooltip>
+	<!-- EN: Sailing -->
+	<VF_Sailing>Плавание</VF_Sailing>
+	<!-- EN: Save Palette -->
+	<VF_SaveColorPalette>Сохранить палитру</VF_SaveColorPalette>
+	<!-- EN: Disabled. {0} -->
+	<VF_SaveableFieldDisabledConditionTooltip>Отключено. {0}</VF_SaveableFieldDisabledConditionTooltip>
+	<!-- EN: Disabled for this Vehicle Type. -->
+	<VF_SaveableFieldDisabledTooltip>Отключено для этого типа транспортного средства.</VF_SaveableFieldDisabledTooltip>
+	<!-- EN: Setting is locked for this Vehicle. -->
+	<VF_SaveableFieldLockedTooltip>Настройка заблокирована для этого транспортного средства.</VF_SaveableFieldLockedTooltip>
+	<!-- EN: Select vehicles -->
+	<VF_SelectVehiclesForPlanner>Выбрать транспортные средства</VF_SelectVehiclesForPlanner>
+	<!-- EN: Set auto-reloading level for to {0}. -->
+	<VF_SetReloadLevel>Установить уровень автоперезарядки на {0}.</VF_SetReloadLevel>
+	<!-- EN: Configure Ammo Level -->
+	<VF_SetReloadLevelTooltip>Настроить уровень боеприпасов</VF_SetReloadLevelTooltip>
+	<!-- EN: Settings have been locked for this vehicle and cannot be modified. -->
+	<VF_SettingsDisabledTooltip>Настройки этого транспортного средства заблокированы и не могут быть изменены.</VF_SettingsDisabledTooltip>
+	<!-- EN: General -->
+	<VF_SettingsGeneral>Общие</VF_SettingsGeneral>
+	<!-- EN: Reduce Explosions on Water -->
+	<VF_ShellExplosionsOnWater>Уменьшать взрывы на воде</VF_ShellExplosionsOnWater>
+	<!-- EN: Explosive shells over water have their explosion radius reduced and sound effect changed to a splash. -->
+	<VF_ShellExplosionsOnWaterTooltip>Взрывные снаряды над водой получают уменьшенный радиус взрыва, а звуковой эффект меняется на всплеск.</VF_ShellExplosionsOnWaterTooltip>
+	<!-- EN: Shot Group -->
+	<VF_ShotGroup>Группа выстрелов</VF_ShotGroup>
+	<!-- EN: {0} cells -->
+	<VF_ShotGroupValue>{0} клеток</VF_ShotGroupValue>
+	<!-- EN: Shots per burst -->
+	<VF_ShotsPerBurst>Выстрелов в очереди</VF_ShotsPerBurst>
+	<!-- EN: Show All Items On Map -->
+	<VF_ShowAllItemsOnMap>Показать все предметы на карте</VF_ShowAllItemsOnMap>
+	<!-- EN: Show Properties -->
+	<VF_ShowVehicleProperties>Показать свойства</VF_ShowVehicleProperties>
+	<!-- EN: Signal Jammer -->
+	<VF_SignalJamming>Глушитель сигнала</VF_SignalJamming>
+	<!-- EN: Vehicle is capable of jamming signals in order to visit certain orbital platforms. -->
+	<VF_SignalJammingTooltip>Транспортное средство способно глушить сигналы, чтобы посещать определённые орбитальные платформы.</VF_SignalJammingTooltip>
+	<!-- EN: Skins -->
+	<VF_Skins>Облицовки</VF_Skins>
+	<!-- EN: Smooth Vehicle Paths -->
+	<VF_SmoothVehiclePathing>Плавные пути транспортных средств</VF_SmoothVehiclePathing>
+	<!-- EN: Vehicle pathing will have an additional "turn" cost, preventing unnecessary zig zag patterns from shortest path. -->
+	<VF_SmoothVehiclePathingTooltip>Путь транспортного средства получит дополнительную «стоимость поворота», предотвращая ненужные зигзаги кратчайшего пути.</VF_SmoothVehiclePathingTooltip>
+	<!-- EN: Space Faring -->
+	<VF_SpaceFlight>Космические полёты</VF_SpaceFlight>
+	<!-- EN: Vehicle is capable of launching to and taking off from space objects. -->
+	<VF_SpaceFlightTooltip>Транспортное средство способно запускаться к космическим объектам и взлетать с них.</VF_SpaceFlightTooltip>
+	<!-- EN: Fish -->
+	<VF_StartFishing>Рыбачить</VF_StartFishing>
+	<!-- EN: Gather fish from the water. -->
+	<VF_StartFishingDesc>Собирать рыбу из воды.</VF_StartFishingDesc>
+	<!-- EN: Start route -->
+	<VF_StartVehicleRoutePlanner>Начать маршрут</VF_StartVehicleRoutePlanner>
+	<!-- EN: Cargo: {0} -->
+	<VF_StatsReport_CargoWeight>Груз: {0}</VF_StatsReport_CargoWeight>
+	<!-- EN: Deployed -->
+	<VF_StatsReport_Deployed>Развёрнуто</VF_StatsReport_Deployed>
+	<!-- EN: Stop -->
+	<VF_StopVehicle>Стоп</VF_StopVehicle>
+	<!-- EN: Stop the vehicle immediately. -->
+	<VF_StopVehicleDesc>Немедленно остановить транспортное средство.</VF_StopVehicleDesc>
+	<!-- EN: Strafe -->
+	<VF_StrafeRun>Штурмовой заход</VF_StrafeRun>
+	<!-- EN: Cycle colors between each other.  ColorOne &gt; ColorTwo &gt; ColorThree -->
+	<VF_SwapColors>Циклически менять цвета между собой. Цвет 1 &gt; Цвет 2 &gt; Цвет 3</VF_SwapColors>
+	<!-- EN: Cargo -->
+	<VF_TabCargo>Груз</VF_TabCargo>
+	<!-- EN: Health -->
+	<VF_TabComponents>Здоровье</VF_TabComponents>
+	<!-- EN: Pawns -->
+	<VF_TabPassengers>Пешки</VF_TabPassengers>
+	<!-- EN: Customize -->
+	<VF_TabUpgrades>Настройка</VF_TabUpgrades>
+	<!-- EN: Fuel Level Configurable -->
+	<VF_TargetFuelConfigurable>Уровень топлива настраивается</VF_TargetFuelConfigurable>
+	<!-- EN: Max fuel level can be configured. -->
+	<VF_TargetFuelConfigurableTooltip>Максимальный уровень топлива можно настроить.</VF_TargetFuelConfigurableTooltip>
+	<!-- EN: Charge Rate -->
+	<VF_TicksPerCharge>Скорость зарядки</VF_TicksPerCharge>
+	<!-- EN: Charge amount per tick applied to battery. -->
+	<VF_TicksPerChargeTooltip>Количество заряда батареи за тик.</VF_TicksPerChargeTooltip>
+	<!-- EN: Toggle automatic targeting -->
+	<VF_ToggleAutoTargeting>Переключить автоматическое прицеливание</VF_ToggleAutoTargeting>
+	<!-- EN: This determines whether the turret will automatically target enemies.  If enabled, any enemies within range will be engaged.  Automatic targeting is currently {0}. -->
+	<VF_ToggleAutoTargetingDesc>Определяет, будет ли турель автоматически целиться во врагов. Если включено, любые враги в радиусе будут атакованы. Автоматическое прицеливание сейчас: {0}.</VF_ToggleAutoTargetingDesc>
+	<!-- EN: Repair Vehicles -->
+	<VF_ToggleRepairVehicle>Ремонтировать транспортные средства</VF_ToggleRepairVehicle>
+	<!-- EN: Rest and perform repairs on vehicles inside the caravan -->
+	<VF_ToggleRepairVehicleDesc>Отдыхать и ремонтировать транспортные средства внутри каравана</VF_ToggleRepairVehicleDesc>
+	<!-- EN: Cancel transfer -->
+	<VF_TransferToVehicle_Cancel>Отменить перенос</VF_TransferToVehicle_Cancel>
+	<!-- EN: Cancel transfer of selected thing(s) to any vehicle's cargo. -->
+	<VF_TransferToVehicle_Cancel_Desc>Отменить перенос выбранных предметов в груз любого транспортного средства.</VF_TransferToVehicle_Cancel_Desc>
+	<!-- EN: Transfer to vehicle -->
+	<VF_TransferToVehicle_Order>Перенести в транспортное средство</VF_TransferToVehicle_Order>
+	<!-- EN: Transfer selected thing(s) to the target vehicle's cargo. -->
+	<VF_TransferToVehicle_Order_Desc>Перенести выбранные предметы в груз целевого транспортного средства.</VF_TransferToVehicle_Order_Desc>
+	<!-- EN: {0} needs repairs. -->
+	<VF_TurretComponentDisabled>{0} требует ремонта.</VF_TurretComponentDisabled>
+	<!-- EN: Turret Overheating -->
+	<VF_TurretOverheatMechanics>Перегрев турелей</VF_TurretOverheatMechanics>
+	<!-- EN: Some turrets have overheat mechanics to prevent nonstop firing without consequences. Keep this enabled? -->
+	<VF_TurretOverheatMechanicsTooltip>У некоторых турелей есть механика перегрева, чтобы непрерывная стрельба не проходила без последствий. Оставить включённой?</VF_TurretOverheatMechanicsTooltip>
+	<!-- EN: Undeploy -->
+	<VF_Undeploy>Свернуть</VF_Undeploy>
+	<!-- EN: Turn off -->
+	<VF_UndraftVehicle>Выключить</VF_UndraftVehicle>
+	<!-- EN: Undrafts vehicle, disabling the consumption of fuel and disallowing movement. -->
+	<VF_UndraftVehicleDesc>Отзывает транспортное средство, отключая расход топлива и запрещая движение.</VF_UndraftVehicleDesc>
+	<!-- EN: Upgrade -->
+	<VF_Upgrade>Улучшение</VF_Upgrade>
+	<!-- EN: Cannot draft while {0} is upgrading. -->
+	<VF_UpgradeInProgress>Нельзя призвать, пока {0} проходит улучшение.</VF_UpgradeInProgress>
+	<!-- EN: Upgradeable -->
+	<VF_Upgradeable>Улучшаемое</VF_Upgradeable>
+	<!-- EN: Vehicle can be modifed through an upgrade tree -->
+	<VF_UpgradeableDesc>Транспортное средство можно изменять через дерево улучшений</VF_UpgradeableDesc>
+	<!-- EN: Upgrades -->
+	<VF_Upgrades>Улучшения</VF_Upgrades>
+	<!-- EN: Use Burst -->
+	<VF_UseBurstLib>Использовать Burst</VF_UseBurstLib>
+	<!-- EN: Load external burst library for better performance. -->
+	<VF_UseBurstLibTooltip>Загрузить внешнюю библиотеку burst для лучшей производительности.</VF_UseBurstLibTooltip>
+	<!-- EN: Use Hand Brakes -->
+	<VF_UseHandBrakes>Использовать ручные тормоза</VF_UseHandBrakes>
+	<!-- EN: Vehicles will apply hand brakes when signaled to stop, decelerating faster at the cost of some health. -->
+	<VF_UseHandBrakesTooltip>Транспортные средства будут применять ручные тормоза при остановке, замедляясь быстрее ценой части здоровья.</VF_UseHandBrakesTooltip>
+	<!-- EN: Produced: {0} -->
+	<VF_VehicleAgeReadout>Произведено: {0}</VF_VehicleAgeReadout>
+	<!-- EN: Vehicle has no stunnable components. -->
+	<VF_VehicleCannotStun>У транспортного средства нет оглушаемых компонентов.</VF_VehicleCannotStun>
+	<!-- EN: {0} is no longer able to operate their role for the vehicle caravan. -->
+	<VF_VehicleCaravanMentalBreakMovementRole>{0} больше не способен выполнять свою роль в караване с транспортными средствами.</VF_VehicleCaravanMentalBreakMovementRole>
+	<!-- EN: Disabled -->
+	<VF_VehicleDisabled>Отключено</VF_VehicleDisabled>
+	<!-- EN: Enabled -->
+	<VF_VehicleEnabled>Включено</VF_VehicleEnabled>
+	<!-- EN: Fuel: {0} -->
+	<VF_VehicleFuelCost>Топливо: {0}</VF_VehicleFuelCost>
+	<!-- EN: {0} is already fully fueled. -->
+	<VF_VehicleFullyFueled>{0} уже полностью заправлен.</VF_VehicleFullyFueled>
+	<!-- EN: {0_labelShort} is deployed and unable to move. -->
+	<VF_VehicleImmobileDeployed>{0_labelShort} развёрнут и не может двигаться.</VF_VehicleImmobileDeployed>
+	<!-- EN: Player Only -->
+	<VF_VehiclePlayerOnly>Только игрок</VF_VehiclePlayerOnly>
+	<!-- EN: NPC Only -->
+	<VF_VehicleRaiderOnly>Только NPC</VF_VehicleRaiderOnly>
+	<!-- EN: Cannot fire while moving. -->
+	<VF_VehicleRestriction_Stationary>Нельзя стрелять во время движения.</VF_VehicleRestriction_Stationary>
+	<!-- EN: Stats -->
+	<VF_VehicleStats>Характеристики</VF_VehicleStats>
+	<!-- EN: Full -->
+	<VF_VehicleTracksFull>Полные</VF_VehicleTracksFull>
+	<!-- EN: None -->
+	<VF_VehicleTracksNone>Нет</VF_VehicleTracksNone>
+	<!-- EN: Vanilla -->
+	<VF_VehicleTracksVanilla>Ванильные</VF_VehicleTracksVanilla>
+	<!-- EN: Vehicle Turrets -->
+	<VF_VehicleTurrets>Турели транспортного средства</VF_VehicleTurrets>
+	<!-- EN: No usable ammo. -->
+	<VF_VehicleTurrets_NoAmmoToReload>Нет пригодных боеприпасов.</VF_VehicleTurrets_NoAmmoToReload>
+	<!-- EN: {0_labelShort} is unable to move. -->
+	<VF_VehicleUnableToMove>{0_labelShort} не может двигаться.</VF_VehicleUnableToMove>
+	<!-- EN: Vehicles -->
+	<VF_Vehicles>Транспортные средства</VF_Vehicles>
+	<!-- EN: Warmup Time -->
+	<VF_WarmupTime>Время наводки</VF_WarmupTime>
+	<!-- EN: Amount of time it takes for this turret to shoot. -->
+	<VF_WarmupTimeTooltip>Время, которое требуется этой турели для выстрела.</VF_WarmupTimeTooltip>
+	<!-- EN: {0}s -->
+	<VF_WarmupTimeValue>{0} с</VF_WarmupTimeValue>
+	<!-- EN: This action requires a restart to take effect. -->
+	<VF_WillRequireRestart>Для вступления в силу этого действия требуется перезапуск.</VF_WillRequireRestart>
+	<!-- EN: Winter Speed Multiplier -->
+	<VF_WinterSpeedMultiplier>Множитель зимней скорости</VF_WinterSpeedMultiplier>
+	<!-- EN: PathCost multiplier for traveling during winter. -->
+	<VF_WinterSpeedMultiplierTooltip>Множитель стоимости пути зимой.</VF_WinterSpeedMultiplierTooltip>
+	<!-- EN: World/Map Generation -->
+	<VF_WorldMapGen>Генерация мира/карты</VF_WorldMapGen>
+	<!-- EN: World Speed Multiplier -->
+	<VF_WorldSpeedMultiplier>Множитель мировой скорости</VF_WorldSpeedMultiplier>
+	<!-- EN: Multiplier to MoveSpeed when on the world map in a caravan. -->
+	<VF_WorldSpeedMultiplierTooltip>Множитель скорости движения в караване по мировой карте.</VF_WorldSpeedMultiplierTooltip>
+	<!-- EN: tiles -->
+	<VF_WorldTiles>тайлов</VF_WorldTiles>
+	<!-- EN: Start Engine -->
+	<VF_draftLabel>Завести двигатель</VF_draftLabel>
+	<!-- EN: Beached -->
+	<VF_healthLabel_Beached>На мели</VF_healthLabel_Beached>
+	<!-- EN: Ruined -->
+	<VF_healthLabel_Dead>Разрушено</VF_healthLabel_Dead>
+	<!-- EN: Operational -->
+	<VF_healthLabel_Healthy>Исправно</VF_healthLabel_Healthy>
+	<!-- EN: Inoperable -->
+	<VF_healthLabel_Immobile>Неисправно</VF_healthLabel_Immobile>
+	<!-- EN: Needs Repairs -->
+	<VF_healthLabel_Injured>Нужен ремонт</VF_healthLabel_Injured>
+	<!-- EN: Vehicle Framework -->
+	<VehicleFramework>Vehicle Framework</VehicleFramework>
+</LanguageData>

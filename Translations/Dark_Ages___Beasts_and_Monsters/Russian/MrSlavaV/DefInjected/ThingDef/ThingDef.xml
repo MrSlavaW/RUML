@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: A preparation made from the secretion of a witchort and crushed psychoid leaves, simmered for a long time over low heat.  The result is what is more commonly known as all-seer, an extremely toxic and potent concoction used by shamans to reach a trance-like state, thereby allowing them to access previously unknown knowledge and fresh inspirations.  &lt;color=#6e6e6eff&gt;70% chance of gaining any kind of inspiration upon consumption 60% toxicity upon consumption&lt;/color&gt;  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_AllSeer.description>Препарат, изготовленный из секрета ведьмо-бородава и измельчённых листьев психойда, долго томящийся на слабом огне. Результат — то, что чаще известно как всевидящий, чрезвычайно токсичная и мощная смесь, используемая шаманами для достижения трансоподобного состояния, тем самым позволяя им получать ранее неизвестные знания и свежие вдохновения. &lt;color=#6e6e6eff&gt;70% шанс получить любое вдохновение при употреблении 60% токсичности при употреблении&lt;/color&gt;  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_AllSeer.description>
+	<!-- EN: Inject {0} -->
+	<DA_AllSeer.ingestible.ingestCommandString>Вколоть {0}</DA_AllSeer.ingestible.ingestCommandString>
+	<!-- EN: Injecting {0}. -->
+	<DA_AllSeer.ingestible.ingestReportString>Вкалывает {0}.</DA_AllSeer.ingestible.ingestReportString>
+	<!-- EN: After injecting the secretion {PAWN_nameDef} started to have strange visions. -->
+	<DA_AllSeer.ingestible.outcomeDoers.2.inspirationReason>После инъекции секрета {PAWN_nameDef} начал видеть странные видения.</DA_AllSeer.ingestible.outcomeDoers.2.inspirationReason>
+	<!-- EN: all-seer -->
+	<DA_AllSeer.label>всевидящий</DA_AllSeer.label>
+	<!-- EN: A strange creature combining the features of a feline and that of an owl. The nimble predator referred only as owlcats can be commonly found hunting and nesting in the woodlands. Their long elegant wings are vestigial and primarly serve in the mating season, in order to attract new partners or to scare off predators by appearing bigger than they are.  Adapted to the frozen climates, the arctic owlcat can be seen wandering the white landscapes in search of preys, only to seek shelter in the nearby forests when winter comes..  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_ArcticOwlcat.description>Странное существо, объединяющее черты кошачьего и совы. Ловкого хищника, называемого только сово-кошками, обычно можно встретить охотящимся и гнездящимся в лесах. Их длинные элегантные крылья рудиментарны и в основном служат в сезон спаривания, чтобы привлекать новых партнёров или отпугивать хищников, выглядя больше, чем они есть. Адаптированная к замороженным климатам, арктическая сово-кошка может бродить по белым ландшафтам в поисках добычи, лишь чтобы искать укрытие в поблизости лесах с приходом зимы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_ArcticOwlcat.description>
+	<!-- EN: arctic owlcat -->
+	<DA_ArcticOwlcat.label>арктическая сово-кошка</DA_ArcticOwlcat.label>
+	<!-- EN: beak -->
+	<DA_ArcticOwlcat.tools.beak.label>клюв</DA_ArcticOwlcat.tools.beak.label>
+	<!-- EN: head -->
+	<DA_ArcticOwlcat.tools.head.label>голова</DA_ArcticOwlcat.tools.head.label>
+	<!-- EN: left claw -->
+	<DA_ArcticOwlcat.tools.left_claw.label>левый коготь</DA_ArcticOwlcat.tools.left_claw.label>
+	<!-- EN: claw -->
+	<DA_ArcticOwlcat.tools.left_claw.labelNoLocation>коготь</DA_ArcticOwlcat.tools.left_claw.labelNoLocation>
+	<!-- EN: right claw -->
+	<DA_ArcticOwlcat.tools.right_claw.label>правый коготь</DA_ArcticOwlcat.tools.right_claw.label>
+	<!-- EN: claw -->
+	<DA_ArcticOwlcat.tools.right_claw.labelNoLocation>коготь</DA_ArcticOwlcat.tools.right_claw.labelNoLocation>
+	<!-- EN: A large herbivorous amphibian that thrives in humid environments. Barogoth are often found near swamps and wetlands, where they will mate and lay eggs for the great majority of their lives. Quite docile when tamed, they are regularly used as pack animals.  Barogoth secrete a thick oily liquid that can be collected and used as a medicinal ointment. While applied on the body, it increase one's recovery against diseases and physical traumas.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Barog.description>Крупная травоядная амфибия, процветающая во влажных средах. Бароготов часто встречают у болот и водно-болотных угодий, где большую часть жизни они спариваются и откладывают яйца. Довольно послушные при приручении, их регулярно используют как вьючных животных. Бароготы выделяют густую маслянистую жидкость, которую можно собирать и использовать как лечебную мазь. Нанесённая на тело, она повышает восстановление после болезней и физических травм.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Barog.description>
+	<!-- EN: barogoth -->
+	<DA_Barog.label>барогот</DA_Barog.label>
+	<!-- EN: head -->
+	<DA_Barog.tools.head.label>голова</DA_Barog.tools.head.label>
+	<!-- EN: left claw -->
+	<DA_Barog.tools.left_claw.label>левый коготь</DA_Barog.tools.left_claw.label>
+	<!-- EN: claw -->
+	<DA_Barog.tools.left_claw.labelNoLocation>коготь</DA_Barog.tools.left_claw.labelNoLocation>
+	<!-- EN: right claw -->
+	<DA_Barog.tools.right_claw.label>правый коготь</DA_Barog.tools.right_claw.label>
+	<!-- EN: claw -->
+	<DA_Barog.tools.right_claw.labelNoLocation>коготь</DA_Barog.tools.right_claw.labelNoLocation>
+	<!-- EN: The potent oil extracted from a barogoth, it is often applied on the body to help the body recover from various diseases and traumas.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_BarogOil.description>Мощное масло, извлечённое у барогота, часто наносится на тело, чтобы помочь организму восстанавливаться после различных болезней и травм.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_BarogOil.description>
+	<!-- EN: Apply {0} -->
+	<DA_BarogOil.ingestible.ingestCommandString>Нанести {0}</DA_BarogOil.ingestible.ingestCommandString>
+	<!-- EN: Applying {0}. -->
+	<DA_BarogOil.ingestible.ingestReportString>Нанесение {0}.</DA_BarogOil.ingestible.ingestReportString>
+	<!-- EN: barogoth oil -->
+	<DA_BarogOil.label>масло барогота</DA_BarogOil.label>
+	<!-- EN: The great horned skull of a baskar, stripped clean of any remaining debris of stone. Sometimes worn for ceremonial purposes by the few tribes inhabiting the desolate fields. Quite the impressive trophy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_BaskarSkull.description>Великий рогатый череп баскара, полностью очищенный от любых оставшихся остатков камня. Иногда его носят в церемониальных целях редкие племена, населяющие опустошённые поля. Впечатляющий трофей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_BaskarSkull.description>
+	<!-- EN: Baskar skull -->
+	<DA_BaskarSkull.label>череп баскара</DA_BaskarSkull.label>
+	<!-- EN: Set apart from their brethren by their sheer size alone, the greybeards are the chieftains of the caste, leading the numerous hunting packs when the first snow of winter sets in. With a far longer lifespan, large enough to devour cows in a single bite, and able to tear down defenses with their mole-like claws they put fear in the minds of lords and peasants alike.  The older they grow, the more potent their regeneration is, only halted by the scorch of flames. Making their dark tinted blood seeked for its alchemical properties.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_BeardedTroll.description>Отличающиеся от сородичей лишь своим чистый размером, седобородые — вожди касты, ведущие многочисленные охотничьи стаи с приходом первого снега зимы. С гораздо более долгой жизнью, достаточно большие, чтобы проглотить корову одним укусом, и способные рвать оборону своими кротоподобными когтями, они вселяют страх в умы и господ, и крестьян одинаково. Чем старше они становятся, тем мощнее их регенерация, останавливаемая лишь опалением пламени. Что делает их тёмно-окрашенную кровь желанной из-за её алхимических свойств.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_BeardedTroll.description>
+	<!-- EN: bearded troll -->
+	<DA_BeardedTroll.label>бородатый тролль</DA_BeardedTroll.label>
+	<!-- EN: head -->
+	<DA_BeardedTroll.tools.head.label>голова</DA_BeardedTroll.tools.head.label>
+	<!-- EN: left claw -->
+	<DA_BeardedTroll.tools.left_claw.label>левый коготь</DA_BeardedTroll.tools.left_claw.label>
+	<!-- EN: right claw -->
+	<DA_BeardedTroll.tools.right_claw.label>правый коготь</DA_BeardedTroll.tools.right_claw.label>
+	<!-- EN: The inky dark chitin of a black scribe. While hard and difficult to work with, it provides remarkable protection and insulation.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_BlackChitin.description>Чернильно-тёмный хитин чёрного писца. Хотя твёрд и труднодоступен в обработке, он даёт замечательную защиту и теплоизоляцию.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_BlackChitin.description>
+	<!-- EN: black chitin -->
+	<DA_BlackChitin.label>чёрный хитин</DA_BlackChitin.label>
+	<!-- EN: A shade amongst the scorching sands. The black scribe is a deadly insectoid capable of taking down creatures much larger than itself with its dreadful sting. The name of scribe comes from its feather-like stinger, composed of countless small quills that it uses to quickly inject a toxic venom, which greatly weakens its prey.  It’s venom can be safely extracted every few days, and while the toxin is incredibly dangerous, it procures a sensastion of bliss when consumed in small doses. Making it a highly sought-after drug.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_BlackScribe.description>Тень среди палящих песков. Чёрный писец — смертоносный насекомоподобный хищник, способный уложить существ намного крупнее себя своим ужасающим жалом. Название писца происходит от его перообразного жала, состоящего из бесчисленных мелких игл, которыми он быстро вводит токсичный яд, сильно ослабляющий добычу. Его яд можно безопасно извлекать каждые несколько дней, и хотя токсин невероятно опасен, в малых дозах он даёт ощущение блаженства. Что делает его очень востребованным препаратом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_BlackScribe.description>
+	<!-- EN: black scribe -->
+	<DA_BlackScribe.label>чёрный писец</DA_BlackScribe.label>
+	<!-- EN: head -->
+	<DA_BlackScribe.tools.head.label>голова</DA_BlackScribe.tools.head.label>
+	<!-- EN: left pincer -->
+	<DA_BlackScribe.tools.left_pincer.label>левая клешня</DA_BlackScribe.tools.left_pincer.label>
+	<!-- EN: right pincer -->
+	<DA_BlackScribe.tools.right_pincer.label>правая клешня</DA_BlackScribe.tools.right_pincer.label>
+	<!-- EN: A gigantic flying reptile with bright red skin beneath dark obsidian armor. The baskar glides amidst the smoldering skies of the lava fields, descending only to hunt those unfortunate enough to trespass in its domain, leaving behind charred remains.  Born scaleless, the baskar uses its heat resistant hide and ability to quickly melt rock in order to cover itself in dense obsidian plates. Despite its incredible protection, this armor is quite brittle, and easily shatters under blunt force.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_BlackscaledBaskar.description>Гигантская летающая рептилия с ярко-красной кожей под тёмной обсидиановой бронёй. Баскар парит среди дымящегося неба лавовых полей, спускаясь лишь охотиться на тех несчастных, кто осмелится вторгнуться в его владения, оставляя после себя обугленные останки. Рождённый бесчешуйным, баскар использует свою термостойкую шкуру и способность быстро плавить камень, чтобы покрыть себя плотными обсидиановыми пластинами. Несмотря на невероятную защиту, эта броня довольно хрупка и легко раскалывается от тупого воздействия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_BlackscaledBaskar.description>
+	<!-- EN: blackscaled baskar -->
+	<DA_BlackscaledBaskar.label>черночешуйный баскар</DA_BlackscaledBaskar.label>
+	<!-- EN: left claw -->
+	<DA_BlackscaledBaskar.tools.left_claw.label>левый коготь</DA_BlackscaledBaskar.tools.left_claw.label>
+	<!-- EN: maw -->
+	<DA_BlackscaledBaskar.tools.maw.label>пасть</DA_BlackscaledBaskar.tools.maw.label>
+	<!-- EN: right claw -->
+	<DA_BlackscaledBaskar.tools.right_claw.label>правый коготь</DA_BlackscaledBaskar.tools.right_claw.label>
+	<!-- EN: tail -->
+	<DA_BlackscaledBaskar.tools.tail.label>хвост</DA_BlackscaledBaskar.tools.tail.label>
+	<!-- EN: One of the largest flightless birds, and the north's apex predator. The crestel is a fearsome beast that can completely paralyze unfortunate victims for a short duration with its venomous beak, rendering them helpless against its attacks. Despite their delicate look, the crestel's feathers are harder than stone, serving as natural armor.  Its vicious nature and unusual appearance perpetuates numerous myths- legends of a beast capable of turning flesh to stone with its gaze. Some also believe the crestel to be a bad omen, a sign of the coming end, and the start of a new age.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Crestel.description>Одна из крупнейших нелетающих птиц и высший хищник севера. Крестел — грозный зверь, способный своим ядовитым клювом полностью парализовать несчастных жертв на короткое время, делая их беспомощными перед его атаками. Несмотря на нежные вид, перья крестела твёрже камня и служат естественной бронёй. Его свирепый нрав и необычная внешность порождают многочисленные мифы — легенды о звере, способном взглядом превращать плоть в камень. Некоторые также считают крестела дурным предзнаменованием, знаком грядущего конца и начала новой эры.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Crestel.description>
+	<!-- EN: crestel -->
+	<DA_Crestel.label>крестел</DA_Crestel.label>
+	<!-- EN: beak -->
+	<DA_Crestel.tools.beak.label>клюв</DA_Crestel.tools.beak.label>
+	<!-- EN: claws -->
+	<DA_Crestel.tools.claws.label>когти</DA_Crestel.tools.claws.label>
+	<!-- EN: head -->
+	<DA_Crestel.tools.head.label>голова</DA_Crestel.tools.head.label>
+	<!-- EN: A destroyed wagon. Remnants of a caravan unlucky enough to pass through troll infested territory  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_DestroyedWagon.description>Уничтоженный фургон. Остатки каравана, которому не повезло пройти через территорию, заражённую троллями  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_DestroyedWagon.description>
+	<!-- EN: destroyed caravan wagon -->
+	<DA_DestroyedWagon.label>уничтоженный караванный фургон</DA_DestroyedWagon.label>
+	<!-- EN: A trophy marking the victory over a northern drog. This impressive rug is luxurious and exceptionally warm, but watch out for the tusks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_DrogRug.description>Трофей, знаменующий победу над северным дрогом. Этот впечатляющий ковёр роскошен и исключительно тёплый, но остерегайтесь клыков.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_DrogRug.description>
+	<!-- EN: northern drog rug (3x3) -->
+	<DA_DrogRug.label>ковёр из северного дрога (3x3)</DA_DrogRug.label>
+	<!-- EN: The tusk of a northern drog. A valuable and durable trophy which can be wielded as a deadly weapon.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_DrogTusk.description>Клык северного дрога. Ценный и прочный трофей, который можно использовать как смертельное оружие.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_DrogTusk.description>
+	<!-- EN: drog tusk -->
+	<DA_DrogTusk.label>клык дрога</DA_DrogTusk.label>
+	<!-- EN: base -->
+	<DA_DrogTusk.tools.base.label>основание</DA_DrogTusk.tools.base.label>
+	<!-- EN: point -->
+	<DA_DrogTusk.tools.point.label>остриё</DA_DrogTusk.tools.point.label>
+	<!-- EN: The dwarven muffton is sheep-like herbivore known for its warm brown wool and gigantic horns. Herds can be often seen hopping around in the cold northern mountains where they live most of the year. Prideful and with a firey temperament, the males tends to fight by ramming their heads until one or the other is killed.  There are tales of a stoneborn king who fought countless battles on the back of a dwarven muffton. This legend gave rise to a tradition among certain clans, in which upon reaching puberty each stoneborn would be given a baby muffton.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_DwarvenMuffton.description>Гномий муффтон — овцеподобное травоядное, известное тёплой коричневой шерстью и гигантскими рогами. Стада часто можно видеть прыгающими по холодным северным горам, где они живут большую часть года. Гордые и с огненным нравом, самцы склонны драться, тараня головами, пока один из них не погибнет. Есть рассказы о короле каменорождённых, который вёл бесчисленные битвы верхом на гномьем муффтоне. Эта легенда породила традицию среди некоторых кланов, в которой по достижении половой зрелости каждому каменорождённому давали детёныша муффтона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_DwarvenMuffton.description>
+	<!-- EN: dwarven muffton -->
+	<DA_DwarvenMuffton.label>гномий муффтон</DA_DwarvenMuffton.label>
+	<!-- EN: head -->
+	<DA_DwarvenMuffton.tools.head.label>голова</DA_DwarvenMuffton.tools.head.label>
+	<!-- EN: left hoof -->
+	<DA_DwarvenMuffton.tools.left_hoof.label>левое копыто</DA_DwarvenMuffton.tools.left_hoof.label>
+	<!-- EN: hoof -->
+	<DA_DwarvenMuffton.tools.left_hoof.labelNoLocation>копыто</DA_DwarvenMuffton.tools.left_hoof.labelNoLocation>
+	<!-- EN: right hoof -->
+	<DA_DwarvenMuffton.tools.right_hoof.label>правое копыто</DA_DwarvenMuffton.tools.right_hoof.label>
+	<!-- EN: hoof -->
+	<DA_DwarvenMuffton.tools.right_hoof.labelNoLocation>копыто</DA_DwarvenMuffton.tools.right_hoof.labelNoLocation>
+	<!-- EN: Large pearl-like outgrowths formed out of polished chitin, extracted from the claw of a fully grown leviathan. Quite the valuable trophy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_EmperorPearls.description>Крупные жемчугоподобные наросты из полированного хитина, извлечённые из клешни полностью взрослого левиафана. Довольно ценный трофей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_EmperorPearls.description>
+	<!-- EN: emperor pearls -->
+	<DA_EmperorPearls.label>императорские жемчужины</DA_EmperorPearls.label>
+	<!-- EN: Fermenting muffton milk that needs to be stirred regularly in order to produce karhan.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_FermentingMufftonMilk.description>Ферментируемое молоко муффтона, которое нужно регулярно помешивать, чтобы получить кархан.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_FermentingMufftonMilk.description>
+	<!-- EN: fermenting muffton milk -->
+	<DA_FermentingMufftonMilk.label>ферментируемое молоко муффтона</DA_FermentingMufftonMilk.label>
+	<!-- EN: blue feathers -->
+	<DA_Filth_BlueFeathers.label>синие перья</DA_Filth_BlueFeathers.label>
+	<!-- EN: gnawed bones -->
+	<DA_Filth_GnawedBones.label>обгрызенные кости</DA_Filth_GnawedBones.label>
+	<!-- EN: shattered obsidian scales -->
+	<DA_Filth_ObsidianScales.label>разбитая обсидиановая чешуя</DA_Filth_ObsidianScales.label>
+	<!-- EN: The larval stage of giant snaptoad. Their spongy flesh tastes of mud and little else, but is nevertheless considered a delicacy in some cultures.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Fish_SnappingTadpole.description>Личиночная стадия гигантской щёлкающей жабы. Их губчатое мясо на вкус как грязь и почти ничего больше, но в некоторых культурах его тем не менее считают деликатесом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Fish_SnappingTadpole.description>
+	<!-- EN: snapping tadpole -->
+	<DA_Fish_SnappingTadpole.label>щёлкающий головастик</DA_Fish_SnappingTadpole.label>
+	<!-- EN: A strange creature combining the features of a feline and that of an owl. The nimble predator referred only as owlcats can be commonly found hunting and nesting in the woodlands. Their long elegant wings are vestigial and primarly serve in the mating season, in order to attract new partners or to scare off predators by appearing bigger than they are.  Some hunters have taken a liking to owlcats for their ability to quickly track and hunt rodents.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_ForestOwlcat.description>Странное существо, объединяющее черты кошачьего и совы. Ловкого хищника, называемого только сово-кошками, обычно можно встретить охотящимся и гнездящимся в лесах. Их длинные элегантные крылья рудиментарны и в основном служат в сезон спаривания, чтобы привлекать новых партнёров или отпугивать хищников, выглядя больше, чем они есть. Некоторые охотники полюбили сово-кошек за их способность быстро отслеживать и охотиться на грызунов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_ForestOwlcat.description>
+	<!-- EN: forest owlcat -->
+	<DA_ForestOwlcat.label>лесная сово-кошка</DA_ForestOwlcat.label>
+	<!-- EN: beak -->
+	<DA_ForestOwlcat.tools.beak.label>клюв</DA_ForestOwlcat.tools.beak.label>
+	<!-- EN: head -->
+	<DA_ForestOwlcat.tools.head.label>голова</DA_ForestOwlcat.tools.head.label>
+	<!-- EN: left claw -->
+	<DA_ForestOwlcat.tools.left_claw.label>левый коготь</DA_ForestOwlcat.tools.left_claw.label>
+	<!-- EN: claw -->
+	<DA_ForestOwlcat.tools.left_claw.labelNoLocation>коготь</DA_ForestOwlcat.tools.left_claw.labelNoLocation>
+	<!-- EN: right claw -->
+	<DA_ForestOwlcat.tools.right_claw.label>правый коготь</DA_ForestOwlcat.tools.right_claw.label>
+	<!-- EN: claw -->
+	<DA_ForestOwlcat.tools.right_claw.labelNoLocation>коготь</DA_ForestOwlcat.tools.right_claw.labelNoLocation>
+	<!-- EN: A large troll burrow that runs deep underground. Growling and scratching can be heard from within. This one is freshly dug.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_FreshTrollBurrow.description>Большая нора тролля, уходящая глубоко под землю. Изнутри слышны рычание и царапанье. Эта вырыта недавно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_FreshTrollBurrow.description>
+	<!-- EN: troll burrow -->
+	<DA_FreshTrollBurrow.label>нора тролля</DA_FreshTrollBurrow.label>
+	<!-- EN: A giant and robust bone that came from a large creature. Commonly used for armors and weapons because of its durability.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_GiantBone.description>Гигантская и прочная кость от крупного существа. Из-за долговечности обычно используется для брони и оружия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_GiantBone.description>
+	<!-- EN: giant bone -->
+	<DA_GiantBone.label>гигантская кость</DA_GiantBone.label>
+	<!-- EN: Skeletal remains covered with teeth dents. Often signifying the presence of a nearby troll nest.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_GnawedBones.description>Скелетные останки, покрытые вмятинами от зубов. Часто указывают на присутствие поблизости гнезда тролля.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_GnawedBones.description>
+	<!-- EN: gnawed remains -->
+	<DA_GnawedBones.label>обгрызенные останки</DA_GnawedBones.label>
+	<!-- EN: Skeletal remains covered with teeth dents. Untouched valuables can be spotted amidst the bones.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_GnawedBonesLoot.description>Скелетные останки, покрытые вмятинами от зубов. Среди костей можно заметить нетронутые ценности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_GnawedBonesLoot.description>
+	<!-- EN: gnawed remains -->
+	<DA_GnawedBonesLoot.label>обгрызенные останки</DA_GnawedBonesLoot.label>
+	<!-- EN: Crates and barrels covered with teeth dents. Remnants of a caravan unlucky enough to pass through troll infested territory. Untouched valuables may still be inside.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_GnawedBonesLostShipment.description>Ящики и бочки, покрытые вмятинами от зубов. Остатки каравана, которому не повезло пройти через территорию, заражённую троллями. Внутри ещё могут быть нетронутые ценности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_GnawedBonesLostShipment.description>
+	<!-- EN: lost shipment -->
+	<DA_GnawedBonesLostShipment.label>потерянный груз</DA_GnawedBonesLostShipment.label>
+	<!-- EN: Drog carcasses covered with teeth dents. Their bones could still be valuable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_GnawedBones_Drogs.description>Туши дрогов, покрытые вмятинами от зубов. Их кости всё ещё могут быть ценными.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_GnawedBones_Drogs.description>
+	<!-- EN: gnawed drog remains -->
+	<DA_GnawedBones_Drogs.label>обгрызенные останки дрога</DA_GnawedBones_Drogs.label>
+	<!-- EN: Tales are told of a gleaming giant gilding the very earth it walks upon, making a king out of the poorest serf with the treasure left in its wake. Many such myths surround the fabled goldilox, a legendary beast who roams the world. While peaceful by nature, goldilox is a fierce defender, trampling any who incur its wrath beneath golden hooves.  The few who ever managed to tame the beast were rewarded with a rich and creamy milk, and its glistening wool rumored to be made out of genuine gold.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Goldilox.description>Рассказывают о сверкающем гиганте, позолочивающем саму землю, по которой он идёт, превращая самого бедного крепостного в короля сокровищем, оставленным в его следе. Многие такие мифы окружают легендарного голдилокса,легендарного легендарного зверя, бродящего по миру. Хотя по природе мирный, голдилокс — яростный защитник, топча золотыми копытами любого, кто навлечёт его гнев. Немногие когда-либо сумевшие приручить зверя были вознаграждены богатым и сливочным молоком, а его сверкающая шерсть, по слухам, сделана из настоящего золота.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Goldilox.description>
+	<!-- EN: goldilox -->
+	<DA_Goldilox.label>голдилокс</DA_Goldilox.label>
+	<!-- EN: head -->
+	<DA_Goldilox.tools.head.label>голова</DA_Goldilox.tools.head.label>
+	<!-- EN: horn -->
+	<DA_Goldilox.tools.horn.label>рог</DA_Goldilox.tools.horn.label>
+	<!-- EN: The twisted horn of a goldilox. A valuable and durable trophy which can be wielded as a deadly weapon.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_GoldiloxHorn.description>Скрученный рог голдилокса. Ценный и прочный трофей, который можно использовать как смертельное оружие.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_GoldiloxHorn.description>
+	<!-- EN: goldilox horn -->
+	<DA_GoldiloxHorn.label>рог голдилокса</DA_GoldiloxHorn.label>
+	<!-- EN: base -->
+	<DA_GoldiloxHorn.tools.base.label>основание</DA_GoldiloxHorn.tools.base.label>
+	<!-- EN: point -->
+	<DA_GoldiloxHorn.tools.point.label>остриё</DA_GoldiloxHorn.tools.point.label>
+	<!-- EN: The many large fangs extrated from the maw of a great bearded patriarch. While quite the valuable trophy on itself, they can be shaped into something more.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_GreatTrollFangs.description>Многочисленные большие клыки, извлечённые из пасти великого бородатого патриарха. Хотя сами по себе они довольно ценный трофей, из них можно сформировать что-то большее.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_GreatTrollFangs.description>
+	<!-- EN: great troll fangs -->
+	<DA_GreatTrollFangs.label>великие клыки тролля</DA_GreatTrollFangs.label>
+	<!-- EN: Rock troll sighted -->
+	<DA_HibernatingRockTroll.comps.CompEmergingAnimal.earlyEmergeLetterLabel>Замечен каменный тролль</DA_HibernatingRockTroll.comps.CompEmergingAnimal.earlyEmergeLetterLabel>
+	<!-- EN: A large quake occured and a rock troll emerged ! Stories of the beast are told from far and wide. Walls of stone turned into rubble and entire villages ravaged by its wrath. Taking it down will be no small feat. -->
+	<DA_HibernatingRockTroll.comps.CompEmergingAnimal.earlyEmergeLetterText>Произошло крупное землетрясение, и появился каменный тролль! О звере рассказывают истории отовсюду. Каменные стены превращались в руины, а целые деревни были разорены его гневом. Свалить его будет немалым подвигом.</DA_HibernatingRockTroll.comps.CompEmergingAnimal.earlyEmergeLetterText>
+	<!-- EN: Strange stone formation -->
+	<DA_HibernatingRockTroll.comps.CompProximityLetter.letterLabel>Странное каменное образование</DA_HibernatingRockTroll.comps.CompProximityLetter.letterLabel>
+	<!-- EN: {PAWN_nameDef} has noticed a seemingly large chunk of stone emerging from the earth. Valuable minerals could be found within.  A small thumping can be heard from beneath. -->
+	<DA_HibernatingRockTroll.comps.CompProximityLetter.letterText>{PAWN_nameDef} заметил, похоже, большой кусок камня, выступающий из земли. Внутри могут быть ценные минералы. Снизу слышен приглушённый стук.</DA_HibernatingRockTroll.comps.CompProximityLetter.letterText>
+	<!-- EN: A large jagged rock formation.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_HibernatingRockTroll.description>Большое зазубренное каменное образование.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_HibernatingRockTroll.description>
+	<!-- EN: strange stone formation -->
+	<DA_HibernatingRockTroll.label>странное каменное образование</DA_HibernatingRockTroll.label>
+	<!-- EN: Nearly the size of a bear, the imperial redhound is the largest dog breed in the world. Trained to protect and serve kings, they are seen as pure and noble with an undying loyalty, even capable of overpowering the fiercest of men with their prodigious strength.  Redhounds are clever beasts, and their intelligence is known throughout the lands, as they are capable of following even the most complex of orders. With only a few sanctioned kennel-masters allowed to breed them, it makes them a rare sight outside of a noble court.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_ImperialRedhound.description>Почти размером с медведя, имперская красная гончая — крупнейшая порода собак в мире. Обученные защищать и служить королям, их считают чистыми и благородными с неумирающей верностью, даже способными одолеть самых свирепых мужчин своей исполинской силой. Красные гончие — умные звери, и их интеллект известен по всем землям, поскольку они способны следовать даже самым сложным приказам. Поскольку разводить их разрешено лишь нескольким санкционированным собачьим мастерам, это делает их редким зрелищем вне благородного двора.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_ImperialRedhound.description>
+	<!-- EN: imperial redhound -->
+	<DA_ImperialRedhound.label>имперская красная гончая</DA_ImperialRedhound.label>
+	<!-- EN: head -->
+	<DA_ImperialRedhound.tools.head.label>голова</DA_ImperialRedhound.tools.head.label>
+	<!-- EN: left claw -->
+	<DA_ImperialRedhound.tools.left_claw.label>левый коготь</DA_ImperialRedhound.tools.left_claw.label>
+	<!-- EN: claw -->
+	<DA_ImperialRedhound.tools.left_claw.labelNoLocation>коготь</DA_ImperialRedhound.tools.left_claw.labelNoLocation>
+	<!-- EN: maw -->
+	<DA_ImperialRedhound.tools.maw.label>пасть</DA_ImperialRedhound.tools.maw.label>
+	<!-- EN: right claw -->
+	<DA_ImperialRedhound.tools.right_claw.label>правый коготь</DA_ImperialRedhound.tools.right_claw.label>
+	<!-- EN: claw -->
+	<DA_ImperialRedhound.tools.right_claw.labelNoLocation>коготь</DA_ImperialRedhound.tools.right_claw.labelNoLocation>
+	<!-- EN: A large beetle covered in iron-like carapace. Fearful and reclusive, these peculiar insectoids burrow into ore deposits to give birth, where their young can stay safe and absorb the minerals necessary for formation of their metallic shells.  Experienced quarry overseers often hire hunters to track ironcasket beetle nests, as their shells can be extracted for a hassle-free source of iron.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_IroncasketBeetle.description>Большой жук, покрытый железоподобным панцирем. Пугливые и скрытные, эти своеобразные насекомоподобные закапываются в рудные залежи, чтобы родить, где их молодняк может оставаться в безопасности и поглощать минералы, необходимые для формирования их металлических панцирей. Опытные надзиратели карьеров часто нанимают охотников, чтобы отслеживать гнезда железношкафных жуков, поскольку их панцири можно извлекать как лёгкий источник железа.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_IroncasketBeetle.description>
+	<!-- EN: ironcasket beetle -->
+	<DA_IroncasketBeetle.label>железношкафный жук</DA_IroncasketBeetle.label>
+	<!-- EN: head -->
+	<DA_IroncasketBeetle.tools.head.label>голова</DA_IroncasketBeetle.tools.head.label>
+	<!-- EN: mandibles -->
+	<DA_IroncasketBeetle.tools.mandibles.label>мандибулы</DA_IroncasketBeetle.tools.mandibles.label>
+	<!-- EN: A large nocturnal bat-like creature who lives in the arid wastes of the world. They primarily feed on blood, which they suck off sleeping animals when twilight descends on the cold dunes.  While weaker and smaller than a wolf, the karabal makes up for its size with its bite, injecting an anti-coagulant venom that greatly increases the threat of blood loss.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Karabal.description>Крупное ночное летучее существо, обитающее в сухих пустошах мира. Они в основном питаются кровью, которую сосут у спящих животных, когда сумерки опускаются на холодные дюны. Хотя слабее и меньше волка, карабал компенсирует размер укусом, впрыскивая антикоагулянтный яд, сильно повышающий угрозу кровопотери.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Karabal.description>
+	<!-- EN: karabal -->
+	<DA_Karabal.label>карабал</DA_Karabal.label>
+	<!-- EN: bleedfangs -->
+	<DA_Karabal.tools.bleedfangs.label>кровоточащие клыки</DA_Karabal.tools.bleedfangs.label>
+	<!-- EN: bloodsucker -->
+	<DA_Karabal.tools.bloodsucker.label>кровосос</DA_Karabal.tools.bloodsucker.label>
+	<!-- EN: head -->
+	<DA_Karabal.tools.head.label>голова</DA_Karabal.tools.head.label>
+	<!-- EN: left claw -->
+	<DA_Karabal.tools.left_claw.label>левый коготь</DA_Karabal.tools.left_claw.label>
+	<!-- EN: claw -->
+	<DA_Karabal.tools.left_claw.labelNoLocation>коготь</DA_Karabal.tools.left_claw.labelNoLocation>
+	<!-- EN: right claw -->
+	<DA_Karabal.tools.right_claw.label>правый коготь</DA_Karabal.tools.right_claw.label>
+	<!-- EN: claw -->
+	<DA_Karabal.tools.right_claw.labelNoLocation>коготь</DA_Karabal.tools.right_claw.labelNoLocation>
+	<!-- EN: Muffton milk which has been stirred and fermented for a extended duration. While not as alcoholic as other beverages excessive consumption can lead to alcohol blackouts and, over time, addiction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Karhan.description>Молоко муффтона, которое помешивали и ферментировали в течение длительного времени. Хотя оно не так алкогольно, как другие напитки, чрезмерное употребление может привести к алкогольным провалам памяти и, со временем, к зависимости.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Karhan.description>
+	<!-- EN: Drink {0} -->
+	<DA_Karhan.ingestible.ingestCommandString>Выпить {0}</DA_Karhan.ingestible.ingestCommandString>
+	<!-- EN: Drinking {0}. -->
+	<DA_Karhan.ingestible.ingestReportString>Пьёт {0}.</DA_Karhan.ingestible.ingestReportString>
+	<!-- EN: karhan -->
+	<DA_Karhan.label>кархан</DA_Karhan.label>
+	<!-- EN: A set of valuable antlers belonging to a larpah. Some tribes use the marrow found inside the bone to concoct a precious mixture.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_LarpahAntlers.description>Набор ценных рогов ларпаха. Некоторые племена используют костный мозг внутри кости, чтобы приготовить драгоценную смесь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_LarpahAntlers.description>
+	<!-- EN: larpah antlers -->
+	<DA_LarpahAntlers.label>рога ларпаха</DA_LarpahAntlers.label>
+	<!-- EN: A trophy marking the victory over a red-horned larpah. The warm and durable leather of the larpah makes for the perfect rug, but beware of its antlers.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_LarpahRug.description>Трофей, знаменующий победу над краснорогим ларпахом. Тёплая и прочная кожа ларпаха делает идеальный ковёр, но берегитесь его рогов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_LarpahRug.description>
+	<!-- EN: red-horned larpah rug (1x1) -->
+	<DA_LarpahRug.label>ковёр из краснорогого ларпаха (1x1)</DA_LarpahRug.label>
+	<!-- EN: A trophy marking the victory over a red-horned larpah. The warm and durable leather of the larpah makes for the perfect rug, but beware of its antlers.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_LarpahRugB.description>Трофей, знаменующий победу над краснорогим ларпахом. Тёплая и прочная кожа ларпаха делает идеальный ковёр, но берегитесь его рогов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_LarpahRugB.description>
+	<!-- EN: white red-horned larpah rug (1x1) -->
+	<DA_LarpahRugB.label>ковёр из белого краснорогого ларпаха (1x1)</DA_LarpahRugB.label>
+	<!-- EN: The spongy green hide of a barogoth. While good at regulating temperature in hot and humid climates, it does not protect much.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Leather_Barog.description>Губчатая зелёная шкура барогота. Хотя хорошо регулирует температуру в жарком и влажном климате, мало защищает.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Leather_Barog.description>
+	<!-- EN: spongy hide -->
+	<DA_Leather_Barog.label>губчатая шкура</DA_Leather_Barog.label>
+	<!-- EN: The dense red leather from a baskar. Quite durable and provides exceptional protection against heat.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Leather_Baskar.description>Плотная красная кожа баскара. Довольно прочная и даёт исключительную защиту от жара.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Leather_Baskar.description>
+	<!-- EN: baskar redskin -->
+	<DA_Leather_Baskar.label>красная кожа баскара</DA_Leather_Baskar.label>
+	<!-- EN: A thin pelt covered in numerous blue feathers. Incredibly hard by nature, they however shatter quite easily against blunt shocks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Leather_Crestel.description>Тонкая шкура, покрытая многочисленными синими перьями. Они невероятно твёрды от природы, но довольно легко раскалываются от тупых ударов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Leather_Crestel.description>
+	<!-- EN: crestel stonefeather -->
+	<DA_Leather_Crestel.label>каменное перо крестела</DA_Leather_Crestel.label>
+	<!-- EN: Heavy pelt of a drog. Very insulating and durable. Often used by northern clans to keep themselves warm during the harshest of winters.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Leather_Drog.description>Тяжёлая шкура дрога. Очень теплоизолирующая и прочная. Часто используется северными кланами, чтобы согреваться в самые суровые зимы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Leather_Drog.description>
+	<!-- EN: drogpelt -->
+	<DA_Leather_Drog.label>шкура дрога</DA_Leather_Drog.label>
+	<!-- EN: The purpley leather of a karabal. Good at temperature regulation..  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Leather_Karabal.description>Фиолетовая кожа карабала. Хороша для регуляции температуры.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Leather_Karabal.description>
+	<!-- EN: karabal leather -->
+	<DA_Leather_Karabal.label>кожа карабала</DA_Leather_Karabal.label>
+	<!-- EN: The soft yet robust white pelt of a red-horned larpah. Used for the highest-craft for its insulation and strength.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Leather_Larpah.description>Мягкая, но прочная шкура краснорогого ларпаха. Используется для высших изделий из-за своей теплоизоляции и прочности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Leather_Larpah.description>
+	<!-- EN: larpah whitefur -->
+	<DA_Leather_Larpah.label>белый мех ларпаха</DA_Leather_Larpah.label>
+	<!-- EN: The incredibly heavy and durable pelt of a rock troll. It is as hard as a chainmail and requires tremendous work to shape.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Leather_RockTroll.description>Невероятно тяжёлая и прочная шкура каменного тролля. Она твёрда как кольчуга и требует огромной работы для обработки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Leather_RockTroll.description>
+	<!-- EN: hardened pelt -->
+	<DA_Leather_RockTroll.label>закалённая шкура</DA_Leather_RockTroll.label>
+	<!-- EN: Bright sheets of a silvery mole. It is delicate, but luxurious.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Leather_SilverMole.description>Яркие листы серебристого крота. Они нежные, но роскошные.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Leather_SilverMole.description>
+	<!-- EN: silverfur -->
+	<DA_Leather_SilverMole.label>серебряный мех</DA_Leather_SilverMole.label>
+	<!-- EN: The warty hide of a giant snaptoad. Tough and well-insulating, but very ugly.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Leather_Snaptoad.description>Бородавчатая шкура гигантской щёлкающей жабы. Прочная и хорошо теплоизолирующая, но очень уродливая.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Leather_Snaptoad.description>
+	<!-- EN: warty hide -->
+	<DA_Leather_Snaptoad.label>бородавчатая шкура</DA_Leather_Snaptoad.label>
+	<!-- EN: The strong pelt of a troll. Very weak to fire but exceptionally durable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Leather_Troll.description>Прочная шкура тролля. Очень слаба к огню, но исключительно прочна.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Leather_Troll.description>
+	<!-- EN: trollpelt -->
+	<DA_Leather_Troll.label>шкура тролля</DA_Leather_Troll.label>
+	<!-- EN: The rigid blue chitin of a leviathan crab. While incredibly hard on itself, it can be softened and used as a substitute to leather by boiling it long enough.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_LeviathanChitin.description>Жёсткий синий хитин краба-левиафана. Хотя сам по себе невероятно твёрдый, его можно смягчить и использовать как заменитель кожи, достаточно долго его варя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_LeviathanChitin.description>
+	<!-- EN: leviathan hardchitin -->
+	<DA_LeviathanChitin.label>твёрдый хитин левиафана</DA_LeviathanChitin.label>
+	<!-- EN: A giant crustacean who lives most of its life under the cold blanket of the sea. When the tide is low, leviathans may wander inland to prey on the unfortunate using their massive claw.  Some courageous fishermen have made a habit out of hunting for leviathan juveniles, as their flesh can last a long time without spoiling away.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_LeviathanCrab.description>Гигантское ракообразное, большую часть жизни живущее под холодным одеялом моря. При низком отливе левиафаны могут забредать вглубь суши охотиться на несчастных своей массивной клешнёй. Некоторые смелые рыбаки взяли привычку охотиться на молодых левиафанов, поскольку их мясо может долго не портиться.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_LeviathanCrab.description>
+	<!-- EN: leviathan -->
+	<DA_LeviathanCrab.label>левиафан</DA_LeviathanCrab.label>
+	<!-- EN: giant claw -->
+	<DA_LeviathanCrab.tools.giant_claw.label>гигантская клешня</DA_LeviathanCrab.tools.giant_claw.label>
+	<!-- EN: claw -->
+	<DA_LeviathanCrab.tools.giant_claw.labelNoLocation>коготь</DA_LeviathanCrab.tools.giant_claw.labelNoLocation>
+	<!-- EN: head -->
+	<DA_LeviathanCrab.tools.head.label>голова</DA_LeviathanCrab.tools.head.label>
+	<!-- EN: right claw -->
+	<DA_LeviathanCrab.tools.right_claw.label>правый коготь</DA_LeviathanCrab.tools.right_claw.label>
+	<!-- EN: claw -->
+	<DA_LeviathanCrab.tools.right_claw.labelNoLocation>коготь</DA_LeviathanCrab.tools.right_claw.labelNoLocation>
+	<!-- EN: Raw stripes of meat from a leviathan crab.  Shattering their dense shell to extract the meat is a long and tedious process, what comes of it is a salty and pale looking meat. Takes a long time to rot.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_LeviathanStripes.description>Сырые полосы мяса краба-левиафана. Разбивать их плотный панцирь, чтобы извлечь мясо, — долгий и утомительный процесс, а результат — солёное и бледно выглядящее мясо. Долго гниёт.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_LeviathanStripes.description>
+	<!-- EN: leviathan whitestripe -->
+	<DA_LeviathanStripes.label>полосы левиафана</DA_LeviathanStripes.label>
+	<!-- EN: A sharp-tasting wheel of soft cheese, created by a special process of purposely curdling goldilox milk. Its golden rind and soft core which melts in the mouth it is a cheese fit for kings, as well as a versatile ingredient in meals.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_MealGoldfortCheese.description>Острый на вкус круг мягкого сыра, созданный особым процессом намеренного свёртывания молока голдилокса. С его золотистой коркой и мягкой сердцевиной, тающей во рту, это сыр, достойный королей, а также универсальный ингредиент в блюдах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_MealGoldfortCheese.description>
+	<!-- EN: goldfort cheese -->
+	<DA_MealGoldfortCheese.label>сыр голдфорт</DA_MealGoldfortCheese.label>
+	<!-- EN: A sharp-tasting wheel of cheese, created by a special process of purposely curdling animal milk. It makes for both a tasty treat on its own, as well as a versatile ingredient in meals.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_MealMufftonCheese.description>Острый на вкус круг сыра, созданный особым процессом намеренного свёртывания животного молока. Он хорош и сам по себе как вкусное лакомство, и как универсальный ингредиент в блюдах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_MealMufftonCheese.description>
+	<!-- EN: muffton cheese -->
+	<DA_MealMufftonCheese.label>сыр из муффтона</DA_MealMufftonCheese.label>
+	<!-- EN: Wild ironcasket beetle -->
+	<DA_MineableIronBeetle.comps.CompEmergingAnimal.earlyEmergeLetterLabel>Дикий железношкафный жук</DA_MineableIronBeetle.comps.CompEmergingAnimal.earlyEmergeLetterLabel>
+	<!-- EN: One of the ore deposit started to move frenetically. It appears that it was infested by a ironcasket beetle. The confused insectoid is now fleeing in panic. -->
+	<DA_MineableIronBeetle.comps.CompEmergingAnimal.earlyEmergeLetterText>Одно из рудных месторождений начало неистово двигаться. Похоже, оно было заражено железношкафным жуком. Смущённый насекомоподобный теперь в панике убегает.</DA_MineableIronBeetle.comps.CompEmergingAnimal.earlyEmergeLetterText>
+	<!-- EN: Rock containing bits of iron.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_MineableIronBeetle.description>Порода, содержащая кусочки железа.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_MineableIronBeetle.description>
+	<!-- EN: iron ore -->
+	<DA_MineableIronBeetle.label>железная руда</DA_MineableIronBeetle.label>
+	<!-- EN: The strong and pungent milk of a dwarven muffton. It is rather acidic and leaves a sour aftertaste if eaten raw, fortunately it loose most of its acidity when cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_MufftonMilk.description>Сильное и резкое молоко гномьего муффтона. Оно довольно кислое и оставляет кислое послевкусие, если есть сырым; к счастью, оно теряет большую часть кислотности при приготовлении.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_MufftonMilk.description>
+	<!-- EN: muffton milk -->
+	<DA_MufftonMilk.label>молоко муффтона</DA_MufftonMilk.label>
+	<!-- EN: The colossal northern cousin of the wild boar. The drog is a gigantic dendrovore that roams the colder regions of the world where it can be seen tearing down trees to feed on with it's massive tusks. Territorial by nature, it will not hesitate to crush anything that earns its ire.  Despite its impressive size and strength, the drog is often hunted for it's thick fur and valuable tusks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_NorthernDrog.description>Колоссальный северный кузен дикого кабана. Дрог — гигантский древогрыз, бродящий по более холодным регионам мира, где его можно видеть срывающим деревья массивными клыками, чтобы ими питаться. Территориальный по природе, он не задумается раздавить всё, что вызовет его гнев. Несмотря на впечатляющие размер и силу, дрога часто охотят ради его густого меха и ценных клыков.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_NorthernDrog.description>
+	<!-- EN: northern drog -->
+	<DA_NorthernDrog.label>северный дрог</DA_NorthernDrog.label>
+	<!-- EN: head -->
+	<DA_NorthernDrog.tools.head.label>голова</DA_NorthernDrog.tools.head.label>
+	<!-- EN: tusk -->
+	<DA_NorthernDrog.tools.tusk.label>клык</DA_NorthernDrog.tools.tusk.label>
+	<!-- EN: A large gland extracted from a Crestel. It oozes a thick and potent venom capable of completely paralysing the muscles and nerves.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_PetrifyingGland.description>Большая железа, извлечённая у крестела. Она сочится густым и мощным ядом, способным полностью парализовать мышцы и нервы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_PetrifyingGland.description>
+	<!-- EN: petrifying gland -->
+	<DA_PetrifyingGland.label>окаменяющая железа</DA_PetrifyingGland.label>
+	<!-- EN: The buzzing pest of the marshy groves. The phrak is a mosquito-like insectoid that hunts using its large rostrum. While not particularly armored, it makes up for with its agility and quick reflexes, outmaneuvering even the most trained of fighters. They spread by laying numerous eggs in bodies of water, making swamps a perfect habitat for them.  Phraks can use a special organ near their abdomen to shoot a volley of toxic barbpikes in order to quickly take out hostile threats from afar.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Phrak.description>Жужжащий вредитель болотистых рощ. Фрак — комароподобный насекомоподобный, охотящийся своим большим хоботком. Хотя не особо бронированный, он компенсирует ловкостью и быстрыми рефлексами, переманёврывая даже самых обученных бойцов. Они распространяются, откладывая многочисленные яйца в водоёмы, что делает болота идеальной средой обитания для них. Фраки могут использовать особый орган у брюшка, чтобы выстрелить залп токсичных колючих шипов и быстро устранить враждебные угрозы издалека.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Phrak.description>
+	<!-- EN: phrak -->
+	<DA_Phrak.label>фрак</DA_Phrak.label>
+	<!-- EN: head -->
+	<DA_Phrak.tools.head.label>голова</DA_Phrak.tools.head.label>
+	<!-- EN: mandibles -->
+	<DA_Phrak.tools.mandibles.label>мандибулы</DA_Phrak.tools.mandibles.label>
+	<!-- EN: rostrum -->
+	<DA_Phrak.tools.rostrum.label>хоботок</DA_Phrak.tools.rostrum.label>
+	<!-- EN: A large avian often seen striding amidst the dunes. The pilgrims were given their name after their long migration periods which can last months as they travel from one desert to the next.  Pilgrims are often domesticated by the southern tribes to serve as mounts and for their eggs which provides nutrition in the harsh desert conditions.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Pilgrim.description>Крупная птица, часто видимая шагающей среди дюн. Пилигримы получили своё имя после долгих периодов миграции, которые могут длиться месяцами, когда они путешествуют от одной пустыни к другой. Пилигримов часто приручают южные племена, чтобы служить ездовыми животными и ради их яиц, дающих питание в суровых пустынных условиях.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Pilgrim.description>
+	<!-- EN: pilgrim -->
+	<DA_Pilgrim.label>пилигрим</DA_Pilgrim.label>
+	<!-- EN: beak -->
+	<DA_Pilgrim.tools.beak.label>клюв</DA_Pilgrim.tools.beak.label>
+	<!-- EN: claws -->
+	<DA_Pilgrim.tools.claws.label>когти</DA_Pilgrim.tools.claws.label>
+	<!-- EN: head -->
+	<DA_Pilgrim.tools.head.label>голова</DA_Pilgrim.tools.head.label>
+	<!-- EN: A droplet of red ink extracted from the venom gland of a black scribe, often consumed by pouring it on an eye. While dangerous, it procures a feeling of euphoria in small doses.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_RedTear.description>Капля красных чернил, извлечённая из ядовитой железы чёрного писца, часто употребляется вливанием в глаз. Хотя опасна, в малых дозах она даёт чувство эйфории.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_RedTear.description>
+	<!-- EN: Pour {0} -->
+	<DA_RedTear.ingestible.ingestCommandString>Влить {0}</DA_RedTear.ingestible.ingestCommandString>
+	<!-- EN: Pouring {0}. -->
+	<DA_RedTear.ingestible.ingestReportString>Вливает {0}.</DA_RedTear.ingestible.ingestReportString>
+	<!-- EN: red tear -->
+	<DA_RedTear.label>красная слеза</DA_RedTear.label>
+	<!-- EN: An elusive and deceitful creature, the red-horned larpah is a large leporidae with tall brown antlers protruding from it's head. While it may look gentle, larpah's apperence belies its predatory, fierce nature. As they grow older, a thick layer of dried blood from past battles coats their horns, earning them the moniker of "red-horned".  Deadly and tough for its size, its aggressiveness rarely discourages hunters from trying their luck at slaying the beast for its durable pelt and valuable antlers, which can be turned into a powerful mixture.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_RedhornedLarpah.description>Неуловимое и обманчивое существо, краснорогий ларпах — крупный зайцеобразный с высокими коричневыми рогами, торчащими из его головы. Хотя может выглядеть кротким, внешность ларпаха обманывает насчёт его хищной, яростной природы. С возрастом толстый слой засохшей крови от прошлых битв покрывает их рога, что даёт им прозвище «краснорогий». Смертельный и крепкий для своего размера, его агрессивность редко отбивает у охотников охоту попытать удачу, убив зверя ради прочной шкуры и ценных рогов, из которых можно сделать мощную смесь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_RedhornedLarpah.description>
+	<!-- EN: red-horned larpah -->
+	<DA_RedhornedLarpah.label>краснорогий ларпах</DA_RedhornedLarpah.label>
+	<!-- EN: horn -->
+	<DA_RedhornedLarpah.tools.horn.label>рог</DA_RedhornedLarpah.tools.horn.label>
+	<!-- EN: The rich and creamy milk of a goldilox. While it taste better raw, it still maintain some of its flavors when cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_RegalMilk.description>Богатое и сливочное молоко голдилокса. Хотя на вкус сырым оно лучше, при приготовлении оно всё ещё сохраняет часть своих вкусов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_RegalMilk.description>
+	<!-- EN: regal milk -->
+	<DA_RegalMilk.label>царственное молоко</DA_RegalMilk.label>
+	<!-- EN: The rock troll is a colossal, eyeless creature often found living in caves and underground chasms. Much more reclusive than its northern cousins, the rock troll will only surface from its underground lair when provoked.  Lacking regenerative abilities, the rock troll makes up for it through a strange process known as self-petrification. Any open wound will almost immediately be closed by ultra-fast blood clotting that ossifies soon after, creating dense stone-like formations that provide the beast with temporary ablative armor.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_RockTroll.description>Каменный тролль — колоссальное, безглазое существо, часто обитающее в пещерах и подземных пропастях. Намного более скрытный, чем его северные кузены, каменный тролль выйдет из своего подземного логова только будучи спровоцированным. Лишённый регенеративных способностей, каменный тролль компенсирует это странным процессом, известным как само-окаменение. Любая открытая рана почти сразу закрывается сверхбыстрым свёртыванием крови, которое вскоре окостеневает, создавая плотные каменоподобные образования, дающие зверю временную абляционную броню.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_RockTroll.description>
+	<!-- EN: rock troll -->
+	<DA_RockTroll.label>каменный тролль</DA_RockTroll.label>
+	<!-- EN: head -->
+	<DA_RockTroll.tools.head.label>голова</DA_RockTroll.tools.head.label>
+	<!-- EN: left claw -->
+	<DA_RockTroll.tools.left_claw.label>левый коготь</DA_RockTroll.tools.left_claw.label>
+	<!-- EN: right claw -->
+	<DA_RockTroll.tools.right_claw.label>правый коготь</DA_RockTroll.tools.right_claw.label>
+	<!-- EN: The petrified blood of a rock troll. Sangonite is a exceedingly hard and dense material which can be shaped into weapons and armors given the right amount of heat.  The sangonite carapace of a rock troll is often shaped by countless battles, as they fight for territory. Some even say that the mountains themselves are colossal trolls which existed ever since the first dust settled on the earth.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Sangonite.description>Окаменевшая кровь каменного тролля. Сангонит — чрезвычайно твёрдый и плотный материал, которому можно придать форму оружия и брони при достаточном нагреве. Панцирь сангонита у каменного тролля часто формируется бесчисленными битвами, когда они сражаются за территорию. Некоторые даже говорят, что сами горы — это колоссальные тролли, существующие с тех пор, как первая пыль осела на землю.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Sangonite.description>
+	<!-- EN: sangonite -->
+	<DA_Sangonite.label>сангонит</DA_Sangonite.label>
+	<!-- EN: A red mixture of bone marrow extracted from the antlers of a larpah and several herbs. It is consumed by burning the concoction and inhaling the fumes, which drastically increase one's abilities and strength.  While the powerful drug is non-addictive, it can lead to a uncontrollable frenzy.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_ScarletScent.description>Красная смесь костного мозга, извлечённого из рогов ларпаха, и нескольких трав. Её употребляют, сжигая смесь и вдыхая испарения, что резко повышает способности и силу. Хотя мощный препарат не вызывает привыкания, он может привести к неконтролируемому неистовству.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_ScarletScent.description>
+	<!-- EN: Inhale {0} -->
+	<DA_ScarletScent.ingestible.ingestCommandString>Вдохнуть {0}</DA_ScarletScent.ingestible.ingestCommandString>
+	<!-- EN: Inhaling {0}. -->
+	<DA_ScarletScent.ingestible.ingestReportString>Вдыхает {0}.</DA_ScarletScent.ingestible.ingestReportString>
+	<!-- EN: scarlet scent -->
+	<DA_ScarletScent.label>алый аромат</DA_ScarletScent.label>
+	<!-- EN: A small burrowing mammal with glistening silver fur. Elusive and skittish, the silver mole can rarely be seen outside the safety of its underground den deep in the mountains.  Many woodsmen make a habit of patrolling silver mole habitats, hoping to catch the critter while it digs for its favourite food - white truffles, rare mushrooms with sublime taste that grows under stony soils.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_SilverMole.description>Маленькое роющее млекопитающее с блестящим серебристым мехом. Неуловимый и пугливый, серебристого крота редко можно увидеть вне безопасности его подземного логова глубоко в горах. Многие лесники привычно патрулируют места обитания серебристого крота, надеясь поймать зверька, пока он роет в поисках своей любимой еды — белых трюфелей, редких грибов с возвышенным вкусом, растущих под каменистыми почвами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_SilverMole.description>
+	<!-- EN: silver mole -->
+	<DA_SilverMole.label>серебристый крот</DA_SilverMole.label>
+	<!-- EN: head -->
+	<DA_SilverMole.tools.head.label>голова</DA_SilverMole.tools.head.label>
+	<!-- EN: left claw -->
+	<DA_SilverMole.tools.left_claw.label>левый коготь</DA_SilverMole.tools.left_claw.label>
+	<!-- EN: claw -->
+	<DA_SilverMole.tools.left_claw.labelNoLocation>коготь</DA_SilverMole.tools.left_claw.labelNoLocation>
+	<!-- EN: right claw -->
+	<DA_SilverMole.tools.right_claw.label>правый коготь</DA_SilverMole.tools.right_claw.label>
+	<!-- EN: claw -->
+	<DA_SilverMole.tools.right_claw.labelNoLocation>коготь</DA_SilverMole.tools.right_claw.labelNoLocation>
+	<!-- EN: An enormous, carnivorous amphibian reigning as swamplands' apex predator. The tooth-filled maw that earned giant snaptoad its moniker can easily crush bone, and unhinge to swallow smaller prey whole after a leaping ambush from between the reeds. Its dentition, unique among contemporary amphibians, leads to speculation among scholars about whether giant snaptoad is a true toad, or an unrelated amphibian that convergently developed toad-like traits.  Giant snaptoads practice a rare form of child rearing called gastric brooding: upon fertilization, the eggs are immediately swallowed by the female and stored in a special chamber in their stomach. There, the tadpoles can safely hatch and develop, regurgitated by their parent only once they have transformed into froglets. However, in rare cases, the practice is omitted, and the tadpoles are left to fend for themselves in marshy waters.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Snaptoad.description>Огромная плотоядная амфибия, правящая как высший хищник болот. Пасть, полная зубов, которая дала гигантской щёлкающей жабе её прозвище, легко крошит кости и растягивается, чтобы проглотить мелкую добычу целиком после прыжковой засады из камышей. Её зубной ряд, уникальный среди современных амфибий, приводит учёных к предположениям, является ли гигантская щёлкающая жаба настоящей жабой или неродственной амфибией, конвергентно развившей жабоподобные черты. Гигантские щёлкающие жабы практикуют редкую форму воспитания детей, называемую желудочным вынашиванием: при оплодотворении яйца сразу проглатываются самкой и хранятся в особой камере в её желудке. Там головастики могут безопасно вылупиться и развиться, и только когда они превратятся в лягушат, родитель их отрыгивает. Однако в редких случаях эта практика опускается, и головастики остаются сами по себе на маршевых водах.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Snaptoad.description>
+	<!-- EN: giant snaptoad -->
+	<DA_Snaptoad.label>гигантская щёлкающая жаба</DA_Snaptoad.label>
+	<!-- EN: head -->
+	<DA_Snaptoad.tools.head.label>голова</DA_Snaptoad.tools.head.label>
+	<!-- EN: A cousin of the common taraal adapted to frozen climates. They wander in the frigid wastelands in search of carcasses from animals taken by the frost and snow hares for the majority of the year.  When the wind grows colder and the snow thickens, the snow taraals leave the northern ices to seek shelter in the mountains where they will hibernate.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_SnowTaraal.description>Кузен обычного тараала, адаптированный к замороженным климатам. Они бродят по ледяным пустошам в поисках падаль животных, унесённых морозом, и снежных зайцев большую часть года. Когда ветер становится холоднее, а снег гуще, снежные тараалы покидают северные льды, чтобы искать укрытие в горах, где будут впадать в спячку.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_SnowTaraal.description>
+	<!-- EN: snow taraal -->
+	<DA_SnowTaraal.label>снежный тараал</DA_SnowTaraal.label>
+	<!-- EN: beak -->
+	<DA_SnowTaraal.tools.beak.label>клюв</DA_SnowTaraal.tools.beak.label>
+	<!-- EN: head -->
+	<DA_SnowTaraal.tools.head.label>голова</DA_SnowTaraal.tools.head.label>
+	<!-- EN: left claw -->
+	<DA_SnowTaraal.tools.left_claw.label>левый коготь</DA_SnowTaraal.tools.left_claw.label>
+	<!-- EN: claw -->
+	<DA_SnowTaraal.tools.left_claw.labelNoLocation>коготь</DA_SnowTaraal.tools.left_claw.labelNoLocation>
+	<!-- EN: right claw -->
+	<DA_SnowTaraal.tools.right_claw.label>правый коготь</DA_SnowTaraal.tools.right_claw.label>
+	<!-- EN: claw -->
+	<DA_SnowTaraal.tools.right_claw.labelNoLocation>коготь</DA_SnowTaraal.tools.right_claw.labelNoLocation>
+	<!-- EN: The taraal, also known as great land owl is a huge omnivorous bird that dwells in the many forests of the world. They primarily eat fish, and can be often seen near rivers and lakes in search of their favourite prey. In its absence, the taraal will not hesitate to use its immense, bear-like strength to hunt live prey instead..  When the wind grows cold and the first snows begin, taraals leave their forests to seek shelter in the mountains where they will hibernate.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Taraal.description>Тараал, также известный как великая наземная сова, — огромная всеядная птица, обитающая во многих лесах мира. В основном они едят рыбу, и их часто можно видеть у рек и озёр в поисках любимой добычи. В её отсутствие тараал не задумается использовать свою огромную, медвежью силу, чтобы охотиться на живую добычу. Когда ветер становится холодным и начинаются первые снега, тараалы покидают свои леса, чтобы искать укрытие в горах, где будут впадать в спячку.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Taraal.description>
+	<!-- EN: taraal -->
+	<DA_Taraal.label>тараал</DA_Taraal.label>
+	<!-- EN: beak -->
+	<DA_Taraal.tools.beak.label>клюв</DA_Taraal.tools.beak.label>
+	<!-- EN: head -->
+	<DA_Taraal.tools.head.label>голова</DA_Taraal.tools.head.label>
+	<!-- EN: left claw -->
+	<DA_Taraal.tools.left_claw.label>левый коготь</DA_Taraal.tools.left_claw.label>
+	<!-- EN: claw -->
+	<DA_Taraal.tools.left_claw.labelNoLocation>коготь</DA_Taraal.tools.left_claw.labelNoLocation>
+	<!-- EN: right claw -->
+	<DA_Taraal.tools.right_claw.label>правый коготь</DA_Taraal.tools.right_claw.label>
+	<!-- EN: claw -->
+	<DA_Taraal.tools.right_claw.labelNoLocation>коготь</DA_Taraal.tools.right_claw.labelNoLocation>
+	<!-- EN: Troll burrow -->
+	<DA_TrollBurrowMutator.comps.CompProximityLetter.letterLabel>Нора тролля</DA_TrollBurrowMutator.comps.CompProximityLetter.letterLabel>
+	<!-- EN: {PAWN_nameDef} has noticed a large burrow nearby, most likely a troll nest.  Trolls are voracious predators by nature and should be avoided. -->
+	<DA_TrollBurrowMutator.comps.CompProximityLetter.letterText>{PAWN_nameDef} заметил большую нору неподалёку, скорее всего гнездо тролля. Тролли по природе прожорливые хищники, их следует избегать.</DA_TrollBurrowMutator.comps.CompProximityLetter.letterText>
+	<!-- EN: A large troll burrow that runs deep underground. Growling and scratching can be heard from within.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_TrollBurrowMutator.description>Большая нора тролля, уходящая глубоко под землю. Изнутри слышны рычание и царапанье.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_TrollBurrowMutator.description>
+	<!-- EN: troll burrow -->
+	<DA_TrollBurrowMutator.label>нора тролля</DA_TrollBurrowMutator.label>
+	<!-- EN: Raw slab of meat from a troll.  Exceptionally tender, juicy and quite nutritious, just be sure to remove the fur first.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_TrollMeat.description>Сырой кусок мяса тролля. Исключительно нежный, сочный и довольно питательный, только сначала обязательно снимите мех.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_TrollMeat.description>
+	<!-- EN: troll slab -->
+	<DA_TrollMeat.label>мясо тролля</DA_TrollMeat.label>
+	<!-- EN: A trophy marking the victory over a bearded troll. The warm and durable leather of the troll makes for the perfect rug, but beware of the teeth.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_TrollRug.description>Трофей, знаменующий победу над бородатым троллем. Тёплая и прочная кожа тролля делает идеальный ковёр, но берегитесь зубов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_TrollRug.description>
+	<!-- EN: bearded troll rug (2x2) -->
+	<DA_TrollRug.label>ковёр из бородатого тролля (2x2)</DA_TrollRug.label>
+	<!-- EN: Unfinished scarlet scent that is still in the mixing process.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_UnfinishedScarlentScent.description>Незавершённый алый аромат, всё ещё находящийся в процессе смешивания.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_UnfinishedScarlentScent.description>
+	<!-- EN: unfinished scarlet scent -->
+	<DA_UnfinishedScarlentScent.label>незавершённый алый аромат</DA_UnfinishedScarlentScent.label>
+	<!-- EN: Often growing beneath stony soil, the white truffles are a rare delicacy in high demand for their unique taste.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_WhiteTruffle.description>Часто растущие под каменистой почвой, белые трюфели — редкий деликатес, пользующийся большим спросом из-за уникального вкуса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_WhiteTruffle.description>
+	<!-- EN: white truffle -->
+	<DA_WhiteTruffle.label>белый трюфель</DA_WhiteTruffle.label>
+	<!-- EN: The crowned witchort is a rare and extremely poisonous amphibian known for its bright purple skin color. It lives most of its short life in the gloomy waters of the glowforest.  Tribes harvest its skin to prepare what is commonly known as all-seer, a potent mixture used by shamans in their rituals in order to attain transcendence.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_Witchort.description>Коронованный ведьмо-бородав — редкая и чрезвычайно ядовитая амфибия, известная ярко-фиолетовым цветом кожи. Большую часть своей короткой жизни она обитает в мрачных водах светящегося леса. Племена собирают её кожу, чтобы приготовить то, что обычно известно как всевидящий, — мощную смесь, используемую шаманами в их ритуалах для достижения трансцендентности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_Witchort.description>
+	<!-- EN: crowned witchort -->
+	<DA_Witchort.label>коронованный ведьмо-бородав</DA_Witchort.label>
+	<!-- EN: head -->
+	<DA_Witchort.tools.head.label>голова</DA_Witchort.tools.head.label>
+	<!-- EN: A bright purple skin carved from a witchort. While it is far too toxic to be used as textile, it can be brewed into a potent drug.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_WitchortSkin.description>Ярко-фиолетовая кожа, вырезанная у ведьмо-бородава. Хотя она слишком токсична для использования как ткань, из неё можно сварить мощный препарат.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_WitchortSkin.description>
+	<!-- EN: witchort skin -->
+	<DA_WitchortSkin.label>кожа ведьмо-бородава</DA_WitchortSkin.label>
+	<!-- EN: The gilded wool of a goldilox. While not particularly good for insulation or durable, it is exceptionally beautiful.  With sufficient heat, it can be melted and forged into pure gold.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_WoolGoldilox.description>Позолоченная шерсть голдилокса. Хотя не особенно хороша для теплоизоляции или прочна, она исключительно красива. При достаточном нагреве её можно расплавить и выковать в чистое золото.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_WoolGoldilox.description>
+	<!-- EN: goldwool -->
+	<DA_WoolGoldilox.label>золотошерсть</DA_WoolGoldilox.label>
+	<!-- EN: The brown wool of a dwarven muffton. Exceptionally warm and durable.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<DA_WoolMuffton.description>Коричневая шерсть гномьего муффтона. Исключительно тёплая и прочная.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</DA_WoolMuffton.description>
+	<!-- EN: muffton wool -->
+	<DA_WoolMuffton.label>шерсть муффтона</DA_WoolMuffton.label>
+	<!-- EN: A fertilized owlcat egg. If all goes well, it should hatch into a owlkitten. It is very nutritious and can be eaten raw, but it's much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggArcticOwlcatFertilized.description>Оплодотворённое яйцо сово-кошки. Если всё пойдёт хорошо, из него вылупится сово-котёнок. Оно очень питательно и его можно есть сырым, но горячим оно намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggArcticOwlcatFertilized.description>
+	<!-- EN: arctic owlcat egg (fert.) -->
+	<EggArcticOwlcatFertilized.label>яйцо арктической сово-кошки (оплод.)</EggArcticOwlcatFertilized.label>
+	<!-- EN: The prickly egg of an owlcat, mimicing the features of a pinecone. It can be eaten raw but it's much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggArcticOwlcatUnfertilized.description>Колючее яйцо сово-кошки, имитирующее черты шишки. Его можно есть сырым, но горячим оно намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggArcticOwlcatUnfertilized.description>
+	<!-- EN: arctic owlcat egg (unfert.) -->
+	<EggArcticOwlcatUnfertilized.label>яйцо арктической сово-кошки (неоплод.)</EggArcticOwlcatUnfertilized.label>
+	<!-- EN: A fertilized barogoth egg. If all goes well, it should hatch into a barogoth newt. It can be eaten raw, but it's much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggBarogFertilized.description>Оплодотворённое яйцо барогота. Если всё пойдёт хорошо, из него вылупится тритон барогота. Его можно есть сырым, но горячим оно намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggBarogFertilized.description>
+	<!-- EN: barogoth egg (fert.) -->
+	<EggBarogFertilized.label>яйцо барогота (оплод.)</EggBarogFertilized.label>
+	<!-- EN: The unfertilized egg of a barogoth. It can be eaten raw, but it's much, much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggBarogUnfertilized.description>Неоплодотворённое яйцо барогота. Его можно есть сырым, но горячим оно намного, намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggBarogUnfertilized.description>
+	<!-- EN: barogoth egg (unfert.) -->
+	<EggBarogUnfertilized.label>яйцо барогота (неоплод.)</EggBarogUnfertilized.label>
+	<!-- EN: A fertilized baskar egg. If all goes well, it should hatch into a baskar drakeling. It can be eaten raw, but it's much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggBaskarFertilized.description>Оплодотворённое яйцо баскара. Если всё пойдёт хорошо, из него вылупится дракончик баскара. Его можно есть сырым, но горячим оно намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggBaskarFertilized.description>
+	<!-- EN: obsidian egg (fert.) -->
+	<EggBaskarFertilized.label>обсидиановое яйцо (оплод.)</EggBaskarFertilized.label>
+	<!-- EN: A large baskar egg with a thick rocky shell that serves as a natural disguise. It can be eaten raw, but it's much, much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggBaskarUnfertilized.description>Большое яйцо баскара с толстой каменистой скорлупой, служащей естественной маскировкой. Его можно есть сырым, но горячим оно намного, намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggBaskarUnfertilized.description>
+	<!-- EN: obsidian egg (unfert.) -->
+	<EggBaskarUnfertilized.label>обсидиановое яйцо (неоплод.)</EggBaskarUnfertilized.label>
+	<!-- EN: A fertilized crestel egg. If all goes well, it should hatch into a crestel chick. It can be eaten raw, but it's much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggCrestelFertilized.description>Оплодотворённое яйцо крестела. Если всё пойдёт хорошо, из него вылупится цыплёнок крестела. Его можно есть сырым, но горячим оно намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggCrestelFertilized.description>
+	<!-- EN: petrified egg (fert.) -->
+	<EggCrestelFertilized.label>окаменевшее яйцо (оплод.)</EggCrestelFertilized.label>
+	<!-- EN: A large crestel egg with a thick rocky shell that serves as a natural disguise. It can be eaten raw, but it's much, much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggCrestelUnfertilized.description>Большое яйцо крестела с толстой каменистой скорлупой, служащей естественной маскировкой. Его можно есть сырым, но горячим оно намного, намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggCrestelUnfertilized.description>
+	<!-- EN: petrified egg (unfert.) -->
+	<EggCrestelUnfertilized.label>окаменевшее яйцо (неоплод.)</EggCrestelUnfertilized.label>
+	<!-- EN: A fertilized owlcat egg. If all goes well, it should hatch into a owlkitten. It is very nutritious and can be eaten raw, but it's much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggOwlcatFertilized.description>Оплодотворённое яйцо сово-кошки. Если всё пойдёт хорошо, из него вылупится сово-котёнок. Оно очень питательно и его можно есть сырым, но горячим оно намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggOwlcatFertilized.description>
+	<!-- EN: forest owlcat egg (fert.) -->
+	<EggOwlcatFertilized.label>яйцо лесной сово-кошки (оплод.)</EggOwlcatFertilized.label>
+	<!-- EN: The prickly egg of an owlcat, mimicing the features of a pinecone. It can be eaten raw but it's much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggOwlcatUnfertilized.description>Колючее яйцо сово-кошки, имитирующее черты шишки. Его можно есть сырым, но горячим оно намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggOwlcatUnfertilized.description>
+	<!-- EN: forest owlcat egg (unfert.) -->
+	<EggOwlcatUnfertilized.label>яйцо лесной сово-кошки (неоплод.)</EggOwlcatUnfertilized.label>
+	<!-- EN: A fertilized phrak egg. If all goes well, it should hatch into a phrak larvling. It can be eaten raw, but it's much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggPhrakFertilized.description>Оплодотворённое яйцо фрака. Если всё пойдёт хорошо, из него вылупится личинка фрака. Его можно есть сырым, но горячим оно намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggPhrakFertilized.description>
+	<!-- EN: phrak egg -->
+	<EggPhrakFertilized.label>яйцо фрака</EggPhrakFertilized.label>
+	<!-- EN: A fertilized pilgrim egg. If all goes well, it should hatch into a pilgrim chick. It can be eaten raw, but it's much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggPilgrimFertilized.description>Оплодотворённое яйцо пилигрима. Если всё пойдёт хорошо, из него вылупится цыплёнок пилигрима. Его можно есть сырым, но горячим оно намного, намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggPilgrimFertilized.description>
+	<!-- EN: pilgrim egg (fert.) -->
+	<EggPilgrimFertilized.label>яйцо пилигрима (оплод.)</EggPilgrimFertilized.label>
+	<!-- EN: The sand-colored egg of a pilgrim. It can be eaten raw, but it's much, much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggPilgrimUnfertilized.description>Песочного цвета яйцо пилигрима. Его можно есть сырым, но горячим оно намного, намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggPilgrimUnfertilized.description>
+	<!-- EN: pilgrim egg (unfert.) -->
+	<EggPilgrimUnfertilized.label>яйцо пилигрима (неоплод.)</EggPilgrimUnfertilized.label>
+	<!-- EN: A fertilized taraal egg. If all goes well, it should hatch into a taraal cub. It is very nutritious and can be eaten raw, but it's much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggSnowTaraalFertilized.description>Оплодотворённое яйцо тараала. Если всё пойдёт хорошо, из него вылупится детёныш тараала. Оно очень питательно и его можно есть сырым, но горячим оно намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggSnowTaraalFertilized.description>
+	<!-- EN: snow taraal egg (fert.) -->
+	<EggSnowTaraalFertilized.label>яйцо снежного тараала (оплод.)</EggSnowTaraalFertilized.label>
+	<!-- EN: A large and heavy taraal egg. It is very nutritious and can be eaten raw, but it's much, much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggSnowTaraalUnfertilized.description>Большое и тяжёлое яйцо тараала. Оно очень питательно и его можно есть сырым, но горячим оно намного, намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggSnowTaraalUnfertilized.description>
+	<!-- EN: snow taraal (unfert.) -->
+	<EggSnowTaraalUnfertilized.label>снежный тараал (неоплод.)</EggSnowTaraalUnfertilized.label>
+	<!-- EN: A fertilized taraal egg. If all goes well, it should hatch into a taraal cub. It is very nutritious and can be eaten raw, but it's much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggTaraalFertilized.description>Оплодотворённое яйцо тараала. Если всё пойдёт хорошо, из него вылупится детёныш тараала. Оно очень питательно и его можно есть сырым, но горячим оно намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggTaraalFertilized.description>
+	<!-- EN: taraal egg (fert.) -->
+	<EggTaraalFertilized.label>яйцо тараала (оплод.)</EggTaraalFertilized.label>
+	<!-- EN: A large and heavy taraal egg. It is very nutritious and can be eaten raw, but it's much, much better cooked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt; -->
+	<EggTaraalUnfertilized.description>Большое и тяжёлое яйцо тараала. Оно очень питательно и его можно есть сырым, но горячим оно намного, намного лучше.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Dark Ages : Beasts and Monsters&lt;/color&gt;&lt;/i&gt;</EggTaraalUnfertilized.description>
+	<!-- EN: taraal egg (unfert.) -->
+	<EggTaraalUnfertilized.label>яйцо тараала (неоплод.)</EggTaraalUnfertilized.label>
+</LanguageData>

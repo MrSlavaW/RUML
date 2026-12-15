@@ -1,0 +1,1223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Auto assign may pick it -->
+	<UIRethemedWork_AutoAllowed>Автоназначение может выбрать его</UIRethemedWork_AutoAllowed>
+	<!-- EN: Whether auto assign can give colonists this template. Turn it off for one you only give by hand, such as a fallback for anyone. -->
+	<UIRethemedWork_AutoAllowedTip>Может ли автоназначение давать колонистам этот шаблон. Отключите для шаблона, который вы даёте только вручную, например запасного для любого.</UIRethemedWork_AutoAllowedTip>
+	<!-- EN: Auto assign gave {0} colonists templates: {1}. -->
+	<UIRethemedWork_AutoDone>Автоназначение дало шаблоны {0} колонистам: {1}.</UIRethemedWork_AutoDone>
+	<!-- EN: {0}: {1} -->
+	<UIRethemedWork_AutoGave>{0}: {1}</UIRethemedWork_AutoGave>
+	<!-- EN: None of them suit any template auto assign may pick. -->
+	<UIRethemedWork_AutoNoFit>Никто из них не подходит ни к одному шаблону, который может выбрать автоназначение.</UIRethemedWork_AutoNoFit>
+	<!-- EN: There's no template auto assign may pick. Turn on "Auto assign may pick it" on one, or show a hidden one. -->
+	<UIRethemedWork_AutoNoTemplates>Нет шаблона, который могло бы выбрать автоназначение. Включите «Автоназначение может выбрать его» на одном из них или покажите скрытый.</UIRethemedWork_AutoNoTemplates>
+	<!-- EN: The template they suit best -->
+	<UIRethemedWork_AutoNote>Шаблон, который ему больше всего подходит</UIRethemedWork_AutoNote>
+	<!-- EN: Back to {0} -->
+	<UIRethemedWork_BackToTemplate>Вернуть к {0}</UIRethemedWork_BackToTemplate>
+	<!-- EN: Back to their templates -->
+	<UIRethemedWork_BackToTemplates>Вернуть к их шаблонам</UIRethemedWork_BackToTemplates>
+	<!-- EN: {0} have changed since they got theirs -->
+	<UIRethemedWork_BackToTemplatesNote>Изменились после получения своих: {0}</UIRethemedWork_BackToTemplatesNote>
+	<!-- EN: Can't do it: {0} -->
+	<UIRethemedWork_BatchBoxCant>Не умеет: {0}</UIRethemedWork_BatchBoxCant>
+	<!-- EN: Change it to set it for all of them. -->
+	<UIRethemedWork_BatchBoxHint>Измените, чтобы установить для всех них.</UIRethemedWork_BatchBoxHint>
+	<!-- EN: None of those picked can do it. -->
+	<UIRethemedWork_BatchBoxNone>Никто из выбранных этого не умеет.</UIRethemedWork_BatchBoxNone>
+	<!-- EN: {0} for {1} picked -->
+	<UIRethemedWork_BatchBoxTitle>{0} для выбранных: {1}</UIRethemedWork_BatchBoxTitle>
+	<!-- EN: Batch changes -->
+	<UIRethemedWork_BatchChanges>Пакетные изменения</UIRethemedWork_BatchChanges>
+	<!-- EN: Click to open a row of boxes that set a job for everyone picked. -->
+	<UIRethemedWork_BatchFoldedTip>Нажмите, чтобы открыть ряд квадратов, устанавливающих работу для всех выбранных.</UIRethemedWork_BatchFoldedTip>
+	<!-- EN: Select colonists to change them together -->
+	<UIRethemedWork_BatchNonePicked>Выберите колонистов, чтобы изменять их вместе</UIRethemedWork_BatchNonePicked>
+	<!-- EN: Off: the table is just the colonists' rows. Click to select colonists and change them together in a Batch changes section under the list. -->
+	<UIRethemedWork_BatchOffTip>Выкл.: таблица — просто строки колонистов. Нажмите, чтобы выбирать колонистов и изменять их вместе в разделе «Пакетные изменения» под списком.</UIRethemedWork_BatchOffTip>
+	<!-- EN: On: select colonists, then change them together in Batch changes under the list. Click to hide the checkboxes and the section. -->
+	<UIRethemedWork_BatchOnTip>Вкл.: выберите колонистов, затем изменяйте их вместе в «Пакетных изменениях» под списком. Нажмите, чтобы скрыть флажки и раздел.</UIRethemedWork_BatchOnTip>
+	<!-- EN: Click to fold the row of boxes away. The buttons still change those picked. -->
+	<UIRethemedWork_BatchOpenTip>Нажмите, чтобы свернуть ряд квадратов. Кнопки всё равно изменяют выбранных.</UIRethemedWork_BatchOpenTip>
+	<!-- EN: {0} picked -->
+	<UIRethemedWork_BatchPicked>Выбрано: {0}</UIRethemedWork_BatchPicked>
+	<!-- EN: Set for all {0} -->
+	<UIRethemedWork_BatchRow>Установить для всех {0}</UIRethemedWork_BatchRow>
+	<!-- EN: Change a box here as you'd change a colonist's, and that job is set for every one picked who can do it. Ctrl+Z puts it back. -->
+	<UIRethemedWork_BatchRowTip>Измените квадрат здесь так же, как изменили бы квадрат колониста, и работа будет установлена для каждого выбранного, кто её умеет. Ctrl+Z возвращает обратно.</UIRethemedWork_BatchRowTip>
+	<!-- EN: Below the minimum skill of {0} for a template's job: {1} gives it {2}, so it's {3}. -->
+	<UIRethemedWork_BelowMinSkillCard>Ниже минимального навыка {0} для работы шаблона: {1} даёт ей {2}, поэтому это {3}.</UIRethemedWork_BelowMinSkillCard>
+	<!-- EN: The last priority -->
+	<UIRethemedWork_BelowMinSkill_Last>Последний приоритет</UIRethemedWork_BelowMinSkill_Last>
+	<!-- EN: Priority {0}: still done when there's nothing else -->
+	<UIRethemedWork_BelowMinSkill_LastNote>Приоритет {0}: всё равно выполняется, когда больше нечего</UIRethemedWork_BelowMinSkill_LastNote>
+	<!-- EN: Off -->
+	<UIRethemedWork_BelowMinSkill_Off>Выкл.</UIRethemedWork_BelowMinSkill_Off>
+	<!-- EN: Not done at all -->
+	<UIRethemedWork_BelowMinSkill_OffNote>Не выполняется совсем</UIRethemedWork_BelowMinSkill_OffNote>
+	<!-- EN: At a priority of their own: {0}. Ctrl-click the heading to see its tasks. -->
+	<UIRethemedWork_BoxOwnTasks>На собственном приоритете: {0}. Ctrl+клик по заголовку, чтобы увидеть его задачи.</UIRethemedWork_BoxOwnTasks>
+	<!-- EN: At a priority of their own: {0}. Turn on Tasks, beside the clock, to see them. -->
+	<UIRethemedWork_BoxOwnTasksOff>На собственном приоритете: {0}. Включите «Задачи» рядом с часами, чтобы увидеть их.</UIRethemedWork_BoxOwnTasksOff>
+	<!-- EN: Nobody is shown to change. -->
+	<UIRethemedWork_BulkNoneTip>Никого не показано для изменения.</UIRethemedWork_BulkNoneTip>
+	<!-- EN: Auto assign -->
+	<UIRethemedWork_Bulk_Auto>Автоназначение</UIRethemedWork_Bulk_Auto>
+	<!-- EN: Give each of them the template they suit best, by their skills and passions, spreading the jobs out so the colony isn't all cooks. Your own templates count too. -->
+	<UIRethemedWork_Bulk_AutoTip>Дать каждому из них шаблон, который ему больше всего подходит, по навыкам и страстям, распределяя работы так, чтобы колония не состояла из одних поваров. Ваши собственные шаблоны тоже учитываются.</UIRethemedWork_Bulk_AutoTip>
+	<!-- EN: Priorities -->
+	<UIRethemedWork_Bulk_Priorities>Приоритеты</UIRethemedWork_Bulk_Priorities>
+	<!-- EN: Move every job a step sooner or later, put them back on their templates, paste priorities you copied, or turn everything off. -->
+	<UIRethemedWork_Bulk_PrioritiesTip>Сдвинуть каждую работу на шаг раньше или позже, вернуть их к своим шаблонам, вставить скопированные приоритеты или отключить всё.</UIRethemedWork_Bulk_PrioritiesTip>
+	<!-- EN: Template -->
+	<UIRethemedWork_Bulk_Template>Шаблон</UIRethemedWork_Bulk_Template>
+	<!-- EN: Give them a template: every job they can do set to its priority. -->
+	<UIRethemedWork_Bulk_TemplateTip>Дать им шаблон: каждая работа, которую они умеют, установлена на свой приоритет.</UIRethemedWork_Bulk_TemplateTip>
+	<!-- EN: By the hour: {0} -->
+	<UIRethemedWork_ByTheHour>По часам: {0}</UIRethemedWork_ByTheHour>
+	<!-- EN: Close without keeping any of it. -->
+	<UIRethemedWork_CancelTip>Закрыть, ничего не сохраняя.</UIRethemedWork_CancelTip>
+	<!-- EN: {0}: can't do -->
+	<UIRethemedWork_CannotTitle>{0}: не умеет</UIRethemedWork_CannotTitle>
+	<!-- EN: Colonist card -->
+	<UIRethemedWork_Card>Карточка колониста</UIRethemedWork_Card>
+	<!-- EN: Can't do -->
+	<UIRethemedWork_CardCannot>Не умеет</UIRethemedWork_CardCannot>
+	<!-- EN: Jobs they can never do. Hover over one to see why. Click to fold or open. -->
+	<UIRethemedWork_CardCannotTip>Работы, которые они никогда не смогут делать. Наведите на одну, чтобы увидеть причину. Нажмите, чтобы свернуть или открыть.</UIRethemedWork_CardCannotTip>
+	<!-- EN: Jobs -->
+	<UIRethemedWork_CardJobs>Работы</UIRethemedWork_CardJobs>
+	<!-- EN: Every job they can do, with their skill and priority. Click to fold or open. -->
+	<UIRethemedWork_CardJobsTip>Каждая работа, которую они умеют, с их навыком и приоритетом. Нажмите, чтобы свернуть или открыть.</UIRethemedWork_CardJobsTip>
+	<!-- EN: Go to {0} on the map, closing the tab. -->
+	<UIRethemedWork_CardLocateTip>Перейти к {0} на карте, закрыв вкладку.</UIRethemedWork_CardLocateTip>
+	<!-- EN: There's no job they can do. -->
+	<UIRethemedWork_CardNoJobs>Нет работы, которую они умеют делать.</UIRethemedWork_CardNoJobs>
+	<!-- EN: Set all of {0}'s priorities in one place. Click again to close it. -->
+	<UIRethemedWork_CardTip>Установить все приоритеты {0} в одном месте. Нажмите ещё раз, чтобы закрыть.</UIRethemedWork_CardTip>
+	<!-- EN: Change icon -->
+	<UIRethemedWork_ChangeJobIcon>Изменить значок</UIRethemedWork_ChangeJobIcon>
+	<!-- EN: Pick another picture for {0}: any icon, any job's or skill's, or anything you can build. It shows on the icon headings, the colonist card and here. -->
+	<UIRethemedWork_ChangeJobIconTip>Выбрать другую картинку для {0}: любой значок, любой работы или навыка, или всё, что можно построить. Она показывается на заголовках со значками, карточке колониста и здесь.</UIRethemedWork_ChangeJobIconTip>
+	<!-- EN: Changed -->
+	<UIRethemedWork_Chip_Changed>Изменено</UIRethemedWork_Chip_Changed>
+	<!-- EN: Colonists whose priorities have changed since they were given their template. -->
+	<UIRethemedWork_Chip_ChangedTip>Колонисты, чьи приоритеты изменились после назначения им шаблона.</UIRethemedWork_Chip_ChangedTip>
+	<!-- EN: No template -->
+	<UIRethemedWork_Chip_NoTemplate>Без шаблона</UIRethemedWork_Chip_NoTemplate>
+	<!-- EN: Colonists who haven't been given a template. -->
+	<UIRethemedWork_Chip_NoTemplateTip>Колонисты, которым не был назначен шаблон.</UIRethemedWork_Chip_NoTemplateTip>
+	<!-- EN: Picked only -->
+	<UIRethemedWork_Chip_PickedOnly>Только выбранные</UIRethemedWork_Chip_PickedOnly>
+	<!-- EN: Show only the colonists picked, to work on a few at a time. -->
+	<UIRethemedWork_Chip_PickedOnlyTip>Показывать только выбранных колонистов, чтобы работать с несколькими за раз.</UIRethemedWork_Chip_PickedOnlyTip>
+	<!-- EN: Show hidden -->
+	<UIRethemedWork_Chip_ShowHidden>Показать скрытых</UIRethemedWork_Chip_ShowHidden>
+	<!-- EN: Show the colonists you've hidden, for now, without bringing them back for good. -->
+	<UIRethemedWork_Chip_ShowHiddenTip>Показать скрытых вами колонистов временно, не возвращая их навсегда.</UIRethemedWork_Chip_ShowHiddenTip>
+	<!-- EN: Clear picked -->
+	<UIRethemedWork_ClearPicked>Снять выбор</UIRethemedWork_ClearPicked>
+	<!-- EN: Unpick everyone. -->
+	<UIRethemedWork_ClearPickedTip>Снять выбор со всех.</UIRethemedWork_ClearPickedTip>
+	<!-- EN: Collapse all -->
+	<UIRethemedWork_CollapseAll>Свернуть все</UIRethemedWork_CollapseAll>
+	<!-- EN: No job is open. -->
+	<UIRethemedWork_CollapseAllNone>Ни одна работа не открыта.</UIRethemedWork_CollapseAllNone>
+	<!-- EN: Every job back to one column, keeping their priorities -->
+	<UIRethemedWork_CollapseAllNote>Каждая работа обратно в один столбец с сохранением приоритетов</UIRethemedWork_CollapseAllNote>
+	<!-- EN: Close every job, back to one column each. Tasks keep their priorities. -->
+	<UIRethemedWork_CollapseAllTip>Закрыть каждую работу обратно до одного столбца. Задачи сохраняют свои приоритеты.</UIRethemedWork_CollapseAllTip>
+	<!-- EN: {0} colonists -->
+	<UIRethemedWork_ColonistCount>колонистов: {0}</UIRethemedWork_ColonistCount>
+	<!-- EN: Colonists -->
+	<UIRethemedWork_Colonists>Колонисты</UIRethemedWork_Colonists>
+	<!-- EN: Colour -->
+	<UIRethemedWork_ColumnColour>Цвет</UIRethemedWork_ColumnColour>
+	<!-- EN: Tint the job's column in the tab, so it's easier to follow down the table. -->
+	<UIRethemedWork_ColumnColourTip>Подкрасить столбец работы на вкладке, чтобы по нему было легче следить вниз по таблице.</UIRethemedWork_ColumnColourTip>
+	<!-- EN: Columns -->
+	<UIRethemedWork_Columns>Столбцы</UIRethemedWork_Columns>
+	<!-- EN: The jobs in the Work tab, left to right. Drag a row by its handle or use the arrows to move it, the icon to change its picture, the colour wheel to tint its column, and the eye to hide it. This only moves where a job shows: at the same priority, colonists still do jobs in the game's own order. Hidden jobs keep their priorities and colonists still do them. Jobs other mods add show up here by themselves. -->
+	<UIRethemedWork_ColumnsHint>Работы на вкладке работ, слева направо. Тяните строку за ручку или используйте стрелки, чтобы переместить её, значок — чтобы изменить её картинку, цветовое колесо — чтобы подкрасить её столбец, и глаз — чтобы скрыть её. Это только перемещает, где показывается работа: при одинаковом приоритете колонисты всё равно выполняют работы в собственном порядке игры. Скрытые работы сохраняют свои приоритеты, и колонисты всё равно их выполняют. Работы, добавляемые другими модами, появляются здесь сами.</UIRethemedWork_ColumnsHint>
+	<!-- EN: Add it after theirs -->
+	<UIRethemedWork_CombineAddNote>Добавить его после их</UIRethemedWork_CombineAddNote>
+	<!-- EN: A colonist can have several: each job takes the soonest priority any of them gives it -->
+	<UIRethemedWork_CombineNote>У колониста может быть несколько: каждая работа берёт самый ранний приоритет, который дают они</UIRethemedWork_CombineNote>
+	<!-- EN: soonest of each wins -->
+	<UIRethemedWork_CombineSummary>побеждает самый ранний в каждом</UIRethemedWork_CombineSummary>
+	<!-- EN: Take it off, keeping the others -->
+	<UIRethemedWork_CombineTakeNote>Снять его, сохранив остальные</UIRethemedWork_CombineTakeNote>
+	<!-- EN: Add or take away templates... -->
+	<UIRethemedWork_CombineTemplates>Добавить или убрать шаблоны...</UIRethemedWork_CombineTemplates>
+	<!-- EN: Add the {0} template to {1}? Each job becomes the soonest priority their templates give it together, so any job one has on is on. What was changed by hand is lost. -->
+	<UIRethemedWork_ConfirmAddTemplate>Добавить шаблон {0} колонисту {1}? Каждая работа станет самым ранним приоритетом, который их шаблоны дают вместе, так что любая включённая кем-то работа будет включена. Изменённое вручную будет потеряно.</UIRethemedWork_ConfirmAddTemplate>
+	<!-- EN: Auto assign {0}? Each gets the template they suit best, replacing their priorities now. -->
+	<UIRethemedWork_ConfirmAuto>Автоназначить {0}? Каждый получит шаблон, который ему больше всего подходит, заменив его текущие приоритеты.</UIRethemedWork_ConfirmAuto>
+	<!-- EN: Put {0} back to {1}? What was changed by hand since is lost. -->
+	<UIRethemedWork_ConfirmBackToTemplate>Вернуть {0} к {1}? Изменённое с тех пор вручную будет потеряно.</UIRethemedWork_ConfirmBackToTemplate>
+	<!-- EN: Put {0} back to their templates? What was changed by hand since is lost. -->
+	<UIRethemedWork_ConfirmBackToTemplates>Вернуть {0} к его шаблонам? Изменённое с тех пор вручную будет потеряно.</UIRethemedWork_ConfirmBackToTemplates>
+	<!-- EN: Move every job a step later for {0}? -->
+	<UIRethemedWork_ConfirmEveryLater>Сдвинуть каждую работу на шаг позже для {0}?</UIRethemedWork_ConfirmEveryLater>
+	<!-- EN: Turn every job off for {0}? Their priorities now are lost. -->
+	<UIRethemedWork_ConfirmEveryOff>Отключить каждую работу для {0}? Его текущие приоритеты будут потеряны.</UIRethemedWork_ConfirmEveryOff>
+	<!-- EN: Move every job a step sooner for {0}? -->
+	<UIRethemedWork_ConfirmEverySooner>Сдвинуть каждую работу на шаг раньше для {0}?</UIRethemedWork_ConfirmEverySooner>
+	<!-- EN: Move {0} a step later for {1}? -->
+	<UIRethemedWork_ConfirmJobLater>Сдвинуть {0} на шаг позже для {1}?</UIRethemedWork_ConfirmJobLater>
+	<!-- EN: Move {0} a step sooner for {1}? -->
+	<UIRethemedWork_ConfirmJobSooner>Сдвинуть {0} на шаг раньше для {1}?</UIRethemedWork_ConfirmJobSooner>
+	<!-- EN: Paste the copied priorities on to {0}? Their priorities now are replaced. -->
+	<UIRethemedWork_ConfirmPaste>Вставить скопированные приоритеты на {0}? Его текущие приоритеты будут заменены.</UIRethemedWork_ConfirmPaste>
+	<!-- EN: Set {0} to {1} for {2}? -->
+	<UIRethemedWork_ConfirmSetJob>Установить {0} на {1} для {2}?</UIRethemedWork_ConfirmSetJob>
+	<!-- EN: Take the templates off {0}? Their priorities stay as they are. -->
+	<UIRethemedWork_ConfirmTakeOff>Снять шаблоны с {0}? Его приоритеты останутся как есть.</UIRethemedWork_ConfirmTakeOff>
+	<!-- EN: Take the {0} template off {1}? Their priorities go back to what their other templates give together. With none left, they stay as they are. -->
+	<UIRethemedWork_ConfirmTakeTemplate>Снять шаблон {0} с {1}? Его приоритеты вернутся к тому, что дают вместе его остальные шаблоны. Если не останется ни одного, они останутся как есть.</UIRethemedWork_ConfirmTakeTemplate>
+	<!-- EN: Put {0} back to {1}'s priority for {2}? The priorities set for it, and their hours, are lost. -->
+	<UIRethemedWork_ConfirmTaskBack>Вернуть {0} к приоритету {1} для {2}? Установленные для неё приоритеты и их часы будут потеряны.</UIRethemedWork_ConfirmTaskBack>
+	<!-- EN: Give the {0} template to {1}? It takes the place of any templates they have, and their priorities now are replaced with its. -->
+	<UIRethemedWork_ConfirmTemplate>Дать шаблон {0} колонисту {1}? Он займёт место любых имеющихся у него шаблонов, а его текущие приоритеты заменятся его приоритетами.</UIRethemedWork_ConfirmTemplate>
+	<!-- EN: Copy priorities -->
+	<UIRethemedWork_Copy>Скопировать приоритеты</UIRethemedWork_Copy>
+	<!-- EN: Copy {0}'s -->
+	<UIRethemedWork_CopyFrom>Скопировать от {0}</UIRethemedWork_CopyFrom>
+	<!-- EN: Set every job to {0}'s priority now. -->
+	<UIRethemedWork_CopyFromTip>Установить сейчас каждую работу на приоритет {0}.</UIRethemedWork_CopyFromTip>
+	<!-- EN: Copy {0}'s, to paste on to others -->
+	<UIRethemedWork_CopyNote>Скопировать приоритеты {0}, чтобы вставить другим</UIRethemedWork_CopyNote>
+	<!-- EN: {0} (copy) -->
+	<UIRethemedWork_CopyOf>{0} (копия)</UIRethemedWork_CopyOf>
+	<!-- EN: Default -->
+	<UIRethemedWork_DefaultColour>По умолчанию</UIRethemedWork_DefaultColour>
+	<!-- EN: Delete -->
+	<UIRethemedWork_Delete>Удалить</UIRethemedWork_Delete>
+	<!-- EN: Delete the {0} template? Colonists on it keep their priorities. -->
+	<UIRethemedWork_DeleteConfirm>Удалить шаблон {0}? Колонисты на нём сохранят свои приоритеты.</UIRethemedWork_DeleteConfirm>
+	<!-- EN: Delete this template of yours. Colonists on it keep their priorities. -->
+	<UIRethemedWork_DeleteTip>Удалить этот ваш шаблон. Колонисты на нём сохранят свои приоритеты.</UIRethemedWork_DeleteTip>
+	<!-- EN: Doing now: {0} -->
+	<UIRethemedWork_DoingNow>Сейчас выполняет: {0}</UIRethemedWork_DoingNow>
+	<!-- EN: Drag -->
+	<UIRethemedWork_Drag>Перетащить</UIRethemedWork_Drag>
+	<!-- EN: Hold to drag the job to another place. -->
+	<UIRethemedWork_DragTip>Удерживайте, чтобы перетащить работу в другое место.</UIRethemedWork_DragTip>
+	<!-- EN: Duplicate -->
+	<UIRethemedWork_Duplicate>Дублировать</UIRethemedWork_Duplicate>
+	<!-- EN: Make a template of your own starting from this one. -->
+	<UIRethemedWork_DuplicateTip>Сделать ваш собственный шаблон на основе этого.</UIRethemedWork_DuplicateTip>
+	<!-- EN: Edit -->
+	<UIRethemedWork_Edit>Изменить</UIRethemedWork_Edit>
+	<!-- EN: Edit template -->
+	<UIRethemedWork_EditTemplateTitle>Изменить шаблон</UIRethemedWork_EditTemplateTitle>
+	<!-- EN: Change its name, icon and priorities. Colonists still following it change with it. -->
+	<UIRethemedWork_EditTip>Изменить его имя, значок и приоритеты. Колонисты, всё ещё следующие ему, изменятся вместе с ним.</UIRethemedWork_EditTip>
+	<!-- EN: 1 is done first and {0} last. Jobs at the same number go in the game's order, top to bottom here. -->
+	<UIRethemedWork_EditorHint>1 выполняется первым, а {0} последним. Работы с одинаковым номером идут в порядке игры, здесь сверху вниз.</UIRethemedWork_EditorHint>
+	<!-- EN: every job -->
+	<UIRethemedWork_EveryJob>каждую работу</UIRethemedWork_EveryJob>
+	<!-- EN: Every job -1 -->
+	<UIRethemedWork_EveryMinusOne>Каждая работа -1</UIRethemedWork_EveryMinusOne>
+	<!-- EN: Every job off -->
+	<UIRethemedWork_EveryOff>Отключить каждую работу</UIRethemedWork_EveryOff>
+	<!-- EN: They'll do nothing until you turn work back on -->
+	<UIRethemedWork_EveryOffNote>Они ничего не будут делать, пока вы не включите работы обратно</UIRethemedWork_EveryOffNote>
+	<!-- EN: Every job +1 -->
+	<UIRethemedWork_EveryPlusOne>Каждая работа +1</UIRethemedWork_EveryPlusOne>
+	<!-- EN: every task of {0} -->
+	<UIRethemedWork_EveryTaskOf>каждую задачу работы {0}</UIRethemedWork_EveryTaskOf>
+	<!-- EN: Expand all -->
+	<UIRethemedWork_ExpandAll>Развернуть все</UIRethemedWork_ExpandAll>
+	<!-- EN: Every job is open already. -->
+	<UIRethemedWork_ExpandAllNone>Каждая работа уже открыта.</UIRethemedWork_ExpandAllNone>
+	<!-- EN: Every job open into its tasks -->
+	<UIRethemedWork_ExpandAllNote>Каждая работа открыта в свои задачи</UIRethemedWork_ExpandAllNote>
+	<!-- EN: Open every job into its tasks. -->
+	<UIRethemedWork_ExpandAllTip>Открыть каждую работу в её задачи.</UIRethemedWork_ExpandAllTip>
+	<!-- EN: Filters -->
+	<UIRethemedWork_Filters>Фильтры</UIRethemedWork_Filters>
+	<!-- EN: Suits them {0} on average -->
+	<UIRethemedWork_FitMany>Подходит им в среднем на {0}</UIRethemedWork_FitMany>
+	<!-- EN: and {0} more -->
+	<UIRethemedWork_FitMore>и ещё {0}</UIRethemedWork_FitMore>
+	<!-- EN: Suits them {0} -->
+	<UIRethemedWork_FitOne>Подходит им на {0}</UIRethemedWork_FitOne>
+	<!-- EN: How well {0} suits the {1} template: {2}. It's their skill at the jobs it puts first, more for a passion, and counts against them for any of its jobs they can't do. Auto assign gives each colonist the template they suit best. -->
+	<UIRethemedWork_FitTip>Насколько {0} подходит шаблон {1}: {2}. Это его навык по работам, которые он ставит первыми, больше за страсть, и засчитывается против него за любую из его работ, которую он не умеет. Автоназначение даёт каждому колонисту шаблон, который ему больше всего подходит.</UIRethemedWork_FitTip>
+	<!-- EN: {0} of {1} colonists shown. Click to open -->
+	<UIRethemedWork_FoldedFiltersActiveTip>Показано колонистов: {0} из {1}. Нажмите, чтобы открыть</UIRethemedWork_FoldedFiltersActiveTip>
+	<!-- EN: Every job they can do set to the template's -->
+	<UIRethemedWork_GiveTemplateNote>Каждая работа, которую они умеют, установлена на приоритет шаблона</UIRethemedWork_GiveTemplateNote>
+	<!-- EN: Give to {0} -->
+	<UIRethemedWork_GiveTo>Дать {0}</UIRethemedWork_GiveTo>
+	<!-- EN: Give {1} the {0} template: every job they can do set to its priority. -->
+	<UIRethemedWork_GiveToTip>Дать {1} шаблон {0}: каждая работа, которую они умеют, установлена на его приоритет.</UIRethemedWork_GiveToTip>
+	<!-- EN: Group colonists by -->
+	<UIRethemedWork_GroupByMenu>Группировать колонистов по</UIRethemedWork_GroupByMenu>
+	<!-- EN: Group by {0} -->
+	<UIRethemedWork_GroupBySource>Группировать по: {0}</UIRethemedWork_GroupBySource>
+	<!-- EN: What the colonists come under in the list. -->
+	<UIRethemedWork_GroupByTip>По чему колонисты группируются в списке.</UIRethemedWork_GroupByTip>
+	<!-- EN: Kind -->
+	<UIRethemedWork_GroupBy_Kind>Вид</UIRethemedWork_GroupBy_Kind>
+	<!-- EN: Colonists, slaves, guests (refugees among them) and prisoners, each in a group of their own. -->
+	<UIRethemedWork_GroupBy_KindTip>Колонисты, рабы, гости (в том числе беженцы) и заключённые, каждый в своей группе.</UIRethemedWork_GroupBy_KindTip>
+	<!-- EN: No groups -->
+	<UIRethemedWork_GroupBy_None>Без групп</UIRethemedWork_GroupBy_None>
+	<!-- EN: Template -->
+	<UIRethemedWork_GroupBy_Role>Шаблон</UIRethemedWork_GroupBy_Role>
+	<!-- EN: {0} of the {1} in {2} who can do it have it on.  Click to set it for all of them. -->
+	<UIRethemedWork_GroupCellTip>{0} из {1} в {2}, кто это умеет, включил её. Нажмите, чтобы установить для всех них.</UIRethemedWork_GroupCellTip>
+	<!-- EN: {0} changed -->
+	<UIRethemedWork_GroupChanged>Изменено: {0}</UIRethemedWork_GroupChanged>
+	<!-- EN: Click to fold or open. A job's count sets that job for all of them. -->
+	<UIRethemedWork_GroupRowTip>Нажмите, чтобы свернуть или открыть. Число работы устанавливает эту работу для всех них.</UIRethemedWork_GroupRowTip>
+	<!-- EN: ({0}) -->
+	<UIRethemedWork_GroupSize>({0})</UIRethemedWork_GroupSize>
+	<!-- EN: Focus -->
+	<UIRethemedWork_Group_Focus>Фокус</UIRethemedWork_Group_Focus>
+	<!-- EN: Kind -->
+	<UIRethemedWork_Group_Kinds>Вид</UIRethemedWork_Group_Kinds>
+	<!-- EN: Template -->
+	<UIRethemedWork_Group_Templates>Шаблон</UIRethemedWork_Group_Templates>
+	<!-- EN: Click to choose which groups the list is grouped by. -->
+	<UIRethemedWork_GroupsManyTip>Нажмите, чтобы выбрать, по каким группам группируется список.</UIRethemedWork_GroupsManyTip>
+	<!-- EN: {0}  Click to group the list by them, each group folding. -->
+	<UIRethemedWork_GroupsOffTip>{0} Нажмите, чтобы группировать список по ним, каждая группа сворачивается.</UIRethemedWork_GroupsOffTip>
+	<!-- EN: {0}  Click to group the list as it was before. -->
+	<UIRethemedWork_GroupsOnTip>{0} Нажмите, чтобы группировать список как раньше.</UIRethemedWork_GroupsOnTip>
+	<!-- EN: Ctrl + click: Hide tasks -->
+	<UIRethemedWork_HeadClose>Ctrl + клик: скрыть задачи</UIRethemedWork_HeadClose>
+	<!-- EN: Ctrl + click: Show tasks -->
+	<UIRethemedWork_HeadOpen>Ctrl + клик: показать задачи</UIRethemedWork_HeadOpen>
+	<!-- EN: Classic -->
+	<UIRethemedWork_Headings_Classic>Классические</UIRethemedWork_Headings_Classic>
+	<!-- EN: Names over two lines, as the game's are -->
+	<UIRethemedWork_Headings_ClassicNote>Названия в две строки, как в игре</UIRethemedWork_Headings_ClassicNote>
+	<!-- EN: Icons -->
+	<UIRethemedWork_Headings_Icons>Значки</UIRethemedWork_Headings_Icons>
+	<!-- EN: Each job's picture in a large square, its name on hover -->
+	<UIRethemedWork_Headings_IconsNote>Картинка каждой работы в большом квадрате, её название при наведении</UIRethemedWork_Headings_IconsNote>
+	<!-- EN: Slanted -->
+	<UIRethemedWork_Headings_Slanted>Наклонные</UIRethemedWork_Headings_Slanted>
+	<!-- EN: Names slanted up to the right -->
+	<UIRethemedWork_Headings_SlantedNote>Названия наклонены вверх вправо</UIRethemedWork_Headings_SlantedNote>
+	<!-- EN: Vertical -->
+	<UIRethemedWork_Headings_Vertical>Вертикальные</UIRethemedWork_Headings_Vertical>
+	<!-- EN: Names reading upwards, the most compact -->
+	<UIRethemedWork_Headings_VerticalNote>Названия читаются вверх, самые компактные</UIRethemedWork_Headings_VerticalNote>
+	<!-- EN: Help -->
+	<UIRethemedWork_Help>Справка</UIRethemedWork_Help>
+	<!-- EN: Every click, key and mark in the tab, explained. -->
+	<UIRethemedWork_HelpTip>Каждый клик, клавиша и метка на вкладке, объяснённые.</UIRethemedWork_HelpTip>
+	<!-- EN: Work tab help -->
+	<UIRethemedWork_HelpTitle>Справка по вкладке работ</UIRethemedWork_HelpTitle>
+	<!-- EN: Batch changes -->
+	<UIRethemedWork_Help_Batch>Пакетные изменения</UIRethemedWork_Help_Batch>
+	<!-- EN: Click its heading -->
+	<UIRethemedWork_Help_BatchFold>Нажмите его заголовок</UIRethemedWork_Help_BatchFold>
+	<!-- EN: Folds the row of boxes away, or opens it. -->
+	<UIRethemedWork_Help_BatchFoldDoes>Сворачивает ряд квадратов или открывает его.</UIRethemedWork_Help_BatchFoldDoes>
+	<!-- EN: Its heading's buttons -->
+	<UIRethemedWork_Help_BatchHeading>Кнопки его заголовка</UIRethemedWork_Help_BatchHeading>
+	<!-- EN: Give those selected a template, auto assign them, or change every job at once. -->
+	<UIRethemedWork_Help_BatchHeadingDoes>Дать выбранным шаблон, автоназначить их или изменить каждую работу сразу.</UIRethemedWork_Help_BatchHeadingDoes>
+	<!-- EN: A colonist's own boxes -->
+	<UIRethemedWork_Help_BatchOwn>Собственные квадраты колониста</UIRethemedWork_Help_BatchOwn>
+	<!-- EN: Only ever change that colonist. -->
+	<UIRethemedWork_Help_BatchOwnDoes>Всегда изменяют только этого колониста.</UIRethemedWork_Help_BatchOwnDoes>
+	<!-- EN: Its row of boxes -->
+	<UIRethemedWork_Help_BatchRow>Его ряд квадратов</UIRethemedWork_Help_BatchRow>
+	<!-- EN: Sets that job for everyone selected. -->
+	<UIRethemedWork_Help_BatchRowDoes>Устанавливает эту работу для всех выбранных.</UIRethemedWork_Help_BatchRowDoes>
+	<!-- EN: Click a box's clock -->
+	<UIRethemedWork_Help_BoxClock>Нажмите часы квадрата</UIRethemedWork_Help_BoxClock>
+	<!-- EN: Picks its hours on the hours strip. -->
+	<UIRethemedWork_Help_BoxClockDoes>Выбирает его часы на полосе часов.</UIRethemedWork_Help_BoxClockDoes>
+	<!-- EN: Drag -->
+	<UIRethemedWork_Help_BoxDrag>Перетаскивание</UIRethemedWork_Help_BoxDrag>
+	<!-- EN: Paints the new priority on every box you drag across. -->
+	<UIRethemedWork_Help_BoxDragDoes>Записывает новый приоритет на каждый квадрат, по которому вы потянули.</UIRethemedWork_Help_BoxDragDoes>
+	<!-- EN: Left-click -->
+	<UIRethemedWork_Help_BoxLeft>Левый клик</UIRethemedWork_Help_BoxLeft>
+	<!-- EN: One step sooner. An empty box starts at the last, and 1 turns it off. -->
+	<UIRethemedWork_Help_BoxLeftDoes>На шаг раньше. Пустой квадрат начинается с последнего, а 1 отключает его.</UIRethemedWork_Help_BoxLeftDoes>
+	<!-- EN: 1 to 9 -->
+	<UIRethemedWork_Help_BoxNumbers>От 1 до 9</UIRethemedWork_Help_BoxNumbers>
+	<!-- EN: Sets the box under the mouse. Needs the Number keys switch. -->
+	<UIRethemedWork_Help_BoxNumbersDoes>Устанавливает квадрат под мышью. Требует переключатель «Цифровые клавиши».</UIRethemedWork_Help_BoxNumbersDoes>
+	<!-- EN: Manual priorities off -->
+	<UIRethemedWork_Help_BoxOnOff>Ручные приоритеты выключены</UIRethemedWork_Help_BoxOnOff>
+	<!-- EN: Any click turns a job on or off. -->
+	<UIRethemedWork_Help_BoxOnOffDoes>Любой клик включает или отключает работу.</UIRethemedWork_Help_BoxOnOffDoes>
+	<!-- EN: Right-click -->
+	<UIRethemedWork_Help_BoxRight>Правый клик</UIRethemedWork_Help_BoxRight>
+	<!-- EN: One step later. An empty box starts at 1, and the last turns it off. -->
+	<UIRethemedWork_Help_BoxRightDoes>На шаг позже. Пустой квадрат начинается с 1, а последний отключает его.</UIRethemedWork_Help_BoxRightDoes>
+	<!-- EN: Clock, bottom left -->
+	<UIRethemedWork_Help_BoxTimer>Часы, снизу слева</UIRethemedWork_Help_BoxTimer>
+	<!-- EN: Its priority changes during the day. -->
+	<UIRethemedWork_Help_BoxTimerDoes>Его приоритет меняется в течение дня.</UIRethemedWork_Help_BoxTimerDoes>
+	<!-- EN: Over a box, up is sooner and down is later. It stops at 1, and past the last it turns off. -->
+	<UIRethemedWork_Help_BoxWheelDoes>Над квадратом вверх — раньше, вниз — позже. Останавливается на 1, а пройдя последнее — отключает.</UIRethemedWork_Help_BoxWheelDoes>
+	<!-- EN: 0, Delete or Backspace -->
+	<UIRethemedWork_Help_BoxZero>0, Delete или Backspace</UIRethemedWork_Help_BoxZero>
+	<!-- EN: Turns the box under the mouse off. -->
+	<UIRethemedWork_Help_BoxZeroDoes>Отключает квадрат под мышью.</UIRethemedWork_Help_BoxZeroDoes>
+	<!-- EN: Clicks and keys -->
+	<UIRethemedWork_Help_Controls>Клики и клавиши</UIRethemedWork_Help_Controls>
+	<!-- EN: Lit row and column -->
+	<UIRethemedWork_Help_Crosshair>Подсвеченные строка и столбец</UIRethemedWork_Help_Crosshair>
+	<!-- EN: Shows where the mouse is. -->
+	<UIRethemedWork_Help_CrosshairDoes>Показывает, где находится мышь.</UIRethemedWork_Help_CrosshairDoes>
+	<!-- EN: Ctrl + wheel -->
+	<UIRethemedWork_Help_CtrlWheel>Ctrl + колесо</UIRethemedWork_Help_CtrlWheel>
+	<!-- EN: Empty box -->
+	<UIRethemedWork_Help_EmptyBox>Пустой квадрат</UIRethemedWork_Help_EmptyBox>
+	<!-- EN: They can never do it. Hover to see why. -->
+	<UIRethemedWork_Help_EmptyBoxDoes>Они никогда этого не смогут делать. Наведите, чтобы увидеть причину.</UIRethemedWork_Help_EmptyBoxDoes>
+	<!-- EN: Escape -->
+	<UIRethemedWork_Help_Escape>Escape</UIRethemedWork_Help_Escape>
+	<!-- EN: Closes the window on top, then the tab. -->
+	<UIRethemedWork_Help_EscapeDoes>Закрывает верхнее окно, затем вкладку.</UIRethemedWork_Help_EscapeDoes>
+	<!-- EN: Flames, top left -->
+	<UIRethemedWork_Help_Flames>Пламя, сверху слева</UIRethemedWork_Help_Flames>
+	<!-- EN: Their passion for it. -->
+	<UIRethemedWork_Help_FlamesDoes>Их страсть к ней.</UIRethemedWork_Help_FlamesDoes>
+	<!-- EN: Arrow on a side panel -->
+	<UIRethemedWork_Help_Fold>Стрелка на боковой панели</UIRethemedWork_Help_Fold>
+	<!-- EN: Folds the filters or templates away. Click the strip to open it again. -->
+	<UIRethemedWork_Help_FoldDoes>Сворачивает фильтры или шаблоны. Нажмите полосу, чтобы открыть снова.</UIRethemedWork_Help_FoldDoes>
+	<!-- EN: Click to fold or open. -->
+	<UIRethemedWork_Help_FoldTip>Нажмите, чтобы свернуть или открыть.</UIRethemedWork_Help_FoldTip>
+	<!-- EN: Gear -->
+	<UIRethemedWork_Help_Gear>Шестерёнка</UIRethemedWork_Help_Gear>
+	<!-- EN: Opens the tab's settings. Colours are in Core's settings. -->
+	<UIRethemedWork_Help_GearDoes>Открывает настройки вкладки. Цвета находятся в настройках Core.</UIRethemedWork_Help_GearDoes>
+	<!-- EN: Gold edge -->
+	<UIRethemedWork_Help_GoldEdge>Золотая кайма</UIRethemedWork_Help_GoldEdge>
+	<!-- EN: Their skill is 8 or more. The higher it is, the more gold. -->
+	<UIRethemedWork_Help_GoldEdgeDoes>Их навык равен 8 или больше. Чем он выше, тем больше золота.</UIRethemedWork_Help_GoldEdgeDoes>
+	<!-- EN: Click a group's heading -->
+	<UIRethemedWork_Help_GroupHeading>Нажмите заголовок группы</UIRethemedWork_Help_GroupHeading>
+	<!-- EN: Folds its colonists away, or opens them. A job's count sets that job for all of them, and with Batch changes on its checkbox selects everyone in it. -->
+	<UIRethemedWork_Help_GroupHeadingDoes>Сворачивает её колонистов или открывает их. Число работы устанавливает эту работу для всех них, а при включённых «Пакетных изменениях» её флажок выбирает всех в ней.</UIRethemedWork_Help_GroupHeadingDoes>
+	<!-- EN: Hatched -->
+	<UIRethemedWork_Help_Hatched>Заштрихованный</UIRethemedWork_Help_Hatched>
+	<!-- EN: They can't do it at all. Hover to see why. -->
+	<UIRethemedWork_Help_HatchedDoes>Они совсем не умеют это делать. Наведите, чтобы увидеть причину.</UIRethemedWork_Help_HatchedDoes>
+	<!-- EN: Caret over a heading -->
+	<UIRethemedWork_Help_HeadCaret>Галочка над заголовком</UIRethemedWork_Help_HeadCaret>
+	<!-- EN: Opens its tasks. Expand all and Collapse all are over the names. -->
+	<UIRethemedWork_Help_HeadCaretDoes>Открывает его задачи. «Развернуть все» и «Свернуть все» находятся над названиями.</UIRethemedWork_Help_HeadCaretDoes>
+	<!-- EN: Click a heading -->
+	<UIRethemedWork_Help_HeadClick>Нажмите заголовок</UIRethemedWork_Help_HeadClick>
+	<!-- EN: Sorts by skill, best first. Click again to reverse it, and a third time to reset. -->
+	<UIRethemedWork_Help_HeadClickDoes>Сортирует по навыку, лучшие первыми. Нажмите ещё раз, чтобы развернуть, и в третий раз, чтобы сбросить.</UIRethemedWork_Help_HeadClickDoes>
+	<!-- EN: Ctrl + click -->
+	<UIRethemedWork_Help_HeadCtrl>Ctrl + клик</UIRethemedWork_Help_HeadCtrl>
+	<!-- EN: Opens or closes its tasks. Needs the Tasks switch. -->
+	<UIRethemedWork_Help_HeadCtrlDoes>Открывает или закрывает его задачи. Требует переключатель «Задачи».</UIRethemedWork_Help_HeadCtrlDoes>
+	<!-- EN: Right-click a heading -->
+	<UIRethemedWork_Help_HeadRight>Правый клик по заголовку</UIRethemedWork_Help_HeadRight>
+	<!-- EN: Opens its menu: set it for everyone, sort by priority, timers and tasks. -->
+	<UIRethemedWork_Help_HeadRightDoes>Открывает его меню: установить для всех, сортировать по приоритету, таймеры и задачи.</UIRethemedWork_Help_HeadRightDoes>
+	<!-- EN: Shift + click -->
+	<UIRethemedWork_Help_HeadShift>Shift + клик</UIRethemedWork_Help_HeadShift>
+	<!-- EN: One step sooner for everyone selected, or everyone shown. -->
+	<UIRethemedWork_Help_HeadShiftDoes>На шаг раньше для всех выбранных или всех показанных.</UIRethemedWork_Help_HeadShiftDoes>
+	<!-- EN: Shift + right-click -->
+	<UIRethemedWork_Help_HeadShiftRight>Shift + правый клик</UIRethemedWork_Help_HeadShiftRight>
+	<!-- EN: One step later for everyone selected, or everyone shown. -->
+	<UIRethemedWork_Help_HeadShiftRightDoes>На шаг позже для всех выбранных или всех показанных.</UIRethemedWork_Help_HeadShiftRightDoes>
+	<!-- EN: Clock on a heading -->
+	<UIRethemedWork_Help_HeadTimer>Часы на заголовке</UIRethemedWork_Help_HeadTimer>
+	<!-- EN: Someone has timed hours for it. -->
+	<UIRethemedWork_Help_HeadTimerDoes>У кого-то для неё нормированные часы.</UIRethemedWork_Help_HeadTimerDoes>
+	<!-- EN: Over a heading, one step sooner or later for everyone selected, or everyone shown. -->
+	<UIRethemedWork_Help_HeadWheelDoes>Над заголовком — на шаг раньше или позже для всех выбранных или всех показанных.</UIRethemedWork_Help_HeadWheelDoes>
+	<!-- EN: Hours strip -->
+	<UIRethemedWork_Help_Hours>Полоса часов</UIRethemedWork_Help_Hours>
+	<!-- EN: Click, Ctrl, Shift or drag to pick hours. All day picks every hour. -->
+	<UIRethemedWork_Help_HoursDoes>Клик, Ctrl, Shift или перетаскивание для выбора часов. «Весь день» выбирает каждый час.</UIRethemedWork_Help_HoursDoes>
+	<!-- EN: Colonist card -->
+	<UIRethemedWork_Help_IconCard>Карточка колониста</UIRethemedWork_Help_IconCard>
+	<!-- EN: Sets all their priorities in one place. -->
+	<UIRethemedWork_Help_IconCardDoes>Устанавливает все их приоритеты в одном месте.</UIRethemedWork_Help_IconCardDoes>
+	<!-- EN: Copy -->
+	<UIRethemedWork_Help_IconCopy>Копировать</UIRethemedWork_Help_IconCopy>
+	<!-- EN: Copies their priorities. -->
+	<UIRethemedWork_Help_IconCopyDoes>Копирует их приоритеты.</UIRethemedWork_Help_IconCopyDoes>
+	<!-- EN: Ideoligion -->
+	<UIRethemedWork_Help_IconIdeo>Идеология</UIRethemedWork_Help_IconIdeo>
+	<!-- EN: Opens it on the Ideoligions tab. -->
+	<UIRethemedWork_Help_IconIdeoDoes>Открывает её на вкладке идеологий.</UIRethemedWork_Help_IconIdeoDoes>
+	<!-- EN: Info -->
+	<UIRethemedWork_Help_IconInfo>Информация</UIRethemedWork_Help_IconInfo>
+	<!-- EN: Opens the game's info card. -->
+	<UIRethemedWork_Help_IconInfoDoes>Открывает карточку информации игры.</UIRethemedWork_Help_IconInfoDoes>
+	<!-- EN: Paste -->
+	<UIRethemedWork_Help_IconPaste>Вставить</UIRethemedWork_Help_IconPaste>
+	<!-- EN: Pastes the copied priorities onto them. -->
+	<UIRethemedWork_Help_IconPasteDoes>Вставляет скопированные приоритеты на них.</UIRethemedWork_Help_IconPasteDoes>
+	<!-- EN: Xenotype -->
+	<UIRethemedWork_Help_IconXeno>Ксенотип</UIRethemedWork_Help_IconXeno>
+	<!-- EN: Hover for their xenotype. -->
+	<UIRethemedWork_Help_IconXenoDoes>Наведите, чтобы увидеть их ксенотип.</UIRethemedWork_Help_IconXenoDoes>
+	<!-- EN: Keys -->
+	<UIRethemedWork_Help_Keys>Клавиши</UIRethemedWork_Help_Keys>
+	<!-- EN: Faint line -->
+	<UIRethemedWork_Help_LineFaint>Бледная линия</UIRethemedWork_Help_LineFaint>
+	<!-- EN: Nobody here can do it. -->
+	<UIRethemedWork_Help_LineFaintDoes>Никто здесь её не умеет делать.</UIRethemedWork_Help_LineFaintDoes>
+	<!-- EN: Green line -->
+	<UIRethemedWork_Help_LineGreen>Зелёная линия</UIRethemedWork_Help_LineGreen>
+	<!-- EN: Someone has the job on. -->
+	<UIRethemedWork_Help_LineGreenDoes>Кто-то включил эту работу.</UIRethemedWork_Help_LineGreenDoes>
+	<!-- EN: Red line -->
+	<UIRethemedWork_Help_LineRed>Красная линия</UIRethemedWork_Help_LineRed>
+	<!-- EN: Nobody who can do it has it on. -->
+	<UIRethemedWork_Help_LineRedDoes>Никто из умеющих её делать не включил её.</UIRethemedWork_Help_LineRedDoes>
+	<!-- EN: What you see -->
+	<UIRethemedWork_Help_Marks>Что вы видите</UIRethemedWork_Help_Marks>
+	<!-- EN: Number colour -->
+	<UIRethemedWork_Help_NumberColour>Цвет номера</UIRethemedWork_Help_NumberColour>
+	<!-- EN: The priority. Green is 1, then yellow and tan, down to gray for the last. -->
+	<UIRethemedWork_Help_NumberColourDoes>Приоритет. Зелёный — это 1, затем жёлтый и коричневатый, до серого для последнего.</UIRethemedWork_Help_NumberColourDoes>
+	<!-- EN: On each row -->
+	<UIRethemedWork_Help_OnRows>На каждой строке</UIRethemedWork_Help_OnRows>
+	<!-- EN: Boxes -->
+	<UIRethemedWork_Help_PageBoxes>Квадраты</UIRethemedWork_Help_PageBoxes>
+	<!-- EN: Colonists -->
+	<UIRethemedWork_Help_PageColonists>Колонисты</UIRethemedWork_Help_PageColonists>
+	<!-- EN: General -->
+	<UIRethemedWork_Help_PageGeneral>Общее</UIRethemedWork_Help_PageGeneral>
+	<!-- EN: Jobs -->
+	<UIRethemedWork_Help_PageJobs>Работы</UIRethemedWork_Help_PageJobs>
+	<!-- EN: Templates -->
+	<UIRethemedWork_Help_PageTemplates>Шаблоны</UIRethemedWork_Help_PageTemplates>
+	<!-- EN: Panels -->
+	<UIRethemedWork_Help_Panels>Панели</UIRethemedWork_Help_Panels>
+	<!-- EN: Red dot -->
+	<UIRethemedWork_Help_RedDot>Красная точка</UIRethemedWork_Help_RedDot>
+	<!-- EN: Their ideoligion is against it. -->
+	<UIRethemedWork_Help_RedDotDoes>Их идеология против этого.</UIRethemedWork_Help_RedDotDoes>
+	<!-- EN: Red edge -->
+	<UIRethemedWork_Help_RedEdge>Красная кайма</UIRethemedWork_Help_RedEdge>
+	<!-- EN: Their body can't do it right now, or it's on and their skill is 2 or less. -->
+	<UIRethemedWork_Help_RedEdgeDoes>Их тело сейчас это не может сделать, или работа включена, а их навык равен 2 или меньше.</UIRethemedWork_Help_RedEdgeDoes>
+	<!-- EN: Ring round a box -->
+	<UIRethemedWork_Help_Ring>Кольцо вокруг квадрата</UIRethemedWork_Help_Ring>
+	<!-- EN: What they're doing right now. -->
+	<UIRethemedWork_Help_RingDoes>Что они делают прямо сейчас.</UIRethemedWork_Help_RingDoes>
+	<!-- EN: Click a row -->
+	<UIRethemedWork_Help_RowClick>Нажмите строку</UIRethemedWork_Help_RowClick>
+	<!-- EN: Selects just them. Clicking a selected row clears the selection. -->
+	<UIRethemedWork_Help_RowClickDoes>Выбирает только его. Клик по выбранной строке снимает выбор.</UIRethemedWork_Help_RowClickDoes>
+	<!-- EN: Ctrl + click -->
+	<UIRethemedWork_Help_RowCtrl>Ctrl + клик</UIRethemedWork_Help_RowCtrl>
+	<!-- EN: Adds them to the selection, or takes them out. -->
+	<UIRethemedWork_Help_RowCtrlDoes>Добавляет их к выбору или убирает их.</UIRethemedWork_Help_RowCtrlDoes>
+	<!-- EN: Double-click -->
+	<UIRethemedWork_Help_RowDouble>Двойной клик</UIRethemedWork_Help_RowDouble>
+	<!-- EN: Goes to them on the map. -->
+	<UIRethemedWork_Help_RowDoubleDoes>Переходит к ним на карте.</UIRethemedWork_Help_RowDoubleDoes>
+	<!-- EN: Right-click a name -->
+	<UIRethemedWork_Help_RowRight>Правый клик по имени</UIRethemedWork_Help_RowRight>
+	<!-- EN: Opens their menu: templates, copy and paste, hide and more. -->
+	<UIRethemedWork_Help_RowRightDoes>Открывает их меню: шаблоны, копирование и вставка, скрытие и другое.</UIRethemedWork_Help_RowRightDoes>
+	<!-- EN: Shift + click -->
+	<UIRethemedWork_Help_RowShift>Shift + клик</UIRethemedWork_Help_RowShift>
+	<!-- EN: Selects everyone from the last one you clicked. -->
+	<UIRethemedWork_Help_RowShiftDoes>Выбирает всех от последнего нажатого вами.</UIRethemedWork_Help_RowShiftDoes>
+	<!-- EN: Yellow tag -->
+	<UIRethemedWork_Help_RowTag>Жёлтая метка</UIRethemedWork_Help_RowTag>
+	<!-- EN: Changed by hand since getting their template. Click it to put them back. -->
+	<UIRethemedWork_Help_RowTagDoes>Изменено вручную после получения их шаблона. Нажмите её, чтобы вернуть их.</UIRethemedWork_Help_RowTagDoes>
+	<!-- EN: Right-click a template tag -->
+	<UIRethemedWork_Help_RowTagRight>Правый клик по метке шаблона</UIRethemedWork_Help_RowTagRight>
+	<!-- EN: Change their template, make a new one from them, or remove it. -->
+	<UIRethemedWork_Help_RowTagRightDoes>Изменить их шаблон, сделать из них новый или убрать его.</UIRethemedWork_Help_RowTagRightDoes>
+	<!-- EN: Checkbox at the start -->
+	<UIRethemedWork_Help_RowTick>Флажок в начале</UIRethemedWork_Help_RowTick>
+	<!-- EN: Selects them. Drag down to select several, or use the heading's to select everyone. -->
+	<UIRethemedWork_Help_RowTickDoes>Выбирает их. Потяните вниз, чтобы выбрать нескольких, или используйте флажок заголовка, чтобы выбрать всех.</UIRethemedWork_Help_RowTickDoes>
+	<!-- EN: Shift + wheel -->
+	<UIRethemedWork_Help_ScrollAcross>Shift + колесо</UIRethemedWork_Help_ScrollAcross>
+	<!-- EN: Scrolls the jobs sideways. -->
+	<UIRethemedWork_Help_ScrollAcrossDoes>Прокручивает работы вбок.</UIRethemedWork_Help_ScrollAcrossDoes>
+	<!-- EN: Click the search -->
+	<UIRethemedWork_Help_Search>Нажмите поиск</UIRethemedWork_Help_Search>
+	<!-- EN: Finds colonists by name or template. Until you click it, your keys go to the game. -->
+	<UIRethemedWork_Help_SearchDoes>Ищет колонистов по имени или шаблону. Пока вы не нажали его, ваши клавиши идут в игру.</UIRethemedWork_Help_SearchDoes>
+	<!-- EN: Shade -->
+	<UIRethemedWork_Help_Shade>Оттенок</UIRethemedWork_Help_Shade>
+	<!-- EN: Their skill at the job. Lighter is better. -->
+	<UIRethemedWork_Help_ShadeDoes>Их навык по работе. Светлее — лучше.</UIRethemedWork_Help_ShadeDoes>
+	<!-- EN: Number, bottom right -->
+	<UIRethemedWork_Help_SkillNumber>Номер, снизу справа</UIRethemedWork_Help_SkillNumber>
+	<!-- EN: Their skill level, red when low, then yellow, then green from 8. Needs the Skill levels switch. -->
+	<UIRethemedWork_Help_SkillNumberDoes>Их уровень навыка, красный, когда низкий, затем жёлтый, затем зелёный с 8. Требует переключатель «Уровни навыков».</UIRethemedWork_Help_SkillNumberDoes>
+	<!-- EN: Sort button -->
+	<UIRethemedWork_Help_Sort>Кнопка сортировки</UIRethemedWork_Help_Sort>
+	<!-- EN: Sorts and groups the list. -->
+	<UIRethemedWork_Help_SortDoes>Сортирует и группирует список.</UIRethemedWork_Help_SortDoes>
+	<!-- EN: Batch changes -->
+	<UIRethemedWork_Help_SwitchBatch>Пакетные изменения</UIRethemedWork_Help_SwitchBatch>
+	<!-- EN: Adds checkboxes to select colonists, and a row to change them together. -->
+	<UIRethemedWork_Help_SwitchBatchDoes>Добавляет флажки для выбора колонистов и ряд, чтобы изменять их вместе.</UIRethemedWork_Help_SwitchBatchDoes>
+	<!-- EN: Bar groups -->
+	<UIRethemedWork_Help_SwitchGroups>Группы панели</UIRethemedWork_Help_SwitchGroups>
+	<!-- EN: Groups the list by another mod's groups, such as those made on Colonist Portrait's colonist bar, and back. Only there while that mod is loaded. -->
+	<UIRethemedWork_Help_SwitchGroupsDoes>Группирует список по группам другого мода, например созданным на панели колонистов Colonist Portrait, и обратно. Доступно только, пока этот мод загружен.</UIRethemedWork_Help_SwitchGroupsDoes>
+	<!-- EN: Manual priorities -->
+	<UIRethemedWork_Help_SwitchManual>Ручные приоритеты</UIRethemedWork_Help_SwitchManual>
+	<!-- EN: Orders work by number, like the game's own checkbox. -->
+	<UIRethemedWork_Help_SwitchManualDoes>Упорядочивает работы по номеру, как собственный флажок игры.</UIRethemedWork_Help_SwitchManualDoes>
+	<!-- EN: Number keys -->
+	<UIRethemedWork_Help_SwitchNumbers>Цифровые клавиши</UIRethemedWork_Help_SwitchNumbers>
+	<!-- EN: Lets 1 to 9 set the box under the mouse. Off leaves the keys to the game. -->
+	<UIRethemedWork_Help_SwitchNumbersDoes>Позволяет от 1 до 9 устанавливать квадрат под мышью. Когда отключено, клавиши остаются за игрой.</UIRethemedWork_Help_SwitchNumbersDoes>
+	<!-- EN: Skill levels -->
+	<UIRethemedWork_Help_SwitchSkills>Уровни навыков</UIRethemedWork_Help_SwitchSkills>
+	<!-- EN: Shows each colonist's skill on the corner of its box. -->
+	<UIRethemedWork_Help_SwitchSkillsDoes>Показывает навык каждого колониста в углу его квадрата.</UIRethemedWork_Help_SwitchSkillsDoes>
+	<!-- EN: Tasks -->
+	<UIRethemedWork_Help_SwitchTasks>Задачи</UIRethemedWork_Help_SwitchTasks>
+	<!-- EN: Lets jobs open into tasks, each with its own priority. -->
+	<UIRethemedWork_Help_SwitchTasksDoes>Позволяет работам открываться в задачи, каждая со своим приоритетом.</UIRethemedWork_Help_SwitchTasksDoes>
+	<!-- EN: Timed priorities -->
+	<UIRethemedWork_Help_SwitchTimed>Нормированные приоритеты</UIRethemedWork_Help_SwitchTimed>
+	<!-- EN: Shows an hours strip. Pick hours on it, and changes only set those hours. -->
+	<UIRethemedWork_Help_SwitchTimedDoes>Показывает полосу часов. Выбирайте на ней часы, и изменения будут устанавливать только эти часы.</UIRethemedWork_Help_SwitchTimedDoes>
+	<!-- EN: Switches -->
+	<UIRethemedWork_Help_Switches>Переключатели</UIRethemedWork_Help_Switches>
+	<!-- EN: Dot, top right -->
+	<UIRethemedWork_Help_TaskDot>Точка, сверху справа</UIRethemedWork_Help_TaskDot>
+	<!-- EN: Some of its tasks have a priority of their own. -->
+	<UIRethemedWork_Help_TaskDotDoes>У некоторых из её задач есть собственный приоритет.</UIRethemedWork_Help_TaskDotDoes>
+	<!-- EN: Auto assign -->
+	<UIRethemedWork_Help_TemplateAuto>Автоназначение</UIRethemedWork_Help_TemplateAuto>
+	<!-- EN: Gives each colonist the template that suits their skills and passions best. -->
+	<UIRethemedWork_Help_TemplateAutoDoes>Даёт каждому колонисту шаблон, который лучше всего подходит его навыкам и страстям.</UIRethemedWork_Help_TemplateAutoDoes>
+	<!-- EN: Its window's buttons -->
+	<UIRethemedWork_Help_TemplateButtons>Кнопки его окна</UIRethemedWork_Help_TemplateButtons>
+	<!-- EN: Give it to those selected, or edit, duplicate, hide, reset or delete it. -->
+	<UIRethemedWork_Help_TemplateButtonsDoes>Дать его выбранным, или изменить, дублировать, скрыть, сбросить или удалить его.</UIRethemedWork_Help_TemplateButtonsDoes>
+	<!-- EN: Click a template -->
+	<UIRethemedWork_Help_TemplateCard>Нажмите шаблон</UIRethemedWork_Help_TemplateCard>
+	<!-- EN: Opens it in its own window. Click again to close it. -->
+	<UIRethemedWork_Help_TemplateCardDoes>Открывает его в собственном окне. Нажмите ещё раз, чтобы закрыть.</UIRethemedWork_Help_TemplateCardDoes>
+	<!-- EN: Change a template -->
+	<UIRethemedWork_Help_TemplateFollow>Изменить шаблон</UIRethemedWork_Help_TemplateFollow>
+	<!-- EN: Everyone still following it changes too. -->
+	<UIRethemedWork_Help_TemplateFollowDoes>Все, всё ещё следующие ему, тоже изменятся.</UIRethemedWork_Help_TemplateFollowDoes>
+	<!-- EN: Template, on Batch changes -->
+	<UIRethemedWork_Help_TemplateGive>Шаблон в «Пакетных изменениях»</UIRethemedWork_Help_TemplateGive>
+	<!-- EN: Gives one to everyone selected. -->
+	<UIRethemedWork_Help_TemplateGiveDoes>Даёт его всем выбранным.</UIRethemedWork_Help_TemplateGiveDoes>
+	<!-- EN: Add or take away templates... -->
+	<UIRethemedWork_Help_TemplateMany>Добавить или убрать шаблоны...</UIRethemedWork_Help_TemplateMany>
+	<!-- EN: On a colonist's menu. Gives them several, and each job takes the soonest priority. -->
+	<UIRethemedWork_Help_TemplateManyDoes>В меню колониста. Даёт им несколько, и каждая работа берёт самый ранний приоритет.</UIRethemedWork_Help_TemplateManyDoes>
+	<!-- EN: Ctrl + Z -->
+	<UIRethemedWork_Help_Undo>Ctrl + Z</UIRethemedWork_Help_Undo>
+	<!-- EN: Undoes your last change. So does the undo button by the colonist count. -->
+	<UIRethemedWork_Help_UndoDoes>Отменяет ваше последнее изменение. Так же делает кнопка отмены рядом с числом колонистов.</UIRethemedWork_Help_UndoDoes>
+	<!-- EN: Wheel -->
+	<UIRethemedWork_Help_Wheel>Колесо мыши</UIRethemedWork_Help_Wheel>
+	<!-- EN: Hide {0} -->
+	<UIRethemedWork_Hide>Скрыть {0}</UIRethemedWork_Hide>
+	<!-- EN: Hide -->
+	<UIRethemedWork_HideColumn>Скрыть</UIRethemedWork_HideColumn>
+	<!-- EN: Show or hide the job's column in the tab. A hidden job keeps everyone's priorities, and they still do it. -->
+	<UIRethemedWork_HideColumnTip>Показать или скрыть столбец работы на вкладке. Скрытая работа сохраняет приоритеты всех, и они всё равно её выполняют.</UIRethemedWork_HideColumnTip>
+	<!-- EN: Out of the list until you bring them back -->
+	<UIRethemedWork_HideNote>Вне списка, пока вы не вернёте их</UIRethemedWork_HideNote>
+	<!-- EN: Hide its tasks -->
+	<UIRethemedWork_HideTasks>Скрыть её задачи</UIRethemedWork_HideTasks>
+	<!-- EN: Their priorities stay -->
+	<UIRethemedWork_HideTasksNote>Их приоритеты остаются</UIRethemedWork_HideTasksNote>
+	<!-- EN: Hide -->
+	<UIRethemedWork_HideTemplate>Скрыть</UIRethemedWork_HideTemplate>
+	<!-- EN: Hide it from the menus and auto assign. It stays here, faded, to show again. -->
+	<UIRethemedWork_HideTemplateTip>Скрыть его из меню и автоназначения. Он останется здесь, приглушённым, чтобы показать снова.</UIRethemedWork_HideTemplateTip>
+	<!-- EN: Click to pick this hour. Ctrl-click to add or drop it, Shift-click to pick the run from the last one, or drag across the hours. -->
+	<UIRethemedWork_HourControls>Нажмите, чтобы выбрать этот час. Ctrl+клик — добавить или убрать его, Shift+клик — выбрать от последнего, или потяните по часам.</UIRethemedWork_HourControls>
+	<!-- EN: Hours -->
+	<UIRethemedWork_Hours>Часы</UIRethemedWork_Hours>
+	<!-- EN: All day -->
+	<UIRethemedWork_HoursAll>Весь день</UIRethemedWork_HoursAll>
+	<!-- EN: Every hour is picked already. -->
+	<UIRethemedWork_HoursAllNone>Каждый час уже выбран.</UIRethemedWork_HoursAllNone>
+	<!-- EN: Pick every hour, so changes set the whole day. -->
+	<UIRethemedWork_HoursAllTip>Выбрать каждый час, чтобы изменения устанавливали весь день.</UIRethemedWork_HoursAllTip>
+	<!-- EN: Click its clock to pick these hours on the strip. -->
+	<UIRethemedWork_HoursClockClick>Нажмите его часы, чтобы выбрать эти часы на полосе.</UIRethemedWork_HoursClockClick>
+	<!-- EN: now, on this map -->
+	<UIRethemedWork_HoursNow>сейчас, на этой карте</UIRethemedWork_HoursNow>
+	<!-- EN: A change here sets the whole day and takes its timer off. -->
+	<UIRethemedWork_HoursSetsDay>Изменение здесь устанавливает весь день и снимает его таймер.</UIRethemedWork_HoursSetsDay>
+	<!-- EN: A change here sets {0}. -->
+	<UIRethemedWork_HoursSetsPicked>Изменение здесь устанавливает {0}.</UIRethemedWork_HoursSetsPicked>
+	<!-- EN: Changes to priorities now set {0}, by each colonist's own clock. The boxes show the first hour picked. A clock on a box means that job has hours of its own: click the clock to pick them here. -->
+	<UIRethemedWork_HoursTip>Изменения приоритетов теперь устанавливают {0}, по собственным часам каждого колониста. Квадраты показывают первый выбранный час. Часы на квадрате означают, что у этой работы есть собственные часы: нажмите часы, чтобы выбрать их здесь.</UIRethemedWork_HoursTip>
+	<!-- EN: Buildings -->
+	<UIRethemedWork_IconPage_Buildings>Постройки</UIRethemedWork_IconPage_Buildings>
+	<!-- EN: Anything you can build, as its own picture: a stove for a cook, a research bench for a researcher. -->
+	<UIRethemedWork_IconPage_BuildingsTip>Всё, что можно построить, как собственная картинка: плита для повара, исследовательский стол для исследователя.</UIRethemedWork_IconPage_BuildingsTip>
+	<!-- EN: Icons -->
+	<UIRethemedWork_IconPage_Icons>Значки</UIRethemedWork_IconPage_Icons>
+	<!-- EN: Every icon UI Rethemed - Core has. -->
+	<UIRethemedWork_IconPage_IconsTip>Каждый значок, который есть у UI Rethemed - Core.</UIRethemedWork_IconPage_IconsTip>
+	<!-- EN: Jobs and skills -->
+	<UIRethemedWork_IconPage_Jobs>Работы и навыки</UIRethemedWork_IconPage_Jobs>
+	<!-- EN: The picture of any job or skill, other mods' among them. -->
+	<UIRethemedWork_IconPage_JobsTip>Картинка любой работы или навыка, в том числе из других модов.</UIRethemedWork_IconPage_JobsTip>
+	<!-- EN: Search icons... -->
+	<UIRethemedWork_IconSearchHint>Поиск значков...</UIRethemedWork_IconSearchHint>
+	<!-- EN: {0} (skill) -->
+	<UIRethemedWork_IconSkill>{0} (навык)</UIRethemedWork_IconSkill>
+	<!-- EN: Info card -->
+	<UIRethemedWork_InfoCard>Карточка информации</UIRethemedWork_InfoCard>
+	<!-- EN: Open {0}'s info card. -->
+	<UIRethemedWork_InfoCardTip>Открыть карточку информации {0}.</UIRethemedWork_InfoCardTip>
+	<!-- EN: Colonists -->
+	<UIRethemedWork_Kind_Colonist>Колонисты</UIRethemedWork_Kind_Colonist>
+	<!-- EN: Your colonists. -->
+	<UIRethemedWork_Kind_ColonistTip>Ваши колонисты.</UIRethemedWork_Kind_ColonistTip>
+	<!-- EN: Guests -->
+	<UIRethemedWork_Kind_Guest>Гости</UIRethemedWork_Kind_Guest>
+	<!-- EN: People staying with you for a quest, refugees among them, who work while they're here. -->
+	<UIRethemedWork_Kind_GuestTip>Люди, остающиеся у вас по заданию, в том числе беженцы, которые работают, пока они здесь.</UIRethemedWork_Kind_GuestTip>
+	<!-- EN: Prisoners -->
+	<UIRethemedWork_Kind_Prisoner>Заключённые</UIRethemedWork_Kind_Prisoner>
+	<!-- EN: Your prisoners, where a mod puts them to work. -->
+	<UIRethemedWork_Kind_PrisonerTip>Ваши заключённые, там, где мод заставляет их работать.</UIRethemedWork_Kind_PrisonerTip>
+	<!-- EN: Slaves -->
+	<UIRethemedWork_Kind_Slave>Рабы</UIRethemedWork_Kind_Slave>
+	<!-- EN: Your slaves. -->
+	<UIRethemedWork_Kind_SlaveTip>Ваши рабы.</UIRethemedWork_Kind_SlaveTip>
+	<!-- EN: Go to them -->
+	<UIRethemedWork_Locate>Перейти к ним</UIRethemedWork_Locate>
+	<!-- EN: Off: everything a colonist has on is done in the game's own order, left to right. Click to order each colonist's work by number, 1 (done first) to {0}. -->
+	<UIRethemedWork_ManualOffTip>Выкл.: всё включённое у колониста выполняется в собственном порядке игры, слева направо. Нажмите, чтобы упорядочить работу каждого колониста по номеру, от 1 (выполняется первым) до {0}.</UIRethemedWork_ManualOffTip>
+	<!-- EN: On: each colonist's work is ordered by number, 1 done first and {0} last. Jobs at the same number go left to right. Click to turn it off. -->
+	<UIRethemedWork_ManualOnTip>Вкл.: работа каждого колониста упорядочена по номеру, 1 выполняется первым, а {0} последним. Работы с одинаковым номером идут слева направо. Нажмите, чтобы отключить.</UIRethemedWork_ManualOnTip>
+	<!-- EN: {0} colonists -->
+	<UIRethemedWork_MenuColonists>колонистов: {0}</UIRethemedWork_MenuColonists>
+	<!-- EN: {0} of {1} can -->
+	<UIRethemedWork_Menu_CanDo>Умеют: {0} из {1}</UIRethemedWork_Menu_CanDo>
+	<!-- EN: Copied priorities -->
+	<UIRethemedWork_Menu_Clipboard>Скопированные приоритеты</UIRethemedWork_Menu_Clipboard>
+	<!-- EN: Every job -->
+	<UIRethemedWork_Menu_EveryJob>Каждая работа</UIRethemedWork_Menu_EveryJob>
+	<!-- EN: The list -->
+	<UIRethemedWork_Menu_List>Список</UIRethemedWork_Menu_List>
+	<!-- EN: Set it to -->
+	<UIRethemedWork_Menu_SetTo>Установить на</UIRethemedWork_Menu_SetTo>
+	<!-- EN: Sort -->
+	<UIRethemedWork_Menu_Sort>Сортировка</UIRethemedWork_Menu_Sort>
+	<!-- EN: A step -->
+	<UIRethemedWork_Menu_Step>Шаг</UIRethemedWork_Menu_Step>
+	<!-- EN: Tasks -->
+	<UIRethemedWork_Menu_Tasks>Задачи</UIRethemedWork_Menu_Tasks>
+	<!-- EN: Templates -->
+	<UIRethemedWork_Menu_Templates>Шаблоны</UIRethemedWork_Menu_Templates>
+	<!-- EN: Work for {0} -->
+	<UIRethemedWork_Menu_WorkFor>Работа для {0}</UIRethemedWork_Menu_WorkFor>
+	<!-- EN: Priority -1 -->
+	<UIRethemedWork_MinusOne>Приоритет -1</UIRethemedWork_MinusOne>
+	<!-- EN: Done sooner: 3 becomes 2. Off stays off, 1 stays 1 -->
+	<UIRethemedWork_MinusOneNote>Выполняется раньше: 3 становится 2. Выключенное остаётся выключенным, 1 остаётся 1</UIRethemedWork_MinusOneNote>
+	<!-- EN: UI Rethemed - Work -->
+	<UIRethemedWork_ModName>UI Rethemed - Work</UIRethemedWork_ModName>
+	<!-- EN: Move left -->
+	<UIRethemedWork_MoveLeft>Влево</UIRethemedWork_MoveLeft>
+	<!-- EN: One place to the left in the tab. Ctrl-click to move it to the start. -->
+	<UIRethemedWork_MoveLeftTip>На одно место влево на вкладке. Ctrl+клик — переместить в начало.</UIRethemedWork_MoveLeftTip>
+	<!-- EN: Move right -->
+	<UIRethemedWork_MoveRight>Вправо</UIRethemedWork_MoveRight>
+	<!-- EN: One place to the right in the tab. Ctrl-click to move it to the end. -->
+	<UIRethemedWork_MoveRightTip>На одно место вправо на вкладке. Ctrl+клик — переместить в конец.</UIRethemedWork_MoveRightTip>
+	<!-- EN: Name -->
+	<UIRethemedWork_Name>Имя</UIRethemedWork_Name>
+	<!-- EN: New template from these -->
+	<UIRethemedWork_NewFromColonist>Новый шаблон из этих</UIRethemedWork_NewFromColonist>
+	<!-- EN: A template of {0}'s priorities now -->
+	<UIRethemedWork_NewFromColonistNote>Шаблон из текущих приоритетов {0}</UIRethemedWork_NewFromColonistNote>
+	<!-- EN: New template -->
+	<UIRethemedWork_NewTemplate>Новый шаблон</UIRethemedWork_NewTemplate>
+	<!-- EN: New template -->
+	<UIRethemedWork_NewTemplateName>Новый шаблон</UIRethemedWork_NewTemplateName>
+	<!-- EN: Make a template of your own. Your templates are kept with the mod's settings, so they're there in every game. -->
+	<UIRethemedWork_NewTemplateTip>Сделать ваш собственный шаблон. Ваши шаблоны хранятся с настройками мода, так что они будут в каждой игре.</UIRethemedWork_NewTemplateTip>
+	<!-- EN: New template -->
+	<UIRethemedWork_NewTemplateTitle>Новый шаблон</UIRethemedWork_NewTemplateTitle>
+	<!-- EN: No colonists to give work to. -->
+	<UIRethemedWork_NoColonists>Нет колонистов, которым можно дать работу.</UIRethemedWork_NoColonists>
+	<!-- EN: No colour -->
+	<UIRethemedWork_NoColour>Без цвета</UIRethemedWork_NoColour>
+	<!-- EN: Take the colour away: a column or a template goes back to none, a priority colour back to the theme's. -->
+	<UIRethemedWork_NoColourTip>Убрать цвет: столбец или шаблон возвращается к отсутствию цвета, а цвет приоритета — к цвету темы.</UIRethemedWork_NoColourTip>
+	<!-- EN: No group -->
+	<UIRethemedWork_NoGroup>Без группы</UIRethemedWork_NoGroup>
+	<!-- EN: No icons match the search. -->
+	<UIRethemedWork_NoIcons>Нет значков, соответствующих поиску.</UIRethemedWork_NoIcons>
+	<!-- EN: No template -->
+	<UIRethemedWork_NoTemplate>Без шаблона</UIRethemedWork_NoTemplate>
+	<!-- EN: No templates. Make one with the + above. -->
+	<UIRethemedWork_NoTemplates>Нет шаблонов. Создайте один кнопкой + выше.</UIRethemedWork_NoTemplates>
+	<!-- EN: None of them can do {0}. -->
+	<UIRethemedWork_NobodyCan>Никто из них не умеет {0}.</UIRethemedWork_NobodyCan>
+	<!-- EN: Nobody here has changed since they got their template. -->
+	<UIRethemedWork_NoneChanged>Никто здесь не изменился после получения своего шаблона.</UIRethemedWork_NoneChanged>
+	<!-- EN: Nobody matches the search and filters. -->
+	<UIRethemedWork_NoneShown>Никто не соответствует поиску и фильтрам.</UIRethemedWork_NoneShown>
+	<!-- EN: Nothing to undo. -->
+	<UIRethemedWork_NothingToUndo>Нечего отменять.</UIRethemedWork_NothingToUndo>
+	<!-- EN: Off: the number keys are left to the game's own hotkeys. Click to set a box by pressing 1 to 9 over it, and 0, Delete or Backspace to turn it off. -->
+	<UIRethemedWork_NumberKeysOffTip>Выкл.: цифровые клавиши остаются за собственными горячими клавишами игры. Нажмите, чтобы устанавливать квадрат нажатием от 1 до 9 над ним и 0, Delete или Backspace, чтобы отключить.</UIRethemedWork_NumberKeysOffTip>
+	<!-- EN: On: press 1 to 9 with the mouse over a box to set it, and 0, Delete or Backspace to turn it off. Click to leave the number keys to the game's own hotkeys. -->
+	<UIRethemedWork_NumberKeysOnTip>Вкл.: нажимайте от 1 до 9 при мыши над квадратом, чтобы установить его, и 0, Delete или Backspace, чтобы отключить. Нажмите, чтобы оставить цифровые клавиши собственным горячим клавишам игры.</UIRethemedWork_NumberKeysOnTip>
+	<!-- EN: Off -->
+	<UIRethemedWork_Off>Выкл.</UIRethemedWork_Off>
+	<!-- EN: On -->
+	<UIRethemedWork_On>Вкл.</UIRethemedWork_On>
+	<!-- EN: burning passion -->
+	<UIRethemedWork_PassionMajor>горячая страсть</UIRethemedWork_PassionMajor>
+	<!-- EN: passion -->
+	<UIRethemedWork_PassionMinor>страсть</UIRethemedWork_PassionMinor>
+	<!-- EN: Paste priorities -->
+	<UIRethemedWork_Paste>Вставить приоритеты</UIRethemedWork_Paste>
+	<!-- EN: The copied priorities, on to {0} -->
+	<UIRethemedWork_PasteNote>Скопированные приоритеты на {0}</UIRethemedWork_PasteNote>
+	<!-- EN: Copy someone's priorities first, from the copy button on their row -->
+	<UIRethemedWork_PasteNothing>Сначала скопируйте чьи-то приоритеты кнопкой копирования в его строке</UIRethemedWork_PasteNothing>
+	<!-- EN: {0}'s priorities on to {1}. -->
+	<UIRethemedWork_PasteRowTip>Приоритеты {0} на {1}.</UIRethemedWork_PasteRowTip>
+	<!-- EN: Pick all {0} -->
+	<UIRethemedWork_PickAll>Выбрать всех {0}</UIRethemedWork_PickAll>
+	<!-- EN: Pick everyone shown -->
+	<UIRethemedWork_PickAllTick>Выбрать всех показанных</UIRethemedWork_PickAllTick>
+	<!-- EN: Pick everyone shown, or no one if they all are. -->
+	<UIRethemedWork_PickAllTickTip>Выбрать всех показанных, или никого, если они уже все выбраны.</UIRethemedWork_PickAllTickTip>
+	<!-- EN: Pick everyone shown, to change them all at once. -->
+	<UIRethemedWork_PickAllTip>Выбрать всех показанных, чтобы изменить их всех сразу.</UIRethemedWork_PickAllTip>
+	<!-- EN: Colour for {0} -->
+	<UIRethemedWork_PickColumnColour>Цвет для {0}</UIRethemedWork_PickColumnColour>
+	<!-- EN: Select group -->
+	<UIRethemedWork_PickGroup>Выбрать группу</UIRethemedWork_PickGroup>
+	<!-- EN: Select everyone in {0}, or no one in it if they all are. -->
+	<UIRethemedWork_PickGroupTip>Выбрать всех в {0}, или никого в ней, если они все уже выбраны.</UIRethemedWork_PickGroupTip>
+	<!-- EN: Highest priority colour -->
+	<UIRethemedWork_PickHighColour>Цвет высшего приоритета</UIRethemedWork_PickHighColour>
+	<!-- EN: Icon for {0} -->
+	<UIRethemedWork_PickIcon>Значок для {0}</UIRethemedWork_PickIcon>
+	<!-- EN: Lowest priority colour -->
+	<UIRethemedWork_PickLowColour>Цвет низшего приоритета</UIRethemedWork_PickLowColour>
+	<!-- EN: Colour for {0} -->
+	<UIRethemedWork_PickTemplateColour>Цвет для {0}</UIRethemedWork_PickTemplateColour>
+	<!-- EN: Pick -->
+	<UIRethemedWork_PickTick>Выбрать</UIRethemedWork_PickTick>
+	<!-- EN: Select them to change with the others in Batch changes, under the list. Shift-click selects a run. Drag down the checkboxes to select many. -->
+	<UIRethemedWork_PickTickTip>Выбрать их, чтобы изменять вместе с остальными в «Пакетных изменениях» под списком. Shift+клик выбирает подряд идущих. Потяните вниз по флажкам, чтобы выбрать многих.</UIRethemedWork_PickTickTip>
+	<!-- EN: Priority +1 -->
+	<UIRethemedWork_PlusOne>Приоритет +1</UIRethemedWork_PlusOne>
+	<!-- EN: Done later: 2 becomes 3. Off stays off, the last stays last -->
+	<UIRethemedWork_PlusOneNote>Выполняется позже: 2 становится 3. Выключенное остаётся выключенным, последнее остаётся последним</UIRethemedWork_PlusOneNote>
+	<!-- EN: Column colour -->
+	<UIRethemedWork_PriorityColours_Column>Цвет столбца</UIRethemedWork_PriorityColours_Column>
+	<!-- EN: Each job in its column's colour, brighter, or the single colour where it has none -->
+	<UIRethemedWork_PriorityColours_ColumnNote>Каждая работа в цвете своего столбца, ярче, или в едином цвете, где его нет</UIRethemedWork_PriorityColours_ColumnNote>
+	<!-- EN: Single colour -->
+	<UIRethemedWork_PriorityColours_Single>Единый цвет</UIRethemedWork_PriorityColours_Single>
+	<!-- EN: Every job from the highest colour through yellow and tan to the lowest, picked below -->
+	<UIRethemedWork_PriorityColours_SingleNote>Каждая работа от высшего цвета через жёлтый и коричневатый до низшего, выбор ниже</UIRethemedWork_PriorityColours_SingleNote>
+	<!-- EN: Priority {0} -->
+	<UIRethemedWork_PriorityN>Приоритет {0}</UIRethemedWork_PriorityN>
+	<!-- EN: Remove timed hours -->
+	<UIRethemedWork_RemoveHours>Убрать нормированные часы</UIRethemedWork_RemoveHours>
+	<!-- EN: Take the timed hours off {0} for {1}? Each keeps the priority it has this hour, all day, and the hours set for it are lost. -->
+	<UIRethemedWork_RemoveHoursConfirm>Снять нормированные часы с {0} для {1}? Каждый сохраняет приоритет этого часа на весь день, а установленные для него часы теряются.</UIRethemedWork_RemoveHoursConfirm>
+	<!-- EN: Keeps the priority it has this hour, all day -->
+	<UIRethemedWork_RemoveHoursNote>Сохраняет приоритет этого часа на весь день</UIRethemedWork_RemoveHoursNote>
+	<!-- EN: Reset colours -->
+	<UIRethemedWork_ResetColours>Сбросить цвета</UIRethemedWork_ResetColours>
+	<!-- EN: Put the highest and lowest priority colours back to their defaults? The colours you picked will be lost. -->
+	<UIRethemedWork_ResetColoursConfirm>Вернуть цвета высшего и низшего приоритетов к значениям по умолчанию? Выбранные вами цвета будут потеряны.</UIRethemedWork_ResetColoursConfirm>
+	<!-- EN: The colours are already the defaults. -->
+	<UIRethemedWork_ResetColoursNone>Цвета уже по умолчанию.</UIRethemedWork_ResetColoursNone>
+	<!-- EN: Put the highest and lowest colours back to their defaults. -->
+	<UIRethemedWork_ResetColoursTip>Вернуть высший и низший цвета к их значениям по умолчанию.</UIRethemedWork_ResetColoursTip>
+	<!-- EN: Reset columns -->
+	<UIRethemedWork_ResetColumns>Сбросить столбцы</UIRethemedWork_ResetColumns>
+	<!-- EN: Put every job back in the game's order, shown and with no colour? Your order, icons, colours and hidden jobs will be lost. -->
+	<UIRethemedWork_ResetColumnsConfirm>Вернуть каждую работу в порядок игры, показанной и без цвета? Ваш порядок, значки, цвета и скрытые работы будут потеряны.</UIRethemedWork_ResetColumnsConfirm>
+	<!-- EN: The columns are already in the game's order, all shown, with no colours. -->
+	<UIRethemedWork_ResetColumnsNone>Столбцы уже в порядке игры, все показаны, без цветов.</UIRethemedWork_ResetColumnsNone>
+	<!-- EN: Put every job back in the game's order, shown, with its own icon and no colour. -->
+	<UIRethemedWork_ResetColumnsTip>Вернуть каждую работу в порядок игры, показанной, с её собственным значком и без цвета.</UIRethemedWork_ResetColumnsTip>
+	<!-- EN: Put the {0} template back as it came? Your changes to it are lost. -->
+	<UIRethemedWork_ResetConfirm>Вернуть шаблон {0} к исходному? Ваши изменения в нём будут потеряны.</UIRethemedWork_ResetConfirm>
+	<!-- EN: Reset filters -->
+	<UIRethemedWork_ResetFilters>Сбросить фильтры</UIRethemedWork_ResetFilters>
+	<!-- EN: Clear the search and every filter, and bring back everyone hidden. -->
+	<UIRethemedWork_ResetFiltersTip>Очистить поиск и каждый фильтр, и вернуть всех скрытых.</UIRethemedWork_ResetFiltersTip>
+	<!-- EN: Reset -->
+	<UIRethemedWork_ResetTemplate>Сбросить</UIRethemedWork_ResetTemplate>
+	<!-- EN: It's as it came: there's nothing to reset. -->
+	<UIRethemedWork_ResetTemplateNoneTip>Он уже исходный: сбрасывать нечего.</UIRethemedWork_ResetTemplateNoneTip>
+	<!-- EN: Put it back as it came, losing your changes to it. -->
+	<UIRethemedWork_ResetTemplateTip>Вернуть его к исходному, потеряв ваши изменения в нём.</UIRethemedWork_ResetTemplateTip>
+	<!-- EN: Click to clear picked: Ctrl drops just this one, Shift adds a run. Double-click to go to them, right-click for more. -->
+	<UIRethemedWork_RowPickedTip>Нажмите, чтобы снять выбор: Ctrl убирает только этого, Shift добавляет подряд. Двойной клик — перейти к нему, правый клик — подробнее.</UIRethemedWork_RowPickedTip>
+	<!-- EN: Click to pick just them: Ctrl adds or drops one, Shift adds a run. Double-click to go to them, right-click for more. -->
+	<UIRethemedWork_RowTip>Нажмите, чтобы выбрать только его: Ctrl добавляет или убирает одного, Shift добавляет подряд. Двойной клик — перейти к нему, правый клик — подробнее.</UIRethemedWork_RowTip>
+	<!-- EN: Save -->
+	<UIRethemedWork_Save>Сохранить</UIRethemedWork_Save>
+	<!-- EN: Give it a name first. -->
+	<UIRethemedWork_SaveNoName>Сначала дайте ему имя.</UIRethemedWork_SaveNoName>
+	<!-- EN: Keep it. Colonists still following it exactly change with it. Those you've changed by hand keep their own. -->
+	<UIRethemedWork_SaveTip>Сохранить его. Колонисты, всё ещё точно следующие ему, изменятся вместе с ним. Те, кого вы изменили вручную, сохранят своё.</UIRethemedWork_SaveTip>
+	<!-- EN: Search -->
+	<UIRethemedWork_Search>Поиск</UIRethemedWork_Search>
+	<!-- EN: {0} found -->
+	<UIRethemedWork_SearchFound>Найдено: {0}</UIRethemedWork_SearchFound>
+	<!-- EN: Search colonists... -->
+	<UIRethemedWork_SearchHint>Поиск колонистов...</UIRethemedWork_SearchHint>
+	<!-- EN: Finds colonists by name or template. -->
+	<UIRethemedWork_SearchTip>Ищет колонистов по имени или шаблону.</UIRethemedWork_SearchTip>
+	<!-- EN: Batch changes -->
+	<UIRethemedWork_Settings_BatchChanges>Пакетные изменения</UIRethemedWork_Settings_BatchChanges>
+	<!-- EN: A checkbox to select each colonist on their row, and the Batch changes section under the list, to change those selected at once: a row of boxes that sets a job for all of them, and buttons to give them a template, auto assign or step every job.  Turned off, both go and the table is just the colonists' rows. -->
+	<UIRethemedWork_Settings_BatchChangesTip>Флажок для выбора каждого колониста в его строке и раздел «Пакетные изменения» под списком, чтобы изменять выбранных сразу: ряд квадратов, устанавливающих работу для всех них, и кнопки, чтобы дать им шаблон, автоназначить или сдвинуть каждую работу. Когда отключено, и то и другое исчезает, и таблица — просто строки колонистов.</UIRethemedWork_Settings_BatchChangesTip>
+	<!-- EN: Below it, a job is -->
+	<UIRethemedWork_Settings_BelowMinSkill>Ниже этого работа становится</UIRethemedWork_Settings_BelowMinSkill>
+	<!-- EN: What a template's job becomes for a colonist below the minimum skill for it. -->
+	<UIRethemedWork_Settings_BelowMinSkillTip>Чем становится работа шаблона для колониста ниже минимального навыка по ней.</UIRethemedWork_Settings_BelowMinSkillTip>
+	<!-- EN: Bold job names -->
+	<UIRethemedWork_Settings_BoldHeadings>Жирные названия работ</UIRethemedWork_Settings_BoldHeadings>
+	<!-- EN: Write each job's name on its heading in bold, so the jobs stand out over their tasks. Tasks' names stay plain. -->
+	<UIRethemedWork_Settings_BoldHeadingsTip>Писать название каждой работы на её заголовке жирным, чтобы работы выделялись над своими задачами. Названия задач остаются обычными.</UIRethemedWork_Settings_BoldHeadingsTip>
+	<!-- EN: Burning passion -->
+	<UIRethemedWork_Settings_BurningStart>Горячая страсть</UIRethemedWork_Settings_BurningStart>
+	<!-- EN: Where a new colonist's work starts when they're burning with passion for its skill, so they get to it sooner. Only for work the game turns on for them. A mod's passions count by how fast they learn. -->
+	<UIRethemedWork_Settings_BurningStartTip>С чего начинается работа нового колониста, когда он горит страстью к её навыку, чтобы он добрался до неё раньше. Только для работы, которую игра включает ему. Страсти модов учитываются по скорости обучения.</UIRethemedWork_Settings_BurningStartTip>
+	<!-- EN: Priority colours -->
+	<UIRethemedWork_Settings_Colours>Цвета приоритетов</UIRethemedWork_Settings_Colours>
+	<!-- EN: Column outlines -->
+	<UIRethemedWork_Settings_ColumnOutlines>Контуры столбцов</UIRethemedWork_Settings_ColumnOutlines>
+	<!-- EN: Faint slanted lines up between the job headings, through the strip over them, so each name and its caret read with their column. Only with slanted headings. -->
+	<UIRethemedWork_Settings_ColumnOutlinesTip>Бледные наклонные линии вверх между заголовками работ, через полосу над ними, чтобы каждое название и его галочка читались со своим столбцом. Только с наклонными заголовками.</UIRethemedWork_Settings_ColumnOutlinesTip>
+	<!-- EN: Ask before changing many at once -->
+	<UIRethemedWork_Settings_ConfirmBulk>Спрашивать перед массовыми изменениями</UIRethemedWork_Settings_ConfirmBulk>
+	<!-- EN: Ask first before anything that replaces priorities you set: giving a template, auto assign, pasting, putting colonists back to their templates, stepping or turning off every job, and setting a job for more than one colonist from a heading's menu. Resets always ask. The Picked row never asks, as Ctrl+Z puts it back. -->
+	<UIRethemedWork_Settings_ConfirmBulkTip>Спрашивать сначала перед всем, что заменяет установленные вами приоритеты: назначение шаблона, автоназначение, вставка, возврат колонистов к их шаблонам, сдвиг или отключение каждой работы и установка работы для более чем одного колониста из меню заголовка. Сбросы всегда спрашивают. Строка «Выбранные» никогда не спрашивает, так как Ctrl+Z возвращает обратно.</UIRethemedWork_Settings_ConfirmBulkTip>
+	<!-- EN: Crosshair -->
+	<UIRethemedWork_Settings_Crosshair>Перекрёстие</UIRethemedWork_Settings_Crosshair>
+	<!-- EN: Light the row and the column under the mouse across the table, so it's easy to see whose box it is and which job. -->
+	<UIRethemedWork_Settings_CrosshairTip>Подсвечивать строку и столбец под мышью по всей таблице, чтобы было легко видеть, чей это квадрат и какая работа.</UIRethemedWork_Settings_CrosshairTip>
+	<!-- EN: Default priority -->
+	<UIRethemedWork_Settings_DefaultPriority>Приоритет по умолчанию</UIRethemedWork_Settings_DefaultPriority>
+	<!-- EN: What a job gets when you turn it on with a click while manual priorities are off, and what a new colonist's work starts at (work they have a passion for starts at the priorities below). Vanilla's is 3 of 4. With manual priorities on, a click on an empty box starts at the last (left) or 1 (right), as the game's do. -->
+	<UIRethemedWork_Settings_DefaultPriorityTip>Что получает работа, когда вы включаете её кликом при выключенных ручных приоритетах, и с чего начинается работа нового колониста (работа со страстью начинается с приоритетов ниже). В ванили это 3 из 4. При включённых ручных приоритетах клик по пустому квадрату начинается с последнего (слева) или 1 (справа), как в игре.</UIRethemedWork_Settings_DefaultPriorityTip>
+	<!-- EN: Filters panel -->
+	<UIRethemedWork_Settings_Filters>Панель фильтров</UIRethemedWork_Settings_Filters>
+	<!-- EN: Show the filters on the left of the tab. It gives way on its own when the window's too narrow. -->
+	<UIRethemedWork_Settings_FiltersTip>Показывать фильтры слева на вкладке. Она сама уступает место, когда окно слишком узкое.</UIRethemedWork_Settings_FiltersTip>
+	<!-- EN: Height fits the colonists -->
+	<UIRethemedWork_Settings_FitToColonists>Высота под колонистов</UIRethemedWork_Settings_FitToColonists>
+	<!-- EN: Make the Work tab only as tall as its colonists need, as the game's own is. It sits on the bottom bar, grows upwards as colonists join and shrinks as they leave. The height above is the most it grows to, and past that the list scrolls.  Searching, filtering and folding groups don't change its height, so nothing moves under the mouse. -->
+	<UIRethemedWork_Settings_FitToColonistsTip>Сделать вкладку работ только такой высоты, какая нужна её колонистам, как собственная вкладка игры. Она сидит на нижней панели, растёт вверх, когда колонисты прибывают, и сжимается, когда уходят. Высота выше — это максимум, до которого она растёт, а дальше список прокручивается. Поиск, фильтрация и сворачивание групп не меняют её высоту, так что ничто не движется под мышью.</UIRethemedWork_Settings_FitToColonistsTip>
+	<!-- EN: Job headings -->
+	<UIRethemedWork_Settings_Headings>Заголовки работ</UIRethemedWork_Settings_Headings>
+	<!-- EN: How the jobs' names are shown over their columns. -->
+	<UIRethemedWork_Settings_HeadingsTip>Как названия работ показываются над их столбцами.</UIRethemedWork_Settings_HeadingsTip>
+	<!-- EN: Hide jobs they can't do -->
+	<UIRethemedWork_Settings_HideCantDo>Скрывать работы, которые они не умеют</UIRethemedWork_Settings_HideCantDo>
+	<!-- EN: Leave a box empty when the colonist can never do the job, because of a trait, their background or their age. Hover it to see why. Off, it shows as a hatched box. -->
+	<UIRethemedWork_Settings_HideCantDoTip>Оставлять квадрат пустым, когда колонист никогда не сможет выполнять работу из-за черты, прошлого или возраста. Наведите, чтобы увидеть причину. Когда отключено, показывается заштрихованный квадрат.</UIRethemedWork_Settings_HideCantDoTip>
+	<!-- EN: Highest (priority 1) -->
+	<UIRethemedWork_Settings_HighColour>Высший (приоритет 1)</UIRethemedWork_Settings_HighColour>
+	<!-- EN: The colour of priority 1, going through the game's yellow and tan to the lowest colour for the last. Every job takes it with Single colour, and jobs with no column colour with Column colour. -->
+	<UIRethemedWork_Settings_HighColourTip>Цвет приоритета 1, идущий через жёлтый и коричневатый игры до низшего цвета для последнего. Каждая работа берёт его при «Едином цвете», а работы без цвета столбца — при «Цвете столбца».</UIRethemedWork_Settings_HighColourTip>
+	<!-- EN: Interested -->
+	<UIRethemedWork_Settings_InterestedStart>Интерес</UIRethemedWork_Settings_InterestedStart>
+	<!-- EN: Where a new colonist's work starts when they're interested in its skill. Only for work the game turns on for them. A mod's passions count by how fast they learn. -->
+	<UIRethemedWork_Settings_InterestedStartTip>С чего начинается работа нового колониста, когда ему интересен её навык. Только для работы, которую игра включает ему. Страсти модов учитываются по скорости обучения.</UIRethemedWork_Settings_InterestedStartTip>
+	<!-- EN: Lowest (priority {0}) -->
+	<UIRethemedWork_Settings_LowColour>Низший (приоритет {0})</UIRethemedWork_Settings_LowColour>
+	<!-- EN: The colour of the last priority, with every priority between going from the highest through the game's yellow and tan to it. Column colours go to it too. -->
+	<UIRethemedWork_Settings_LowColourTip>Цвет последнего приоритета, при этом каждый приоритет между ними идёт от высшего через жёлтый и коричневатый игры к нему. Цвета столбцов тоже идут к нему.</UIRethemedWork_Settings_LowColourTip>
+	<!-- EN: Mark the job they're doing -->
+	<UIRethemedWork_Settings_MarkDoing>Отмечать выполняемую работу</UIRethemedWork_Settings_MarkDoing>
+	<!-- EN: Ring each colonist's box for the job they're doing right now in green, and say what they're doing in its card, so you can see which job a task belongs to. -->
+	<UIRethemedWork_Settings_MarkDoingTip>Обводить зелёным квадрат колониста для работы, которую он выполняет прямо сейчас, и говорить, что он делает, в его карточке, чтобы было видно, к какой работе относится задача.</UIRethemedWork_Settings_MarkDoingTip>
+	<!-- EN: Mark who's selected on the map -->
+	<UIRethemedWork_Settings_MarkSelected>Отмечать выбранных на карте</UIRethemedWork_Settings_MarkSelected>
+	<!-- EN: Colonists selected on the map have their row lightened, and the list opens scrolled to them. -->
+	<UIRethemedWork_Settings_MarkSelectedTip>Строка колонистов, выбранных на карте, осветляется, и список открывается прокрученным к ним.</UIRethemedWork_Settings_MarkSelectedTip>
+	<!-- EN: Lowest priority -->
+	<UIRethemedWork_Settings_MaxPriority>Самый низкий приоритет</UIRethemedWork_Settings_MaxPriority>
+	<!-- EN: How many priorities there are, from vanilla's 4 up to {0}. Changing it moves every colonist in the game you're playing on to the new scale, keeping their order: 4 of 4 becomes 9 of 9. Saves made with another scale are moved as they load. -->
+	<UIRethemedWork_Settings_MaxPriorityTip>Сколько приоритетов от ванильных 4 до {0}. Изменение перемещает каждого колониста в текущей игре на новую шкалу, сохраняя порядок: 4 из 4 становится 9 из 9. Сохранения с другой шкалой перемещаются при загрузке.</UIRethemedWork_Settings_MaxPriorityTip>
+	<!-- EN: Minimum skill -->
+	<UIRethemedWork_Settings_MinSkill>Минимальный навык</UIRethemedWork_Settings_MinSkill>
+	<!-- EN: None -->
+	<UIRethemedWork_Settings_MinSkillOff>Нет</UIRethemedWork_Settings_MinSkillOff>
+	<!-- EN: When a template is given (by auto assign, by hand, or putting a colonist back to theirs), a job the colonist's skill is below this gets the last priority or nothing, as set below, in place of the template's. Jobs with no skill, such as hauling, are given as the template has them. A colonist still counts as following their template. It applies the next time templates are given. -->
+	<UIRethemedWork_Settings_MinSkillTip>Когда шаблон назначается (автоназначением, вручную или возвратом колониста к его шаблону), работа, по которой навык колониста ниже этого, получает последний приоритет или ничего, как установлено ниже, вместо шаблона. Работы без навыка, например перевозка, назначаются как в шаблоне. Колонист всё равно считается следующим своему шаблону. Применяется в следующий раз, когда шаблоны будут назначены.</UIRethemedWork_Settings_MinSkillTip>
+	<!-- EN: Number keys change priorities -->
+	<UIRethemedWork_Settings_NumberKeys>Цифровые клавиши меняют приоритеты</UIRethemedWork_Settings_NumberKeys>
+	<!-- EN: Press 1 to 9 with the mouse over a priority box to set it, and 0, Delete or Backspace to turn it off.  Turned off, the tab leaves the number keys alone, for the game's own hotkeys. -->
+	<UIRethemedWork_Settings_NumberKeysTip>Нажимать от 1 до 9 при мыши над квадратом приоритета, чтобы установить его, и 0, Delete или Backspace, чтобы отключить. Когда отключено, вкладка не трогает цифровые клавиши ради собственных горячих клавиш игры.</UIRethemedWork_Settings_NumberKeysTip>
+	<!-- EN: Other mods patch the game's Work tab: {0}. The theme stays on, so anything they add there may not show in it. Turn the themed tab off to see the game's own. -->
+	<UIRethemedWork_Settings_OtherMods>Другие моды изменяют вкладку работ игры: {0}. Тема остаётся включённой, так что всё, что они туда добавляют, может в ней не показываться. Отключите тематическую вкладку, чтобы увидеть собственную вкладку игры.</UIRethemedWork_Settings_OtherMods>
+	<!-- EN: Padding left and right -->
+	<UIRethemedWork_Settings_PaddingAcross>Отступы слева и справа</UIRethemedWork_Settings_PaddingAcross>
+	<!-- EN: The room either side of each priority box in the Work tab. Less makes the columns narrower, so more jobs fit across before the table scrolls. -->
+	<UIRethemedWork_Settings_PaddingAcrossTip>Место по обе стороны каждого квадрата приоритета на вкладке работ. Меньше — столбцы уже, так что больше работ помещается поперёк, прежде чем таблица начнёт прокручиваться.</UIRethemedWork_Settings_PaddingAcrossTip>
+	<!-- EN: Padding up and down -->
+	<UIRethemedWork_Settings_PaddingDown>Отступы сверху и снизу</UIRethemedWork_Settings_PaddingDown>
+	<!-- EN: The room above and below each priority box in the Work tab. Less makes the rows shorter, so more colonists fit down before the list scrolls. -->
+	<UIRethemedWork_Settings_PaddingDownTip>Место сверху и снизу каждого квадрата приоритета на вкладке работ. Меньше — строки короче, так что больше колонистов помещается вниз, прежде чем список начнёт прокручиваться.</UIRethemedWork_Settings_PaddingDownTip>
+	<!-- EN: {0} px -->
+	<UIRethemedWork_Settings_PaddingValue>{0} px</UIRethemedWork_Settings_PaddingValue>
+	<!-- EN: Panels -->
+	<UIRethemedWork_Settings_Panels>Панели</UIRethemedWork_Settings_Panels>
+	<!-- EN: {0} of {1} shown -->
+	<UIRethemedWork_Settings_PanelsSummary>Показано: {0} из {1}</UIRethemedWork_Settings_PanelsSummary>
+	<!-- EN: Priorities -->
+	<UIRethemedWork_Settings_Priorities>Приоритеты</UIRethemedWork_Settings_Priorities>
+	<!-- EN: 1 to {0}, new work at {1} -->
+	<UIRethemedWork_Settings_PrioritiesSummary>От 1 до {0}, новая работа на {1}</UIRethemedWork_Settings_PrioritiesSummary>
+	<!-- EN: Priority colours -->
+	<UIRethemedWork_Settings_PriorityColours>Цвета приоритетов</UIRethemedWork_Settings_PriorityColours>
+	<!-- EN: What colours the numbers in the boxes. They're the game's own colours whatever the theme: 1 green, then yellow and tan, to gray for the last. On 1 to 4 they match the game exactly, and on a longer scale they're spread across it. The boxes are shaded by skill, as the game's are, and the check is always white. -->
+	<UIRethemedWork_Settings_PriorityColoursTip>Какими цветами рисуются номера в квадратах. Это собственные цвета игры при любой теме: 1 зелёный, затем жёлтый и коричневатый, до серого для последнего. На шкале от 1 до 4 они точно совпадают с игрой, а на более длинной шкале распределены по ней. Квадраты закрашиваются по навыку, как в игре, а галочка всегда белая.</UIRethemedWork_Settings_PriorityColoursTip>
+	<!-- EN: Work tab -->
+	<UIRethemedWork_Settings_TabName>Вкладка работ</UIRethemedWork_Settings_TabName>
+	<!-- EN: Table -->
+	<UIRethemedWork_Settings_Table>Таблица</UIRethemedWork_Settings_Table>
+	<!-- EN: Templates panel -->
+	<UIRethemedWork_Settings_Templates>Панель шаблонов</UIRethemedWork_Settings_Templates>
+	<!-- EN: Show the templates on the right of the tab. They're still in the bulk bar's menus without it. -->
+	<UIRethemedWork_Settings_TemplatesTip>Показывать шаблоны справа на вкладке. Без неё они всё равно есть в меню массовой панели.</UIRethemedWork_Settings_TemplatesTip>
+	<!-- EN: Wheel changes priorities -->
+	<UIRethemedWork_Settings_WheelSteps>Колесо мыши меняет приоритеты</UIRethemedWork_Settings_WheelSteps>
+	<!-- EN: Turn the mouse wheel over a priority box to change it: up for sooner, stopping at 1, and down for later, past the last to off. The wheel still scrolls the list anywhere else, and Shift and the wheel scroll the jobs across.  Turned off, the wheel scrolls the list everywhere and Ctrl and the wheel change a box. -->
+	<UIRethemedWork_Settings_WheelStepsTip>Крутить колесо мыши над квадратом приоритета, чтобы изменить его: вверх — раньше, останавливаясь на 1, и вниз — позже, пройдя последнее до выключенного. Колесо всё равно прокручивает список в других местах, а Shift и колесо прокручивают работы поперёк. Когда отключено, колесо прокручивает список везде, а Ctrl и колесо меняют квадрат.</UIRethemedWork_Settings_WheelStepsTip>
+	<!-- EN: Window -->
+	<UIRethemedWork_Settings_Window>Окно</UIRethemedWork_Settings_Window>
+	<!-- EN: {0} × fits colonists -->
+	<UIRethemedWork_Settings_WindowFitSummary>{0} × под колонистов</UIRethemedWork_Settings_WindowFitSummary>
+	<!-- EN: {0} × {1} -->
+	<UIRethemedWork_Settings_WindowSummary>{0} × {1}</UIRethemedWork_Settings_WindowSummary>
+	<!-- EN: Themed Work tab -->
+	<UIRethemedWork_Settings_WorkTab>Тематическая вкладка работ</UIRethemedWork_Settings_WorkTab>
+	<!-- EN: Draw the Work tab in the theme, with templates, auto assign, filters and batch changes. Off, the game's own tab is used, and priorities 1 to 9 still work through it. -->
+	<UIRethemedWork_Settings_WorkTabTip>Рисовать вкладку работ в теме, с шаблонами, автоназначением, фильтрами и пакетными изменениями. Когда отключено, используется собственная вкладка игры, и приоритеты от 1 до 9 всё равно работают через неё.</UIRethemedWork_Settings_WorkTabTip>
+	<!-- EN: Show -->
+	<UIRethemedWork_ShowColumn>Показать</UIRethemedWork_ShowColumn>
+	<!-- EN: Show only {0} -->
+	<UIRethemedWork_ShowOnly>Показать только {0}</UIRethemedWork_ShowOnly>
+	<!-- EN: Hide everyone else until you bring them back -->
+	<UIRethemedWork_ShowOnlyNote>Скрыть всех остальных, пока вы не вернёте их</UIRethemedWork_ShowOnlyNote>
+	<!-- EN: Show its tasks -->
+	<UIRethemedWork_ShowTasks>Показать её задачи</UIRethemedWork_ShowTasks>
+	<!-- EN: {0} tasks, each with a priority of its own -->
+	<UIRethemedWork_ShowTasksNote>Задач: {0}, каждая со своим приоритетом</UIRethemedWork_ShowTasksNote>
+	<!-- EN: Show -->
+	<UIRethemedWork_ShowTemplate>Показать</UIRethemedWork_ShowTemplate>
+	<!-- EN: Show it in the menus and to auto assign again. -->
+	<UIRethemedWork_ShowTemplateTip>Снова показать его в меню и автоназначению.</UIRethemedWork_ShowTemplateTip>
+	<!-- EN: {0} of {1} shown -->
+	<UIRethemedWork_ShownOf>Показано: {0} из {1}</UIRethemedWork_ShownOf>
+	<!-- EN: Skill levels -->
+	<UIRethemedWork_SkillLevels>Уровни навыков</UIRethemedWork_SkillLevels>
+	<!-- EN: Off: a colonist's skill at a job shows when you hover its box. Click to show it on every box, as a number on its bottom right corner: red at 2 or less, yellow to 5, green above. -->
+	<UIRethemedWork_SkillLevelsOffTip>Выкл.: навык колониста по работе показывается, когда вы наводите его квадрат. Нажмите, чтобы показывать его на каждом квадрате номером в правом нижнем углу: красный при 2 или меньше, жёлтый до 5, зелёный выше.</UIRethemedWork_SkillLevelsOffTip>
+	<!-- EN: On: each job's box shows the colonist's skill at it, as a number on its bottom right corner: red at 2 or less, yellow to 5, green above. A job with two skills shows their average, as the game does. Click to hide them. -->
+	<UIRethemedWork_SkillLevelsOnTip>Вкл.: квадрат каждой работы показывает навык колониста по ней номером в правом нижнем углу: красный при 2 или меньше, жёлтый до 5, зелёный выше. Работа с двумя навыками показывает их среднее, как это делает игра. Нажмите, чтобы скрыть их.</UIRethemedWork_SkillLevelsOnTip>
+	<!-- EN: Sorted by {0}, {1}, grouped by {2}. Click a job's heading to sort by it. -->
+	<UIRethemedWork_SortButtonTip>Отсортировано по {0}, {1}, сгруппировано по {2}. Нажмите заголовок работы, чтобы сортировать по ней.</UIRethemedWork_SortButtonTip>
+	<!-- EN: Sort colonists -->
+	<UIRethemedWork_SortMenu>Сортировать колонистов</UIRethemedWork_SortMenu>
+	<!-- EN: Sort by name, again to turn it round, and a third time for the usual order. -->
+	<UIRethemedWork_SortNameTip>Сортировать по имени, снова — чтобы развернуть, и в третий раз — обычный порядок.</UIRethemedWork_SortNameTip>
+	<!-- EN: {0}: priority -->
+	<UIRethemedWork_Sort_JobPriority>{0}: приоритет</UIRethemedWork_Sort_JobPriority>
+	<!-- EN: Who does {0} soonest first, then those with it off, then those who can't. -->
+	<UIRethemedWork_Sort_JobPriorityTip>Кто делает {0} раньше всех, затем те, у кого она выключена, затем те, кто не умеет.</UIRethemedWork_Sort_JobPriorityTip>
+	<!-- EN: {0}: skill -->
+	<UIRethemedWork_Sort_JobSkill>{0}: навык</UIRethemedWork_Sort_JobSkill>
+	<!-- EN: Who's best at {0} first. -->
+	<UIRethemedWork_Sort_JobSkillTip>Кто лучше всех умеет {0} — первым.</UIRethemedWork_Sort_JobSkillTip>
+	<!-- EN: Jobs on -->
+	<UIRethemedWork_Sort_Jobs>Включённые работы</UIRethemedWork_Sort_Jobs>
+	<!-- EN: Who has the most jobs on first. -->
+	<UIRethemedWork_Sort_JobsTip>Кто включил больше всего работ — первым.</UIRethemedWork_Sort_JobsTip>
+	<!-- EN: Name -->
+	<UIRethemedWork_Sort_Name>Имя</UIRethemedWork_Sort_Name>
+	<!-- EN: Template -->
+	<UIRethemedWork_Sort_Role>Шаблон</UIRethemedWork_Sort_Role>
+	<!-- EN: Usual order -->
+	<UIRethemedWork_Sort_Usual>Обычный порядок</UIRethemedWork_Sort_Usual>
+	<!-- EN: As the colonist bar has them. -->
+	<UIRethemedWork_Sort_UsualTip>Как на панели колонистов.</UIRethemedWork_Sort_UsualTip>
+	<!-- EN: Changed by hand -->
+	<UIRethemedWork_Stat_Changed>Изменено вручную</UIRethemedWork_Stat_Changed>
+	<!-- EN: Colonists whose priorities have changed since they were given their template. Their tag is yellow. Click it to put them back. -->
+	<UIRethemedWork_Stat_ChangedTip>Колонисты, чьи приоритеты изменились после назначения им шаблона. Их метка жёлтая. Нажмите её, чтобы вернуть.</UIRethemedWork_Stat_ChangedTip>
+	<!-- EN: Colonists -->
+	<UIRethemedWork_Stat_Colonists>Колонисты</UIRethemedWork_Stat_Colonists>
+	<!-- EN: Everyone the Work tab lists, hidden ones too. -->
+	<UIRethemedWork_Stat_ColonistsTip>Все, кого перечисляет вкладка работ, включая скрытых.</UIRethemedWork_Stat_ColonistsTip>
+	<!-- EN: On a template -->
+	<UIRethemedWork_Stat_Templates>На шаблоне</UIRethemedWork_Stat_Templates>
+	<!-- EN: Colonists who've been given a template. -->
+	<UIRethemedWork_Stat_TemplatesTip>Колонисты, которым был назначен шаблон.</UIRethemedWork_Stat_TemplatesTip>
+	<!-- EN: Jobs nobody does -->
+	<UIRethemedWork_Stat_Uncovered>Работы, которые никто не выполняет</UIRethemedWork_Stat_Uncovered>
+	<!-- EN: Every job someone can do, someone has on. -->
+	<UIRethemedWork_Stat_UncoveredNone>Каждую работу, которую кто-то умеет, кто-то включил.</UIRethemedWork_Stat_UncoveredNone>
+	<!-- EN: Jobs someone could do that nobody has on: {0}  Their headings have a red line. -->
+	<UIRethemedWork_Stat_UncoveredTip>Работы, которые кто-то мог бы делать, но никто не включил: {0} У их заголовков красная линия.</UIRethemedWork_Stat_UncoveredTip>
+	<!-- EN: Click to show its {0} tasks, each with a priority of its own. -->
+	<UIRethemedWork_StripClosedTip>Нажмите, чтобы показать её {0} задач, каждая со своим приоритетом.</UIRethemedWork_StripClosedTip>
+	<!-- EN: {0} tasks -->
+	<UIRethemedWork_StripCount>Задач: {0}</UIRethemedWork_StripCount>
+	<!-- EN: Open into its {0} tasks, each with a priority of its own. Click to hide them, keeping their priorities. -->
+	<UIRethemedWork_StripOpenTip>Открыть в её {0} задач, каждая со своим приоритетом. Нажмите, чтобы скрыть их, сохранив их приоритеты.</UIRethemedWork_StripOpenTip>
+	<!-- EN: The Work tab -->
+	<UIRethemedWork_TabPart>Вкладка работ</UIRethemedWork_TabPart>
+	<!-- EN: {0} was given {1}, but their priorities have changed since. Click to put them back. -->
+	<UIRethemedWork_TagChangedTip>{0} получил {1}, но с тех пор его приоритеты изменились. Нажмите, чтобы вернуть.</UIRethemedWork_TagChangedTip>
+	<!-- EN: {0} is on {1}. Change a template on the right and they change with it. -->
+	<UIRethemedWork_TagFollowsTip>{0} на шаблоне {1}. Измените шаблон справа, и они изменятся вместе с ним.</UIRethemedWork_TagFollowsTip>
+	<!-- EN: With several templates, each job takes the soonest priority any of them gives it. The tag wears the first one's colour, and the list groups and sorts by it. -->
+	<UIRethemedWork_TagManyTip>При нескольких шаблонах каждая работа берёт самый ранний приоритет, который даёт любой из них. Метка носит цвет первого, и список группирует и сортирует по нему.</UIRethemedWork_TagManyTip>
+	<!-- EN: Change template -->
+	<UIRethemedWork_TagMenu_Change>Изменить шаблон</UIRethemedWork_TagMenu_Change>
+	<!-- EN: Give them another in its place -->
+	<UIRethemedWork_TagMenu_ChangeNote>Дать им другой вместо него</UIRethemedWork_TagMenu_ChangeNote>
+	<!-- EN: New template -->
+	<UIRethemedWork_TagMenu_New>Новый шаблон</UIRethemedWork_TagMenu_New>
+	<!-- EN: Remove template -->
+	<UIRethemedWork_TagMenu_Remove>Убрать шаблон</UIRethemedWork_TagMenu_Remove>
+	<!-- EN: Remove all templates -->
+	<UIRethemedWork_TagMenu_RemoveAll>Убрать все шаблоны</UIRethemedWork_TagMenu_RemoveAll>
+	<!-- EN: Remove {0} -->
+	<UIRethemedWork_TagMenu_RemoveOne>Убрать {0}</UIRethemedWork_TagMenu_RemoveOne>
+	<!-- EN: Their jobs go back to what the rest give -->
+	<UIRethemedWork_TagMenu_RemoveOneNote>Их работы вернутся к тому, что дают остальные</UIRethemedWork_TagMenu_RemoveOneNote>
+	<!-- EN: Right-click to change, make a new one, or remove it. -->
+	<UIRethemedWork_TagRightClick>Правый клик — изменить, создать новый или убрать его.</UIRethemedWork_TagRightClick>
+	<!-- EN: Take their templates off -->
+	<UIRethemedWork_TakeOff>Снять их шаблоны</UIRethemedWork_TakeOff>
+	<!-- EN: Their priorities stay as they are -->
+	<UIRethemedWork_TakeOffNote>Их приоритеты остаются как есть</UIRethemedWork_TakeOffNote>
+	<!-- EN: as {0} -->
+	<UIRethemedWork_TaskAsJob>как {0}</UIRethemedWork_TaskAsJob>
+	<!-- EN: Back to {0}'s priority -->
+	<UIRethemedWork_TaskBack>Вернуть к приоритету {0}</UIRethemedWork_TaskBack>
+	<!-- EN: Nobody here has a priority of its own for it: it's done at {0}'s. -->
+	<UIRethemedWork_TaskBackNone>Никто здесь не имеет для неё собственного приоритета: она выполняется на приоритете {0}.</UIRethemedWork_TaskBackNone>
+	<!-- EN: Done at {0}'s priority again, all day -->
+	<UIRethemedWork_TaskBackNote>Выполняется снова на приоритете {0}, весь день</UIRethemedWork_TaskBackNote>
+	<!-- EN: Emergency work ({0}). -->
+	<UIRethemedWork_TaskEmergency>Экстренная работа ({0}).</UIRethemedWork_TaskEmergency>
+	<!-- EN: Follows {0}, which is {1}. -->
+	<UIRethemedWork_TaskFollows>Следует {0}, что равно {1}.</UIRethemedWork_TaskFollows>
+	<!-- EN: Off while {0} is off. -->
+	<UIRethemedWork_TaskJobOff>Выключено, пока {0} выключено.</UIRethemedWork_TaskJobOff>
+	<!-- EN: A task of {0}. -->
+	<UIRethemedWork_TaskOf>Задача работы {0}.</UIRethemedWork_TaskOf>
+	<!-- EN: Its own priority. {0} is {1}. -->
+	<UIRethemedWork_TaskOwn>Собственный приоритет. {0} равен {1}.</UIRethemedWork_TaskOwn>
+	<!-- EN: Tasks -->
+	<UIRethemedWork_Tasks>Задачи</UIRethemedWork_Tasks>
+	<!-- EN: Every task done at {0}'s priority again, all day -->
+	<UIRethemedWork_TasksBackNote>Каждая задача снова выполняется на приоритете {0}, весь день</UIRethemedWork_TasksBackNote>
+	<!-- EN: Off: each job is one column. Turn on to open jobs into their tasks (build, repair, deconstruct...), each with a priority of its own: a builder who never deconstructs, a doctor who tends but doesn't operate.  Tasks given their own priority keep it while this is off, and colonists still follow it. -->
+	<UIRethemedWork_TasksOffTip>Выкл.: каждая работа — один столбец. Включите, чтобы открывать работы в их задачи (строить, ремонтировать, разбирать...), каждая со своим приоритетом: строитель, который никогда не разбирает, врач, который лечит, но не оперирует. Задачи с собственным приоритетом сохраняют его, пока это отключено, и колонисты всё равно ему следуют.</UIRethemedWork_TasksOffTip>
+	<!-- EN: On: open a job into its tasks from the caret over its heading, Expand all, or a Ctrl-click on its heading. A task follows its job's priority until you give it one. While the job is off, so are all its tasks.  Turn it off to hide the strip and every task's column. Tasks keep their priorities, and colonists still follow them. -->
+	<UIRethemedWork_TasksOnTip>Вкл.: открывайте работу в её задачи галочкой над её заголовком, «Развернуть все» или Ctrl+кликом по её заголовку. Задача следует приоритету своей работы, пока вы не дадите ей свой. Пока работа выключена, выключены и все её задачи. Отключите, чтобы скрыть полосу и столбец каждой задачи. Задачи сохраняют свои приоритеты, и колонисты всё равно им следуют.</UIRethemedWork_TasksOnTip>
+	<!-- EN: Comes with a mod -->
+	<UIRethemedWork_TemplateBuiltIn>Поставляется с модом</UIRethemedWork_TemplateBuiltIn>
+	<!-- EN: Click to see its jobs, who suits it, and what you can do with it. -->
+	<UIRethemedWork_TemplateCardTip>Нажмите, чтобы увидеть его работы, кто ему подходит и что с ним можно делать.</UIRethemedWork_TemplateCardTip>
+	<!-- EN: Colonists on the {0} template. -->
+	<UIRethemedWork_TemplateChipTip>Колонисты на шаблоне {0}.</UIRethemedWork_TemplateChipTip>
+	<!-- EN: Colour -->
+	<UIRethemedWork_TemplateColour>Цвет</UIRethemedWork_TemplateColour>
+	<!-- EN: The colour the template's card, tags and group wear. -->
+	<UIRethemedWork_TemplateColourTip>Цвет, который носят карточка, метки и группа шаблона.</UIRethemedWork_TemplateColourTip>
+	<!-- EN: A line about it (optional) -->
+	<UIRethemedWork_TemplateDescriptionHint>Строка о нём (необязательно)</UIRethemedWork_TemplateDescriptionHint>
+	<!-- EN: Fit -->
+	<UIRethemedWork_TemplateFits>Соответствие</UIRethemedWork_TemplateFits>
+	<!-- EN: How well each colonist Batch changes would change suits it, best first. Click to fold. -->
+	<UIRethemedWork_TemplateFitsTip>Насколько каждый колонист, которого изменят «Пакетные изменения», ему подходит, лучшие первыми. Нажмите, чтобы свернуть.</UIRethemedWork_TemplateFitsTip>
+	<!-- EN: Hidden -->
+	<UIRethemedWork_TemplateHidden>Скрыто</UIRethemedWork_TemplateHidden>
+	<!-- EN: Icon -->
+	<UIRethemedWork_TemplateIcon>Значок</UIRethemedWork_TemplateIcon>
+	<!-- EN: Click to pick another. -->
+	<UIRethemedWork_TemplateIconTip>Нажмите, чтобы выбрать другой.</UIRethemedWork_TemplateIconTip>
+	<!-- EN: Jobs -->
+	<UIRethemedWork_TemplateJobs>Работы</UIRethemedWork_TemplateJobs>
+	<!-- EN: What it turns on, a line for each priority, soonest first. Click to fold. -->
+	<UIRethemedWork_TemplateJobsTip>Что он включает, по строке на каждый приоритет, от ближайшего. Нажмите, чтобы свернуть.</UIRethemedWork_TemplateJobsTip>
+	<!-- EN: Name -->
+	<UIRethemedWork_TemplateNameHint>Имя</UIRethemedWork_TemplateNameHint>
+	<!-- EN: It turns nothing on. -->
+	<UIRethemedWork_TemplateNoJobs>Он ничего не включает.</UIRethemedWork_TemplateNoJobs>
+	<!-- EN: {0}'s work -->
+	<UIRethemedWork_TemplateOf>Работа {0}</UIRethemedWork_TemplateOf>
+	<!-- EN: Your own template -->
+	<UIRethemedWork_TemplateOwn>Ваш собственный шаблон</UIRethemedWork_TemplateOwn>
+	<!-- EN: Templates -->
+	<UIRethemedWork_Templates>Шаблоны</UIRethemedWork_Templates>
+	<!-- EN: Timed priorities -->
+	<UIRethemedWork_Timed>Нормированные приоритеты</UIRethemedWork_Timed>
+	<!-- EN: Off: priorities are the same all day.  Turn on to pick hours on a strip under the colonists, and set priorities for just those hours: harvest in the morning and sow in the afternoon, or one set of jobs by day and another at night. -->
+	<UIRethemedWork_TimedOffTip>Выкл.: приоритеты одинаковы весь день. Включите, чтобы выбирать часы на полосе под колонистами и устанавливать приоритеты только для этих часов: собирать урожай утром и сеять днём, или один набор работ днём и другой ночью.</UIRethemedWork_TimedOffTip>
+	<!-- EN: On: priorities you set now go to the hours picked on the strip under the colonists. Each colonist works to their own hours, all the time, whether this is on or not.  Turn off to see and set the whole day. -->
+	<UIRethemedWork_TimedOnTip>Вкл.: устанавливаемые сейчас приоритеты идут на часы, выбранные на полосе под колонистами. Каждый колонист работает по своим часам, всё время, включено это или нет. Выключите, чтобы видеть и устанавливать весь день.</UIRethemedWork_TimedOnTip>
+	<!-- EN: Work -->
+	<UIRethemedWork_Title>Работа</UIRethemedWork_Title>
+	<!-- EN: Changed by hand -->
+	<UIRethemedWork_TrayChanged>Изменено вручную</UIRethemedWork_TrayChanged>
+	<!-- EN: {0} of them were changed by hand since they were given it. Their tag has a pencil. Click it to put them back. -->
+	<UIRethemedWork_TrayChangedTip>Из них вручную были изменены: {0}. У их метки карандаш. Нажмите её, чтобы вернуть их.</UIRethemedWork_TrayChangedTip>
+	<!-- EN: On it -->
+	<UIRethemedWork_TrayOnIt>На нём</UIRethemedWork_TrayOnIt>
+	<!-- EN: {0} colonists have this template. -->
+	<UIRethemedWork_TrayOnItTip>У этого шаблона колонистов: {0}.</UIRethemedWork_TrayOnItTip>
+	<!-- EN: Undo -->
+	<UIRethemedWork_Undo>Отменить</UIRethemedWork_Undo>
+	<!-- EN: Nothing to undo yet. Changes you make in this tab can be put back with Ctrl+Z. -->
+	<UIRethemedWork_UndoNoneTip>Пока нечего отменять. Изменения на этой вкладке можно вернуть с помощью Ctrl+Z.</UIRethemedWork_UndoNoneTip>
+	<!-- EN: Put back the last change you made in this tab (Ctrl+Z). -->
+	<UIRethemedWork_UndoTip>Вернуть последнее изменение, сделанное вами на этой вкладке (Ctrl+Z).</UIRethemedWork_UndoTip>
+	<!-- EN: Undone: the last change to {0}. -->
+	<UIRethemedWork_Undone>Отменено: последнее изменение для {0}.</UIRethemedWork_Undone>
+	<!-- EN: Bring back {0} hidden -->
+	<UIRethemedWork_Unhide>Вернуть скрытых: {0}</UIRethemedWork_Unhide>
+	<!-- EN: Show everyone you've hidden again. -->
+	<UIRethemedWork_UnhideTip>Снова показать всех скрытых вами.</UIRethemedWork_UnhideTip>
+	<!-- EN: Unnamed -->
+	<UIRethemedWork_Unnamed>Безымянный</UIRethemedWork_Unnamed>
+	<!-- EN: Unnamed group -->
+	<UIRethemedWork_UnnamedGroup>Безымянная группа</UIRethemedWork_UnnamedGroup>
+	<!-- EN: Use default -->
+	<UIRethemedWork_UseDefaultIcon>Использовать по умолчанию</UIRethemedWork_UseDefaultIcon>
+	<!-- EN: It has its usual icon already. -->
+	<UIRethemedWork_UseDefaultIconNone>У него уже обычный значок.</UIRethemedWork_UseDefaultIconNone>
+	<!-- EN: Go back to its usual icon. -->
+	<UIRethemedWork_UseDefaultIconTip>Вернуться к обычному значку.</UIRethemedWork_UseDefaultIconTip>
+</LanguageData>

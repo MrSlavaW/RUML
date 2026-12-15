@@ -1,0 +1,1243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Allow everything listed. -->
+	<UIRethemedAssign_AllowAllTip>Разрешить всё перечисленное.</UIRethemedAssign_AllowAllTip>
+	<!-- EN: This is the default already: new colonists are given it. -->
+	<UIRethemedAssign_AlreadyDefault>Это уже правило по умолчанию: его получают новые колонисты.</UIRethemedAssign_AlreadyDefault>
+	<!-- EN: and {0} more -->
+	<UIRethemedAssign_AndMore>и ещё {0}</UIRethemedAssign_AndMore>
+	<!-- EN: Any era -->
+	<UIRethemedAssign_AnyEra>Любая эпоха</UIRethemedAssign_AnyEra>
+	<!-- EN: Apparel policy -->
+	<UIRethemedAssign_ApparelPolicy>Правило одежды</UIRethemedAssign_ApparelPolicy>
+	<!-- EN: Click to choose one for all of them. -->
+	<UIRethemedAssign_BatchCellTip>Щёлкнуть, чтобы выбрать одно для всех них.</UIRethemedAssign_BatchCellTip>
+	<!-- EN: Batch changes -->
+	<UIRethemedAssign_BatchChanges>Пакетные изменения</UIRethemedAssign_BatchChanges>
+	<!-- EN: Click to open a row that sets a policy, medical care, response or carry for everyone selected. -->
+	<UIRethemedAssign_BatchFoldedTip>Щёлкнуть, чтобы открыть строку, задающую правило, медицинскую помощь, реакцию или носимые предметы для всех выбранных.</UIRethemedAssign_BatchFoldedTip>
+	<!-- EN: Mixed -->
+	<UIRethemedAssign_BatchMixed>Смешанно</UIRethemedAssign_BatchMixed>
+	<!-- EN: They don't all have the same. Click to choose one for all of them. -->
+	<UIRethemedAssign_BatchMixedTip>У них не всё одинаково. Щёлкнуть, чтобы выбрать одно для всех.</UIRethemedAssign_BatchMixedTip>
+	<!-- EN: Select colonists to change them together -->
+	<UIRethemedAssign_BatchNonePicked>Выберите колонистов, чтобы менять их вместе</UIRethemedAssign_BatchNonePicked>
+	<!-- EN: Click to give each row a checkbox and put Batch changes under the list, to change many colonists together. -->
+	<UIRethemedAssign_BatchOffTip>Щёлкнуть, чтобы дать каждой строке флажок и поместить пакетные изменения под список для совместного изменения многих колонистов.</UIRethemedAssign_BatchOffTip>
+	<!-- EN: Each row has a checkbox to select it. Batch changes under the list changes those selected together. Click to turn it off. -->
+	<UIRethemedAssign_BatchOnTip>В каждой строке есть флажок для выбора. Пакетные изменения под списком меняют выбранных вместе. Щёлкнуть, чтобы выключить.</UIRethemedAssign_BatchOnTip>
+	<!-- EN: Click to fold the row away. The buttons still change those selected. -->
+	<UIRethemedAssign_BatchOpenTip>Щёлкнуть, чтобы свернуть строку. Кнопки всё равно меняют выбранных.</UIRethemedAssign_BatchOpenTip>
+	<!-- EN: {0} selected -->
+	<UIRethemedAssign_BatchPicked>Выбрано: {0}</UIRethemedAssign_BatchPicked>
+	<!-- EN: Set for all {0} -->
+	<UIRethemedAssign_BatchRow>Задать для всех {0}</UIRethemedAssign_BatchRow>
+	<!-- EN: Set anything here as you would on a colonist's row, and it's set for everyone selected. Ctrl+Z puts it back. -->
+	<UIRethemedAssign_BatchRowTip>Задайте здесь как в строке колониста — это будет задано всем выбранным. Ctrl+Z возвращает.</UIRethemedAssign_BatchRowTip>
+	<!-- EN: Effects -->
+	<UIRethemedAssign_BookEffects>Эффекты</UIRethemedAssign_BookEffects>
+	<!-- EN: Books -->
+	<UIRethemedAssign_Books>Книги</UIRethemedAssign_Books>
+	<!-- EN: Clear forced -->
+	<UIRethemedAssign_BulkClearForced>Сбросить принудительное</UIRethemedAssign_BulkClearForced>
+	<!-- EN: Nobody selected was told to wear anything. -->
+	<UIRethemedAssign_BulkClearForcedNone>Никому из выбранных не приказано что-либо носить.</UIRethemedAssign_BulkClearForcedNone>
+	<!-- EN: Let everyone selected take off apparel they were told to wear. -->
+	<UIRethemedAssign_BulkClearForcedTip>Разрешить всем выбранным снимать одежду, которую им приказано носить.</UIRethemedAssign_BulkClearForcedTip>
+	<!-- EN: Paste -->
+	<UIRethemedAssign_BulkPaste>Вставить</UIRethemedAssign_BulkPaste>
+	<!-- EN: Give everyone selected {0}'s assignments. -->
+	<UIRethemedAssign_BulkPasteTip>Дать всем выбранным назначения {0}.</UIRethemedAssign_BulkPasteTip>
+	<!-- EN: Medical care -->
+	<UIRethemedAssign_Care>Медицинская помощь</UIRethemedAssign_Care>
+	<!-- EN: Click to choose another. Drag down the rows to give it to each one. -->
+	<UIRethemedAssign_CareTip>Щёлкнуть, чтобы выбрать другое. Тянуть вниз по строкам, чтобы назначить каждому.</UIRethemedAssign_CareTip>
+	<!-- EN: {0} to carry -->
+	<UIRethemedAssign_CarryCount>{0} носить</UIRethemedAssign_CarryCount>
+	<!-- EN: Keep {0} in their inventory. Drag across the rows to set it for each. -->
+	<UIRethemedAssign_CarryCountTip>Держать {0} в инвентаре. Тянуть по строкам, чтобы задать каждому.</UIRethemedAssign_CarryCountTip>
+	<!-- EN: What each colonist keeps in their inventory, and how many. -->
+	<UIRethemedAssign_CarryHeadTip>Что каждый колонист держит в инвентаре и в каком количестве.</UIRethemedAssign_CarryHeadTip>
+	<!-- EN: How many -->
+	<UIRethemedAssign_CarryHowMany>Сколько</UIRethemedAssign_CarryHowMany>
+	<!-- EN: Click to choose what to carry. Drag down the rows to give it to each one. -->
+	<UIRethemedAssign_CarryThingTip>Щёлкнуть, чтобы выбрать, что носить. Тянуть вниз по строкам, чтобы назначить каждому.</UIRethemedAssign_CarryThingTip>
+	<!-- EN: What -->
+	<UIRethemedAssign_CarryWhat>Что</UIRethemedAssign_CarryWhat>
+	<!-- EN: Allow nothing. -->
+	<UIRethemedAssign_ClearAllTip>Ничего не разрешать.</UIRethemedAssign_ClearAllTip>
+	<!-- EN: Clear forced apparel -->
+	<UIRethemedAssign_ClearForced>Сбросить принудительную одежду</UIRethemedAssign_ClearForced>
+	<!-- EN: Click to let them take it off again, as their apparel policy says. -->
+	<UIRethemedAssign_ClearForcedTip>Щёлкнуть, чтобы разрешить им снова снимать её согласно правилу одежды.</UIRethemedAssign_ClearForcedTip>
+	<!-- EN: Clear selection -->
+	<UIRethemedAssign_ClearPicked>Сбросить выбор</UIRethemedAssign_ClearPicked>
+	<!-- EN: Select no one. -->
+	<UIRethemedAssign_ClearPickedTip>Не выбирать никого.</UIRethemedAssign_ClearPickedTip>
+	<!-- EN: {0} colonists -->
+	<UIRethemedAssign_ColonistCount>{0} колонистов</UIRethemedAssign_ColonistCount>
+	<!-- EN: 1 colonist -->
+	<UIRethemedAssign_ColonistCountOne>1 колонист</UIRethemedAssign_ColonistCountOne>
+	<!-- EN: {0} Policy -->
+	<UIRethemedAssign_ColonistPolicyName>Правило {0}</UIRethemedAssign_ColonistPolicyName>
+	<!-- EN: {0} colonists -->
+	<UIRethemedAssign_Colonists>{0} колонистов</UIRethemedAssign_Colonists>
+	<!-- EN: Colonists -->
+	<UIRethemedAssign_ColonistsTitle>Колонисты</UIRethemedAssign_ColonistsTitle>
+	<!-- EN: Let {0} take off the apparel they were told to wear? -->
+	<UIRethemedAssign_ConfirmClearForced>Разрешить {0} снять одежду, которую им приказано носить?</UIRethemedAssign_ConfirmClearForced>
+	<!-- EN: Give {1} {0}'s assignments? Their policies, medical care, response and what they carry are replaced. -->
+	<UIRethemedAssign_ConfirmPaste>Дать {1} назначения {0}? Их правила, медицинская помощь, реакция и носимые предметы будут заменены.</UIRethemedAssign_ConfirmPaste>
+	<!-- EN: Copied {0}'s assignments. -->
+	<UIRethemedAssign_Copied>Скопировано назначения {0}.</UIRethemedAssign_Copied>
+	<!-- EN: Copy {0}'s assignments -->
+	<UIRethemedAssign_Copy>Скопировать назначения {0}</UIRethemedAssign_Copy>
+	<!-- EN: Copy assignments -->
+	<UIRethemedAssign_CopyButton>Копировать назначения</UIRethemedAssign_CopyButton>
+	<!-- EN: Copy {0}'s policies, medical care, response and what they carry, to paste on to others. -->
+	<UIRethemedAssign_CopyButtonTip>Скопировать правила, медицинскую помощь, реакцию и носимые предметы {0}, чтобы вставить другим.</UIRethemedAssign_CopyButtonTip>
+	<!-- EN: Default -->
+	<UIRethemedAssign_DefaultPolicy>По умолчанию</UIRethemedAssign_DefaultPolicy>
+	<!-- EN: The default: new colonists are given it. -->
+	<UIRethemedAssign_DefaultPolicyTip>По умолчанию: его получают новые колонисты.</UIRethemedAssign_DefaultPolicyTip>
+	<!-- EN: default -->
+	<UIRethemedAssign_DefaultTag>по умолчанию</UIRethemedAssign_DefaultTag>
+	<!-- EN: Delete -->
+	<UIRethemedAssign_Delete>Удалить</UIRethemedAssign_Delete>
+	<!-- EN: It asks first. Ctrl-click deletes it at once. -->
+	<UIRethemedAssign_DeleteCtrlTip>Сначала спрашивает. Ctrl-щелчок удаляет сразу.</UIRethemedAssign_DeleteCtrlTip>
+	<!-- EN: {0} can't wear this. -->
+	<UIRethemedAssign_DollCantWear>{0} не может носить это.</UIRethemedAssign_DollCantWear>
+	<!-- EN: {0} can't wear any of the {1} allowed here. -->
+	<UIRethemedAssign_DollCantWearAny>{0} не может носить ничего из разрешённых здесь {1}.</UIRethemedAssign_DollCantWearAny>
+	<!-- EN: Details -->
+	<UIRethemedAssign_DollCard_Details>Подробности</UIRethemedAssign_DollCard_Details>
+	<!-- EN: While worn -->
+	<UIRethemedAssign_DollCard_Effects>Пока надето</UIRethemedAssign_DollCard_Effects>
+	<!-- EN: Protection -->
+	<UIRethemedAssign_DollCard_Protection>Защита</UIRethemedAssign_DollCard_Protection>
+	<!-- EN: Worn on -->
+	<UIRethemedAssign_DollCard_WornOn>Носится на</UIRethemedAssign_DollCard_WornOn>
+	<!-- EN: {0} is worn over this slot, so nothing allowed here fits. -->
+	<UIRethemedAssign_DollCovered>{0} носится поверх этого слота, поэтому ничего разрешённого сюда не подходит.</UIRethemedAssign_DollCovered>
+	<!-- EN: Some apparel is made only for men or only for women. -->
+	<UIRethemedAssign_DollGenderCard>Некоторая одежда делается только для мужчин или только для женщин.</UIRethemedAssign_DollGenderCard>
+	<!-- EN: Nothing this policy allows is only for men. -->
+	<UIRethemedAssign_DollGenderNoneForMen>Ничего из разрешённого этим правилом не предназначено только для мужчин.</UIRethemedAssign_DollGenderNoneForMen>
+	<!-- EN: Nothing this policy allows is only for women. -->
+	<UIRethemedAssign_DollGenderNoneForWomen>Ничего из разрешённого этим правилом не предназначено только для женщин.</UIRethemedAssign_DollGenderNoneForWomen>
+	<!-- EN: Only for men -->
+	<UIRethemedAssign_DollGenderOnlyMen>Только для мужчин</UIRethemedAssign_DollGenderOnlyMen>
+	<!-- EN: Only for women -->
+	<UIRethemedAssign_DollGenderOnlyWomen>Только для женщин</UIRethemedAssign_DollGenderOnlyWomen>
+	<!-- EN: {0} can't wear what this policy allows only for men. -->
+	<UIRethemedAssign_DollGenderSomeForMen>{0} не может носить то из разрешённого этим правилом, что предназначено только для мужчин.</UIRethemedAssign_DollGenderSomeForMen>
+	<!-- EN: {0} can't wear what this policy allows only for women. -->
+	<UIRethemedAssign_DollGenderSomeForWomen>{0} не может носить то из разрешённого этим правилом, что предназначено только для женщин.</UIRethemedAssign_DollGenderSomeForWomen>
+	<!-- EN: Nothing goes in this slot. -->
+	<UIRethemedAssign_DollNoneHere>В этот слот ничего не подходит.</UIRethemedAssign_DollNoneHere>
+	<!-- EN: The policy doesn't allow it. -->
+	<UIRethemedAssign_DollNotAllowed>Правило это не разрешает.</UIRethemedAssign_DollNotAllowed>
+	<!-- EN: The policy allows nothing here. -->
+	<UIRethemedAssign_DollNothing>Правило здесь ничего не разрешает.</UIRethemedAssign_DollNothing>
+	<!-- EN: Click to show only what goes here in the list. Right-click for the next one. -->
+	<UIRethemedAssign_DollSlotHint>Щёлкнуть, чтобы показать в списке только то, что подходит сюда. Правый щелчок — следующее.</UIRethemedAssign_DollSlotHint>
+	<!-- EN: Click to show only what goes here in the list and pick its dye. Right-click for the next one. -->
+	<UIRethemedAssign_DollSlotHintDyes>Щёлкнуть, чтобы показать в списке только то, что подходит сюда, и выбрать его краситель. Правый щелчок — следующее.</UIRethemedAssign_DollSlotHintDyes>
+	<!-- EN: Belt -->
+	<UIRethemedAssign_DollSlot_Belt>Пояс</UIRethemedAssign_DollSlot_Belt>
+	<!-- EN: Extra -->
+	<UIRethemedAssign_DollSlot_Extra>Дополнительно</UIRethemedAssign_DollSlot_Extra>
+	<!-- EN: Face -->
+	<UIRethemedAssign_DollSlot_Face>Лицо</UIRethemedAssign_DollSlot_Face>
+	<!-- EN: Feet -->
+	<UIRethemedAssign_DollSlot_Feet>Ступни</UIRethemedAssign_DollSlot_Feet>
+	<!-- EN: Hands -->
+	<UIRethemedAssign_DollSlot_Hands>Руки</UIRethemedAssign_DollSlot_Hands>
+	<!-- EN: Head -->
+	<UIRethemedAssign_DollSlot_Head>Голова</UIRethemedAssign_DollSlot_Head>
+	<!-- EN: Legs -->
+	<UIRethemedAssign_DollSlot_Legs>Ноги</UIRethemedAssign_DollSlot_Legs>
+	<!-- EN: Middle -->
+	<UIRethemedAssign_DollSlot_Middle>Среднее</UIRethemedAssign_DollSlot_Middle>
+	<!-- EN: Outer -->
+	<UIRethemedAssign_DollSlot_Outer>Внешнее</UIRethemedAssign_DollSlot_Outer>
+	<!-- EN: Shirt -->
+	<UIRethemedAssign_DollSlot_Shirt>Рубашка</UIRethemedAssign_DollSlot_Shirt>
+	<!-- EN: Also -->
+	<UIRethemedAssign_DollTitleAlso>Также</UIRethemedAssign_DollTitleAlso>
+	<!-- EN: This title needs no apparel. -->
+	<UIRethemedAssign_DollTitleNoApparel>Этому титулу одежда не нужна.</UIRethemedAssign_DollTitleNoApparel>
+	<!-- EN: None allowed -->
+	<UIRethemedAssign_DollTitleNoneAllowed>Ничего не разрешено</UIRethemedAssign_DollTitleNoneAllowed>
+	<!-- EN: In it: {0}. -->
+	<UIRethemedAssign_DrugGroupHolds>В ней: {0}.</UIRethemedAssign_DrugGroupHolds>
+	<!-- EN: Mixed -->
+	<UIRethemedAssign_DrugGroupMixed>Смешанно</UIRethemedAssign_DrugGroupMixed>
+	<!-- EN: other drugs -->
+	<UIRethemedAssign_DrugGroupOther>прочие наркотики</UIRethemedAssign_DrugGroupOther>
+	<!-- EN: Every drug no other group takes. -->
+	<UIRethemedAssign_DrugGroupOtherDesc>Каждый наркотик, не входящий ни в одну другую группу.</UIRethemedAssign_DrugGroupOtherDesc>
+	<!-- EN: Sets it for each drug in this group whose row shows it: {0} of {1}. -->
+	<UIRethemedAssign_DrugGroupSliderTip>Задаёт для каждого наркотика в этой группе, чья строка это показывает: {0} из {1}.</UIRethemedAssign_DrugGroupSliderTip>
+	<!-- EN: Sets it for every drug in this group. On for {0} of {1}. -->
+	<UIRethemedAssign_DrugGroupTickAll>Задаёт для каждого наркотика в этой группе. Включено для {0} из {1}.</UIRethemedAssign_DrugGroupTickAll>
+	<!-- EN: Sets it for each drug in this group that has it. On for {0} of {1}. -->
+	<UIRethemedAssign_DrugGroupTickSome>Задаёт для каждого наркотика в этой группе, у которого это есть. Включено для {0} из {1}.</UIRethemedAssign_DrugGroupTickSome>
+	<!-- EN: Drug policy -->
+	<UIRethemedAssign_DrugPolicy>Правило наркотиков</UIRethemedAssign_DrugPolicy>
+	<!-- EN: Duplicate -->
+	<UIRethemedAssign_Duplicate>Дублировать</UIRethemedAssign_Duplicate>
+	<!-- EN: Can't be dyed -->
+	<UIRethemedAssign_DyeCantDyeShort>Нельзя окрасить</UIRethemedAssign_DyeCantDyeShort>
+	<!-- EN: Closes the slot. The list shows everything again. -->
+	<UIRethemedAssign_DyeCloseTip>Закрывает слот. Список снова показывает всё.</UIRethemedAssign_DyeCloseTip>
+	<!-- EN: Favourite colour -->
+	<UIRethemedAssign_DyeFavourite>Любимый цвет</UIRethemedAssign_DyeFavourite>
+	<!-- EN: {0} has no favourite colour. -->
+	<UIRethemedAssign_DyeFavouriteNone>У {0} нет любимого цвета.</UIRethemedAssign_DyeFavouriteNone>
+	<!-- EN: Each colonist on the policy dyes it their own favourite colour. -->
+	<UIRethemedAssign_DyeFavouriteTip>Каждый колонист на правиле красит им в свой любимый цвет.</UIRethemedAssign_DyeFavouriteTip>
+	<!-- EN: Ideoligion colour -->
+	<UIRethemedAssign_DyeIdeo>Цвет идеологии</UIRethemedAssign_DyeIdeo>
+	<!-- EN: Ideoligions have no colour to dye in classic mode. -->
+	<UIRethemedAssign_DyeIdeoClassic>У идеологий нет цвета для окрашивания в классическом режиме.</UIRethemedAssign_DyeIdeoClassic>
+	<!-- EN: Needs Ideology. -->
+	<UIRethemedAssign_DyeIdeoNeedsIdeology>Нужна Ideology.</UIRethemedAssign_DyeIdeoNeedsIdeology>
+	<!-- EN: {0} has no ideoligion. -->
+	<UIRethemedAssign_DyeIdeoNone>У {0} нет идеологии.</UIRethemedAssign_DyeIdeoNone>
+	<!-- EN: Each colonist on the policy dyes it their own ideoligion's colour. -->
+	<UIRethemedAssign_DyeIdeoTip>Каждый колонист на правиле красит им в цвет своей идеологии.</UIRethemedAssign_DyeIdeoTip>
+	<!-- EN: Dye policies -->
+	<UIRethemedAssign_DyePart>Правила окрашивания</UIRethemedAssign_DyePart>
+	<!-- EN: {0} of {1} worn here are dyed. -->
+	<UIRethemedAssign_DyeProgress>Окрашено {0} из {1} носимых здесь.</UIRethemedAssign_DyeProgress>
+	<!-- EN: {0}/{1} dyed -->
+	<UIRethemedAssign_DyeProgressShort>{0}/{1} окрашено</UIRethemedAssign_DyeProgressShort>
+	<!-- EN: Remove dye -->
+	<UIRethemedAssign_DyeRemove>Убрать краситель</UIRethemedAssign_DyeRemove>
+	<!-- EN: This slot has no dye. -->
+	<UIRethemedAssign_DyeRemoveNothing>У этого слота нет красителя.</UIRethemedAssign_DyeRemoveNothing>
+	<!-- EN: Takes the dye off this slot. -->
+	<UIRethemedAssign_DyeRemoveTip>Снимает краситель с этого слота.</UIRethemedAssign_DyeRemoveTip>
+	<!-- EN: {0} dye -->
+	<UIRethemedAssign_DyeSlot>Краситель {0}</UIRethemedAssign_DyeSlot>
+	<!-- EN: {0} can't be dyed. -->
+	<UIRethemedAssign_DyeSlotCantDye>{0} нельзя окрасить.</UIRethemedAssign_DyeSlotCantDye>
+	<!-- EN: Dyes -->
+	<UIRethemedAssign_Dyes>Красители</UIRethemedAssign_Dyes>
+	<!-- EN: Clear dyes -->
+	<UIRethemedAssign_DyesClear>Сбросить красители</UIRethemedAssign_DyesClear>
+	<!-- EN: Take every dye off {0}? Clothes not dyed yet will stay as they are. -->
+	<UIRethemedAssign_DyesClearConfirm>Снять все красители с {0}? Ещё не окрашенная одежда останется как есть.</UIRethemedAssign_DyesClearConfirm>
+	<!-- EN: No slot has a dye. -->
+	<UIRethemedAssign_DyesClearNothing>Ни у одного слота нет красителя.</UIRethemedAssign_DyesClearNothing>
+	<!-- EN: Takes the dye off every slot. -->
+	<UIRethemedAssign_DyesClearTip>Снимает краситель с каждого слота.</UIRethemedAssign_DyesClearTip>
+	<!-- EN: Dyes ({0}) -->
+	<UIRethemedAssign_DyesCount>Красители ({0})</UIRethemedAssign_DyesCount>
+	<!-- EN: Click a slot to dye it. -->
+	<UIRethemedAssign_DyesHint>Щёлкнуть слот, чтобы окрасить его.</UIRethemedAssign_DyesHint>
+	<!-- EN: Colonists on this policy dye what they wear in a dyed slot to match. They use a styling station and one dye for each piece. -->
+	<UIRethemedAssign_DyesHintTip>Колонисты на этом правиле красят то, что носят в окрашенном слоте, в соответствие. Они используют станцию стилизации и один краситель на предмет.</UIRethemedAssign_DyesHintTip>
+	<!-- EN: Only the doll shows dyes. Colonists need Ideology to dye their clothes. -->
+	<UIRethemedAssign_DyesPreviewOnly>Красители показывает только кукла. Колонистам нужна Ideology, чтобы красить одежду.</UIRethemedAssign_DyesPreviewOnly>
+	<!-- EN: Without Ideology, only the doll shows dyes. -->
+	<UIRethemedAssign_DyesPreviewOnlyShort>Без Ideology красители показывает только кукла.</UIRethemedAssign_DyesPreviewOnlyShort>
+	<!-- EN: Colonists stopped dyeing after a problem. Reload it from Core's settings. -->
+	<UIRethemedAssign_DyesStopped>Колонисты прекратили окрашивать после проблемы. Перезагрузите это из настроек Core.</UIRethemedAssign_DyesStopped>
+	<!-- EN: Colour -->
+	<UIRethemedAssign_EditColour>Цвет</UIRethemedAssign_EditColour>
+	<!-- EN: Edit colour -->
+	<UIRethemedAssign_EditColourMenu>Изменить цвет</UIRethemedAssign_EditColourMenu>
+	<!-- EN: Pick a colour for this policy's icon, wherever it shows, and its name on the Assign tab's dropdowns. -->
+	<UIRethemedAssign_EditColourTip>Выберите цвет значка этого правила везде, где он показывается, и его имени в выпадающих списках вкладки «Назначение».</UIRethemedAssign_EditColourTip>
+	<!-- EN: Edit icon -->
+	<UIRethemedAssign_EditIcon>Изменить значок</UIRethemedAssign_EditIcon>
+	<!-- EN: Pick this policy's icon: any UI Rethemed icon, or the picture of something it can allow. -->
+	<UIRethemedAssign_EditIconTip>Выберите значок этого правила: любой значок UI Rethemed или изображение того, что оно может разрешать.</UIRethemedAssign_EditIconTip>
+	<!-- EN: Opens {0} to change it. -->
+	<UIRethemedAssign_EditNote>Открыть {0} для изменения.</UIRethemedAssign_EditNote>
+	<!-- EN: Nobody to assign. -->
+	<UIRethemedAssign_Empty>Некого назначать.</UIRethemedAssign_Empty>
+	<!-- EN: Era -->
+	<UIRethemedAssign_Era>Эпоха</UIRethemedAssign_Era>
+	<!-- EN: Showing only apparel from this era. Click to add more, or pick Any era to show them all. -->
+	<UIRethemedAssign_EraOnTip>Показывается только одежда этой эпохи. Щёлкнуть, чтобы добавить ещё или выбрать «Любая эпоха», чтобы показать всё.</UIRethemedAssign_EraOnTip>
+	<!-- EN: Shows only apparel from the eras you pick, by tech level. Click to pick them. -->
+	<UIRethemedAssign_EraTip>Показывает только одежду эпох, которые вы выберете, по технологическому уровню. Щёлкнуть, чтобы выбрать.</UIRethemedAssign_EraTip>
+	<!-- EN: Showing only apparel from these eras. Click to change them, or pick Any era to show them all. -->
+	<UIRethemedAssign_ErasOnTip>Показывается только одежда этих эпох. Щёлкнуть, чтобы изменить их, или выбрать «Любая эпоха», чтобы показать всё.</UIRethemedAssign_ErasOnTip>
+	<!-- EN: Nothing here can be allowed. -->
+	<UIRethemedAssign_FilterEmpty>Здесь нечего разрешать.</UIRethemedAssign_FilterEmpty>
+	<!-- EN: Nothing matches the search. -->
+	<UIRethemedAssign_FilterNoMatch>Ничего не соответствует поиску.</UIRethemedAssign_FilterNoMatch>
+	<!-- EN: {0} only -->
+	<UIRethemedAssign_FilterOnly>Только {0}</UIRethemedAssign_FilterOnly>
+	<!-- EN: Show everything -->
+	<UIRethemedAssign_FilterShowAll>Показать всё</UIRethemedAssign_FilterShowAll>
+	<!-- EN: Shows the whole list again, not only the paper doll's slot. -->
+	<UIRethemedAssign_FilterShowAllTip>Снова показывает весь список, не только слот бумажной куклы.</UIRethemedAssign_FilterShowAllTip>
+	<!-- EN: Nothing here fits the filters after the search. -->
+	<UIRethemedAssign_FilterViewEmpty>После поиска фильтрам здесь ничего не подходит.</UIRethemedAssign_FilterViewEmpty>
+	<!-- EN: Fold every group -->
+	<UIRethemedAssign_FoldAllGroups>Свернуть все группы</UIRethemedAssign_FoldAllGroups>
+	<!-- EN: Food policy -->
+	<UIRethemedAssign_FoodPolicy>Правило еды</UIRethemedAssign_FoodPolicy>
+	<!-- EN: {0} found -->
+	<UIRethemedAssign_Found>Найдено: {0}</UIRethemedAssign_Found>
+	<!-- EN: Colonist apparel -->
+	<UIRethemedAssign_FromColonist>Одежда колониста</UIRethemedAssign_FromColonist>
+	<!-- EN: It allows -->
+	<UIRethemedAssign_FromColonistAllows>Разрешает</UIRethemedAssign_FromColonistAllows>
+	<!-- EN: Makes a policy allowing only these. Tainted apparel stays out, as in the game's own policies. -->
+	<UIRethemedAssign_FromColonistCard>Создаёт правило, разрешающее только это. Носить заражённую одежду не будет, как в собственных правилах игры.</UIRethemedAssign_FromColonistCard>
+	<!-- EN: No colonists to pick. -->
+	<UIRethemedAssign_FromColonistNone>Нет колонистов для выбора.</UIRethemedAssign_FromColonistNone>
+	<!-- EN: Wears nothing -->
+	<UIRethemedAssign_FromColonistNothing>Ничего не носит</UIRethemedAssign_FromColonistNothing>
+	<!-- EN: Wears 1 piece -->
+	<UIRethemedAssign_FromColonistPiece>Носит 1 предмет</UIRethemedAssign_FromColonistPiece>
+	<!-- EN: Wears {0} pieces -->
+	<UIRethemedAssign_FromColonistPieces>Носит предметов: {0}</UIRethemedAssign_FromColonistPieces>
+	<!-- EN: Make a new apparel policy allowing only what a colonist wears, named after them, and open it. Click to pick them. -->
+	<UIRethemedAssign_FromColonistTip>Создать новое правило одежды, разрешающее только то, что носит колонист, назвать его в честь него и открыть. Щёлкнуть, чтобы выбрать его.</UIRethemedAssign_FromColonistTip>
+	<!-- EN: Go to {0} -->
+	<UIRethemedAssign_GoTo>Перейти к {0}</UIRethemedAssign_GoTo>
+	<!-- EN: Group by {0} -->
+	<UIRethemedAssign_GroupBy>Группировать по {0}</UIRethemedAssign_GroupBy>
+	<!-- EN: Group colonists by -->
+	<UIRethemedAssign_GroupByMenu>Группировать колонистов по</UIRethemedAssign_GroupByMenu>
+	<!-- EN: ({0}) -->
+	<UIRethemedAssign_GroupCount>({0})</UIRethemedAssign_GroupCount>
+	<!-- EN: Click to open the group. -->
+	<UIRethemedAssign_GroupFoldedTip>Щёлкнуть, чтобы открыть группу.</UIRethemedAssign_GroupFoldedTip>
+	<!-- EN: Click to fold the group away. -->
+	<UIRethemedAssign_GroupOpenTip>Щёлкнуть, чтобы свернуть группу.</UIRethemedAssign_GroupOpenTip>
+	<!-- EN: Click to choose how the colonists are grouped. -->
+	<UIRethemedAssign_GroupsManyTip>Щёлкнуть, чтобы выбрать, как группируются колонисты.</UIRethemedAssign_GroupsManyTip>
+	<!-- EN: {0}  Click to group the list by them, each group folding. -->
+	<UIRethemedAssign_GroupsOffTip>{0}  Щёлкнуть, чтобы сгруппировать список по ним, каждая группа сворачивается.</UIRethemedAssign_GroupsOffTip>
+	<!-- EN: {0}  Click to list everyone together. -->
+	<UIRethemedAssign_GroupsOnTip>{0}  Щёлкнуть, чтобы показать всех вместе.</UIRethemedAssign_GroupsOnTip>
+	<!-- EN: Help -->
+	<UIRethemedAssign_Help>Справка</UIRethemedAssign_Help>
+	<!-- EN: Every click, key and mark in the tab, explained. -->
+	<UIRethemedAssign_HelpTipTab>Каждый щелчок, клавиша и знак во вкладке — с объяснением.</UIRethemedAssign_HelpTipTab>
+	<!-- EN: Every click, key and mark in this window, explained. -->
+	<UIRethemedAssign_HelpTipWindow>Каждый щелчок, клавиша и знак в этом окне — с объяснением.</UIRethemedAssign_HelpTipWindow>
+	<!-- EN: Assign tab help -->
+	<UIRethemedAssign_HelpTitleTab>Справка по вкладке «Назначение»</UIRethemedAssign_HelpTitleTab>
+	<!-- EN: {0} help -->
+	<UIRethemedAssign_HelpTitleWindow>Справка: {0}</UIRethemedAssign_HelpTitleWindow>
+	<!-- EN: Group switch -->
+	<UIRethemedAssign_Help_BarGroups>Переключатель групп</UIRethemedAssign_Help_BarGroups>
+	<!-- EN: On the colonists panel's title bar. Groups the colonists by another mod's groups, such as those made on Colonist Portrait's colonist bar. Only there while that mod is loaded. -->
+	<UIRethemedAssign_Help_BarGroupsDoes>На строке заголовка панели колонистов. Группирует колонистов по группам другого мода, например созданным на панели колонистов Colonist Portrait. Появляется только при загруженном этом моде.</UIRethemedAssign_Help_BarGroupsDoes>
+	<!-- EN: Tick over the names -->
+	<UIRethemedAssign_Help_BatchAllTick>Флажок над именами</UIRethemedAssign_Help_BatchAllTick>
+	<!-- EN: Selects everyone, or no one. -->
+	<UIRethemedAssign_Help_BatchAllTickDoes>Выбирает всех или никого.</UIRethemedAssign_Help_BatchAllTickDoes>
+	<!-- EN: Paste or clear on several -->
+	<UIRethemedAssign_Help_BatchAsk>Вставка или сброс для нескольких</UIRethemedAssign_Help_BatchAsk>
+	<!-- EN: Asks first. A setting can turn that off. -->
+	<UIRethemedAssign_Help_BatchAskDoes>Сначала спрашивает. Настройка может это выключить.</UIRethemedAssign_Help_BatchAskDoes>
+	<!-- EN: Reset button -->
+	<UIRethemedAssign_Help_BatchClear>Кнопка сброса</UIRethemedAssign_Help_BatchClear>
+	<!-- EN: Clears the selection. -->
+	<UIRethemedAssign_Help_BatchClearDoes>Снимает выделение.</UIRethemedAssign_Help_BatchClearDoes>
+	<!-- EN: Clear forced -->
+	<UIRethemedAssign_Help_BatchClearForced>Сбросить принудительное</UIRethemedAssign_Help_BatchClearForced>
+	<!-- EN: Clears forced apparel for everyone selected. -->
+	<UIRethemedAssign_Help_BatchClearForcedDoes>Сбрасывает принудительную одежду всем выбранным.</UIRethemedAssign_Help_BatchClearForcedDoes>
+	<!-- EN: A dash -->
+	<UIRethemedAssign_Help_BatchDash>Тире</UIRethemedAssign_Help_BatchDash>
+	<!-- EN: Those selected don't all have the same care, response or carry. -->
+	<UIRethemedAssign_Help_BatchDashDoes>У выбранных не у всех одинаковые помощь, реакция или носимое.</UIRethemedAssign_Help_BatchDashDoes>
+	<!-- EN: Click the heading -->
+	<UIRethemedAssign_Help_BatchFold>Щёлкнуть заголовок</UIRethemedAssign_Help_BatchFold>
+	<!-- EN: Folds the row away, or opens it. -->
+	<UIRethemedAssign_Help_BatchFoldDoes>Сворачивает строку или открывает её.</UIRethemedAssign_Help_BatchFoldDoes>
+	<!-- EN: Mixed -->
+	<UIRethemedAssign_Help_BatchMixed>Смешанно</UIRethemedAssign_Help_BatchMixed>
+	<!-- EN: Those selected aren't all on the same policy. -->
+	<UIRethemedAssign_Help_BatchMixedDoes>Выбранные не все на одном правиле.</UIRethemedAssign_Help_BatchMixedDoes>
+	<!-- EN: Paste or clear on several -->
+	<UIRethemedAssign_Help_BatchNoAsk>Вставка или сброс для нескольких</UIRethemedAssign_Help_BatchNoAsk>
+	<!-- EN: Doesn't ask first, as the setting is off. Ctrl + Z puts it back. -->
+	<UIRethemedAssign_Help_BatchNoAskDoes>Не спрашивает сначала, так как настройка выключена. Ctrl + Z возвращает.</UIRethemedAssign_Help_BatchNoAskDoes>
+	<!-- EN: ~ on the tick over the names -->
+	<UIRethemedAssign_Help_BatchPartial>~ на флажке над именами</UIRethemedAssign_Help_BatchPartial>
+	<!-- EN: Some are selected, not all. -->
+	<UIRethemedAssign_Help_BatchPartialDoes>Выбраны некоторые, не все.</UIRethemedAssign_Help_BatchPartialDoes>
+	<!-- EN: Paste -->
+	<UIRethemedAssign_Help_BatchPaste>Вставить</UIRethemedAssign_Help_BatchPaste>
+	<!-- EN: Pastes the copied assignments on to everyone selected. -->
+	<UIRethemedAssign_Help_BatchPasteDoes>Вставляет скопированные назначения всем выбранным.</UIRethemedAssign_Help_BatchPasteDoes>
+	<!-- EN: Select all -->
+	<UIRethemedAssign_Help_BatchPickAll>Выбрать всех</UIRethemedAssign_Help_BatchPickAll>
+	<!-- EN: Selects everyone listed. -->
+	<UIRethemedAssign_Help_BatchPickAllDoes>Выбирает всех перечисленных.</UIRethemedAssign_Help_BatchPickAllDoes>
+	<!-- EN: Set for all -->
+	<UIRethemedAssign_Help_BatchRow>Задать для всех</UIRethemedAssign_Help_BatchRow>
+	<!-- EN: The row under the list. Pick a policy, care, response or carry for everyone selected. -->
+	<UIRethemedAssign_Help_BatchRowDoes>Строка под списком. Выберите правило, помощь, реакцию или носимое для всех выбранных.</UIRethemedAssign_Help_BatchRowDoes>
+	<!-- EN: Batch switch -->
+	<UIRethemedAssign_Help_BatchSwitch>Пакетный переключатель</UIRethemedAssign_Help_BatchSwitch>
+	<!-- EN: On the colonists panel's title bar. Turns the ticks and Batch changes on or off. -->
+	<UIRethemedAssign_Help_BatchSwitchDoes>На строке заголовка панели колонистов. Включает или выключает флажки и пакетные изменения.</UIRethemedAssign_Help_BatchSwitchDoes>
+	<!-- EN: Tick on a row -->
+	<UIRethemedAssign_Help_BatchTick>Флажок в строке</UIRethemedAssign_Help_BatchTick>
+	<!-- EN: Selects them. Shift + click selects the run from the last one. -->
+	<UIRethemedAssign_Help_BatchTickDoes>Выбирает их. Shift + щелчок выбирает серию от последнего.</UIRethemedAssign_Help_BatchTickDoes>
+	<!-- EN: Drag down the ticks -->
+	<UIRethemedAssign_Help_BatchTickDrag>Тянуть вниз по флажкам</UIRethemedAssign_Help_BatchTickDrag>
+	<!-- EN: Ticks or unticks each one you pass. -->
+	<UIRethemedAssign_Help_BatchTickDragDoes>Отмечает или снимает каждого, мимо кого вы пройдёте.</UIRethemedAssign_Help_BatchTickDragDoes>
+	<!-- EN: Medicine and numbers -->
+	<UIRethemedAssign_Help_CellCarry>Лекарство и числа</UIRethemedAssign_Help_CellCarry>
+	<!-- EN: Pick what medicine they carry, and how many. -->
+	<UIRethemedAssign_Help_CellCarryDoes>Выбрать, какое лекарство они носят и сколько.</UIRethemedAssign_Help_CellCarryDoes>
+	<!-- EN: Click a cell -->
+	<UIRethemedAssign_Help_CellClick>Щёлкнуть ячейку</UIRethemedAssign_Help_CellClick>
+	<!-- EN: Opens its menu for that colonist: a policy, medical care or response to danger. -->
+	<UIRethemedAssign_Help_CellClickDoes>Открывает её меню для этого колониста: правило, медицинская помощь или реакцию на опасность.</UIRethemedAssign_Help_CellClickDoes>
+	<!-- EN: Drag down the rows -->
+	<UIRethemedAssign_Help_CellDrag>Тянуть вниз по строкам</UIRethemedAssign_Help_CellDrag>
+	<!-- EN: Gives each colonist you pass the same. One Ctrl + Z undoes it all. -->
+	<UIRethemedAssign_Help_CellDragDoes>Даёт каждому, мимо кого вы пройдёте, то же. Одна Ctrl + Z отменяет всё.</UIRethemedAssign_Help_CellDragDoes>
+	<!-- EN: Edit... in a policy menu -->
+	<UIRethemedAssign_Help_CellEdit>«Изменить...» в меню правила</UIRethemedAssign_Help_CellEdit>
+	<!-- EN: Opens the policy's window at it. -->
+	<UIRethemedAssign_Help_CellEditDoes>Открывает окно правила на нём.</UIRethemedAssign_Help_CellEditDoes>
+	<!-- EN: Click the ideoligion -->
+	<UIRethemedAssign_Help_CellIdeo>Щёлкнуть идеологию</UIRethemedAssign_Help_CellIdeo>
+	<!-- EN: Opens the Ideoligions tab at it. -->
+	<UIRethemedAssign_Help_CellIdeoDoes>Открывает вкладку идеологий на ней.</UIRethemedAssign_Help_CellIdeoDoes>
+	<!-- EN: Click the lock -->
+	<UIRethemedAssign_Help_CellLock>Щёлкнуть замок</UIRethemedAssign_Help_CellLock>
+	<!-- EN: Clears their forced apparel. Its tip lists what's forced. -->
+	<UIRethemedAssign_Help_CellLockDoes>Сбрасывает их принудительную одежду. В подсказке перечислено, что принудительно.</UIRethemedAssign_Help_CellLockDoes>
+	<!-- EN: Cells -->
+	<UIRethemedAssign_Help_Cells>Ячейки</UIRethemedAssign_Help_Cells>
+	<!-- EN: Click a group's heading -->
+	<UIRethemedAssign_Help_ColonistGroup>Щёлкнуть заголовок группы</UIRethemedAssign_Help_ColonistGroup>
+	<!-- EN: Folds its colonists away, or opens them. It stays that way. Its checkbox selects everyone in it. -->
+	<UIRethemedAssign_Help_ColonistGroupDoes>Сворачивает её колонистов или открывает их. Так и остаётся. Её флажок выбирает всех в ней.</UIRethemedAssign_Help_ColonistGroupDoes>
+	<!-- EN: Clicks and keys -->
+	<UIRethemedAssign_Help_Controls>Щелчки и клавиши</UIRethemedAssign_Help_Controls>
+	<!-- EN: Copy and paste buttons -->
+	<UIRethemedAssign_Help_CopyPaste>Кнопки копирования и вставки</UIRethemedAssign_Help_CopyPaste>
+	<!-- EN: Copy their assignments, or paste the ones copied on to them. -->
+	<UIRethemedAssign_Help_CopyPasteDoes>Скопировать их назначения или вставить скопированные им.</UIRethemedAssign_Help_CopyPasteDoes>
+	<!-- EN: Crossed circle on a slot -->
+	<UIRethemedAssign_Help_DollCantWear>Перечёркнутый круг на слоте</UIRethemedAssign_Help_DollCantWear>
+	<!-- EN: Things are allowed here, but this colonist can't wear any of them. -->
+	<UIRethemedAssign_Help_DollCantWearDoes>Здесь что-то разрешено, но этот колонист не может носить ничего из этого.</UIRethemedAssign_Help_DollCantWearDoes>
+	<!-- EN: Male or Female over the doll -->
+	<UIRethemedAssign_Help_DollGender>«Мужчина» или «Женщина» над куклой</UIRethemedAssign_Help_DollGender>
+	<!-- EN: Their gender. Some apparel is only for men or only for women. Hover it to see what this policy allows only for the other. -->
+	<UIRethemedAssign_Help_DollGenderDoes>Их пол. Некоторая одежда предназначена только для мужчин или только для женщин. Навести курсор, чтобы увидеть, что это правило разрешает только для другого.</UIRethemedAssign_Help_DollGenderDoes>
+	<!-- EN: Faint picture -->
+	<UIRethemedAssign_Help_DollGhost>Тусклое изображение</UIRethemedAssign_Help_DollGhost>
+	<!-- EN: Something worn over the slot, so nothing allowed fits. -->
+	<UIRethemedAssign_Help_DollGhostDoes>Что-то надето поверх слота, поэтому ничего разрешённого не подходит.</UIRethemedAssign_Help_DollGhostDoes>
+	<!-- EN: Hover a row in the list -->
+	<UIRethemedAssign_Help_DollHover>Навести курсор на строку в списке</UIRethemedAssign_Help_DollHover>
+	<!-- EN: The doll wears it at once, with its card. -->
+	<UIRethemedAssign_Help_DollHoverDoes>Кукла сразу надевает это, с его карточкой.</UIRethemedAssign_Help_DollHoverDoes>
+	<!-- EN: Clear all and Allow all -->
+	<UIRethemedAssign_Help_DollNarrowed>«Сбросить всё» и «Разрешить всё»</UIRethemedAssign_Help_DollNarrowed>
+	<!-- EN: Still set the whole list while a slot is open, not just the slot. -->
+	<UIRethemedAssign_Help_DollNarrowedDoes>Всё равно задают весь список, пока слот открыт, а не только слот.</UIRethemedAssign_Help_DollNarrowedDoes>
+	<!-- EN: Green slot -->
+	<UIRethemedAssign_Help_DollOpen>Зелёный слот</UIRethemedAssign_Help_DollOpen>
+	<!-- EN: The slot open: the list shows only what goes there. -->
+	<UIRethemedAssign_Help_DollOpenDoes>Открытый слот: список показывает только то, что туда подходит.</UIRethemedAssign_Help_DollOpenDoes>
+	<!-- EN: Pause -->
+	<UIRethemedAssign_Help_DollPause>Пауза</UIRethemedAssign_Help_DollPause>
+	<!-- EN: Stops or starts the slots going through what's allowed. -->
+	<UIRethemedAssign_Help_DollPauseDoes>Останавливает или запускает перебор слотов по разрешённому.</UIRethemedAssign_Help_DollPauseDoes>
+	<!-- EN: Try it on -->
+	<UIRethemedAssign_Help_DollPick>Примерить</UIRethemedAssign_Help_DollPick>
+	<!-- EN: Picks the colonist the doll shows. Those on the policy come first. -->
+	<UIRethemedAssign_Help_DollPickDoes>Выбирает колониста, которого показывает кукла. Те, кто на правиле, идут первыми.</UIRethemedAssign_Help_DollPickDoes>
+	<!-- EN: The doll -->
+	<UIRethemedAssign_Help_DollPicture>Кукла</UIRethemedAssign_Help_DollPicture>
+	<!-- EN: A picture. Nothing they really wear changes. -->
+	<UIRethemedAssign_Help_DollPictureDoes>Изображение. Ничего, что они реально носят, не меняется.</UIRethemedAssign_Help_DollPictureDoes>
+	<!-- EN: Right-click a slot -->
+	<UIRethemedAssign_Help_DollRight>Правый щелчок по слоту</UIRethemedAssign_Help_DollRight>
+	<!-- EN: Shows the next thing allowed there. -->
+	<UIRethemedAssign_Help_DollRightDoes>Показывает следующее разрешённое туда.</UIRethemedAssign_Help_DollRightDoes>
+	<!-- EN: × on the strip over the list -->
+	<UIRethemedAssign_Help_DollShowAll>× на полосе над списком</UIRethemedAssign_Help_DollShowAll>
+	<!-- EN: Shows everything again. -->
+	<UIRethemedAssign_Help_DollShowAllDoes>Снова показывает всё.</UIRethemedAssign_Help_DollShowAllDoes>
+	<!-- EN: Click a slot -->
+	<UIRethemedAssign_Help_DollSlot>Щёлкнуть слот</UIRethemedAssign_Help_DollSlot>
+	<!-- EN: Shows only what goes there in the list. Click it again for everything. -->
+	<UIRethemedAssign_Help_DollSlotDoes>Показывает в списке только то, что туда подходит. Щёлкнуть снова — всё.</UIRethemedAssign_Help_DollSlotDoes>
+	<!-- EN: Click a slot -->
+	<UIRethemedAssign_Help_DollSlotDyes>Щёлкнуть слот</UIRethemedAssign_Help_DollSlotDyes>
+	<!-- EN: Shows only what goes there in the list, and opens its dye. Click it again for everything. -->
+	<UIRethemedAssign_Help_DollSlotDyesDoes>Показывает в списке только то, что туда подходит, и открывает его краситель. Щёлкнуть снова — всё.</UIRethemedAssign_Help_DollSlotDyesDoes>
+	<!-- EN: A title under the doll -->
+	<UIRethemedAssign_Help_DollTitle>Титул под куклой</UIRethemedAssign_Help_DollTitle>
+	<!-- EN: Click a title -->
+	<UIRethemedAssign_Help_DollTitleClick>Щёлкнуть титул</UIRethemedAssign_Help_DollTitleClick>
+	<!-- EN: Opens the title's info card. -->
+	<UIRethemedAssign_Help_DollTitleClickDoes>Открывает карточку информации титула.</UIRethemedAssign_Help_DollTitleClickDoes>
+	<!-- EN: A royal title they hold. A title needs certain apparel. Hover it to see what, and whether this policy allows it. -->
+	<UIRethemedAssign_Help_DollTitleDoes>Имеющийся у них королевский титул. Титулу нужна определённая одежда. Навести курсор, чтобы увидеть, что именно и разрешает ли это это правило.</UIRethemedAssign_Help_DollTitleDoes>
+	<!-- EN: Warning on a title -->
+	<UIRethemedAssign_Help_DollTitleWarn>Предупреждение на титуле</UIRethemedAssign_Help_DollTitleWarn>
+	<!-- EN: This policy allows nothing for part of what the title needs. -->
+	<UIRethemedAssign_Help_DollTitleWarnDoes>Это правило ничего не разрешает для части того, что нужно титулу.</UIRethemedAssign_Help_DollTitleWarnDoes>
+	<!-- EN: Turn -->
+	<UIRethemedAssign_Help_DollTurn>Повернуть</UIRethemedAssign_Help_DollTurn>
+	<!-- EN: Turns the doll a quarter. -->
+	<UIRethemedAssign_Help_DollTurnDoes>Поворачивает куклу на четверть.</UIRethemedAssign_Help_DollTurnDoes>
+	<!-- EN: 2/5 on a slot -->
+	<UIRethemedAssign_Help_DollTurns>2/5 на слоте</UIRethemedAssign_Help_DollTurns>
+	<!-- EN: Showing the 2nd of the 5 they can wear there. Each shows for a few seconds. -->
+	<UIRethemedAssign_Help_DollTurnsDoes>Показан 2-й из 5, которые она может там носить. Каждый показывается несколько секунд.</UIRethemedAssign_Help_DollTurnsDoes>
+	<!-- EN: Any -->
+	<UIRethemedAssign_Help_DrugAny>Любое</UIRethemedAssign_Help_DrugAny>
+	<!-- EN: No mood or recreation it waits for. -->
+	<UIRethemedAssign_Help_DrugAnyDoes>Нет настроения или отдыха, которого оно ждёт.</UIRethemedAssign_Help_DrugAnyDoes>
+	<!-- EN: Text after a drug policy -->
+	<UIRethemedAssign_Help_DrugDesire>Текст после наркотического правила</UIRethemedAssign_Help_DrugDesire>
+	<!-- EN: Their drug desire or dependency, as the game shows it. -->
+	<UIRethemedAssign_Help_DrugDesireDoes>Их желание наркотиков или зависимость, как показывает игра.</UIRethemedAssign_Help_DrugDesireDoes>
+	<!-- EN: Frequency -->
+	<UIRethemedAssign_Help_DrugFrequency>Частота</UIRethemedAssign_Help_DrugFrequency>
+	<!-- EN: From every 25 days up to 10 times a day. -->
+	<UIRethemedAssign_Help_DrugFrequencyDoes>От каждых 25 дней до 10 раз в день.</UIRethemedAssign_Help_DrugFrequencyDoes>
+	<!-- EN: Info button -->
+	<UIRethemedAssign_Help_DrugInfo>Кнопка информации</UIRethemedAssign_Help_DrugInfo>
+	<!-- EN: Opens the drug's info card. -->
+	<UIRethemedAssign_Help_DrugInfoDoes>Открывает карточку информации наркотика.</UIRethemedAssign_Help_DrugInfoDoes>
+	<!-- EN: - and + -->
+	<UIRethemedAssign_Help_DrugKeep>− и +</UIRethemedAssign_Help_DrugKeep>
+	<!-- EN: How many to keep in inventory. Shift + click steps by 10. You can type a number too. -->
+	<UIRethemedAssign_Help_DrugKeepDoes>Сколько держать в инвентаре. Shift + щелчок меняет на 10. Можно также напечатать число.</UIRethemedAssign_Help_DrugKeepDoes>
+	<!-- EN: Columns after recreation -->
+	<UIRethemedAssign_Help_DrugModColumns>Столбцы после отдыха</UIRethemedAssign_Help_DrugModColumns>
+	<!-- EN: Added by other mods. Each heading's tip says what it does. -->
+	<UIRethemedAssign_Help_DrugModColumnsDoes>Добавлены другими модами. Подсказка каждого заголовка говорит, что он делает.</UIRethemedAssign_Help_DrugModColumnsDoes>
+	<!-- EN: Mood or recreation below -->
+	<UIRethemedAssign_Help_DrugMood>Настроение или отдых ниже</UIRethemedAssign_Help_DrugMood>
+	<!-- EN: They take it only then. At 100% it's any. -->
+	<UIRethemedAssign_Help_DrugMoodDoes>Они принимают его только тогда. При 100% — любое.</UIRethemedAssign_Help_DrugMoodDoes>
+	<!-- EN: No tick -->
+	<UIRethemedAssign_Help_DrugNoTick>Нет флажка</UIRethemedAssign_Help_DrugNoTick>
+	<!-- EN: That drug can't be taken that way, as the game has it. -->
+	<UIRethemedAssign_Help_DrugNoTickDoes>Этот наркотик нельзя принимать так, как это устроено в игре.</UIRethemedAssign_Help_DrugNoTickDoes>
+	<!-- EN: Drag down a column -->
+	<UIRethemedAssign_Help_DrugPaint>Тянуть вниз по столбцу</UIRethemedAssign_Help_DrugPaint>
+	<!-- EN: Sets each tick you pass the same. -->
+	<UIRethemedAssign_Help_DrugPaintDoes>Задаёт каждому пройденному флажку то же.</UIRethemedAssign_Help_DrugPaintDoes>
+	<!-- EN: Scheduled -->
+	<UIRethemedAssign_Help_DrugScheduled>По расписанию</UIRethemedAssign_Help_DrugScheduled>
+	<!-- EN: Shows how often they take it, and the mood and recreation it waits for. -->
+	<UIRethemedAssign_Help_DrugScheduledDoes>Показывает, как часто они его принимают, и настроение и отдых, которых оно ждёт.</UIRethemedAssign_Help_DrugScheduledDoes>
+	<!-- EN: Ticks on a drug -->
+	<UIRethemedAssign_Help_DrugTicks>Флажки на наркотике</UIRethemedAssign_Help_DrugTicks>
+	<!-- EN: Lets colonists take it for addictions, for recreation, or on a schedule. -->
+	<UIRethemedAssign_Help_DrugTicksDoes>Позволяет колонистам принимать его от зависимостей, ради отдыха или по расписанию.</UIRethemedAssign_Help_DrugTicksDoes>
+	<!-- EN: Missing drugs -->
+	<UIRethemedAssign_Help_DrugUndiscovered>Отсутствующие наркотики</UIRethemedAssign_Help_DrugUndiscovered>
+	<!-- EN: Drugs not found yet aren't listed. They show once found. -->
+	<UIRethemedAssign_Help_DrugUndiscoveredDoes>Наркотики, ещё не найденные, не перечислены. Они появятся, когда найдутся.</UIRethemedAssign_Help_DrugUndiscoveredDoes>
+	<!-- EN: Reset on the card -->
+	<UIRethemedAssign_Help_DyeClearAll>Сброс на карточке</UIRethemedAssign_Help_DyeClearAll>
+	<!-- EN: Takes every dye off the policy. Asks first. -->
+	<UIRethemedAssign_Help_DyeClearAllDoes>Снимает все красители с правила. Сначала спрашивает.</UIRethemedAssign_Help_DyeClearAllDoes>
+	<!-- EN: X on the card -->
+	<UIRethemedAssign_Help_DyeCloseButton>X на карточке</UIRethemedAssign_Help_DyeCloseButton>
+	<!-- EN: Closes the slot. The list shows everything again. -->
+	<UIRethemedAssign_Help_DyeCloseButtonDoes>Закрывает слот. Список снова показывает всё.</UIRethemedAssign_Help_DyeCloseButtonDoes>
+	<!-- EN: Favourite colour -->
+	<UIRethemedAssign_Help_DyeFavouriteButton>Любимый цвет</UIRethemedAssign_Help_DyeFavouriteButton>
+	<!-- EN: Each colonist dyes it their own favourite colour. -->
+	<UIRethemedAssign_Help_DyeFavouriteButtonDoes>Каждый колонист красит им в свой любимый цвет.</UIRethemedAssign_Help_DyeFavouriteButtonDoes>
+	<!-- EN: Dyeing -->
+	<UIRethemedAssign_Help_DyeHow>Окрашивание</UIRethemedAssign_Help_DyeHow>
+	<!-- EN: Colonists on the policy dye what they wear there at a styling station, one dye a piece. -->
+	<UIRethemedAssign_Help_DyeHowDoes>Колонисты на правиле красят то, что носят там, на станции стилизации, по одному красителю на предмет.</UIRethemedAssign_Help_DyeHowDoes>
+	<!-- EN: Without Ideology -->
+	<UIRethemedAssign_Help_DyeHowPreview>Без Ideology</UIRethemedAssign_Help_DyeHowPreview>
+	<!-- EN: Only the doll shows dyes. Colonists need Ideology to dye their clothes. -->
+	<UIRethemedAssign_Help_DyeHowPreviewDoes>Красители показывает только кукла. Колонистам нужна Ideology, чтобы красить одежду.</UIRethemedAssign_Help_DyeHowPreviewDoes>
+	<!-- EN: Ideoligion colour -->
+	<UIRethemedAssign_Help_DyeIdeoButton>Цвет идеологии</UIRethemedAssign_Help_DyeIdeoButton>
+	<!-- EN: Each colonist dyes it their own ideoligion's colour. -->
+	<UIRethemedAssign_Help_DyeIdeoButtonDoes>Каждый колонист красит им в цвет своей идеологии.</UIRethemedAssign_Help_DyeIdeoButtonDoes>
+	<!-- EN: Where they're kept -->
+	<UIRethemedAssign_Help_DyeKept>Где они хранятся</UIRethemedAssign_Help_DyeKept>
+	<!-- EN: In the save, with the policy. -->
+	<UIRethemedAssign_Help_DyeKeptDoes>В сохранении, с правилом.</UIRethemedAssign_Help_DyeKeptDoes>
+	<!-- EN: Mark at a slot's corner -->
+	<UIRethemedAssign_Help_DyeMark>Метка в углу слота</UIRethemedAssign_Help_DyeMark>
+	<!-- EN: Its dye: a dot of colour, or the game's mark for an ideoligion or favourite colour. -->
+	<UIRethemedAssign_Help_DyeMarkDoes>Его краситель: точка цвета или метка игры для цвета идеологии или любимого цвета.</UIRethemedAssign_Help_DyeMarkDoes>
+	<!-- EN: Click a slot -->
+	<UIRethemedAssign_Help_DyeOpen>Щёлкнуть слот</UIRethemedAssign_Help_DyeOpen>
+	<!-- EN: Opens its dye on the card under the doll. -->
+	<UIRethemedAssign_Help_DyeOpenDoes>Открывает его краситель на карточке под куклой.</UIRethemedAssign_Help_DyeOpenDoes>
+	<!-- EN: Colours, wheel or hex code -->
+	<UIRethemedAssign_Help_DyePick>Цвета, круг или шестнадцатеричный код</UIRethemedAssign_Help_DyePick>
+	<!-- EN: Picks the slot's colour. The doll wears it as you let go. -->
+	<UIRethemedAssign_Help_DyePickDoes>Выбирает цвет слота. Кукла надевает его, когда вы отпускаете.</UIRethemedAssign_Help_DyePickDoes>
+	<!-- EN: 2/3 dyed -->
+	<UIRethemedAssign_Help_DyeProgressMark>Окрашено 2/3</UIRethemedAssign_Help_DyeProgressMark>
+	<!-- EN: How many pieces worn in the slot by colonists on the policy are dyed so far. -->
+	<UIRethemedAssign_Help_DyeProgressMarkDoes>Сколько предметов, носимых в слоте колонистами на правиле, уже окрашено.</UIRethemedAssign_Help_DyeProgressMarkDoes>
+	<!-- EN: Remove dye -->
+	<UIRethemedAssign_Help_DyeRemoveButton>Убрать краситель</UIRethemedAssign_Help_DyeRemoveButton>
+	<!-- EN: Takes the dye off the slot. -->
+	<UIRethemedAssign_Help_DyeRemoveButtonDoes>Снимает краситель со слота.</UIRethemedAssign_Help_DyeRemoveButtonDoes>
+	<!-- EN: Left as they are -->
+	<UIRethemedAssign_Help_DyeSkipped>Оставлены как есть</UIRethemedAssign_Help_DyeSkipped>
+	<!-- EN: Locked pieces, pieces in their style's colour, and colonists with no such colour. -->
+	<UIRethemedAssign_Help_DyeSkippedDoes>Запертые предметы, предметы в цвете их стиля и колонисты без такого цвета.</UIRethemedAssign_Help_DyeSkippedDoes>
+	<!-- EN: Where they show -->
+	<UIRethemedAssign_Help_FiltersPlace>Где они показываются</UIRethemedAssign_Help_FiltersPlace>
+	<!-- EN: On top of the list: the ranges across, the special filters under them. -->
+	<UIRethemedAssign_Help_FiltersPlaceDoes>Поверх списка: диапазоны поперёк, специальные фильтры под ними.</UIRethemedAssign_Help_FiltersPlaceDoes>
+	<!-- EN: Click to fold or open. -->
+	<UIRethemedAssign_Help_FoldTip>Щёлкнуть, чтобы свернуть или открыть.</UIRethemedAssign_Help_FoldTip>
+	<!-- EN: Gear -->
+	<UIRethemedAssign_Help_Gear>Шестерня</UIRethemedAssign_Help_Gear>
+	<!-- EN: Opens the settings, at the tab's size. -->
+	<UIRethemedAssign_Help_GearDoes>Открывает настройки в размере вкладки.</UIRethemedAssign_Help_GearDoes>
+	<!-- EN: Male or female symbol by a name -->
+	<UIRethemedAssign_Help_GenderMark>Символ пола у имени</UIRethemedAssign_Help_GenderMark>
+	<!-- EN: Their gender. Click its heading to sort by it. -->
+	<UIRethemedAssign_Help_GenderMarkDoes>Их пол. Щёлкнуть его заголовок, чтобы сортировать по нему.</UIRethemedAssign_Help_GenderMarkDoes>
+	<!-- EN: Click a group -->
+	<UIRethemedAssign_Help_GroupClick>Щёлкнуть группу</UIRethemedAssign_Help_GroupClick>
+	<!-- EN: Folds it away, or opens it. It stays that way. -->
+	<UIRethemedAssign_Help_GroupClickDoes>Сворачивает её или открывает. Так и остаётся.</UIRethemedAssign_Help_GroupClickDoes>
+	<!-- EN: Arrow over the groups -->
+	<UIRethemedAssign_Help_GroupFoldAll>Стрелка над группами</UIRethemedAssign_Help_GroupFoldAll>
+	<!-- EN: Folds every group, or opens them all. -->
+	<UIRethemedAssign_Help_GroupFoldAllDoes>Сворачивает все группы или открывает их все.</UIRethemedAssign_Help_GroupFoldAllDoes>
+	<!-- EN: ~ on a group's tick -->
+	<UIRethemedAssign_Help_GroupPartial>~ на флажке группы</UIRethemedAssign_Help_GroupPartial>
+	<!-- EN: Some drugs in it have it, not all. -->
+	<UIRethemedAssign_Help_GroupPartialDoes>У некоторых наркотиков в ней это есть, не у всех.</UIRethemedAssign_Help_GroupPartialDoes>
+	<!-- EN: Slider on a group -->
+	<UIRethemedAssign_Help_GroupSlider>Ползунок на группе</UIRethemedAssign_Help_GroupSlider>
+	<!-- EN: Sets it for every drug in the group that shows it. Mixed while they differ. -->
+	<UIRethemedAssign_Help_GroupSliderDoes>Задаёт для каждого наркотика в группе, который это показывает. Смешанно, пока они различаются.</UIRethemedAssign_Help_GroupSliderDoes>
+	<!-- EN: Tick on a group -->
+	<UIRethemedAssign_Help_GroupTick>Флажок на группе</UIRethemedAssign_Help_GroupTick>
+	<!-- EN: Sets it for every drug in the group that has it. -->
+	<UIRethemedAssign_Help_GroupTickDoes>Задаёт для каждого наркотика в группе, у которого это есть.</UIRethemedAssign_Help_GroupTickDoes>
+	<!-- EN: Groups -->
+	<UIRethemedAssign_Help_Groups>Группы</UIRethemedAssign_Help_Groups>
+	<!-- EN: Click a heading -->
+	<UIRethemedAssign_Help_HeadClick>Щёлкнуть заголовок</UIRethemedAssign_Help_HeadClick>
+	<!-- EN: Sorts by it: most first, then least first, then back. -->
+	<UIRethemedAssign_Help_HeadClickDoes>Сортирует по нему: сначала наибольшие, затем наименьшие, затем обратно.</UIRethemedAssign_Help_HeadClickDoes>
+	<!-- EN: Right-click a heading -->
+	<UIRethemedAssign_Help_HeadRight>Правый щелчок по заголовку</UIRethemedAssign_Help_HeadRight>
+	<!-- EN: The same, the other way round. -->
+	<UIRethemedAssign_Help_HeadRightDoes>То же, наоборот.</UIRethemedAssign_Help_HeadRightDoes>
+	<!-- EN: Red bar behind a name -->
+	<UIRethemedAssign_Help_Hurt>Красная полоса за именем</UIRethemedAssign_Help_Hurt>
+	<!-- EN: They're hurt. It's filled to the health they have left. -->
+	<UIRethemedAssign_Help_HurtDoes>Они ранены. Заполнено на оставшееся здоровье.</UIRethemedAssign_Help_HurtDoes>
+	<!-- EN: Lighter rows -->
+	<UIRethemedAssign_Help_Lighter>Светлые строки</UIRethemedAssign_Help_Lighter>
+	<!-- EN: Selected on the map. -->
+	<UIRethemedAssign_Help_LighterDoes>Выбраны на карте.</UIRethemedAssign_Help_LighterDoes>
+	<!-- EN: The list -->
+	<UIRethemedAssign_Help_List>Список</UIRethemedAssign_Help_List>
+	<!-- EN: Click a policy -->
+	<UIRethemedAssign_Help_ListClick>Щёлкнуть правило</UIRethemedAssign_Help_ListClick>
+	<!-- EN: Shows it. -->
+	<UIRethemedAssign_Help_ListClickDoes>Показывает его.</UIRethemedAssign_Help_ListClickDoes>
+	<!-- EN: Number on a policy -->
+	<UIRethemedAssign_Help_ListCount>Число на правиле</UIRethemedAssign_Help_ListCount>
+	<!-- EN: How many colonists are on it. Its tip names them. -->
+	<UIRethemedAssign_Help_ListCountDoes>Сколько колонистов на нём. В подсказке они названы.</UIRethemedAssign_Help_ListCountDoes>
+	<!-- EN: Colonist apparel -->
+	<UIRethemedAssign_Help_ListFromColonist>Одежда колониста</UIRethemedAssign_Help_ListFromColonist>
+	<!-- EN: Pick a colonist. Makes a policy allowing only what they wear, named after them, and shows it. -->
+	<UIRethemedAssign_Help_ListFromColonistDoes>Выберите колониста. Создаёт правило, разрешающее только то, что он носит, называет его в честь него и показывает.</UIRethemedAssign_Help_ListFromColonistDoes>
+	<!-- EN: Icon on a policy -->
+	<UIRethemedAssign_Help_ListIcon>Значок на правиле</UIRethemedAssign_Help_ListIcon>
+	<!-- EN: Its own icon, in its colour. The game's starting policies come with theirs. -->
+	<UIRethemedAssign_Help_ListIconDoes>Его собственный значок, в его цвете. Стартовые правила игры приходят со своими.</UIRethemedAssign_Help_ListIconDoes>
+	<!-- EN: New policy -->
+	<UIRethemedAssign_Help_ListNew>Новое правило</UIRethemedAssign_Help_ListNew>
+	<!-- EN: Makes one, as the game's button does, and shows it. -->
+	<UIRethemedAssign_Help_ListNewDoes>Создаёт одно, как кнопка игры, и показывает его.</UIRethemedAssign_Help_ListNewDoes>
+	<!-- EN: Right-click a policy -->
+	<UIRethemedAssign_Help_ListRightClick>Правый щелчок по правилу</UIRethemedAssign_Help_ListRightClick>
+	<!-- EN: Opens its menu. Rename it, pick its icon or colour, make it the default, duplicate it or delete it. -->
+	<UIRethemedAssign_Help_ListRightClickDoes>Открывает его меню. Переименовать, выбрать значок или цвет, сделать по умолчанию, дублировать или удалить.</UIRethemedAssign_Help_ListRightClickDoes>
+	<!-- EN: Search -->
+	<UIRethemedAssign_Help_ListSearch>Поиск</UIRethemedAssign_Help_ListSearch>
+	<!-- EN: Finds policies by name. The × clears it. -->
+	<UIRethemedAssign_Help_ListSearchDoes>Находит правила по имени. × очищает его.</UIRethemedAssign_Help_ListSearchDoes>
+	<!-- EN: Green row -->
+	<UIRethemedAssign_Help_ListShown>Зелёная строка</UIRethemedAssign_Help_ListShown>
+	<!-- EN: The policy shown. -->
+	<UIRethemedAssign_Help_ListShownDoes>Показанное правило.</UIRethemedAssign_Help_ListShownDoes>
+	<!-- EN: Gold star, or "default" -->
+	<UIRethemedAssign_Help_ListStar>Золотая звезда или «по умолчанию»</UIRethemedAssign_Help_ListStar>
+	<!-- EN: The default policy, given to new colonists. -->
+	<UIRethemedAssign_Help_ListStarDoes>Правило по умолчанию, даётся новым колонистам.</UIRethemedAssign_Help_ListStarDoes>
+	<!-- EN: Manage over a column -->
+	<UIRethemedAssign_Help_Manage>Управление над столбцом</UIRethemedAssign_Help_Manage>
+	<!-- EN: Opens that kind of policy's window, as the game's button does. -->
+	<UIRethemedAssign_Help_ManageDoes>Открывает окно правил этого вида, как кнопка игры.</UIRethemedAssign_Help_ManageDoes>
+	<!-- EN: What you see -->
+	<UIRethemedAssign_Help_Marks>Что вы видите</UIRethemedAssign_Help_Marks>
+	<!-- EN: Other mods' columns -->
+	<UIRethemedAssign_Help_ModColumns>Столбцы других модов</UIRethemedAssign_Help_ModColumns>
+	<!-- EN: Drawn by their own mods. Copy, paste, undo and Batch changes don't cover them. -->
+	<UIRethemedAssign_Help_ModColumnsDoes>Рисуются их собственными модами. Копирование, вставка, отмена и пакетные изменения их не покрывают.</UIRethemedAssign_Help_ModColumnsDoes>
+	<!-- EN: Names -->
+	<UIRethemedAssign_Help_Names>Имена</UIRethemedAssign_Help_Names>
+	<!-- EN: Allowed -->
+	<UIRethemedAssign_Help_PageAllowed>Разрешённое</UIRethemedAssign_Help_PageAllowed>
+	<!-- EN: Batch changes -->
+	<UIRethemedAssign_Help_PageBatch>Пакетные изменения</UIRethemedAssign_Help_PageBatch>
+	<!-- EN: Colonists -->
+	<UIRethemedAssign_Help_PageColonists>Колонисты</UIRethemedAssign_Help_PageColonists>
+	<!-- EN: Paper doll -->
+	<UIRethemedAssign_Help_PageDoll>Бумажная кукла</UIRethemedAssign_Help_PageDoll>
+	<!-- EN: Drugs -->
+	<UIRethemedAssign_Help_PageDrugs>Наркотики</UIRethemedAssign_Help_PageDrugs>
+	<!-- EN: Dyes -->
+	<UIRethemedAssign_Help_PageDyes>Красители</UIRethemedAssign_Help_PageDyes>
+	<!-- EN: Filters -->
+	<UIRethemedAssign_Help_PageFilters>Фильтры</UIRethemedAssign_Help_PageFilters>
+	<!-- EN: General -->
+	<UIRethemedAssign_Help_PageGeneral>Общее</UIRethemedAssign_Help_PageGeneral>
+	<!-- EN: Policies -->
+	<UIRethemedAssign_Help_PagePolicies>Правила</UIRethemedAssign_Help_PagePolicies>
+	<!-- EN: Number on a policy -->
+	<UIRethemedAssign_Help_PanelCount>Число на правиле</UIRethemedAssign_Help_PanelCount>
+	<!-- EN: How many colonists are on it. Its tip names them. -->
+	<UIRethemedAssign_Help_PanelCountDoes>Сколько колонистов на нём. В подсказке они названы.</UIRethemedAssign_Help_PanelCountDoes>
+	<!-- EN: Arrow on the panel -->
+	<UIRethemedAssign_Help_PanelFold>Стрелка на панели</UIRethemedAssign_Help_PanelFold>
+	<!-- EN: Folds it to a strip. Click the strip to open it. -->
+	<UIRethemedAssign_Help_PanelFoldDoes>Сворачивает её в полосу. Щёлкнуть полосу, чтобы открыть.</UIRethemedAssign_Help_PanelFoldDoes>
+	<!-- EN: Icon on a policy -->
+	<UIRethemedAssign_Help_PanelIcon>Значок на правиле</UIRethemedAssign_Help_PanelIcon>
+	<!-- EN: The policy's own icon, in its colour. -->
+	<UIRethemedAssign_Help_PanelIconDoes>Собственный значок правила, в его цвете.</UIRethemedAssign_Help_PanelIconDoes>
+	<!-- EN: Manage icon -->
+	<UIRethemedAssign_Help_PanelManage>Значок управления</UIRethemedAssign_Help_PanelManage>
+	<!-- EN: Opens that kind's window. -->
+	<UIRethemedAssign_Help_PanelManageDoes>Открывает окно этого вида.</UIRethemedAssign_Help_PanelManageDoes>
+	<!-- EN: + on a heading -->
+	<UIRethemedAssign_Help_PanelNew>+ на заголовке</UIRethemedAssign_Help_PanelNew>
+	<!-- EN: Makes a new policy and opens it. -->
+	<UIRethemedAssign_Help_PanelNewDoes>Создаёт новое правило и открывает его.</UIRethemedAssign_Help_PanelNewDoes>
+	<!-- EN: Click a policy -->
+	<UIRethemedAssign_Help_PanelRow>Щёлкнуть правило</UIRethemedAssign_Help_PanelRow>
+	<!-- EN: Opens its window at it. -->
+	<UIRethemedAssign_Help_PanelRowDoes>Открывает его окно на нём.</UIRethemedAssign_Help_PanelRowDoes>
+	<!-- EN: Gold star -->
+	<UIRethemedAssign_Help_PanelStar>Золотая звезда</UIRethemedAssign_Help_PanelStar>
+	<!-- EN: The default policy, given to new colonists. -->
+	<UIRethemedAssign_Help_PanelStarDoes>Правило по умолчанию, даётся новым колонистам.</UIRethemedAssign_Help_PanelStarDoes>
+	<!-- EN: Click a heading -->
+	<UIRethemedAssign_Help_PanelTray>Щёлкнуть заголовок</UIRethemedAssign_Help_PanelTray>
+	<!-- EN: Folds that kind away, or opens it. It stays that way. -->
+	<UIRethemedAssign_Help_PanelTrayDoes>Сворачивает этот вид или открывает его. Так и остаётся.</UIRethemedAssign_Help_PanelTrayDoes>
+	<!-- EN: Green rows -->
+	<UIRethemedAssign_Help_Picked>Зелёные строки</UIRethemedAssign_Help_Picked>
+	<!-- EN: Selected for Batch changes. -->
+	<UIRethemedAssign_Help_PickedDoes>Выбраны для пакетных изменений.</UIRethemedAssign_Help_PickedDoes>
+	<!-- EN: The policy -->
+	<UIRethemedAssign_Help_Policy>Правило</UIRethemedAssign_Help_Policy>
+	<!-- EN: Colour wheel -->
+	<UIRethemedAssign_Help_PolicyColour>Цветовой круг</UIRethemedAssign_Help_PolicyColour>
+	<!-- EN: Picks its colour. Its icon wears it everywhere, and so does its name on the Assign tab's dropdowns. -->
+	<UIRethemedAssign_Help_PolicyColourDoes>Выбирает его цвет. Его значок носит его везде, и его имя в выпадающих списках вкладки «Назначение» тоже.</UIRethemedAssign_Help_PolicyColourDoes>
+	<!-- EN: Star button -->
+	<UIRethemedAssign_Help_PolicyDefault>Кнопка звезды</UIRethemedAssign_Help_PolicyDefault>
+	<!-- EN: Makes it the default, given to new colonists. -->
+	<UIRethemedAssign_Help_PolicyDefaultDoes>Делает его по умолчанию, даётся новым колонистам.</UIRethemedAssign_Help_PolicyDefaultDoes>
+	<!-- EN: Delete -->
+	<UIRethemedAssign_Help_PolicyDelete>Удалить</UIRethemedAssign_Help_PolicyDelete>
+	<!-- EN: Asks first. Ctrl + click deletes at once. A policy someone is on can't be deleted. -->
+	<UIRethemedAssign_Help_PolicyDeleteDoes>Сначала спрашивает. Ctrl + щелчок удаляет сразу. Правило, на котором кто-то есть, удалить нельзя.</UIRethemedAssign_Help_PolicyDeleteDoes>
+	<!-- EN: Copy button -->
+	<UIRethemedAssign_Help_PolicyDuplicate>Кнопка копирования</UIRethemedAssign_Help_PolicyDuplicate>
+	<!-- EN: Makes a copy and shows it, with the same icon and colour. -->
+	<UIRethemedAssign_Help_PolicyDuplicateDoes>Создаёт копию и показывает её с теми же значком и цветом.</UIRethemedAssign_Help_PolicyDuplicateDoes>
+	<!-- EN: Copy button -->
+	<UIRethemedAssign_Help_PolicyDuplicateDyes>Кнопка копирования</UIRethemedAssign_Help_PolicyDuplicateDyes>
+	<!-- EN: Makes a copy and shows it, with the same icon, colour and dyes. -->
+	<UIRethemedAssign_Help_PolicyDuplicateDyesDoes>Создаёт копию и показывает её с теми же значком, цветом и красителями.</UIRethemedAssign_Help_PolicyDuplicateDyesDoes>
+	<!-- EN: Icon on a policy -->
+	<UIRethemedAssign_Help_PolicyIcon>Значок на правиле</UIRethemedAssign_Help_PolicyIcon>
+	<!-- EN: The policy's own icon, in its colour. Pick them in the policy windows. -->
+	<UIRethemedAssign_Help_PolicyIconDoes>Собственный значок правила, в его цвете. Выбираются в окнах правил.</UIRethemedAssign_Help_PolicyIconDoes>
+	<!-- EN: Click the icon or pencil -->
+	<UIRethemedAssign_Help_PolicyIconPick>Щёлкнуть значок или карандаш</UIRethemedAssign_Help_PolicyIconPick>
+	<!-- EN: Picks its icon: any UI Rethemed icon, or a picture of something it can allow. -->
+	<UIRethemedAssign_Help_PolicyIconPickDoes>Выбирает его значок: любой значок UI Rethemed или изображение того, что оно может разрешать.</UIRethemedAssign_Help_PolicyIconPickDoes>
+	<!-- EN: Type in the name -->
+	<UIRethemedAssign_Help_PolicyRename>Печатать имя</UIRethemedAssign_Help_PolicyRename>
+	<!-- EN: Renames it as you type. Left empty, the game names it. -->
+	<UIRethemedAssign_Help_PolicyRenameDoes>Переименовывает по мере печати. Если оставить пустым, игра назовёт его.</UIRethemedAssign_Help_PolicyRenameDoes>
+	<!-- EN: Drag a handle -->
+	<UIRethemedAssign_Help_RangeDrag>Тянуть ручку</UIRethemedAssign_Help_RangeDrag>
+	<!-- EN: Sets the range. Clicking the bar moves the nearer handle there. -->
+	<UIRethemedAssign_Help_RangeDragDoes>Задаёт диапазон. Щелчок по полосе перемещает ближайшую ручку туда.</UIRethemedAssign_Help_RangeDragDoes>
+	<!-- EN: Hit points -->
+	<UIRethemedAssign_Help_RangeHitPoints>Прочность</UIRethemedAssign_Help_RangeHitPoints>
+	<!-- EN: Only allows pieces with this much of their hit points left. -->
+	<UIRethemedAssign_Help_RangeHitPointsDoes>Разрешает только предметы с таким оставшимся количеством прочности.</UIRethemedAssign_Help_RangeHitPointsDoes>
+	<!-- EN: Mental break chance -->
+	<UIRethemedAssign_Help_RangeMentalBreak>Шанс психического срыва</UIRethemedAssign_Help_RangeMentalBreak>
+	<!-- EN: Only allows books with this chance of a mental break. -->
+	<UIRethemedAssign_Help_RangeMentalBreakDoes>Разрешает только книги с таким шансом психического срыва.</UIRethemedAssign_Help_RangeMentalBreakDoes>
+	<!-- EN: Quality -->
+	<UIRethemedAssign_Help_RangeQuality>Качество</UIRethemedAssign_Help_RangeQuality>
+	<!-- EN: Only allows these qualities. The bar shades through their colours. -->
+	<UIRethemedAssign_Help_RangeQualityDoes>Разрешает только эти качества. Полоса затеняется их цветами.</UIRethemedAssign_Help_RangeQualityDoes>
+	<!-- EN: Ranges -->
+	<UIRethemedAssign_Help_Ranges>Диапазоны</UIRethemedAssign_Help_Ranges>
+	<!-- EN: Click a name -->
+	<UIRethemedAssign_Help_RowClick>Щёлкнуть имя</UIRethemedAssign_Help_RowClick>
+	<!-- EN: Selects just them. Clicking a selected one clears the selection. -->
+	<UIRethemedAssign_Help_RowClickDoes>Выбирает только их. Щелчок по выбранному снимает выделение.</UIRethemedAssign_Help_RowClickDoes>
+	<!-- EN: Ctrl + click -->
+	<UIRethemedAssign_Help_RowCtrl>Ctrl + щелчок</UIRethemedAssign_Help_RowCtrl>
+	<!-- EN: Adds them to the selection, or takes them out. -->
+	<UIRethemedAssign_Help_RowCtrlDoes>Добавляет их к выбору или убирает.</UIRethemedAssign_Help_RowCtrlDoes>
+	<!-- EN: Double-click -->
+	<UIRethemedAssign_Help_RowDouble>Двойной щелчок</UIRethemedAssign_Help_RowDouble>
+	<!-- EN: Goes to them on the map. -->
+	<UIRethemedAssign_Help_RowDoubleDoes>Переходит к ним на карте.</UIRethemedAssign_Help_RowDoubleDoes>
+	<!-- EN: Drag down the names -->
+	<UIRethemedAssign_Help_RowDrag>Тянуть вниз по именам</UIRethemedAssign_Help_RowDrag>
+	<!-- EN: Selects everyone you pass. Hold Ctrl to add them to the selection. -->
+	<UIRethemedAssign_Help_RowDragDoes>Выбирает всех, мимо кого вы пройдёте. Держать Ctrl, чтобы добавить их к выбору.</UIRethemedAssign_Help_RowDragDoes>
+	<!-- EN: Right-click a name -->
+	<UIRethemedAssign_Help_RowRight>Правый щелчок по имени</UIRethemedAssign_Help_RowRight>
+	<!-- EN: Opens their menu: copy, paste, clear forced apparel, or go to them. Paste and clear go to everyone selected with them. -->
+	<UIRethemedAssign_Help_RowRightDoes>Открывает их меню: копировать, вставить, сбросить принудительную одежду или перейти к ним. Вставка и сброс идут всем выбранным с ними.</UIRethemedAssign_Help_RowRightDoes>
+	<!-- EN: Shift + click -->
+	<UIRethemedAssign_Help_RowShift>Shift + щелчок</UIRethemedAssign_Help_RowShift>
+	<!-- EN: Selects everyone from the last one you clicked. -->
+	<UIRethemedAssign_Help_RowShiftDoes>Выбирает всех от последнего щелкнутого.</UIRethemedAssign_Help_RowShiftDoes>
+	<!-- EN: ×3 after a policy -->
+	<UIRethemedAssign_Help_ShareCount>×3 после правила</UIRethemedAssign_Help_ShareCount>
+	<!-- EN: How many colonists are on it. -->
+	<UIRethemedAssign_Help_ShareCountDoes>Сколько колонистов на нём.</UIRethemedAssign_Help_ShareCountDoes>
+	<!-- EN: Sorting -->
+	<UIRethemedAssign_Help_Sorting>Сортировка</UIRethemedAssign_Help_Sorting>
+	<!-- EN: Special filters -->
+	<UIRethemedAssign_Help_Special>Специальные фильтры</UIRethemedAssign_Help_Special>
+	<!-- EN: Ticks on top of the list -->
+	<UIRethemedAssign_Help_SpecialTicks>Флажки поверх списка</UIRethemedAssign_Help_SpecialTicks>
+	<!-- EN: What holds for every item, such as smeltable, burnable or tainted. The game picks which show. -->
+	<UIRethemedAssign_Help_SpecialTicksDoes>Что верно для каждого предмета, например переплавляемое, сжигаемое или заражённое. Игра выбирает, какие показываются.</UIRethemedAssign_Help_SpecialTicksDoes>
+	<!-- EN: Line under a name -->
+	<UIRethemedAssign_Help_TitleLine>Строка под именем</UIRethemedAssign_Help_TitleLine>
+	<!-- EN: Their title. -->
+	<UIRethemedAssign_Help_TitleLineDoes>Их титул.</UIRethemedAssign_Help_TitleLineDoes>
+	<!-- EN: Titles switch -->
+	<UIRethemedAssign_Help_TitlesSwitch>Переключатель титулов</UIRethemedAssign_Help_TitlesSwitch>
+	<!-- EN: On the colonists panel's title bar. Shows or hides each colonist's title. -->
+	<UIRethemedAssign_Help_TitlesSwitchDoes>На строке заголовка панели колонистов. Показывает или скрывает титул каждого колониста.</UIRethemedAssign_Help_TitlesSwitchDoes>
+	<!-- EN: Allow all -->
+	<UIRethemedAssign_Help_TreeAllowAll>Разрешить всё</UIRethemedAssign_Help_TreeAllowAll>
+	<!-- EN: Allows everything listed. -->
+	<UIRethemedAssign_Help_TreeAllowAllDoes>Разрешает всё перечисленное.</UIRethemedAssign_Help_TreeAllowAllDoes>
+	<!-- EN: Click a category -->
+	<UIRethemedAssign_Help_TreeCategory>Щёлкнуть категорию</UIRethemedAssign_Help_TreeCategory>
+	<!-- EN: Folds it away, or opens it. -->
+	<UIRethemedAssign_Help_TreeCategoryDoes>Сворачивает её или открывает.</UIRethemedAssign_Help_TreeCategoryDoes>
+	<!-- EN: Tick on a category -->
+	<UIRethemedAssign_Help_TreeCategoryTick>Флажок на категории</UIRethemedAssign_Help_TreeCategoryTick>
+	<!-- EN: Sets everything under it. -->
+	<UIRethemedAssign_Help_TreeCategoryTickDoes>Задаёт всё под ней.</UIRethemedAssign_Help_TreeCategoryTickDoes>
+	<!-- EN: Clear all -->
+	<UIRethemedAssign_Help_TreeClearAll>Сбросить всё</UIRethemedAssign_Help_TreeClearAll>
+	<!-- EN: Allows nothing. -->
+	<UIRethemedAssign_Help_TreeClearAllDoes>Ничего не разрешает.</UIRethemedAssign_Help_TreeClearAllDoes>
+	<!-- EN: Era -->
+	<UIRethemedAssign_Help_TreeEra>Эпоха</UIRethemedAssign_Help_TreeEra>
+	<!-- EN: Shows only apparel from the eras ticked, such as neolithic and medieval. Stays picked in every apparel window until changed. -->
+	<UIRethemedAssign_Help_TreeEraDoes>Показывает только одежду отмеченных эпох, например неолитическую и средневековую. Остаётся выбранной в каждом окне одежды, пока не изменят.</UIRethemedAssign_Help_TreeEraDoes>
+	<!-- EN: Faint rows -->
+	<UIRethemedAssign_Help_TreeFaint>Тусклые строки</UIRethemedAssign_Help_TreeFaint>
+	<!-- EN: Not a search match themselves. They hold one. -->
+	<UIRethemedAssign_Help_TreeFaintDoes>Сами не совпадения поиска. Они содержат совпадение.</UIRethemedAssign_Help_TreeFaintDoes>
+	<!-- EN: Hover a row -->
+	<UIRethemedAssign_Help_TreeHover>Навести курсор на строку</UIRethemedAssign_Help_TreeHover>
+	<!-- EN: Shows what it is. -->
+	<UIRethemedAssign_Help_TreeHoverDoes>Показывает, что это.</UIRethemedAssign_Help_TreeHoverDoes>
+	<!-- EN: Drag over ticks -->
+	<UIRethemedAssign_Help_TreePaint>Тянуть по флажкам</UIRethemedAssign_Help_TreePaint>
+	<!-- EN: Sets each one you pass the same. -->
+	<UIRethemedAssign_Help_TreePaintDoes>Задаёт каждому, мимо кого вы пройдёте, то же.</UIRethemedAssign_Help_TreePaintDoes>
+	<!-- EN: ~ on a tick -->
+	<UIRethemedAssign_Help_TreePartial>~ на флажке</UIRethemedAssign_Help_TreePartial>
+	<!-- EN: Some of what's under it is allowed, not all. -->
+	<UIRethemedAssign_Help_TreePartialDoes>Часть того, что под ним, разрешена, не всё.</UIRethemedAssign_Help_TreePartialDoes>
+	<!-- EN: Pictures -->
+	<UIRethemedAssign_Help_TreePictures>Изображения</UIRethemedAssign_Help_TreePictures>
+	<!-- EN: Each thing's own picture, as the game shows them. A setting turns them off. -->
+	<UIRethemedAssign_Help_TreePicturesDoes>Собственное изображение каждой вещи, как показывает игра. Настройка их выключает.</UIRethemedAssign_Help_TreePicturesDoes>
+	<!-- EN: Search -->
+	<UIRethemedAssign_Help_TreeSearch>Поиск</UIRethemedAssign_Help_TreeSearch>
+	<!-- EN: Shows what matches, and opens what holds it. The × clears it. -->
+	<UIRethemedAssign_Help_TreeSearchDoes>Показывает совпадения и открывает то, что их содержит. × очищает его.</UIRethemedAssign_Help_TreeSearchDoes>
+	<!-- EN: /10 before a tick -->
+	<UIRethemedAssign_Help_TreeSmall>/10 перед флажком</UIRethemedAssign_Help_TreeSmall>
+	<!-- EN: Counted ten to a unit, as the game does for small things. -->
+	<UIRethemedAssign_Help_TreeSmallDoes>Считается по десять за единицу, как игра делает для мелких вещей.</UIRethemedAssign_Help_TreeSmallDoes>
+	<!-- EN: In storage -->
+	<UIRethemedAssign_Help_TreeStorage>На складе</UIRethemedAssign_Help_TreeStorage>
+	<!-- EN: Shows only what your colony has in storage, with how many of each. Stays on in every apparel window until turned off. -->
+	<UIRethemedAssign_Help_TreeStorageDoes>Показывает только то, что есть у вашей колонии на складе, с количеством каждого. Остаётся включённым в каждом окне одежды, пока не выключить.</UIRethemedAssign_Help_TreeStorageDoes>
+	<!-- EN: Click a tick -->
+	<UIRethemedAssign_Help_TreeTick>Щёлкнуть флажок</UIRethemedAssign_Help_TreeTick>
+	<!-- EN: Allows it, or not. -->
+	<UIRethemedAssign_Help_TreeTickDoes>Разрешает это или нет.</UIRethemedAssign_Help_TreeTickDoes>
+	<!-- EN: Two lists -->
+	<UIRethemedAssign_Help_TreeTwo>Два списка</UIRethemedAssign_Help_TreeTwo>
+	<!-- EN: Which books, and which effects they may have, as the game has them. Each has its own search. -->
+	<UIRethemedAssign_Help_TreeTwoDoes>Какие книги и какие эффекты они могут иметь, как в игре. У каждого свой поиск.</UIRethemedAssign_Help_TreeTwoDoes>
+	<!-- EN: Undiscovered -->
+	<UIRethemedAssign_Help_TreeUndiscovered>Неоткрытое</UIRethemedAssign_Help_TreeUndiscovered>
+	<!-- EN: Things not found yet. Its tick sets them all. -->
+	<UIRethemedAssign_Help_TreeUndiscoveredDoes>Вещи, ещё не найденные. Её флажок задаёт их все.</UIRethemedAssign_Help_TreeUndiscoveredDoes>
+	<!-- EN: Unchangeable -->
+	<UIRethemedAssign_Help_Unchangeable>Неизменяемо</UIRethemedAssign_Help_Unchangeable>
+	<!-- EN: A guest's apparel, set by their quest. -->
+	<UIRethemedAssign_Help_UnchangeableDoes>Одежда гостя, заданная его заданием.</UIRethemedAssign_Help_UnchangeableDoes>
+	<!-- EN: Ctrl + Z -->
+	<UIRethemedAssign_Help_Undo>Ctrl + Z</UIRethemedAssign_Help_Undo>
+	<!-- EN: Undoes the last change made in the tab, up to 50. So does the undo button by the colonist count. -->
+	<UIRethemedAssign_Help_UndoDoes>Отменяет последнее изменение во вкладке, до 50. Так же делает кнопка отмены рядом с числом колонистов.</UIRethemedAssign_Help_UndoDoes>
+	<!-- EN: Window -->
+	<UIRethemedAssign_Help_Window>Окно</UIRethemedAssign_Help_Window>
+	<!-- EN: Escape, or a click outside -->
+	<UIRethemedAssign_Help_WindowClose>Escape или щелчок снаружи</UIRethemedAssign_Help_WindowClose>
+	<!-- EN: Closes it, as the game's window does. -->
+	<UIRethemedAssign_Help_WindowCloseDoes>Закрывает его, как окно игры.</UIRethemedAssign_Help_WindowCloseDoes>
+	<!-- EN: Drag the title bar -->
+	<UIRethemedAssign_Help_WindowDrag>Тянуть строку заголовка</UIRethemedAssign_Help_WindowDrag>
+	<!-- EN: Moves the window. -->
+	<UIRethemedAssign_Help_WindowDragDoes>Перемещает окно.</UIRethemedAssign_Help_WindowDragDoes>
+	<!-- EN: Gear -->
+	<UIRethemedAssign_Help_WindowGear>Шестерня</UIRethemedAssign_Help_WindowGear>
+	<!-- EN: Opens the settings for the policy windows. -->
+	<UIRethemedAssign_Help_WindowGearDoes>Открывает настройки окон правил.</UIRethemedAssign_Help_WindowGearDoes>
+	<!-- EN: Hit points -->
+	<UIRethemedAssign_HitPoints>Прочность</UIRethemedAssign_HitPoints>
+	<!-- EN: Only things with this much of their hit points left. -->
+	<UIRethemedAssign_HitPointsTip>Только вещи с таким оставшимся количеством прочности.</UIRethemedAssign_HitPointsTip>
+	<!-- EN: Back to its usual icon: the one it came with, or its kind's. -->
+	<UIRethemedAssign_IconDefaultTip>Вернуться к обычному значку: тому, с которым оно пришло, или значку его вида.</UIRethemedAssign_IconDefaultTip>
+	<!-- EN: Icons -->
+	<UIRethemedAssign_IconPage_Icons>Значки</UIRethemedAssign_IconPage_Icons>
+	<!-- EN: Every icon the UI Rethemed mods have. -->
+	<UIRethemedAssign_IconPage_IconsTip>Все значки модов UI Rethemed.</UIRethemedAssign_IconPage_IconsTip>
+	<!-- EN: The picture of anything a {0} can allow. -->
+	<UIRethemedAssign_IconPage_ThingsTip>Изображение любого, что может разрешать {0}.</UIRethemedAssign_IconPage_ThingsTip>
+	<!-- EN: Apparel -->
+	<UIRethemedAssign_IconPage_apparel>Одежда</UIRethemedAssign_IconPage_apparel>
+	<!-- EN: Drugs -->
+	<UIRethemedAssign_IconPage_drug>Наркотики</UIRethemedAssign_IconPage_drug>
+	<!-- EN: Food -->
+	<UIRethemedAssign_IconPage_food>Еда</UIRethemedAssign_IconPage_food>
+	<!-- EN: Books -->
+	<UIRethemedAssign_IconPage_reading>Книги</UIRethemedAssign_IconPage_reading>
+	<!-- EN: In storage -->
+	<UIRethemedAssign_InStorage>На складе</UIRethemedAssign_InStorage>
+	<!-- EN: Showing only the apparel your colony has in storage. Click to show everything again. -->
+	<UIRethemedAssign_InStorageOnTip>Показывается только одежда со склада вашей колонии. Щёлкнуть, чтобы снова показать всё.</UIRethemedAssign_InStorageOnTip>
+	<!-- EN: Shows only the apparel your colony has in storage, with how many of each. -->
+	<UIRethemedAssign_InStorageTip>Показывает только одежду, которая есть у вашей колонии на складе, с количеством каждой.</UIRethemedAssign_InStorageTip>
+	<!-- EN: Info card -->
+	<UIRethemedAssign_InfoCard>Карточка информации</UIRethemedAssign_InfoCard>
+	<!-- EN: Make default -->
+	<UIRethemedAssign_MakeDefault>Сделать по умолчанию</UIRethemedAssign_MakeDefault>
+	<!-- EN: Manage -->
+	<UIRethemedAssign_Manage>Управление</UIRethemedAssign_Manage>
+	<!-- EN: Opens the window where these are made and changed. -->
+	<UIRethemedAssign_ManagePickTip>Открывает окно, где они создаются и изменяются.</UIRethemedAssign_ManagePickTip>
+	<!-- EN: Opens the window where these policies are made and changed. -->
+	<UIRethemedAssign_ManageTip>Открывает окно, где эти правила создаются и изменяются.</UIRethemedAssign_ManageTip>
+	<!-- EN: Mental break chance -->
+	<UIRethemedAssign_MentalBreak>Шанс психического срыва</UIRethemedAssign_MentalBreak>
+	<!-- EN: Only books with this chance of a mental break. -->
+	<UIRethemedAssign_MentalBreakTip>Только книги с таким шансом психического срыва.</UIRethemedAssign_MentalBreakTip>
+	<!-- EN: UI Rethemed - Assign -->
+	<UIRethemedAssign_ModName>UI Rethemed - Assign</UIRethemedAssign_ModName>
+	<!-- EN: Mood below -->
+	<UIRethemedAssign_MoodBelowColumn>Настроение ниже</UIRethemedAssign_MoodBelowColumn>
+	<!-- EN: Name -->
+	<UIRethemedAssign_Name>Имя</UIRethemedAssign_Name>
+	<!-- EN: New policy -->
+	<UIRethemedAssign_NewPolicy>Новое правило</UIRethemedAssign_NewPolicy>
+	<!-- EN: Make a new {0} and open it. -->
+	<UIRethemedAssign_NewPolicyTip>Создать новое {0} и открыть его.</UIRethemedAssign_NewPolicyTip>
+	<!-- EN: No era -->
+	<UIRethemedAssign_NoEra>Без эпохи</UIRethemedAssign_NoEra>
+	<!-- EN: No group -->
+	<UIRethemedAssign_NoGroup>Без группы</UIRethemedAssign_NoGroup>
+	<!-- EN: No groups -->
+	<UIRethemedAssign_NoGroups>Без групп</UIRethemedAssign_NoGroups>
+	<!-- EN: No policies yet. -->
+	<UIRethemedAssign_NoPolicies>Пока нет правил.</UIRethemedAssign_NoPolicies>
+	<!-- EN: No policy has that name. -->
+	<UIRethemedAssign_NoPolicyMatch>Нет правила с таким именем.</UIRethemedAssign_NoPolicyMatch>
+	<!-- EN: Nobody is on it. -->
+	<UIRethemedAssign_NobodyOn>На нём никто.</UIRethemedAssign_NobodyOn>
+	<!-- EN: On it: {0}. -->
+	<UIRethemedAssign_OnPolicy>На нём: {0}.</UIRethemedAssign_OnPolicy>
+	<!-- EN: Open every group -->
+	<UIRethemedAssign_OpenAllGroups>Открыть все группы</UIRethemedAssign_OpenAllGroups>
+	<!-- EN: Open the settings at the window's size. -->
+	<UIRethemedAssign_OpenSettingsTip>Открыть настройки в размере окна.</UIRethemedAssign_OpenSettingsTip>
+	<!-- EN: Open the settings for the policy windows. -->
+	<UIRethemedAssign_OpenWindowSettingsTip>Открыть настройки окон правил.</UIRethemedAssign_OpenWindowSettingsTip>
+	<!-- EN: Paper doll -->
+	<UIRethemedAssign_PaperDoll>Бумажная кукла</UIRethemedAssign_PaperDoll>
+	<!-- EN: Click a slot to show only what goes there in the list. Each slot shows what's allowed in turn. -->
+	<UIRethemedAssign_PaperDollHint>Щёлкнуть слот, чтобы показать в списке только то, что туда подходит. Каждый слот по очереди показывает разрешённое.</UIRethemedAssign_PaperDollHint>
+	<!-- EN: No colonist -->
+	<UIRethemedAssign_PaperDollNoColonist>Нет колониста</UIRethemedAssign_PaperDollNoColonist>
+	<!-- EN: There's no colonist to try it on. -->
+	<UIRethemedAssign_PaperDollNoColonistTip>Не на кого примерить.</UIRethemedAssign_PaperDollNoColonistTip>
+	<!-- EN: Can't dress the doll on this version of the game. See the log. -->
+	<UIRethemedAssign_PaperDollNoPreview>Нельзя одеть куклу на этой версии игры. Смотрите журнал.</UIRethemedAssign_PaperDollNoPreview>
+	<!-- EN: Paper doll dressing -->
+	<UIRethemedAssign_PaperDollPart>Одевание бумажной куклы</UIRethemedAssign_PaperDollPart>
+	<!-- EN: Pause -->
+	<UIRethemedAssign_PaperDollPause>Пауза</UIRethemedAssign_PaperDollPause>
+	<!-- EN: Stops or starts each slot going through what's allowed. -->
+	<UIRethemedAssign_PaperDollPauseTip>Останавливает или запускает перебор разрешённого в каждом слоте.</UIRethemedAssign_PaperDollPauseTip>
+	<!-- EN: Try it on -->
+	<UIRethemedAssign_PaperDollPick>Примерить</UIRethemedAssign_PaperDollPick>
+	<!-- EN: Pick the colonist the doll shows. -->
+	<UIRethemedAssign_PaperDollPickTip>Выбрать колониста, которого показывает кукла.</UIRethemedAssign_PaperDollPickTip>
+	<!-- EN: Play -->
+	<UIRethemedAssign_PaperDollPlay>Играть</UIRethemedAssign_PaperDollPlay>
+	<!-- EN: Turn the doll -->
+	<UIRethemedAssign_PaperDollRotate>Повернуть куклу</UIRethemedAssign_PaperDollRotate>
+	<!-- EN: Paste assignments -->
+	<UIRethemedAssign_Paste>Вставить назначения</UIRethemedAssign_Paste>
+	<!-- EN: Paste assignments -->
+	<UIRethemedAssign_PasteButton>Вставить назначения</UIRethemedAssign_PasteButton>
+	<!-- EN: {0}'s assignments on to {1}. -->
+	<UIRethemedAssign_PasteButtonTip>Назначения {0} на {1}.</UIRethemedAssign_PasteButtonTip>
+	<!-- EN: From {0} -->
+	<UIRethemedAssign_PasteFrom>От {0}</UIRethemedAssign_PasteFrom>
+	<!-- EN: Copy someone's assignments first, from the copy button on their row. -->
+	<UIRethemedAssign_PasteNothing>Сначала скопируйте чьи-то назначения кнопкой копирования в их строке.</UIRethemedAssign_PasteNothing>
+	<!-- EN: Select all {0} -->
+	<UIRethemedAssign_PickAll>Выбрать всех {0}</UIRethemedAssign_PickAll>
+	<!-- EN: Select everyone -->
+	<UIRethemedAssign_PickAllTick>Выбрать всех</UIRethemedAssign_PickAllTick>
+	<!-- EN: Select everyone listed, or no one if they all are. -->
+	<UIRethemedAssign_PickAllTickTip>Выбрать всех перечисленных или никого, если выбраны все.</UIRethemedAssign_PickAllTickTip>
+	<!-- EN: Select everyone listed, to change them all at once. -->
+	<UIRethemedAssign_PickAllTip>Выбрать всех перечисленных, чтобы изменить всех сразу.</UIRethemedAssign_PickAllTip>
+	<!-- EN: Colour for {0} -->
+	<UIRethemedAssign_PickColour>Цвет для {0}</UIRethemedAssign_PickColour>
+	<!-- EN: Select group -->
+	<UIRethemedAssign_PickGroup>Выбрать группу</UIRethemedAssign_PickGroup>
+	<!-- EN: Select everyone in {0}, or no one in it if they all are. -->
+	<UIRethemedAssign_PickGroupTip>Выбрать всех в {0} или никого, если выбраны все.</UIRethemedAssign_PickGroupTip>
+	<!-- EN: Icon for {0} -->
+	<UIRethemedAssign_PickIcon>Значок для {0}</UIRethemedAssign_PickIcon>
+	<!-- EN: Select -->
+	<UIRethemedAssign_PickTick>Выбрать</UIRethemedAssign_PickTick>
+	<!-- EN: Select to change with the others selected, in Batch changes under the list. Shift-click selects a run. Drag down the checkboxes to select many. -->
+	<UIRethemedAssign_PickTickTip>Выбрать для изменения с остальными выбранными в пакетных изменениях под списком. Shift-щелчок выбирает серию. Тянуть вниз по флажкам, чтобы выбрать многих.</UIRethemedAssign_PickTickTip>
+	<!-- EN: Policies -->
+	<UIRethemedAssign_Policies>Правила</UIRethemedAssign_Policies>
+	<!-- EN: Click to choose another. Drag down the rows to give it to each one. -->
+	<UIRethemedAssign_PolicyCellTip>Щёлкнуть, чтобы выбрать другое. Тянуть вниз по строкам, чтобы назначить каждому.</UIRethemedAssign_PolicyCellTip>
+	<!-- EN: {0} policies -->
+	<UIRethemedAssign_PolicyCount>{0} правил</UIRethemedAssign_PolicyCount>
+	<!-- EN: 1 policy -->
+	<UIRethemedAssign_PolicyCountOne>1 правило</UIRethemedAssign_PolicyCountOne>
+	<!-- EN: Icon -->
+	<UIRethemedAssign_PolicyIcon>Значок</UIRethemedAssign_PolicyIcon>
+	<!-- EN: Click to pick this policy's icon. -->
+	<UIRethemedAssign_PolicyIconTip>Щёлкнуть, чтобы выбрать значок этого правила.</UIRethemedAssign_PolicyIconTip>
+	<!-- EN: Right-click to rename, duplicate or delete it, and more. -->
+	<UIRethemedAssign_PolicyRowMenuTip>Правый щелчок — переименовать, дублировать или удалить, и другое.</UIRethemedAssign_PolicyRowMenuTip>
+	<!-- EN: Click to open it. -->
+	<UIRethemedAssign_PolicyRowTip>Щёлкнуть, чтобы открыть его.</UIRethemedAssign_PolicyRowTip>
+	<!-- EN: This stopped working. The log says why. -->
+	<UIRethemedAssign_PolicyToolBroken>Это перестало работать. В журнале есть причина.</UIRethemedAssign_PolicyToolBroken>
+	<!-- EN: Only things of these qualities. -->
+	<UIRethemedAssign_QualityTip>Только вещи этих качеств.</UIRethemedAssign_QualityTip>
+	<!-- EN: Reading policy -->
+	<UIRethemedAssign_ReadingPolicy>Правило чтения</UIRethemedAssign_ReadingPolicy>
+	<!-- EN: Recreation below -->
+	<UIRethemedAssign_RecreationBelowColumn>Отдых ниже</UIRethemedAssign_RecreationBelowColumn>
+	<!-- EN: Name -->
+	<UIRethemedAssign_Rename>Имя</UIRethemedAssign_Rename>
+	<!-- EN: Rename -->
+	<UIRethemedAssign_RenameMenu>Переименовать</UIRethemedAssign_RenameMenu>
+	<!-- EN: Response to danger -->
+	<UIRethemedAssign_Response>Реакция на опасность</UIRethemedAssign_Response>
+	<!-- EN: {0} can't do violence -->
+	<UIRethemedAssign_ResponseSomeCant>{0} не может совершать насилие</UIRethemedAssign_ResponseSomeCant>
+	<!-- EN: Click to clear the selection. Ctrl drops just this one, and Shift adds a run. Double-click to go to them, or right-click for more. -->
+	<UIRethemedAssign_RowPickedTip>Щёлкнуть, чтобы снять выделение. Ctrl убирает только этого, Shift добавляет серию. Двойной щелчок — перейти к ним, правый щелчок — ещё варианты.</UIRethemedAssign_RowPickedTip>
+	<!-- EN: Click to select just them. Ctrl adds or drops one, and Shift adds a run. Double-click to go to them, or right-click for more. -->
+	<UIRethemedAssign_RowTip>Щёлкнуть, чтобы выбрать только их. Ctrl добавляет или убирает одного, Shift добавляет серию. Двойной щелчок — перейти к ним, правый щелчок — ещё варианты.</UIRethemedAssign_RowTip>
+	<!-- EN: Search... -->
+	<UIRethemedAssign_SearchFilter>Поиск...</UIRethemedAssign_SearchFilter>
+	<!-- EN: Search... -->
+	<UIRethemedAssign_SearchPolicies>Поиск...</UIRethemedAssign_SearchPolicies>
+	<!-- EN: Assign tab -->
+	<UIRethemedAssign_Settings_AssignTab>Вкладка «Назначение»</UIRethemedAssign_Settings_AssignTab>
+	<!-- EN: Draw the Assign tab in the theme. Off, the game's own tab shows. -->
+	<UIRethemedAssign_Settings_AssignTabTip>Рисовать вкладку «Назначение» в теме. Выключено — показывается собственная вкладка игры.</UIRethemedAssign_Settings_AssignTabTip>
+	<!-- EN: A checkbox to select each colonist on their row, and the Batch changes section under the list, to change those selected at once.  Turned off, both go and the table is just the colonists' rows. -->
+	<UIRethemedAssign_Settings_BatchChangesTip>Флажок выбора каждого колониста в его строке и раздел пакетных изменений под списком для одновременного изменения выбранных. Выключено — и то и другое исчезает, таблица остаётся только строками колонистов.</UIRethemedAssign_Settings_BatchChangesTip>
+	<!-- EN: Changing -->
+	<UIRethemedAssign_Settings_Changing>Изменение</UIRethemedAssign_Settings_Changing>
+	<!-- EN: Compact side tabs -->
+	<UIRethemedAssign_Settings_CompactTabs>Компактные боковые вкладки</UIRethemedAssign_Settings_CompactTabs>
+	<!-- EN: The tabs at a policy window's sides are only as tall as what's on them.  Turned off, they run the window's full height, top to bottom. -->
+	<UIRethemedAssign_Settings_CompactTabsTip>Вкладки по бокам окна правила только такой высоты, какая им нужна. Выключено — они тянутся на всю высоту окна сверху донизу.</UIRethemedAssign_Settings_CompactTabsTip>
+	<!-- EN: Ask before changing several colonists -->
+	<UIRethemedAssign_Settings_ConfirmBulk>Спрашивать перед изменением нескольких колонистов</UIRethemedAssign_Settings_ConfirmBulk>
+	<!-- EN: Pasting or clearing forced apparel for more than one colonist asks first. Either way, Undo puts them back. -->
+	<UIRethemedAssign_Settings_ConfirmBulkTip>Вставка или сброс принудительной одежды более чем для одного колониста сначала спрашивает. В любом случае отмена возвращает.</UIRethemedAssign_Settings_ConfirmBulkTip>
+	<!-- EN: Drag down the rows to paint -->
+	<UIRethemedAssign_Settings_DragToPaint>Тянуть вниз по строкам, чтобы закрасить</UIRethemedAssign_Settings_DragToPaint>
+	<!-- EN: Press on a cell and drag down the rows to give each the same, as the game's cells do. -->
+	<UIRethemedAssign_Settings_DragToPaintTip>Нажать на ячейку и тянуть вниз по строкам, чтобы дать каждому то же, как делают ячейки игры.</UIRethemedAssign_Settings_DragToPaintTip>
+	<!-- EN: Drug groups -->
+	<UIRethemedAssign_Settings_DrugGroups>Группы наркотиков</UIRethemedAssign_Settings_DrugGroups>
+	<!-- EN: A drug policy's drugs are sorted into groups, such as alcohol, smokes and hard drugs. Click a group's heading to fold it. Its ticks set every drug in it at once.  Turned off, the drugs are one list, as the game has them. -->
+	<UIRethemedAssign_Settings_DrugGroupsTip>Наркотики наркотического правила разнесены по группам, например алкоголь, курение и тяжёлые наркотики. Щёлкнуть заголовок группы, чтобы свернуть её. Её флажки задают все наркотики в ней сразу. Выключено — наркотики одним списком, как в игре.</UIRethemedAssign_Settings_DrugGroupsTip>
+	<!-- EN: Dye policies -->
+	<UIRethemedAssign_Settings_Dyes>Правила окрашивания</UIRethemedAssign_Settings_Dyes>
+	<!-- EN: Click a slot on the paper doll to give it a dye: a colour, or each colonist's own ideoligion or favourite colour. Colonists on the policy dye what they wear there to match, at a styling station. The dyes are kept in the save.  Needs Ideology. Without it, only the doll shows dyes. -->
+	<UIRethemedAssign_Settings_DyesTip>Щёлкнуть слот на бумажной кукле, чтобы дать ему краситель: цвет или собственный цвет идеологии или любимый цвет каждого колониста. Колонисты на правиле красят то, что носят там, в соответствие, на станции стилизации. Красители хранятся в сохранении. Нужна Ideology. Без неё красители показывает только кукла.</UIRethemedAssign_Settings_DyesTip>
+	<!-- EN: Pictures in filters -->
+	<UIRethemedAssign_Settings_FilterIcons>Изображения в фильтрах</UIRethemedAssign_Settings_FilterIcons>
+	<!-- EN: Each thing in a policy's filter shows its picture beside its name, as the game's do. -->
+	<UIRethemedAssign_Settings_FilterIconsTip>Каждая вещь в фильтре правила показывает своё изображение рядом с именем, как в игре.</UIRethemedAssign_Settings_FilterIconsTip>
+	<!-- EN: Only as tall as the colonists need -->
+	<UIRethemedAssign_Settings_FitToColonists>Только высотой под колонистов</UIRethemedAssign_Settings_FitToColonists>
+	<!-- EN: The window is only as tall as everyone listed needs, as the game's is, growing up from the bottom bar as colonists join. The height above is the most it grows to. -->
+	<UIRethemedAssign_Settings_FitToColonistsTip>Окно только такой высоты, какая нужна всем перечисленным, как в игре, растёт вверх от нижней панели по мере присоединения колонистов. Вышеуказанная высота — максимум.</UIRethemedAssign_Settings_FitToColonistsTip>
+	<!-- EN: {0}  The colonists' list has a heading for each group, with its name, icon and colour, that folds its rows away. The switch beside Titles on the colonists panel does the same. Shown only while that mod is loaded. -->
+	<UIRethemedAssign_Settings_GroupByTip>{0}  В списке колонистов есть заголовок для каждой группы с её именем, значком и цветом, сворачивающий её строки. Переключатель рядом с титулами на панели колонистов делает то же. Показывается только при загруженном этом моде.</UIRethemedAssign_Settings_GroupByTip>
+	<!-- EN: Look -->
+	<UIRethemedAssign_Settings_Look>Внешний вид</UIRethemedAssign_Settings_Look>
+	<!-- EN: Other mods patch the game's Assign tab: {0}. The theme stays on, so anything they add there may not show in it. -->
+	<UIRethemedAssign_Settings_OtherMods>Другие моды патчат вкладку «Назначение» игры: {0}. Тема остаётся включённой, поэтому всё, что они туда добавляют, может там не показываться.</UIRethemedAssign_Settings_OtherMods>
+	<!-- EN: Other mods patch the game's policy windows: {0}. The theme stays on, so anything they add there may not show in it. -->
+	<UIRethemedAssign_Settings_OtherWindowMods>Другие моды патчат окна правил игры: {0}. Тема остаётся включённой, поэтому всё, что они туда добавляют, может там не показываться.</UIRethemedAssign_Settings_OtherWindowMods>
+	<!-- EN: Paper doll dressing -->
+	<UIRethemedAssign_Settings_PaperDoll>Одевание бумажной куклы</UIRethemedAssign_Settings_PaperDoll>
+	<!-- EN: Every apparel policy window has a paper doll at its side: a colonist wearing what the policy allows, a slot for each place on the body. A slot goes through everything allowed there in turn. Click a slot to show only what goes there in the list. Trying it on changes nothing the colonist wears. -->
+	<UIRethemedAssign_Settings_PaperDollTip>В каждом окне правила одежды сбоку есть бумажная кукла: колонист в том, что разрешает правило, слот для каждого места на теле. Слот по очереди проходит всё разрешённое там. Щёлкнуть слот, чтобы показать в списке только то, что туда подходит. Примерка ничего не меняет из носимого колонистом.</UIRethemedAssign_Settings_PaperDollTip>
+	<!-- EN: Parts -->
+	<UIRethemedAssign_Settings_Parts>Части</UIRethemedAssign_Settings_Parts>
+	<!-- EN: {0} of {1} themed -->
+	<UIRethemedAssign_Settings_PartsSummary>Оформлено: {0} из {1}</UIRethemedAssign_Settings_PartsSummary>
+	<!-- EN: Policies panel -->
+	<UIRethemedAssign_Settings_PoliciesPanel>Панель правил</UIRethemedAssign_Settings_PoliciesPanel>
+	<!-- EN: The colony's policies at the tab's right, each with how many colonists are on it. Click one to open it. -->
+	<UIRethemedAssign_Settings_PoliciesPanelTip>Правила колонии справа на вкладке, каждое с числом колонистов на нём. Щёлкнуть, чтобы открыть.</UIRethemedAssign_Settings_PoliciesPanelTip>
+	<!-- EN: Policy windows -->
+	<UIRethemedAssign_Settings_PolicyWindows>Окна правил</UIRethemedAssign_Settings_PolicyWindows>
+	<!-- EN: Draw the game's apparel, food, drug and reading policy windows in the theme, wherever they're opened from. Off, the game's own windows show. -->
+	<UIRethemedAssign_Settings_PolicyWindowsTip>Рисовать окна правил одежды, еды, наркотиков и чтения в игре в теме, откуда бы они ни открывались. Выключено — показываются собственные окна игры.</UIRethemedAssign_Settings_PolicyWindowsTip>
+	<!-- EN: Reset size -->
+	<UIRethemedAssign_Settings_ResetSize>Сбросить размер</UIRethemedAssign_Settings_ResetSize>
+	<!-- EN: Put the Assign tab's width and height back to their usual size? The sizes you set are lost. -->
+	<UIRethemedAssign_Settings_ResetSizeConfirm>Вернуть ширину и высоту вкладки «Назначение» к обычному размеру? Заданные вами размеры будут потеряны.</UIRethemedAssign_Settings_ResetSizeConfirm>
+	<!-- EN: The window is already its usual size. -->
+	<UIRethemedAssign_Settings_ResetSizeNothing>Окно уже обычного размера.</UIRethemedAssign_Settings_ResetSizeNothing>
+	<!-- EN: Put the window's width and height back to their usual size. -->
+	<UIRethemedAssign_Settings_ResetSizeTip>Вернуть ширину и высоту окна к обычному размеру.</UIRethemedAssign_Settings_ResetSizeTip>
+	<!-- EN: How many share each policy -->
+	<UIRethemedAssign_Settings_ShareCounts>Сколько делят каждое правило</UIRethemedAssign_Settings_ShareCounts>
+	<!-- EN: A policy's cell says, faint after its name, how many colonists are on it. -->
+	<UIRethemedAssign_Settings_ShareCountsTip>Ячейка правила говорит тускло после имени, сколько колонистов на нём.</UIRethemedAssign_Settings_ShareCountsTip>
+	<!-- EN: Batch changes on -->
+	<UIRethemedAssign_Settings_SummaryBatch>Пакетные изменения включены</UIRethemedAssign_Settings_SummaryBatch>
+	<!-- EN: Batch changes off -->
+	<UIRethemedAssign_Settings_SummaryNoBatch>Пакетные изменения выключены</UIRethemedAssign_Settings_SummaryNoBatch>
+	<!-- EN: Assign tab -->
+	<UIRethemedAssign_Settings_TabName>Вкладка «Назначение»</UIRethemedAssign_Settings_TabName>
+	<!-- EN: Table -->
+	<UIRethemedAssign_Settings_Table>Таблица</UIRethemedAssign_Settings_Table>
+	<!-- EN: Each colonist's title shows under their name: the one you gave them, else their backstory's. Also a switch on the colonists panel's title bar. -->
+	<UIRethemedAssign_Settings_TitlesTip>Титул каждого колониста показан под его именем: данный вами, иначе из его предыстории. Также переключатель на строке заголовка панели колонистов.</UIRethemedAssign_Settings_TitlesTip>
+	<!-- EN: Window -->
+	<UIRethemedAssign_Settings_Window>Окно</UIRethemedAssign_Settings_Window>
+	<!-- EN: How many are on each policy -->
+	<UIRethemedAssign_Settings_WindowCounts>Сколько на каждом правиле</UIRethemedAssign_Settings_WindowCounts>
+	<!-- EN: The list of policies says how many colonists are on each. -->
+	<UIRethemedAssign_Settings_WindowCountsTip>Список правил говорит, сколько колонистов на каждом.</UIRethemedAssign_Settings_WindowCountsTip>
+	<!-- EN: {0} × fits colonists -->
+	<UIRethemedAssign_Settings_WindowFitSummary>{0} × под колонистов</UIRethemedAssign_Settings_WindowFitSummary>
+	<!-- EN: Policy windows -->
+	<UIRethemedAssign_Settings_Windows>Окна правил</UIRethemedAssign_Settings_Windows>
+	<!-- EN: {0} of {1} on -->
+	<UIRethemedAssign_Settings_WindowsSummary>Включено: {0} из {1}</UIRethemedAssign_Settings_WindowsSummary>
+	<!-- EN: Sort by name, again to turn it round, and a third time for the usual order. -->
+	<UIRethemedAssign_SortNameTip>Сортировать по имени, повторно — развернуть, третий раз — обычный порядок.</UIRethemedAssign_SortNameTip>
+	<!-- EN: Sort by this policy, again to turn it round, and a third time for the usual order. -->
+	<UIRethemedAssign_SortPolicyTip>Сортировать по этому правилу, повторно — развернуть, третий раз — обычный порядок.</UIRethemedAssign_SortPolicyTip>
+	<!-- EN: Sort by this, again to turn it round, and a third time for the usual order. -->
+	<UIRethemedAssign_SortTip>Сортировать по этому, повторно — развернуть, третий раз — обычный порядок.</UIRethemedAssign_SortTip>
+	<!-- EN: Shift-click steps by 10. -->
+	<UIRethemedAssign_StepTip>Shift-щелчок меняет на 10.</UIRethemedAssign_StepTip>
+	<!-- EN: The Assign tab -->
+	<UIRethemedAssign_TabPart>Вкладка «Назначение»</UIRethemedAssign_TabPart>
+	<!-- EN: Fewer -->
+	<UIRethemedAssign_TakeLess>Меньше</UIRethemedAssign_TakeLess>
+	<!-- EN: More -->
+	<UIRethemedAssign_TakeMore>Больше</UIRethemedAssign_TakeMore>
+	<!-- EN: Assign -->
+	<UIRethemedAssign_Title>Назначение</UIRethemedAssign_Title>
+	<!-- EN: Titles -->
+	<UIRethemedAssign_Titles>Титулы</UIRethemedAssign_Titles>
+	<!-- EN: Click to show each colonist's title under their name. -->
+	<UIRethemedAssign_TitlesOffTip>Щёлкнуть, чтобы показать титул каждого колониста под его именем.</UIRethemedAssign_TitlesOffTip>
+	<!-- EN: Each colonist's title shows under their name. Click to hide them. -->
+	<UIRethemedAssign_TitlesOnTip>Титул каждого колониста показан под его именем. Щёлкнуть, чтобы скрыть.</UIRethemedAssign_TitlesOnTip>
+	<!-- EN: Click to show them. -->
+	<UIRethemedAssign_TrayFoldedTip>Щёлкнуть, чтобы показать их.</UIRethemedAssign_TrayFoldedTip>
+	<!-- EN: Click to fold them away. -->
+	<UIRethemedAssign_TrayOpenTip>Щёлкнуть, чтобы свернуть их.</UIRethemedAssign_TrayOpenTip>
+	<!-- EN: Undo -->
+	<UIRethemedAssign_Undo>Отменить</UIRethemedAssign_Undo>
+	<!-- EN: Nothing to undo yet. Changes you make in this tab can be put back with Ctrl+Z. -->
+	<UIRethemedAssign_UndoNothing>Пока нечего отменять. Изменения в этой вкладке можно вернуть по Ctrl+Z.</UIRethemedAssign_UndoNothing>
+	<!-- EN: Put back the last change you made in this tab (Ctrl+Z). -->
+	<UIRethemedAssign_UndoTip>Вернуть последнее изменение в этой вкладке (Ctrl+Z).</UIRethemedAssign_UndoTip>
+	<!-- EN: Undone: the last change to {0}. -->
+	<UIRethemedAssign_Undone>Отменено: последнее изменение у {0}.</UIRethemedAssign_Undone>
+	<!-- EN: Unnamed group -->
+	<UIRethemedAssign_UnnamedGroup>Безымянная группа</UIRethemedAssign_UnnamedGroup>
+	<!-- EN: Usual colour -->
+	<UIRethemedAssign_UsualColour>Обычный цвет</UIRethemedAssign_UsualColour>
+	<!-- EN: Back to the colour this policy came with. -->
+	<UIRethemedAssign_UsualColourTip>Вернуть цвет, с которым это правило пришло.</UIRethemedAssign_UsualColourTip>
+	<!-- EN: The policy windows -->
+	<UIRethemedAssign_WindowsPart>Окна правил</UIRethemedAssign_WindowsPart>
+</LanguageData>

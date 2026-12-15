@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: {CREATURE} turned hostile — a colony animal strayed into its range. -->
+	<IsekaiCreatures.Alert.CreatureTurnedHostileByAnimal>{CREATURE} стал враждебным — животное колонии забрело в его зону.</IsekaiCreatures.Alert.CreatureTurnedHostileByAnimal>
+	<!-- EN: {CREATURE} turned hostile — a colonist strayed into its range. -->
+	<IsekaiCreatures.Alert.CreatureTurnedHostileByColonist>{CREATURE} стал враждебным — колонист забрёл в его зону.</IsekaiCreatures.Alert.CreatureTurnedHostileByColonist>
+	<!-- EN: {COUNT} wild creatures turned hostile — a colony animal strayed into their range. -->
+	<IsekaiCreatures.Alert.CreaturesTurnedHostileByAnimal>{COUNT} диких существ стали враждебными — животное колонии забрело в их зону.</IsekaiCreatures.Alert.CreaturesTurnedHostileByAnimal>
+	<!-- EN: {COUNT} wild creatures turned hostile — a colonist strayed into their range. -->
+	<IsekaiCreatures.Alert.CreaturesTurnedHostileByColonist>{COUNT} диких существ стали враждебными — колонист забрёл в их зону.</IsekaiCreatures.Alert.CreaturesTurnedHostileByColonist>
+	<!-- EN: Her Wing Has Cast a Shadow -->
+	<IsekaiCreatures.Creature.ArchangelDescendsLetterLabel>Её Крыло Бросило Тень</IsekaiCreatures.Creature.ArchangelDescendsLetterLabel>
+	<!-- EN: You have killed {COUNT} valkyries. The order has taken notice. An archangel descends on your colony — not to bargain, not to warn, but to balance the ledger. There is no diplomatic option here. -->
+	<IsekaiCreatures.Creature.ArchangelDescendsLetterText>Вы убили {COUNT} валькирий. Орден обратил внимание. Архангел спускается на вашу колонию — не для торга, не для предупреждения, а чтобы свести баланс. Здесь нет дипломатического варианта.</IsekaiCreatures.Creature.ArchangelDescendsLetterText>
+	<!-- EN: The Mother Has Awakened -->
+	<IsekaiCreatures.Creature.TrueDragonAwakensLetterLabel>Мать пробудилась</IsekaiCreatures.Creature.TrueDragonAwakensLetterLabel>
+	<!-- EN: A wyvern has been slain — and somewhere, something older has noticed. The matriarch of the brood is descending on your map. She is not coming to negotiate. Prepare your colony, or get out of her path. -->
+	<IsekaiCreatures.Creature.TrueDragonAwakensLetterText>Виверна убита — и где-то что-то более старое заметило. Матриарх выводка спускается на вашу карту. Она идёт не для переговоров. Подготовьте колонию или уйдите с её пути.</IsekaiCreatures.Creature.TrueDragonAwakensLetterText>
+	<!-- EN: Spawn isekai slime (manhunter)… -->
+	<IsekaiCreatures.Debug.SpawnSlimeManhunterMenu>Создать слизня исекай (охотник на людей)…</IsekaiCreatures.Debug.SpawnSlimeManhunterMenu>
+	<!-- EN: Spawn isekai slime… -->
+	<IsekaiCreatures.Debug.SpawnSlimeMenu>Создать слизня исекай…</IsekaiCreatures.Debug.SpawnSlimeMenu>
+	<!-- EN: Spawn slime pack… -->
+	<IsekaiCreatures.Debug.SpawnSlimePackMenu>Создать стаю слизней…</IsekaiCreatures.Debug.SpawnSlimePackMenu>
+	<!-- EN: {CREATURE} will not leave the map on its own. Form a caravan to bring your creatures home. -->
+	<IsekaiCreatures.Draft.WontLeaveMap>{CREATURE} не покинет карту=самостоятельно. Сформируйте караван, чтобы вернуть существ домой.</IsekaiCreatures.Draft.WontLeaveMap>
+	<!-- EN: {PAWN} dropped a lineage egg: {EGG}. -->
+	<IsekaiCreatures.Drop.LineageEggLetterText>{PAWN} уронил родовое яйцо: {EGG}.</IsekaiCreatures.Drop.LineageEggLetterText>
+	<!-- EN: Rare drop! -->
+	<IsekaiCreatures.Drop.RareDropLetterLabel>Редкая добыча!</IsekaiCreatures.Drop.RareDropLetterLabel>
+	<!-- EN: The {CREATURE} dropped a Sealing Cube. -->
+	<IsekaiCreatures.Drop.SealingCubeLetterText>{CREATURE} уронил Запечатывающий Куб.</IsekaiCreatures.Drop.SealingCubeLetterText>
+	<!-- EN: The {CREATURE} dropped a legendary weapon: {WEAPON}. -->
+	<IsekaiCreatures.Drop.WeaponLetterText>{CREATURE} уронил легендарное оружие: {WEAPON}.</IsekaiCreatures.Drop.WeaponLetterText>
+	<!-- EN: {PAWN} hatched a bonded {CREATURE}. -->
+	<IsekaiCreatures.Egg.HatchedMessage>{PAWN} высидел привязанного {CREATURE}.</IsekaiCreatures.Egg.HatchedMessage>
+	<!-- EN: Must be used somewhere on the map. -->
+	<IsekaiCreatures.Egg.MustBeUsedOnMap>Нужно использовать где-то на карте.</IsekaiCreatures.Egg.MustBeUsedOnMap>
+	<!-- EN: {PAWN} evolved -->
+	<IsekaiCreatures.Evolution.LetterLabel>{PAWN} эволюционировал</IsekaiCreatures.Evolution.LetterLabel>
+	<!-- EN: {PAWN} has grown in power alongside your colony and evolved from a {FROM} into a {TO}.  Tamed creatures keep advancing as they gain levels, transforming into their next form when they reach a new rank. Its level, stats, bond and training all carry over. -->
+	<IsekaiCreatures.Evolution.LetterText>{PAWN} вырос в силе вместе с вашей колонией и эволюционировал из {FROM} в {TO}.  Укрощённые существа продолжают продвигаться, набирая уровни, превращаясь в следующую форму по достижении нового ранга. Его уровень, характеристики, связь и дрессировка сохраняются.</IsekaiCreatures.Evolution.LetterText>
+	<!-- EN: Isekai Creatures Add-on -->
+	<IsekaiCreatures.ModName>Isekai Creatures Add-on</IsekaiCreatures.ModName>
+	<!-- EN: A fully-grown troll has taken a hilltop deep in the boreal forest. Pack supplies for a multi-day caravan and march on the lair before it digs in further. Big mistake to leave it. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.AdultTrollLair.Desc>Взрослый тролль занял вершину холма глубоко в бореальном лесу. Возьмите припасы на многодневный караван и идите к логову, прежде чем он окопается дальше. Большая ошибка оставить его. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.AdultTrollLair.Desc>
+	<!-- EN: Adult troll lair -->
+	<IsekaiCreatures.Quest.AdultTrollLair.Title>Логово взрослого тролля</IsekaiCreatures.Quest.AdultTrollLair.Title>
+	<!-- EN: Guild scouts located a nest — and never returned. From a distance, it looks like a single hilltop. Up close: the matriarchs are home. An ancient dragon, three of her true-dragon daughters, and eight wyverns of the brood. They are not patrolling. They are guarding the nest. {0}. Reward: {1} silver.  &lt;color=#FF4444&gt;WARNING: Eight wyverns plus four dragons is more flying firepower than most colonies see in a lifetime. Bring mortars, bring autocannons, bring everything.&lt;/color&gt; -->
+	<IsekaiCreatures.Quest.AncientDragonNest.Desc>Разведчики Гильдии нашли гнездо — и не вернулись. Издали оно выглядит как одна вершина холма. Вблизи: матриархи дома. Древний дракон, три её дочери-истинных дракона и восемь виверн выводка. Они не патрулируют. Они охраняют гнездо. {0}. Награда: {1} серебра.  &lt;color=#FF4444&gt;ВНИМАНИЕ: восемь виверн плюс четыре дракона — больше летающей огневой мощи, чем большинство колоний видит за жизнь. Берите мортиры, берите автопушки, берите всё.&lt;/color&gt;</IsekaiCreatures.Quest.AncientDragonNest.Desc>
+	<!-- EN: The Ancient Dragon's Nest -->
+	<IsekaiCreatures.Quest.AncientDragonNest.Title>Гнездо Древнего Дракона</IsekaiCreatures.Quest.AncientDragonNest.Title>
+	<!-- EN: An entire forest has decided to walk. Three ancient treants lead, six adults behind, saplings underfoot — and the grove they came from is moving toward the nearest settlement. The trees are no longer interested in talking. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.AncientGrove.Desc>Целый лес решил ходить. Три древних энта ведут, шесть взрослых позади, саженцы под ногами — а роща, из которой они пришли, движется к ближайшему поселению. Деревья больше не заинтересованы в разговорах. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.AncientGrove.Desc>
+	<!-- EN: The Ancient Grove -->
+	<IsekaiCreatures.Quest.AncientGrove.Title>Древняя роща</IsekaiCreatures.Quest.AncientGrove.Title>
+	<!-- EN: An ancient treant has woken from a centuries-long sleep deep in an old-growth forest. Travel there and calm it the only way it knows. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.AncientTreant.Desc>Древний энт проснулся от многовекового сна глубоко в старовозрастном лесу. Отправьтесь туда и успокойте его единственным известным ему способом. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.AncientTreant.Desc>
+	<!-- EN: Ancient treant guardian -->
+	<IsekaiCreatures.Quest.AncientTreant.Title>Страж древнего энта</IsekaiCreatures.Quest.AncientTreant.Title>
+	<!-- EN: Target: {TARGETS}. View the contract for full briefing and rewards. -->
+	<IsekaiCreatures.Quest.BoardEntryDesc>Цель: {TARGETS}. Посмотрите контракт для полного брифинга и наград.</IsekaiCreatures.Quest.BoardEntryDesc>
+	<!-- EN: A necromancer's old orc-skeleton has wandered free with a tail of lesser bones behind it. Last seen east of here. Form a party, ride out to the marked tile, and put it down where it stands. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.BoneOrc.Desc>Старый скелет-орк некроманта ушёл свободным, а за ним хвост меньших костей. В последний раз виден к востоку отсюда. Сформируйте отряд, выезжайте к отмеченной клетке и уложите его там, где он стоит. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.BoneOrc.Desc>
+	<!-- EN: The Bone-Orc walks -->
+	<IsekaiCreatures.Quest.BoneOrc.Title>Костяной орк бродит</IsekaiCreatures.Quest.BoneOrc.Title>
+	<!-- EN: • Bonus loot: {LOOT} -->
+	<IsekaiCreatures.Quest.BonusLootLine>• Бонусная добыча: {LOOT}</IsekaiCreatures.Quest.BonusLootLine>
+	<!-- EN: Quest complete: {TITLE} -->
+	<IsekaiCreatures.Quest.CompleteLetterLabel>Задание завершено: {TITLE}</IsekaiCreatures.Quest.CompleteLetterLabel>
+	<!-- EN: The contract is fulfilled. {SILVER} silver has been dropped at your colony. -->
+	<IsekaiCreatures.Quest.CompleteLetterTextFallback>Контракт выполнен. {SILVER} серебра сброшено у вашей колонии.</IsekaiCreatures.Quest.CompleteLetterTextFallback>
+	<!-- EN: It started as a bad harvest of insects two regions over. Then the harvest learned to march. Guild surveyors traced the swarms back to a single fixed point in the deep woods — and found a thing the size of a chapel hanging in the trees, wings like stained glass, a skull for a face, and not moving at all. It does not need to. The third grand beast, Corcera, is a parasite that wore a moth until the moth was gone, and it has decided every insect alive is a part of itself it simply hasn't grown yet. It roots, and it breeds. Reach the grove and cut the parasite out of the world before its brood does the marching for it. {0}. Reward: {1} silver.  &lt;color=#FF4444&gt;WARNING: Corcera never moves and fights only with its tentacles up close — but it vomits a fresh insect infestation around itself every few seconds, without pause, for as long as it lives. Megaspiders, spelopedes, scarabs, endlessly, until you are buried. There is exactly one way to stop the tide: kill Corcera, fast. Bring fire, bring chokepoints, bring everything. There will be no second attempt.&lt;/color&gt; -->
+	<IsekaiCreatures.Quest.CorceraHunt.Desc>Она началась как плохой урожай насекомых в двух регионах отсюда. Затем урожай научился маршировать. Обозреватели Гильдии проследили рои до одной неподвижной точки в глубоких лесах — и нашли существо размером с часовню, висящее на деревьях, с крыльями, как витражи, черепом вместо лица и совершенно неподвижное. Ей это не нужно. Третий великий зверь, Корсера, — паразит, носивший моль, пока моль не исчезла, и она решила, что каждое живое насекомое — часть её самой, которую она просто ещё не вырастила. Она укореняется и плодится. Дойдите до рощи и вырежьте паразита из мира, прежде чем его выводок сделает марш за него. {0}. Награда: {1} серебра.  &lt;color=#FF4444&gt;ВНИМАНИЕ: Корсера никогда не движется и дерётся только щупальцами вблизи, — но она изрыгает свежее нашествие насекомых вокруг себя каждые несколько секунд, без паузы, пока живёт. Мегапауки, спелопеды, скарабеи, бесконечно, пока вас не похоронит. Есть ровно один способ остановить прилив: убить Корсеру, быстро. Берите огонь, берите узкие проходы, берите всё. Второй попытки не будет.&lt;/color&gt;</IsekaiCreatures.Quest.CorceraHunt.Desc>
+	<!-- EN: Corcera, the Hollow Brood -->
+	<IsekaiCreatures.Quest.CorceraHunt.Title>Корсера, Пустой Выводок</IsekaiCreatures.Quest.CorceraHunt.Title>
+	<!-- EN: Lesser and common demons are coming through a thin spot in the world out in the desert. Travel to the breach and push them back. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.DemonicIncursion.Desc>Низшие и обычные демоны идут через тонкое место в мире в пустыне. Отправьтесь к прорыву и оттолкните их. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.DemonicIncursion.Desc>
+	<!-- EN: Demonic incursion -->
+	<IsekaiCreatures.Quest.DemonicIncursion.Title>Демоническое вторжение</IsekaiCreatures.Quest.DemonicIncursion.Title>
+	<!-- EN: Recommended for A-Rank parties or higher. Bring your veterans and your best armor. -->
+	<IsekaiCreatures.Quest.DifficultyA>Рекомендуется для отрядов ранга A или выше. Берите ветеранов и лучшую броню.</IsekaiCreatures.Quest.DifficultyA>
+	<!-- EN: Recommended for B-Rank parties. Send a well-equipped team — solo attempts are risky. -->
+	<IsekaiCreatures.Quest.DifficultyB>Рекомендуется для отрядов ранга B. Посылайте хорошо снаряжённую команду — одиночные попытки рискованны.</IsekaiCreatures.Quest.DifficultyB>
+	<!-- EN: Recommended for C-Rank adventurers or higher. Bring backup — packs can overwhelm a lone hunter. -->
+	<IsekaiCreatures.Quest.DifficultyC>Рекомендуется для искателей приключений ранга C или выше. Берите подмогу — стаи могут перевесить одиночного охотника.</IsekaiCreatures.Quest.DifficultyC>
+	<!-- EN: Suitable for intermediate adventurers. Bring two hunters if you're unsure. -->
+	<IsekaiCreatures.Quest.DifficultyD>Подходит промежуточным искателям приключений. Берите двух охотников, если не уверены.</IsekaiCreatures.Quest.DifficultyD>
+	<!-- EN: Suitable for beginner to intermediate adventurers. A single trained hunter should be enough. -->
+	<IsekaiCreatures.Quest.DifficultyE>Подходит начинающим и промежуточным искателям приключений. Одного обученного охотника должно хватить.</IsekaiCreatures.Quest.DifficultyE>
+	<!-- EN: Suitable for beginner adventurers. Any colonist with basic combat training can handle this. -->
+	<IsekaiCreatures.Quest.DifficultyF>Подходит начинающим искателям приключений. Любой колонист с базовой боевой подготовкой справится.</IsekaiCreatures.Quest.DifficultyF>
+	<!-- EN: World-shaking encounter. Whole nations have fallen to less. Do not engage unless your colony is at the absolute peak of its power. There is no second chance. -->
+	<IsekaiCreatures.Quest.DifficultyNation>Встреча, сотрясающая мир. Целые нации падали от меньшего. Не вступайте в бой, если ваша колония не на абсолютном пике силы. Второго шанса нет.</IsekaiCreatures.Quest.DifficultyNation>
+	<!-- EN: Requires an elite party. This is a legendary threat — prepare accordingly. Full A+ team minimum. Do NOT engage without proper preparation. -->
+	<IsekaiCreatures.Quest.DifficultyS>Требуется элитный отряд. Это легендарная угроза — готовьтесь соответственно. Минимум полная команда A+. НЕ вступайте в бой без должной подготовки.</IsekaiCreatures.Quest.DifficultyS>
+	<!-- EN: Army-scale threat. Multiple S-Rank veterans required and you will still bleed for it. Killing fields, mortars, and ranged superiority recommended. This is NOT a melee duel. -->
+	<IsekaiCreatures.Quest.DifficultySS>Угроза армейского масштаба. Требуется несколько ветеранов ранга S, и вы всё равно истечёте кровью. Рекомендуются поля смерти, мортиры и превосходство дальнего боя. Это НЕ дуэль в ближнем бою.</IsekaiCreatures.Quest.DifficultySS>
+	<!-- EN: Legendary threat. Send only your best — and expect losses. This is the kind of fight that ends careers. -->
+	<IsekaiCreatures.Quest.DifficultySSS>Легендарная угроза. Посылайте только лучших — и ждите потерь. Это бой, заканчивающий карьеры.</IsekaiCreatures.Quest.DifficultySSS>
+	<!-- EN: Difficulty unknown. -->
+	<IsekaiCreatures.Quest.DifficultyUnknown>Сложность неизвестна.</IsekaiCreatures.Quest.DifficultyUnknown>
+	<!-- EN: (empty pack) -->
+	<IsekaiCreatures.Quest.EmptyPack>(пустая стая)</IsekaiCreatures.Quest.EmptyPack>
+	<!-- EN: Engaged: {TITLE} -->
+	<IsekaiCreatures.Quest.EngagedLetterLabel>Вступили в бой: {TITLE}</IsekaiCreatures.Quest.EngagedLetterLabel>
+	<!-- EN: You've reached the quarry — and they've noticed you. -->
+	<IsekaiCreatures.Quest.EngagedLetterText>Вы достигли добычи — и они вас заметили.</IsekaiCreatures.Quest.EngagedLetterText>
+	<!-- EN: Quest expires -->
+	<IsekaiCreatures.Quest.ExpiryInfoPart>Задание истекает</IsekaiCreatures.Quest.ExpiryInfoPart>
+	<!-- EN: Must be completed before the deadline. -->
+	<IsekaiCreatures.Quest.ExpiryInfoPartTip>Должно быть завершено до срока.</IsekaiCreatures.Quest.ExpiryInfoPartTip>
+	<!-- EN: &lt;color=#666666&gt;━━━ QUEST EXPIRED ━━━&lt;/color&gt;  The deadline for "{TITLE}" has passed.  The targets are still at large. The Guild has noted the failed contract — no payment, no honor, no second chance.  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<IsekaiCreatures.Quest.FailLetterText>&lt;color=#666666&gt;━━━ ЗАДАНИЕ ИСТЕКЛО ━━━&lt;/color&gt;  Срок для «{TITLE}» прошёл.  Цели всё ещё на свободе. Гильдия отметила проваленный контракт — ни оплаты, ни чести, ни второго шанса.  &lt;color=#666666&gt;— Гильдия Искателей Приключений&lt;/color&gt;</IsekaiCreatures.Quest.FailLetterText>
+	<!-- EN: Quest failed: {TITLE} -->
+	<IsekaiCreatures.Quest.FailedLetterLabel>Задание провалено: {TITLE}</IsekaiCreatures.Quest.FailedLetterLabel>
+	<!-- EN: The contract has expired. The targets are still at large — and the issuing party is not pleased. -->
+	<IsekaiCreatures.Quest.FailedLetterTextFallback>Контракт истёк. Цели всё ещё на свободе — и выдавшая сторона недовольна.</IsekaiCreatures.Quest.FailedLetterTextFallback>
+	<!-- EN: Hostiles -->
+	<IsekaiCreatures.Quest.FallbackHostilesTitle>Враждебные</IsekaiCreatures.Quest.FallbackHostilesTitle>
+	<!-- EN: a hostile force -->
+	<IsekaiCreatures.Quest.FallbackTargetTitle>враждебная сила</IsekaiCreatures.Quest.FallbackTargetTitle>
+	<!-- EN: An adult treant has been seen at the edge of a temperate forest, saplings in tow. Reach it before the saplings put down roots and the grove fortifies. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.ForestTreant.Desc>Взрослого энта видели у края умеренного леса с саженцами. Дойдите до него, прежде чем саженцы пустят корни и роща укрепится. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.ForestTreant.Desc>
+	<!-- EN: Forest treant intrusion -->
+	<IsekaiCreatures.Quest.ForestTreant.Title>Вторжение лесного энта</IsekaiCreatures.Quest.ForestTreant.Title>
+	<!-- EN: A greenskin warhost is on the march — near fifty strong, banners of bone and beaten iron, and at its head a goblin king who has decided a nearby farming village would make a fine seat of power. The Guild's scouts are certain of two things: the village cannot hold, and your colony can. So the contract is blunt — bait the horde off the villagers and onto your own walls. Save the farmers by being the better target, and put the king down before his warband settles in for good. Are you willing to draw an army to your gates? {0}. Reward: {1} silver.  &lt;color=#FF4444&gt;WARNING: this is a full army raid on YOUR colony — around fifty goblins strike at once. The goblin king is an S-rank bruiser that keeps rallying fresh warriors into the fight for as long as it lives. Kill the king fast, or the reinforcements never stop.&lt;/color&gt; -->
+	<IsekaiCreatures.Quest.GoblinKingMarch.Desc>Зеленокожая орда в марше — почти пятьдесят сильных, знамёна из костей и битого железа, а во главе король гоблинов, который решил, что ближайшая фермерская деревня станет хорошим центром власти. Разведчики Гильдии уверены в двух вещах: деревня не устоит, а ваша колония может. Поэтому контракт прям — заманите орду от крестьян на свои собственные стены. Спасите фермеров, будучи лучшей целью, и уложите короля, прежде чем его отряд устроится надолго. Готовы ли вы привлечь армию к своим воротам? {0}. Награда: {1} серебра.  &lt;color=#FF4444&gt;ВНИМАНИЕ: это полный армейский рейд на ВАШУ колонию — около пятидесяти гоблинов бьют сразу. Король гоблинов — громила ранга S, который продолжает собирать свежих воинов в бой, пока живёт. Убейте короля быстро, иначе подкрепления никогда не прекратятся.&lt;/color&gt;</IsekaiCreatures.Quest.GoblinKingMarch.Desc>
+	<!-- EN: The Goblin King's March -->
+	<IsekaiCreatures.Quest.GoblinKingMarch.Title>Марш Короля Гоблинов</IsekaiCreatures.Quest.GoblinKingMarch.Title>
+	<!-- EN: A goblin warband has crossed onto your land and is heading straight for the colony. They are few and badly armed, but they will burn whatever they cannot carry. Meet them at the perimeter. -->
+	<IsekaiCreatures.Quest.GoblinRaid.Desc>Отряд гоблинов перешёл на вашу землю и идёт прямо к колонии. Их мало и плохо вооружены, но они сожгут всё, что не могут унести. Встретьте их на периметре.</IsekaiCreatures.Quest.GoblinRaid.Desc>
+	<!-- EN: Goblin raiding party -->
+	<IsekaiCreatures.Quest.GoblinRaid.Title>Рейдерский отряд гоблинов</IsekaiCreatures.Quest.GoblinRaid.Title>
+	<!-- EN: Goblin runts have been spotted scouting the trade road. Reach them before a real warband follows. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.GoblinScouts.Desc>Замёрышей гоблинов заметили, разведывающих торговую дорогу. Дойдите до них, прежде чем последует настоящий отряд. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.GoblinScouts.Desc>
+	<!-- EN: Goblin scouts in the brush -->
+	<IsekaiCreatures.Quest.GoblinScouts.Title>Разведчики гоблинов в зарослях</IsekaiCreatures.Quest.GoblinScouts.Title>
+	<!-- EN: A coalition has formed — orcs, goblins, kobolds, marching under five orc warlords who somehow agreed on a common target. That target is anyone south of the mountains. Break the tide at the river before it becomes a flood. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.GreenskinTide.Desc>Сформировалась коалиция — орки, гоблины, кобольды, марширующие под пятью орками-вождями, которые каким-то образом согласились на общую цель. Эта цель — все южнее гор. Разбейте прилив у реки, прежде чем он станет наводнением. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.GreenskinTide.Desc>
+	<!-- EN: The Greenskin Tide -->
+	<IsekaiCreatures.Quest.GreenskinTide.Title>Прилив Зеленокожих</IsekaiCreatures.Quest.GreenskinTide.Title>
+	<!-- EN: A hell ogre with a small demonic escort is grinding its way across the badlands. Stop it at the next valley before it reaches inhabited land. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.HellOgreRampage.Desc>Адский огр с небольшим демоническим сопровождением пробирается по бесплодным землям. Остановите его в следующей долине, прежде чем он достигнет населённой земли. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.HellOgreRampage.Desc>
+	<!-- EN: Hell ogre rampage -->
+	<IsekaiCreatures.Quest.HellOgreRampage.Title>Бесчинство адского огра</IsekaiCreatures.Quest.HellOgreRampage.Title>
+	<!-- EN: A hobgoblin and his honor guard are scouting the merchant routes. Form a party, ride out to the route, and take them out before they bring reinforcements. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.HobgoblinPatrol.Desc>Хобгоблин и его почётный караул разведывают торговые пути. Сформируйте отряд, выезжайте к пути и снимите их, прежде чем они приведут подкрепления. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.HobgoblinPatrol.Desc>
+	<!-- EN: Hobgoblin patrol -->
+	<IsekaiCreatures.Quest.HobgoblinPatrol.Title>Патруль хобгоблинов</IsekaiCreatures.Quest.HobgoblinPatrol.Title>
+	<!-- EN: Hobgoblins have taken command of the local goblin rabble and marched them at your walls with archers behind the line. This is not a scouting party — they intend to take the colony. -->
+	<IsekaiCreatures.Quest.HobgoblinWarband.Desc>Хобгоблины приняли командование местной гоблинской сворой и повели её к вашим стенам с лучниками за линией. Это не разведывательный отряд — они намерены взять колонию.</IsekaiCreatures.Quest.HobgoblinWarband.Desc>
+	<!-- EN: Hobgoblin war party -->
+	<IsekaiCreatures.Quest.HobgoblinWarband.Title>Военный отряд хобгоблинов</IsekaiCreatures.Quest.HobgoblinWarband.Title>
+	<!-- EN: A tear in something has bled imps into the desert foothills. They're small but the swarm is constant. Caravan out to the tear and seal the breach the only way left — kill everything that came through. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.ImpSwarm.Desc>Разрыв в чём-то выпустил бесов в пустынные предгорья. Они малы, но рой постоянен. Выезжайте караваном к разрыву и запечатайте прорыв единственным оставшимся способом — убейте всё, что прошло. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.ImpSwarm.Desc>
+	<!-- EN: Imp swarm -->
+	<IsekaiCreatures.Quest.ImpSwarm.Title>Рой бесов</IsekaiCreatures.Quest.ImpSwarm.Title>
+	<!-- EN: Incoming: {TITLE} -->
+	<IsekaiCreatures.Quest.IncomingRaidLetterLabel>Приближается: {TITLE}</IsekaiCreatures.Quest.IncomingRaidLetterLabel>
+	<!-- EN: The contract is signed, and the enemy is already on the march. The Guild's scouts put them at your gates in roughly six hours. Raise the walls, load the turrets and get everyone into position — when they arrive, they arrive all at once. -->
+	<IsekaiCreatures.Quest.IncomingRaidLetterText>Контракт подписан, а враг уже в марше. Разведчики Гильдии ставят их у ваших ворот примерно через шесть часов. Поднимите стены, зарядите турели и расставьте всех по позициям — когда они прибудут, они прибудут все сразу.</IsekaiCreatures.Quest.IncomingRaidLetterText>
+	<!-- EN: Something has torn open near the colony and demons are coming through it in ranks, the greater ones at the front. End it quickly — whatever opened the breach is still holding it open. -->
+	<IsekaiCreatures.Quest.InfernalBreach.Desc>Что-то разорвалось возле колонии, и демоны идут через него рядами, старшие впереди. Покончите с этим быстро — что бы ни открыло прорыв, оно всё ещё держит его открытым.</IsekaiCreatures.Quest.InfernalBreach.Desc>
+	<!-- EN: Infernal breach -->
+	<IsekaiCreatures.Quest.InfernalBreach.Title>Адский прорыв</IsekaiCreatures.Quest.InfernalBreach.Title>
+	<!-- EN: Something tore open below an old keep and the lid is not going back on. A legion of demons, imps, and hell-ogres is marching west under no commander but its own appetite. The Guild wants the legion broken before it reaches a settlement. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.InfernalLegion.Desc>Что-то разорвалось под старой крепостью, и крышку обратно не надеть. Легион демонов, бесов и адских огров марширует на запад под единственным командиром — собственным аппетитом. Гильдия хочет, чтобы легион был разбит, прежде чем достигнет поселения. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.InfernalLegion.Desc>
+	<!-- EN: The Infernal Legion -->
+	<IsekaiCreatures.Quest.InfernalLegion.Title>Адский Легион</IsekaiCreatures.Quest.InfernalLegion.Title>
+	<!-- EN: A kobold chieftain has gathered a full raiding party in the hills. Catch them at their staging camp before they descend on a village. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.KoboldChieftainRaid.Desc>Вождь кобольдов собрал в холмах полный рейдерский отряд. Поймайте их в лагере подготовки, прежде чем они спустятся на деревню. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.KoboldChieftainRaid.Desc>
+	<!-- EN: Kobold chieftain raid -->
+	<IsekaiCreatures.Quest.KoboldChieftainRaid.Title>Рейд вождя кобольдов</IsekaiCreatures.Quest.KoboldChieftainRaid.Title>
+	<!-- EN: A kobold pack has been picking off livestock in a nearby valley. The chieftain leads from the front. Form a caravan and clear them out at their hunting grounds. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.KoboldPack.Desc>Стая кобольдов пощипывает скот в соседней долине. Вождь ведёт спереди. Сформируйте караван и вычистите их на охотничьих угодьях. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.KoboldPack.Desc>
+	<!-- EN: Kobold pack hunters -->
+	<IsekaiCreatures.Quest.KoboldPack.Title>Охотники стаи кобольдов</IsekaiCreatures.Quest.KoboldPack.Title>
+	<!-- EN: The Guild has tracked a kobold swarm boiling up out of the deep warrens — near fifty of them, driven by a kobold queen hunting fresh ground to nest. Her chosen ground is a peasant village a day's travel from you, and everyone in the Guild hall already knows how that ends. You have the walls, the guns and the veterans the villagers don't. The ask is simple, if not easy: lure the swarm to your colony instead, and end the queen's line before it takes root. Will you take the swarm onto yourself to spare the village? {0}. Reward: {1} silver.  &lt;color=#FF4444&gt;WARNING: this is a full army raid on YOUR colony — around fifty kobolds at once, fast and relentless. The kobold queen is an S-rank matriarch that breeds fresh warriors into the fight as long as she lives. Cut down the queen quickly, or the warren never empties.&lt;/color&gt; -->
+	<IsekaiCreatures.Quest.KoboldQueenSwarm.Desc>Гильдия выследила рой кобольдов, кипящий из глубоких гнездовищ, — почти пятьдесят, гонимых королевой кобольдов, ищущей свежее место для гнезда. Выбранное ею место — крестьянская деревня в дневном переходе от вас, и все в зале Гильдии уже знают, чем это кончится. У вас есть стены, оружие и ветераны, которых у крестьян нет. Просьба проста, если не легка: заманите рой вместо этого к вашей колонии и оборвите линию королевы, прежде чем она укоренится. Возьмёте ли вы рой на себя, чтобы спасти деревню? {0}. Награда: {1} серебра.  &lt;color=#FF4444&gt;ВНИМАНИЕ: это полный армейский рейд на ВАШУ колонию — около пятидесяти кобольдов сразу, быстрых и неустанных. Королева кобольдов — матриарх ранга S, плодящая свежих воинов в бой, пока живёт. Быстро свалите королеву, иначе гнездовище никогда не опустеет.&lt;/color&gt;</IsekaiCreatures.Quest.KoboldQueenSwarm.Desc>
+	<!-- EN: The Warren Swarms -->
+	<IsekaiCreatures.Quest.KoboldQueenSwarm.Title>Рои гнездовища</IsekaiCreatures.Quest.KoboldQueenSwarm.Title>
+	<!-- EN: A kobold chieftain has led its pack down out of the hills and onto your doorstep. They hunt in numbers, they have already found your livestock, and they will not leave on their own. -->
+	<IsekaiCreatures.Quest.KoboldWarband.Desc>Вождь кобольдов повёл стаю из холмов прямо к вашему порогу. Они охотятся числом, они уже нашли ваш скот и сами не уйдут.</IsekaiCreatures.Quest.KoboldWarband.Desc>
+	<!-- EN: Kobold warband -->
+	<IsekaiCreatures.Quest.KoboldWarband.Title>Отряд кобольдов</IsekaiCreatures.Quest.KoboldWarband.Title>
+	<!-- EN: A minotaur has been seen patrolling a long-abandoned ruin. Travel to the marked tile, enter the labyrinth, bring back its horns. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.LabyrinthMinotaur.Desc>Минотавра видели патрулирующим давно заброшенную руину. Отправьтесь к отмеченной клетке, войдите в лабиринт, принесите его рога. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.LabyrinthMinotaur.Desc>
+	<!-- EN: The labyrinth minotaur -->
+	<IsekaiCreatures.Quest.LabyrinthMinotaur.Title>Минотавр лабиринта</IsekaiCreatures.Quest.LabyrinthMinotaur.Title>
+	<!-- EN: A lich has been raising legions out of an old graveyard tower. Pack everything, caravan to the tower, walk in past the broken gates — walk out without him. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.LichTower.Desc>Лич поднимал легионы из старой надгробной башни. Соберите всё, караваном к башне, войдите мимо сломанных ворот — выйдите без него. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.LichTower.Desc>
+	<!-- EN: The lich's last lesson -->
+	<IsekaiCreatures.Quest.LichTower.Title>Последний урок лича</IsekaiCreatures.Quest.LichTower.Title>
+	<!-- EN: {ITEM} ×{COUNT} -->
+	<IsekaiCreatures.Quest.LootSummaryEntry>{ITEM} ×{COUNT}</IsekaiCreatures.Quest.LootSummaryEntry>
+	<!-- EN: A metal slime has been seen darting through the high grass north of here. Send a fast party out to the sighting tile and corner it before it slips away — they're famously fast. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.MetalSlimeBounty.Desc>Металлического слизня видели, мелькающего в высокой траве к северу отсюда. Пошлите быстрый отряд к клетке наблюдения и загоньте его в угол, прежде чем он ускользнёт, — они печально быстры. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.MetalSlimeBounty.Desc>
+	<!-- EN: Bounty: metal slime -->
+	<IsekaiCreatures.Quest.MetalSlimeBounty.Title>Награда: металлический слизень</IsekaiCreatures.Quest.MetalSlimeBounty.Title>
+	<!-- EN: The scout's body has been read. Midhir herself nests at a desert tile far from any settlement, surrounded by her own brood. This is not a fight. This is an event the world will remember. Marshal everything you have, every veteran, every weapon you have ever forged — and march. {0}. Reward: {1} silver.  &lt;color=#FF4444&gt;WARNING: Midhir periodically summons flying calamities throughout the fight. Be ready for waves on top of the boss herself. There will be no second attempt — failure means the contract closes forever.&lt;/color&gt; -->
+	<IsekaiCreatures.Quest.MidhirHunt.Desc>Тело разведчика прочитано. Сама Мидхир гнездится в пустынной клетке далеко от всякого поселения, окружённая собственным выводком. Это не бой. Это событие, которое мир запомнит. Собрите всё, что у вас есть, каждого ветерана, каждое оружие, которое вы когда-либо ковали, — и маршируйте. {0}. Награда: {1} серебра.  &lt;color=#FF4444&gt;ВНИМАНИЕ: Мидхир периодически призывает летающие бедствия на протяжении боя. Будьте готовы к волнам поверх самой хозяйки. Второй попытки не будет — провал означает, что контракт закроется навсегда.&lt;/color&gt;</IsekaiCreatures.Quest.MidhirHunt.Desc>
+	<!-- EN: The Hunt for Midhir -->
+	<IsekaiCreatures.Quest.MidhirHunt.Title>Охота на Мидхир</IsekaiCreatures.Quest.MidhirHunt.Title>
+	<!-- EN: A flying calamity has been seen circling a fixed point in the wilderness for three days. It hasn't moved. It hasn't fed. It's WATCHING something. The Guild wants it dead — and the body examined. Where there is one of Midhir's brood, the grand beast herself is rarely far behind. {0}. Reward: {1} silver.  &lt;color=#FFAA00&gt;NOTE: Killing this scout will reveal the location of Midhir herself.&lt;/color&gt; -->
+	<IsekaiCreatures.Quest.MidhirMinionSighting.Desc>Летающее бедствие видели, кружащим над неподвижной точкой в дикой природе три дня. Оно не двигалось. Оно не питалось. Оно НАБЛЮДАЛО за чем-то. Гильдия хочет его мёртвым — и тело обследованным. Где одно из выводка Мидхир, сама великая зверь редко далеко позади. {0}. Награда: {1} серебра.  &lt;color=#FFAA00&gt;ПРИМЕЧАНИЕ: убийство этого разведчика обнаружит местонахождение самой Мидхир.&lt;/color&gt;</IsekaiCreatures.Quest.MidhirMinionSighting.Desc>
+	<!-- EN: Sighting: Midhir's Brood -->
+	<IsekaiCreatures.Quest.MidhirMinionSighting.Title>Наблюдение: Выводок Мидхир</IsekaiCreatures.Quest.MidhirMinionSighting.Title>
+	<!-- EN: An abandoned graveyard has woken under the influence of two arc liches and their court. The dead walk there in numbers no Guild scout has ever reported alive. Travel to the necropolis, burn the necromancers; the rest will fall. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.NecropolisAwakens.Desc>Заброшенное кладбище пробудилось под влиянием двух архиличей и их двора. Мёртвые бродят там числом, о котором ни один разведчик Гильдии никогда не сообщал живым. Отправьтесь в некрополь, сожгите некромантов; остальное падёт. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.NecropolisAwakens.Desc>
+	<!-- EN: The Necropolis Awakens -->
+	<IsekaiCreatures.Quest.NecropolisAwakens.Title>Некрополь пробуждается</IsekaiCreatures.Quest.NecropolisAwakens.Title>
+	<!-- EN: No valid map for quest spawn. -->
+	<IsekaiCreatures.Quest.NoValidMapMessage>Нет пригодной карты для появления задания.</IsekaiCreatures.Quest.NoValidMapMessage>
+	<!-- EN: Accept the contract and the targets will be drawn to your area. -->
+	<IsekaiCreatures.Quest.OfferCloserLocal>Примите контракт, и цели будут привлечены к вашей области.</IsekaiCreatures.Quest.OfferCloserLocal>
+	<!-- EN: &lt;color=#FFAA00&gt;Form a caravan and travel to the marked tile on your world map. The targets will be waiting when you arrive.&lt;/color&gt; -->
+	<IsekaiCreatures.Quest.OfferCloserWorld>&lt;color=#FFAA00&gt;Сформируйте караван и отправьтесь к отмеченной клетке на вашей мировой карте. Цели будут ждать по прибытии.&lt;/color&gt;</IsekaiCreatures.Quest.OfferCloserWorld>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ QUEST CONTRACT ━━━&lt;/color&gt;  Target: {PACK} ({TIER}-Rank)  &lt;color=#{DIFFCOLOR}&gt;⚔ Difficulty: {DIFFICULTY}&lt;/color&gt;  Mission Briefing: {BRIEFING}  Upon Completion: • {XP} XP to each colonist • {SILVER} silver payment {LOOTLINE}{CLOSER}&lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<IsekaiCreatures.Quest.OfferDescription>&lt;color=#FFD700&gt;━━━ КОНТРАКТ ЗАДАНИЯ ━━━&lt;/color&gt;  Цель: {PACK} (ранг {TIER})  &lt;color=#{DIFFCOLOR}&gt;⚔ Сложность: {DIFFICULTY}&lt;/color&gt;  Брифинг миссии: {BRIEFING}  По завершении: • {XP} опыта каждому колонисту • {SILVER} серебра оплаты {LOOTLINE}{CLOSER}&lt;color=#666666&gt;— Гильдия Искателей Приключений&lt;/color&gt;</IsekaiCreatures.Quest.OfferDescription>
+	<!-- EN: An orc warlord has brought its warriors down on your settlement. Orcs raid for the fight as much as for the plunder, and they will not withdraw while the warlord is still standing. -->
+	<IsekaiCreatures.Quest.OrcAssault.Desc>Орк-вождь привёл воинов на ваше поселение. Орки совершают рейды ради боя не меньше, чем ради добычи, и не отступят, пока вождь стоит.</IsekaiCreatures.Quest.OrcAssault.Desc>
+	<!-- EN: Orc assault -->
+	<IsekaiCreatures.Quest.OrcAssault.Title>Атака орков</IsekaiCreatures.Quest.OrcAssault.Title>
+	<!-- EN: An orc warlord is camped a few days out with whelps and warriors at his back. Engage him on open ground before he marches. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.OrcWarband.Desc>Орк-вождь встал лагерем в нескольких днях пути со щенками и воинами за спиной. Вступите с ним в бой на открытой земле, прежде чем он марширует. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.OrcWarband.Desc>
+	<!-- EN: Orc warband -->
+	<IsekaiCreatures.Quest.OrcWarband.Title>Отряд орков</IsekaiCreatures.Quest.OrcWarband.Title>
+	<!-- EN: {COUNT} {LABEL} -->
+	<IsekaiCreatures.Quest.PackEntry>{COUNT} {LABEL}</IsekaiCreatures.Quest.PackEntry>
+	<!-- EN: Failed to post addon quest — see log. -->
+	<IsekaiCreatures.Quest.PostFailedMessage>Не удалось разместить задание аддона — смотрите журнал.</IsekaiCreatures.Quest.PostFailedMessage>
+	<!-- EN: Posted: {TITLE} -->
+	<IsekaiCreatures.Quest.PostedMessage>Размещено: {TITLE}</IsekaiCreatures.Quest.PostedMessage>
+	<!-- EN: {TIER}-Rank Quest: {TITLE} -->
+	<IsekaiCreatures.Quest.QuestName>Задание ранга {TIER}: {TITLE}</IsekaiCreatures.Quest.QuestName>
+	<!-- EN: Raid: {TITLE} -->
+	<IsekaiCreatures.Quest.RaidLetterLabel>Рейд: {TITLE}</IsekaiCreatures.Quest.RaidLetterLabel>
+	<!-- EN: The contract's targets have descended on your colony. Defend yourselves. -->
+	<IsekaiCreatures.Quest.RaidLetterText>Цели контракта обрушились на вашу колонию. Защищайтесь.</IsekaiCreatures.Quest.RaidLetterText>
+	<!-- EN: A graveyard up the river has stopped staying buried. Travel to the cemetery, walk in past the broken headstones, and put the bones back down where they belong. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.RisenDead.Desc>Кладбище вверх по реке перестало оставаться погребённым. Отправьтесь на кладбище, войдите мимо сломанных надгробий и положите кости обратно туда, где им место. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.RisenDead.Desc>
+	<!-- EN: The risen dead -->
+	<IsekaiCreatures.Quest.RisenDead.Title>Поднявшиеся мёртвые</IsekaiCreatures.Quest.RisenDead.Title>
+	<!-- EN: {TIER}-Rank Quest: {TITLE} -->
+	<IsekaiCreatures.Quest.SiteLabel>Задание ранга {TIER}: {TITLE}</IsekaiCreatures.Quest.SiteLabel>
+	<!-- EN: Quest site located: {TITLE}. Form a caravan to engage. -->
+	<IsekaiCreatures.Quest.SiteLocatedMessage>Место задания найдено: {TITLE}. Сформируйте караван, чтобы вступить в бой.</IsekaiCreatures.Quest.SiteLocatedMessage>
+	<!-- EN: A tide of slimes has oozed out of the local marshes and is crossing your perimeter. Small problem; small reward. Burn them off before they spread further. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.SlimeInfestation.Desc>Прилив слизней вытек из местных болот и пересекает ваш периметр. Маленькая проблема; маленькая награда. Сожгите их, прежде чем они распространятся дальше. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.SlimeInfestation.Desc>
+	<!-- EN: Slime infestation -->
+	<IsekaiCreatures.Quest.SlimeInfestation.Title>Нашествие слизней</IsekaiCreatures.Quest.SlimeInfestation.Title>
+	<!-- EN: &lt;color=#FFD700&gt;━━━ QUEST FULFILLED ━━━&lt;/color&gt;  The contract is complete. You have eliminated the {TIER}-Rank target.  Rewards Claimed: • {XP} XP &lt;color=#888888&gt;(to each colonist)&lt;/color&gt; • {SILVER} silver {LOOTLINE} &lt;color=#999999&gt;The Guild takes note of your work.&lt;/color&gt;  &lt;color=#666666&gt;— Adventurer's Guild&lt;/color&gt; -->
+	<IsekaiCreatures.Quest.SuccessLetterText>&lt;color=#FFD700&gt;━━━ ЗАДАНИЕ ВЫПОЛНЕНО ━━━&lt;/color&gt;  Контракт завершён. Вы устранили цель ранга {TIER}.  Полученные награды: • {XP} опыта &lt;color=#888888&gt;(каждому колонисту)&lt;/color&gt; • {SILVER} серебра {LOOTLINE} &lt;color=#999999&gt;Гильдия отмечает вашу работу.&lt;/color&gt;  &lt;color=#666666&gt;— Гильдия Искателей Приключений&lt;/color&gt;</IsekaiCreatures.Quest.SuccessLetterText>
+	<!-- EN: A young troll has claimed a bridge in the northern forests and is eating travelers. Trek out to the bridge and dislodge it. It is technically a baby. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.TrollOnTheRoad.Desc>Молодой тролль занял мост в северных лесах и ест путешественников. Отправьтесь к мосту и выбейте его оттуда. Технически это младенец. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.TrollOnTheRoad.Desc>
+	<!-- EN: Troll on the road -->
+	<IsekaiCreatures.Quest.TrollOnTheRoad.Title>Тролль на дороге</IsekaiCreatures.Quest.TrollOnTheRoad.Title>
+	<!-- EN: A lich has emptied every grave within a day's march and turned the host toward your walls. The bones come first and they keep coming; the casters walk in behind them. Put the liches down and the siege falls apart. -->
+	<IsekaiCreatures.Quest.UndeadSiege.Desc>Лич опустошил каждую могилу в дневном переходе и повернул войско к вашим стенам. Кости идут первыми и продолжают идти; заклинатели идут позади них. Уложите личей, и осада развалится.</IsekaiCreatures.Quest.UndeadSiege.Desc>
+	<!-- EN: Undead siege -->
+	<IsekaiCreatures.Quest.UndeadSiege.Title>Осада нежити</IsekaiCreatures.Quest.UndeadSiege.Title>
+	<!-- EN: An upper troll — an elder of its kind — has been blamed for several disappearances in the boreal forests. Track it to its lair and bring it down. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.UpperTrollBounty.Desc>Высшего тролля, старейшину своего рода, обвинили в нескольких исчезновениях в бореальных лесах. Выследите его до логова и свалите. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.UpperTrollBounty.Desc>
+	<!-- EN: Bounty: upper troll -->
+	<IsekaiCreatures.Quest.UpperTrollBounty.Title>Награда: высший тролль</IsekaiCreatures.Quest.UpperTrollBounty.Title>
+	<!-- EN: A valkyrie has descended from the high vaults — alone, lance in hand, intent unreadable. The Guild does not ask why. Every valkyrie killed echoes through the celestial hierarchy and the order does not stay silent forever. Note: completing this quest will count toward the archangel's awareness threshold. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.ValkyrieDescent.Desc>Валькирия спустилась с высоких сводов — одна, с копьём в руке, с нечитаемым намерением. Гильдия не спрашивает почему. Каждая убитая валькирия эхом отзывается в небесной иерархии, и орден не молчит вечно. Примечание: завершение этого задания будет засчитано к порогу осведомлённости архангела. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.ValkyrieDescent.Desc>
+	<!-- EN: Valkyrie Descent -->
+	<IsekaiCreatures.Quest.ValkyrieDescent.Title>Спуск Валькирии</IsekaiCreatures.Quest.ValkyrieDescent.Title>
+	<!-- EN: Fishermen on the swamp-coast stopped coming home. The fog that rolled in three nights ago never lifted — and something the size of a building moves through it, singing in a register that stops a man's heart. The Guild has a name for it now: a second grand beast, a Whale of the Mist, drifting the wetlands far from any help. Marshal everything you have and end it before the fog spreads further. {0}. Reward: {1} silver.  &lt;color=#FF4444&gt;WARNING: The whale drags a thick mist across the ENTIRE region the moment it surfaces — your colonists will fight half-blind, and it strikes in wide crushing zones rather than single blows. Worse, it CALLS: every couple of minutes it draws another Whale of the Mist in from the fog's edge, again and again for as long as the original draws breath. There is only one way to stop the tide — kill the first whale, fast. There will be no second attempt.&lt;/color&gt; -->
+	<IsekaiCreatures.Quest.WhaleOfTheMistHunt.Desc>Рыбаки на болотном побережье перестали возвращаться домой. Туман, пришедший три ночи назад, так и не поднялся — и что-то размером со здание движется сквозь него, напевая в регистре, останавливающем сердце человека. У Гильдии теперь есть для этого имя: второй великий зверь, Кит Туманов, дрейфующий по болотам далеко от всякой помощи. Соберите всё, что у вас есть, и покончите с ним, прежде чем туман распространится дальше. {0}. Награда: {1} серебра.  &lt;color=#FF4444&gt;ВНИМАНИЕ: Кит тянет густой туман на ВЕСЬ регион в момент всплытия — ваши колонисты будут драться полуслепыми, и он бьёт широкими дробящими зонами, а не одиночными ударами. Хуже, он ЗОВЁТ: каждые пару минут он притягивает ещё одного Кита Туманов от края тумана, снова и снова, пока оригинал дышит. Есть только один способ остановить прилив — быстро убить первого кита. Второй попытки не будет.&lt;/color&gt;</IsekaiCreatures.Quest.WhaleOfTheMistHunt.Desc>
+	<!-- EN: The Whale of the Mist -->
+	<IsekaiCreatures.Quest.WhaleOfTheMistHunt.Title>Кит Туманов</IsekaiCreatures.Quest.WhaleOfTheMistHunt.Title>
+	<!-- EN: Six wyverns have been seen circling the same valley — one of each element — and at their head, a true dragon. The matriarch herself has called her brood together. Whatever she's gathering them for, it has nothing to do with leaving. Travel to the valley and break the flight before the dragon decides where to lead it. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.WyvernFlight.Desc>Шесть виверн видели, кружащих над одной долиной — по одной каждой стихии, — а во главе истинный дракон. Сама матриарх созвала выводок. Что бы она ни собирала их ради, это не связано с уходом. Отправьтесь в долину и разбейте стаю, прежде чем дракон решит, куда её вести. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.WyvernFlight.Desc>
+	<!-- EN: The Wyvern Flight -->
+	<IsekaiCreatures.Quest.WyvernFlight.Title>Стая Виверн</IsekaiCreatures.Quest.WyvernFlight.Title>
+	<!-- EN: wyvern -->
+	<IsekaiCreatures.Quest.WyvernGeneric>виверна</IsekaiCreatures.Quest.WyvernGeneric>
+	<!-- EN: wyverns -->
+	<IsekaiCreatures.Quest.WyvernGenericPlural>виверны</IsekaiCreatures.Quest.WyvernGenericPlural>
+	<!-- EN: A wyvern has been seen circling a herder's pasture. A real wyvern, not a drake. Travel to the pasture and put it down before it gets bolder. {0}. Reward: {1} silver. -->
+	<IsekaiCreatures.Quest.WyvernSighting.Desc>Виверну видели, кружащей над пастбищем пастуха. Настоящую виверну, не дрейка. Отправьтесь к пастбищу и уложите её, прежде чем она станет смелее. {0}. Награда: {1} серебра.</IsekaiCreatures.Quest.WyvernSighting.Desc>
+	<!-- EN: Wyvern sighting -->
+	<IsekaiCreatures.Quest.WyvernSighting.Title>Наблюдение виверны</IsekaiCreatures.Quest.WyvernSighting.Title>
+	<!-- EN: Cancel sealing {CREATURE} -->
+	<IsekaiCreatures.Sealing.CancelSealOption>Отменить запечатывание {CREATURE}</IsekaiCreatures.Sealing.CancelSealOption>
+	<!-- EN: {LABEL} (sealed: {CREATURE}) -->
+	<IsekaiCreatures.Sealing.CubeLabelSealed>{LABEL} (запечатано: {CREATURE})</IsekaiCreatures.Sealing.CubeLabelSealed>
+	<!-- EN: no reachable empty sealing cube -->
+	<IsekaiCreatures.Sealing.FailNoEmptyCube>нет достижимого пустого запечатывающего куба</IsekaiCreatures.Sealing.FailNoEmptyCube>
+	<!-- EN: rank too low to seal -->
+	<IsekaiCreatures.Sealing.FailRankTooLow>ранг слишком низок для запечатывания</IsekaiCreatures.Sealing.FailRankTooLow>
+	<!-- EN: Contains: {CREATURE} -->
+	<IsekaiCreatures.Sealing.InspectContains>Содержит: {CREATURE}</IsekaiCreatures.Sealing.InspectContains>
+	<!-- EN: Empty. -->
+	<IsekaiCreatures.Sealing.InspectEmpty>Пусто.</IsekaiCreatures.Sealing.InspectEmpty>
+	<!-- EN: Nothing is sealed inside. -->
+	<IsekaiCreatures.Sealing.NothingSealedInside>Внутри ничего не запечатано.</IsekaiCreatures.Sealing.NothingSealedInside>
+	<!-- EN: Seal broken -->
+	<IsekaiCreatures.Sealing.SealBrokenLetterLabel>Печать сломана</IsekaiCreatures.Sealing.SealBrokenLetterLabel>
+	<!-- EN: The Sealing Cube was destroyed and {CREATURE} broke free. -->
+	<IsekaiCreatures.Sealing.SealBrokenLetterText>Запечатывающий Куб был уничтожен, и {CREATURE} вырвалось.</IsekaiCreatures.Sealing.SealBrokenLetterText>
+	<!-- EN: Seal {CREATURE} in cube -->
+	<IsekaiCreatures.Sealing.SealOption>Запечатать {CREATURE} в куб</IsekaiCreatures.Sealing.SealOption>
+	<!-- EN: Seal {CREATURE} (rank too low — needs higher than {RANK}) -->
+	<IsekaiCreatures.Sealing.SealOptionRankTooLow>Запечатать {CREATURE} (ранг слишком низок — нужен выше {RANK})</IsekaiCreatures.Sealing.SealOptionRankTooLow>
+	<!-- EN: {CREATURE} was sealed into a cube by {PAWN}. -->
+	<IsekaiCreatures.Sealing.SealedMessage>{CREATURE} был запечатан в куб {PAWN}.</IsekaiCreatures.Sealing.SealedMessage>
+	<!-- EN: Isekai rank {RANK}: x{FACTOR} -->
+	<IsekaiCreatures.Stat.RankWorkSpeed>Ранг исекай {RANK}: x{FACTOR}</IsekaiCreatures.Stat.RankWorkSpeed>
+	<!-- EN: Cancel taming {BEAST} -->
+	<IsekaiCreatures.Taming.CancelTameOption>Отменить укрощение {BEAST}</IsekaiCreatures.Taming.CancelTameOption>
+	<!-- EN: needs {COUNT} meat -->
+	<IsekaiCreatures.Taming.JobFailNeedsMeat>нужно {COUNT} мяса</IsekaiCreatures.Taming.JobFailNeedsMeat>
+	<!-- EN: requires Lord of the Wild -->
+	<IsekaiCreatures.Taming.JobFailRequiresLordOfTheWild>требуется Владыка Дикой Природы</IsekaiCreatures.Taming.JobFailRequiresLordOfTheWild>
+	<!-- EN: {BEAST}: no reachable mana core to absorb. -->
+	<IsekaiCreatures.Taming.NoReachableManaCore>{BEAST}: нет достижимого ядра маны для поглощения.</IsekaiCreatures.Taming.NoReachableManaCore>
+	<!-- EN: {BEAST}: not enough meat to finish the tame. -->
+	<IsekaiCreatures.Taming.NotEnoughMeatMessage>{BEAST}: недостаточно мяса, чтобы завершить укрощение.</IsekaiCreatures.Taming.NotEnoughMeatMessage>
+	<!-- EN: Taming: not enough meat to finish the tame. -->
+	<IsekaiCreatures.Taming.NotEnoughMeatMessageGeneric>Укрощение: недостаточно мяса, чтобы завершить укрощение.</IsekaiCreatures.Taming.NotEnoughMeatMessageGeneric>
+	<!-- EN: Tame {BEAST} ({COUNT} meat) -->
+	<IsekaiCreatures.Taming.TameOption>Укротить {BEAST} ({COUNT} мяса)</IsekaiCreatures.Taming.TameOption>
+	<!-- EN: Cannot tame {BEAST} (Nation-rank creatures can never be captured) -->
+	<IsekaiCreatures.Taming.TameOptionNationBarred>Нельзя укротить {BEAST} (существ ранга Nation никогда нельзя захватить)</IsekaiCreatures.Taming.TameOptionNationBarred>
+	<!-- EN: Tame {BEAST} (requires Lord of the Wild) -->
+	<IsekaiCreatures.Taming.TameOptionRequiresLordOfTheWild>Укротить {BEAST} (требуется Владыка Дикой Природы)</IsekaiCreatures.Taming.TameOptionRequiresLordOfTheWild>
+	<!-- EN: Cannot tame {BEAST} (use a Sealing Cube) -->
+	<IsekaiCreatures.Taming.TameOptionUseCube>Нельзя укротить {BEAST} (используйте Запечатывающий Куб)</IsekaiCreatures.Taming.TameOptionUseCube>
+	<!-- EN: {BEAST} has been tamed by a handler -->
+	<IsekaiCreatures.Taming.TamedByHandlerMessage>{BEAST} укрощён дрессировщиком</IsekaiCreatures.Taming.TamedByHandlerMessage>
+	<!-- EN: {BEAST} has been tamed by {TAMER} -->
+	<IsekaiCreatures.Taming.TamedMessage>{BEAST} укрощён {TAMER}</IsekaiCreatures.Taming.TamedMessage>
+</LanguageData>
