@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Missing materials: {0} -->
+	<VFEM.MissingMaterials>Не хватает материалов: {0}</VFEM.MissingMaterials>
+	<!-- EN: Activate shield field -->
+	<VFEP.ActivateShield>Активировать поле щитов</VFEP.ActivateShield>
+	<!-- EN: Click to activate the shield field. It has 10 seconds of active mode and then 90 seconds cooldown. -->
+	<VFEP.ActivateShieldDesc>Щёлкните, чтобы активировать поле щитов. Оно активно 10 секунд, затем следует 90 секунд перезарядки.</VFEP.ActivateShieldDesc>
+	<!-- EN: Armor frame: -->
+	<VFEP.ArmorFrame>Рама брони:</VFEP.ArmorFrame>
+	<!-- EN: Cancel -->
+	<VFEP.Cancel>Отмена</VFEP.Cancel>
+	<!-- EN: Children cannot use this. -->
+	<VFEP.ChildrenCannotUseThis>Дети не могут этим пользоваться.</VFEP.ChildrenCannotUseThis>
+	<!-- EN: Select Your Curses -->
+	<VFEP.ChooseCurses>Выберите проклятия</VFEP.ChooseCurses>
+	<!-- EN: The more curses you select, the more pawns your storyteller will allow you to have, and the rarer big threat events will be. -->
+	<VFEP.ChooseCurses.Desc>Чем больше проклятий вы выберите, тем больше пешек позволит вам иметь рассказчик и тем реже будут крупные угрозы.</VFEP.ChooseCurses.Desc>
+	<!-- EN: Crafter: -->
+	<VFEP.Crafter>Крафтер:</VFEP.Crafter>
+	<!-- EN: Days between Big Threats: {0} -->
+	<VFEP.DaysBigThreats>Дней между крупными угрозами: {0}</VFEP.DaysBigThreats>
+	<!-- EN: Fire a long range spidermine that will automatically run towards the nearest enemy, detonating as soon as it reaches them. -->
+	<VFEP.DeploySpidermineDesc>Запустить дальнобойную мину-паук, которая автоматически побежит к ближайшему врагу и детонирует, как только доберётся до него.</VFEP.DeploySpidermineDesc>
+	<!-- EN: Deploy small, combat-ready drones from the docking port in the back. These drones can be controlled to provide firing support, but will self-detonate after 60 seconds. -->
+	<VFEP.DeployWarDrone>Развернуть небольшие готовые к бою дроны из стыковочного порта сзади. Этими дронами можно управлять для огневой поддержки, но они самодетонируют через 60 секунд.</VFEP.DeployWarDrone>
+	<!-- EN: Desired population max: {0} -->
+	<VFEP.DesiredPopMax>Желаемый максимум населения: {0}</VFEP.DesiredPopMax>
+	<!-- EN: (Warning: {PAWN_nameDef} is not capable of violence, it will make {PAWN_objective} useless.) -->
+	<VFEP.EntombInIncapableOfViolenceWarning>(Внимание: {PAWN_nameDef} не способен к насилию, это сделает {PAWN_objective} бесполезным.)</VFEP.EntombInIncapableOfViolenceWarning>
+	<!-- EN: Will explode in -->
+	<VFEP.ExplodeIn>Взорвётся через</VFEP.ExplodeIn>
+	<!-- EN: Helmet: -->
+	<VFEP.Helmet>Шлем:</VFEP.Helmet>
+	<!-- EN: {PAWN_nameDef} have arrived. -->
+	<VFEP.MessagePawnArrived>{PAWN_nameDef} прибыли.</VFEP.MessagePawnArrived>
+	<!-- EN: Research warcaskets to learn how to use the foundry. -->
+	<VFEP.NoWarcaskets>Исследуйте боевые машины, чтобы научиться пользоваться литейным цехом.</VFEP.NoWarcaskets>
+	<!-- EN: Not enough chemfuel for power jump. -->
+	<VFEP.NotEnoughFuel>Недостаточно химтоплива для мощного прыжка.</VFEP.NotEnoughFuel>
+	<!-- EN: Occupied -->
+	<VFEP.Occupied>Занято</VFEP.Occupied>
+	<!-- EN: Requires warcasket -->
+	<VFEP.RequiresWarcasket>Требуется боевая машина</VFEP.RequiresWarcasket>
+	<!-- EN: Research more warcasket technology to unlock more armor pieces. -->
+	<VFEP.ResearchText>Исследуйте больше технологий боевых машин, чтобы открыть больше деталей брони.</VFEP.ResearchText>
+	<!-- EN: Resource Cost: -->
+	<VFEP.ResourceCost>Стоимость ресурсов:</VFEP.ResourceCost>
+	<!-- EN: Shoulderpads: -->
+	<VFEP.Shoulderpads>Наплечники:</VFEP.Shoulderpads>
+	<!-- EN: Siege mode off -->
+	<VFEP.SiegeModeOff>Осадный режим выключен</VFEP.SiegeModeOff>
+	<!-- EN: Siege mode on -->
+	<VFEP.SiegeModeOn>Осадный режим включён</VFEP.SiegeModeOn>
+	<!-- EN: Total Cost: -->
+	<VFEP.TotalCost>Общая стоимость:</VFEP.TotalCost>
+	<!-- EN: Warcasket cannot be removed -->
+	<VFEP.WarcasketCannotBeRemoved>Боевую машину нельзя снять</VFEP.WarcasketCannotBeRemoved>
+	<!-- EN: Warcasket Customization -->
+	<VFEP.WarcasketCustom>Настройка боевых машин</VFEP.WarcasketCustom>
+	<!-- EN: When you press Accept, a crafter you’ve chosen will bring the resources onto the frame and begin assembling a warcasket. The speed of the assembly depends on the crafting skill of your crafter. Once the process is completed, a warcasket will leave the platform. Be careful, as the pawn on the platform can still die of hunger when on the platform - you should prioritize the warcasket assembly over other tasks. -->
+	<VFEP.WarcasketText>Когда вы нажмёте «Принять», выбранный вами крафтер принесёт ресурсы на раму и начнёт собирать боевую машину. Скорость сборки зависит от навыка крафта вашего крафтера. После завершения процесса боевая машина покинет платформу. Будьте осторожны, пешка на платформе всё ещё может умереть от голода на платформе — вам следует отдать приоритет сборку боевой машины над другими задачами.</VFEP.WarcasketText>
+	<!-- EN: Work Amount: -->
+	<VFEP.WorkAmount>Объём работы:</VFEP.WorkAmount>
+	<!-- EN: Producing rum from bodily fluids in -->
+	<VFEP_NextSpawnedRumIn>Производство рома из жидкостей организма через</VFEP_NextSpawnedRumIn>
+	<!-- EN: Cannot entomb in warcasket: {0} -->
+	<VFEPirates.CannotEntomb>Нельзя запечатать в боевую машину: {0}</VFEPirates.CannotEntomb>
+	<!-- EN: Entomb in warcasket -->
+	<VFEPirates.EntombInWarcasket>Запечатать в боевую машину</VFEPirates.EntombInWarcasket>
+	<!-- EN: Entombing a colonist in warcasket is permanent operation that cannot be reversed without painful consequences. -->
+	<VFEPirates.EntombingWarning>Запечатывание колониста в боевую машину — необратимая операция, которую нельзя отменить без болезненных последствий.</VFEPirates.EntombingWarning>
+</LanguageData>

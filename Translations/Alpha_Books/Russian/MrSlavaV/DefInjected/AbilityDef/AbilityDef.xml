@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: {INITIATOR_labelShort} failed to convert {RECIPIENT_labelShort}. {RECIPIENT_labelShort} was upset by the attempt, but {RECIPIENT_possessive} certainty fell from {CERTAINTYBEFORE} to {CERTAINTYAFTER}. -->
+	<ABooks_Convert_Charges.comps.CompAbilityEffect_Convert.failMessage>{INITIATOR_labelShort} не удалось обратить {RECIPIENT_labelShort}. {RECIPIENT_labelShort} был(а) расстроен(а) этой попыткой, но уверенность {RECIPIENT_possessive} упала с {CERTAINTYBEFORE} до {CERTAINTYAFTER}.</ABooks_Convert_Charges.comps.CompAbilityEffect_Convert.failMessage>
+	<!-- EN: {INITIATOR_labelShort} has converted {RECIPIENT_labelShort} to {IDEO}. -->
+	<ABooks_Convert_Charges.comps.CompAbilityEffect_Convert.successMessage>{INITIATOR_labelShort} обратил(а) {RECIPIENT_labelShort} в {IDEO}.</ABooks_Convert_Charges.comps.CompAbilityEffect_Convert.successMessage>
+	<!-- EN: Attempt to convert someone to the speaker's ideoligion. This will reduce the target's certainty in their own beliefs. The certainty reduction depends on the speaker's negotiation ability.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_Convert_Charges.description>Попытайтесь обратить кого-нибудь в идеологию говорящего. Это снизит уверенность цели в собственных убеждениях. Снижение уверенности зависит от навыка переговоров говорящего.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_Convert_Charges.description>
+	<!-- EN: convert -->
+	<ABooks_Convert_Charges.label>обратить</ABooks_Convert_Charges.label>
+	<!-- EN: Releases a cloud of mechanites that grows plants to maturity in a given radius.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_Cornucopia_Charges.description>Выпускает облако механоитов, которое выращивает растения до зрелости в заданном радиусе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_Cornucopia_Charges.description>
+	<!-- EN: cornucopia -->
+	<ABooks_Cornucopia_Charges.label>рог изобилия</ABooks_Cornucopia_Charges.label>
+	<!-- EN: Spray acid over a short distance at high velocity.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_CorrosiveSpray_Charges.description>Распылите кислоту на небольшое расстояние с высокой скоростью.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_CorrosiveSpray_Charges.description>
+	<!-- EN: corrosive spray -->
+	<ABooks_CorrosiveSpray_Charges.label>коррозийное распыление</ABooks_CorrosiveSpray_Charges.label>
+	<!-- EN: Emit a burst of burning fuel in all directions to form puddles of ignited liquid on the ground.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_FireBurst_Charges.description>Выпустите во все стороны всплеск горящего топлива, образующий лужи воспламенённой жидкости на земле.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_FireBurst_Charges.description>
+	<!-- EN: fire burst -->
+	<ABooks_FireBurst_Charges.label>огненный всплеск</ABooks_FireBurst_Charges.label>
+	<!-- EN: Spit a stream of sticky, flammable bile from the mouth. The bile can ignite anything or anyone it hits, and also form flaming pools on the ground.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_FireSpew_Charges.description>Выплюньте поток липкой горючей желчи изо рта. Желчь может поджечь всё или всех, во что попадёт, а также образовывать горящие лужи на земле.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_FireSpew_Charges.description>
+	<!-- EN: fire spew -->
+	<ABooks_FireSpew_Charges.label>огненное извержение</ABooks_FireSpew_Charges.label>
+	<!-- EN: Spew flammable bile that ignites immediately in contact with oxygen, creating a dangerous conflagration that will set everything on its path on fire.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_GreaterFireSpew_Charges.description>Выплёвывайте горючую желчь, которая мгновенно воспламеняется при контакте с кислородом, создавая опасное возгорание, которое подожжёт всё на своём пути.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_GreaterFireSpew_Charges.description>
+	<!-- EN: greater fire spew -->
+	<ABooks_GreaterFireSpew_Charges.label>великое огненное извержение</ABooks_GreaterFireSpew_Charges.label>
+	<!-- EN: Release metalblood serum into the bloodstream, reducing incoming damage for a short period of time.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_MetalbloodInjection_Charges.description>Введите сыворотку металлокрови в кровоток, что на короткое время снизит получаемый урон.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_MetalbloodInjection_Charges.description>
+	<!-- EN: metalblood injection -->
+	<ABooks_MetalbloodInjection_Charges.label>инъекция металлокрови</ABooks_MetalbloodInjection_Charges.label>
+	<!-- EN: Use dark psychic power to induce chaotic reconfiguration of flesh. This kills a flesh creature in seconds and converts its body into a pile of twisted flesh.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_PsychicSlaughter_Charges.description>Используйте тёмную психическую силу, чтобы вызвать хаотичную перестройку плоти. Это убивает плотевое существо за секунды и превращает его тело в груду скрученной плоти.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_PsychicSlaughter_Charges.description>
+	<!-- EN: psychic slaughter -->
+	<ABooks_PsychicSlaughter_Charges.label>психическая бойня</ABooks_PsychicSlaughter_Charges.label>
+	<!-- EN: Release a cloud of dust-like substance that will settle on nearby corpses and raise them as shamblers. The shamblers will only attack your enemies. Deadlife dust is made of nano-scale archites that penetrate and reanimate dead tissue at the cellular level.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_ReleaseDeadlifeDust_Charges.description>Выпустите облако пылевидного вещества, которое осядет на ближайших трупах и поднимет их как ходячих мертвецов. Ходячие мертвецы будут атаковать только ваших врагов. Пыль мёртвой жизни состоит из наноуровневых архитов, которые проникают в мёртвые ткани на клеточном уровне и оживляют их.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_ReleaseDeadlifeDust_Charges.description>
+	<!-- EN: release deadlife dust -->
+	<ABooks_ReleaseDeadlifeDust_Charges.label>выпустить пыль мёртвой жизни</ABooks_ReleaseDeadlifeDust_Charges.label>
+	<!-- EN: release deadlife dust -->
+	<ABooks_ReleaseDeadlifeDust_Charges.verbProperties.label>выпустить пыль мёртвой жизни</ABooks_ReleaseDeadlifeDust_Charges.verbProperties.label>
+	<!-- EN: Induce a dark archotech to reconfigure a corpse into a horrendous fleshbeast. The fleshbeast will be hostile to all humans, including the one who created it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_ShapeFlesh_Charges.description>Прикажите тёмному архотеху перестроить труп в ужасающего плотезверя. Плотезверь будет враждебен ко всем людям, включая создателя.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_ShapeFlesh_Charges.description>
+	<!-- EN: shape flesh -->
+	<ABooks_ShapeFlesh_Charges.label>изменение плоти</ABooks_ShapeFlesh_Charges.label>
+	<!-- EN: Inspire nearby colonists with sharp military strategies. The effect remains attached to the caster for 24 hours.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_SharpshooterCommand_Charges.description>Вдохновляйте находящихся рядом колонистов острыми военными стратегиями. Эффект действует на заклинателя 24 часа.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_SharpshooterCommand_Charges.description>
+	<!-- EN: sharpshooter command -->
+	<ABooks_SharpshooterCommand_Charges.label>команда снайпера</ABooks_SharpshooterCommand_Charges.label>
+	<!-- EN: Must target steel, steel slag chunks, steel buildings, or steel items. -->
+	<ABooks_TransmuteSteel_Charges.comps.CompAbilityEffect_Transmute.failedMessage>Цель должна быть сталью, глыбами стального шлака, стальными зданиями или стальными предметами.</ABooks_TransmuteSteel_Charges.comps.CompAbilityEffect_Transmute.failedMessage>
+	<!-- EN: Reconfigure steel at the atomic level, turning it into a random valuable material. Can target a stack of steel or a steel slag chunk.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_TransmuteSteel_Charges.description>Перестройте сталь на атомном уровне, превратив её в случайный ценный материал. Можно применить к стопке стали или глыбе стального шлака.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_TransmuteSteel_Charges.description>
+	<!-- EN: transmute steel -->
+	<ABooks_TransmuteSteel_Charges.label>превращение стали</ABooks_TransmuteSteel_Charges.label>
+	<!-- EN: Use dark psychic influence to heal someone. The process will stop bleeding, restore blood loss, and can even heal significant injuries. However, it may also have unexpected side effects.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_UnnaturalHealing_Charges.description>Используйте тёмное психическое влияние, чтобы исцелить кого-нибудь. Процедура остановит кровотечение, восполнит кровопотерю и даже может вылечить серьёзные травмы. Однако могут возникнуть неожиданные побочные эффекты.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_UnnaturalHealing_Charges.description>
+	<!-- EN: unnatural healing -->
+	<ABooks_UnnaturalHealing_Charges.label>неестественное исцеление</ABooks_UnnaturalHealing_Charges.label>
+	<!-- EN: Psychically induce terrifying hallucinations, causing a person to flee in terror.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt; -->
+	<ABooks_VoidTerror_Charges.description>Психически внушите ужасающие галлюцинации, заставив человека бежать в страхе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Books&lt;/color&gt;&lt;/i&gt;</ABooks_VoidTerror_Charges.description>
+	<!-- EN: void terror -->
+	<ABooks_VoidTerror_Charges.label>террор пустоты</ABooks_VoidTerror_Charges.label>
+</LanguageData>

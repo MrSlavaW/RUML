@@ -1,0 +1,1005 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Pawn Editor -->
+	<PawnEditor>Редактор пешек</PawnEditor>
+	<!-- EN: Ability -->
+	<PawnEditor.Ability>Способность</PawnEditor.Ability>
+	<!-- EN: {0} is already known by this pawn. -->
+	<PawnEditor.AbilityAlreadyKnown>{0} уже известен этой пешке.</PawnEditor.AbilityAlreadyKnown>
+	<!-- EN: Add special pawn -->
+	<PawnEditor.Add.Backer>Добавить особую пешку</PawnEditor.Add.Backer>
+	<!-- EN: Add pawn from other save -->
+	<PawnEditor.Add.OtherSave>Добавить пешку из другого сохранения</PawnEditor.Add.OtherSave>
+	<!-- EN: Add pawn from PawnKindDef -->
+	<PawnEditor.Add.PawnKind>Добавить пешку из PawnKindDef</PawnEditor.Add.PawnKind>
+	<!-- EN: Add random {0} ({1} points) -->
+	<PawnEditor.Add.Random>Добавить случайную пешку {0} ({1} очков)</PawnEditor.Add.Random>
+	<!-- EN: Add saved {0} -->
+	<PawnEditor.Add.Saved>Добавить сохранённую пешку {0}</PawnEditor.Add.Saved>
+	<!-- EN: Add saved {0} (stable clone) -->
+	<PawnEditor.Add.SavedStable>Добавить сохранённую пешку {0} (стабильный клон)</PawnEditor.Add.SavedStable>
+	<!-- EN: Add apparel -->
+	<PawnEditor.AddApparel>Добавить одежду</PawnEditor.AddApparel>
+	<!-- EN: Add aspiration -->
+	<PawnEditor.AddAspiration>Добавить стремление</PawnEditor.AddAspiration>
+	<!-- EN: Add colonist -->
+	<PawnEditor.AddColonist>Добавить колониста</PawnEditor.AddColonist>
+	<!-- EN: Add hediff -->
+	<PawnEditor.AddHediff>Добавить болезнь</PawnEditor.AddHediff>
+	<!-- EN: Add item -->
+	<PawnEditor.AddItem>Добавить предмет</PawnEditor.AddItem>
+	<!-- EN: Add melee -->
+	<PawnEditor.AddMelee>Добавить ближнее оружие</PawnEditor.AddMelee>
+	<!-- EN: {0} is a psycast that needs a psylink. Would you like to add one? -->
+	<PawnEditor.AddPsylink>{0} — пси-способность, которой нужна пси-линк. Добавить её?</PawnEditor.AddPsylink>
+	<!-- EN: Add ranged -->
+	<PawnEditor.AddRanged>Добавить дальнобойное оружие</PawnEditor.AddRanged>
+	<!-- EN: Add relation -->
+	<PawnEditor.AddRelation>Добавить связь</PawnEditor.AddRelation>
+	<!-- EN: Add {0} anyway? -->
+	<PawnEditor.AddThoughNullified>Добавить {0} всё равно?</PawnEditor.AddThoughNullified>
+	<!-- EN: Add thought -->
+	<PawnEditor.AddThought>Добавить мысль</PawnEditor.AddThought>
+	<!-- EN: Additional info -->
+	<PawnEditor.AdditionalInfo>Дополнительная информация</PawnEditor.AdditionalInfo>
+	<!-- EN: backstory - adulthood only -->
+	<PawnEditor.AdulthoodBackstory>предыстория — только взрослая жизнь</PawnEditor.AdulthoodBackstory>
+	<!-- EN: No adulthood backstory yet. RimWorld only gives one to pawns generated at {0} or older, so younger adults have a childhood only. Click to pick one if you want. -->
+	<PawnEditor.AdulthoodNoneDesc>Взрослой предыстории пока нет. RimWorld выдаёт её только пешкам, сгенерированным в возрасте от {0}, поэтому у более молодых взрослых есть только детская. Щёлкните, чтобы выбрать её при желании.</PawnEditor.AdulthoodNoneDesc>
+	<!-- EN: Age -->
+	<PawnEditor.Age>Возраст</PawnEditor.Age>
+	<!-- EN: All -->
+	<PawnEditor.All>Все</PawnEditor.All>
+	<!-- EN: all - faction's usual xenotype -->
+	<PawnEditor.AllFactionXenotype>все — обычный ксенотип фракции</PawnEditor.AllFactionXenotype>
+	<!-- EN: all - including faction -->
+	<PawnEditor.AllIncludingFaction>все — включая фракцию</PawnEditor.AllIncludingFaction>
+	<!-- EN: all - keep xenotype -->
+	<PawnEditor.AllKeepXenotype>все — сохранить ксенотип</PawnEditor.AllKeepXenotype>
+	<!-- EN: Allow illegal placements -->
+	<PawnEditor.AllowIllegalPlacements>Разрешать нелегальные размещения</PawnEditor.AllowIllegalPlacements>
+	<!-- EN: Off by default: adding a prosthetic clears the target part first, like vanilla surgery, and a module refuses to go anywhere without a modular part to slot into. Turn this on to stack implants and place pieces wherever you want. Expect odd results. -->
+	<PawnEditor.AllowIllegalPlacements.Desc>По умолчанию отключено: добавление протеза сначала очищает целевую часть, как при стандартной операции, а модуль отказывается устанавливаться без модульной части. Включите это, чтобы ставить импланты стопкой и размещать детали где угодно. Ожидайте странных результатов.</PawnEditor.AllowIllegalPlacements.Desc>
+	<!-- EN: Allow polygamy on load -->
+	<PawnEditor.AllowPolygamyOnLoad>Разрешать полигамию при загрузке</PawnEditor.AllowPolygamyOnLoad>
+	<!-- EN: When loading or cloning a pawn whose spouse, lover or fiance already has a partner, keep the relation instead of dropping it. Off by default so it never forces polygamy against a monogamous ideology. -->
+	<PawnEditor.AllowPolygamyOnLoad.Desc>При загрузке или клонировании пешки, чей супруг, любовник или жених уже имеет партнёра, сохранять связь вместо её сброса. По умолчанию отключено, чтобы никогда не навязывать полигамию моногамной идеологии.</PawnEditor.AllowPolygamyOnLoad.Desc>
+	<!-- EN: This pawn already has the {0} {1}. -->
+	<PawnEditor.AlreadyHas>У этой пешки уже есть {0} {1}.</PawnEditor.AlreadyHas>
+	<!-- EN: UI animations -->
+	<PawnEditor.Animations>Анимации интерфейса</PawnEditor.Animations>
+	<!-- EN: Bars glide to new values instead of jumping. Turn off for slower PCs or if you prefer no motion. -->
+	<PawnEditor.Animations.Desc>Полосы плавно перемещаются к новым значениям вместо скачков. Отключите для слабых компьютеров или если предпочитаете без движения.</PawnEditor.Animations.Desc>
+	<!-- EN: {0} applied without {1} genes from mods that aren't loaded: {2} -->
+	<PawnEditor.AppliedWithMissingGenes>{0} применён без генов ({1}) из незагруженных модов: {2}</PawnEditor.AppliedWithMissingGenes>
+	<!-- EN: Apply -->
+	<PawnEditor.Apply>Применить</PawnEditor.Apply>
+	<!-- EN: {0} is already assigned to this pawn -->
+	<PawnEditor.AspirationAlreadyAssigned>{0} уже назначено этой пешке</PawnEditor.AspirationAlreadyAssigned>
+	<!-- EN: Completed -->
+	<PawnEditor.AspirationCompleted>Выполнено</PawnEditor.AspirationCompleted>
+	<!-- EN: Not valid for this pawn -->
+	<PawnEditor.AspirationNotValid>Не подходит для этой пешки</PawnEditor.AspirationNotValid>
+	<!-- EN: Pending -->
+	<PawnEditor.AspirationPending>Ожидает</PawnEditor.AspirationPending>
+	<!-- EN: Aspirations -->
+	<PawnEditor.Aspirations>Стремления</PawnEditor.Aspirations>
+	<!-- EN: Backstory slot -->
+	<PawnEditor.BackstorySlot>Слот предыстории</PawnEditor.BackstorySlot>
+	<!-- EN: Select which type of backstories should be shown (adulthood/childhood). -->
+	<PawnEditor.BackstorySlotDesc>Выбрать, какой тип предысторий показывать (взрослая/детская).</PawnEditor.BackstorySlotDesc>
+	<!-- EN: Backstory category -->
+	<PawnEditor.BackstoryType>Категория предыстории</PawnEditor.BackstoryType>
+	<!-- EN: Select which categories of backstories should be shown. -->
+	<PawnEditor.BackstoryTypeDesc>Выбрать, какие категории предысторий показывать.</PawnEditor.BackstoryTypeDesc>
+	<!-- EN: Basic -->
+	<PawnEditor.Basic>Основное</PawnEditor.Basic>
+	<!-- EN: Beard -->
+	<PawnEditor.Beard>Борода</PawnEditor.Beard>
+	<!-- EN: Biological -->
+	<PawnEditor.Biological>Биологический</PawnEditor.Biological>
+	<!-- EN: {0}: {1} gene(s) differ from the blueprint. The log lists them. -->
+	<PawnEditor.BlueprintGenesDiffer>{0}: генов ({1}), отличающихся от чертежа. Они перечислены в журнале.</PawnEditor.BlueprintGenesDiffer>
+	<!-- EN: {0}: {1} health entries from the blueprint could not be loaded. The log lists them. -->
+	<PawnEditor.BlueprintHediffsMissing>{0}: не удалось загрузить записи здоровья из чертежа: {1}. Они перечислены в журнале.</PawnEditor.BlueprintHediffsMissing>
+	<!-- EN: {0} is a module: it needs a modular prosthetic to be installed into. Install one (a modular arm, leg, eye and so on) first, then add the module to that part. -->
+	<PawnEditor.BmModuleNeedsHost>{0} — модуль: ему нужен модульный протез для установки. Сначала установите его (модульную руку, ногу, глаз и т. д.), затем добавьте модуль к этой части.</PawnEditor.BmModuleNeedsHost>
+	<!-- EN: {0} goes into a modular {1}. This pawn doesn't have one installed there yet, so install the modular part first and then add the module to it. -->
+	<PawnEditor.BmModuleNeedsPart>{0} устанавливается в модульную часть {1}. У этой пешки такой части там ещё нет, поэтому сначала установите модульную часть, а затем добавьте модуль.</PawnEditor.BmModuleNeedsPart>
+	<!-- EN: Body -->
+	<PawnEditor.Body>Тело</PawnEditor.Body>
+	<!-- EN: Body hair -->
+	<PawnEditor.BodyHair>Волосы на теле</PawnEditor.BodyHair>
+	<!-- EN: No body hair style fits this pawn here: a gene, an android body or its body type rules them out. -->
+	<PawnEditor.BodyHairNoneUsable>Здесь нет подходящего стиля волос на теле для этой пешки: ген, тело андроида или тип телосложения исключают их.</PawnEditor.BodyHairNoneUsable>
+	<!-- EN: Body part -->
+	<PawnEditor.BodyPart>Часть тела</PawnEditor.BodyPart>
+	<!-- EN: Body type -->
+	<PawnEditor.BodyType>Тип телосложения</PawnEditor.BodyType>
+	<!-- EN: Bonded -->
+	<PawnEditor.Bonded>Привязана</PawnEditor.Bonded>
+	<!-- EN: Cancel breakdown -->
+	<PawnEditor.CancelBreakdown>Отменить поломку</PawnEditor.CancelBreakdown>
+	<!-- EN: {0} can't get the thought {1}. -->
+	<PawnEditor.CannotGetThought>Пешка {0} не может получить мысль {1}.</PawnEditor.CannotGetThought>
+	<!-- EN: categories -->
+	<PawnEditor.Categories>категории</PawnEditor.Categories>
+	<!-- EN: Category -->
+	<PawnEditor.Category>Категория</PawnEditor.Category>
+	<!-- EN: Change... -->
+	<PawnEditor.Change>Изменить...</PawnEditor.Change>
+	<!-- EN: Pawn editor -->
+	<PawnEditor.CharacterEditor>Редактор пешек</PawnEditor.CharacterEditor>
+	<!-- EN: backstory - childhood only -->
+	<PawnEditor.ChildhoodBackstory>предыстория — только детство</PawnEditor.ChildhoodBackstory>
+	<!-- EN: Choose -->
+	<PawnEditor.Choose>Выбрать</PawnEditor.Choose>
+	<!-- EN: Choose category -->
+	<PawnEditor.ChooseCategory>Выбрать категорию</PawnEditor.ChooseCategory>
+	<!-- EN: Choose source mod -->
+	<PawnEditor.ChooseSource>Выбрать исходный мод</PawnEditor.ChooseSource>
+	<!-- EN: Chronological -->
+	<PawnEditor.Chronological>Хронологический</PawnEditor.Chronological>
+	<!-- EN: Click for faction overview -->
+	<PawnEditor.ClickFactionOverview>Щёлкните для обзора фракции</PawnEditor.ClickFactionOverview>
+	<!-- EN: Click to mark as completed -->
+	<PawnEditor.ClickToComplete>Щёлкните, чтобы отметить как выполненное</PawnEditor.ClickToComplete>
+	<!-- EN: Click to view infocard -->
+	<PawnEditor.ClickToOpen>Щёлкните для просмотра карточки</PawnEditor.ClickToOpen>
+	<!-- EN: Click to mark as incomplete -->
+	<PawnEditor.ClickToUncomplete>Щёлкните, чтобы отметить как невыполненное</PawnEditor.ClickToUncomplete>
+	<!-- EN: colony -->
+	<PawnEditor.Colony>колония</PawnEditor.Colony>
+	<!-- EN: {0}  ({1} pawns, {2}) -->
+	<PawnEditor.ColonyEntryLabel>{0}  ({1} пешек, {2})</PawnEditor.ColonyEntryLabel>
+	<!-- EN: Load as new (clones) -->
+	<PawnEditor.ColonyLoadNew>Загрузить как новую (клоны)</PawnEditor.ColonyLoadNew>
+	<!-- EN: Replace matching pawns (by ID) -->
+	<PawnEditor.ColonyLoadReplace>Заменить совпадающих пешек (по ID)</PawnEditor.ColonyLoadReplace>
+	<!-- EN: Merge (keep other categories) -->
+	<PawnEditor.ColonyMerge>Объединить (сохранить другие категории)</PawnEditor.ColonyMerge>
+	<!-- EN: Overwrite everything -->
+	<PawnEditor.ColonyOverwriteAll>Перезаписать всё</PawnEditor.ColonyOverwriteAll>
+	<!-- EN: Only colonists, animals and mechs currently on this map are saved. Anyone away from the map (caravans, travelers) is not included. -->
+	<PawnEditor.ColonySaveScopeNote>Сохраняются только колонисты, животные и механоиды, находящиеся сейчас на этой карте. Те, кто в пути (караваны, путешественники), не включаются.</PawnEditor.ColonySaveScopeNote>
+	<!-- EN: Complete all -->
+	<PawnEditor.CompleteAllAspirations>Выполнить все</PawnEditor.CompleteAllAspirations>
+	<!-- EN: Condition -->
+	<PawnEditor.Condition>Состояние</PawnEditor.Condition>
+	<!-- EN: Copy gear -->
+	<PawnEditor.CopyGear>Скопировать снаряжение</PawnEditor.CopyGear>
+	<!-- EN: Copy this pawn's traits, to paste them onto another pawn. Traits from genes and Isekai ranks are not copied. The full result of a paste is also written to the log. -->
+	<PawnEditor.CopyTraits.Tip>Скопировать черты этой пешки, чтобы вставить их другой пешке. Черты от генов и рангов Isekai не копируются. Полный результат вставки также записывается в журнал.</PawnEditor.CopyTraits.Tip>
+	<!-- EN: Cosmetic genes -->
+	<PawnEditor.CosmeticGenes>Косметические гены</PawnEditor.CosmeticGenes>
+	<!-- EN: Count NPC pawns in points -->
+	<PawnEditor.CountNPCs>Учитывать пешек NPC в очках</PawnEditor.CountNPCs>
+	<!-- EN: If enabled, then NPC pawns will also impact your point limit. -->
+	<PawnEditor.CountNPCs.Desc>Если включено, пешки NPC также будут влиять на ваш лимит очков.</PawnEditor.CountNPCs.Desc>
+	<!-- EN: Custom xenotypes -->
+	<PawnEditor.CustomXenotypes>Пользовательские ксенотипы</PawnEditor.CustomXenotypes>
+	<!-- EN: Customize face -->
+	<PawnEditor.CustomizeFace>Настроить лицо</PawnEditor.CustomizeFace>
+	<!-- EN: Default color -->
+	<PawnEditor.DefaultColor>Цвет по умолчанию</PawnEditor.DefaultColor>
+	<!-- EN: - Remove adulthood backstory ({0}) -->
+	<PawnEditor.DevStage.WarnAdulthood>— Убрать взрослую предысторию ({0})</PawnEditor.DevStage.WarnAdulthood>
+	<!-- EN: - Remove all aspirations (children cannot have them) -->
+	<PawnEditor.DevStage.WarnAspirations>— Убрать все стремления (у детей их быть не может)</PawnEditor.DevStage.WarnAspirations>
+	<!-- EN: - Change body type to adult -->
+	<PawnEditor.DevStage.WarnBodyType>— Изменить тип телосложения на взрослый</PawnEditor.DevStage.WarnBodyType>
+	<!-- EN: This cannot be undone. Continue? -->
+	<PawnEditor.DevStage.WarnFooter>Это нельзя отменить. Продолжить?</PawnEditor.DevStage.WarnFooter>
+	<!-- EN: Changing to {0} will: -->
+	<PawnEditor.DevStage.WarnHeader>Смена на {0} приведёт к следующему:</PawnEditor.DevStage.WarnHeader>
+	<!-- EN: - Generate a random adulthood backstory -->
+	<PawnEditor.DevStage.WarnNewAdulthood>— Сгенерировать случайную взрослую предысторию</PawnEditor.DevStage.WarnNewAdulthood>
+	<!-- EN: - Remove pregnancy / parasitic infestation -->
+	<PawnEditor.DevStage.WarnPregnancy>— Убрать беременность / паразитную инфестацию</PawnEditor.DevStage.WarnPregnancy>
+	<!-- EN: - Remove romantic relations (Spouse, Lover, Fiancée, Ex) -->
+	<PawnEditor.DevStage.WarnRomance>— Убрать романтические связи (супруг, любовник, жених, бывший)</PawnEditor.DevStage.WarnRomance>
+	<!-- EN: - Move weapons to inventory -->
+	<PawnEditor.DevStage.WarnWeapons>— Переместить оружие в инвентарь</PawnEditor.DevStage.WarnWeapons>
+	<!-- EN: Add quirk -->
+	<PawnEditor.Development.AddQuirk>Добавить причуду</PawnEditor.Development.AddQuirk>
+	<!-- EN: Character Development could not add that quirk. -->
+	<PawnEditor.Development.AddQuirkFailed>Character Development не смог добавить эту причуду.</PawnEditor.Development.AddQuirkFailed>
+	<!-- EN: Add want -->
+	<PawnEditor.Development.AddWant>Добавить желание</PawnEditor.Development.AddWant>
+	<!-- EN: Character Development could not add that want. -->
+	<PawnEditor.Development.AddWantFailed>Character Development не смог добавить это желание.</PawnEditor.Development.AddWantFailed>
+	<!-- EN: Betrayal in -->
+	<PawnEditor.Development.BetrayalIn>Предательство через</PawnEditor.Development.BetrayalIn>
+	<!-- EN: Days left before this pawn's betrayal fires. Trauma and Integrity rolls this at random when a pawn becomes a betrayer, so it can be anywhere from immediate to hundreds of days away. Set it to 0 to make the betrayal due right now. -->
+	<PawnEditor.Development.BetrayalInDesc>Дней до срабатывания предательства этой пешки. Trauma и Integrity случайно устанавливают это при становлении пешки предателем, поэтому срок может быть от немедленного до сотен дней. Установите 0, чтобы предательство наступило сейчас.</PawnEditor.Development.BetrayalInDesc>
+	<!-- EN: Betrayer -->
+	<PawnEditor.Development.Betrayer>Предатель</PawnEditor.Development.Betrayer>
+	<!-- EN: This is hidden gameplay state. Enabling it makes the pawn immediately eligible for betrayal. -->
+	<PawnEditor.Development.BetrayerDesc>Это скрытое игровое состояние. Включение делает пешку немедленно доступной для предательства.</PawnEditor.Development.BetrayerDesc>
+	<!-- EN: Cleared the betrayer flag on {0} pawn(s). -->
+	<PawnEditor.Development.BetrayersCleared>Флаг предателя снят с пешек: {0}.</PawnEditor.Development.BetrayersCleared>
+	<!-- EN: Character Development only stores wants and quirks for supported colonists and colony slaves. This pawn is not currently supported by that mod. -->
+	<PawnEditor.Development.CharacterUnavailable>Character Development хранит желания и причуды только для поддерживаемых колонистов и рабов колонии. Эта пешка сейчас не поддерживается этим модом.</PawnEditor.Development.CharacterUnavailable>
+	<!-- EN: Choose an item for {0} -->
+	<PawnEditor.Development.ChooseItem>Выберите предмет для {0}</PawnEditor.Development.ChooseItem>
+	<!-- EN: Clear betrayer flag on all pawns -->
+	<PawnEditor.Development.ClearAllBetrayers>Снять флаг предателя со всех пешек</PawnEditor.Development.ClearAllBetrayers>
+	<!-- EN: {0} pawn(s) are currently flagged as betrayers.  Clear the flag on all of them? This also clears flags you set on purpose, and any set by Trauma and Integrity's own gameplay. -->
+	<PawnEditor.Development.ClearAllBetrayersConfirm>Пешек с флагом предателя сейчас: {0}. Снять флаг со всех? Это также снимет флаги, установленные намеренно, и флаги, установленные геймплеем Trauma and Integrity.</PawnEditor.Development.ClearAllBetrayersConfirm>
+	<!-- EN: Complete -->
+	<PawnEditor.Development.Complete>Выполнить</PawnEditor.Development.Complete>
+	<!-- EN: Complete this want through Character Development. This grants its normal colony-wide character points. -->
+	<PawnEditor.Development.CompleteDesc>Выполнить это желание через Character Development. Это даст его обычные очки персонажа для всей колонии.</PawnEditor.Development.CompleteDesc>
+	<!-- EN: Disturbed -->
+	<PawnEditor.Development.Disturbed>Тревожный</PawnEditor.Development.Disturbed>
+	<!-- EN: Innocent -->
+	<PawnEditor.Development.Innocent>Невинный</PawnEditor.Development.Innocent>
+	<!-- EN: Applying integrity rerolls betrayal status through Trauma &amp; Integrity's native behavior. -->
+	<PawnEditor.Development.IntegrityApplyDesc>Применение целостности перебрасывает статус предательства через штатное поведение Trauma &amp; Integrity.</PawnEditor.Development.IntegrityApplyDesc>
+	<!-- EN: Integrity is hidden in normal gameplay by the mod's settings. Pawn Editor still exposes it here. -->
+	<PawnEditor.Development.IntegrityHidden>Целостность скрыта в обычной игре настройками мода. Редактор пешек всё равно показывает её здесь.</PawnEditor.Development.IntegrityHidden>
+	<!-- EN: Integrity -->
+	<PawnEditor.Development.IntegrityPercent>Целостность</PawnEditor.Development.IntegrityPercent>
+	<!-- EN: This pawn's integrity has not been initialized. Applying a value will initialize and roll its betrayal state. -->
+	<PawnEditor.Development.IntegrityUninitialized>Целостность этой пешки ещё не инициализирована. Применение значения инициализирует её и перебросит состояние предательства.</PawnEditor.Development.IntegrityUninitialized>
+	<!-- EN: No valid quirks are available for this pawn and current map. -->
+	<PawnEditor.Development.NoAvailableQuirks>Для этой пешки и текущей карты нет доступных причуд.</PawnEditor.Development.NoAvailableQuirks>
+	<!-- EN: Item- and pawn-targeted quirks require a loaded map, and no targetless quirks are available. -->
+	<PawnEditor.Development.NoAvailableQuirksWithoutMap>Причуды, направленные на предметы и пешек, требуют загруженной карты, а причуд без цели нет.</PawnEditor.Development.NoAvailableQuirksWithoutMap>
+	<!-- EN: No valid unassigned wants are available for this pawn. -->
+	<PawnEditor.Development.NoAvailableWants>Для этой пешки нет доступных неназначенных желаний.</PawnEditor.Development.NoAvailableWants>
+	<!-- EN: No pawns are flagged as betrayers. -->
+	<PawnEditor.Development.NoBetrayers>Нет пешек с флагом предателя.</PawnEditor.Development.NoBetrayers>
+	<!-- EN: No quirks -->
+	<PawnEditor.Development.NoQuirks>Нет причуд</PawnEditor.Development.NoQuirks>
+	<!-- EN: No valid targets are available on a loaded map. -->
+	<PawnEditor.Development.NoValidTargets>На загруженной карте нет подходящих целей.</PawnEditor.Development.NoValidTargets>
+	<!-- EN: No active wants -->
+	<PawnEditor.Development.NoWants>Нет активных желаний</PawnEditor.Development.NoWants>
+	<!-- EN: Quirks -->
+	<PawnEditor.Development.Quirks>Причуды</PawnEditor.Development.Quirks>
+	<!-- EN: Remove quirk -->
+	<PawnEditor.Development.RemoveQuirk>Убрать причуду</PawnEditor.Development.RemoveQuirk>
+	<!-- EN: Remove {0}? Any gene or hediff granted by this quirk will also be removed. -->
+	<PawnEditor.Development.RemoveQuirkConfirm>Убрать {0}? Любой ген или болезнь, даруемые этой причудой, также будут удалены.</PawnEditor.Development.RemoveQuirkConfirm>
+	<!-- EN: Remove want -->
+	<PawnEditor.Development.RemoveWant>Убрать желание</PawnEditor.Development.RemoveWant>
+	<!-- EN: Reroll -->
+	<PawnEditor.Development.Reroll>Перебросить</PawnEditor.Development.Reroll>
+	<!-- EN: {0} rerolls remaining -->
+	<PawnEditor.Development.RerollsRemaining>Осталось перебросов: {0}</PawnEditor.Development.RerollsRemaining>
+	<!-- EN: Item- and pawn-targeted quirks require a loaded map. Only targetless quirks are shown. -->
+	<PawnEditor.Development.TargetQuirksRequireMap>Причуды, направленные на предметы и пешек, требуют загруженной карты. Показаны только причуды без цели.</PawnEditor.Development.TargetQuirksRequireMap>
+	<!-- EN: Tempered -->
+	<PawnEditor.Development.Tempered>Сдержанный</PawnEditor.Development.Tempered>
+	<!-- EN: Applying trauma once invokes Trauma &amp; Integrity's native threshold handling for tempered state and traumatic traits. -->
+	<PawnEditor.Development.TraumaApplyDesc>Применение травмы один раз задействует штатную обработку порогов Trauma &amp; Integrity для сдержанного состояния и травматических черт.</PawnEditor.Development.TraumaApplyDesc>
+	<!-- EN: Trauma &amp; Integrity -->
+	<PawnEditor.Development.TraumaIntegrity>Травма и целостность</PawnEditor.Development.TraumaIntegrity>
+	<!-- EN: Trauma -->
+	<PawnEditor.Development.TraumaPercent>Травма</PawnEditor.Development.TraumaPercent>
+	<!-- EN: State -->
+	<PawnEditor.Development.TraumaState>Состояние</PawnEditor.Development.TraumaState>
+	<!-- EN: Wants -->
+	<PawnEditor.Development.Wants>Желания</PawnEditor.Development.Wants>
+	<!-- EN: Disabled work types -->
+	<PawnEditor.DisabledWorkTypes>Запрещённые виды работ</PawnEditor.DisabledWorkTypes>
+	<!-- EN: Select a work type which the pawn should not be able to do. -->
+	<PawnEditor.DisabledWorkTypesDesc>Выбрать вид работы, который пешка не должна уметь выполнять.</PawnEditor.DisabledWorkTypesDesc>
+	<!-- EN: Distance from colony -->
+	<PawnEditor.DistanceFromColony>Расстояние от колонии</PawnEditor.DistanceFromColony>
+	<!-- EN: Calculate distance from colony -->
+	<PawnEditor.DistanceFromColony.Calculate>Рассчитать расстояние от колонии</PawnEditor.DistanceFromColony.Calculate>
+	<!-- EN: No path -->
+	<PawnEditor.DistanceFromColony.NoPath>Нет пути</PawnEditor.DistanceFromColony.NoPath>
+	<!-- EN: Don't show again -->
+	<PawnEditor.DontShowAgain>Больше не показывать</PawnEditor.DontShowAgain>
+	<!-- EN: Duplicate pawn -->
+	<PawnEditor.DuplicatePawn>Дублировать пешку</PawnEditor.DuplicatePawn>
+	<!-- EN: Ears -->
+	<PawnEditor.Ears>Уши</PawnEditor.Ears>
+	<!-- EN: Edit -->
+	<PawnEditor.Edit>Редактировать</PawnEditor.Edit>
+	<!-- EN: Open the pawn editor to this pawn. -->
+	<PawnEditor.Edit.Desc>Открыть редактор пешек для этой пешки.</PawnEditor.Edit.Desc>
+	<!-- EN: Edit appearance -->
+	<PawnEditor.EditAppearance>Редактировать внешность</PawnEditor.EditAppearance>
+	<!-- EN: Edit aspirations -->
+	<PawnEditor.EditAspirations>Редактировать стремления</PawnEditor.EditAspirations>
+	<!-- EN: Edit characters -->
+	<PawnEditor.EditCharacters>Редактировать персонажей</PawnEditor.EditCharacters>
+	<!-- EN: Edit expertise -->
+	<PawnEditor.EditExpertise>Редактировать экспертизу</PawnEditor.EditExpertise>
+	<!-- EN: Edit proficiencies -->
+	<PawnEditor.EditProficiencies>Редактировать навыки владения</PawnEditor.EditProficiencies>
+	<!-- EN: Editing -->
+	<PawnEditor.Editing>Редактирование</PawnEditor.Editing>
+	<!-- EN: Editor hotkey -->
+	<PawnEditor.EditorHotkey>Горячая клавиша редактора</PawnEditor.EditorHotkey>
+	<!-- EN: The same key as "Open editor" in Options &gt; Controls. Left-click to change it, right-click to reset or clear it. -->
+	<PawnEditor.EditorHotkey.Tip>Та же клавиша, что и «Открыть редактор» в разделе Параметры &gt; Управление. Щелчок левой кнопкой — изменить, правой — сбросить или очистить.</PawnEditor.EditorHotkey.Tip>
+	<!-- EN: Empire title -->
+	<PawnEditor.EmpireTitle>Имперский титул</PawnEditor.EmpireTitle>
+	<!-- EN: Enforce HAR restrictions -->
+	<PawnEditor.EnforceHARRestrictions>Соблюдать ограничения HAR</PawnEditor.EnforceHARRestrictions>
+	<!-- EN: When true, HAR's restrictions for things like apparel and thoughts will be enforced in the editor. -->
+	<PawnEditor.EnforceHARRestrictions.Desc>Если включено, ограничения HAR для одежды и мыслей будут соблюдаться в редакторе.</PawnEditor.EnforceHARRestrictions.Desc>
+	<!-- EN: equip -->
+	<PawnEditor.Equip>вооружить</PawnEditor.Equip>
+	<!-- EN: {0} can't equip {1} (another mod doesn't allow it, for example for lack of proficiency). It was added to their possessions instead. -->
+	<PawnEditor.EquipRefusedKeptAsPossession>Пешка {0} не может надеть {1} (другой мод не позволяет это, например из-за отсутствия навыков). Предмет добавлен в её имущество.</PawnEditor.EquipRefusedKeptAsPossession>
+	<!-- EN: Equipment is spawned in the vicinity of colonists, scattered loot (or structures), are randomly spread around the map. -->
+	<PawnEditor.EquipmentLootDesc>Снаряжение появляется рядом с колонистами, разбросанная добыча (или постройки) случайно распределяется по карте.</PawnEditor.EquipmentLootDesc>
+	<!-- EN: At level {0}: -->
+	<PawnEditor.ExpertiseAtLevel>На уровне {0}:</PawnEditor.ExpertiseAtLevel>
+	<!-- EN: Available -->
+	<PawnEditor.ExpertiseAvailable>Доступно</PawnEditor.ExpertiseAvailable>
+	<!-- EN: No expertise yet -->
+	<PawnEditor.ExpertiseNone>Экспертизы пока нет</PawnEditor.ExpertiseNone>
+	<!-- EN: Current expertise -->
+	<PawnEditor.ExpertiseOwned>Текущая экспертиза</PawnEditor.ExpertiseOwned>
+	<!-- EN: Per level: -->
+	<PawnEditor.ExpertisePerLevel>За уровень:</PawnEditor.ExpertisePerLevel>
+	<!-- EN: Click to add -->
+	<PawnEditor.ExpertiseToPick>Щёлкните для добавления</PawnEditor.ExpertiseToPick>
+	<!-- EN: Not available yet -->
+	<PawnEditor.ExpertiseUnavailable>Пока недоступно</PawnEditor.ExpertiseUnavailable>
+	<!-- EN: Export portrait -->
+	<PawnEditor.ExportImage>Экспортировать портрет</PawnEditor.ExportImage>
+	<!-- EN: Extra -->
+	<PawnEditor.Extras>Дополнительно</PawnEditor.Extras>
+	<!-- EN: Brows -->
+	<PawnEditor.FA.Brows>Брови</PawnEditor.FA.Brows>
+	<!-- EN: Eye color -->
+	<PawnEditor.FA.EyeColor>Цвет глаз</PawnEditor.FA.EyeColor>
+	<!-- EN: Second eye color -->
+	<PawnEditor.FA.EyeSecondColor>Второй цвет глаз</PawnEditor.FA.EyeSecondColor>
+	<!-- EN: Eyes -->
+	<PawnEditor.FA.Eyes>Глаза</PawnEditor.FA.Eyes>
+	<!-- EN: Head -->
+	<PawnEditor.FA.Head>Голова</PawnEditor.FA.Head>
+	<!-- EN: Lids -->
+	<PawnEditor.FA.Lids>Веки</PawnEditor.FA.Lids>
+	<!-- EN: Mouth -->
+	<PawnEditor.FA.Mouth>Рот</PawnEditor.FA.Mouth>
+	<!-- EN: Skin -->
+	<PawnEditor.FA.Skin>Кожа</PawnEditor.FA.Skin>
+	<!-- EN: Facial Animation -->
+	<PawnEditor.FA.Tab>Facial Animation</PawnEditor.FA.Tab>
+	<!-- EN: Faction hidden -->
+	<PawnEditor.FactionHidden>Фракция скрыта</PawnEditor.FactionHidden>
+	<!-- EN: Faction icon -->
+	<PawnEditor.FactionIcon>Значок фракции</PawnEditor.FactionIcon>
+	<!-- EN: Faction name -->
+	<PawnEditor.FactionName>Название фракции</PawnEditor.FactionName>
+	<!-- EN: Faction reputation -->
+	<PawnEditor.FactionRep>Репутация фракции</PawnEditor.FactionRep>
+	<!-- EN: Faction tech level -->
+	<PawnEditor.FactionTechLevel>Технологический уровень фракции</PawnEditor.FactionTechLevel>
+	<!-- EN: Body apparel -->
+	<PawnEditor.Fallback.BodyApparel>Одежда для тела</PawnEditor.Fallback.BodyApparel>
+	<!-- EN: Drugs -->
+	<PawnEditor.Fallback.Drugs>Наркотики</PawnEditor.Fallback.Drugs>
+	<!-- EN: Food -->
+	<PawnEditor.Fallback.Food>Еда</PawnEditor.Fallback.Food>
+	<!-- EN: Hands -->
+	<PawnEditor.Fallback.Hands>Руки</PawnEditor.Fallback.Hands>
+	<!-- EN: Head and face -->
+	<PawnEditor.Fallback.HeadFace>Голова и лицо</PawnEditor.Fallback.HeadFace>
+	<!-- EN: Legs and feet -->
+	<PawnEditor.Fallback.LegsFeet>Ноги и ступни</PawnEditor.Fallback.LegsFeet>
+	<!-- EN: Medicine -->
+	<PawnEditor.Fallback.Medicine>Лекарства</PawnEditor.Fallback.Medicine>
+	<!-- EN: Other apparel -->
+	<PawnEditor.Fallback.OtherApparel>Другая одежда</PawnEditor.Fallback.OtherApparel>
+	<!-- EN: Other items -->
+	<PawnEditor.Fallback.OtherItems>Другие предметы</PawnEditor.Fallback.OtherItems>
+	<!-- EN: Other melee weapons -->
+	<PawnEditor.Fallback.OtherMeleeWeapons>Другое ближнее оружие</PawnEditor.Fallback.OtherMeleeWeapons>
+	<!-- EN: Other ranged weapons -->
+	<PawnEditor.Fallback.OtherRangedWeapons>Другое дальнобойное оружие</PawnEditor.Fallback.OtherRangedWeapons>
+	<!-- EN: Resources and materials -->
+	<PawnEditor.Fallback.ResourcesMaterials>Ресурсы и материалы</PawnEditor.Fallback.ResourcesMaterials>
+	<!-- EN: Utility apparel -->
+	<PawnEditor.Fallback.UtilityApparel>Служебная одежда</PawnEditor.Fallback.UtilityApparel>
+	<!-- EN: Utility items -->
+	<PawnEditor.Fallback.UtilityItems>Служебные предметы</PawnEditor.Fallback.UtilityItems>
+	<!-- EN: Favorite color -->
+	<PawnEditor.FavColor>Любимый цвет</PawnEditor.FavColor>
+	<!-- EN: Favorite color -->
+	<PawnEditor.FavoriteColor>Любимый цвет</PawnEditor.FavoriteColor>
+	<!-- EN: Filter -->
+	<PawnEditor.Filter>Фильтр</PawnEditor.Filter>
+	<!-- EN: (inverted) -->
+	<PawnEditor.FilterInverted>(инвертирован)</PawnEditor.FilterInverted>
+	<!-- EN: Filters -->
+	<PawnEditor.Filters>Фильтры</PawnEditor.Filters>
+	<!-- EN: Fits this pawn -->
+	<PawnEditor.FitsThisPawn>Подходит этой пешке</PawnEditor.FitsThisPawn>
+	<!-- EN: Only shows hediffs that some surgery can install on this pawn's body, so an animal's prosthetics don't clutter a human's list (and the other way around). Hediffs with no surgery at all (injuries, diseases, conditions, modules) are always shown. Delete this filter to see everything. -->
+	<PawnEditor.FitsThisPawnDesc>Показывает только те болезни, которые какая-нибудь операция может установить на тело этой пешки, чтобы протезы животных не засоряют список человека (и наоборот). Болезни без операций (травмы, болезни, состояния, модули) всегда показываются. Удалите этот фильтр, чтобы видеть всё.</PawnEditor.FitsThisPawnDesc>
+	<!-- EN: Force romance -->
+	<PawnEditor.ForceRomance>Принудительный роман</PawnEditor.ForceRomance>
+	<!-- EN: from PawnKindDef -->
+	<PawnEditor.FromKind>из PawnKindDef</PawnEditor.FromKind>
+	<!-- EN: Skin (fur) -->
+	<PawnEditor.Fur>Кожа (мех)</PawnEditor.Fur>
+	<!-- EN: Copied the gear of {PAWN_nameDef}. Paste it on another pawn from Gear &gt; Quick actions. -->
+	<PawnEditor.GearCopied>Снаряжение {PAWN_nameDef} скопировано. Вставьте его другой пешке через Снаряжение &gt; Быстрые действия.</PawnEditor.GearCopied>
+	<!-- EN: Pasted gear from {0} onto {PAWN_nameDef}. -->
+	<PawnEditor.GearPasted>Снаряжение {0} вставлено пешке {PAWN_nameDef}.</PawnEditor.GearPasted>
+	<!-- EN: Go to gear tab... -->
+	<PawnEditor.GotoGearTab>Перейти к вкладке снаряжения...</PawnEditor.GotoGearTab>
+	<!-- EN: Gradient hair -->
+	<PawnEditor.GradientHair>Градиентные волосы</PawnEditor.GradientHair>
+	<!-- EN: Some older hairs may render blank with Gradient Hair. The "Gradient Hair Fixes" mod resolves this. -->
+	<PawnEditor.GradientHairFixesHint>Некоторые старые волосы могут отображаться пустыми с градиентными волосами. Мод «Gradient Hair Fixes» решает эту проблему.</PawnEditor.GradientHairFixesHint>
+	<!-- EN: Gradient pattern -->
+	<PawnEditor.GradientHairPattern>Узор градиента</PawnEditor.GradientHairPattern>
+	<!-- EN: Choose a pattern -->
+	<PawnEditor.GradientHairPatternUnknown>Выбрать узор</PawnEditor.GradientHairPatternUnknown>
+	<!-- EN: Second color -->
+	<PawnEditor.GradientHairSecondColor>Второй цвет</PawnEditor.GradientHairSecondColor>
+	<!-- EN: Groups -->
+	<PawnEditor.Groups>Группы</PawnEditor.Groups>
+	<!-- EN: {PAWN_possesive} race, {RACE}, cannot {VERB} {ITEM}. -->
+	<PawnEditor.HARRestrictionViolated>Раса {PAWN_possesive}, {RACE}, не может {VERB} {ITEM}.</PawnEditor.HARRestrictionViolated>
+	<!-- EN: Hair -->
+	<PawnEditor.Hair>Волосы</PawnEditor.Hair>
+	<!-- EN: Has stuff -->
+	<PawnEditor.HasStuff>Имеет материал</PawnEditor.HasStuff>
+	<!-- EN: Has style -->
+	<PawnEditor.HasStyle>Имеет стиль</PawnEditor.HasStyle>
+	<!-- EN: Head -->
+	<PawnEditor.Head>Голова</PawnEditor.Head>
+	<!-- EN: Forehead (horns) -->
+	<PawnEditor.Headbone>Лоб (рога)</PawnEditor.Headbone>
+	<!-- EN: hediff -->
+	<PawnEditor.Hediff>болезнь</PawnEditor.Hediff>
+	<!-- EN: Prosthetic {0} conflicts with existing prosthetic {1}. Add anyway? -->
+	<PawnEditor.HediffConflict>Протез {0} конфликтует с имеющимся протезом {1}. Добавить всё равно?</PawnEditor.HediffConflict>
+	<!-- EN: Are you sure you want to add duplicate hediff {0}? -->
+	<PawnEditor.HediffDuplicate>Вы уверены, что хотите добавить дублирующую болезнь {0}?</PawnEditor.HediffDuplicate>
+	<!-- EN: Limit possible hediff parts to... -->
+	<PawnEditor.HediffLocation>Ограничить возможные части для болезней следующим...</PawnEditor.HediffLocation>
+	<!-- EN: all -->
+	<PawnEditor.HediffLocation.All>все</PawnEditor.HediffLocation.All>
+	<!-- EN: install locations -->
+	<PawnEditor.HediffLocation.RecipeDef>места установки</PawnEditor.HediffLocation.RecipeDef>
+	<!-- EN: Hediff type -->
+	<PawnEditor.HediffType>Тип болезни</PawnEditor.HediffType>
+	<!-- EN: hediffs -->
+	<PawnEditor.Hediffs>болезни</PawnEditor.Hediffs>
+	<!-- EN: Hex -->
+	<PawnEditor.Hex>Шестнадцатеричный код</PawnEditor.Hex>
+	<!-- EN: Hide non-colony faction names -->
+	<PawnEditor.HideRandomFactions>Скрывать названия фракций, не связанных с колонией</PawnEditor.HideRandomFactions>
+	<!-- EN: Whether to hide non-colony factions while editing pawns before starting. -->
+	<PawnEditor.HideRandomFactions.Desc>Скрывать фракции, не связанные с колонией, при редактировании пешек до начала игры.</PawnEditor.HideRandomFactions.Desc>
+	<!-- EN: Hitpoints -->
+	<PawnEditor.Hitpoints>Очки здоровья</PawnEditor.Hitpoints>
+	<!-- EN: Honor -->
+	<PawnEditor.Honor>Честь</PawnEditor.Honor>
+	<!-- EN: Ignore xenotype restrictions -->
+	<PawnEditor.IgnoreXenotype>Игнорировать ограничения ксенотипа</PawnEditor.IgnoreXenotype>
+	<!-- EN: Lets you pick heads, body types and cosmetic genes that the pawn's xenotype or race would normally not allow. -->
+	<PawnEditor.IgnoreXenotypeDesc>Позволяет выбирать головы, типы тел и косметические гены, которые ксенотип или раса пешки обычно не допускают.</PawnEditor.IgnoreXenotypeDesc>
+	<!-- EN: Exported portrait of {0} to {1}. -->
+	<PawnEditor.ImageExported>Портрет {0} экспортирован в {1}.</PawnEditor.ImageExported>
+	<!-- EN: In-game dev button -->
+	<PawnEditor.InGameDevButton>Кнопка редактора в режиме разработчика</PawnEditor.InGameDevButton>
+	<!-- EN: Enable the button in dev mode to open the pawn editor window. -->
+	<PawnEditor.InGameDevButton.Desc>Включить кнопку в режиме разработчика для открытия окна редактора пешек.</PawnEditor.InGameDevButton.Desc>
+	<!-- EN: Inheritable -->
+	<PawnEditor.Inheritable>Наследуемый</PawnEditor.Inheritable>
+	<!-- EN: Invert filter -->
+	<PawnEditor.InvertFilter>Инвертировать фильтр</PawnEditor.InvertFilter>
+	<!-- EN: Is alive -->
+	<PawnEditor.IsAlive>Жива</PawnEditor.IsAlive>
+	<!-- EN: Is colonist -->
+	<PawnEditor.IsColonist>Является колонистом</PawnEditor.IsColonist>
+	<!-- EN: Is disease -->
+	<PawnEditor.IsDisease>Является болезнью</PawnEditor.IsDisease>
+	<!-- EN: Is human -->
+	<PawnEditor.IsHuman>Является человеком</PawnEditor.IsHuman>
+	<!-- EN: Is implant -->
+	<PawnEditor.IsImplant>Является имплантом</PawnEditor.IsImplant>
+	<!-- EN: Is injury -->
+	<PawnEditor.IsInjury>Является травмой</PawnEditor.IsInjury>
+	<!-- EN: Is permanent -->
+	<PawnEditor.IsPermanent>Является постоянной</PawnEditor.IsPermanent>
+	<!-- EN: Isekai stats -->
+	<PawnEditor.IsekaiStats>Характеристики Isekai</PawnEditor.IsekaiStats>
+	<!-- EN: Opens Isekai RPG Leveling's own editor: level, stats and constellation. Changes apply when you press Apply in that window. -->
+	<PawnEditor.IsekaiStatsDesc>Открывает собственный редактор Isekai RPG Leveling: уровень, характеристики и созвездие. Изменения применяются при нажатии «Применить» в том окне.</PawnEditor.IsekaiStatsDesc>
+	<!-- EN: All -->
+	<PawnEditor.ItemType.All>Все</PawnEditor.ItemType.All>
+	<!-- EN: Apparel -->
+	<PawnEditor.ItemType.Apparel>Одежда</PawnEditor.ItemType.Apparel>
+	<!-- EN: Equipment -->
+	<PawnEditor.ItemType.Equipment>Снаряжение</PawnEditor.ItemType.Equipment>
+	<!-- EN: Items -->
+	<PawnEditor.ItemType.Items>Предметы</PawnEditor.ItemType.Items>
+	<!-- EN: Melee weapons -->
+	<PawnEditor.ItemType.MeleeWeapons>Ближнее оружие</PawnEditor.ItemType.MeleeWeapons>
+	<!-- EN: Possessions -->
+	<PawnEditor.ItemType.Possessions>Имущество</PawnEditor.ItemType.Possessions>
+	<!-- EN: Ranged weapons -->
+	<PawnEditor.ItemType.RangedWeapons>Дальнобойное оружие</PawnEditor.ItemType.RangedWeapons>
+	<!-- EN: Starting items -->
+	<PawnEditor.ItemType.Starting>Стартовые предметы</PawnEditor.ItemType.Starting>
+	<!-- EN: Load colony pawns -->
+	<PawnEditor.LoadColonyPawns>Загрузить пешек колонии</PawnEditor.LoadColonyPawns>
+	<!-- EN: Load faction -->
+	<PawnEditor.LoadFaction>Загрузить фракцию</PawnEditor.LoadFaction>
+	<!-- EN: Load pawn -->
+	<PawnEditor.LoadPawn>Загрузить пешку</PawnEditor.LoadPawn>
+	<!-- EN: Load pawn as new clone -->
+	<PawnEditor.LoadPawnAsClone>Загрузить пешку как новый клон</PawnEditor.LoadPawnAsClone>
+	<!-- EN: Load pawn (replace selected) -->
+	<PawnEditor.LoadPawnReplace>Загрузить пешку (заменить выбранную)</PawnEditor.LoadPawnReplace>
+	<!-- EN: Loading colony... -->
+	<PawnEditor.LoadingColony>Загрузка колонии...</PawnEditor.LoadingColony>
+	<!-- EN: Loading... -->
+	<PawnEditor.LoadingItem>Загрузка...</PawnEditor.LoadingItem>
+	<!-- EN: max -->
+	<PawnEditor.Max>макс.</PawnEditor.Max>
+	<!-- EN: {0} has no overseer — assign a Mechanitor colonist or the mech will go rogue. -->
+	<PawnEditor.MechNoOverseer>У {0} нет надзирателя — назначьте колониста-механика, иначе механоид выйдет из-под контроля.</PawnEditor.MechNoOverseer>
+	<!-- EN: mechanoids -->
+	<PawnEditor.Mechs>механоиды</PawnEditor.Mechs>
+	<!-- EN: Mechs -->
+	<PawnEditor.MechsSection>Механоиды</PawnEditor.MechsSection>
+	<!-- EN: Level -->
+	<PawnEditor.MinAbilityLevel>Уровень</PawnEditor.MinAbilityLevel>
+	<!-- EN: The level range of psycasts to show. -->
+	<PawnEditor.MinAbilityLevelDesc>Диапазон уровней пси-способностей для отображения.</PawnEditor.MinAbilityLevelDesc>
+	<!-- EN: {0} mods that were active when this xenotype was saved aren't loaded now. -->
+	<PawnEditor.MissingGenesManyMods>Моды ({0}), активные при сохранении этого ксенотипа, сейчас не загружены.</PawnEditor.MissingGenesManyMods>
+	<!-- EN: Mods active when this xenotype was saved that aren't loaded now: {0} -->
+	<PawnEditor.MissingGenesMods>Моды, активные при сохранении этого ксенотипа, которые сейчас не загружены: {0}</PawnEditor.MissingGenesMods>
+	<!-- EN: ({0} missing genes) -->
+	<PawnEditor.MissingGenesShort>(отсутствует генов: {0})</PawnEditor.MissingGenesShort>
+	<!-- EN: These genes come from mods that aren't loaded, so they will be skipped: {0} -->
+	<PawnEditor.MissingGenesTip>Эти гены происходят из модов, которые не загружены, поэтому они будут пропущены: {0}</PawnEditor.MissingGenesTip>
+	<!-- EN: Can't find valid part to mount {0}. Add anyway? -->
+	<PawnEditor.MissingPart>Не удаётся найти подходящую часть тела для установки {0}. Добавить всё равно?</PawnEditor.MissingPart>
+	<!-- EN: {0} cannot be combined with {1}, already installed on the {2}. Remove it first. -->
+	<PawnEditor.ModuleConflict>{0} нельзя сочетать с {1}, уже установленным на {2}. Сначала уберите его.</PawnEditor.ModuleConflict>
+	<!-- EN: {0} is a module and needs a modular part to slot into. Install one of these first, then add the module: {1} -->
+	<PawnEditor.ModuleNeedsHost>{0} — модуль, ему нужна модульная часть для установки. Сначала установите одну из них, затем добавьте модуль: {1}</PawnEditor.ModuleNeedsHost>
+	<!-- EN: This is a module: it slots into an already installed modular part ({0}). -->
+	<PawnEditor.ModuleRequires>Это модуль: он устанавливается в уже установленную модульную часть ({0}).</PawnEditor.ModuleRequires>
+	<!-- EN: Mood offset -->
+	<PawnEditor.MoodOffset>Смещение настроения</PawnEditor.MoodOffset>
+	<!-- EN: Pawns must be one male and one female. -->
+	<PawnEditor.MustBeOneEachGender>Пешки должны быть одного мужского и одного женского пола.</PawnEditor.MustBeOneEachGender>
+	<!-- EN: Name -->
+	<PawnEditor.Name>Имя</PawnEditor.Name>
+	<!-- EN: Remaining points is negative. -->
+	<PawnEditor.NegativePoints>Остаток очков отрицательный.</PawnEditor.NegativePoints>
+	<!-- EN: Can't add mechs to non-player factions -->
+	<PawnEditor.NoAddMechWarning>Нельзя добавлять механоидов к фракциям, не принадлежащим игроку</PawnEditor.NoAddMechWarning>
+	<!-- EN: Can't add adult backstory {0} to a child. -->
+	<PawnEditor.NoAdultOnChild>Нельзя добавить взрослую предысторию {0} ребёнку.</PawnEditor.NoAdultOnChild>
+	<!-- EN: No custom xenotypes found. Use the Xenotype editor to create one. -->
+	<PawnEditor.NoCustomXenotypes>Пользовательские ксенотипы не найдены. Используйте редактор ксенотипов, чтобы создать один.</PawnEditor.NoCustomXenotypes>
+	<!-- EN: No faction -->
+	<PawnEditor.NoFaction>Без фракции</PawnEditor.NoFaction>
+	<!-- EN: No available options found. -->
+	<PawnEditor.NoOptions>Доступные варианты не найдены.</PawnEditor.NoOptions>
+	<!-- EN: No randomization options available for this tab -->
+	<PawnEditor.NoRandomOptions>Для этой вкладки нет доступных вариантов случайного изменения</PawnEditor.NoRandomOptions>
+	<!-- EN: No saved colonies found. -->
+	<PawnEditor.NoSavedColonies>Сохранённые колонии не найдены.</PawnEditor.NoSavedColonies>
+	<!-- EN: No results found. -->
+	<PawnEditor.NoSearchResults>Результаты не найдены.</PawnEditor.NoSearchResults>
+	<!-- EN: No styles available for the selected item. -->
+	<PawnEditor.NoStyles>Для выбранного предмета нет доступных стилей.</PawnEditor.NoStyles>
+	<!-- EN: Not enough points. Need {0}, have {1}. -->
+	<PawnEditor.NotEnoughPoints>Недостаточно очков. Нужно {0}, имеется {1}.</PawnEditor.NotEnoughPoints>
+	<!-- EN: Not inheritable -->
+	<PawnEditor.NotInheritable>Ненаследуемый</PawnEditor.NotInheritable>
+	<!-- EN: Nothing here comes from {0}. The Source filter applies to every tab. -->
+	<PawnEditor.NothingFromSource>Здесь ничего нет из {0}. Фильтр источника применяется ко всем вкладкам.</PawnEditor.NothingFromSource>
+	<!-- EN: Nothing to randomize with the current filters. -->
+	<PawnEditor.NothingToRandomize>Нечего случайно изменять при текущих фильтрах.</PawnEditor.NothingToRandomize>
+	<!-- EN: Occupies layer -->
+	<PawnEditor.OccupiesLayer>Занимает слой</PawnEditor.OccupiesLayer>
+	<!-- EN: trait: {0} -->
+	<PawnEditor.OneTrait>черта: {0}</PawnEditor.OneTrait>
+	<!-- EN: Right-click to reroll just this trait. -->
+	<PawnEditor.OneTrait.RightClick>Щёлкните правой кнопкой, чтобы перебросить только эту черту.</PawnEditor.OneTrait.RightClick>
+	<!-- EN: Pawn Editor: couldn't find another trait to replace {0}, so it was kept. -->
+	<PawnEditor.OneTraitFailed>Редактор пешек: не удалось найти другую черту для замены {0}, поэтому она сохранена.</PawnEditor.OneTraitFailed>
+	<!-- EN: opinion -->
+	<PawnEditor.Opinion>мнение</PawnEditor.Opinion>
+	<!-- EN: optional -->
+	<PawnEditor.Optional>необязательно</PawnEditor.Optional>
+	<!-- EN: Other cosmetic -->
+	<PawnEditor.OtherCosmetic>Другая косметика</PawnEditor.OtherCosmetic>
+	<!-- EN: Override unsupported genes -->
+	<PawnEditor.OverrideUnsupportedGenes>Переопределять неподдерживаемые гены</PawnEditor.OverrideUnsupportedGenes>
+	<!-- EN: Allow cosmetic genes even when the pawn's current xenotype or race compatibility marks them as unsupported. -->
+	<PawnEditor.OverrideUnsupportedGenes.Desc>Разрешать косметические гены, даже если совместимость текущего ксенотипа или расы пешки помечает их как неподдерживаемые.</PawnEditor.OverrideUnsupportedGenes.Desc>
+	<!-- EN: Override the vanilla character creation screen with the pawn editor screen. If false, there will be a Pawn Editor button on the bottom the screen to open the editor. -->
+	<PawnEditor.OverrideVanilla.Desc>Заменять стандартный экран создания персонажа экраном редактора пешек. Если отключено, внизу экрана будет кнопка редактора пешек для открытия редактора.</PawnEditor.OverrideVanilla.Desc>
+	<!-- EN: Parent -->
+	<PawnEditor.Parent>Родитель</PawnEditor.Parent>
+	<!-- EN: Learning speed: {0} -->
+	<PawnEditor.PassionLearningSpeed>Скорость обучения: {0}</PawnEditor.PassionLearningSpeed>
+	<!-- EN: passions -->
+	<PawnEditor.Passions>увлечения</PawnEditor.Passions>
+	<!-- EN: Paste HEX -->
+	<PawnEditor.PasteFromClipboard>Вставить HEX</PawnEditor.PasteFromClipboard>
+	<!-- EN: Clipboard was not in HEX format. -->
+	<PawnEditor.PasteFromClipboard.Failure>Буфер обмена не в шестнадцатеричном формате.</PawnEditor.PasteFromClipboard.Failure>
+	<!-- EN: Succesfully pasted HEX from clipboard. -->
+	<PawnEditor.PasteFromClipboard.Success>HEX успешно вставлен из буфера обмена.</PawnEditor.PasteFromClipboard.Success>
+	<!-- EN: Paste all gear from {0} -->
+	<PawnEditor.PasteGear>Вставить всё снаряжение от {0}</PawnEditor.PasteGear>
+	<!-- EN: This replaces what {PAWN_nameDef} has there with copies of {0}'s gear. Gear changes can't be undone. -->
+	<PawnEditor.PasteGear.Confirm>Это заменит имеющееся у {PAWN_nameDef} там копиями снаряжения {0}. Изменения снаряжения нельзя отменить.</PawnEditor.PasteGear.Confirm>
+	<!-- EN: Paste {0} from {1} -->
+	<PawnEditor.PasteGearPart>Вставить {0} от {1}</PawnEditor.PasteGearPart>
+	<!-- EN: Pasting the traits of {0} onto {PAWN_nameDef}. -->
+	<PawnEditor.PasteTraits.Ask>Вставка черт {0} пешке {PAWN_nameDef}.</PawnEditor.PasteTraits.Ask>
+	<!-- EN: Copy a pawn's traits first. -->
+	<PawnEditor.PasteTraits.Empty>Сначала скопируйте черты пешки.</PawnEditor.PasteTraits.Empty>
+	<!-- EN: These clash with traits {PAWN_nameDef} gets from genes or other mods, so they won't be pasted (change the gene to change them): -->
+	<PawnEditor.PasteTraits.FixedClashes>Эти конфликтуют с чертами, которые {PAWN_nameDef} получает от генов или других модов, поэтому вставлены не будут (измените ген, чтобы изменить их):</PawnEditor.PasteTraits.FixedClashes>
+	<!-- EN: Keep {PAWN_nameDef}'s -->
+	<PawnEditor.PasteTraits.KeepTargets>Сохранить черты {PAWN_nameDef}</PawnEditor.PasteTraits.KeepTargets>
+	<!-- EN: These copied traits clash with traits {PAWN_nameDef} has now: -->
+	<PawnEditor.PasteTraits.OwnClashes>Эти скопированные черты конфликтуют с текущими чертами {PAWN_nameDef}:</PawnEditor.PasteTraits.OwnClashes>
+	<!-- EN: Paste -->
+	<PawnEditor.PasteTraits.Paste>Вставить</PawnEditor.PasteTraits.Paste>
+	<!-- EN: A gene of {PAWN_nameDef} will suppress these: they go on, but stay inactive: -->
+	<PawnEditor.PasteTraits.Suppressed>Ген {PAWN_nameDef} подавит их: они будут установлены, но останутся неактивными:</PawnEditor.PasteTraits.Suppressed>
+	<!-- EN: Replace this pawn's traits with the ones copied from {0}. Traits from genes and Isekai ranks stay as they are; proficiencies (like fluent speech) replace the ones in the same track. -->
+	<PawnEditor.PasteTraits.Tip>Заменить черты этой пешки скопированными из {0}. Черты от генов и рангов Isekai остаются как есть; навыки владения (например, беглость речи) заменяют те, что в той же ветке.</PawnEditor.PasteTraits.Tip>
+	<!-- EN: Paste traits -->
+	<PawnEditor.PasteTraits.Title>Вставить черты</PawnEditor.PasteTraits.Title>
+	<!-- EN: Use the copied ones -->
+	<PawnEditor.PasteTraits.UseCopied>Использовать скопированные</PawnEditor.PasteTraits.UseCopied>
+	<!-- EN: Pause while editor is open -->
+	<PawnEditor.PauseWhileEditorOpen>Пауза при открытом редакторе</PawnEditor.PauseWhileEditorOpen>
+	<!-- EN: Keep game time paused while the editor overlay is open. Background map and UI clicks still work. -->
+	<PawnEditor.PauseWhileEditorOpen.Desc>Ставить время игры на паузу, пока открыто окно редактора. Щелчки по карте и интерфейсу на фоне при этом по-прежнему работают.</PawnEditor.PauseWhileEditorOpen.Desc>
+	<!-- EN: Pawn -->
+	<PawnEditor.Pawn>Пешка</PawnEditor.Pawn>
+	<!-- EN: animal -->
+	<PawnEditor.PawnCategory.Animals>животное</PawnEditor.PawnCategory.Animals>
+	<!-- EN: humanlike -->
+	<PawnEditor.PawnCategory.Humans>гуманоиды</PawnEditor.PawnCategory.Humans>
+	<!-- EN: mech -->
+	<PawnEditor.PawnCategory.Mechs>механоид</PawnEditor.PawnCategory.Mechs>
+	<!-- EN: pawnKindDef -->
+	<PawnEditor.PawnKindDef>pawnKindDef</PawnEditor.PawnKindDef>
+	<!-- EN: Pick at least one category. -->
+	<PawnEditor.PickAtLeastOneCategory>Выберите хотя бы одну категорию.</PawnEditor.PickAtLeastOneCategory>
+	<!-- EN: Choose a colony to load: -->
+	<PawnEditor.PickColony>Выберите колонию для загрузки:</PawnEditor.PickColony>
+	<!-- EN: Pick color -->
+	<PawnEditor.PickColor>Выбрать цвет</PawnEditor.PickColor>
+	<!-- EN: Point limit -->
+	<PawnEditor.PointLimit>Лимит очков</PawnEditor.PointLimit>
+	<!-- EN: Remaining points: -->
+	<PawnEditor.PointsRemaining>Осталось очков:</PawnEditor.PointsRemaining>
+	<!-- EN: possession -->
+	<PawnEditor.Possession>имущество</PawnEditor.Possession>
+	<!-- EN: Preset -->
+	<PawnEditor.Preset>Пресет</PawnEditor.Preset>
+	<!-- EN: Drag to reposition. Scroll to zoom. -->
+	<PawnEditor.Preview.DragHint>Перетаскивайте для перемещения. Прокручивайте для масштабирования.</PawnEditor.Preview.DragHint>
+	<!-- EN: Rotate left -->
+	<PawnEditor.Preview.RotateLeft>Повернуть влево</PawnEditor.Preview.RotateLeft>
+	<!-- EN: Known -->
+	<PawnEditor.ProficienciesKnown>Известно</PawnEditor.ProficienciesKnown>
+	<!-- EN: Can learn -->
+	<PawnEditor.ProficienciesLearnable>Можно изучить</PawnEditor.ProficienciesLearnable>
+	<!-- EN: Click to learn -->
+	<PawnEditor.ProficiencyClickLearn>Щёлкните, чтобы изучить</PawnEditor.ProficiencyClickLearn>
+	<!-- EN: Click to remove -->
+	<PawnEditor.ProficiencyClickRemove>Щёлкните, чтобы убрать</PawnEditor.ProficiencyClickRemove>
+	<!-- EN: needs {0} -->
+	<PawnEditor.ProficiencyNeedsN>требуется {0}</PawnEditor.ProficiencyNeedsN>
+	<!-- EN: Removing {0} will also remove everything that depends on it: {1}.  Continue? -->
+	<PawnEditor.ProficiencyRemoveCascade>Удаление {0} также удалит всё, что от него зависит: {1}. Продолжить?</PawnEditor.ProficiencyRemoveCascade>
+	<!-- EN: Removing this also removes: {0} -->
+	<PawnEditor.ProficiencyRequiredBy>Удаление этого также удалит: {0}</PawnEditor.ProficiencyRequiredBy>
+	<!-- EN: Requires: -->
+	<PawnEditor.ProficiencyRequires>Требуется:</PawnEditor.ProficiencyRequires>
+	<!-- EN: Is prosthetic -->
+	<PawnEditor.Prosthetic>Является протезом</PawnEditor.Prosthetic>
+	<!-- EN: prosthetics -->
+	<PawnEditor.Prosthetics>протезы</PawnEditor.Prosthetics>
+	<!-- EN: Quick actions -->
+	<PawnEditor.QuickActions>Быстрые действия</PawnEditor.QuickActions>
+	<!-- EN: Sexuality -->
+	<PawnEditor.RJW.Sexuality>Сексуальность</PawnEditor.RJW.Sexuality>
+	<!-- EN: Random ally faction -->
+	<PawnEditor.RandomAlly>Случайная дружественная фракция</PawnEditor.RandomAlly>
+	<!-- EN: Random enemy faction -->
+	<PawnEditor.RandomEnemy>Случайная вражеская фракция</PawnEditor.RandomEnemy>
+	<!-- EN: Random faction -->
+	<PawnEditor.RandomFaction>Случайная фракция</PawnEditor.RandomFaction>
+	<!-- EN: Random non-colonist faction -->
+	<PawnEditor.RandomNonColonist>Случайная фракция, не являющаяся колонией</PawnEditor.RandomNonColonist>
+	<!-- EN: Random non-hostile faction -->
+	<PawnEditor.RandomNonHostile>Случайная недружественная фракция</PawnEditor.RandomNonHostile>
+	<!-- EN: Randomize -->
+	<PawnEditor.Randomize>Случайно изменить</PawnEditor.Randomize>
+	<!-- EN: This removes {0}'s family relations (parents, partners, children), also from the related pawns, and lets the game generate new ones. It often generates none.  This can't be undone. Continue? -->
+	<PawnEditor.RandomizeRelationsWarning>Это удалит родственные связи пешки {0} (родители, партнёры, дети), в том числе у связанных с ней пешек, и позволит игре сгенерировать новые. Зачастую новые не генерируются. Отменить это нельзя. Продолжить?</PawnEditor.RandomizeRelationsWarning>
+	<!-- EN: Really delete {0}? -->
+	<PawnEditor.ReallyDelete>Действительно удалить {0}?</PawnEditor.ReallyDelete>
+	<!-- EN: Refill needs to max -->
+	<PawnEditor.RefillNeeds>Полностью восстановить потребности</PawnEditor.RefillNeeds>
+	<!-- EN: Relation -->
+	<PawnEditor.Relation>Связь</PawnEditor.Relation>
+	<!-- EN: {0} already has an existing relation of type {1}. Do you still want to add this relation? -->
+	<PawnEditor.RelationExists>У {0} уже есть существующая связь типа {1}. Всё равно добавить эту связь?</PawnEditor.RelationExists>
+	<!-- EN: Remember window position and size -->
+	<PawnEditor.RememberWindowPositions>Запоминать положение и размер окон</PawnEditor.RememberWindowPositions>
+	<!-- EN: When on, editor windows reopen at the position and size you last left them. When off (default), they open centered, so a window left off-screen always comes back reachable. -->
+	<PawnEditor.RememberWindowPositions.Desc>Если включено, окна редактора вновь открываются на последнем положении и размере. Если отключено (по умолчанию), они открываются по центру, поэтому окно, оставленное за экраном, всегда будет доступно.</PawnEditor.RememberWindowPositions.Desc>
+	<!-- EN: Remove -->
+	<PawnEditor.RemoveAspiration>Убрать</PawnEditor.RemoveAspiration>
+	<!-- EN: Remove this filter -->
+	<PawnEditor.RemoveFilter>Убрать этот фильтр</PawnEditor.RemoveFilter>
+	<!-- EN: Remove all negative effects -->
+	<PawnEditor.RemoveNegative.Hediffs>Убрать все негативные эффекты</PawnEditor.RemoveNegative.Hediffs>
+	<!-- EN: Remove all negative thoughts -->
+	<PawnEditor.RemoveNegative.Thoughts>Убрать все негативные мысли</PawnEditor.RemoveNegative.Thoughts>
+	<!-- EN: Repair all -->
+	<PawnEditor.RepairAll>Починить все</PawnEditor.RepairAll>
+	<!-- EN: Reset all confirmation messages -->
+	<PawnEditor.ResetConfirmation>Сбросить все подтверждающие сообщения</PawnEditor.ResetConfirmation>
+	<!-- EN: All existing endogenes and xenogenes will be removed and replaced with the new xenotype's genes. This cannot be undone. -->
+	<PawnEditor.ResetGenesToBase>Все существующие эндогены и ксеногены будут удалены и заменены генами нового ксенотипа. Это нельзя отменить.</PawnEditor.ResetGenesToBase>
+	<!-- EN: Resurrect -->
+	<PawnEditor.Resurrect>Воскресить</PawnEditor.Resurrect>
+	<!-- EN: Rimpsyche: edit this pawn's personality in Rimpsyche's own window. Blueprints and duplicates keep the personality. -->
+	<PawnEditor.RimPsyche.Tip>Rimpsyche: редактируйте личность этой пешки в собственном окне Rimpsyche. Чертежи и дубликаты сохраняют личность.</PawnEditor.RimPsyche.Tip>
+	<!-- EN: Available permit points -->
+	<PawnEditor.Royalty.AvailablePermitPoints>Доступные очки разрешений</PawnEditor.Royalty.AvailablePermitPoints>
+	<!-- EN: Available permit points: {0} -->
+	<PawnEditor.Royalty.AvailablePermitPointsValue>Доступные очки разрешений: {0}</PawnEditor.Royalty.AvailablePermitPointsValue>
+	<!-- EN: Choose successor -->
+	<PawnEditor.Royalty.ChooseSuccessor>Выбрать преемника</PawnEditor.Royalty.ChooseSuccessor>
+	<!-- EN: Clear -->
+	<PawnEditor.Royalty.ClearSuccessor>Очистить</PawnEditor.Royalty.ClearSuccessor>
+	<!-- EN: Cost -->
+	<PawnEditor.Royalty.Cost>Стоимость</PawnEditor.Royalty.Cost>
+	<!-- EN: Current psyfocus (%) -->
+	<PawnEditor.Royalty.CurrentPsyfocus>Текущий пси-фокус (%)</PawnEditor.Royalty.CurrentPsyfocus>
+	<!-- EN: Current title -->
+	<PawnEditor.Royalty.CurrentTitle>Текущий титул</PawnEditor.Royalty.CurrentTitle>
+	<!-- EN: Neural heat -->
+	<PawnEditor.Royalty.Entropy>Нейронный жар</PawnEditor.Royalty.Entropy>
+	<!-- EN: Royal faction -->
+	<PawnEditor.Royalty.Faction>Королевская фракция</PawnEditor.Royalty.Faction>
+	<!-- EN: Grant -->
+	<PawnEditor.Royalty.Grant>Выдать</PawnEditor.Royalty.Grant>
+	<!-- EN: Granted -->
+	<PawnEditor.Royalty.Granted>Выдано</PawnEditor.Royalty.Granted>
+	<!-- EN: Included with title -->
+	<PawnEditor.Royalty.IncludedWithTitle>Включено в титул</PawnEditor.Royalty.IncludedWithTitle>
+	<!-- EN: Learned Royalty psycasts -->
+	<PawnEditor.Royalty.LearnedPsycasts>Изученные пси-способности Королевской власти</PawnEditor.Royalty.LearnedPsycasts>
+	<!-- EN: Limit neural heat -->
+	<PawnEditor.Royalty.LimitEntropy>Ограничить нейронный жар</PawnEditor.Royalty.LimitEntropy>
+	<!-- EN: Minimum title -->
+	<PawnEditor.Royalty.MinimumTitle>Минимальный титул</PawnEditor.Royalty.MinimumTitle>
+	<!-- EN: No royal faction is available. -->
+	<PawnEditor.Royalty.NoFaction>Королевская фракция недоступна.</PawnEditor.Royalty.NoFaction>
+	<!-- EN: No Royalty psycasts learned. -->
+	<PawnEditor.Royalty.NoPsycasts>Пси-способности Королевской власти не изучены.</PawnEditor.Royalty.NoPsycasts>
+	<!-- EN: No successor selected -->
+	<PawnEditor.Royalty.NoSuccessor>Преемник не выбран</PawnEditor.Royalty.NoSuccessor>
+	<!-- EN: Assign an inheritable royal title before selecting a successor. -->
+	<PawnEditor.Royalty.NoTitleForSuccessor>Назначьте наследуемый королевский титул перед выбором преемника.</PawnEditor.Royalty.NoTitleForSuccessor>
+	<!-- EN: Not granted -->
+	<PawnEditor.Royalty.NotGranted>Не выдано</PawnEditor.Royalty.NotGranted>
+	<!-- EN: Permit -->
+	<PawnEditor.Royalty.Permit>Разрешение</PawnEditor.Royalty.Permit>
+	<!-- EN: Permits -->
+	<PawnEditor.Royalty.Permits>Разрешения</PawnEditor.Royalty.Permits>
+	<!-- EN: {0} (level {1}) -->
+	<PawnEditor.Royalty.PsycastLevel>{0} (уровень {1})</PawnEditor.Royalty.PsycastLevel>
+	<!-- EN: Psycasts -->
+	<PawnEditor.Royalty.Psycasts>Пси-способности</PawnEditor.Royalty.Psycasts>
+	<!-- EN: Psylink level -->
+	<PawnEditor.Royalty.PsylinkLevel>Уровень пси-линка</PawnEditor.Royalty.PsylinkLevel>
+	<!-- EN: Search permits -->
+	<PawnEditor.Royalty.SearchPermits>Поиск разрешений</PawnEditor.Royalty.SearchPermits>
+	<!-- EN: Select -->
+	<PawnEditor.Royalty.Select>Выбрать</PawnEditor.Royalty.Select>
+	<!-- EN: Status -->
+	<PawnEditor.Royalty.Status>Статус</PawnEditor.Royalty.Status>
+	<!-- EN: Successors -->
+	<PawnEditor.Royalty.Successors>Преемники</PawnEditor.Royalty.Successors>
+	<!-- EN: Target psyfocus (%) -->
+	<PawnEditor.Royalty.TargetPsyfocus>Целевой пси-фокус (%)</PawnEditor.Royalty.TargetPsyfocus>
+	<!-- EN: {0} cannot be inherited. -->
+	<PawnEditor.Royalty.TitleNotInheritable>{0} нельзя унаследовать.</PawnEditor.Royalty.TitleNotInheritable>
+	<!-- EN: Titles -->
+	<PawnEditor.Royalty.Titles>Титулы</PawnEditor.Royalty.Titles>
+	<!-- EN: Royalty psycasts -->
+	<PawnEditor.Royalty.VanillaPsycasts>Пси-способности Королевской власти</PawnEditor.Royalty.VanillaPsycasts>
+	<!-- EN: Royalty is not available for this pawn. -->
+	<PawnEditor.RoyaltyUnavailable>Королевская власть недоступна для этой пешки.</PawnEditor.RoyaltyUnavailable>
+	<!-- EN: Save as blueprint (portable) -->
+	<PawnEditor.SaveBlueprint>Сохранить как чертёж (переносимый)</PawnEditor.SaveBlueprint>
+	<!-- EN: Save colony pawns -->
+	<PawnEditor.SaveColonyPawns>Сохранить пешек колонии</PawnEditor.SaveColonyPawns>
+	<!-- EN: Saving colony... -->
+	<PawnEditor.SavingColony>Сохранение колонии...</PawnEditor.SavingColony>
+	<!-- EN: scattered loot -->
+	<PawnEditor.ScatteredLoot>разбросанная добыча</PawnEditor.ScatteredLoot>
+	<!-- EN: Search -->
+	<PawnEditor.Search>Поиск</PawnEditor.Search>
+	<!-- EN: Select a specific body part first. -->
+	<PawnEditor.SelectBodyPart>Сначала выберите конкретную часть тела.</PawnEditor.SelectBodyPart>
+	<!-- EN: Select faction -->
+	<PawnEditor.SelectFaction>Выбрать фракцию</PawnEditor.SelectFaction>
+	<!-- EN: Select ideology -->
+	<PawnEditor.SelectIdeo>Выбрать идеологию</PawnEditor.SelectIdeo>
+	<!-- EN: Randomize faction -->
+	<PawnEditor.SelectRandomFaction>Случайная фракция</PawnEditor.SelectRandomFaction>
+	<!-- EN: selected -->
+	<PawnEditor.Selected>выбрано</PawnEditor.Selected>
+	<!-- EN: Selected category -->
+	<PawnEditor.SelectedCategory>Выбранная категория</PawnEditor.SelectedCategory>
+	<!-- EN: Selected faction -->
+	<PawnEditor.SelectedFaction>Выбранная фракция</PawnEditor.SelectedFaction>
+	<!-- EN: Selected location -->
+	<PawnEditor.SelectedLocation>Выбранное место</PawnEditor.SelectedLocation>
+	<!-- EN: Side -->
+	<PawnEditor.SelectedSide>Сторона</PawnEditor.SelectedSide>
+	<!-- EN: Set all {0} to {1} -->
+	<PawnEditor.SetAllTo>Установить всем {0} значение {1}</PawnEditor.SetAllTo>
+	<!-- EN: Settlement name -->
+	<PawnEditor.SettlementName>Название поселения</PawnEditor.SettlementName>
+	<!-- EN: Settlements -->
+	<PawnEditor.Settlements>Поселения</PawnEditor.Settlements>
+	<!-- EN: Severity -->
+	<PawnEditor.Severity>Тяжесть</PawnEditor.Severity>
+	<!-- EN: Sex -->
+	<PawnEditor.Sex>Пол</PawnEditor.Sex>
+	<!-- EN: Shape -->
+	<PawnEditor.Shape>Форма</PawnEditor.Shape>
+	<!-- EN: Show all relations -->
+	<PawnEditor.ShowAll.Relations>Показать все связи</PawnEditor.ShowAll.Relations>
+	<!-- EN: Show all sources -->
+	<PawnEditor.ShowAllSources>Показать все источники</PawnEditor.ShowAllSources>
+	<!-- EN: Show apparel -->
+	<PawnEditor.ShowApparel>Показывать одежду</PawnEditor.ShowApparel>
+	<!-- EN: Show edit gizmo -->
+	<PawnEditor.ShowEditButton>Показывать кнопку редактирования</PawnEditor.ShowEditButton>
+	<!-- EN: Show a button in the bar of buttons on the bottom to open the pawn editor to a selected pawn. -->
+	<PawnEditor.ShowEditButton.Desc>Показывать кнопку на панели внизу для открытия редактора пешек для выбранной пешки.</PawnEditor.ShowEditButton.Desc>
+	<!-- EN: Show headgear -->
+	<PawnEditor.ShowHeadgear>Показывать головные уборы</PawnEditor.ShowHeadgear>
+	<!-- EN: Show hidden hediffs -->
+	<PawnEditor.ShowHidden.Hediffs>Показывать скрытые болезни</PawnEditor.ShowHidden.Hediffs>
+	<!-- EN: Show only shuffable backstories -->
+	<PawnEditor.ShuffableOnly>Показывать только перемешиваемые предыстории</PawnEditor.ShuffableOnly>
+	<!-- EN: Show only shuffable backstories, which are backstories used for generating random pawns. This excludes player-added backstories (from purchasing Name In Game DLC). -->
+	<PawnEditor.ShuffableOnlyDesc>Показывать только перемешиваемые предыстории — предыстории, используемые для генерации случайных пешек. Это исключает предыстории, добавленные игроком (из покупки DLC Name In Game).</PawnEditor.ShuffableOnlyDesc>
+	<!-- EN: Skill bonus -->
+	<PawnEditor.SkillGain>Бонус к навыку</PawnEditor.SkillGain>
+	<!-- EN: Select a skill for which the pawn should have a postive bonus. -->
+	<PawnEditor.SkillGainDesc>Выбрать навык, по которому у пешки должен быть положительный бонус.</PawnEditor.SkillGainDesc>
+	<!-- EN: Hide backstories with negative skill gains -->
+	<PawnEditor.SkillLose>Скрывать предыстории с отрицательными бонусами к навыкам</PawnEditor.SkillLose>
+	<!-- EN: Skill loses -->
+	<PawnEditor.SkillLoses>Потери навыков</PawnEditor.SkillLoses>
+	<!-- EN: Select a skill for which the pawn should have a negative bonus. -->
+	<PawnEditor.SkillLosesDesc>Выбрать навык, по которому у пешки должен быть отрицательный бонус.</PawnEditor.SkillLosesDesc>
+	<!-- EN: Sort: A-Z -->
+	<PawnEditor.SortAlphabetical>Сортировка: А-Я</PawnEditor.SortAlphabetical>
+	<!-- EN: Sort: by skill -->
+	<PawnEditor.SortBySkill>Сортировка: по навыку</PawnEditor.SortBySkill>
+	<!-- EN: Source -->
+	<PawnEditor.Source>Источник</PawnEditor.Source>
+	<!-- EN: Select from which mod/DLC content should be shown. -->
+	<PawnEditor.SourceDesc>Выбрать, контент какого мода или DLC должен отображаться.</PawnEditor.SourceDesc>
+	<!-- EN: {0} (mod special) -->
+	<PawnEditor.SpecialBodyType>{0} (особый тип мода)</PawnEditor.SpecialBodyType>
+	<!-- EN: No backstory or race uses this body type: a mod adds it for its own purposes. It may draw wrong or leave the pawn invisible. -->
+	<PawnEditor.SpecialBodyTypeDesc>Ни предыстория, ни раса не используют этот тип телосложения: мод добавляет его для своих целей. Он может отображаться неправильно или оставить пешку невидимой.</PawnEditor.SpecialBodyTypeDesc>
+	<!-- EN: starting preset -->
+	<PawnEditor.StartingPreset>стартовый пресет</PawnEditor.StartingPreset>
+	<!-- EN: starting things -->
+	<PawnEditor.StartingThings>стартовые вещи</PawnEditor.StartingThings>
+	<!-- EN: Tainted -->
+	<PawnEditor.Tainted>Загрязнена</PawnEditor.Tainted>
+	<!-- EN: Tech level -->
+	<PawnEditor.TechLevel>Технологический уровень</PawnEditor.TechLevel>
+	<!-- EN: Teleport -->
+	<PawnEditor.Teleport>Телепортация</PawnEditor.Teleport>
+	<!-- EN: Teleport to exact location -->
+	<PawnEditor.Teleport.Specific>Телепортироваться в точное место</PawnEditor.Teleport.Specific>
+	<!-- EN: Tend all -->
+	<PawnEditor.TendAll>Обработать все</PawnEditor.TendAll>
+	<!-- EN: Thought -->
+	<PawnEditor.Thought>Мысль</PawnEditor.Thought>
+	<!-- EN: Only memories can be removed. This thought is generated by the game or by another mod rather than stored on the pawn, so there is nothing here to delete. -->
+	<PawnEditor.Thought.NotAMemoryCannotRemove>Удалять можно только воспоминания. Эта мысль генерируется игрой или другим модом, а не хранится у пешки, поэтому здесь нечего удалять.</PawnEditor.Thought.NotAMemoryCannotRemove>
+	<!-- EN: This is a situational thought, not a memory. The game recalculates it from the pawn's current state, so removing it would have no effect — it would come straight back. It goes away when whatever causes it does. -->
+	<PawnEditor.Thought.SituationalCannotRemove>Это ситуативная мысль, а не воспоминание. Игра пересчитывает её из текущего состояния пешки, поэтому удаление не даст эффекта — она сразу вернётся. Она исчезнет, когда исчезнет её причина.</PawnEditor.Thought.SituationalCannotRemove>
+	<!-- EN: Thought of same type already exists. Do you still want to add this? -->
+	<PawnEditor.ThoughtDuplicate>Мысль того же типа уже существует. Всё равно добавить её?</PawnEditor.ThoughtDuplicate>
+	<!-- EN: Thoughts -->
+	<PawnEditor.Thoughts>Мысли</PawnEditor.Thoughts>
+	<!-- EN: Trained level -->
+	<PawnEditor.TrainedLevel>Уровень тренировки</PawnEditor.TrainedLevel>
+	<!-- EN: Trait {0} conflicts with trait {1}. -->
+	<PawnEditor.TraitConflicts>Черта {0} конфликтует с чертой {1}.</PawnEditor.TraitConflicts>
+	<!-- EN: Trait {0} is not allowed on {1}. -->
+	<PawnEditor.TraitDisallowedByKind>Черта {0} не разрешена для {1}.</PawnEditor.TraitDisallowedByKind>
+	<!-- EN: {0} (kept the one it clashed with) -->
+	<PawnEditor.TraitKeptTargets>{0} (сохранена та, с которой был конфликт)</PawnEditor.TraitKeptTargets>
+	<!-- EN: {0} can't do {1}, which is required by {2}. -->
+	<PawnEditor.TraitWorkDisabled>Пешка {0} не может выполнять {1}, что требуется для {2}.</PawnEditor.TraitWorkDisabled>
+	<!-- EN: Copied {0} trait(s) from {PAWN_nameDef}. -->
+	<PawnEditor.TraitsCopied>Скопировано черт: {0} от {PAWN_nameDef}.</PawnEditor.TraitsCopied>
+	<!-- EN: Traits (including forced ones) -->
+	<PawnEditor.TraitsIncludingForced>Черты (включая вынужденные)</PawnEditor.TraitsIncludingForced>
+	<!-- EN: Pasted the traits of {0} onto {PAWN_nameDef}. -->
+	<PawnEditor.TraitsPasted>Черты {0} вставлены пешке {PAWN_nameDef}.</PawnEditor.TraitsPasted>
+	<!-- EN: Pasted the traits of {0} onto {PAWN_nameDef}, except: {2} -->
+	<PawnEditor.TraitsPastedSkipped>Черты {0} вставлены пешке {PAWN_nameDef}, кроме: {2}</PawnEditor.TraitsPastedSkipped>
+	<!-- EN: Unavailable -->
+	<PawnEditor.Unavailable>Недоступно</PawnEditor.Unavailable>
+	<!-- EN: This option is not available for the current selected item. -->
+	<PawnEditor.UnavailableDesc>Этот параметр недоступен для текущего выбранного предмета.</PawnEditor.UnavailableDesc>
+	<!-- EN: Reset all -->
+	<PawnEditor.UncompleteAllAspirations>Сбросить все</PawnEditor.UncompleteAllAspirations>
+	<!-- EN: Undo last randomize -->
+	<PawnEditor.UndoRandomize>Отменить последнее случайное изменение</PawnEditor.UndoRandomize>
+	<!-- EN: use -->
+	<PawnEditor.Use>использовать</PawnEditor.Use>
+	<!-- EN: Use point limit -->
+	<PawnEditor.UsePointLimit>Использовать лимит очков</PawnEditor.UsePointLimit>
+	<!-- EN: Use silver for points -->
+	<PawnEditor.UseSilver>Использовать серебро вместо очков</PawnEditor.UseSilver>
+	<!-- EN: Point limit will be amount of silver in the current colony, and usage of points will deduct silver. -->
+	<PawnEditor.UseSilver.Desc>Лимит очков будет равен количеству серебра в текущей колонии, а использование очков будет списывать серебро.</PawnEditor.UseSilver.Desc>
+	<!-- EN: Meditation type -->
+	<PawnEditor.VPE.MeditationType>Тип медитации</PawnEditor.VPE.MeditationType>
+	<!-- EN: This pawn does not currently have VPE psycast data. -->
+	<PawnEditor.VPE.NoPsycasts>У этой пешки сейчас нет данных пси-способностей VPE.</PawnEditor.VPE.NoPsycasts>
+	<!-- EN: Psycast path -->
+	<PawnEditor.VPE.PsycastPath>Путь пси-способностей</PawnEditor.VPE.PsycastPath>
+	<!-- EN: Voice -->
+	<PawnEditor.Voice>Голос</PawnEditor.Voice>
+	<!-- EN: wear -->
+	<PawnEditor.Wear>носить</PawnEditor.Wear>
+	<!-- EN: Wearing {0} would remove {1}. Replace it? -->
+	<PawnEditor.WearingWouldRemove>Надевание {0} снимет {1}. Заменить?</PawnEditor.WearingWouldRemove>
+	<!-- EN: Weight -->
+	<PawnEditor.Weight>Вес</PawnEditor.Weight>
+	<!-- EN: With random faction -->
+	<PawnEditor.WithRandomFaction>Со случайной фракцией</PawnEditor.WithRandomFaction>
+	<!-- EN: Hide backstories with disabled work types -->
+	<PawnEditor.WorkDisables>Скрывать предыстории с запрещёнными видами работ</PawnEditor.WorkDisables>
+	<!-- EN: Worn on body part -->
+	<PawnEditor.WornOnBodyPart>Носится на части тела</PawnEditor.WornOnBodyPart>
+	<!-- EN: Adding {0} will cause {1} to be downed. Add anyway? -->
+	<PawnEditor.WouldBeDowned>Добавление {0} приведёт к падению {1}. Добавить всё равно?</PawnEditor.WouldBeDowned>
+	<!-- EN: Adding {0} will kill {1}. Add anyway? -->
+	<PawnEditor.WouldDie>Добавление {0} убьёт {1}. Добавить всё равно?</PawnEditor.WouldDie>
+	<!-- EN: Adding {0} would {1} over their carrying capacity. -->
+	<PawnEditor.WouldMakeOverCapacity>Добавление {0} превысит {1} допустимую грузоподъёмность.</PawnEditor.WouldMakeOverCapacity>
+	<!-- EN: Filter cosmetic genes by their appearance category. -->
+	<PawnEditor.XenotypeCategoryDesc>Фильтровать косметические гены по категории внешности.</PawnEditor.XenotypeCategoryDesc>
+	<!-- EN: Changing xenotype from {0} to {1} will reset all current genes. -->
+	<PawnEditor.XenotypeChangeWarning>Смена ксенотипа с {0} на {1} сбросит все текущие гены.</PawnEditor.XenotypeChangeWarning>
+	<!-- EN: Not allowed due to Xenotype. -->
+	<PawnEditor.XenotypeForbbiden>Запрещено из-за ксенотипа.</PawnEditor.XenotypeForbbiden>
+	<!-- EN: Override vanilla window -->
+	<PawnEdtior.OverrideVanilla>Заменять стандартное окно</PawnEdtior.OverrideVanilla>
+</LanguageData>

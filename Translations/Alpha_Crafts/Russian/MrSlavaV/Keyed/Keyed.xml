@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Cancel Bringing Produce -->
+	<AC_CancelBringingProduce>Отменить внесение продукта</AC_CancelBringingProduce>
+	<!-- EN: Cancel bringing produce to the artisan fermenter. -->
+	<AC_CancelBringingProduceDesc>Отменить внесение продукта в ремесленный ферментёр.</AC_CancelBringingProduceDesc>
+	<!-- EN: Quest can't be run at the moment (likely culprit: no allies in the world to offer it) -->
+	<AC_CantRunQuest>Квест сейчас нельзя запустить (вероятная причина: в мире нет союзников, чтобы его предложить)</AC_CantRunQuest>
+	<!-- EN: This artisan fermenter is not working at the moment -->
+	<AC_CaskNotWorking>Этот ремесленный ферментёр сейчас не работает</AC_CaskNotWorking>
+	<!-- EN: Condiment Effects -->
+	<AC_CondimentEffects>Эффекты приправ</AC_CondimentEffects>
+	<!-- EN: By slowly infusing vinegar with fruit sugars, the mixture develops into a rich, dark balsamic vinegar. Boosts toxin resistance by 15% for 12 hours, aligning with its cleansing qualities. -->
+	<AC_CondimentEffectsBalsamicVinegar>Медленное настаивание уксуса с фруктовыми сахарами превращает смесь в насыщенный тёмный бальзамический уксус. Повышает устойчивость к токсинам на 15% на 12 часов благодаря очищающим свойствам.</AC_CondimentEffectsBalsamicVinegar>
+	<!-- EN: Black garlic is a type of aged garlic that undergoes a fermentation-like process, resulting in soft, dark-colored cloves. Provides very mild regeneration of wounds for 12 hours. -->
+	<AC_CondimentEffectsBlackGarlic>Чёрный чеснок — это выдержанный чеснок, проходящий процесс, похожий на брожение, в результате которого дольки становятся мягкими и тёмными. Даёт очень лёгкую регенерацию ран на 12 часов.</AC_CondimentEffectsBlackGarlic>
+	<!-- EN: A rich, creamy dairy product made by churning cream, commonly used in cooking, baking, and as a spread. It gives a 10% bonus to Blood pumping for 12 hours. -->
+	<AC_CondimentEffectsButter>Насыщенный сливочный молочный продукт, получаемый взбиванием сливок, широко используемый в кулинарии, выпечке и как намазка. Даёт бонус 10% к кровенакачиванию на 12 часов.</AC_CondimentEffectsButter>
+	<!-- EN: A tangy, slightly thickened dairy product made by combining milk with lemon juice, commonly used in baking and cooking to add moisture and a subtle acidity to recipes. Provides +12% Injury Healing Factor; however, slightly reduces Social Impact for its acquired taste. -->
+	<AC_CondimentEffectsButtermilk>Кисловатый слегка загустевший молочный продукт из молока с лимонным соком, широко используемый в выпечке и кулинарии, чтобы добавить влажности и лёгкой кислотности рецептам. Даёт +12% к фактору заживления травм; однако слегка снижает социальное воздействие из-за специфического вкуса.</AC_CondimentEffectsButtermilk>
+	<!-- EN: A thick, sweetened dairy product made by reducing milk, commonly used in desserts, baking, or as a long-lasting ingredient for various recipes. Provides +15% Psychic Sensitivity for a mood-lifting sweetness, but also +5% Rest Fall Rate as it makes the consumer feel sluggish. -->
+	<AC_CondimentEffectsCondensedMilk>Густой подслащённый молочный продукт, получаемый выпариванием молока, широко используемый в десертах, выпечке или как долгохранящийся ингредиент. Даёт +15% к психической чувствительности за поднимающую настроение сладость, но также +5% к скорости потери отдыха, поскольку вызывает вялость.</AC_CondimentEffectsCondensedMilk>
+	<!-- EN: A sweetener made from corn starch, processed to convert some of its glucose into fructose. Provides a large +20% Moving bonus, but also lowers Manipulation by 5% for 12 hours. -->
+	<AC_CondimentEffectsCornSyrup>Подсластитель из кукурузного крахмала, обработанного для превращения части глюкозы во фруктозу. Даёт большой бонус +20% к передвижению, но также снижает манипуляцию на 5% на 12 часов.</AC_CondimentEffectsCornSyrup>
+	<!-- EN: A concentrated extract derived from the purest flavors or aromas of ingredients like fruits, herbs, or spices. Makes you refreshed and ready to harvest some kidneys or something, giving a 5% bonus to Medical tend speed and Medical operation speed for 12 hours. -->
+	<AC_CondimentEffectsEssence>Концентрированный экстракт из чистых вкусов или ароматов ингредиентов, таких как фрукты, травы или специи. Освежает и готовит к сбору почек или что-то в этом роде, давая бонус 5% к скорости врачевания и хирургических операций на 12 часов.</AC_CondimentEffectsEssence>
+	<!-- EN: A savory, fermented liquid made from fish, commonly used as a flavorful condiment. +8% Manipulation for 12 hours, enhances dexterity for cooking and crafting, but lowers Social impact due to its strong smell. -->
+	<AC_CondimentEffectsFishSauce>Пикантная сброженная жидкость из рыбы, широко используемая как ароматная приправа. +8% к манипуляции на 12 часов улучшает ловкость, но снижает социальное воздействие из-за сильного запаха.</AC_CondimentEffectsFishSauce>
+	<!-- EN: A finely ground powder made from non-wheat sources such as nuts, seeds, or alternative grains. Increases mood by 3 for 12 hours. -->
+	<AC_CondimentEffectsFlour>Тонко смолотый порошок из непшеничных источников, таких как орехи, семена или альтернативное зерно. Повышает настроение на 3 на 12 часов.</AC_CondimentEffectsFlour>
+	<!-- EN: A clarified butter with a rich, nutty flavor, prized for its high smoke point and long shelf life. It gives a 12% bonus to Blood pumping and a 2.5% bonus to immunity gain speed for 12 hours. -->
+	<AC_CondimentEffectsGhee>Топлёное масло с насыщенным ореховым вкусом, ценится за высокую точку дымления и долгий срок хранения. Даёт бонус 12% к кровенакачиванию и бонус 2,5% к скорости набора иммунитета на 12 часов.</AC_CondimentEffectsGhee>
+	<!-- EN: A rich, savory sauce made by combining meat drippings with flavorful stock, thickened for a smooth texture and bold flavor. Increases animal gather speed and yield for 10% for 12 hours. -->
+	<AC_CondimentEffectsGravy>Насыщенный пикантный соус из мясного сока с ароматным бульоном, загущённый для гладкой текстуры и яркого вкуса. Увеличивает скорость и выход сбора с животных на 10% на 12 часов.</AC_CondimentEffectsGravy>
+	<!-- EN: Infused oil is crafted by steeping rich oil with herbal medicine or aromatic spices inside an infuser. Increases toxic environment resistance for 20% for 12 hours. -->
+	<AC_CondimentEffectsInfusedOil>Настоянное масло получают, выдерживая насыщенное масло с растительным лекарством или ароматными специями внутри инфиузера. Повышает устойчивость к токсичной среде на 20% на 12 часов.</AC_CondimentEffectsInfusedOil>
+	<!-- EN: A sweet spread made by cooking fruits with sugar, jam preserves the flavors of ripe fruit while creating a thick, spreadable consistency. Makes you forget your problems for a while, reducing the duration of negative memories by 20% for 2 days. -->
+	<AC_CondimentEffectsJam>Сладкая намазка из фруктов, сваренных с сахаром, джем сохраняет вкусы спелых фруктов и приобретает густую намазываемую консистенцию. Заставляет на время забыть проблемы, сокращая длительность негативных воспоминаний на 20% на 2 дня.</AC_CondimentEffectsJam>
+	<!-- EN: A traditional paste made by fermenting soybeans with koji, known for its rich, savory flavor. Provides +5% Psychic Sensitivity and +5% Blood Filtration for 12 hours. -->
+	<AC_CondimentEffectsMiso>Традиционная паста из сброженных соевых бобов с кодзи, известная насыщенным пикантным вкусом. Даёт +5% к психической чувствительности и +5% к фильтрации крови на 12 часов.</AC_CondimentEffectsMiso>
+	<!-- EN: A thick, dark syrup created as a byproduct of the sugar refining process, especially from sugarcane. Provides a 5% bonus to Global learning factor and a 5% Rest fall rate factor reduction for 12 hours. -->
+	<AC_CondimentEffectsMolasses>Густой тёмный сироп, побочный продукт рафинирования сахара, особенно тростникового. Даёт бонус 5% к общему фактору обучения и снижение фактора потери отдыха на 5% на 12 часов.</AC_CondimentEffectsMolasses>
+	<!-- EN: A versatile, high-quality liquid used for cooking, crafting, and various artisan processes. Increases toxic environment resistance for 10% for 12 hours. -->
+	<AC_CondimentEffectsOil>Универсальная высококачественная жидкость для кулинарии, ремесла и различных ремесленных процессов. Повышает устойчивость к токсичной среде на 10% на 12 часов.</AC_CondimentEffectsOil>
+	<!-- EN: A rare, glimmering syrup distilled from aerofleet blue gel. Light as air yet richly sweet. Makes the colonist hover slightly over 12 hours, ignoring terrain movement costs. -->
+	<AC_CondimentEffectsSkySyrup>Редкий мерцающий сироп, перегнанный из синего геля аэрофлота. Лёгкий как воздух, но насыщенно сладкий. Заставляет колониста слегка парить в течение 12 часов, игнорируя издержки передвижения по местности.</AC_CondimentEffectsSkySyrup>
+	<!-- EN: A tangy, creamy dairy product made by curdling milk with vinegar, offering a rich texture and flavor perfect for enhancing both savory and sweet dishes. Provides +5% Immunity Gain Speed for 12 hours for a probiotic benefit but slightly decreases Move Speed due to its richness. -->
+	<AC_CondimentEffectsSourCream>Кисловатый сливочный молочный продукт, получаемый сквашиванием молока уксусом, с насыщенной текстурой и вкусом, идеальный для пикантных и сладких блюд. Даёт +5% к скорости набора иммунитета на 12 часов за пробиотики, но слегка снижает скорость передвижения из-за жирности.</AC_CondimentEffectsSourCream>
+	<!-- EN: Acting as condiment (if VE Cooking is present) -->
+	<AC_CondimentEffectsTitle>Действует как приправа (при наличии VE Cooking)</AC_CondimentEffectsTitle>
+	<!-- EN: A savory, salty paste born from wort and vegetable puree. Rich in umami, it’s as polarizing as it is iconic. Increases Global Work Speed by 10% for 12 hours. -->
+	<AC_CondimentEffectsVegemite>Пикантная солёная паста из сусла и овощного пюре. Богато умами, столь же противоречива, сколь и культова. Увеличивает общую скорость работы на 10% на 12 часов.</AC_CondimentEffectsVegemite>
+	<!-- EN: A sharp, acidic liquid created by fermenting produce, used for cooking, preserving food, and crafting artisan goods. Boosts toxin resistance by 10% for 12 hours, aligning with its cleansing qualities. -->
+	<AC_CondimentEffectsVinegar>Острая кислая жидкость, создаваемая брожением продуктов, используется в кулинарии, консервировании и ремесле. Повышает устойчивость к токсинам на 10% на 12 часов благодаря очищающим свойствам.</AC_CondimentEffectsVinegar>
+	<!-- EN: The outer peel of citrus fruits, rich in aromatic oils and vibrant flavors. Provides a bright flavor boosting joy, lowering Joy fall rate factor for 10% for 12 hours. -->
+	<AC_CondimentEffectsZest>Внешняя кожура цитрусовых, богатая ароматическими маслами и яркими вкусами. Даёт яркий вкус, повышающий радость и снижающий фактор потери радости на 10% на 12 часов.</AC_CondimentEffectsZest>
+	<!-- EN: Disable Artisan Trading quests -->
+	<AC_DisableQuests>Отключить ремесленные торговые квесты</AC_DisableQuests>
+	<!-- EN: Disables Artisan Trading quests from triggering. Bear in mind these quests are independent of any other quests or storyteller events (raids, manhunters, etc). They don't "take a slot" -->
+	<AC_DisableQuests_Description>Отключает запуск ремесленных торговых квестов. Учтите, что эти квесты независимы от других квестов и событий рассказчика (рейдов, охоты манхантеров и т. д.). Они не «занимают слот»</AC_DisableQuests_Description>
+	<!-- EN: This infuser is not working at the moment -->
+	<AC_InfuserNotWorking>Этот инфиузер сейчас не работает</AC_InfuserNotWorking>
+	<!-- EN: Produce to Insert -->
+	<AC_InsertProduceDesc>Продукт для внесения</AC_InsertProduceDesc>
+	<!-- EN: Artisan goods market value modifier -->
+	<AC_MarketValueModifier>Модификатор рыночной стоимости ремесленных товаров</AC_MarketValueModifier>
+	<!-- EN: The market value of artisan goods will be multiplied by this rate. 0.1 means artisan goods will be basically worthless, while 5 will quintuple their value, and therefore the profit. Make millionaires out of fermented fish, I don't care! -->
+	<AC_MarketValueModifierTooltip>Рыночная стоимость ремесленных товаров будет умножена на эту величину. 0.1 означает, что ремесленные товары будут почти ничего не стоить, а 5 увеличит их ценность впятеро, а значит и прибыль. Сделайте миллионерами из сброженной рыбы, мне всё равно!</AC_MarketValueModifierTooltip>
+	<!-- EN: Can't be used on ghouls -->
+	<AC_NotOnGhouls>Нельзя использовать на упырях</AC_NotOnGhouls>
+	<!-- EN: Artisan Trading quest multiplier (lower means getting the event more often) -->
+	<AC_QuestRate>Множитель частоты ремесленных торговых квестов (меньше — событие чаще)</AC_QuestRate>
+	<!-- EN: The frequency of the Artisan Trading quest being offered is multiplied by this number (with a multiplier of 1, it is offered every between 15 and 30 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal quests, it works independently. -->
+	<AC_QuestRateTooltip>Частота предложения ремесленного торгового квеста умножается на это число (при множителе 1 он предлагается случайно каждые 15–30 дней). Числа ниже 1 сокращают время, выше — увеличивают. Учтите, что это событие не «заменяет» обычные квесты, оно работает независимо.</AC_QuestRateTooltip>
+	<!-- EN: Reset -->
+	<AC_Reset>Сбросить</AC_Reset>
+	<!-- EN: Bring Produce -->
+	<AC_StartInsertion>Внести продукт</AC_StartInsertion>
+	<!-- EN: Bring produce to the artisan fermenter to start processing -->
+	<AC_StartInsertionDesc>Внести продукт в ремесленный ферментёр, чтобы начать обработку</AC_StartInsertionDesc>
+	<!-- EN: Artisan product mod options modifier x{0} -->
+	<AC_StatsReport_ArtisanProduct>Модификатор ремесленного продукта из настроек мода x{0}</AC_StatsReport_ArtisanProduct>
+	<!-- EN: Needs to target a colonist -->
+	<AC_TargetAPawn>Нужно нацелить на колониста</AC_TargetAPawn>
+	<!-- EN: Use dropdown designator for machines (requires game reload) -->
+	<AC_UseDropdownForMachines>Использовать выпадающий список для машин (требуется перезагрузка игры)</AC_UseDropdownForMachines>
+	<!-- EN: If this is ON, all buildings added by this mod will appear under a single designator for the artisan workshop, and clicking on it will bring up a dropdown menu to select the rest. OFF by default as it confused people. Requires game reload. -->
+	<AC_UseDropdownForMachines_Description>Если включено, все постройки этого мода появятся под одним обозначением для ремесленной мастерской, и щелчок по нему откроет выпадающее меню для выбора остальных. По умолчанию выключено, поскольку сбивало людей с толку. Требуется перезагрузка игры.</AC_UseDropdownForMachines_Description>
+	<!-- EN: The product has spoiled due to a power failure in the artisan fermenter -->
+	<AC_VinegarFailurePower>Продукт испортился из-за сбоя питания в ремесленном ферментёре</AC_VinegarFailurePower>
+</LanguageData>

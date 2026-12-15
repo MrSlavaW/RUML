@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: questDescription(askerIsNull==true)-&gt;A derelict radio beacon seems to be emitting faint radio signals with a location tracker. By decrypting these signals, we have discovered that they seem to be leading to a ruined library not far from [map_definite]. The site may contain rare manuscripts, lost knowledge, or valuable data archives, making it worth investigating.  We should proceed cautiously, as the beacon's signal may draw hostile attention to the library’s location. -->
+	<Abooks_OpportunitySite_RuinedLibrary.questDescriptionRules.rulesStrings>questDescription(askerIsNull==true)-&gt;A derelict radio beacon seems to be emitting faint radio signals with a location tracker. By decrypting these signals, we have discovered that they seem to be leading to a ruined library not far from [map_definite]. The site may contain rare manuscripts, lost knowledge, or valuable data archives, making it worth investigating.  We should proceed cautiously, as the beacon's signal may draw hostile attention to the library’s location.</Abooks_OpportunitySite_RuinedLibrary.questDescriptionRules.rulesStrings>
+	<!-- EN: questName(priority=1)-&gt;[library] [discovered] -->
+	<Abooks_OpportunitySite_RuinedLibrary.questNameRules.rulesStrings>questName(priority=1)-&gt;[library] [discovered]</Abooks_OpportunitySite_RuinedLibrary.questNameRules.rulesStrings>
+	<!-- EN: Quest expired: [resolvedQuestName] -->
+	<Abooks_OpportunitySite_RuinedLibrary.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Срок задания истёк: [resolvedQuestName]</Abooks_OpportunitySite_RuinedLibrary.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+	<!-- EN: Intercepted communications indicate the ruined library has been scavenged by others. The quest [resolvedQuestName] has expired. -->
+	<Abooks_OpportunitySite_RuinedLibrary.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Перехваченные сообщения указывают, что руины библиотеки были разграблены другими. Задание [resolvedQuestName] истекло.</Abooks_OpportunitySite_RuinedLibrary.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+</LanguageData>

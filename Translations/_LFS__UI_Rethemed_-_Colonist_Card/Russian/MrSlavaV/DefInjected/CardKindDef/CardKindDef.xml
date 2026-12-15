@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Tame animals, yours or another faction's. Beside the portrait, then the card's width under it: the tags, readouts, activity and status effects are blocks like the rest.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Animal.description>Приручённые животные, ваши или другой фракции. Рядом с портретом, затем на всю ширину карточки под ним: теги, показания, занятость и эффекты состояния — блоки, как остальные.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Animal.description>
+	<!-- EN: animal -->
+	<Animal.label>животное</Animal.label>
+	<!-- EN: Clothes, armor and anything else to wear.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Apparel.description>Одежда, броня и всё остальное, что можно носить.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Apparel.description>
+	<!-- EN: apparel -->
+	<Apparel.label>одежда</Apparel.label>
+	<!-- EN: A bed or sleeping spot, a person's or an animal's, and the room it's in.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Bed.description>Кровать или спальное место, человека или животного, и помещение, в котором она находится.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Bed.description>
+	<!-- EN: bed -->
+	<Bed.label>кровать</Bed.label>
+	<!-- EN: Any other building: furniture, art, power, walls.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Building.description>Любое другое здание: мебель, искусство, энергия, стены.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Building.description>
+	<!-- EN: building -->
+	<Building.label>здание</Building.label>
+	<!-- EN: A person's or an animal's body, with the portrait of who it was. Beside the portrait, then the card's width under it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Corpse.description>Тело человека или животного с портретом того, кем оно было. Рядом с портретом, затем на всю ширину карточки под ним.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Corpse.description>
+	<!-- EN: body -->
+	<Corpse.label>тело</Corpse.label>
+	<!-- EN: A plant sown by your colonists, or growing in a growing zone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Crop.description>Растение, посеянное вашими колонистами или растущее в зоне выращивания.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Crop.description>
+	<!-- EN: crop -->
+	<Crop.label>культура</Crop.label>
+	<!-- EN: A deep drill, what it brings up from below and how far it is to the next portion.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Drill.description>Глубокий бур, что он добывает снизу и насколько далеко до следующей порции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Drill.description>
+	<!-- EN: deep drill -->
+	<Drill.label>глубокий бур</Drill.label>
+	<!-- EN: A fishing zone, and how much fish is in its water.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<FishingZone.description>Зона рыбалки и то, сколько рыбы в её воде.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</FishingZone.description>
+	<!-- EN: fishing zone -->
+	<FishingZone.label>зона рыбалки</FishingZone.label>
+	<!-- EN: Meals, raw food and anything else that feeds.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Food.description>Блюда, сырая еда и всё остальное, чем можно питаться.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Food.description>
+	<!-- EN: food -->
+	<Food.label>еда</Food.label>
+	<!-- EN: A growing zone, and how its crop is doing across it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<GrowingZone.description>Зона выращивания и то, как её культура растёт по всей зоне.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</GrowingZone.description>
+	<!-- EN: growing zone -->
+	<GrowingZone.label>зона выращивания</GrowingZone.label>
+	<!-- EN: Any other item: resources, materials, bodies, artifacts.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Item.description>Любой другой предмет: ресурсы, материалы, тела, артефакты.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Item.description>
+	<!-- EN: item -->
+	<Item.label>предмет</Item.label>
+	<!-- EN: Medicine, and drugs from beer to luciferium.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Medicine.description>Медикаменты и наркотики от пива до люциферия.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Medicine.description>
+	<!-- EN: medicine or drug -->
+	<Medicine.label>лекарство или наркотик</Medicine.label>
+	<!-- EN: A blade, club or any other melee weapon lying about.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<MeleeWeapon.description>Клинок, дубина или любое другое холодное оружие, лежащее рядом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</MeleeWeapon.description>
+	<!-- EN: melee weapon -->
+	<MeleeWeapon.label>холодное оружие</MeleeWeapon.label>
+	<!-- EN: Colonists and anyone else humanlike: prisoners, slaves, visitors, raiders. Beside the portrait, then the card's width under it: the tags, readouts, activity and status effects are blocks like the rest.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Person.description>Колонисты и все остальные человекоподобные: пленники, рабы, посетители, рейдеры. Рядом с портретом, затем на всю ширину карточки под ним: теги, показания, занятость и эффекты состояния — блоки, как остальные.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Person.description>
+	<!-- EN: person -->
+	<Person.label>человек</Person.label>
+	<!-- EN: Any other plant: grass, bushes, trees.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Plant.description>Любое другое растение: трава, кусты, деревья.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Plant.description>
+	<!-- EN: wild plant or tree -->
+	<Plant.label>дикое растение или дерево</Plant.label>
+	<!-- EN: A gun, bow or any other ranged weapon lying about.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<RangedWeapon.description>Ружьё, лук или любое другое дистанционное оружие, лежащее рядом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</RangedWeapon.description>
+	<!-- EN: ranged weapon -->
+	<RangedWeapon.label>дистанционное оружие</RangedWeapon.label>
+	<!-- EN: A research bench, simple or hi-tech.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ResearchBench.description>Исследовательский стол, простой или высокотехнологичный.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ResearchBench.description>
+	<!-- EN: research bench -->
+	<ResearchBench.label>исследовательский стол</ResearchBench.label>
+	<!-- EN: A settlement on the world map, yours or another faction's.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Settlement.description>Поселение на мировой карте, ваше или другой фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Settlement.description>
+	<!-- EN: settlement -->
+	<Settlement.label>поселение</Settlement.label>
+	<!-- EN: A stockpile zone, how full it is and what's in it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Stockpile.description>Зона склада, насколько она заполнена и что в ней находится.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Stockpile.description>
+	<!-- EN: stockpile -->
+	<Stockpile.label>склад</Stockpile.label>
+	<!-- EN: A shelf or any other building that stores things, how full it is and what's in it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Storage.description>Полка или любое другое здание, хранящее предметы, насколько оно заполнено и что в нём находится.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Storage.description>
+	<!-- EN: storage building -->
+	<Storage.label>здание склада</Storage.label>
+	<!-- EN: A turret, and its gun.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Turret.description>Турель и её орудие.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Turret.description>
+	<!-- EN: turret -->
+	<Turret.label>турель</Turret.label>
+	<!-- EN: A vehicle from Vehicle Framework, Vanilla Vehicles Expanded or another mod built on it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Vehicle.description>Транспорт из Vehicle Framework, Vanilla Vehicles Expanded или другого мода на их основе.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Vehicle.description>
+	<!-- EN: vehicle -->
+	<Vehicle.label>транспортное средство</Vehicle.label>
+	<!-- EN: Animals that belong to no faction, manhunters too. Beside the portrait, then the card's width under it: the tags, readouts, activity and status effects are blocks like the rest.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WildAnimal.description>Животные, не принадлежащие никакой фракции, включая манхантеров. Рядом с портретом, затем на всю ширину карточки под ним: теги, показания, занятость и эффекты состояния — блоки, как остальные.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WildAnimal.description>
+	<!-- EN: wild animal -->
+	<WildAnimal.label>дикое животное</WildAnimal.label>
+	<!-- EN: A bench that takes bills: crafting spots, stoves, smithies, butcher's tables, drug labs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Workbench.description>Верстак, принимающий задания: места для ремесла, плиты, кузницы, мясницкие столы, наркотические лаборатории.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Workbench.description>
+	<!-- EN: workbench -->
+	<Workbench.label>верстак</Workbench.label>
+	<!-- EN: Any other site on the world map: caravans, camps, quest sites.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WorldObject.description>Любой другой объект на мировой карте: караваны, лагеря, места заданий.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WorldObject.description>
+	<!-- EN: world site -->
+	<WorldObject.label>мировой объект</WorldObject.label>
+	<!-- EN: A tile on the world map with nothing on it selected.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WorldTile.description>Клетка на мировой карте, на которой ничего не выбрано.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WorldTile.description>
+	<!-- EN: world tile -->
+	<WorldTile.label>мировая клетка</WorldTile.label>
+</LanguageData>

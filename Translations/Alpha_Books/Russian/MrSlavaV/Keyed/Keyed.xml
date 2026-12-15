@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Reader will get the {0} ability. -->
+	<ABooks_Ability>Читатель получит способность {0}.</ABooks_Ability>
+	<!-- EN: Reader will get {1} charges of the {0} ability. -->
+	<ABooks_Ability_Charges>Читатель получит заряды способности {0} в количестве {1}.</ABooks_Ability_Charges>
+	<!-- EN: Reader will get one of the following abilities: {0}. -->
+	<ABooks_Ability_Several>Читатель получит одну из следующих способностей: {0}.</ABooks_Ability_Several>
+	<!-- EN: Reader will get one of the following abilities: {0} with {1} charges. -->
+	<ABooks_Ability_Several_Charges>Читатель получит одну из следующих способностей: {0} с зарядами в количестве {1}.</ABooks_Ability_Several_Charges>
+	<!-- EN: Reading this book will give advantages to the reader when on the {0} biome. -->
+	<ABooks_Biome>Чтение этой книги даст читателю преимущества в биоме {0}.</ABooks_Biome>
+	<!-- EN: Reader will learn some... very creative insults for an enemy faction, which will entice them to raid the colony with {0}x strength. -->
+	<ABooks_CallRaids>Читатель выучит несколько... очень изобретательных оскорблений для вражеской фракции, которые сподвигнут её совершить налёт на колонию с силой {0}x.</ABooks_CallRaids>
+	<!-- EN: Disable Ruined Library quests -->
+	<ABooks_DisableQuests>Отключить задания «Руины библиотеки»</ABooks_DisableQuests>
+	<!-- EN: Disables Ruined Library quests from triggering. Bear in mind these quests are independent of any other quests or storyteller events (raids, manhunters, etc). -->
+	<ABooks_DisableQuests_Description>Отключает срабатывание заданий «Руины библиотеки». Имейте в виду: эти задания независимы от любых других заданий или событий рассказчика (налётов, манхантеров и т. д.).</ABooks_DisableQuests_Description>
+	<!-- EN: Disable colonists auto-reading ruined books -->
+	<ABooks_DisableReadRuinedBooks>Отключить автоматическое чтение колонистами разрушенных книг</ABooks_DisableReadRuinedBooks>
+	<!-- EN: By default colonists will auto-read ruined books, destroying them. By enabling this you'll allow these books to be stored indefinitely, for example for their research bonus. -->
+	<ABooks_DisableReadRuinedBooksTooltip>По умолчанию колонисты автоматически читают разрушенные книги, уничтожая их. Включив это, вы сможете хранить эти книги бесконечно, например ради их бонуса к исследованию.</ABooks_DisableReadRuinedBooksTooltip>
+	<!-- EN: Studying this treatise unlocks durathread as a material, enabling its crafting and use in construction and crafting projects. Anything created out of cloth by the reader will from now on be made with durathread instead, which has better qualities. -->
+	<ABooks_DurathreadTechniques>Изучение этого трактата открывает дюратред как материал, позволяя изготавливать и использовать его в строительстве и ремесле. Всё, что читатель создаёт из ткани, отныне будет делаться из дюратреда, который обладает лучшими качествами.</ABooks_DurathreadTechniques>
+	<!-- EN: Reader will receive a mood bonus of {0} for {1}. -->
+	<ABooks_ExtraMood>Читатель получит бонус к настроению {0} на {1}.</ABooks_ExtraMood>
+	<!-- EN: for a day -->
+	<ABooks_ForADay>на день</ABooks_ForADay>
+	<!-- EN: for {0} days -->
+	<ABooks_ForXDays>на {0} дн.</ABooks_ForXDays>
+	<!-- EN: Reader will receive {0} for {1} -->
+	<ABooks_Hediff>Читатель получит {0} на {1}</ABooks_Hediff>
+	<!-- EN: Reader will receive {0} -->
+	<ABooks_HediffNoTime>Читатель получит {0}</ABooks_HediffNoTime>
+	<!-- EN: Reading this book will discover {0} new map locations on the world map. -->
+	<ABooks_NewMapLocations>Чтение этой книги откроет {0} новых местоположений на мировой карте.</ABooks_NewMapLocations>
+	<!-- EN: The text is nonsensical and nearly unreadable. It is a mystery what effect reading it may have, if any. -->
+	<ABooks_Nonsense>Текст бессмыслен и почти нечитаем. Загадка, какой эффект может оказать его чтение, если вообще окажет.</ABooks_Nonsense>
+	<!-- EN: (Not tallied) -->
+	<ABooks_NotTallied>(Не учтено)</ABooks_NotTallied>
+	<!-- EN: This ruined book won't provide any benefit to the reader except a meager amount of recreation, and it will basically disintegrate after being read. -->
+	<ABooks_Nothing>Эта разрушенная книга не принесёт читателю никакой пользы, кроме небольшого отдыха, и после чтения практически рассыплется.</ABooks_Nothing>
+	<!-- EN: Ruined Library quests multiplier (lower means getting the event more often) -->
+	<ABooks_QuestRate>Множитель заданий «Руины библиотеки» (меньше — событие чаще)</ABooks_QuestRate>
+	<!-- EN: The frequency of the Ruined Library quest being offered is multiplied by this number (with a multiplier of 1, it is offered every between 15 and 30 days at random). Numbers below 1 decrease the time, while numbers above it increase it. Note that this event doesn't "replace" normal quests, it works independently. -->
+	<ABooks_QuestRateTooltip>Частота предложения задания «Руины библиотеки» умножается на это число (при множителе 1 оно предлагается случайно каждые 15–30 дней). Числа ниже 1 уменьшают интервал, выше — увеличивают. Учтите, что это событие не «заменяет» обычные задания, оно работает независимо.</ABooks_QuestRateTooltip>
+	<!-- EN: Through an unknown mechanism, reading this book will trigger a random astronomical incident. -->
+	<ABooks_RandomAstronomicalIncident>Через неизвестный механизм чтение этой книги вызовет случайное астрономическое происшествие.</ABooks_RandomAstronomicalIncident>
+	<!-- EN: Reader will receive a random inspiration. -->
+	<ABooks_RandomInspiration>Читатель получит случайное вдохновение.</ABooks_RandomInspiration>
+	<!-- EN: {0} has acquired a Midas touch, and will turn all finished crafts and structures into gold. -->
+	<ABooks_ReadMidas>{0} приобрёл(а) прикосновение Мидаса и будет превращать все готовые изделия и сооружения в золото.</ABooks_ReadMidas>
+	<!-- EN: Reader will receive a mood bonus or penalty, depending on whether their ideo shares the book's subject as an ideological structure. -->
+	<ABooks_ReligiousMoodImpact>Читатель получит бонус или штраф к настроению в зависимости от того, разделяет ли его идеология тему книги как идеологическую структуру.</ABooks_ReligiousMoodImpact>
+	<!-- EN: Reset -->
+	<ABooks_Reset>Сбросить</ABooks_Reset>
+	<!-- EN: Skill learn factor for -->
+	<ABooks_SkillLearnFactor>Коэффициент обучения навыку для</ABooks_SkillLearnFactor>
+	<!-- EN: Reading this book will provide {0} experience points in a random skill, regardless of passion in it. -->
+	<ABooks_SkillTrainer>Чтение этой книги даст {0} очков опыта к случайному навыку, независимо от страсти к нему.</ABooks_SkillTrainer>
+	<!-- EN: Studying this treatise unlocks stainless steel as a material, enabling its crafting and use in construction and crafting projects. Anything created out of steel by the reader will from now on be made with stainless steel instead, which has better qualities and is non-flammable. -->
+	<ABooks_StainlessSteel>Изучение этого трактата открывает нержавеющую сталь как материал, позволяя изготавливать её и использовать в строительстве и ремесле. Всё, что читатель создаёт из стали, отныне будет делаться из нержавеющей стали, которая обладает лучшими качествами и негорюча.</ABooks_StainlessSteel>
+	<!-- EN: In the {0} biome: +20 % -->
+	<ABooks_StatsReport_MultiplierByBiome>В биоме {0}: +20 %</ABooks_StatsReport_MultiplierByBiome>
+	<!-- EN: In the {0} biome: +20 ºC -->
+	<ABooks_StatsReport_TempMaxByBiome>В биоме {0}: +20 ºC</ABooks_StatsReport_TempMaxByBiome>
+	<!-- EN: In the {0} biome: -20 ºC -->
+	<ABooks_StatsReport_TempMinByBiome>В биоме {0}: −20 ºC</ABooks_StatsReport_TempMinByBiome>
+	<!-- EN: Reading this book will unlock the {0} psycast (level {1}) for the reader. -->
+	<ABooks_UnlockPsycast>Чтение этой книги откроет читателю психическое заклинание {0} (уровень {1}).</ABooks_UnlockPsycast>
+	<!-- EN: Multiplier to number of "useful" books in ruined libraries (less means scarcer) -->
+	<ABooks_UsefulBookMultiplier>Множитель количества «полезных» книг в руинах библиотек (меньше — реже)</ABooks_UsefulBookMultiplier>
+	<!-- EN: The amount of books that aren't ruined or burned that can be found in library quests will be multiplied by this number. 0.1 means books will be ten times as scarcer, while 10 means no ruined books at all. -->
+	<ABooks_UsefulBookMultiplierTooltip>Количество неповреждённых и несгоревших книг, которые можно найти в заданиях библиотеки, умножится на это число. 0,1 означает, что книги будут в десять раз реже, а 10 — что разрушенных книг не будет вовсе.</ABooks_UsefulBookMultiplierTooltip>
+	<!-- EN: {0} has mastered durathread techniques and will use this material instead of cloth. -->
+	<Abooks_ReadDurathreadTechniques>{0} освоил(а) техники дюратреда и будет использовать этот материал вместо ткани.</Abooks_ReadDurathreadTechniques>
+	<!-- EN: {0} has mastered stainless steel and will use this material instead of steel. -->
+	<Abooks_ReadStainlessSteel>{0} освоил(а) нержавеющую сталь и будет использовать этот материал вместо стали.</Abooks_ReadStainlessSteel>
+</LanguageData>

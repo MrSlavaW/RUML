@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Add a block to this row -->
+	<UIRethemedColonistCard_AddCell>Добавить блок в эту строку</UIRethemedColonistCard_AddCell>
+	<!-- EN: Row -->
+	<UIRethemedColonistCard_AddRow>Строка</UIRethemedColonistCard_AddRow>
+	<!-- EN: Add a row at the foot of the card, starting with a block you pick. -->
+	<UIRethemedColonistCard_AddRowTip>Добавить строку внизу карточки, начиная с выбранного вами блока.</UIRethemedColonistCard_AddRowTip>
+	<!-- EN: Splitter -->
+	<UIRethemedColonistCard_AddSplitter>Разделитель</UIRethemedColonistCard_AddSplitter>
+	<!-- EN: Add a splitter at the foot of the card: a rule across it, with a title if you type one. -->
+	<UIRethemedColonistCard_AddSplitterTip>Добавить разделитель внизу карточки: линию поперёк неё с заголовком, если вы его введёте.</UIRethemedColonistCard_AddSplitterTip>
+	<!-- EN: Allowed area for {0} -->
+	<UIRethemedColonistCard_AreaMenu>Разрешённая зона для {0}</UIRethemedColonistCard_AreaMenu>
+	<!-- EN: Colonists -->
+	<UIRethemedColonistCard_Blk_BedForColonists>Колонисты</UIRethemedColonistCard_Blk_BedForColonists>
+	<!-- EN: Prisoners -->
+	<UIRethemedColonistCard_Blk_BedForPrisoners>Пленные</UIRethemedColonistCard_Blk_BedForPrisoners>
+	<!-- EN: Slaves -->
+	<UIRethemedColonistCard_Blk_BedForSlaves>Рабы</UIRethemedColonistCard_Blk_BedForSlaves>
+	<!-- EN: Blighted -->
+	<UIRethemedColonistCard_Blk_Blighted>Поражено болезнью</UIRethemedColonistCard_Blk_Blighted>
+	<!-- EN: {0} cells -->
+	<UIRethemedColonistCard_Blk_Cells>{0} клеток</UIRethemedColonistCard_Blk_Cells>
+	<!-- EN: Click to close the Bills tab. -->
+	<UIRethemedColonistCard_Blk_CloseBills>Щёлкните, чтобы закрыть вкладку «Задания».</UIRethemedColonistCard_Blk_CloseBills>
+	<!-- EN: Click to close the Research tab. -->
+	<UIRethemedColonistCard_Blk_CloseResearch>Щёлкните, чтобы закрыть вкладку «Исследование».</UIRethemedColonistCard_Blk_CloseResearch>
+	<!-- EN: At this rate it falls apart in {0}. -->
+	<UIRethemedColonistCard_Blk_DeterioratingTip>При такой скорости оно развалится через {0}.</UIRethemedColonistCard_Blk_DeterioratingTip>
+	<!-- EN: {0} damage x {1} shots, every {2}s from aiming to cooling down. Misses aren't counted. -->
+	<UIRethemedColonistCard_Blk_DpsTip>{0} урона x {1} выстрелов каждые {2} с от прицеливания до остывания. Промахы не учитываются.</UIRethemedColonistCard_Blk_DpsTip>
+	<!-- EN: Being drilled now. -->
+	<UIRethemedColonistCard_Blk_DrillBusy>Сейчас идёт бурение.</UIRethemedColonistCard_Blk_DrillBusy>
+	<!-- EN: {0} {1} left within the drill's reach. -->
+	<UIRethemedColonistCard_Blk_DrillLeft>В пределах досягаемости бура осталось {0} {1}.</UIRethemedColonistCard_Blk_DrillLeft>
+	<!-- EN: It can't be drilled without power. -->
+	<UIRethemedColonistCard_Blk_DrillNoPower>Его нельзя бурить без энергии.</UIRethemedColonistCard_Blk_DrillNoPower>
+	<!-- EN: Nothing -->
+	<UIRethemedColonistCard_Blk_DrillNothing>Ничего</UIRethemedColonistCard_Blk_DrillNothing>
+	<!-- EN: Each portion brings up {0} {1}, times the driller's mining yield. -->
+	<UIRethemedColonistCard_Blk_DrillPortion>Каждая порция добывает {0} {1}, умноженные на выход горного дела бурильщика.</UIRethemedColonistCard_Blk_DrillPortion>
+	<!-- EN: Nothing worth more is left within reach, so it brings up {0} for as long as it's drilled. -->
+	<UIRethemedColonistCard_Blk_DrillRock>В пределах досягаемости не осталось ничего стоящего больше, поэтому он добывает {0}, пока им бурят.</UIRethemedColonistCard_Blk_DrillRock>
+	<!-- EN: Dying -->
+	<UIRethemedColonistCard_Blk_Dying>Умирает</UIRethemedColonistCard_Blk_Dying>
+	<!-- EN: Fishing -->
+	<UIRethemedColonistCard_Blk_Fishing>Рыбалка</UIRethemedColonistCard_Blk_Fishing>
+	<!-- EN: Not allowed -->
+	<UIRethemedColonistCard_Blk_FishingOff>Не разрешено</UIRethemedColonistCard_Blk_FishingOff>
+	<!-- EN: Frozen -->
+	<UIRethemedColonistCard_Blk_Frozen>Заморожено</UIRethemedColonistCard_Blk_Frozen>
+	<!-- EN: {0} Wd stored -->
+	<UIRethemedColonistCard_Blk_GridStored>{0} Вт·дн сохранено</UIRethemedColonistCard_Blk_GridStored>
+	<!-- EN: The game's info text goes here -->
+	<UIRethemedColonistCard_Blk_InfoTextPreview>Информационный текст игры идёт сюда</UIRethemedColonistCard_Blk_InfoTextPreview>
+	<!-- EN: {0} wounds, {1} of them waiting to be tended {2} scars -->
+	<UIRethemedColonistCard_Blk_InjuriesTip>{0} ран, {1} из них ждут обработки, {2} шрамов</UIRethemedColonistCard_Blk_InjuriesTip>
+	<!-- EN: Leafless -->
+	<UIRethemedColonistCard_Blk_Leafless>Без листвы</UIRethemedColonistCard_Blk_Leafless>
+	<!-- EN: Long ({0} cells) -->
+	<UIRethemedColonistCard_Blk_Long>Большая ({0} клеток)</UIRethemedColonistCard_Blk_Long>
+	<!-- EN: Mature -->
+	<UIRethemedColonistCard_Blk_Mature>Зрелое</UIRethemedColonistCard_Blk_Mature>
+	<!-- EN: Medical -->
+	<UIRethemedColonistCard_Blk_MedicalBed>Медицинская</UIRethemedColonistCard_Blk_MedicalBed>
+	<!-- EN: Medium ({0} cells) -->
+	<UIRethemedColonistCard_Blk_Medium>Средняя ({0} клеток)</UIRethemedColonistCard_Blk_Medium>
+	<!-- EN: +{0} more -->
+	<UIRethemedColonistCard_Blk_More>+{0} ещё</UIRethemedColonistCard_Blk_More>
+	<!-- EN: Natural goodwill: {0} -->
+	<UIRethemedColonistCard_Blk_NaturalGoodwill>Естественное расположение: {0}</UIRethemedColonistCard_Blk_NaturalGoodwill>
+	<!-- EN: No bills -->
+	<UIRethemedColonistCard_Blk_NoBills>Нет заданий</UIRethemedColonistCard_Blk_NoBills>
+	<!-- EN: No fish -->
+	<UIRethemedColonistCard_Blk_NoFish>Нет рыбы</UIRethemedColonistCard_Blk_NoFish>
+	<!-- EN: No one -->
+	<UIRethemedColonistCard_Blk_NoOwner>Никто</UIRethemedColonistCard_Blk_NoOwner>
+	<!-- EN: Nothing -->
+	<UIRethemedColonistCard_Blk_NoResearch>Ничего</UIRethemedColonistCard_Blk_NoResearch>
+	<!-- EN: Nothing is being researched, so the bench sits idle. Pick a project on the Research tab. -->
+	<UIRethemedColonistCard_Blk_NoResearchTip>Ничего не исследуется, поэтому верстак простаивает. Выберите проект во вкладке «Исследование».</UIRethemedColonistCard_Blk_NoResearchTip>
+	<!-- EN: Not addictive -->
+	<UIRethemedColonistCard_Blk_NotAddictive>Не вызывает зависимости</UIRethemedColonistCard_Blk_NotAddictive>
+	<!-- EN: Not growing -->
+	<UIRethemedColonistCard_Blk_NotGrowing>Не растёт</UIRethemedColonistCard_Blk_NotGrowing>
+	<!-- EN: Not sowing -->
+	<UIRethemedColonistCard_Blk_NotSowing>Не засевается</UIRethemedColonistCard_Blk_NotSowing>
+	<!-- EN: Off -->
+	<UIRethemedColonistCard_Blk_Off>Выключено</UIRethemedColonistCard_Blk_Off>
+	<!-- EN: Click to open the Bills tab. -->
+	<UIRethemedColonistCard_Blk_OpenBills>Щёлкните, чтобы открыть вкладку «Задания».</UIRethemedColonistCard_Blk_OpenBills>
+	<!-- EN: Click to open the Research tab. -->
+	<UIRethemedColonistCard_Blk_OpenResearch>Щёлкните, чтобы открыть вкладку «Исследование».</UIRethemedColonistCard_Blk_OpenResearch>
+	<!-- EN: Owner -->
+	<UIRethemedColonistCard_Blk_Owner>Владелец</UIRethemedColonistCard_Blk_Owner>
+	<!-- EN: Owners -->
+	<UIRethemedColonistCard_Blk_Owners>Владельцы</UIRethemedColonistCard_Blk_Owners>
+	<!-- EN: Paused -->
+	<UIRethemedColonistCard_Blk_Paused>Приостановлено</UIRethemedColonistCard_Blk_Paused>
+	<!-- EN: Long -->
+	<UIRethemedColonistCard_Blk_RangeLong>Большая</UIRethemedColonistCard_Blk_RangeLong>
+	<!-- EN: Medium -->
+	<UIRethemedColonistCard_Blk_RangeMedium>Средняя</UIRethemedColonistCard_Blk_RangeMedium>
+	<!-- EN: Short -->
+	<UIRethemedColonistCard_Blk_RangeShort>Малая</UIRethemedColonistCard_Blk_RangeShort>
+	<!-- EN: Touch -->
+	<UIRethemedColonistCard_Blk_RangeTouch>Предельно малая</UIRethemedColonistCard_Blk_RangeTouch>
+	<!-- EN: Ready -->
+	<UIRethemedColonistCard_Blk_Ready>Готово</UIRethemedColonistCard_Blk_Ready>
+	<!-- EN: {0} of {1} research points done -->
+	<UIRethemedColonistCard_Blk_ResearchTip>Выполнено {0} из {1} исследовательских очков</UIRethemedColonistCard_Blk_ResearchTip>
+	<!-- EN: Rotting -->
+	<UIRethemedColonistCard_Blk_Rotting>Гниёт</UIRethemedColonistCard_Blk_Rotting>
+	<!-- EN: Click to select it. Shift-click to add it to what's selected. -->
+	<UIRethemedColonistCard_Blk_SelectFacility>Щёлкните, чтобы выбрать его. Shift-щелчок добавит его к выбранному.</UIRethemedColonistCard_Blk_SelectFacility>
+	<!-- EN: Short ({0} cells) -->
+	<UIRethemedColonistCard_Blk_Short>Малая ({0} клеток)</UIRethemedColonistCard_Blk_Short>
+	<!-- EN: Sowing -->
+	<UIRethemedColonistCard_Blk_Sowing>Засев</UIRethemedColonistCard_Blk_Sowing>
+	<!-- EN: Suspended -->
+	<UIRethemedColonistCard_Blk_Suspended>Приостановлено</UIRethemedColonistCard_Blk_Suspended>
+	<!-- EN: tainted -->
+	<UIRethemedColonistCard_Blk_Tainted>заражено</UIRethemedColonistCard_Blk_Tainted>
+	<!-- EN: Through the year: {0} to {1} -->
+	<UIRethemedColonistCard_Blk_TemperatureRange>В течение года: от {0} до {1}</UIRethemedColonistCard_Blk_TemperatureRange>
+	<!-- EN: {0} tiles -->
+	<UIRethemedColonistCard_Blk_Tiles>{0} клеток</UIRethemedColonistCard_Blk_Tiles>
+	<!-- EN: Aims for {0}s before firing, then cools down for {1}s. -->
+	<UIRethemedColonistCard_Blk_TimingTip>Прицеливается {0} с перед выстрелом, затем остывает {1} с.</UIRethemedColonistCard_Blk_TimingTip>
+	<!-- EN: Touch ({0} cells) -->
+	<UIRethemedColonistCard_Blk_Touch>Предельно малая ({0} клеток)</UIRethemedColonistCard_Blk_Touch>
+	<!-- EN: Yours -->
+	<UIRethemedColonistCard_Blk_YourFaction>Ваша</UIRethemedColonistCard_Blk_YourFaction>
+	<!-- EN: Contents: centre -->
+	<UIRethemedColonistCard_CellAlignCenter>Содержимое: по центру</UIRethemedColonistCard_CellAlignCenter>
+	<!-- EN: Contents: left -->
+	<UIRethemedColonistCard_CellAlignLeft>Содержимое: слева</UIRethemedColonistCard_CellAlignLeft>
+	<!-- EN: Contents: right -->
+	<UIRethemedColonistCard_CellAlignRight>Содержимое: справа</UIRethemedColonistCard_CellAlignRight>
+	<!-- EN: Background: set by its row -->
+	<UIRethemedColonistCard_CellBackgroundByRow>Фон: задаётся строкой</UIRethemedColonistCard_CellBackgroundByRow>
+	<!-- EN: Turn its background off -->
+	<UIRethemedColonistCard_CellBackgroundOff>Выключить его фон</UIRethemedColonistCard_CellBackgroundOff>
+	<!-- EN: Turn its background on -->
+	<UIRethemedColonistCard_CellBackgroundOn>Включить его фон</UIRethemedColonistCard_CellBackgroundOn>
+	<!-- EN: Click for its options. Drag to move it. -->
+	<UIRethemedColonistCard_CellTip>Щёлкните для его параметров. Перетащите, чтобы переместить его.</UIRethemedColonistCard_CellTip>
+	<!-- EN: Width: {0}x -->
+	<UIRethemedColonistCard_CellWidth>Ширина: {0}x</UIRethemedColonistCard_CellWidth>
+	<!-- EN: Change block... -->
+	<UIRethemedColonistCard_ChangeBlock>Изменить блок...</UIRethemedColonistCard_ChangeBlock>
+	<!-- EN: Click to close the Factions tab. -->
+	<UIRethemedColonistCard_CloseFaction>Щёлкните, чтобы закрыть вкладку «Фракции».</UIRethemedColonistCard_CloseFaction>
+	<!-- EN: Click to close the Genes tab. -->
+	<UIRethemedColonistCard_CloseGenes>Щёлкните, чтобы закрыть вкладку «Гены».</UIRethemedColonistCard_CloseGenes>
+	<!-- EN: Click to close the Health tab. -->
+	<UIRethemedColonistCard_CloseHealth>Щёлкните, чтобы закрыть вкладку «Здоровье».</UIRethemedColonistCard_CloseHealth>
+	<!-- EN: Click to close the Ideoligions tab. -->
+	<UIRethemedColonistCard_CloseIdeo>Щёлкните, чтобы закрыть вкладку «Идеологии».</UIRethemedColonistCard_CloseIdeo>
+	<!-- EN: Click to close the Schedule. -->
+	<UIRethemedColonistCard_CloseSchedule>Щёлкните, чтобы закрыть «Расписание».</UIRethemedColonistCard_CloseSchedule>
+	<!-- EN: Drag to move this row -->
+	<UIRethemedColonistCard_DragRow>Перетащите, чтобы переместить эту строку</UIRethemedColonistCard_DragRow>
+	<!-- EN: Click to close the Bio tab. -->
+	<UIRethemedColonistCard_Glance_CloseBio>Щёлкните, чтобы закрыть вкладку «Биография».</UIRethemedColonistCard_Glance_CloseBio>
+	<!-- EN: Click to close the Needs tab. -->
+	<UIRethemedColonistCard_Glance_CloseNeeds>Щёлкните, чтобы закрыть вкладку «Потребности».</UIRethemedColonistCard_Glance_CloseNeeds>
+	<!-- EN: Level -->
+	<UIRethemedColonistCard_Glance_Level>Уровень</UIRethemedColonistCard_Glance_Level>
+	<!-- EN: Click to open the Bio tab. -->
+	<UIRethemedColonistCard_Glance_OpenBio>Щёлкните, чтобы открыть вкладку «Биография».</UIRethemedColonistCard_Glance_OpenBio>
+	<!-- EN: Click to open the Needs tab. -->
+	<UIRethemedColonistCard_Glance_OpenNeeds>Щёлкните, чтобы открыть вкладку «Потребности».</UIRethemedColonistCard_Glance_OpenNeeds>
+	<!-- EN: Certainty: {0} -->
+	<UIRethemedColonistCard_IdeoCertainty>Уверенность: {0}</UIRethemedColonistCard_IdeoCertainty>
+	<!-- EN: Role: {0} -->
+	<UIRethemedColonistCard_IdeoRole>Роль: {0}</UIRethemedColonistCard_IdeoRole>
+	<!-- EN: Idle -->
+	<UIRethemedColonistCard_Idle>Без дела</UIRethemedColonistCard_Idle>
+	<!-- EN: You've changed this layout. Reset puts the original back. -->
+	<UIRethemedColonistCard_KindCustomized>Вы изменили этот макет. Сброс вернёт исходный.</UIRethemedColonistCard_KindCustomized>
+	<!-- EN: {0}... -->
+	<UIRethemedColonistCard_KindGroup>{0}...</UIRethemedColonistCard_KindGroup>
+	<!-- EN: Card height -->
+	<UIRethemedColonistCard_KindHeight>Высота карточки</UIRethemedColonistCard_KindHeight>
+	<!-- EN: Fit -->
+	<UIRethemedColonistCard_KindHeightFit>По содержимому</UIRethemedColonistCard_KindHeightFit>
+	<!-- EN: Let {0} cards fit what's on them again? The height you set for them will be lost. -->
+	<UIRethemedColonistCard_KindHeightResetConfirm>Пусть карточки {0} снова подгоняются под содержимое? Ваша заданная для них высота будет потеряна.</UIRethemedColonistCard_KindHeightResetConfirm>
+	<!-- EN: Nothing to reset: these cards fit what's on them. -->
+	<UIRethemedColonistCard_KindHeightResetNothing>Нечего сбрасывать: эти карточки подгоняются под содержимое.</UIRethemedColonistCard_KindHeightResetNothing>
+	<!-- EN: Fit what's on them again. -->
+	<UIRethemedColonistCard_KindHeightResetTip>Снова подгонять под содержимое.</UIRethemedColonistCard_KindHeightResetTip>
+	<!-- EN: How tall {0} cards are, from {1} to {2}, before "Card scale". Until you move it they fit what's on them, as "Dynamic height sizing" says. Once it's set they keep that height whatever's on them: a list on them scrolls, and rows that still don't fit are cut short. They never take more than most of the screen. -->
+	<UIRethemedColonistCard_KindHeightTip>Насколько высоки карточки {0}, от {1} до {2}, перед «Масштабом карточки». Пока вы её не переместите, они подгоняются под содержимое, как говорит «Динамический размер высоты». Когда задана, они сохраняют эту высоту независимо от содержимого: список на них прокручивается, а строки, которые всё равно не помещаются, обрезаются. Они никогда не занимают больше большей части экрана.</UIRethemedColonistCard_KindHeightTip>
+	<!-- EN: Show the game's info on {0} cards instead of this layout -->
+	<UIRethemedColonistCard_KindHide>Показывать информацию игры на карточках {0} вместо этого макета</UIRethemedColonistCard_KindHide>
+	<!-- EN: Leave the icons off {0} cards, so each line shows only its words -->
+	<UIRethemedColonistCard_KindIconsOff>Оставить иконки выключенными на карточках {0}, чтобы каждая строка показывала только свои слова</UIRethemedColonistCard_KindIconsOff>
+	<!-- EN: Show the icons beside the words on {0} cards -->
+	<UIRethemedColonistCard_KindIconsOn>Показывать иконки рядом со словами на карточках {0}</UIRethemedColonistCard_KindIconsOn>
+	<!-- EN: off -->
+	<UIRethemedColonistCard_KindOff>выкл.</UIRethemedColonistCard_KindOff>
+	<!-- EN: Leave the picture off {0} cards, so their rows run the card's full width from the top -->
+	<UIRethemedColonistCard_KindPictureOff>Оставить изображение выключенным на карточках {0}, чтобы их строки шли на всю ширину карточки сверху</UIRethemedColonistCard_KindPictureOff>
+	<!-- EN: Show the picture at the top left of {0} cards, as a creature's card shows its portrait -->
+	<UIRethemedColonistCard_KindPictureOn>Показывать изображение в левом верхнем углу карточек {0}, как карточка существа показывает его портрет</UIRethemedColonistCard_KindPictureOn>
+	<!-- EN: Use this layout on {0} cards -->
+	<UIRethemedColonistCard_KindShow>Использовать этот макет на карточках {0}</UIRethemedColonistCard_KindShow>
+	<!-- EN: Card width -->
+	<UIRethemedColonistCard_KindWidth>Ширина карточки</UIRethemedColonistCard_KindWidth>
+	<!-- EN: {0} (follows Card width) -->
+	<UIRethemedColonistCard_KindWidthFollows>{0} (следует «Ширине карточки»)</UIRethemedColonistCard_KindWidthFollows>
+	<!-- EN: Make {0} cards as wide as the "Card width" setting ({1}) again? The width you set for them will be lost. -->
+	<UIRethemedColonistCard_KindWidthResetConfirm>Сделать карточки {0} снова такими же широкими, как настройка «Ширина карточки» ({1})? Ваша заданная для них ширина будет потеряна.</UIRethemedColonistCard_KindWidthResetConfirm>
+	<!-- EN: Nothing to reset: these cards follow the "Card width" setting. -->
+	<UIRethemedColonistCard_KindWidthResetNothing>Нечего сбрасывать: эти карточки следуют настройке «Ширина карточки».</UIRethemedColonistCard_KindWidthResetNothing>
+	<!-- EN: Follow the "Card width" setting again ({0}). -->
+	<UIRethemedColonistCard_KindWidthResetTip>Снова следовать настройке «Ширина карточки» ({0}).</UIRethemedColonistCard_KindWidthResetTip>
+	<!-- EN: How wide {0} cards are, from 70% to 130% of the card's usual width, whatever the "Card width" setting is ({1} now). Until you move it, they follow that setting. "Card scale" still draws them bigger or smaller from there. -->
+	<UIRethemedColonistCard_KindWidthTip>Насколько широки карточки {0}, от 70% до 130% обычной ширины карточки, независимо от настройки «Ширина карточки» (сейчас {1}). Пока вы её не переместите, они следуют этой настройке. «Масштаб карточки» всё равно рисует их больше или меньше оттуда.</UIRethemedColonistCard_KindWidthTip>
+	<!-- EN: No rows. Add a row or a splitter above. -->
+	<UIRethemedColonistCard_LayoutEmpty>Нет строк. Добавьте строку или разделитель выше.</UIRethemedColonistCard_LayoutEmpty>
+	<!-- EN: Rows run down the card, beside its picture where they start beside it. Each holds up to six blocks side by side; click a block to change it, its width, or move or remove it, drag it to another place or another row, and + to add one. Drag rows by their handle. Rows with nothing to show are left out. A row's buttons set its background (each block its own, one shared panel, or none) and its widths (fixed, or left aligned). -->
+	<UIRethemedColonistCard_LayoutHint>Строки идут вниз по карточке, рядом с её изображением там, где начинаются рядом. Каждая содержит до шести блоков бок о бок; щёлкните блок, чтобы изменить его, его ширину, переместить или удалить его, перетащите его в другое место или другую строку, а + добавляет блок. Перетаскивайте строки за их ручку. Строки без содержимого пропускаются. Кнопки строки задают её фон (каждый блок свой, одна общая панель или нет) и её ширины (фиксированные или выравнивание влево).</UIRethemedColonistCard_LayoutHint>
+	<!-- EN: Card layouts -->
+	<UIRethemedColonistCard_Layouts>Макеты карточек</UIRethemedColonistCard_Layouts>
+	<!-- EN: Cards for plants, zones, storage, weapons, apparel, food, buildings, items and the world map are drawn in the layouts set here. Untick to show the game's info on them as before. -->
+	<UIRethemedColonistCard_LayoutsTip>Карточки растений, зон, складов, оружия, одежды, еды, зданий, предметов и мировой карты рисуются в макетах, заданных здесь. Снимите отметку, чтобы показывать на них информацию игры, как раньше.</UIRethemedColonistCard_LayoutsTip>
+	<!-- EN: Click to look at {0}. -->
+	<UIRethemedColonistCard_LookAt>Щёлкните, чтобы посмотреть на {0}.</UIRethemedColonistCard_LookAt>
+	<!-- EN: Missing: {0} -->
+	<UIRethemedColonistCard_MissingBlock>Отсутствует: {0}</UIRethemedColonistCard_MissingBlock>
+	<!-- EN: UI Rethemed - Colonist Card -->
+	<UIRethemedColonistCard_ModName>UI Rethemed - Colonist Card</UIRethemedColonistCard_ModName>
+	<!-- EN: Move left -->
+	<UIRethemedColonistCard_MoveCellLeft>Переместить влево</UIRethemedColonistCard_MoveCellLeft>
+	<!-- EN: Move right -->
+	<UIRethemedColonistCard_MoveCellRight>Переместить вправо</UIRethemedColonistCard_MoveCellRight>
+	<!-- EN: Move down -->
+	<UIRethemedColonistCard_MoveRowDown>Переместить вниз</UIRethemedColonistCard_MoveRowDown>
+	<!-- EN: Move up -->
+	<UIRethemedColonistCard_MoveRowUp>Переместить вверх</UIRethemedColonistCard_MoveRowUp>
+	<!-- EN: Click to choose the area this pawn is allowed in. -->
+	<UIRethemedColonistCard_OpenAreas>Щёлкните, чтобы выбрать зону, разрешённую этой пешке.</UIRethemedColonistCard_OpenAreas>
+	<!-- EN: Click to see this faction. -->
+	<UIRethemedColonistCard_OpenFaction>Щёлкните, чтобы увидеть эту фракцию.</UIRethemedColonistCard_OpenFaction>
+	<!-- EN: Click to open the Genes tab. -->
+	<UIRethemedColonistCard_OpenGenes>Щёлкните, чтобы открыть вкладку «Гены».</UIRethemedColonistCard_OpenGenes>
+	<!-- EN: Click to open the Health tab. -->
+	<UIRethemedColonistCard_OpenHealth>Щёлкните, чтобы открыть вкладку «Здоровье».</UIRethemedColonistCard_OpenHealth>
+	<!-- EN: Click to see this ideoligion. -->
+	<UIRethemedColonistCard_OpenIdeo>Щёлкните, чтобы увидеть эту идеологию.</UIRethemedColonistCard_OpenIdeo>
+	<!-- EN: Click to open the Schedule. -->
+	<UIRethemedColonistCard_OpenSchedule>Щёлкните, чтобы открыть «Расписание».</UIRethemedColonistCard_OpenSchedule>
+	<!-- EN: Card layouts -->
+	<UIRethemedColonistCard_Page_Layouts>Макеты карточек</UIRethemedColonistCard_Page_Layouts>
+	<!-- EN: What each kind of card shows, row by row. -->
+	<UIRethemedColonistCard_Page_LayoutsTip>Что показывает каждый вид карточки, строка за строкой.</UIRethemedColonistCard_Page_LayoutsTip>
+	<!-- EN: Tabs -->
+	<UIRethemedColonistCard_Page_Tabs>Вкладки</UIRethemedColonistCard_Page_Tabs>
+	<!-- EN: The order of the tab buttons above the card ({0}). -->
+	<UIRethemedColonistCard_Page_TabsTip>Порядок кнопок вкладок над карточкой ({0}).</UIRethemedColonistCard_Page_TabsTip>
+	<!-- EN: The colonist card -->
+	<UIRethemedColonistCard_PartCard>Карточка колониста</UIRethemedColonistCard_PartCard>
+	<!-- EN: The colonist card's tab buttons -->
+	<UIRethemedColonistCard_PartTabs>Кнопки вкладок карточки колониста</UIRethemedColonistCard_PartTabs>
+	<!-- EN: The kind of card being changed. Click to pick another. -->
+	<UIRethemedColonistCard_PickKindTip>Вид изменяемой карточки. Щёлкните, чтобы выбрать другой.</UIRethemedColonistCard_PickKindTip>
+	<!-- EN: For any card -->
+	<UIRethemedColonistCard_PickerAny>Для любой карточки</UIRethemedColonistCard_PickerAny>
+	<!-- EN: For {0} cards -->
+	<UIRethemedColonistCard_PickerFor>Для карточек {0}</UIRethemedColonistCard_PickerFor>
+	<!-- EN: Records (as the Bio tab keeps them) -->
+	<UIRethemedColonistCard_PickerRecords>Записи (как их хранит вкладка «Биография»)</UIRethemedColonistCard_PickerRecords>
+	<!-- EN: Stats -->
+	<UIRethemedColonistCard_PickerStats>Характеристики</UIRethemedColonistCard_PickerStats>
+	<!-- EN: Stats ({0} has these) -->
+	<UIRethemedColonistCard_PickerStatsOf>Характеристики (есть у {0})</UIRethemedColonistCard_PickerStatsOf>
+	<!-- EN: Choose a block -->
+	<UIRethemedColonistCard_PickerTitle>Выберите блок</UIRethemedColonistCard_PickerTitle>
+	<!-- EN: Right click to {0}. -->
+	<UIRethemedColonistCard_PortraitClick>Правый щелчок, чтобы {0}.</UIRethemedColonistCard_PortraitClick>
+	<!-- EN: Preview -->
+	<UIRethemedColonistCard_Preview>Предпросмотр</UIRethemedColonistCard_Preview>
+	<!-- EN: The card's own tags and readouts go here -->
+	<UIRethemedColonistCard_PreviewHead>Собственные теги и показания карточки идут сюда</UIRethemedColonistCard_PreviewHead>
+	<!-- EN: Load a game to see a preview here. -->
+	<UIRethemedColonistCard_PreviewNoGame>Загрузите игру, чтобы увидеть здесь предпросмотр.</UIRethemedColonistCard_PreviewNoGame>
+	<!-- EN: There's no {0} on the current map to preview. Select one in game to see it here. -->
+	<UIRethemedColonistCard_PreviewNone>На текущей карте нет {0} для предпросмотра. Выберите один в игре, чтобы увидеть его здесь.</UIRethemedColonistCard_PreviewNone>
+	<!-- EN: Remove -->
+	<UIRethemedColonistCard_RemoveCell>Удалить</UIRethemedColonistCard_RemoveCell>
+	<!-- EN: Remove this row -->
+	<UIRethemedColonistCard_RemoveRow>Удалить эту строку</UIRethemedColonistCard_RemoveRow>
+	<!-- EN: Reset -->
+	<UIRethemedColonistCard_ResetLayout>Сбросить</UIRethemedColonistCard_ResetLayout>
+	<!-- EN: Put the original layout back for {0} cards? Your changes to it will be lost. -->
+	<UIRethemedColonistCard_ResetLayoutConfirm>Вернуть исходный макет для карточек {0}? Ваши изменения будут потеряны.</UIRethemedColonistCard_ResetLayoutConfirm>
+	<!-- EN: Nothing to reset: this is the kind's original layout. -->
+	<UIRethemedColonistCard_ResetLayoutNothing>Нечего сбрасывать: это исходный макет вида.</UIRethemedColonistCard_ResetLayoutNothing>
+	<!-- EN: Put this kind's original layout back. -->
+	<UIRethemedColonistCard_ResetLayoutTip>Вернуть исходный макет этого вида.</UIRethemedColonistCard_ResetLayoutTip>
+	<!-- EN: Widths: fixed -->
+	<UIRethemedColonistCard_RowAlignFixed>Ширины: фиксированные</UIRethemedColonistCard_RowAlignFixed>
+	<!-- EN: Widths: left aligned -->
+	<UIRethemedColonistCard_RowAlignLeft>Ширины: выравнивание влево</UIRethemedColonistCard_RowAlignLeft>
+	<!-- EN: Click to switch. Fixed: the blocks share the row by their widths (1x, 2x, 3x), so they line up with the rows above and below. Left aligned: each block only as wide as what it shows, from the left, the last taking the rest of the row; where they don't all fit, they share it as fixed. -->
+	<UIRethemedColonistCard_RowAlignTip>Щёлкните, чтобы переключить. Фиксированные: блоки делят строку по своим ширинам (1x, 2x, 3x), поэтому выравниваются со строками выше и ниже. Выравнивание влево: каждый блок только шириной своего содержимого, слева, последний занимает остаток строки; где они все не помещаются, они делят её как фиксированные.</UIRethemedColonistCard_RowAlignTip>
+	<!-- EN: Background: none -->
+	<UIRethemedColonistCard_RowBackgroundNone>Фон: нет</UIRethemedColonistCard_RowBackgroundNone>
+	<!-- EN: Background: each block its own -->
+	<UIRethemedColonistCard_RowBackgroundOwn>Фон: каждый блок свой</UIRethemedColonistCard_RowBackgroundOwn>
+	<!-- EN: Background: one shared panel -->
+	<UIRethemedColonistCard_RowBackgroundShared>Фон: одна общая панель</UIRethemedColonistCard_RowBackgroundShared>
+	<!-- EN: Click to go round them: each block on a background of its own; the row's blocks on one shared panel, shared with the rows next to it that have one; or no background at all, straight on the card. Blocks without a background of their own have a faint line between them. -->
+	<UIRethemedColonistCard_RowBackgroundTip>Щёлкните, чтобы перебрать их по кругу: каждый блок на собственном фоне; блоки строки на одной общей панели, общей со соседними строками с панелью; или вообще без фона, прямо на карточке. У блоков без собственного фона тонкая линия между ними.</UIRethemedColonistCard_RowBackgroundTip>
+	<!-- EN: Click to keep only these selected. -->
+	<UIRethemedColonistCard_SelectKind>Щёлкните, чтобы оставить выбранными только эти.</UIRethemedColonistCard_SelectKind>
+	<!-- EN: Click to select only this one. Shift-click to deselect it. -->
+	<UIRethemedColonistCard_SelectOne>Щёлкните, чтобы выбрать только этот. Shift-щелчок снимает выделение.</UIRethemedColonistCard_SelectOne>
+	<!-- EN: Activity -->
+	<UIRethemedColonistCard_Settings_ActivityHeading>Занятость</UIRethemedColonistCard_Settings_ActivityHeading>
+	<!-- EN: What other animals are doing -->
+	<UIRethemedColonistCard_Settings_AnimalActivity>Чем занимаются другие животные</UIRethemedColonistCard_Settings_AnimalActivity>
+	<!-- EN: A wild animal's card, or another faction's animal's, shows what it's doing, as yours do. The game keeps that to itself, so untick to leave their activity row empty. -->
+	<UIRethemedColonistCard_Settings_AnimalActivityTip>Карточка дикого животного или животного другой фракции показывает, чем оно занимается, как ваши. Игра скрывает это, поэтому снимите отметку, чтобы оставить их строку занятости пустой.</UIRethemedColonistCard_Settings_AnimalActivityTip>
+	<!-- EN: Colonist card -->
+	<UIRethemedColonistCard_Settings_Card>Карточка колониста</UIRethemedColonistCard_Settings_Card>
+	<!-- EN: Card size -->
+	<UIRethemedColonistCard_Settings_CardCard>Размер карточки</UIRethemedColonistCard_Settings_CardCard>
+	<!-- EN: {0} wide, {1} scale -->
+	<UIRethemedColonistCard_Settings_CardSummary>{0} ширина, {1} масштаб</UIRethemedColonistCard_Settings_CardSummary>
+	<!-- EN: The inspect pane in the bottom-left corner, for colonists and anything else you select, built like the Inspector Tabs windows above it: the name on a dark title bar with the green honeycomb and a settings gear; the pawn's portrait beside tags for gender, age and faction and what the pawn is doing; the bars as readouts with an icon square like the Gear tab's; and the rest of the info as a list. Buttons, bars and info other mods add to it are kept and themed with it. -->
+	<UIRethemedColonistCard_Settings_CardTip>Панель осмотра в левом нижнем углу для колонистов и всего остального, что вы выбираете, построенная как окна вкладок Inspector Tabs над ней: название на тёмной полосе заголовка с зелёными сотами и шестерёнкой настроек; портрет пешки рядом с тегами пола, возраста и фракции и тем, чем пешка занимается; полосы в виде показаний с квадратной иконкой, как во вкладке «Снаряжение»; и остальная информация в виде списка. Кнопки, полосы и информация, добавляемые другими модами, сохраняются и оформляются вместе с ней.</UIRethemedColonistCard_Settings_CardTip>
+	<!-- EN: Drug needs -->
+	<UIRethemedColonistCard_Settings_DrugNeeds>Наркотические потребности</UIRethemedColonistCard_Settings_DrugNeeds>
+	<!-- EN: A pawn's dependency on a drug (psychite, luciferium, alcohol and any other, a mod's too), or on any drug at all. They share this one row. -->
+	<UIRethemedColonistCard_Settings_DrugNeedsTip>Зависимость пешки от наркотика (психита, люциферия, алкоголя и любого другого, включая модового) или от любого наркотика вообще. У них одна общая строка.</UIRethemedColonistCard_Settings_DrugNeedsTip>
+	<!-- EN: Dynamic height sizing -->
+	<UIRethemedColonistCard_Settings_DynamicHeight>Динамический размер высоты</UIRethemedColonistCard_Settings_DynamicHeight>
+	<!-- EN: The card for an item, a building, a zone or an animal is only as tall as what's on it, and grows to fit all of its card layout's rows, up to most of the screen, past which its info scrolls. Off, it's a colonist's card's full height, growing only for a layout that needs more. A colonist's card with its needs and skills always fits what's on it. -->
+	<UIRethemedColonistCard_Settings_DynamicHeightTip>Карточка предмета, здания, зоны или животного имеет только высоту своего содержимого и растёт, чтобы поместить все строки своего макета карточки, до большей части экрана, после чего её информация прокручивается. Выключено — полная высота карточки колониста, растёт только для макета, которому нужно больше. Карточка колониста с её потребностями и навыками всегда помещает своё содержимое.</UIRethemedColonistCard_Settings_DynamicHeightTip>
+	<!-- EN: Food policy button on the title bar -->
+	<UIRethemedColonistCard_Settings_FoodButton>Кнопка пищевой политики на полосе заголовка</UIRethemedColonistCard_Settings_FoodButton>
+	<!-- EN: Beside a pawn's medicine button, the food they may eat, as on the Assign tab: a click picks another policy or edits them. Untick to leave it out. -->
+	<UIRethemedColonistCard_Settings_FoodButtonTip>Рядом с кнопкой медикаментов пешки — еда, которую ей можно есть, как во вкладке «Назначение»: щелчок выбирает другую политику или редактирует их. Снимите отметку, чтобы убрать её.</UIRethemedColonistCard_Settings_FoodButtonTip>
+	<!-- EN: Card layouts button on the title bar -->
+	<UIRethemedColonistCard_Settings_LayoutButton>Кнопка макетов карточек на полосе заголовка</UIRethemedColonistCard_Settings_LayoutButton>
+	<!-- EN: A button beside the settings gear, on a card drawn in a layout (an item, a zone, a vehicle...), that opens the settings' "Card layouts" page on that kind of card, to change what it shows. Untick to hide it; the page is still in the settings. -->
+	<UIRethemedColonistCard_Settings_LayoutButtonTip>Кнопка рядом с шестерёнкой настроек на карточке, нарисованной в макете (предмет, зона, транспорт...), открывающая страницу настроек «Макеты карточек» для этого вида карточки, чтобы изменить то, что она показывает. Снимите отметку, чтобы скрыть её; страница остаётся в настройках.</UIRethemedColonistCard_Settings_LayoutButtonTip>
+	<!-- EN: Medicine button on the title bar -->
+	<UIRethemedColonistCard_Settings_MedicineButton>Кнопка медикаментов на полосе заголовка</UIRethemedColonistCard_Settings_MedicineButton>
+	<!-- EN: Beside a pawn's defensive behaviour button, the medicine they may be treated with, as on the Health tab: a click picks another or opens the defaults. Untick to leave it out. -->
+	<UIRethemedColonistCard_Settings_MedicineButtonTip>Рядом с кнопкой оборонительного поведения пешки — медикаменты, которыми её можно лечить, как во вкладке «Здоровье»: щелчок выбирает другие или открывает настройки по умолчанию. Снимите отметку, чтобы убрать её.</UIRethemedColonistCard_Settings_MedicineButtonTip>
+	<!-- EN: Other mods' buttons on the title bar -->
+	<UIRethemedColonistCard_Settings_ModButtons>Кнопки других модов на полосе заголовка</UIRethemedColonistCard_Settings_ModButtons>
+	<!-- EN: Buttons other mods draw beside a selection's name, such as Rimdex's, go on the title bar with the card's own, drawn as they are. Untick to leave them where those mods draw them. -->
+	<UIRethemedColonistCard_Settings_ModButtonsTip>Кнопки, которые другие моды рисуют рядом с именем выбора, такие как у Rimdex, идут на полосу заголовка вместе с собственными кнопками карточки, в исходном виде. Снимите отметку, чтобы оставить их там, где их рисуют эти моды.</UIRethemedColonistCard_Settings_ModButtonsTip>
+	<!-- EN: Right click from {0} -->
+	<UIRethemedColonistCard_Settings_ModClick>Правый щелчок из {0}</UIRethemedColonistCard_Settings_ModClick>
+	<!-- EN: Right click the card's portrait to {0}. -->
+	<UIRethemedColonistCard_Settings_ModClickTip>Щёлкните правой кнопкой по портрету карточки, чтобы {0}.</UIRethemedColonistCard_Settings_ModClickTip>
+	<!-- EN: Marks from {0} -->
+	<UIRethemedColonistCard_Settings_ModMarks>Маркеры из {0}</UIRethemedColonistCard_Settings_ModMarks>
+	<!-- EN: Show the marks {0} gives a pawn down the sides of the card's portrait, after any guilty mark. -->
+	<UIRethemedColonistCard_Settings_ModMarksTip>Показывать маркеры, которые {0} даёт пешке, по бокам портрета карточки, после любого маркера вины.</UIRethemedColonistCard_Settings_ModMarksTip>
+	<!-- EN: Portrait from {0} -->
+	<UIRethemedColonistCard_Settings_ModPortrait>Портрет из {0}</UIRethemedColonistCard_Settings_ModPortrait>
+	<!-- EN: Show {0}'s portrait in the card's slot in place of the game's, and leave out the one {0} draws beside the card. Pawns it has no portrait for keep the game's. -->
+	<UIRethemedColonistCard_Settings_ModPortraitTip>Показывать портрет из {0} в слоте карточки вместо игрового и пропускать тот, что {0} рисует рядом с карточкой. Для пешек без портрета у него остаётся игровой.</UIRethemedColonistCard_Settings_ModPortraitTip>
+	<!-- EN: Need bar height -->
+	<UIRethemedColonistCard_Settings_NeedBarHeight>Высота полосы потребности</UIRethemedColonistCard_Settings_NeedBarHeight>
+	<!-- EN: How tall each need's bar is, as a share of its row: from a thin 10% line to 100%, the row's full height. 75% is the usual size. -->
+	<UIRethemedColonistCard_Settings_NeedBarHeightTip>Насколько высока полоса каждой потребности как доля её строки: от тонкой линии 10% до 100%, полной высоты строки. Обычный размер — 75%.</UIRethemedColonistCard_Settings_NeedBarHeightTip>
+	<!-- EN: Need bar notches -->
+	<UIRethemedColonistCard_Settings_NeedNotches>Отметки на полосах потребностей</UIRethemedColonistCard_Settings_NeedNotches>
+	<!-- EN: Each need's bar is ticked at its thresholds, as the Needs tab ticks them. Untick for plain bars. -->
+	<UIRethemedColonistCard_Settings_NeedNotchesTip>Полоса каждой потребности отмечена на её порогах, как их отмечает вкладка «Потребности». Снимите для простых полос.</UIRethemedColonistCard_Settings_NeedNotchesTip>
+	<!-- EN: Needs as a percentage -->
+	<UIRethemedColonistCard_Settings_NeedPercent>Потребности в процентах</UIRethemedColonistCard_Settings_NeedPercent>
+	<!-- EN: Each need shows its level as a percentage alone, centred where its bar was, in place of its bar. -->
+	<UIRethemedColonistCard_Settings_NeedPercentTip>Каждая потребность показывает свой уровень только в процентах по центру там, где была её полоса, вместо полосы.</UIRethemedColonistCard_Settings_NeedPercentTip>
+	<!-- EN: Needs shown -->
+	<UIRethemedColonistCard_Settings_NeedsCard>Показываемые потребности</UIRethemedColonistCard_Settings_NeedsCard>
+	<!-- EN: Defaults -->
+	<UIRethemedColonistCard_Settings_NeedsDefaults>По умолчанию</UIRethemedColonistCard_Settings_NeedsDefaults>
+	<!-- EN: Put the needs back in the game's order, each shown or hidden as it comes? The order and choices you've set will be lost. -->
+	<UIRethemedColonistCard_Settings_NeedsDefaultsConfirm>Вернуть потребности в порядок игры, каждую показанной или скрытой, как в игре? Ваш заданный порядок и выбор будут потеряны.</UIRethemedColonistCard_Settings_NeedsDefaultsConfirm>
+	<!-- EN: Nothing to reset: the needs are in the game's order, each shown or hidden as it comes. -->
+	<UIRethemedColonistCard_Settings_NeedsDefaultsNothing>Нечего сбрасывать: потребности в порядке игры, каждая показана или скрыта, как в игре.</UIRethemedColonistCard_Settings_NeedsDefaultsNothing>
+	<!-- EN: Put the needs back in the game's order, each shown or hidden as it comes. -->
+	<UIRethemedColonistCard_Settings_NeedsDefaultsTip>Вернуть потребности в порядок игры, каждую показанной или скрытой, как в игре.</UIRethemedColonistCard_Settings_NeedsDefaultsTip>
+	<!-- EN: Needs -->
+	<UIRethemedColonistCard_Settings_NeedsHeading>Потребности</UIRethemedColonistCard_Settings_NeedsHeading>
+	<!-- EN: Which needs a pawn's needs card lists, top to bottom. Drag a need to its place or move it with its arrows, and use its eye to show or hide it. Minor ones such as beauty, comfort and outdoors start hidden, so the card shows what matters. Mood and mech energy aren't here, as the card's readouts show them. -->
+	<UIRethemedColonistCard_Settings_NeedsHint>Какие потребности перечисляет карточка потребностей пешки сверху вниз. Перетащите потребность на её место или переместите стрелками и используйте её глаз, чтобы показать или скрыть её. Второстепенные, такие как красота, комфорт и на улице, поначалу скрыты, чтобы карточка показывала важное. Настроения и энергии механоидов здесь нет, так как их показывают показания карточки.</UIRethemedColonistCard_Settings_NeedsHint>
+	<!-- EN: Themed parts -->
+	<UIRethemedColonistCard_Settings_PartsCard>Оформленные части</UIRethemedColonistCard_Settings_PartsCard>
+	<!-- EN: Which parts are themed. Untick one to use the game's own. -->
+	<UIRethemedColonistCard_Settings_PartsHint>Какие части оформлены. Снимите отметку с одной, чтобы использовать игровую.</UIRethemedColonistCard_Settings_PartsHint>
+	<!-- EN: {0} of {1} -->
+	<UIRethemedColonistCard_Settings_PartsSummary>{0} из {1}</UIRethemedColonistCard_Settings_PartsSummary>
+	<!-- EN: Pawns -->
+	<UIRethemedColonistCard_Settings_PawnsCard>Пешки</UIRethemedColonistCard_Settings_PawnsCard>
+	<!-- EN: Other mods -->
+	<UIRethemedColonistCard_Settings_PortraitsHeading>Другие моды</UIRethemedColonistCard_Settings_PortraitsHeading>
+	<!-- EN: Card scale -->
+	<UIRethemedColonistCard_Settings_Scale>Масштаб карточки</UIRethemedColonistCard_Settings_Scale>
+	<!-- EN: How big the colonist card is, on the map and the world map, from 70% to 130%. Everything on it grows or shrinks together, so it keeps its look at any size, and its width is the card width above at this scale. The tabs and the tab windows above it move with its top. A kind of card can have a width and height of its own, set in the card layouts editor beside these options. -->
+	<UIRethemedColonistCard_Settings_ScaleTip>Какой величины карточка колониста на карте и мировой карте — от 70% до 130%. Всё на ней растёт или сжимается вместе, поэтому она сохраняет вид при любом размере, а её ширина при этом масштабе равна ширине карточки выше. Вкладки и окна вкладок над ней смещаются вместе с её верхом. У вида карточки могут быть собственные ширина и высота, заданные в редакторе макетов карточек рядом с этими параметрами.</UIRethemedColonistCard_Settings_ScaleTip>
+	<!-- EN: Self-tend toggle on the title bar -->
+	<UIRethemedColonistCard_Settings_SelfTendButton>Переключатель самообработки на полосе заголовка</UIRethemedColonistCard_Settings_SelfTendButton>
+	<!-- EN: Beside a colonist's defensive behaviour button, whether they may tend their own wounds, lit green while they may, as the Health tab's tick. Untick to leave it out. -->
+	<UIRethemedColonistCard_Settings_SelfTendButtonTip>Рядом с кнопкой оборонительного поведения колониста — то, может ли он сам обрабатывать свои раны, подсвечено зелёным, пока может, как отметка во вкладке «Здоровье». Снимите отметку, чтобы убрать его.</UIRethemedColonistCard_Settings_SelfTendButtonTip>
+	<!-- EN: Skill bar height -->
+	<UIRethemedColonistCard_Settings_SkillBarHeight>Высота полосы навыка</UIRethemedColonistCard_Settings_SkillBarHeight>
+	<!-- EN: How tall each skill's bar is, as a share of its row: from a thin 10% line to 100%, the row's full height. 75% is the usual size. -->
+	<UIRethemedColonistCard_Settings_SkillBarHeightTip>Насколько высока полоса каждого навыка как доля его строки: от тонкой линии 10% до 100%, полной высоты строки. Обычный размер — 75%.</UIRethemedColonistCard_Settings_SkillBarHeightTip>
+	<!-- EN: Skill level on the left -->
+	<UIRethemedColonistCard_Settings_SkillLevelLeft>Уровень навыка слева</UIRethemedColonistCard_Settings_SkillLevelLeft>
+	<!-- EN: Each skill's level sits before its bar, just after the skill's name. Untick to put it at the end of the row, after the bar. -->
+	<UIRethemedColonistCard_Settings_SkillLevelLeftTip>Уровень каждого навыка стоит перед его полосой, сразу после названия навыка. Снимите отметку, чтобы поставить его в конец строки, после полосы.</UIRethemedColonistCard_Settings_SkillLevelLeftTip>
+	<!-- EN: Skill bar notches -->
+	<UIRethemedColonistCard_Settings_SkillNotches>Отметки на полосах навыков</UIRethemedColonistCard_Settings_SkillNotches>
+	<!-- EN: Each skill's bar is ticked at each quarter past its fill. Unticked, as it starts, the bars are plain. -->
+	<UIRethemedColonistCard_Settings_SkillNotchesTip>Полоса каждого навыка отмечена на каждой четверти за его заполнением. Снято, как в начале, полосы простые.</UIRethemedColonistCard_Settings_SkillNotchesTip>
+	<!-- EN: Skill progress as a percentage -->
+	<UIRethemedColonistCard_Settings_SkillPercent>Прогресс навыка в процентах</UIRethemedColonistCard_Settings_SkillPercent>
+	<!-- EN: Each skill shows how far the pawn is towards its next level as a percentage, in place of its bar. The level stays at the end of the row. -->
+	<UIRethemedColonistCard_Settings_SkillPercentTip>Каждый навык показывает, насколько пешка продвинулась к следующему уровню, в процентах вместо своей полосы. Уровень остаётся в конце строки.</UIRethemedColonistCard_Settings_SkillPercentTip>
+	<!-- EN: Skill progress -->
+	<UIRethemedColonistCard_Settings_SkillProgress>Прогресс навыков</UIRethemedColonistCard_Settings_SkillProgress>
+	<!-- EN: A thin strip along the foot of each skill's bar shows how far the pawn is towards its next level, the bar's whole width for the whole level. Off, the progress rides faintly on the end of the bar's fill instead. -->
+	<UIRethemedColonistCard_Settings_SkillProgressTip>Тонкая полоска вдоль нижнего края полосы каждого навыка показывает, насколько пешка продвинулась к следующему уровню, вся ширина полосы — на весь уровень. Выключено — прогресс бледно едет в конце заполнения полосы.</UIRethemedColonistCard_Settings_SkillProgressTip>
+	<!-- EN: Skills -->
+	<UIRethemedColonistCard_Settings_SkillsHeading>Навыки</UIRethemedColonistCard_Settings_SkillsHeading>
+	<!-- EN: Tab buttons -->
+	<UIRethemedColonistCard_Settings_Tabs>Кнопки вкладок</UIRethemedColonistCard_Settings_Tabs>
+	<!-- EN: Tab buttons line up from the card's -->
+	<UIRethemedColonistCard_Settings_TabsAlign>Кнопки вкладок выравниваются от</UIRethemedColonistCard_Settings_TabsAlign>
+	<!-- EN: Which edge of the card the row of tab buttons starts from. The end of the row that's free of the card's edge has a rounded corner, until a tab's window sits on it. -->
+	<UIRethemedColonistCard_Settings_TabsAlignTip>От какого края карточки начинается ряд кнопок вкладок. Свободный от края карточки конец ряда имеет скруглённый угол, пока на нём не окажется окно вкладки.</UIRethemedColonistCard_Settings_TabsAlignTip>
+	<!-- EN: Left edge -->
+	<UIRethemedColonistCard_Settings_TabsLeft>Левый край</UIRethemedColonistCard_Settings_TabsLeft>
+	<!-- EN: Right edge -->
+	<UIRethemedColonistCard_Settings_TabsRight>Правый край</UIRethemedColonistCard_Settings_TabsRight>
+	<!-- EN: The row of buttons above the card that open the Log, Gear, Social, Bio and other tabs, as the theme's dark tabs with the open one lit green. Includes tabs other mods add. -->
+	<UIRethemedColonistCard_Settings_TabsTip>Ряд кнопок над карточкой, открывающих вкладки «Журнал», «Снаряжение», «Социальное», «Биография» и другие, в виде тёмных вкладок темы с подсвеченной зелёным открытой. Включает вкладки, добавляемые другими модами.</UIRethemedColonistCard_Settings_TabsTip>
+	<!-- EN: What visitors and traders are doing -->
+	<UIRethemedColonistCard_Settings_VisitorActivity>Чем занимаются посетители и торговцы</UIRethemedColonistCard_Settings_VisitorActivity>
+	<!-- EN: The card of someone from a faction that isn't hostile (a visitor, a trader, an ally come to help) shows what they're doing, as yours do. Raiders keep theirs hidden. Untick to leave their activity row empty, as the game has it. -->
+	<UIRethemedColonistCard_Settings_VisitorActivityTip>Карточка человека из не враждебной фракции (посетителя, торговца, союзника, пришедшего помочь) показывает, чем он занимается, как ваши. Рейдеры скрывают своё. Снимите отметку, чтобы оставить их строку занятости пустой, как в игре.</UIRethemedColonistCard_Settings_VisitorActivityTip>
+	<!-- EN: Card width -->
+	<UIRethemedColonistCard_Settings_Width>Ширина карточки</UIRethemedColonistCard_Settings_Width>
+	<!-- EN: How wide the colonist card is, from 70% to 130% of its usual width. More tabs still widen it, and the buttons beside the card move over with it. Narrower than its row of tabs, the tabs narrow to fit it (unless the tab buttons are vanilla's, when the card stops at their width). -->
+	<UIRethemedColonistCard_Settings_WidthTip>Насколько широка карточка колониста — от 70% до 130% её обычной ширины. Больше вкладок всё равно расширят её, а кнопки рядом с карточкой сместятся вместе с ней. Уже ряда её вкладок вкладки сужаются под неё (если только кнопки вкладок не ванильные, тогда карточка останавливается на их ширине).</UIRethemedColonistCard_Settings_WidthTip>
+	<!-- EN: {0} silver each, {1} of them. -->
+	<UIRethemedColonistCard_SilverEach>Каждое по {0} серебра, всего {1} шт.</UIRethemedColonistCard_SilverEach>
+	<!-- EN: no title -->
+	<UIRethemedColonistCard_SplitterNoTitle>без заголовка</UIRethemedColonistCard_SplitterNoTitle>
+	<!-- EN: The splitter's title, in the middle of its rule. Leave it empty for a plain rule. -->
+	<UIRethemedColonistCard_SplitterTip>Заголовок разделителя в середине его линии. Оставьте пустым для простой линии.</UIRethemedColonistCard_SplitterTip>
+	<!-- EN: expires in {0} -->
+	<UIRethemedColonistCard_Status_GuiltExpires>истекает через {0}</UIRethemedColonistCard_Status_GuiltExpires>
+	<!-- EN: No effects -->
+	<UIRethemedColonistCard_Status_None>Нет эффектов</UIRethemedColonistCard_Status_None>
+	<!-- EN: Nothing is affecting {0} right now. Burning, stuns, mental states, inspirations, guilt and other effects show here, in their colours. -->
+	<UIRethemedColonistCard_Status_NoneTip>Сейчас на {0} ничего не воздействует. Здесь показываются горение, оглушения, психические состояния, вдохновения, вина и другие эффекты в их цветах.</UIRethemedColonistCard_Status_NoneTip>
+	<!-- EN: Status effects -->
+	<UIRethemedColonistCard_Status_Title>Эффекты состояния</UIRethemedColonistCard_Status_Title>
+	<!-- EN: Line up -->
+	<UIRethemedColonistCard_TabOrder_Align>Выравнивание</UIRethemedColonistCard_TabOrder_Align>
+	<!-- EN: Left -->
+	<UIRethemedColonistCard_TabOrder_AlignLeft>Слева</UIRethemedColonistCard_TabOrder_AlignLeft>
+	<!-- EN: Right -->
+	<UIRethemedColonistCard_TabOrder_AlignRight>Справа</UIRethemedColonistCard_TabOrder_AlignRight>
+	<!-- EN: From {0} -->
+	<UIRethemedColonistCard_TabOrder_FromMod>Из {0}</UIRethemedColonistCard_TabOrder_FromMod>
+	<!-- EN: the game's order -->
+	<UIRethemedColonistCard_TabOrder_Games>порядок игры</UIRethemedColonistCard_TabOrder_Games>
+	<!-- EN: Pick what's selected, then drag its tabs along the row to put them in your order. Every selection follows the same order: a tab moved here keeps its place on anything else that has it. The eye on a tab's row hides it from the row above the card. -->
+	<UIRethemedColonistCard_TabOrder_Hint>Выберите выбранное, затем перетащите его вкладки вдоль строки, чтобы расставить их в вашем порядке. Каждый выбор следует одному порядку: вкладка, перемещённая здесь, сохраняет место на всём остальном, что её имеет. Глаз в строке вкладки скрывает её из строки над карточкой.</UIRethemedColonistCard_TabOrder_Hint>
+	<!-- EN: Left to right ({0}) -->
+	<UIRethemedColonistCard_TabOrder_ListHeader>Слева направо ({0})</UIRethemedColonistCard_TabOrder_ListHeader>
+	<!-- EN: Which selection's tabs to show and arrange. -->
+	<UIRethemedColonistCard_TabOrder_PickTip>Чьё выделение показать и расставить вкладки.</UIRethemedColonistCard_TabOrder_PickTip>
+	<!-- EN: The card -->
+	<UIRethemedColonistCard_TabOrder_PreviewCard>Карточка</UIRethemedColonistCard_TabOrder_PreviewCard>
+	<!-- EN: Game's order -->
+	<UIRethemedColonistCard_TabOrder_Reset>Порядок игры</UIRethemedColonistCard_TabOrder_Reset>
+	<!-- EN: Put the tab buttons back in the game's order? The order you've set will be lost. -->
+	<UIRethemedColonistCard_TabOrder_ResetConfirm>Вернуть кнопки вкладок в порядок игры? Ваш заданный порядок будет потерян.</UIRethemedColonistCard_TabOrder_ResetConfirm>
+	<!-- EN: Nothing to reset: the tabs are in the game's order. -->
+	<UIRethemedColonistCard_TabOrder_ResetNothing>Нечего сбрасывать: вкладки в порядке игры.</UIRethemedColonistCard_TabOrder_ResetNothing>
+	<!-- EN: Put the tabs back in the game's order. -->
+	<UIRethemedColonistCard_TabOrder_ResetTip>Вернуть вкладки в порядок игры.</UIRethemedColonistCard_TabOrder_ResetTip>
+	<!-- EN: {0} (and {1} more) -->
+	<UIRethemedColonistCard_TabOrder_SetMore>{0} (и ещё {1})</UIRethemedColonistCard_TabOrder_SetMore>
+	<!-- EN: Width -->
+	<UIRethemedColonistCard_TabOrder_Width>Ширина</UIRethemedColonistCard_TabOrder_Width>
+	<!-- EN: Fill the card -->
+	<UIRethemedColonistCard_TabOrder_WidthFill>Заполнить карточку</UIRethemedColonistCard_TabOrder_WidthFill>
+	<!-- EN: The tabs share the card's whole width between them, end to end. -->
+	<UIRethemedColonistCard_TabOrder_WidthFillTip>Вкладки делят всю ширину карточки между собой от края до края.</UIRethemedColonistCard_TabOrder_WidthFillTip>
+	<!-- EN: Game's -->
+	<UIRethemedColonistCard_TabOrder_WidthGame>Игровая</UIRethemedColonistCard_TabOrder_WidthGame>
+	<!-- EN: Each tab at the game's width, narrowed only where they wouldn't fit the card. -->
+	<UIRethemedColonistCard_TabOrder_WidthGameTip>Каждая вкладка игровой ширины, суженная только там, где они не помещаются в карточку.</UIRethemedColonistCard_TabOrder_WidthGameTip>
+	<!-- EN: your order -->
+	<UIRethemedColonistCard_TabOrder_Yours>ваш порядок</UIRethemedColonistCard_TabOrder_Yours>
+</LanguageData>

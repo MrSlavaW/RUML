@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Brew a batch of flavored kombucha by blending handcrafted artisanal kombucha with selected fruits, flowers, herbs, or spices. This process infuses the brew with unique flavors and gentle natural effects, creating a refreshingly distinct beverage. Yield of the recipe will depend on the produce being used to get the kombucha, with 30 berries and 10 kombucha producing 10 flavoured kombucha.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_BrewFlavouredKombucha.description>Сварить партию ароматизированной комбучи, смешав ремесленную комбучу ручной работы с выбранными фруктами, цветами, травами или специями. Этот процесс насыщает напиток уникальными вкусами и мягкими природными эффектами, создавая освежающе своеобразный напиток. Выход рецепта зависит от используемого продукта: 30 ягод и 10 комбучи дают 10 ароматизированной комбучи.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_BrewFlavouredKombucha.description>
+	<!-- EN: fruits or flowers -->
+	<AC_BrewFlavouredKombucha.ingredients.0.filter.customSummary>фрукты или цветы</AC_BrewFlavouredKombucha.ingredients.0.filter.customSummary>
+	<!-- EN: artisanal kombucha -->
+	<AC_BrewFlavouredKombucha.ingredients.1.filter.customSummary>ремесленная комбуча</AC_BrewFlavouredKombucha.ingredients.1.filter.customSummary>
+	<!-- EN: Brewing flavoured kombucha. -->
+	<AC_BrewFlavouredKombucha.jobString>Варит ароматизированную комбучу.</AC_BrewFlavouredKombucha.jobString>
+	<!-- EN: brew flavoured kombucha -->
+	<AC_BrewFlavouredKombucha.label>варить ароматизированную комбучу</AC_BrewFlavouredKombucha.label>
+	<!-- EN: A recipe for transforming cream or other produce into rich, flavorful butter. Yield of the recipe will depend on the produce being used to get the butter, with 50 corn producing 20 butter.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_ChurnButter.description>Рецепт превращения сливок или другого продукта в насыщенное ароматное масло. Выход рецепта зависит от используемого продукта: 50 кукурузы дают 20 масла.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_ChurnButter.description>
+	<!-- EN: Churning butter. -->
+	<AC_ChurnButter.jobString>Взбивает масло.</AC_ChurnButter.jobString>
+	<!-- EN: churn butter -->
+	<AC_ChurnButter.label>взбивать масло</AC_ChurnButter.label>
+	<!-- EN: Heat butter to remove water and milk solids, yielding pure golden fat with a rich, nutty flavor.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_ClarifyButterIntoGhee.description>Нагреть масло, чтобы удалить воду и молочные твёрдые частицы, получив чистый золотистый жир с насыщенным ореховым вкусом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_ClarifyButterIntoGhee.description>
+	<!-- EN: Clarifying butter. -->
+	<AC_ClarifyButterIntoGhee.jobString>Перетапливает масло.</AC_ClarifyButterIntoGhee.jobString>
+	<!-- EN: clarify butter into ghee -->
+	<AC_ClarifyButterIntoGhee.label>перетапливать масло в гхи</AC_ClarifyButterIntoGhee.label>
+	<!-- EN: Cook a yoghurt from milk and fruit.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_CookYoghurt.description>Приготовить йогурт из молока и фруктов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_CookYoghurt.description>
+	<!-- EN: fruit -->
+	<AC_CookYoghurt.ingredients.0.filter.customSummary>фрукты</AC_CookYoghurt.ingredients.0.filter.customSummary>
+	<!-- EN: milk -->
+	<AC_CookYoghurt.ingredients.1.filter.customSummary>молоко</AC_CookYoghurt.ingredients.1.filter.customSummary>
+	<!-- EN: Cooking yoghurt. -->
+	<AC_CookYoghurt.jobString>Готовит йогурт.</AC_CookYoghurt.jobString>
+	<!-- EN: cook yoghurt -->
+	<AC_CookYoghurt.label>готовить йогурт</AC_CookYoghurt.label>
+	<!-- EN: Cook 4 yoghurt from milk and fruit.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_CookYoghurt_Bulk.description>Приготовить 4 йогурта из молока и фруктов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_CookYoghurt_Bulk.description>
+	<!-- EN: fruit -->
+	<AC_CookYoghurt_Bulk.ingredients.0.filter.customSummary>фрукты</AC_CookYoghurt_Bulk.ingredients.0.filter.customSummary>
+	<!-- EN: milk -->
+	<AC_CookYoghurt_Bulk.ingredients.1.filter.customSummary>молоко</AC_CookYoghurt_Bulk.ingredients.1.filter.customSummary>
+	<!-- EN: Cooking 4 yoghurt. -->
+	<AC_CookYoghurt_Bulk.jobString>Готовит 4 йогурта.</AC_CookYoghurt_Bulk.jobString>
+	<!-- EN: cook yoghurt x4 -->
+	<AC_CookYoghurt_Bulk.label>готовить йогурт x4</AC_CookYoghurt_Bulk.label>
+	<!-- EN: Harness the natural healing properties of aloe vera by turning its gel into a soothing salve.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_CraftAloeVeraSalve.description>Использовать природные лечебные свойства алоэ вера, превратив его гель в успокаивающую мазь.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_CraftAloeVeraSalve.description>
+	<!-- EN: Crafting aloe vera salve. -->
+	<AC_CraftAloeVeraSalve.jobString>Изготавливает мазь из алоэ вера.</AC_CraftAloeVeraSalve.jobString>
+	<!-- EN: craft aloe vera salve -->
+	<AC_CraftAloeVeraSalve.label>изготавливать мазь из алоэ вера</AC_CraftAloeVeraSalve.label>
+	<!-- EN: Craft cured hive confections using insect jelly.  Yield of the recipe will depend on the produce being used to get the confections, with 20 insect jelly producing 10 confections.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_CraftCuredHiveConfections.description>Изготавливать вяленые улейные сладости из желе насекомых. Выход рецепта зависит от используемого продукта: 20 желе насекомых дают 10 сладостей.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_CraftCuredHiveConfections.description>
+	<!-- EN: Crafting cured hive confections. -->
+	<AC_CraftCuredHiveConfections.jobString>Изготавливает вяленые улейные сладости.</AC_CraftCuredHiveConfections.jobString>
+	<!-- EN: craft cured hive confections -->
+	<AC_CraftCuredHiveConfections.label>изготавливать вяленые улейные сладости</AC_CraftCuredHiveConfections.label>
+	<!-- EN: Blend and cure select tobacco leaves to create a distinctive pipe tobacco. Through careful handling and aging, the leaves reach optimal flavor and aroma, making for a refined, rich smoke designed for quality enjoyment.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_CraftPipeTobacco.description>Смешать и выдержать отобранные табачные листья, чтобы создать своеобразный трубочный табак. Благодаря бережному обращению и выдержке листья достигают оптимального вкуса и аромата, что делает утончённое насыщенное курение для ценителей качества.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_CraftPipeTobacco.description>
+	<!-- EN: Crafting pipe tobacco. -->
+	<AC_CraftPipeTobacco.jobString>Изготавливает трубочный табак.</AC_CraftPipeTobacco.jobString>
+	<!-- EN: craft pipe tobacco -->
+	<AC_CraftPipeTobacco.label>изготавливать трубочный табак</AC_CraftPipeTobacco.label>
+	<!-- EN: Extract the concentrated essence of key ingredients, capturing their most intense flavors or aromas. Yield of the recipe will depend on the produce being used to get the essence, with 20 berries producing 10 essence.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_ExtractEssence.description>Извлечь концентрированную эссенцию ключевых ингредиентов, уловив их самые интенсивные вкусы или ароматы. Выход рецепта зависит от используемого продукта: 20 ягод дают 10 эссенции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_ExtractEssence.description>
+	<!-- EN: Extracting essence. -->
+	<AC_ExtractEssence.jobString>Извлекает эссенцию.</AC_ExtractEssence.jobString>
+	<!-- EN: extract essence -->
+	<AC_ExtractEssence.label>извлекать эссенцию</AC_ExtractEssence.label>
+	<!-- EN: This recipe extracts molasses from sugarcane during the refining process.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_ExtractMolasses.description>Этот рецепт извлекает патоку из сахарного тростника при рафинировании.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_ExtractMolasses.description>
+	<!-- EN: Extracting molasses. -->
+	<AC_ExtractMolasses.jobString>Извлекает патоку.</AC_ExtractMolasses.jobString>
+	<!-- EN: extract molasses -->
+	<AC_ExtractMolasses.label>извлекать патоку</AC_ExtractMolasses.label>
+	<!-- EN: Transform fragrant flowers into concentrated perfumes, extracting essential oils to create high-quality scents for crafting and trade. Yield of the recipe will depend on the produce being used to get the perfume, with 25 berries producing 10 perfume.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_ExtractPerfume.description>Превратить ароматные цветы в концентрированные духи, извлекая эфирные масла для создания высококачественных ароматов для ремесла и торговли. Выход рецепта зависит от используемого продукта: 25 ягод дают 10 духов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_ExtractPerfume.description>
+	<!-- EN: Extracting perfume. -->
+	<AC_ExtractPerfume.jobString>Извлекает духи.</AC_ExtractPerfume.jobString>
+	<!-- EN: extract perfume -->
+	<AC_ExtractPerfume.label>извлекать духи</AC_ExtractPerfume.label>
+	<!-- EN: Grind produce into fine flour. Yield of the recipe will depend on the produce being used to get the flour, with 50 corn producing 5 flour.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_GrindFlours.description>Молоть продукт в тонкую муку. Выход рецепта зависит от используемого продукта: 50 кукурузы дают 5 муки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_GrindFlours.description>
+	<!-- EN: Grinding flour. -->
+	<AC_GrindFlours.jobString>Меле́т муку.</AC_GrindFlours.jobString>
+	<!-- EN: grind flour -->
+	<AC_GrindFlours.label>молоть муку</AC_GrindFlours.label>
+	<!-- EN: Grind animal horns or tusks to create powdered horn. Yield of the recipe will depend on the horn being used to get the powder, with 1 Thrumbo horn producing 25 units.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_GrindHorns.description>Молоть рога или бивни животных, чтобы создать порошковый рог. Выход рецепта зависит от используемого рога: 1 рог трумбо даёт 25 единиц.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_GrindHorns.description>
+	<!-- EN: Grinding animal horn. -->
+	<AC_GrindHorns.jobString>Меле́т рог животного.</AC_GrindHorns.jobString>
+	<!-- EN: grind animal horn -->
+	<AC_GrindHorns.label>молоть рог животного</AC_GrindHorns.label>
+	<!-- EN: Grind produce into chips. Yield of the recipe will depend on the produce being used to get the chips, with 10 potatoes outputting 10 chips.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_GrindIntoChips.description>Молоть продукт в чипсы. Выход рецепта зависит от используемого продукта: 10 картофелей дают 10 чипсов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_GrindIntoChips.description>
+	<!-- EN: Grinding into chips. -->
+	<AC_GrindIntoChips.jobString>Меле́т в чипсы.</AC_GrindIntoChips.jobString>
+	<!-- EN: grind into chips -->
+	<AC_GrindIntoChips.label>молоть в чипсы</AC_GrindIntoChips.label>
+	<!-- EN: Grind low volume minerals to create powdered minerals. Yield of the recipe will depend on the mineral being used to get the powder, with 15 silver producing 3 units.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_GrindLowVolumeMinerals.description>Молоть минералы малого объёма, чтобы создать порошковые минералы. Выход рецепта зависит от используемого минерала: 15 серебра дают 3 единицы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_GrindLowVolumeMinerals.description>
+	<!-- EN: Grinding minerals. -->
+	<AC_GrindLowVolumeMinerals.jobString>Меле́т минералы.</AC_GrindLowVolumeMinerals.jobString>
+	<!-- EN: grind low volume minerals -->
+	<AC_GrindLowVolumeMinerals.label>молоть малые объёмы минералов</AC_GrindLowVolumeMinerals.label>
+	<!-- EN: Grind minerals to create powdered minerals. Yield of the recipe will depend on the mineral being used to get the powder, with 15 steel producing 5 units.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_GrindMinerals.description>Молоть минералы, чтобы создать порошковые минералы. Выход рецепта зависит от используемого минерала: 15 стали дают 5 единиц.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_GrindMinerals.description>
+	<!-- EN: Grinding minerals. -->
+	<AC_GrindMinerals.jobString>Меле́т минералы.</AC_GrindMinerals.jobString>
+	<!-- EN: grind minerals -->
+	<AC_GrindMinerals.label>молоть минералы</AC_GrindMinerals.label>
+	<!-- EN: This recipe takes traditional mayonnaise and blends it with additional ingredients such as garlic, herbs, or avocado to create a richly flavored spread. Yield of the recipe will depend on the produce being used to make the flavoured mayonnaise, with 20 smokeleaf leaves and 10 mayonnaise producing 10 flavoured mayonnaise.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_InfuseMayonnaise.description>Этот рецепт берёт традиционный майонез и смешивает его с дополнительными ингредиентами, такими как чеснок, травы или авокадо, создавая насыщенно приправленную намазку. Выход рецепта зависит от используемого продукта: 20 листьев дымолиста и 10 майонеза дают 10 ароматизированного майонеза.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_InfuseMayonnaise.description>
+	<!-- EN: produce -->
+	<AC_InfuseMayonnaise.ingredients.0.filter.customSummary>продукт</AC_InfuseMayonnaise.ingredients.0.filter.customSummary>
+	<!-- EN: mayonnaise -->
+	<AC_InfuseMayonnaise.ingredients.1.filter.customSummary>майонез</AC_InfuseMayonnaise.ingredients.1.filter.customSummary>
+	<!-- EN: making flavoured mayonnaise. -->
+	<AC_InfuseMayonnaise.jobString>делает ароматизированный майонез.</AC_InfuseMayonnaise.jobString>
+	<!-- EN: make flavoured mayonnaise -->
+	<AC_InfuseMayonnaise.label>делать ароматизированный майонез</AC_InfuseMayonnaise.label>
+	<!-- EN: This recipe combines classic mayonnaise with the bold, savory flavor of black garlic. The result is a visually striking, flavorful with a layer of sweetness and umami.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakeBlackMayonnaise.description>Этот рецепт сочетает классический майонез с ярким пикантным вкусом чёрного чеснока. Результат — эффектный, ароматный соус со слоем сладости и умами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakeBlackMayonnaise.description>
+	<!-- EN: mayonnaise -->
+	<AC_MakeBlackMayonnaise.ingredients.1.filter.customSummary>майонез</AC_MakeBlackMayonnaise.ingredients.1.filter.customSummary>
+	<!-- EN: making black mayonnaise. -->
+	<AC_MakeBlackMayonnaise.jobString>делает чёрный майонез.</AC_MakeBlackMayonnaise.jobString>
+	<!-- EN: make black mayonnaise -->
+	<AC_MakeBlackMayonnaise.label>делать чёрный майонез</AC_MakeBlackMayonnaise.label>
+	<!-- EN: Use the frier accessory to apply melted butter to popcorn, making them more delicious.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakeButteredPopcorn.description>Использовать приспособление-фритюрницу, чтобы покрыть попкорн растопленным маслом, сделав его вкуснее.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakeButteredPopcorn.description>
+	<!-- EN: Making buttered popcorn. -->
+	<AC_MakeButteredPopcorn.jobString>Делает попкорн с маслом.</AC_MakeButteredPopcorn.jobString>
+	<!-- EN: make buttered popcorn -->
+	<AC_MakeButteredPopcorn.label>делать попкорн с маслом</AC_MakeButteredPopcorn.label>
+	<!-- EN: Use the frier accessory to caramelize natural sugars over buttered popcorn, glazing them and making them even more delicious. Yield of the recipe will depend on the sweetener being used to get the caramel popcorn, with 25 berries producing 25 popcorn.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakeCaramelPopcorn.description>Использовать приспособление-фритюрницу, чтобы карамелизовать натуральные сахара поверх попкорна с маслом, покрыв глазурью и сделав его ещё вкуснее. Выход рецепта зависит от используемого подсластителя: 25 ягод дают 25 попкорна.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakeCaramelPopcorn.description>
+	<!-- EN: Making caramel popcorn. -->
+	<AC_MakeCaramelPopcorn.jobString>Делает карамельный попкорн.</AC_MakeCaramelPopcorn.jobString>
+	<!-- EN: make caramel popcorn -->
+	<AC_MakeCaramelPopcorn.label>делать карамельный попкорн</AC_MakeCaramelPopcorn.label>
+	<!-- EN: Turn milk into condensed milk by removing water from it and adding sugar.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakeCondensedMilk.description>Превратить молоко в сгущённое молоко, удалив воду и добавив сахар.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakeCondensedMilk.description>
+	<!-- EN: Turning milk into ricotta. -->
+	<AC_MakeCondensedMilk.jobString>Превращает молоко в рикотту.</AC_MakeCondensedMilk.jobString>
+	<!-- EN: make condensed milk -->
+	<AC_MakeCondensedMilk.label>делать сгущённое молоко</AC_MakeCondensedMilk.label>
+	<!-- EN: Process corn starch to convert glucose into fructose, creating high fructose corn syrup.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakeCornSyrup.description>Обработать кукурузный крахмал, чтобы превратить глюкозу во фруктозу, создав кукурузный сироп с высоким содержанием фруктозы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakeCornSyrup.description>
+	<!-- EN: Preparing high fructose corn syrup. -->
+	<AC_MakeCornSyrup.jobString>Готовит кукурузный сироп с высоким содержанием фруктозы.</AC_MakeCornSyrup.jobString>
+	<!-- EN: produce high fructose corn syrup -->
+	<AC_MakeCornSyrup.label>производить кукурузный сироп с высоким содержанием фруктозы</AC_MakeCornSyrup.label>
+	<!-- EN: This recipe emulsifies fresh egg yolks and oil, creating a smooth and tangy spread perfect for enhancing sandwiches, salads, and more. Yield of the recipe will depend on the egg being used to make the artisanal mayonnaise, with 15 chicken eggs, 3 vinegar and 3 oil producing 10 mayonnaise.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakeMayonnaise.description>Этот рецепт эмульгирует свежие яичные желтки и масло, создавая гладкую кисловатую намазку для бутербродов, салатов и не только. Выход рецепта зависит от используемого яйца: 15 куриных яиц, 3 уксуса и 3 масла дают 10 майонеза.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakeMayonnaise.description>
+	<!-- EN: eggs -->
+	<AC_MakeMayonnaise.ingredients.0.filter.customSummary>яйца</AC_MakeMayonnaise.ingredients.0.filter.customSummary>
+	<!-- EN: vinegars -->
+	<AC_MakeMayonnaise.ingredients.1.filter.customSummary>уксусы</AC_MakeMayonnaise.ingredients.1.filter.customSummary>
+	<!-- EN: oils -->
+	<AC_MakeMayonnaise.ingredients.2.filter.customSummary>масла</AC_MakeMayonnaise.ingredients.2.filter.customSummary>
+	<!-- EN: making artisanal mayonnaise. -->
+	<AC_MakeMayonnaise.jobString>делает ремесленный майонез.</AC_MakeMayonnaise.jobString>
+	<!-- EN: make artisanal mayonnaise -->
+	<AC_MakeMayonnaise.label>делать ремесленный майонез</AC_MakeMayonnaise.label>
+	<!-- EN: Use the frier accessory to make popcorn from corn and oil.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakePopcorn.description>Использовать приспособление-фритюрницу, чтобы сделать попкорн из кукурузы и масла.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakePopcorn.description>
+	<!-- EN: Making popcorn. -->
+	<AC_MakePopcorn.jobString>Делает попкорн.</AC_MakePopcorn.jobString>
+	<!-- EN: make popcorn -->
+	<AC_MakePopcorn.label>делать попкорн</AC_MakePopcorn.label>
+	<!-- EN: A process of blending produce into a smooth, creamy puree, perfect for sauces, soups, or enhancing other dishes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakePuree.description>Процесс смешивания продукта в гладкое сливочное пюре, идеальное для соусов, супов или улучшения других блюд.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakePuree.description>
+	<!-- EN: Making puree. -->
+	<AC_MakePuree.jobString>Делает пюре.</AC_MakePuree.jobString>
+	<!-- EN: make puree -->
+	<AC_MakePuree.label>делать пюре</AC_MakePuree.label>
+	<!-- EN: Turn milk into ricotta.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakeRicotta.description>Превратить молоко в рикотту.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakeRicotta.description>
+	<!-- EN: Turning milk into ricotta. -->
+	<AC_MakeRicotta.jobString>Превращает молоко в рикотту.</AC_MakeRicotta.jobString>
+	<!-- EN: make ricotta -->
+	<AC_MakeRicotta.label>делать рикотту</AC_MakeRicotta.label>
+	<!-- EN: This recipe melts sugar into a rich caramel, blended with butter and a touch of salt for balance.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakeSaltedCaramel.description>Этот рецепт растапливает сахар в насыщенную карамель, смешанную с маслом и щепоткой соли для баланса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakeSaltedCaramel.description>
+	<!-- EN: Making salted caramel. -->
+	<AC_MakeSaltedCaramel.jobString>Делает солёную карамель.</AC_MakeSaltedCaramel.jobString>
+	<!-- EN: make salted caramel -->
+	<AC_MakeSaltedCaramel.label>делать солёную карамель</AC_MakeSaltedCaramel.label>
+	<!-- EN: Carefully mix quality oils with selected essences to create a soothing, fragrant soap.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakeSoap.description>Аккуратно смешать качественные масла с отобранными эссенциями, создав успокаивающее ароматное мыло.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakeSoap.description>
+	<!-- EN: Crafting artisan soap. -->
+	<AC_MakeSoap.jobString>Изготавливает ремесленное мыло.</AC_MakeSoap.jobString>
+	<!-- EN: craft artisan soap -->
+	<AC_MakeSoap.label>изготавливать ремесленное мыло</AC_MakeSoap.label>
+	<!-- EN: Turn milk and vinegar into sour cream.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_MakeSourCream.description>Превратить молоко и уксус в сметану.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_MakeSourCream.description>
+	<!-- EN: Turning milk and vinegar into sour cream. -->
+	<AC_MakeSourCream.jobString>Превращает молоко и уксус в сметану.</AC_MakeSourCream.jobString>
+	<!-- EN: make sour cream -->
+	<AC_MakeSourCream.label>делать сметану</AC_MakeSourCream.label>
+	<!-- EN: Craft a batch of rich, hearty gravy by grinding meat with a base of artisanal stock, then carefully thickening to create a smooth, indulgent sauce.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_PepareGravy.description>Приготовить партию насыщенной сытной подливы, измельчив мясо на основе ремесленного бульона, затем аккуратно загустить до гладкого лакомого соуса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_PepareGravy.description>
+	<!-- EN: Preparing gravy. -->
+	<AC_PepareGravy.jobString>Готовит подливу.</AC_PepareGravy.jobString>
+	<!-- EN: prepare gravy -->
+	<AC_PepareGravy.label>готовить подливу</AC_PepareGravy.label>
+	<!-- EN: This recipe preserves eggs by soaking them in a vinegary brine, allowing them to absorb tangy flavors. Yield of the recipe will depend on the egg being used to get the pickles, with 5 chicken eggs producing 20 pickle jars.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_PickleEggs.description>Этот рецепт сохраняет яйца, вымачивая их в уксусном рассоле, позволяя им впитать кислые вкусы. Выход рецепта зависит от используемого яйца: 5 куриных яиц дают 20 банок маринованного.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_PickleEggs.description>
+	<!-- EN: eggs -->
+	<AC_PickleEggs.ingredients.0.filter.customSummary>яйца</AC_PickleEggs.ingredients.0.filter.customSummary>
+	<!-- EN: vinegars -->
+	<AC_PickleEggs.ingredients.1.filter.customSummary>уксусы</AC_PickleEggs.ingredients.1.filter.customSummary>
+	<!-- EN: pickling eggs. -->
+	<AC_PickleEggs.jobString>маринует яйца.</AC_PickleEggs.jobString>
+	<!-- EN: pickle eggs -->
+	<AC_PickleEggs.label>мариновать яйца</AC_PickleEggs.label>
+	<!-- EN: This recipe preserves fresh vegetables by soaking them in a vinegary brine, allowing them to absorb tangy flavors and develop a crunchy texture. Yield of the recipe will depend on the produce being used to get the pickles, with 50 corn producing 25 pickle jars.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_PickleVegetables.description>Этот рецепт сохраняет свежие овощи, вымачивая их в уксусном рассоле, позволяя им впитать кислые вкусы и приобрести хрустящую текстуру. Выход рецепта зависит от используемого продукта: 50 кукурузы дают 25 банок маринованного.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_PickleVegetables.description>
+	<!-- EN: vegetables -->
+	<AC_PickleVegetables.ingredients.0.filter.customSummary>овощи</AC_PickleVegetables.ingredients.0.filter.customSummary>
+	<!-- EN: vinegars -->
+	<AC_PickleVegetables.ingredients.1.filter.customSummary>уксусы</AC_PickleVegetables.ingredients.1.filter.customSummary>
+	<!-- EN: pickling vegetables. -->
+	<AC_PickleVegetables.jobString>маринует овощи.</AC_PickleVegetables.jobString>
+	<!-- EN: pickle vegetables -->
+	<AC_PickleVegetables.label>мариновать овощи</AC_PickleVegetables.label>
+	<!-- EN: Combine artisanal ingredients with a touch of essence to craft a candle that releases soothing, fragrant aromas.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_PourCandles.description>Сочетать ремесленные ингредиенты с каплей эссенции, чтобы создать свечу, распространяющую успокаивающие ароматные запахи.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_PourCandles.description>
+	<!-- EN: Pouring scented candles. -->
+	<AC_PourCandles.jobString>Отливает ароматические свечи.</AC_PourCandles.jobString>
+	<!-- EN: pour scented candles -->
+	<AC_PourCandles.label>отливать ароматические свечи</AC_PourCandles.label>
+	<!-- EN: A flavorful process that blends fruits or vegetables with spices, sugar, and vinegar to create a tangy, sweet, and savory condiment.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_PrepareChutney.description>Ароматный процесс, смешивающий фрукты или овощи со специями, сахаром и уксусом для создания кисло-сладко-пикантной приправы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_PrepareChutney.description>
+	<!-- EN: jams -->
+	<AC_PrepareChutney.ingredients.0.filter.customSummary>джемы</AC_PrepareChutney.ingredients.0.filter.customSummary>
+	<!-- EN: spices -->
+	<AC_PrepareChutney.ingredients.1.filter.customSummary>специи</AC_PrepareChutney.ingredients.1.filter.customSummary>
+	<!-- EN: vinegars -->
+	<AC_PrepareChutney.ingredients.2.filter.customSummary>уксусы</AC_PrepareChutney.ingredients.2.filter.customSummary>
+	<!-- EN: Preparing chutney. -->
+	<AC_PrepareChutney.jobString>Готовит чатни.</AC_PrepareChutney.jobString>
+	<!-- EN: prepare chutney -->
+	<AC_PrepareChutney.label>готовить чатни</AC_PrepareChutney.label>
+	<!-- EN: Crafts soothing sachets from a blend of artisan herbs and spices, offering unique flavors and calming effects. Yield of the recipe will depend on the produce being used to get the sachet, with 10 berries and 10 tea leaves producing 20 sachets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_PrepareSpecialtyTeaSachets.description>Изготавливает успокаивающие пакетики из смеси ремесленных трав и специй с уникальными вкусами и успокаивающим эффектом. Выход рецепта зависит от используемого продукта: 10 ягод и 10 чайных листьев дают 20 пакетиков.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_PrepareSpecialtyTeaSachets.description>
+	<!-- EN: tea leaves -->
+	<AC_PrepareSpecialtyTeaSachets.ingredients.0.filter.customSummary>чайные листья</AC_PrepareSpecialtyTeaSachets.ingredients.0.filter.customSummary>
+	<!-- EN: fruits or flowers -->
+	<AC_PrepareSpecialtyTeaSachets.ingredients.1.filter.customSummary>фрукты или цветы</AC_PrepareSpecialtyTeaSachets.ingredients.1.filter.customSummary>
+	<!-- EN: Preparing specialty tea sachets. -->
+	<AC_PrepareSpecialtyTeaSachets.jobString>Готовит специальные чайные пакетики.</AC_PrepareSpecialtyTeaSachets.jobString>
+	<!-- EN: prepare specialty tea sachets -->
+	<AC_PrepareSpecialtyTeaSachets.label>готовить специальные чайные пакетики</AC_PrepareSpecialtyTeaSachets.label>
+	<!-- EN: A process that transforms fresh fruits into a sweet, spreadable preserve by cooking them with sugar. This method captures the fruit's flavor while extending its shelf life.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_PreserveFruitAsJam.description>Процесс, превращающий свежие фрукты в сладкую намазываемую заготовку путём варки с сахаром. Этот метод сохраняет вкус фруктов и продлевает срок их хранения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_PreserveFruitAsJam.description>
+	<!-- EN: fruit -->
+	<AC_PreserveFruitAsJam.ingredients.0.filter.customSummary>фрукты</AC_PreserveFruitAsJam.ingredients.0.filter.customSummary>
+	<!-- EN: sugar -->
+	<AC_PreserveFruitAsJam.ingredients.1.filter.customSummary>сахар</AC_PreserveFruitAsJam.ingredients.1.filter.customSummary>
+	<!-- EN: Preserving fruit. -->
+	<AC_PreserveFruitAsJam.jobString>Сохраняет фрукты.</AC_PreserveFruitAsJam.jobString>
+	<!-- EN: preserve fruit as jam -->
+	<AC_PreserveFruitAsJam.label>сохранять фрукты как джем</AC_PreserveFruitAsJam.label>
+	<!-- EN: Process fruits, nuts, or seeds into high-quality oils. Yield of the recipe will depend on the produce being used to get the oil, with 50 smokeleaf leaves producing 10 oil.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_PressOil.description>Обрабатывать фрукты, орехи или семена в высококачественные масла. Выход рецепта зависит от используемого продукта: 50 листьев дымолиста дают 10 масла.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_PressOil.description>
+	<!-- EN: Pressing oil. -->
+	<AC_PressOil.jobString>Выжимает масло.</AC_PressOil.jobString>
+	<!-- EN: press oil -->
+	<AC_PressOil.label>выжимать масло</AC_PressOil.label>
+	<!-- EN: A process of carefully peeling the outer layer of citrus fruits, extracting the flavorful, aromatic peel. Yield of the recipe will depend on the produce being used to get the zest, with 15 orange producing 10 zest.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt; -->
+	<AC_ZestCitrics.description>Процесс аккуратного снятия внешнего слоя цитрусовых, извлечения ароматной цедры. Выход рецепта зависит от используемого продукта: 15 апельсинов дают 10 цедры.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Alpha Crafts&lt;/color&gt;&lt;/i&gt;</AC_ZestCitrics.description>
+	<!-- EN: Zesting citrics. -->
+	<AC_ZestCitrics.jobString>Натирает цедру цитрусовых.</AC_ZestCitrics.jobString>
+	<!-- EN: zest citrics -->
+	<AC_ZestCitrics.label>натирать цедру цитрусовых</AC_ZestCitrics.label>
+</LanguageData>

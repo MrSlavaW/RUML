@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Whether a drug is addictive, how much, and to what.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Addiction.description>Вызывает ли наркотик зависимость, насколько сильно и к чему.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Addiction.description>
+	<!-- EN: addiction -->
+	<Addiction.label>зависимость</Addiction.label>
+	<!-- EN: How worn it is, and whether it was taken off the dead.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ApparelCondition.description>Насколько оно изношено и то, снято ли оно с мёртвого.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ApparelCondition.description>
+	<!-- EN: condition -->
+	<ApparelCondition.label>состояние</ApparelCondition.label>
+	<!-- EN: What it covers on a person.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ApparelCoverage.description>Что оно покрывает на человеке.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ApparelCoverage.description>
+	<!-- EN: covers -->
+	<ApparelCoverage.label>покрывает</ApparelCoverage.label>
+	<!-- EN: Which layers it's worn on.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ApparelLayers.description>На каких слоях оно носится.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ApparelLayers.description>
+	<!-- EN: layers -->
+	<ApparelLayers.label>слои</ApparelLayers.label>
+	<!-- EN: Its armor against blunt damage, the bar full at 200%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ArmorBlunt.description>Его броня против тупого урона, полоса полна при 200%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ArmorBlunt.description>
+	<!-- EN: blunt armor -->
+	<ArmorBlunt.label>тупая броня</ArmorBlunt.label>
+	<!-- EN: Its armor against heat, the bar full at 200%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ArmorHeat.description>Его броня против жары, полоса полна при 200%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ArmorHeat.description>
+	<!-- EN: heat armor -->
+	<ArmorHeat.label>жаровая броня</ArmorHeat.label>
+	<!-- EN: Its armor against sharp damage, the bar full at 200%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ArmorSharp.description>Его броня против острого урона, полоса полна при 200%.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ArmorSharp.description>
+	<!-- EN: sharp armor -->
+	<ArmorSharp.label>острая броня</ArmorSharp.label>
+	<!-- EN: How much power a battery holds.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Battery.description>Сколько энергии хранит батарея.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Battery.description>
+	<!-- EN: stored power -->
+	<Battery.label>сохранённая энергия</Battery.label>
+	<!-- EN: Who the bed is for: colonists, prisoners in orange or slaves, or a mod's guests.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<BedFor.description>Для кого кровать: колонистов, пленников оранжевым или рабов, или гостей из мода.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</BedFor.description>
+	<!-- EN: bed for -->
+	<BedFor.label>кровать для</BedFor.label>
+	<!-- EN: Who the bed belongs to. A prisoner's name is orange, and a medical bed says so.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<BedOwners.description>Кому принадлежит кровать. Имя пленника оранжевое, а медицинская кровать так и говорит.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</BedOwners.description>
+	<!-- EN: owners -->
+	<BedOwners.label>владельцы</BedOwners.label>
+	<!-- EN: The bench's bills in order, each with what it makes and how many. Suspended and paused bills are faint. Click it for the Bills tab.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Bills.description>Задания верстака по порядку, каждое с указанием того, что оно производит и в каком количестве. Приостановленные и отложенные задания бледные. Щёлкните по нему для вкладки «Задания».  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Bills.description>
+	<!-- EN: bills -->
+	<Bills.label>задания</Bills.label>
+	<!-- EN: The tile's biome.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Biome.description>Биом клетки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Biome.description>
+	<!-- EN: biome -->
+	<Biome.label>биом</Biome.label>
+	<!-- EN: That it's deteriorating where it lies, and why: unroofed, outdoors, raining or its floor, with how much it loses a day. Yellow, red once it would fall apart within three days. Shows only while it's deteriorating. Hover it for how long it lasts at this rate.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Deteriorating.description>То, что оно разрушается там, где лежит, и почему: без крыши, на улице, под дождём или из-за его пола, с указанием потерь в день. Жёлтым, красным — когда распадётся в течение трёх дней. Показывается только во время разрушения. Наведите курсор, чтобы узнать, как долго оно продержится при такой скорости.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Deteriorating.description>
+	<!-- EN: deteriorating -->
+	<Deteriorating.label>разрушается</Deteriorating.label>
+	<!-- EN: How far it is from your nearest colony, in tiles.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Distance.description>Насколько далеко она от вашей ближайшей колонии, в клетках.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Distance.description>
+	<!-- EN: distance -->
+	<Distance.label>расстояние</Distance.label>
+	<!-- EN: How far the drilling is to the next portion it brings up, as a bar. Gray while it can't be drilled for want of power. Hover it for whether it's being drilled and what a portion brings up.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<DrillProgress.description>Насколько далеко бур от следующей порции, которую он добудет, в виде полосы. Серым, пока нельзя бурить из-за отсутствия энергии. Наведите курсор, чтобы узнать, идёт ли бурение и что даст порция.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</DrillProgress.description>
+	<!-- EN: next portion -->
+	<DrillProgress.label>следующая порция</DrillProgress.label>
+	<!-- EN: What the drill brings up next, with its picture. Green with a resource within reach, yellow once only the rock's chunks are left, red with nothing below at all. Hover it for how much is left within reach.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<DrillResource.description>Что бур добудет следующим, с его изображением. Зелёным при ресурсе в пределах досягаемости, жёлтым — когда остались только куски породы, красным — когда внизу ничего нет. Наведите курсор, чтобы узнать, сколько осталось в пределах досягаемости.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</DrillResource.description>
+	<!-- EN: resource below -->
+	<DrillResource.label>ресурс внизу</DrillResource.label>
+	<!-- EN: The tile's height above the sea.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Elevation.description>Высота клетки над уровнем моря.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Elevation.description>
+	<!-- EN: elevation -->
+	<Elevation.label>высота над уровнем моря</Elevation.label>
+	<!-- EN: The faction it belongs to, and its goodwill with you from -100 to 100, its natural goodwill marked.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Faction.description>Фракция, к которой оно принадлежит, и её расположение к вам от −100 до 100 с отмеченным естественным расположением.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Faction.description>
+	<!-- EN: faction -->
+	<Faction.label>фракция</Faction.label>
+	<!-- EN: What kind of faction it is, and its tech level.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<FactionType.description>Какая это фракция и её технологический уровень.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</FactionType.description>
+	<!-- EN: faction type -->
+	<FactionType.label>тип фракции</FactionType.label>
+	<!-- EN: How full of fish the zone's water is, on average, with the population it stops at marked. Hover it for how many fish there are.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<FishPopulation.description>Насколько в среднем вода зоны заполнена рыбой, с отмеченной популяцией, на которой она останавливается. Наведите курсор, чтобы узнать, сколько там рыбы.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</FishPopulation.description>
+	<!-- EN: fish -->
+	<FishPopulation.label>рыба</FishPopulation.label>
+	<!-- EN: How much fish the colony has, against the count the zone stops at.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<FishStock.description>Сколько рыбы есть у колонии относительно числа, на котором останавливается зона.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</FishStock.description>
+	<!-- EN: fish stored -->
+	<FishStock.label>запас рыбы</FishStock.label>
+	<!-- EN: Whether the zone is being fished, or why not.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<FishingState.description>Ловят ли в зоне рыбу или почему нет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</FishingState.description>
+	<!-- EN: fishing -->
+	<FishingState.label>рыбалка</FishingState.label>
+	<!-- EN: What kind of food it is, from raw to lavish.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<FoodKind.description>Какая это еда — от сырой до роскошной.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</FoodKind.description>
+	<!-- EN: food -->
+	<FoodKind.label>еда</FoodKind.label>
+	<!-- EN: The chance it gives food poisoning. Shows only while there's any.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<FoodPoison.description>Шанс, что оно вызовет пищевое отравление. Показывается только при наличии шанса.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</FoodPoison.description>
+	<!-- EN: food poisoning -->
+	<FoodPoison.label>пищевое отравление</FoodPoison.label>
+	<!-- EN: How fresh it is, and how long until it rots where it is.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Freshness.description>Насколько оно свежее и через сколько сгниёт там, где лежит.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Freshness.description>
+	<!-- EN: freshness -->
+	<Freshness.label>свежесть</Freshness.label>
+	<!-- EN: How full of fuel, shells or charges it is.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Fuel.description>Насколько оно заполнено топливом, снарядами или зарядами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Fuel.description>
+	<!-- EN: fuel -->
+	<Fuel.label>топливо</Fuel.label>
+	<!-- EN: What its power grid makes beyond what it uses, and what the grid's batteries hold. Green with power to spare, yellow while batteries cover the shortfall, red once they're empty. Hover it for what the grid makes, uses and stores.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<GridExcess.description>Что её энергосеть вырабатывает сверх потребления и сколько хранят батареи сети. Зелёным при запасе энергии, жёлтым — пока батареи покрывают дефицит, красным — когда они опустеют. Наведите курсор, чтобы узнать, что сеть вырабатывает, потребляет и хранит.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</GridExcess.description>
+	<!-- EN: grid excess -->
+	<GridExcess.label>избыток сети</GridExcess.label>
+	<!-- EN: When the crop grows on this map through the year.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<GrowingSeason.description>Когда культура растёт на этой карте в течение года.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</GrowingSeason.description>
+	<!-- EN: growing season -->
+	<GrowingSeason.label>сезон выращивания</GrowingSeason.label>
+	<!-- EN: How damaged it is.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<HitPoints.description>Насколько оно повреждено.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</HitPoints.description>
+	<!-- EN: hit points -->
+	<HitPoints.label>очки здоровья</HitPoints.label>
+	<!-- EN: The game's info text about what's selected, as the card's list, with lines that mods add. It gives room first when the card is full.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<InfoText.description>Информационный текст игры о выбранном объекте в виде списка карточки, со строками, добавляемыми модами. Освобождает место в первую очередь, когда карточка заполнена.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</InfoText.description>
+	<!-- EN: info text -->
+	<InfoText.label>текст информации</InfoText.label>
+	<!-- EN: How far it lets its wearer go into the cold, and into the heat.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Insulation.description>Насколько далеко оно позволяет носителю заходить в холод и в жару.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Insulation.description>
+	<!-- EN: insulation -->
+	<Insulation.label>теплоизоляция</Insulation.label>
+	<!-- EN: What it's made of. Left out while the material tag is on the card, as it says the same.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Material.description>Из чего оно сделано. Пропускается, пока тег материала на карточке, так как говорит то же самое.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Material.description>
+	<!-- EN: material -->
+	<Material.label>материал</Material.label>
+	<!-- EN: How well the weapon's attacks get through armor, on average.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<MeleeArmorPen.description>Насколько хорошо атаки оружия в среднем проходят сквозь броню.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</MeleeArmorPen.description>
+	<!-- EN: armor penetration -->
+	<MeleeArmorPen.label>пробитие брони</MeleeArmorPen.label>
+	<!-- EN: How long the weapon takes between attacks, against the usual. Shows only where it differs.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<MeleeCooldown.description>Сколько оружие ждёт между атаками относительно обычного. Показывается только при отличии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</MeleeCooldown.description>
+	<!-- EN: cooldown -->
+	<MeleeCooldown.label>перезарядка</MeleeCooldown.label>
+	<!-- EN: The weapon's average melee damage a second, across its attacks.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<MeleeDps.description>Средний урон оружия в ближнем бою в секунду по всем его атакам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</MeleeDps.description>
+	<!-- EN: damage a second -->
+	<MeleeDps.label>урон в секунду</MeleeDps.label>
+	<!-- EN: How hard the tile is for a caravan to cross, roads and all.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<MovementDifficulty.description>Насколько клетка трудна для пересечения караваном со всеми дорогами.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</MovementDifficulty.description>
+	<!-- EN: movement difficulty -->
+	<MovementDifficulty.label>сложность передвижения</MovementDifficulty.label>
+	<!-- EN: The pawn's needs, as the glance's needs card, in as many columns as fit. It lists the ones ticked in the settings' "Needs shown", which leaves minor ones such as beauty and comfort off to begin with. Mood and mech energy are readouts of their own.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Needs.description>Потребности пешки, как карточка потребностей в обзоре, в стольких столбцах, сколько помещается. Перечисляются отмеченные в настройках «Показываемые потребности», что поначалу исключает второстепенные, такие как красота и комфорт. Настроение и энергия механоидов — отдельные показания.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Needs.description>
+	<!-- EN: needs -->
+	<Needs.label>потребности</Needs.label>
+	<!-- EN: Its nutrition: one's, and the stack's together in brackets.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Nutrition.description>Его питание: одного предмета и всей стопки вместе в скобках.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Nutrition.description>
+	<!-- EN: nutrition -->
+	<Nutrition.label>питание</Nutrition.label>
+	<!-- EN: What the person is doing, its task's icon in its colour, with what they're carrying and what's queued next.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnActivity.description>Чем занят человек, иконка его задачи в её цвете, с указанием того, что он несёт и что в очереди следующим.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnActivity.description>
+	<!-- EN: activity -->
+	<PawnActivity.label>занятость</PawnActivity.label>
+	<!-- EN: The person's age, its biological age first and their age in years in brackets, tinted by how far through their life they are. Hover it for their age's card.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnAge.description>Возраст человека: сначала биологический возраст, а в скобках — возраст в годах, окрашенный по тому, насколько далеко он прошёл по своей жизни. Наведите курсор на карточку его возраста.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnAge.description>
+	<!-- EN: age -->
+	<PawnAge.label>возраст</PawnAge.label>
+	<!-- EN: Where the person is allowed to go, in the area's colour, shown on the map on hover. Click it to pick another.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnArea.description>Куда человеку разрешено ходить, в цвете зоны, показана на карте при наведении. Щёлкните по нему, чтобы выбрать другую.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnArea.description>
+	<!-- EN: allowed area -->
+	<PawnArea.label>разрешённая зона</PawnArea.label>
+	<!-- EN: The person's faction, its icon and tag in its colour, with the game's words for them ("guest of", "prisoner of") on hover. Click it to see the faction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnFaction.description>Фракция человека, её иконка и тег в её цвете, с игровыми словами для них («гость фракции», «пленник фракции») при наведении. Щёлкните по нему, чтобы увидеть фракцию.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnFaction.description>
+	<!-- EN: faction -->
+	<PawnFaction.label>фракция</PawnFaction.label>
+	<!-- EN: The person's gender, its tag in blue or pink. Click it for the Bio tab.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnGender.description>Пол человека, его тег синим или розовым. Щёлкните по нему для вкладки «Биография».  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnGender.description>
+	<!-- EN: gender -->
+	<PawnGender.label>пол</PawnGender.label>
+	<!-- EN: How healthy the person is, naming an illness when they have one, glowing red when it's critical. Hover it for their health; click it for the Health tab.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnHealth.description>Насколько здоров человек, с указанием болезни при её наличии, светится красным при критическом состоянии. Наведите курсор для его здоровья; щёлкните для вкладки «Здоровье».  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnHealth.description>
+	<!-- EN: health -->
+	<PawnHealth.label>здоровье</PawnHealth.label>
+	<!-- EN: How hungry the person is, for a ghoul, which has hunger in place of a mood. Click it for the Needs tab.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnHunger.description>Насколько голоден человек, для гуля, у которого голод заменяет настроение. Щёлкните по нему для вкладки «Потребности».  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnHunger.description>
+	<!-- EN: hunger -->
+	<PawnHunger.label>голод</PawnHunger.label>
+	<!-- EN: The person's ideoligion, with Ideology, its icon and tag in its colour, their certainty and role on hover. Click it to see the ideoligion.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnIdeoligion.description>Идеология человека, с Ideology, её иконка и тег в её цвете, их уверенность и роль при наведении. Щёлкните по нему, чтобы увидеть идеологию.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnIdeoligion.description>
+	<!-- EN: ideoligion -->
+	<PawnIdeoligion.label>идеология</PawnIdeoligion.label>
+	<!-- EN: How many injuries it has now, scars counted, and on hover how many wounds are waiting to be tended. Green with none, red while one waits to be tended, yellow while they heal. The game keeps no count of every injury it's had; its records keep the damage taken.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnInjuries.description>Сколько у него травм сейчас, включая шрамы, а при наведении — сколько ран ждёт обработки. Зелёным при отсутствии травм, красным — пока одна ждёт обработки, жёлтым — пока они заживают. Игра не ведёт учёт каждой полученной им травмы; её записи хранят полученный урон.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnInjuries.description>
+	<!-- EN: injuries -->
+	<PawnInjuries.label>травмы</PawnInjuries.label>
+	<!-- EN: What kind of person they are, as the game names anyone not of your colony ("pirate gunner", "ghoul"), tinted by what they are to you. Shows only for them.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnKind.description>Что это за человек, как игра называет любого, кто не из вашей колонии («пират-стрелок», «гуль»), окрашено по тому, кем он вам приходится. Показывается только для них.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnKind.description>
+	<!-- EN: kind -->
+	<PawnKind.label>вид</PawnKind.label>
+	<!-- EN: The bars other mods add beside the game's on the inspect pane, side by side. Shows only while there are any.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnModReadouts.description>Полосы, которые другие моды добавляют рядом с игровыми на панели осмотра, бок о бок. Показывается только при их наличии.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnModReadouts.description>
+	<!-- EN: mods' readouts -->
+	<PawnModReadouts.label>показания модов</PawnModReadouts.label>
+	<!-- EN: The person's mood, yellow past a minor break and red past an extreme one. Click it for the Needs tab.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnMood.description>Настроение человека, жёлтым после малого срыва и красным после крайнего. Щёлкните по нему для вкладки «Потребности».  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnMood.description>
+	<!-- EN: mood -->
+	<PawnMood.label>настроение</PawnMood.label>
+	<!-- EN: What the person's schedule has them doing this hour, in its colour. Click it for the Schedule tab.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnSchedule.description>Чем расписание человека заставляет его заниматься в этот час, в его цвете. Щёлкните по нему для вкладки «Расписание».  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnSchedule.description>
+	<!-- EN: schedule -->
+	<PawnSchedule.label>расписание</PawnSchedule.label>
+	<!-- EN: What's affecting the person (burning, stunned, a mental state, inspired, bleeding) on one bar in their colours, saying when there's nothing. Hover it for them all.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnStatusEffects.description>Что воздействует на человека (горение, оглушение, психическое состояние, вдохновение, кровотечение) на одной полосе в их цветах, с указанием, когда ничего нет. Наведите курсор для всех.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnStatusEffects.description>
+	<!-- EN: status effects -->
+	<PawnStatusEffects.label>эффекты состояния</PawnStatusEffects.label>
+	<!-- EN: The person's xenotype, with Biotech. Click it for their genes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PawnXenotype.description>Ксенотип человека, с Biotech. Щёлкните по нему для его генов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PawnXenotype.description>
+	<!-- EN: xenotype -->
+	<PawnXenotype.label>ксенотип</PawnXenotype.label>
+	<!-- EN: The soil's fertility, and how much it speeds or slows the plant.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PlantFertility.description>Плодородие почвы и то, насколько оно ускоряет или замедляет растение.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PlantFertility.description>
+	<!-- EN: fertility -->
+	<PlantFertility.label>плодородие</PlantFertility.label>
+	<!-- EN: How far the plant has grown.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PlantGrowth.description>Насколько выросло растение.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PlantGrowth.description>
+	<!-- EN: growth -->
+	<PlantGrowth.label>рост</PlantGrowth.label>
+	<!-- EN: How fast it grows against its usual rate. Hover for what makes it up.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PlantGrowthRate.description>Как быстро оно растёт относительно обычной скорости. Наведите курсор, чтобы узнать, из чего она складывается.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PlantGrowthRate.description>
+	<!-- EN: growth rate -->
+	<PlantGrowthRate.label>скорость роста</PlantGrowthRate.label>
+	<!-- EN: How long until it's fully grown at the rate it grows now, or that it's ready to harvest.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PlantHarvest.description>Сколько осталось до полного роста при текущей скорости роста или то, что оно готово к сбору.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PlantHarvest.description>
+	<!-- EN: harvest -->
+	<PlantHarvest.label>сбор</PlantHarvest.label>
+	<!-- EN: How long it has left to live, for a plant that dies of age.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PlantLifespan.description>Сколько ему осталось жить, для растения, умирающего от старости.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PlantLifespan.description>
+	<!-- EN: lifespan -->
+	<PlantLifespan.label>срок жизни</PlantLifespan.label>
+	<!-- EN: The light where it grows, and how much it speeds or slows the plant.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PlantLight.description>Свет там, где оно растёт, и то, насколько он ускоряет или замедляет растение.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PlantLight.description>
+	<!-- EN: light -->
+	<PlantLight.label>свет</PlantLight.label>
+	<!-- EN: What's wrong with it: dying, blighted or leafless. Shows only then. Hover it for why.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PlantState.description>Что с ним не так: умирает, поражено болезнью растений или без листвы. Показывается только тогда. Наведите курсор, чтобы узнать причину.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PlantState.description>
+	<!-- EN: condition -->
+	<PlantState.label>состояние</PlantState.label>
+	<!-- EN: The temperature where it grows, and how much it speeds or slows the plant.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PlantTemperature.description>Температура там, где оно растёт, и то, насколько она ускоряет или замедляет растение.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PlantTemperature.description>
+	<!-- EN: temperature -->
+	<PlantTemperature.label>температура</PlantTemperature.label>
+	<!-- EN: What it yields if it's harvested now.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<PlantYield.description>Что оно даст при сборе сейчас.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</PlantYield.description>
+	<!-- EN: yield -->
+	<PlantYield.label>урожай</PlantYield.label>
+	<!-- EN: How polluted the tile is. Shows only once it's polluted at all.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Pollution.description>Насколько загрязнена клетка. Показывается только когда она хоть сколько-нибудь загрязнена.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Pollution.description>
+	<!-- EN: pollution -->
+	<Pollution.label>загрязнение</Pollution.label>
+	<!-- EN: What it draws from the power net, or gives it, and whether it's on.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Power.description>Что оно берёт из энергосети или даёт ей и то, включено ли оно.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Power.description>
+	<!-- EN: power -->
+	<Power.label>питание</Power.label>
+	<!-- EN: Its quality, from awful to legendary. Left out while the quality tag is on the card, as it says the same.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Quality.description>Его качество — от ужасного до легендарного. Пропускается, пока тег качества на карточке, так как говорит то же самое.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Quality.description>
+	<!-- EN: quality -->
+	<Quality.label>качество</Quality.label>
+	<!-- EN: How much rain the tile has a year.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Rainfall.description>Сколько дождя выпадает на клетке за год.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Rainfall.description>
+	<!-- EN: rainfall -->
+	<Rainfall.label>осадки</Rainfall.label>
+	<!-- EN: The first day the zone's crop can be harvested, from ReGrowth 2's Smart Farming module's forecast of the weather and seasons. In red when it forecasts the plants dying first. Shows until the crop is ready.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ReGrowth_EarliestHarvest.description>Первый день, когда урожай зоны можно собрать, по прогнозу погоды и сезонов из модуля Smart Farming в ReGrowth 2. Красным, когда прогноз — сначала погибнут растения. Показывается, пока урожай не будет готов.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ReGrowth_EarliestHarvest.description>
+	<!-- EN: earliest harvest -->
+	<ReGrowth_EarliestHarvest.label>самый ранний сбор</ReGrowth_EarliestHarvest.label>
+	<!-- EN: Dies first -->
+	<ReGrowth_EarliestHarvest.noText>Сначала погибнет</ReGrowth_EarliestHarvest.noText>
+	<!-- EN: The nutrition the zone's crop would give at harvest, from ReGrowth 2's Smart Farming module.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ReGrowth_PotentialNutrition.description>Количество питания, которое даст урожай зоны при сборе, из модуля Smart Farming в ReGrowth 2.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ReGrowth_PotentialNutrition.description>
+	<!-- EN: potential nutrition -->
+	<ReGrowth_PotentialNutrition.label>потенциальное питание</ReGrowth_PotentialNutrition.label>
+	<!-- EN: The least fertile soil in the zone, from ReGrowth 2's Smart Farming module. The crop grows slowest there.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ReGrowth_WeakestFertility.description>Самая неплодородная почва в зоне, из модуля Smart Farming в ReGrowth 2. Урожай растёт там медленнее всего.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ReGrowth_WeakestFertility.description>
+	<!-- EN: weakest fertility -->
+	<ReGrowth_WeakestFertility.label>наименее плодородная</ReGrowth_WeakestFertility.label>
+	<!-- EN: The project being researched and how far along it is. Click it for the Research tab.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ResearchProject.description>Исследуемый проект и то, насколько он продвинулся. Щёлкните по нему для вкладки «Исследование».  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ResearchProject.description>
+	<!-- EN: research project -->
+	<ResearchProject.label>исследуемый проект</ResearchProject.label>
+	<!-- EN: How fast research goes at the bench, its bar full at full speed. Green at full speed, yellow a little under it, as at a simple research bench, and red well under it. Hover it for the game's whole breakdown.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ResearchSpeed.description>Насколько быстро идёт исследование у верстака, его полоса полна при полной скорости. Зелёным при полной скорости, жёлтым — чуть ниже, как у простого исследовательского стола, и красным — намного ниже. Наведите курсор для полной разбивки игры.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ResearchSpeed.description>
+	<!-- EN: research speed -->
+	<ResearchSpeed.label>скорость исследования</ResearchSpeed.label>
+	<!-- EN: What changes the bench's research speed now. Linked facilities such as a multi-analyzer show their picture, and a click selects them. Working outdoors or in a dirty room show in red, a very clean room in green. Shows only while something changes it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ResearchSpeedModifiers.description>Что изменяет скорость исследования верстака сейчас. Связанные приспособления, такие как мультианализатор, показывают своё изображение, и щелчок выбирает их. Работа на улице или в грязном помещении — красным, очень чистое помещение — зелёным. Показывается только пока что-то её изменяет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ResearchSpeedModifiers.description>
+	<!-- EN: research speed changes -->
+	<ResearchSpeedModifiers.label>изменения скорости исследования</ResearchSpeedModifiers.label>
+	<!-- EN: The room it stands in, and how impressive it is.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Room.description>Помещение, в котором оно стоит, и то, насколько оно впечатляет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Room.description>
+	<!-- EN: room -->
+	<Room.label>помещение</Room.label>
+	<!-- EN: The pawn's skills, as the glance's skills card, in as many columns as fit.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Skills.description>Навыки пешки, как карточка навыков в обзоре, в стольких столбцах, сколько помещается.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Skills.description>
+	<!-- EN: skills -->
+	<Skills.label>навыки</Skills.label>
+	<!-- EN: How many are in the stack, against the most that stack together.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<StackCount.description>Сколько предметов в стопке относительно максимума для этой стопки.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</StackCount.description>
+	<!-- EN: stack -->
+	<StackCount.label>стопка</StackCount.label>
+	<!-- EN: What it's worth: the whole stack together, or one alone.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<StackValue.description>Сколько оно стоит: вся стопка вместе или один предмет по отдельности.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</StackValue.description>
+	<!-- EN: value -->
+	<StackValue.label>ценность</StackValue.label>
+	<!-- EN: Every kind of thing it holds, the most first, with how many.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<StorageContents.description>Каждый вид предмета, который оно хранит, сначала самый многочисленный, с указанием количества.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</StorageContents.description>
+	<!-- EN: contents -->
+	<StorageContents.label>содержимое</StorageContents.label>
+	<!-- EN: Its storage priority.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<StoragePriority.description>Его приоритет хранения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</StoragePriority.description>
+	<!-- EN: priority -->
+	<StoragePriority.label>приоритет</StoragePriority.label>
+	<!-- EN: How many of its cells, or a shelf's slots, are in use.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<StorageSpace.description>Сколько его клеток или слотов полки используется.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</StorageSpace.description>
+	<!-- EN: space -->
+	<StorageSpace.label>место</StorageSpace.label>
+	<!-- EN: How hilly the tile is.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<Terrain.description>Насколько холмиста клетка.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</Terrain.description>
+	<!-- EN: terrain -->
+	<Terrain.label>рельеф</Terrain.label>
+	<!-- EN: What kind of thing it is ("Ranged weapons", "Furniture"), as a tag.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ThingCategory.description>Что это за предмет («Дистанционное оружие», «Мебель»), в виде тега.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ThingCategory.description>
+	<!-- EN: category tag -->
+	<ThingCategory.label>тег категории</ThingCategory.label>
+	<!-- EN: Its quality, as a tag. Shows only for a thing with a quality.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ThingQuality.description>Его качество в виде тега. Показывается только для предмета с качеством.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ThingQuality.description>
+	<!-- EN: quality tag -->
+	<ThingQuality.label>тег качества</ThingQuality.label>
+	<!-- EN: What it's made of, as a tag with that material's icon. Shows only for a thing made of something.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ThingStuff.description>Из чего оно сделано, в виде тега с иконкой этого материала. Показывается только для предмета, сделанного из чего-либо.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ThingStuff.description>
+	<!-- EN: material tag -->
+	<ThingStuff.label>тег материала</ThingStuff.label>
+	<!-- EN: What's special about the tile, with Odyssey: a lone mountain, geysers, less animal life. Shows only on a tile with any.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<TileFeatures.description>Что особенного в клетке, с Odyssey: одинокая гора, гейзеры, меньше животной жизни. Показывается только на клетке с чем-либо из этого.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</TileFeatures.description>
+	<!-- EN: features -->
+	<TileFeatures.label>особенности</TileFeatures.label>
+	<!-- EN: When things grow on the tile through the year.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<TileGrowingSeason.description>Когда на клетке что-либо растёт в течение года.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</TileGrowingSeason.description>
+	<!-- EN: growing season -->
+	<TileGrowingSeason.label>сезон выращивания</TileGrowingSeason.label>
+	<!-- EN: The tile's average temperature, with its year's lowest and highest on hover.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<TileTemperature.description>Средняя температура клетки с её самой низкой и самой высокой за год при наведении.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</TileTemperature.description>
+	<!-- EN: temperature -->
+	<TileTemperature.label>температура</TileTemperature.label>
+	<!-- EN: What the vehicle carries against its cargo capacity.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<VehicleCargo.description>Что перевозит транспорт относительно вместимости грузового отсека.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</VehicleCargo.description>
+	<!-- EN: cargo -->
+	<VehicleCargo.label>груз</VehicleCargo.label>
+	<!-- EN: Who's aboard against its seats, in red while it hasn't the crew it needs to move.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<VehicleCrew.description>Кто на борту относительно числа мест, красным — пока у него нет экипажа, необходимого для движения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</VehicleCrew.description>
+	<!-- EN: crew -->
+	<VehicleCrew.label>экипаж</VehicleCrew.label>
+	<!-- EN: It hasn't the crew it needs to move. -->
+	<VehicleCrew.warnText>У него нет экипажа, необходимого для движения.</VehicleCrew.warnText>
+	<!-- EN: The vehicle's fuel, or its charge for an electric one, against its tank.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<VehicleFuel.description>Топливо транспорта или его заряд для электрического по отношению к баку.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</VehicleFuel.description>
+	<!-- EN: fuel -->
+	<VehicleFuel.label>топливо</VehicleFuel.label>
+	<!-- EN: The vehicle's health over all its components.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<VehicleHealth.description>Здоровье транспорта по всем его компонентам.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</VehicleHealth.description>
+	<!-- EN: health -->
+	<VehicleHealth.label>здоровье</VehicleHealth.label>
+	<!-- EN: The vehicle's own mass.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<VehicleMass.description>Собственная масса транспорта.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</VehicleMass.description>
+	<!-- EN: mass -->
+	<VehicleMass.label>масса</VehicleMass.label>
+	<!-- EN: The vehicle's move speed, in cells a second.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<VehicleSpeed.description>Скорость передвижения транспорта в клетках в секунду.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</VehicleSpeed.description>
+	<!-- EN: speed -->
+	<VehicleSpeed.label>скорость</VehicleSpeed.label>
+	<!-- EN: Whether the vehicle's engine is running, in red when it can't move.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<VehicleStatus.description>Запущен ли двигатель транспорта, красным — когда он не может двигаться.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</VehicleStatus.description>
+	<!-- EN: status -->
+	<VehicleStatus.label>состояние</VehicleStatus.label>
+	<!-- EN: Engine off -->
+	<VehicleStatus.noText>Двигатель выключен</VehicleStatus.noText>
+	<!-- EN: Can't move -->
+	<VehicleStatus.warnText>Не может двигаться</VehicleStatus.warnText>
+	<!-- EN: Engine on -->
+	<VehicleStatus.yesText>Двигатель включён</VehicleStatus.yesText>
+	<!-- EN: The gun's accuracy at touch, short, medium and long range, side by side, each its range's name and percentage. Ranges past the gun's own are greyed.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WeaponAccuracy.description>Точность ружья на предельно малой, малой, средней и большой дальности бок о бок, каждая с названием своей дальности и процентом. Дальности за пределами собственной ружья серые.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WeaponAccuracy.description>
+	<!-- EN: accuracy -->
+	<WeaponAccuracy.label>точность</WeaponAccuracy.label>
+	<!-- EN: How well the gun's shot gets through armor.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WeaponArmorPen.description>Насколько хорошо выстрел ружья проходит сквозь броню.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WeaponArmorPen.description>
+	<!-- EN: armor penetration -->
+	<WeaponArmorPen.label>пробитие брони</WeaponArmorPen.label>
+	<!-- EN: How many shots the gun fires a burst. Shows only for more than one.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WeaponBurst.description>Сколько выстрелов ружьё делает в очереди. Показывается только при больше чем одном.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WeaponBurst.description>
+	<!-- EN: burst -->
+	<WeaponBurst.label>очередь</WeaponBurst.label>
+	<!-- EN: The gun's damage a shot, and what kind.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WeaponDamage.description>Урон ружья за выстрел и его вид.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WeaponDamage.description>
+	<!-- EN: damage -->
+	<WeaponDamage.label>урон</WeaponDamage.label>
+	<!-- EN: The gun's damage a second if every shot hits, from its damage, burst and how long a full cycle takes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WeaponDps.description>Урон ружья в секунду, если каждый выстрел попадает, исходя из его урона, очереди и того, сколько занимает полный цикл.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WeaponDps.description>
+	<!-- EN: damage a second -->
+	<WeaponDps.label>урон в секунду</WeaponDps.label>
+	<!-- EN: How far the gun shoots, in cells.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WeaponRange.description>Как далеко стреляет ружьё, в клетках.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WeaponRange.description>
+	<!-- EN: range -->
+	<WeaponRange.label>дальность</WeaponRange.label>
+	<!-- EN: How long the gun aims before it fires, then cools down after.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WeaponTiming.description>Сколько ружьё прицеливается перед выстрелом, затем остывает после него.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WeaponTiming.description>
+	<!-- EN: aim / cooldown -->
+	<WeaponTiming.label>прицеливание / перезарядка</WeaponTiming.label>
+	<!-- EN: Who can wear it: adults, children or babies, with the game's picture for the one where only one can. Shows only with Biotech.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WearableBy.description>Кто может это носить: взрослые, дети или младенцы, с игровым изображением для случая, когда может только один. Показывается только с Biotech.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WearableBy.description>
+	<!-- EN: wearable by -->
+	<WearableBy.label>может носить</WearableBy.label>
+	<!-- EN: How fast work goes at the bench, its bar full at full speed. Green at full speed, yellow a little under it and red well under it, as at a crafting spot. Hover it for the game's whole breakdown.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WorkSpeed.description>Насколько быстро идёт работа у верстака, его полоса полна при полной скорости. Зелёным при полной скорости, жёлтым — чуть ниже и красным — намного ниже, как на месте для ремесла. Наведите курсор для полной разбивки игры.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WorkSpeed.description>
+	<!-- EN: work speed -->
+	<WorkSpeed.label>скорость работы</WorkSpeed.label>
+	<!-- EN: What changes the bench's work speed now. Linked facilities such as a tool cabinet show their picture, and a click selects them. No power, a bad temperature or the wrong room show in red. Shows only while something changes it.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<WorkSpeedModifiers.description>Что изменяет скорость работы верстака сейчас. Связанные приспособления, такие как инструментальный шкаф, показывают своё изображение, и щелчок выбирает их. Отсутствие энергии, плохая температура или неподходящее помещение — красным. Показывается только пока что-то её изменяет.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</WorkSpeedModifiers.description>
+	<!-- EN: work speed changes -->
+	<WorkSpeedModifiers.label>изменения скорости работы</WorkSpeedModifiers.label>
+	<!-- EN: The crop the zone grows, and whether it's being sown.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ZoneCrop.description>Культура, которую выращивает зона, и то, засевается ли она.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ZoneCrop.description>
+	<!-- EN: crop -->
+	<ZoneCrop.label>культура</ZoneCrop.label>
+	<!-- EN: The zone's soil's fertility, on average.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ZoneFertility.description>Плодородие почвы зоны в среднем.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ZoneFertility.description>
+	<!-- EN: fertility -->
+	<ZoneFertility.label>плодородие</ZoneFertility.label>
+	<!-- EN: How far the zone's crop has grown, on average. Hover it for the plants' average and oldest age.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ZoneGrowth.description>Насколько в среднем выросла культура зоны. Наведите курсор для среднего и самого старого возраста растений.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ZoneGrowth.description>
+	<!-- EN: growth -->
+	<ZoneGrowth.label>рост</ZoneGrowth.label>
+	<!-- EN: How many of the zone's plants are ready to harvest.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ZoneMature.description>Сколько растений зоны готово к сбору.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ZoneMature.description>
+	<!-- EN: ready -->
+	<ZoneMature.label>готово</ZoneMature.label>
+	<!-- EN: How many of the zone's cells have its crop in them.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ZonePlanted.description>Сколько клеток зоны содержат её культуру.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ZonePlanted.description>
+	<!-- EN: planted -->
+	<ZonePlanted.label>засажено</ZonePlanted.label>
+	<!-- EN: How many cells the zone has.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt; -->
+	<ZoneSize.description>Сколько клеток в зоне.  &lt;i&gt;&lt;color=#66E0E4FF&gt;(LFS) UI Rethemed - Colonist Card&lt;/color&gt;&lt;/i&gt;</ZoneSize.description>
+	<!-- EN: size -->
+	<ZoneSize.label>размер</ZoneSize.label>
+</LanguageData>
