@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: {0} and {1} more -->
+	<JustStart_AndMore>{0} и ещё {1}</JustStart_AndMore>
+	<!-- EN: Just Start -->
+	<JustStart_ButtonJustStart>Just Start</JustStart_ButtonJustStart>
+	<!-- EN: Generate the world, then skip straight to playing: pick a random starting site, set up the ideoligion and accept the scenario's colonists, following the Just Start settings, with no further setup screens.  Right-click for Just Start settings. -->
+	<JustStart_ButtonJustStartTooltip>Сгенерировать мир, затем сразу перейти к игре: выбрать случайное стартовое место, настроить идеологию и принять колонистов сценария по настройкам Just Start, без дальнейших экранов настройки.  Правый клик — настройки Just Start.</JustStart_ButtonJustStartTooltip>
+	<!-- EN: Wait for the planet preview to finish generating. -->
+	<JustStart_ButtonJustStartWaitForPreview>Дождаться завершения генерации превью планеты.</JustStart_ButtonJustStartWaitForPreview>
+	<!-- EN: Clear all -->
+	<JustStart_ChecklistClear>Снять все</JustStart_ChecklistClear>
+	<!-- EN: Tick all -->
+	<JustStart_ChecklistTickAll>Отметить все</JustStart_ChecklistTickAll>
+	<!-- EN: Tick to exclude. -->
+	<JustStart_ChecklistTickToExclude>Отметьте, чтобы исключить.</JustStart_ChecklistTickToExclude>
+	<!-- EN: Untick to exclude. -->
+	<JustStart_ChecklistUntickToExclude>Снимите галочку, чтобы исключить.</JustStart_ChecklistUntickToExclude>
+	<!-- EN: The game has not been started. Adjust the world or Just Start settings and try again. -->
+	<JustStart_ErrorAdjustWorld>Игра не начата. Настройте мир или настройки Just Start и попробуйте снова.</JustStart_ErrorAdjustWorld>
+	<!-- EN: This world has no site a colony can be started on. -->
+	<JustStart_ErrorNoSettleableTile>На этом мире нет места, на котором можно начать колонию.</JustStart_ErrorNoSettleableTile>
+	<!-- EN: This scenario produced no starting colonists. -->
+	<JustStart_ErrorNoStartingPawns>Этот сценарий не дал стартовых колонистов.</JustStart_ErrorNoStartingPawns>
+	<!-- EN: No starting site on this world matches the Just Start starting site settings. -->
+	<JustStart_ErrorNoValidTile>Ни одно стартовое место на этом мире не соответствует настройкам стартового места Just Start.</JustStart_ErrorNoValidTile>
+	<!-- EN: Sites ruled out by each setting: -->
+	<JustStart_ErrorRuledOutBy>Места, исключённые каждой настройкой:</JustStart_ErrorRuledOutBy>
+	<!-- EN: {0}: {1} -->
+	<JustStart_ErrorRuledOutLine>{0}: {1}</JustStart_ErrorRuledOutLine>
+	<!-- EN: Avoided landmarks -->
+	<JustStart_FilterAvoidedLandmarks>Избегаемые достопримечательности</JustStart_FilterAvoidedLandmarks>
+	<!-- EN: Wanted landmarks -->
+	<JustStart_FilterWantedLandmarks>Желаемые достопримечательности</JustStart_FilterWantedLandmarks>
+	<!-- EN: Any -->
+	<JustStart_GenderAny>Любой</JustStart_GenderAny>
+	<!-- EN: Balanced -->
+	<JustStart_GenderBalanced>Сбалансированный</JustStart_GenderBalanced>
+	<!-- EN: All female -->
+	<JustStart_GenderFemale>Только женщины</JustStart_GenderFemale>
+	<!-- EN: All male -->
+	<JustStart_GenderMale>Только мужчины</JustStart_GenderMale>
+	<!-- EN: Go back -->
+	<JustStart_GoBack>Назад</JustStart_GoBack>
+	<!-- EN: Classic mode -->
+	<JustStart_IdeologyModeClassic>Классический режим</JustStart_IdeologyModeClassic>
+	<!-- EN: Random fixed -->
+	<JustStart_IdeologyModeFixed>Случайная фиксированная</JustStart_IdeologyModeFixed>
+	<!-- EN: Random fluid -->
+	<JustStart_IdeologyModeFluid>Случайная текучая</JustStart_IdeologyModeFluid>
+	<!-- EN: Classic, player only -->
+	<JustStart_IdeologyModeInactive>Классическая, только игрок</JustStart_IdeologyModeInactive>
+	<!-- EN: Allowed -->
+	<JustStart_LandmarkAllowed>Разрешено</JustStart_LandmarkAllowed>
+	<!-- EN: Avoid -->
+	<JustStart_LandmarkAvoid>Избегать</JustStart_LandmarkAvoid>
+	<!-- EN: Coastal -->
+	<JustStart_LandmarkCategoryCoastal>Побережье</JustStart_LandmarkCategoryCoastal>
+	<!-- EN: Lakes -->
+	<JustStart_LandmarkCategoryLake>Озёра</JustStart_LandmarkCategoryLake>
+	<!-- EN: Mountains -->
+	<JustStart_LandmarkCategoryMountain>Горы</JustStart_LandmarkCategoryMountain>
+	<!-- EN: Other -->
+	<JustStart_LandmarkCategoryOther>Прочее</JustStart_LandmarkCategoryOther>
+	<!-- EN: Structures -->
+	<JustStart_LandmarkCategoryStructure>Структуры</JustStart_LandmarkCategoryStructure>
+	<!-- EN: Want -->
+	<JustStart_LandmarkWant>Желательно</JustStart_LandmarkWant>
+	<!-- EN: Click a landmark to cycle it between allowed, avoid and want. The site never has an avoided landmark, and has one of the wanted landmarks if any site does. -->
+	<JustStart_LandmarksDescription>Клик по достопримечательности циклит её между «разрешено», «избегать» и «желательно». У места никогда не будет избегаемой достопримечательности, и будет одна из желаемых, если таковая есть хотя бы у одного места.</JustStart_LandmarksDescription>
+	<!-- EN: Requires the Biotech DLC. -->
+	<JustStart_RequiresBiotech>Требуется DLC Biotech.</JustStart_RequiresBiotech>
+	<!-- EN: Requires the Ideology DLC. -->
+	<JustStart_RequiresIdeology>Требуется DLC Ideology.</JustStart_RequiresIdeology>
+	<!-- EN: Requires the Odyssey DLC. -->
+	<JustStart_RequiresOdyssey>Требуется DLC Odyssey.</JustStart_RequiresOdyssey>
+	<!-- EN: Age -->
+	<JustStart_SettingsAgeLabel>Возраст</JustStart_SettingsAgeLabel>
+	<!-- EN: The biological age range of starting colonists. Ages within it follow the game's usual age spread. The full range allows any age. -->
+	<JustStart_SettingsAgeTooltip>Диапазон биологического возраста стартовых колонистов. Возрасты внутри следуют обычному распределению игры. Полный диапазон разрешает любой возраст.</JustStart_SettingsAgeTooltip>
+	<!-- EN: Excluded by Exclude extreme biomes. -->
+	<JustStart_SettingsBiomeExcludedExtreme>Исключено настройкой «Исключать экстремальные биомы».</JustStart_SettingsBiomeExcludedExtreme>
+	<!-- EN: Biomes -->
+	<JustStart_SettingsBiomesLabel>Биомы</JustStart_SettingsBiomesLabel>
+	<!-- EN: The biomes the site can be in. All are ticked by default; untick any you never want to start in. Biomes added by other mods start ticked. Extreme biomes are also left out while Exclude extreme biomes is on. -->
+	<JustStart_SettingsBiomesTooltip>Биомы, в которых может быть место. Все отмечены по умолчанию; снимите те, в которых никогда не хотите стартовать. Биомы других модов стартуют отмеченными. Экстремальные биомы также исключаются, пока включено «Исключать экстремальные биомы».</JustStart_SettingsBiomesTooltip>
+	<!-- EN: Capable of all work -->
+	<JustStart_SettingsCapableLabel>Способны ко всей работе</JustStart_SettingsCapableLabel>
+	<!-- EN: Starting colonists have no disabled work, from backstories, traits, genes or health. -->
+	<JustStart_SettingsCapableTooltip>У стартовых колонистов нет отключённой работы — от предысторий, черт, генов или здоровья.</JustStart_SettingsCapableTooltip>
+	<!-- EN: Ideoligion mode -->
+	<JustStart_SettingsDefaultIdeologyLabel>Режим идеологии</JustStart_SettingsDefaultIdeologyLabel>
+	<!-- EN: How Just Start sets up your ideoligion: - Classic, player only: a classic ideoligion for you; other factions keep theirs. - Random fixed or Random fluid: a randomly generated ideoligion. - Classic mode: every faction shares one classic ideoligion. -->
+	<JustStart_SettingsDefaultIdeologyTooltip>Как Just Start настраивает вашу идеологию: - Классическая, только игрок: классическая идеология для вас; другие фракции сохраняют свои. - Случайная фиксированная или Случайная текучая: случайно сгенерированная идеология. - Классический режим: все фракции делят одну классическую идеологию.</JustStart_SettingsDefaultIdeologyTooltip>
+	<!-- EN: Exclude extreme biomes -->
+	<JustStart_SettingsExcludeExtremeLabel>Исключать экстремальные биомы</JustStart_SettingsExcludeExtremeLabel>
+	<!-- EN: Never start in a biome the game warns about when you settle there: {0} -->
+	<JustStart_SettingsExcludeExtremeTooltip>Никогда не стартовать в биоме, о котором игра предупреждает при поселении там: {0}</JustStart_SettingsExcludeExtremeTooltip>
+	<!-- EN: Coast -->
+	<JustStart_SettingsFeatureCoast>Побережье</JustStart_SettingsFeatureCoast>
+	<!-- EN: River -->
+	<JustStart_SettingsFeatureRiver>Река</JustStart_SettingsFeatureRiver>
+	<!-- EN: Road -->
+	<JustStart_SettingsFeatureRoad>Дорога</JustStart_SettingsFeatureRoad>
+	<!-- EN: Required features -->
+	<JustStart_SettingsFeaturesLabel>Требуемые особенности</JustStart_SettingsFeaturesLabel>
+	<!-- EN: Only start on tiles with every ticked feature. -->
+	<JustStart_SettingsFeaturesTooltip>Стартовать только на клетках со всеми отмеченными особенностями.</JustStart_SettingsFeaturesTooltip>
+	<!-- EN: Gender -->
+	<JustStart_SettingsGenderLabel>Пол</JustStart_SettingsGenderLabel>
+	<!-- EN: The genders of starting colonists. Balanced alternates them so the colony is as even as its size allows. -->
+	<JustStart_SettingsGenderTooltip>Полы стартовых колонистов. Сбалансированный чередует их, чтобы колония была настолько ровной, насколько позволяет её размер.</JustStart_SettingsGenderTooltip>
+	<!-- EN: Growing period -->
+	<JustStart_SettingsGrowingLabel>Период роста</JustStart_SettingsGrowingLabel>
+	<!-- EN: The shortest outdoor growing period the starting site may have, as shown on the world map's terrain tab. A year is 60 days. -->
+	<JustStart_SettingsGrowingTooltip>Кратчайший уличный период роста, который может иметь стартовое место, как показано во вкладке рельефа карты мира. Год — 60 дней.</JustStart_SettingsGrowingTooltip>
+	<!-- EN: Hostile settlements -->
+	<JustStart_SettingsHostileLabel>Враждебные поселения</JustStart_SettingsHostileLabel>
+	<!-- EN: How far the starting site must be from every settlement of a faction hostile to you. -->
+	<JustStart_SettingsHostileTooltip>Насколько далеко стартовое место должно быть от каждого поселения фракций, враждебных вам.</JustStart_SettingsHostileTooltip>
+	<!-- EN: Landmarks -->
+	<JustStart_SettingsLandmarksLabel>Достопримечательности</JustStart_SettingsLandmarksLabel>
+	<!-- EN: Landmarks the site must avoid, or must have one of. Click a landmark to cycle it between allowed, avoid and want. If no site has a wanted landmark, Just Start asks whether to start without one. Landmarks added by other mods appear automatically. -->
+	<JustStart_SettingsLandmarksTooltip>Достопримечательности, которых место должно избегать или иметь одну из. Клик по достопримечательности циклит её между «разрешено», «избегать» и «желательно». Если ни у одного места нет желаемой достопримечательности, Just Start спросит, стартовать ли без неё. Достопримечательности других модов появляются автоматически.</JustStart_SettingsLandmarksTooltip>
+	<!-- EN: Minimum major passions -->
+	<JustStart_SettingsMajorPassionsLabel>Минимум крупных страстей</JustStart_SettingsMajorPassionsLabel>
+	<!-- EN: The fewest major (burning) passions each starting colonist has. -->
+	<JustStart_SettingsMajorPassionsTooltip>Наименьшее число крупных (горящих) страстей у каждого стартового колониста.</JustStart_SettingsMajorPassionsTooltip>
+	<!-- EN: Excluded memes -->
+	<JustStart_SettingsMemesLabel>Исключённые мемы</JustStart_SettingsMemesLabel>
+	<!-- EN: Only used with a random fixed or fluid ideoligion. -->
+	<JustStart_SettingsMemesRequiresRandom>Используется только со случайной фиксированной или текучей идеологией.</JustStart_SettingsMemesRequiresRandom>
+	<!-- EN: Memes your random ideoligion never gets. Structure memes, such as theist or animist, are not affected. -->
+	<JustStart_SettingsMemesTooltip>Мемы, которые никогда не получит ваша случайная идеология. Структурные мемы, такие как теист или анимист, не затрагиваются.</JustStart_SettingsMemesTooltip>
+	<!-- EN: Mixed includes custom xenotypes -->
+	<JustStart_SettingsMixedCustomLabel>Смешанный включает пользовательские ксенотипы</JustStart_SettingsMixedCustomLabel>
+	<!-- EN: Only used when the starting xenotype is Mixed. -->
+	<JustStart_SettingsMixedCustomRequiresMixed>Используется только когда стартовый ксенотип — Смешанный.</JustStart_SettingsMixedCustomRequiresMixed>
+	<!-- EN: Mixed can also pick the custom xenotypes you have saved in the xenotype editor. -->
+	<JustStart_SettingsMixedCustomTooltip>Смешанный также может выбирать пользовательские ксенотипы, сохранённые в редакторе ксенотипов.</JustStart_SettingsMixedCustomTooltip>
+	<!-- EN: No addictions -->
+	<JustStart_SettingsNoAddictionsLabel>Без зависимостей</JustStart_SettingsNoAddictionsLabel>
+	<!-- EN: Starting colonists have no drug addictions. -->
+	<JustStart_SettingsNoAddictionsTooltip>У стартовых колонистов нет наркотических зависимостей.</JustStart_SettingsNoAddictionsTooltip>
+	<!-- EN: No pregnancies -->
+	<JustStart_SettingsNoPregnanciesLabel>Без беременностей</JustStart_SettingsNoPregnanciesLabel>
+	<!-- EN: Starting colonists are never pregnant. -->
+	<JustStart_SettingsNoPregnanciesTooltip>Стартовые колонисты никогда не беременны.</JustStart_SettingsNoPregnanciesTooltip>
+	<!-- EN: No family or relationships -->
+	<JustStart_SettingsNoRelationsLabel>Без семьи и отношений</JustStart_SettingsNoRelationsLabel>
+	<!-- EN: Starting colonists have no relatives, partners or exes, among themselves or elsewhere in the world. -->
+	<JustStart_SettingsNoRelationsTooltip>У стартовых колонистов нет родственников, партнёров или бывших — ни между собой, ни где-то ещё в мире.</JustStart_SettingsNoRelationsTooltip>
+	<!-- EN: Minimum passions -->
+	<JustStart_SettingsPassionsLabel>Минимум страстей</JustStart_SettingsPassionsLabel>
+	<!-- EN: The fewest passions, minor or major, each starting colonist has. -->
+	<JustStart_SettingsPassionsTooltip>Наименьшее число страстей, малых или крупных, у каждого стартового колониста.</JustStart_SettingsPassionsTooltip>
+	<!-- EN: Reset to defaults -->
+	<JustStart_SettingsReset>Сбросить по умолчанию</JustStart_SettingsReset>
+	<!-- EN: Set every Just Start setting back to its default. -->
+	<JustStart_SettingsResetTooltip>Вернуть каждую настройку Just Start к значению по умолчанию.</JustStart_SettingsResetTooltip>
+	<!-- EN: Colonists -->
+	<JustStart_SettingsSectionColonists>Колонисты</JustStart_SettingsSectionColonists>
+	<!-- EN: Ideoligion -->
+	<JustStart_SettingsSectionIdeoligion>Идеология</JustStart_SettingsSectionIdeoligion>
+	<!-- EN: Starting site -->
+	<JustStart_SettingsSectionSite>Стартовое место</JustStart_SettingsSectionSite>
+	<!-- EN: Average temperature -->
+	<JustStart_SettingsTemperatureLabel>Средняя температура</JustStart_SettingsTemperatureLabel>
+	<!-- EN: The range the starting site's average yearly temperature must fall in. The full range allows any temperature. -->
+	<JustStart_SettingsTemperatureTooltip>Диапазон, в который должна попадать средняя годовая температура стартового места. Полный диапазон разрешает любую температуру.</JustStart_SettingsTemperatureTooltip>
+	<!-- EN: Flat -->
+	<JustStart_SettingsTerrainFlat>Равнина</JustStart_SettingsTerrainFlat>
+	<!-- EN: Allowed terrain -->
+	<JustStart_SettingsTerrainLabel>Разрешённый рельеф</JustStart_SettingsTerrainLabel>
+	<!-- EN: Large hills -->
+	<JustStart_SettingsTerrainLargeHills>Большие холмы</JustStart_SettingsTerrainLargeHills>
+	<!-- EN: Mountainous -->
+	<JustStart_SettingsTerrainMountainous>Горы</JustStart_SettingsTerrainMountainous>
+	<!-- EN: Small hills -->
+	<JustStart_SettingsTerrainSmallHills>Малые холмы</JustStart_SettingsTerrainSmallHills>
+	<!-- EN: Only start on tiles with a ticked terrain. -->
+	<JustStart_SettingsTerrainTooltip>Стартовать только на клетках с отмеченным рельефом.</JustStart_SettingsTerrainTooltip>
+	<!-- EN: Excluded traits -->
+	<JustStart_SettingsTraitsLabel>Исключённые черты</JustStart_SettingsTraitsLabel>
+	<!-- EN: Traits starting colonists never have. -->
+	<JustStart_SettingsTraitsTooltip>Черты, которых никогда не имеют стартовые колонисты.</JustStart_SettingsTraitsTooltip>
+	<!-- EN: Included in Capable of all work. -->
+	<JustStart_SettingsViolenceIncluded>Включено в «Способны ко всей работе».</JustStart_SettingsViolenceIncluded>
+	<!-- EN: Capable of violence -->
+	<JustStart_SettingsViolenceLabel>Способны к насилию</JustStart_SettingsViolenceLabel>
+	<!-- EN: Starting colonists are never incapable of violence. -->
+	<JustStart_SettingsViolenceTooltip>Стартовые колонисты никогда не неспособны к насилию.</JustStart_SettingsViolenceTooltip>
+	<!-- EN: Starting xenotype -->
+	<JustStart_SettingsXenotypeLabel>Стартовый ксенотип</JustStart_SettingsXenotypeLabel>
+	<!-- EN: The xenotype of every starting colonist, or a random one each with Mixed. Anything other than Scenario's choice overrides the xenotypes the scenario sets. -->
+	<JustStart_SettingsXenotypeTooltip>Ксенотип каждого стартового колониста, или случайный у каждого при «Смешанном». Всё, кроме выбора сценария, переопределяет ксенотипы сценария.</JustStart_SettingsXenotypeTooltip>
+	<!-- EN: Start anyway -->
+	<JustStart_StartAnyway>Всё равно старт</JustStart_StartAnyway>
+	<!-- EN: All -->
+	<JustStart_ValueAll>Все</JustStart_ValueAll>
+	<!-- EN: Any -->
+	<JustStart_ValueAny>Любой</JustStart_ValueAny>
+	<!-- EN: At least {0} days -->
+	<JustStart_ValueDays>Не менее {0} дней</JustStart_ValueDays>
+	<!-- EN: {0} excluded -->
+	<JustStart_ValueExcluded>Исключено: {0}</JustStart_ValueExcluded>
+	<!-- EN: {0} avoided, {1} wanted -->
+	<JustStart_ValueLandmarks>Избегается: {0}, желательно: {1}</JustStart_ValueLandmarks>
+	<!-- EN: {0} excluded -->
+	<JustStart_ValueMemes>Исключено: {0}</JustStart_ValueMemes>
+	<!-- EN: None -->
+	<JustStart_ValueNone>Нет</JustStart_ValueNone>
+	<!-- EN: At least {0} tiles away -->
+	<JustStart_ValueTiles>Не менее чем в {0} клетках</JustStart_ValueTiles>
+	<!-- EN: {0} excluded -->
+	<JustStart_ValueTraits>Исключено: {0}</JustStart_ValueTraits>
+	<!-- EN: No starting site matching your settings has any of the wanted landmarks: {0}.  Start anyway on a site without them, or go back? -->
+	<JustStart_WantedLandmarkNotFound>Ни у одного стартового места, соответствующего вашим настройкам, нет ни одной желаемой достопримечательности: {0}.  Всё равно стартовать на месте без них или вернуться назад?</JustStart_WantedLandmarkNotFound>
+	<!-- EN: Baseliner -->
+	<JustStart_XenotypeBaseliner>Бейзлайнер</JustStart_XenotypeBaseliner>
+	<!-- EN: Mixed -->
+	<JustStart_XenotypeMixed>Смешанный</JustStart_XenotypeMixed>
+	<!-- EN: Each starting colonist gets a random xenotype from every xenotype loaded. -->
+	<JustStart_XenotypeMixedTooltip>Каждый стартовый колонист получает случайный ксенотип из всех загруженных ксенотипов.</JustStart_XenotypeMixedTooltip>
+	<!-- EN: Scenario's choice -->
+	<JustStart_XenotypeScenario>Выбор сценария</JustStart_XenotypeScenario>
+	<!-- EN: Starting colonists keep the xenotypes the scenario gives them, such as the sanguophage in The Sanguophage. -->
+	<JustStart_XenotypeScenarioTooltip>Стартовые колонисты сохраняют ксенотипы сценария, такие как сангвофаг в «The Sanguophage».</JustStart_XenotypeScenarioTooltip>
+</LanguageData>

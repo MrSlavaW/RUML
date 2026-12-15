@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Change what the factory produces. -->
+	<Outposts.Commands.Comb.Desc>Сменить, что производит фабрика.</Outposts.Commands.Comb.Desc>
+	<!-- EN: Change result -->
+	<Outposts.Commands.Comb.Label>Сменить результат</Outposts.Commands.Comb.Label>
+	<!-- EN: Deploy the garrison of this outpost in drop pods to assist one of your combat engagements. -->
+	<Outposts.Commands.Deploy.Desc>Развернуть гарнизон этого аванпоста в десантных капсулах на помощь одному из ваших боевых столкновений.</Outposts.Commands.Deploy.Desc>
+	<!-- EN: Cannot send: Drop pods are not available to you. -->
+	<Outposts.Commands.Deploy.Disabled>Нельзя отправить: десантные капсулы вам недоступны.</Outposts.Commands.Deploy.Disabled>
+	<!-- EN: Send reinforcements -->
+	<Outposts.Commands.Deploy.Label>Отправить подкрепления</Outposts.Commands.Deploy.Label>
+	<!-- EN: Cannot send, not enough stored fuel. -->
+	<Outposts.Commands.Deploy.NotEnoughFuel>Нельзя отправить: недостаточно накопленного топлива.</Outposts.Commands.Deploy.NotEnoughFuel>
+	<!-- EN: Cannot send last pawn. -->
+	<Outposts.Commands.Deploy.Only1>Нельзя отправить последнюю пешку.</Outposts.Commands.Deploy.Only1>
+	<!-- EN: Still on cooldown. -->
+	<Outposts.Commands.Disabled.Cooldown>Всё ещё на откате.</Outposts.Commands.Disabled.Cooldown>
+	<!-- EN: Change which factory building this outpost uses to produce items for you. -->
+	<Outposts.Commands.Factory.Desc>Сменить, какое фабричное здание этот аванпост использует для производства предметов для вас.</Outposts.Commands.Factory.Desc>
+	<!-- EN: Change factory -->
+	<Outposts.Commands.Factory.Label>Сменить фабрику</Outposts.Commands.Factory.Label>
+	<!-- EN: Begin targeting a map for an artillery strike. -->
+	<Outposts.Commands.Fire.Desc>Начать прицеливание карты для артиллерийского удара.</Outposts.Commands.Fire.Desc>
+	<!-- EN: Artillery strike -->
+	<Outposts.Commands.Fire.Label>Артиллерийский удар</Outposts.Commands.Fire.Label>
+	<!-- EN: On cooldown: {0} left -->
+	<Outposts.Cooldown>На откате: осталось {0}</Outposts.Cooldown>
+	<!-- EN: Your soldiers have been defeated whilst ambushing a raid targetting your settlement. Luckily, the raiders have been discouraged by your audacity and have decided to return home without continuing on to your settlement. Your soldiers' sacrifice is not in vain. -->
+	<Outposts.Defensive.Lost.Desc>Ваши солдаты были побеждены при засаде рейда на ваше поселение. К счастью, рейдеров обескуражила ваша дерзость, и они решили вернуться домой, не дойдя до поселения. Жертва ваших солдат не напрасна.</Outposts.Defensive.Lost.Desc>
+	<!-- EN: Raid Ambush Lost -->
+	<Outposts.Defensive.Lost.Label>Засада рейда проиграна</Outposts.Defensive.Lost.Label>
+	<!-- EN: Your soldiers have successfully defeated the incoming raid before it could reach your settlement. {0} -->
+	<Outposts.Defensive.Won.Desc>Ваши солдаты успешно победили надвигающийся рейд до прибытия в поселение. {0}</Outposts.Defensive.Won.Desc>
+	<!-- EN: Raid Ambush Won -->
+	<Outposts.Defensive.Won.Label>Засада рейда выиграна</Outposts.Defensive.Won.Label>
+	<!-- EN: Drilling boreholes. {0} done. Estimated time remaining: {1} -->
+	<Outposts.Drilling>Бурит скважины. Готово: {0}. Оценка оставшегося времени: {1}</Outposts.Drilling>
+	<!-- EN: Defenders at {0} have detected a raid from {1} heading towards {2}!   They are in position to ambush part of the raiding force, that if successful should cause the rest to scatter and return. They estimate the force they will fight is composed of:  {3} -->
+	<Outposts.Intercept.CanIntercept>Защитники у {0} обнаружили рейд от {1}, идущий на {2}!   Они в позиции перехватить часть рейдерской силы, что при успехе должно заставить остальных рассеяться и вернуться. По их оценкам, сила, с которой они будут драться, состоит из:  {3}</Outposts.Intercept.CanIntercept>
+	<!-- EN: Stand down, and return to the outpost -->
+	<Outposts.Intercept.DontIntercept>Отбой, вернуться на аванпост</Outposts.Intercept.DontIntercept>
+	<!-- EN: Maneuver and intercept the raiders -->
+	<Outposts.Intercept.InterceptRaid>Манёвр и перехватить рейдеров</Outposts.Intercept.InterceptRaid>
+	<!-- EN: Outpost Intercept Raid -->
+	<Outposts.Intercept.Title>Перехват рейда перехватом аванпоста</Outposts.Intercept.Title>
+	<!-- EN: Raid Intercepted -->
+	<Outposts.Letters.Intercept.Label>Рейд перехвачен</Outposts.Letters.Intercept.Label>
+	<!-- EN: A raid bound for {0} has been intercepted by the defensive outpost {1}. Hopefully they can survive this brave maneuver. -->
+	<Outposts.Letters.Intercept.Text>Рейд, идущий на {0}, был перехвачен оборонительным аванпостом {1}. Надеемся, они переживут этот храбрый манёвр.</Outposts.Letters.Intercept.Text>
+	<!-- EN: The following pawns have been newly recruited in the town of {0}: {1} -->
+	<Outposts.Letters.Recruit.Desc>Следующие пешки недавно завербованы в городе {0}: {1}</Outposts.Letters.Recruit.Desc>
+	<!-- EN: Pawns Recruited: {0} -->
+	<Outposts.Letters.Recruit.Label>Завербовано пешек: {0}</Outposts.Letters.Recruit.Label>
+	<!-- EN: All occupants must be armed and ready for combat. -->
+	<Outposts.MustBeArmed>Все обитатели должны быть вооружены и готовы к бою.</Outposts.MustBeArmed>
+	<!-- EN: Must be made in the {0} -->
+	<Outposts.MustBeMade>Нужно делать в {0}</Outposts.MustBeMade>
+	<!-- EN: Must be made in mountains or hills -->
+	<Outposts.MustBeMade.Hill>Нужно делать в горах или на холмах</Outposts.MustBeMade.Hill>
+	<!-- EN: Must be made on the coast or a river -->
+	<Outposts.MustBeOnCoastOrRiver>Нужно делать на побережье или у реки</Outposts.MustBeOnCoastOrRiver>
+	<!-- EN: Not enough nearby settlements, need {0} within {1} tiles -->
+	<Outposts.NearbySettlements>Недостаточно ближайших поселений, нужно {0} в пределах {1} клеток</Outposts.NearbySettlements>
+	<!-- EN: Animals Importance -->
+	<Outposts.Settings.Animals>Важность животных</Outposts.Settings.Animals>
+	<!-- EN: Recruit chance Multiplier -->
+	<Outposts.Settings.Chance>Множитель шанса вербовки</Outposts.Settings.Chance>
+	<!-- EN: Cooldown -->
+	<Outposts.Settings.Cooldown>Откат</Outposts.Settings.Cooldown>
+	<!-- EN: Intercept Incoming Raids? -->
+	<Outposts.Settings.DoIntercept>Перехватывать надвигающиеся рейды?</Outposts.Settings.DoIntercept>
+	<!-- EN: Intercept Difficulty Multiplier -->
+	<Outposts.Settings.InterceptDifficultyMultiplier>Множитель сложности перехвата</Outposts.Settings.InterceptDifficultyMultiplier>
+	<!-- EN: This is in on top of your global difficulty modifier and intercept is already harder then regular defense raids. Adjust upwards at your own risk -->
+	<Outposts.Settings.InterceptDifficultyMultiplierTooltip>Это сверху вашего глобального модификатора сложности, и перехват уже сложнее, чем обычные оборонительные рейды. Поднимайте на свой риск</Outposts.Settings.InterceptDifficultyMultiplierTooltip>
+	<!-- EN: Leather Multiplier -->
+	<Outposts.Settings.Leather>Множитель кожи</Outposts.Settings.Leather>
+	<!-- EN: Meat Multiplier -->
+	<Outposts.Settings.Meat>Множитель мяса</Outposts.Settings.Meat>
+	<!-- EN: Drop Pods Require Fuel -->
+	<Outposts.Settings.NeedFuel>Десантным капсулам нужно топливо</Outposts.Settings.NeedFuel>
+	<!-- EN: Amount of Fuel -->
+	<Outposts.Settings.NeedFuelAmount>Количество топлива</Outposts.Settings.NeedFuelAmount>
+	<!-- EN: Need Transport Pods Tech to Deploy Reinforcements? -->
+	<Outposts.Settings.NeedPods>Нужна ли технология транспортных капсул для отправки подкреплений?</Outposts.Settings.NeedPods>
+	<!-- EN: Research Rate -->
+	<Outposts.Settings.ResearchRate>Скорость исследований</Outposts.Settings.ResearchRate>
+	<!-- EN: Shooting Importance -->
+	<Outposts.Settings.Shooting>Важность стрельбы</Outposts.Settings.Shooting>
+	<!-- EN: Time To Drill (Needs to happen before production starts) -->
+	<Outposts.Settings.WorkToDrill>Время бурения (должно произойти до начала производства)</Outposts.Settings.WorkToDrill>
+	<!-- EN: Total skill too low, needs {0} -->
+	<Outposts.SkillTooLow>Суммарный навык слишком низок, нужно {0}</Outposts.SkillTooLow>
+	<!-- EN: May recruit some new pawns in {0} -->
+	<Outposts.WillProduce.Pawns>Может завербовать новых пешек за {0}</Outposts.WillProduce.Pawns>
+</LanguageData>

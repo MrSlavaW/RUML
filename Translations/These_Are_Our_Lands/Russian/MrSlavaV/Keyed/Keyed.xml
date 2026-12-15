@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Airspace violation: -{0} goodwill -->
+	<TAOL_AirViolationGoodwill>Нарушение воздушного пространства: -{0} репутации</TAOL_AirViolationGoodwill>
+	<!-- EN: Avoid territories -->
+	<TAOL_AvoidTerritories>Избегать территорий</TAOL_AvoidTerritories>
+	<!-- EN: Route this caravan around land held by factions you have no passage with, so it is not stopped for a toll. A destination inside their land is still reached. -->
+	<TAOL_AvoidTerritoriesDesc>Проложить этот караван вокруг земли фракций, на которые у вас нет пропуска, чтобы его не останавливали за пошлину. Пункт назначения внутри их земли всё ещё достигается.</TAOL_AvoidTerritoriesDesc>
+	<!-- EN: {CARAVAN} has come across a battle between {FIRST} and {SECOND}.  Send a caravan to the battle and pick a side. The other side will become hostile. Win to gain goodwill with your side. -->
+	<TAOL_BattleFound>{CARAVAN} наткнулся на битву между {FIRST} и {SECOND}.  Пошлите караван к битве и выберите сторону. Другая сторона станет враждебной. Выиграйте, чтобы получить репутацию у своей стороны.</TAOL_BattleFound>
+	<!-- EN: battle between {0} and {1} -->
+	<TAOL_BattleLabel>битва между {0} и {1}</TAOL_BattleLabel>
+	<!-- EN: Your caravan has beaten {ENEMY}. Relations with {ALLY} have improved. -->
+	<TAOL_BattleWon>Ваш караван победил {ENEMY}. Отношения с {ALLY} улучшились.</TAOL_BattleWon>
+	<!-- EN: Border battle won -->
+	<TAOL_BattleWonLabel>Пограничная битва выиграна</TAOL_BattleWonLabel>
+	<!-- EN: Buy passage ({0} silver, {1} days) -->
+	<TAOL_BuyPassage>Купить пропуск ({0} серебра, {1} дней)</TAOL_BuyPassage>
+	<!-- EN: Pay {SILVER} silver for {DAYS} days of passage through land held by {FACTION}. Covers caravans and aircraft. -->
+	<TAOL_BuyPassageDesc>Заплатить {SILVER} серебра за {DAYS} дней прохода через землю {FACTION}. Покрывает караваны и самолёты.</TAOL_BuyPassageDesc>
+	<!-- EN: Buy passage -->
+	<TAOL_BuyPassageLabel>Купить пропуск</TAOL_BuyPassageLabel>
+	<!-- EN: Reach: {0} tiles -->
+	<TAOL_ClaimReach>Дальность: {0} клеток</TAOL_ClaimReach>
+	<!-- EN: Claimed by {0} -->
+	<TAOL_ClaimedBy>Заявлено: {0}</TAOL_ClaimedBy>
+	<!-- EN: Contested margin: {0} -->
+	<TAOL_ContestBand>Спорный запас: {0}</TAOL_ContestBand>
+	<!-- EN: Land is contested when two factions reach it at nearly the same distance. Higher values give wider contested borders. -->
+	<TAOL_ContestBandDesc>Земля спорна, когда две фракции достигают её почти на одинаковом расстоянии. Большие значения дают более широкие спорные границы.</TAOL_ContestBandDesc>
+	<!-- EN: Contested by {0} and {1} -->
+	<TAOL_ContestedBy>Спорится между {0} и {1}</TAOL_ContestedBy>
+	<!-- EN: {PAWN_nameDef} has deserted from {FACTION} and wants to join {CARAVAN}.  Taking {PAWN_objective} in will cost {GOODWILL} goodwill with {FACTION}. -->
+	<TAOL_Deserter>{PAWN_nameDef} дезертировал от {FACTION} и хочет присоединиться к {CARAVAN}.  Принять {PAWN_objective} в караван будет стоить {GOODWILL} репутации у {FACTION}.</TAOL_Deserter>
+	<!-- EN: Deserter near {0} -->
+	<TAOL_DeserterTitle>Дезертир у {0}</TAOL_DeserterTitle>
+	<!-- EN: Event frequency: {0} -->
+	<TAOL_EventFrequency>Частота событий: {0}</TAOL_EventFrequency>
+	<!-- EN: Load a game to change faction colors. -->
+	<TAOL_FactionColorsNoGame>Загрузите игру, чтобы изменить цвета фракций.</TAOL_FactionColorsNoGame>
+	<!-- EN: Fill opacity: {0} -->
+	<TAOL_FillOpacity>Непрозрачность заливки: {0}</TAOL_FillOpacity>
+	<!-- EN: gravship -->
+	<TAOL_Gravship>гравикорабль</TAOL_Gravship>
+	<!-- EN: handled by {0} -->
+	<TAOL_HandledBy>обрабатывается {0}</TAOL_HandledBy>
+	<!-- EN: Airspace -->
+	<TAOL_Header_Airspace>Воздушное пространство</TAOL_Header_Airspace>
+	<!-- EN: Borders -->
+	<TAOL_Header_Borders>Границы</TAOL_Header_Borders>
+	<!-- EN: Claims -->
+	<TAOL_Header_Claims>Притязания</TAOL_Header_Claims>
+	<!-- EN: Faction colors -->
+	<TAOL_Header_FactionColors>Цвета фракций</TAOL_Header_FactionColors>
+	<!-- EN: Frequency -->
+	<TAOL_Header_Frequency>Частота</TAOL_Header_Frequency>
+	<!-- EN: Faction names -->
+	<TAOL_Header_Names>Названия фракций</TAOL_Header_Names>
+	<!-- EN: Territories -->
+	<TAOL_Header_Overlay>Территории</TAOL_Header_Overlay>
+	<!-- EN: Passage -->
+	<TAOL_Header_Passage>Пропуск</TAOL_Header_Passage>
+	<!-- EN: Intercept gravships -->
+	<TAOL_InterceptGravships>Перехватывать гравикорабли</TAOL_InterceptGravships>
+	<!-- EN: Hostile spacer factions can also force gravships down. -->
+	<TAOL_InterceptGravshipsDesc>Враждебные космические фракции также могут принуждать гравикорабли к посадке.</TAOL_InterceptGravshipsDesc>
+	<!-- EN: Interception chance per tile: {0} -->
+	<TAOL_InterceptPerTile>Шанс перехвата на клетку: {0}</TAOL_InterceptPerTile>
+	<!-- EN: Chance per tile that a hostile industrial faction forces your aircraft down. Spacer factions are one and a half times as likely. Ultratech factions are twice as likely. -->
+	<TAOL_InterceptPerTileDesc>Шанс на клетку, что враждебная индустриальная фракция принудит ваш самолёт к посадке. Космические фракции делают это в полтора раза вероятнее. Ультратехнологичные фракции — вдвое вероятнее.</TAOL_InterceptPerTileDesc>
+	<!-- EN: {FACTION} has forced your {CRAFT} down over their land. It will land short of its destination. -->
+	<TAOL_Intercepted>{FACTION} принудил ваш {CRAFT} сесть над их землёй. Он сядет, не долетев до пункта назначения.</TAOL_Intercepted>
+	<!-- EN: The party from {FACTION} has been driven away from {SITE}. -->
+	<TAOL_InvestigationDriven>Партия от {FACTION} была отогнана от {SITE}.</TAOL_InvestigationDriven>
+	<!-- EN: Party driven off -->
+	<TAOL_InvestigationDrivenLabel>Партия отогнана</TAOL_InvestigationDrivenLabel>
+	<!-- EN: {FACTION} has sent a party to take over {SITE}. They will arrive in about {TIME}.  Send a caravan to {SITE} and drive them off before they take it. -->
+	<TAOL_InvestigationSent>{FACTION} послал партию захватить {SITE}. Они прибудут примерно через {TIME}.  Пошлите караван к {SITE} и отгоните их, прежде чем они захватят.</TAOL_InvestigationSent>
+	<!-- EN: Arriving at {0} in {1} -->
+	<TAOL_InvestigationTravelling>Прибывает в {0} через {1}</TAOL_InvestigationTravelling>
+	<!-- EN: Taking over {0} in {1} -->
+	<TAOL_InvestigationWorking>Захватывает {0} через {1}</TAOL_InvestigationWorking>
+	<!-- EN: Join {0} -->
+	<TAOL_JoinSide>Присоединиться к {0}</TAOL_JoinSide>
+	<!-- EN: joining the {0} -->
+	<TAOL_JoiningBattle>присоединяется к бою {0}</TAOL_JoiningBattle>
+	<!-- EN: Smallest named region: {0} tiles -->
+	<TAOL_MinLabelTiles>Наименьший именованный регион: {0} клеток</TAOL_MinLabelTiles>
+	<!-- EN: Regions smaller than this get no name. -->
+	<TAOL_MinLabelTilesDesc>Регионы меньше этого не получают названия.</TAOL_MinLabelTilesDesc>
+	<!-- EN: need {0} silver -->
+	<TAOL_NeedSilver>нужно {0} серебра</TAOL_NeedSilver>
+	<!-- EN: {FACTION} will let your caravans and aircraft cross their land for {DAYS} days. -->
+	<TAOL_PassageBought>{FACTION} позволит вашим караванам и самолётам пересекать их землю {DAYS} дней.</TAOL_PassageBought>
+	<!-- EN: Passage length: {0} days -->
+	<TAOL_PassageDays>Длительность пропуска: {0} дней</TAOL_PassageDays>
+	<!-- EN: passage held for {0} -->
+	<TAOL_PassageHeld>пропуск получен на {0}</TAOL_PassageHeld>
+	<!-- EN: Passage price: {0} silver -->
+	<TAOL_PassagePrice>Цена пропуска: {0} серебра</TAOL_PassagePrice>
+	<!-- EN: Base price of passage. Spacer factions charge more. Tribes charge less. -->
+	<TAOL_PassagePriceDesc>Базовая цена пропуска. Космические фракции берут больше. Племена — меньше.</TAOL_PassagePriceDesc>
+	<!-- EN: Reach: {0} tiles -->
+	<TAOL_Reach>Дальность: {0} клеток</TAOL_Reach>
+	<!-- EN: How far a settlement's claim spreads over flat, open ground. Hills and rough terrain cut it short. Water stops it. -->
+	<TAOL_ReachDesc>Насколько далеко притязание поселения распространяется по ровной открытой земле. Холмы и пресечённая местность его сокращают. Вода его останавливает.</TAOL_ReachDesc>
+	<!-- EN: Road effect: {0} -->
+	<TAOL_RoadWeight>Эффект дорог: {0}</TAOL_RoadWeight>
+	<!-- EN: How much roads carry a claim further. -->
+	<TAOL_RoadWeightDesc>Насколько дороги уносят притязание дальше.</TAOL_RoadWeightDesc>
+	<!-- EN: Interception risk: {0} -->
+	<TAOL_RouteRisk>Риск перехвата: {0}</TAOL_RouteRisk>
+	<!-- EN: No passage over {0} factions: -{1} goodwill each -->
+	<TAOL_RouteViolationMany>Нет пропуска над фракциями {0}: -{1} репутации за каждую</TAOL_RouteViolationMany>
+	<!-- EN: No passage over {0}: -{1} goodwill -->
+	<TAOL_RouteViolationOne>Нет пропуска над {0}: -{1} репутации</TAOL_RouteViolationOne>
+	<!-- EN: Land claims -->
+	<TAOL_Section_Claims>Земельные притязания</TAOL_Section_Claims>
+	<!-- EN: Events -->
+	<TAOL_Section_Events>События</TAOL_Section_Events>
+	<!-- EN: Factions -->
+	<TAOL_Section_Factions>Фракции</TAOL_Section_Factions>
+	<!-- EN: World map -->
+	<TAOL_Section_Map>Карта мира</TAOL_Section_Map>
+	<!-- EN: Airspace -->
+	<TAOL_Section_Passage>Воздушное пространство</TAOL_Section_Passage>
+	<!-- EN: Territory -->
+	<TAOL_Section_Territory>Территория</TAOL_Section_Territory>
+	<!-- EN: These Are Our Lands -->
+	<TAOL_SettingsCategory>These Are Our Lands</TAOL_SettingsCategory>
+	<!-- EN: Show borders -->
+	<TAOL_ShowBorders>Показывать границы</TAOL_ShowBorders>
+	<!-- EN: Show faction names -->
+	<TAOL_ShowLabels>Показывать названия фракций</TAOL_ShowLabels>
+	<!-- EN: Show territories -->
+	<TAOL_ShowOverlay>Показывать территории</TAOL_ShowOverlay>
+	<!-- EN: Toggle visibility of faction territories. -->
+	<TAOL_ShowOverlayToggle>Переключить видимость территорий фракций.</TAOL_ShowOverlayToggle>
+	<!-- EN: {FACTION} has taken over {SITE}. The site is lost. -->
+	<TAOL_SiteTaken>{FACTION} захватил {SITE}. Место потеряно.</TAOL_SiteTaken>
+	<!-- EN: Site taken -->
+	<TAOL_SiteTakenLabel>Место захвачено</TAOL_SiteTakenLabel>
+	<!-- EN: Terrain effect: {0} -->
+	<TAOL_TerrainWeight>Эффект рельефа: {0}</TAOL_TerrainWeight>
+	<!-- EN: How much hills and rough biomes slow the spread of a claim. -->
+	<TAOL_TerrainWeightDesc>Насколько холмы и пересечённые биомы замедляют распространение притязания.</TAOL_TerrainWeightDesc>
+	<!-- EN: {CARAVAN} has been stopped by border guards from {FACTION}. They want {SILVER} silver for {DAYS} days of passage through their land. Passage also covers aircraft. -->
+	<TAOL_Toll>{CARAVAN} был остановлен пограничниками от {FACTION}. Они хотят {SILVER} серебра за {DAYS} дней прохода через их землю. Проход также покрывает самолёты.</TAOL_Toll>
+	<!-- EN: If you refuse, {PAWN_nameDef} will try to face them down. A good social skill and a strong caravan make the guards more likely to back down. -->
+	<TAOL_TollSpeaker>Если вы откажете, {PAWN_nameDef} попробует противостоять им. Хороший социальный навык и сильный караван делают стражей более склонными отступить.</TAOL_TollSpeaker>
+	<!-- EN: Toll demand by {0} -->
+	<TAOL_TollTitle>Требование пошлины от {0}</TAOL_TollTitle>
+	<!-- EN: The guards have backed down. {CARAVAN} can pass without paying. -->
+	<TAOL_Toll_BackDown>Стражи отступили. {CARAVAN} может пройти без оплаты.</TAOL_Toll_BackDown>
+	<!-- EN: The guards will not back down. {FACTION} is now hostile. -->
+	<TAOL_Toll_Fight>Стражи не отступят. {FACTION} теперь враждебна.</TAOL_Toll_Fight>
+	<!-- EN: The guards have let {CARAVAN} through. Relations with {FACTION} have worsened. -->
+	<TAOL_Toll_Grudge>Стражи пропустили {CARAVAN}. Отношения с {FACTION} ухудшились.</TAOL_Toll_Grudge>
+	<!-- EN: Pay and pass -->
+	<TAOL_Toll_Pay>Заплатить и пройти</TAOL_Toll_Pay>
+	<!-- EN: Refuse -->
+	<TAOL_Toll_Refuse>Отказать</TAOL_Toll_Refuse>
+	<!-- EN: Other -->
+	<TAOL_UnknownMod>Прочее</TAOL_UnknownMod>
+</LanguageData>

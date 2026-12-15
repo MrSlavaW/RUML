@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in providing point defense to nearby settlements via artillery strikes. Each pawn will be tasked with the maintenance and usage of a mortar. After a barrage has been expended one day will be required to prepare a new one.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Artillery.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на точечной обороне ближайших поселений артиллерийскими ударами. Каждой пешке будет поручено обслуживание и использование миномёта. После расхода залпа понадобится день на подготовку нового.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Artillery.description>
+	<!-- EN: artillery outpost -->
+	<Outpost_Artillery.label>артиллерийский аванпост</Outpost_Artillery.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in intercepting and ambushing incoming enemy raids on the main colony. Winning a small skirmish at an outpost can significantly diminish the size of an enemy raid on the main colony. Furthermore, defensive outposts can be tasked to send drop pods to the main colony for short-notice defense.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Defensive.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на перехвате и засадах надвигающихся вражеских рейдов на главную колонию. Выигранная небольшая стычка у аванпоста может значительно уменьшить размер вражеского рейда на главную колонию. Более того, оборонительные аванпосты можно поручить отправлять десантные капсулы в главную колонию для краткосрочной обороны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Defensive.description>
+	<!-- EN: defensive outpost -->
+	<Outpost_Defensive.label>оборонительный аванпост</Outpost_Defensive.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in locating and tapping underground chemfuel reservoirs. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Drilling.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на поиске и разработке подземных резервуаров химтоплива. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Drilling.description>
+	<!-- EN: drilling outpost -->
+	<Outpost_Drilling.label>буровой аванпост</Outpost_Drilling.label>
+	<!-- EN: Places a temporary, autonomously-led camp that serves as a resting point for caravans. While camping all pawns will regain food and rest, and allow time for injuries to heal.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Encampment.description>Ставит временный автономно возглавляемый лагерь, служащий точкой отдыха для караванов. Во время стоянки все пешки восстановят еду и отдых и дадут время травмам зажить.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Encampment.description>
+	<!-- EN: encampment -->
+	<Outpost_Encampment.label>лагерь стоянки</Outpost_Encampment.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in sowing and harvesting easily-grown vegetation, cannot be placed on deserts. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Farming.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на посеве и сборе легко выращиваемой растительности, нельзя ставить в пустынях. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Farming.description>
+	<!-- EN: farming outpost -->
+	<Outpost_Farming.label>фермерский аванпост</Outpost_Farming.label>
+	<!-- EN: Choose which plant this outpost should plant -->
+	<Outpost_Farming.modExtensions.0.ChooseDesc>Выберите, какое растение сажать этому аванпосту</Outpost_Farming.modExtensions.0.ChooseDesc>
+	<!-- EN: Choose plant -->
+	<Outpost_Farming.modExtensions.0.ChooseLabel>Выбрать растение</Outpost_Farming.modExtensions.0.ChooseLabel>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in hunting and butchering wildlife. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Hunting.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на охоте и разделке диких животных. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Hunting.description>
+	<!-- EN: hunting outpost -->
+	<Outpost_Hunting.label>охотничий аванпост</Outpost_Hunting.label>
+	<!-- EN: Choose what animal to hunt at this outpost -->
+	<Outpost_Hunting.modExtensions.0.ChooseDesc>Выберите, на какое животное охотиться у этого аванпоста</Outpost_Hunting.modExtensions.0.ChooseDesc>
+	<!-- EN: Hunting {0} -->
+	<Outpost_Hunting.modExtensions.0.ChooseLabel>Охота на {0}</Outpost_Hunting.modExtensions.0.ChooseLabel>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in collecting wood from trees in the areas, cannot be placed on deserts. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Logging.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на сборе дров с деревьев области, нельзя ставить в пустынях. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Logging.description>
+	<!-- EN: logging outpost -->
+	<Outpost_Logging.label>лесозаготовительный аванпост</Outpost_Logging.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in collecting and processing stone or metal, can only be placed on hills or mountains. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Mining.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на сборе и переработке камня или металла, можно ставить только на холмах или горах. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Mining.description>
+	<!-- EN: mining outpost -->
+	<Outpost_Mining.label>горнодобывающий аванпост</Outpost_Mining.label>
+	<!-- EN: Click to change mining target. -->
+	<Outpost_Mining.modExtensions.0.ChooseDesc>Клик, чтобы сменить цель добычи.</Outpost_Mining.modExtensions.0.ChooseDesc>
+	<!-- EN: Mining {0} -->
+	<Outpost_Mining.modExtensions.0.ChooseLabel>Добыча {0}</Outpost_Mining.modExtensions.0.ChooseLabel>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in manufacturing and fabrication of mechanical and electronic components. Once an ample amount is produced, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Production.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на производстве и изготовлении механических и электронных компонентов. Когда будет произведено достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Production.description>
+	<!-- EN: production outpost -->
+	<Outpost_Production.label>производственный аванпост</Outpost_Production.label>
+	<!-- EN: Choose between components and advanced components -->
+	<Outpost_Production.modExtensions.0.ChooseDesc>Выбрать между компонентами и продвинутыми компонентами</Outpost_Production.modExtensions.0.ChooseDesc>
+	<!-- EN: Choose output -->
+	<Outpost_Production.modExtensions.0.ChooseLabel>Выбрать выход</Outpost_Production.modExtensions.0.ChooseLabel>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in scouting for nearby unmarked settlements and the loot contained within them. Once something notable is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Scavenging.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на разведке ближайших немаркированных поселений и добычи внутри них. Когда соберётся что-то заметное, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Scavenging.description>
+	<!-- EN: scavenging outpost -->
+	<Outpost_Scavenging.label>аванпост мародёров</Outpost_Scavenging.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in research and analysis. Any information gained will be shared with the faction as a whole.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Science.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на исследованиях и анализе. Любая полученная информация будет передана фракции в целом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Science.description>
+	<!-- EN: science outpost -->
+	<Outpost_Science.label>научный аванпост</Outpost_Science.label>
+	<!-- EN: Places a temporary, autonomously-led town that is designed to provide hospitality to travelers and traders alike. Should a visitor find their lodging amicable they will be invited to join the town as a resident permanently. A town can only be erected if 3 pre-existing settlements are located within 10 hexes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Town.description>Ставит временный автономно возглавляемый городок, созданный для гостеприимства путешественников и торговцев одинаково. Если посетитель сочтёт жильё подходящим, его пригласят навсегда присоединиться к городку как жителю. Городок можно возводить только если в пределах 10 гексов находится 3 предсуществующих поселения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Town.description>
+	<!-- EN: town -->
+	<Outpost_Town.label>городок</Outpost_Town.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in selling and bartering with wanderers, caravans, and natives alike in exchange for silver. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<Outpost_Trading.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на продаже и бартере со странниками, караванами и аборигенами одинаково за серебро. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</Outpost_Trading.description>
+	<!-- EN: trading outpost -->
+	<Outpost_Trading.label>торговый аванпост</Outpost_Trading.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in providing point defense to nearby settlements via artillery strikes. Each pawn will be tasked with the maintenance and usage of a mortar. After a barrage has been expended one day will be required to prepare a new one.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcArtillery.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на точечной обороне ближайших поселений артиллерийскими ударами. Каждой пешке будет поручено обслуживание и использование миномёта. После расхода залпа понадобится день на подготовку нового.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcArtillery.description>
+	<!-- EN: artillery outpost -->
+	<TAOP_NpcArtillery.label>артиллерийский аванпост</TAOP_NpcArtillery.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in intercepting and ambushing incoming enemy raids on the main colony. Winning a small skirmish at an outpost can significantly diminish the size of an enemy raid on the main colony. Furthermore, defensive outposts can be tasked to send drop pods to the main colony for short-notice defense.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcBorderPost.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на перехвате и засадах надвигающихся вражеских рейдов на главную колонию. Выигранная небольшая стычка у аванпоста может значительно уменьшить размер вражеского рейда на главную колонию. Более того, оборонительные аванпосты можно поручить отправлять десантные капсулы в главную колонию для краткосрочной обороны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcBorderPost.description>
+	<!-- EN: defensive outpost -->
+	<TAOP_NpcBorderPost.label>оборонительный аванпост</TAOP_NpcBorderPost.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in locating and tapping underground chemfuel reservoirs. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcDrilling.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на поиске и разработке подземных резервуаров химтоплива. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcDrilling.description>
+	<!-- EN: drilling outpost -->
+	<TAOP_NpcDrilling.label>буровой аванпост</TAOP_NpcDrilling.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in sowing and harvesting easily-grown vegetation, cannot be placed on deserts. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcFarm.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на посеве и сборе легко выращиваемой растительности, нельзя ставить в пустынях. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcFarm.description>
+	<!-- EN: farming outpost -->
+	<TAOP_NpcFarm.label>фермерский аванпост</TAOP_NpcFarm.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in intercepting and ambushing incoming enemy raids on the main colony. Winning a small skirmish at an outpost can significantly diminish the size of an enemy raid on the main colony. Furthermore, defensive outposts can be tasked to send drop pods to the main colony for short-notice defense.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcFort.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на перехвате и засадах надвигающихся вражеских рейдов на главную колонию. Выигранная небольшая стычка у аванпоста может значительно уменьшить размер вражеского рейда на главную колонию. Более того, оборонительные аванпосты можно поручить отправлять десантные капсулы в главную колонию для краткосрочной обороны.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcFort.description>
+	<!-- EN: defensive outpost -->
+	<TAOP_NpcFort.label>оборонительный аванпост</TAOP_NpcFort.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in hunting and butchering wildlife. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcHunting.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на охоте и разделке диких животных. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcHunting.description>
+	<!-- EN: hunting outpost -->
+	<TAOP_NpcHunting.label>охотничий аванпост</TAOP_NpcHunting.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in collecting wood from trees in the areas, cannot be placed on deserts. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcLogging.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на сборе дров с деревьев области, нельзя ставить в пустынях. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcLogging.description>
+	<!-- EN: logging outpost -->
+	<TAOP_NpcLogging.label>лесозаготовительный аванпост</TAOP_NpcLogging.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in collecting and processing stone or metal, can only be placed on hills or mountains. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcMine.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на сборе и переработке камня или металла, можно ставить только на холмах или горах. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcMine.description>
+	<!-- EN: mining outpost -->
+	<TAOP_NpcMine.label>горнодобывающий аванпост</TAOP_NpcMine.label>
+	<!-- EN: Places a temporary, autonomously-led town that is designed to provide hospitality to travelers and traders alike. Should a visitor find their lodging amicable they will be invited to join the town as a resident permanently. A town can only be erected if 3 pre-existing settlements are located within 10 hexes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcOutpost.description>Ставит временный автономно возглавляемый городок, созданный для гостеприимства путешественников и торговцев одинаково. Если посетитель сочтёт жильё подходящим, его пригласят навсегда присоединиться к городку как жителю. Городок можно возводить только если в пределах 10 гексов находится 3 предсуществующих поселения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcOutpost.description>
+	<!-- EN: town -->
+	<TAOP_NpcOutpost.label>городок</TAOP_NpcOutpost.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in manufacturing and fabrication of mechanical and electronic components. Once an ample amount is produced, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcProduction.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на производстве и изготовлении механических и электронных компонентов. Когда будет произведено достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcProduction.description>
+	<!-- EN: production outpost -->
+	<TAOP_NpcProduction.label>производственный аванпост</TAOP_NpcProduction.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in scouting for nearby unmarked settlements and the loot contained within them. Once something notable is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcScavenging.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на разведке ближайших немаркированных поселений и добычи внутри них. Когда соберётся что-то заметное, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcScavenging.description>
+	<!-- EN: scavenging outpost -->
+	<TAOP_NpcScavenging.label>аванпост мародёров</TAOP_NpcScavenging.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in research and analysis. Any information gained will be shared with the faction as a whole.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcScience.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на исследованиях и анализе. Любая полученная информация будет передана фракции в целом.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcScience.description>
+	<!-- EN: science outpost -->
+	<TAOP_NpcScience.label>научный аванпост</TAOP_NpcScience.label>
+	<!-- EN: Places a temporary, autonomously-led town that is designed to provide hospitality to travelers and traders alike. Should a visitor find their lodging amicable they will be invited to join the town as a resident permanently. A town can only be erected if 3 pre-existing settlements are located within 10 hexes.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcTown.description>Ставит временный автономно возглавляемый городок, созданный для гостеприимства путешественников и торговцев одинаково. Если посетитель сочтёт жильё подходящим, его пригласят навсегда присоединиться к городку как жителю. Городок можно возводить только если в пределах 10 гексов находится 3 предсуществующих поселения.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcTown.description>
+	<!-- EN: town -->
+	<TAOP_NpcTown.label>городок</TAOP_NpcTown.label>
+	<!-- EN: Places a temporary, autonomously-led camp that specializes in selling and bartering with wanderers, caravans, and natives alike in exchange for silver. Once an ample amount is collected, a delivery will be made at the outskirts of a faction's primary colony.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<TAOP_NpcTrading.description>Ставит временный автономно возглавляемый лагерь, специализирующийся на продаже и бартере со странниками, караванами и аборигенами одинаково за серебро. Когда соберётся достаточно, будет сделана доставка на окраину основной колонии фракции.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</TAOP_NpcTrading.description>
+	<!-- EN: trading outpost -->
+	<TAOP_NpcTrading.label>торговый аванпост</TAOP_NpcTrading.label>
+	<!-- EN: Artillery strike in flight.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt; -->
+	<VOE_TravellingArtilleryStrike.description>Артиллерийский удар в полёте.  &lt;i&gt;&lt;color=#66E0E4FF&gt;Vanilla Outposts Expanded&lt;/color&gt;&lt;/i&gt;</VOE_TravellingArtilleryStrike.description>
+	<!-- EN: artillery strike -->
+	<VOE_TravellingArtilleryStrike.label>артиллерийский удар</VOE_TravellingArtilleryStrike.label>
+</LanguageData>
