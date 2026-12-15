@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Alp Sighted -->
+	<DankPyon_AlpAttackLetterLabel>Заметили альпа</DankPyon_AlpAttackLetterLabel>
+	<!-- EN: A chilling wind sweeps through the area as multiple Alps emerge from the shadows, their ghastly forms gliding silently amidst the dense fog. With their pale, featureless faces and unsettling exposed teeth, they evoke a deep sense of dread in those who catch a glimpse. Whispers of fear spread through the camp as the undead raiders advance, hungry for chaos and despair. -->
+	<DankPyon_AlpAttackLetterText>Холодный ветер проносится по местности, когда из тени появляются многочисленные альпы, их ужасные формы бесшумно скользят среди густого тумана. Своими бледными, безликими лицами и тревожными обнаженными зубами они вызывают глубокое чувство страха у тех, кто их мельком видит. По лагерю разнесся шепот страха, когда налетчики-нежить наступали, жаждущие хаоса и отчаяния.</DankPyon_AlpAttackLetterText>
+	<!-- EN: Cancel Bringing Wort or Must -->
+	<DankPyon_CancelBringingAleOrMust>Отменить принос сусла или муста</DankPyon_CancelBringingAleOrMust>
+	<!-- EN: Cancel bringing wort or must must to the fermenting barrel. -->
+	<DankPyon_CancelBringingAleOrMustDesc>Отмените подачу сусла или сусла в бродильную бочку.</DankPyon_CancelBringingAleOrMustDesc>
+	<!-- EN: Cancel Bringing Hay -->
+	<DankPyon_CancelBringingHay>Отменить доставку сена</DankPyon_CancelBringingHay>
+	<!-- EN: Cancel bringing hay to the drying rack. -->
+	<DankPyon_CancelBringingHayDesc>Отмените доставку сена на сушилку.</DankPyon_CancelBringingHayDesc>
+	<!-- EN: Cancel Bringing Meat -->
+	<DankPyon_CancelBringingMeat>Отменить привоз мяса</DankPyon_CancelBringingMeat>
+	<!-- EN: Cancel bringing meat to the smoker. -->
+	<DankPyon_CancelBringingMeatDesc>Отмените подачу мяса коптильне.</DankPyon_CancelBringingMeatDesc>
+	<!-- EN: Cancel bringing meat to the drying rack. -->
+	<DankPyon_CancelBringingMeatRackDesc>Отмените подачу мяса на сушильную решетку.</DankPyon_CancelBringingMeatRackDesc>
+	<!-- EN: Cancel Bringing Resource -->
+	<DankPyon_CancelBringingResource>Отменить перенос ресурса</DankPyon_CancelBringingResource>
+	<!-- EN: Cancel bringing resource to the press. -->
+	<DankPyon_CancelBringingResourceDesc>Отменить публикацию ресурса в прессе.</DankPyon_CancelBringingResourceDesc>
+	<!-- EN: Cannot use {0} -->
+	<DankPyon_CannotUse>Нельзя использовать {0}</DankPyon_CannotUse>
+	<!-- EN: Set the target food amount. Colonists will attempt to fill this up to the target food amount. -->
+	<DankPyon_CommandSetTargetFuelLevelDesc>Установите целевое количество еды. Колонисты попытаются заполнить его до целевого количества еды.</DankPyon_CommandSetTargetFuelLevelDesc>
+	<!-- EN: Dried meats have finished drying in the drying rack -->
+	<DankPyon_DriedMeatFinished>Сушеное мясо завершило сушку на сушильной стойке.</DankPyon_DriedMeatFinished>
+	<!-- EN: A {0} is being dried. It will be ready in {1} -->
+	<DankPyon_DriedMeatInProgress>{0} сушится. Будет готово через {1}</DankPyon_DriedMeatInProgress>
+	<!-- EN: meats have finished drying and is waiting for pickup -->
+	<DankPyon_DriedMeatRackReady>мясо уже высохло и ждет самовывоза</DankPyon_DriedMeatRackReady>
+	<!-- EN: Drying rack is empty right now -->
+	<DankPyon_DryingRackEmpty>Сушилка сейчас пуста</DankPyon_DryingRackEmpty>
+	<!-- EN: Drying rack filled with {0} -->
+	<DankPyon_DryingRackFilled>Сушилка заполнена: {0}</DankPyon_DryingRackFilled>
+	<!-- EN: Drying rack is working: -->
+	<DankPyon_DryingRackWorking>Сушилка работает:</DankPyon_DryingRackWorking>
+	<!-- EN: Empty Stew Pot -->
+	<DankPyon_EmptyPot>Пустая кастрюля для тушения</DankPyon_EmptyPot>
+	<!-- EN: Cancel Job -->
+	<DankPyon_EmptyPot_Cancel>Отменить задание</DankPyon_EmptyPot_Cancel>
+	<!-- EN: Dry Into Straw -->
+	<DankPyon_EngageHay>Сушить в солому</DankPyon_EngageHay>
+	<!-- EN: Start drying hay. This process take 3 days. -->
+	<DankPyon_EngageHayDesc>Начинаем сушить сено. Этот процесс занимает 3 дня.</DankPyon_EngageHayDesc>
+	<!-- EN: Smoke Into Smoked Meat -->
+	<DankPyon_EngageMeat>Дым в копченое мясо</DankPyon_EngageMeat>
+	<!-- EN: Start smoking meat. This process takes a day and can't be interrupted, or the meat will be destroyed. -->
+	<DankPyon_EngageMeatDesc>Начни коптить мясо. Этот процесс занимает сутки, и его нельзя прерывать, иначе мясо будет уничтожено.</DankPyon_EngageMeatDesc>
+	<!-- EN: Dry Into Dried Meat -->
+	<DankPyon_EngageMeatRack>Сушеное мясо</DankPyon_EngageMeatRack>
+	<!-- EN: Start drying meat. This process takes a day and can't be interrupted, or the meat will be destroyed. -->
+	<DankPyon_EngageMeatRackDesc>Приступаем к сушке мяса. Этот процесс занимает сутки, и его нельзя прерывать, иначе мясо будет уничтожено.</DankPyon_EngageMeatRackDesc>
+	<!-- EN: Press Into Resource -->
+	<DankPyon_EngageResource>Нажмите на ресурс</DankPyon_EngageResource>
+	<!-- EN: Start pressing resource. This process takes 5 days and can't be interrupted, or the resource will be destroyed. -->
+	<DankPyon_EngageResourceDesc>Начните нажимать ресурс. Этот процесс занимает 5 дней и не может быть прерван, иначе ресурс будет уничтожен.</DankPyon_EngageResourceDesc>
+	<!-- EN: One year’s service—that was the deal. The lord whom I followed attempted many times to keep my sword by his side, but a deal is a deal and after one year, I swore no further oaths. As I traverse the wooded hills, I wonder to myself whether the decision was correct.  I may have hoarded wealth, but bandits roam the countryside, and should my campfire not betray me, hungry beasts and monsters hidden in the dark eye me all the same. I often wonder if I should have allowed my lord to wield me as his sword again, but I also know that in doing so, I would forgo my freedom.  So, after retrieving my silver, I march with no end in sight. Perhaps I will be so lucky as to find a homestead, build a hall, and gather my own household warriors. But the long-term goal seemed so far away, as I must focus on my foremost problems.  First, I must survive. -->
+	<DankPyon_GameStart_LoneWolfStart>Год службы — таков был договор. Лорд, за которым я следовал, много раз пытался удержать мой меч при себе, но сделка есть сделка, и через год я больше не давал клятв. Идя по лесистым холмам, я задаюсь вопросом, было ли это решение правильным.  Возможно, я накопил богатство, но по сельской местности бродят бандиты, и если мой костер не выдаст меня, голодные звери и монстры все равно скроют меня в темных глазах. Я часто задаюсь вопросом, следовало ли мне позволить моему господину снова владеть мной как своим мечом, но я также знаю, что, поступив так, я бы отказался от своей свободы.  Итак, забрав свое серебро, я марширую, и конца ему не видно. Возможно, мне повезет, и я найду усадьбу, построю зал и соберу своих домашних воинов. Но долгосрочная цель казалась мне очень далекой, поскольку мне нужно сосредоточиться на своих главных проблемах.  Во-первых, я должен выжить.</DankPyon_GameStart_LoneWolfStart>
+	<!-- EN: Your lord, to whom you and your comrades remained forever loyal as long as there is money, fell at a concise battle. Free of your oath, your band of mercenaries departed to neighboring towns and cities in search of opportunity for silver and reputation but were disappointed to find peace-laden settlements, full of bounties fit for a dayt -->
+	<DankPyon_GameStart_MercenaryStart>Ваш господин, которому вы и ваши товарищи оставались верны навеки, пока есть деньги, пал в короткой битве. Освободившись от вашей клятвы, ваша группа наемников отправилась в соседние города в поисках возможности заработать серебро и репутацию, но была разочарована, обнаружив мирные поселения, полные наград, достойных одного дня.</DankPyon_GameStart_MercenaryStart>
+	<!-- EN: The walls of a city were never reassuring. Neither was the bustle of urban life that could suck the soul out of a lich, given time. What opportunities you could find were unsuitable for you for so many, many reasons: one, a lack of fitness, while another a lack of heartlessness.  It was this environment that told you to leave, with but raw materials and simple tools to fashion your dream. For you aspired to a home out in the wilderness, a hearth that could welcome many a weary and worn traveler. Rogue or hero, it would shelter them all.  With any hope comes risk, and this was one you could not ignore. Reports from the local garrison indicated an increased bandit presence, and crime was on the rise. Even with the most careful preparations, a criminal would most likely follow your trail.  But you took the leap of faith, and stepped across the threshold of the city. With wilderness ahead and treachery behind, you march away.  Optimism and worry cloud your brow. -->
+	<DankPyon_GameStart_TavernStart>Стены города никогда не успокаивали. Да и суета городской жизни не могла бы высосать душу лича, если бы пришло время. Те возможности, которые вы могли найти, были для вас неподходящими по очень многим причинам: одна - недостаточная физическая подготовка, а другая - отсутствие бессердечия.  Именно эта среда подсказала вам уйти, имея лишь сырье и простые инструменты для воплощения своей мечты. Ибо вы стремились к дому в пустыне, к очагу, который мог бы принять многих утомленных и измученных путников. Разбойник или герой, оно приютит их всех.  Любая надежда сопряжена с риском, и его нельзя игнорировать. Сообщения из местного гарнизона свидетельствовали об увеличении присутствия бандитов и росте преступности. Даже при самой тщательной подготовке преступник, скорее всего, пойдет по вашему следу.  Но вы сделали прыжок веры и переступили порог города. С пустыней впереди и предательством позади, вы уходите.  Оптимизм и беспокойство омрачают ваш лоб.</DankPyon_GameStart_TavernStart>
+	<!-- EN: Gather Ice/Water -->
+	<DankPyon_GatherIce>Собрать лед/воду</DankPyon_GatherIce>
+	<!-- EN: Collect ice or water from approriate terrain. -->
+	<DankPyon_GatherIceDesc>Соберите лед или воду с подходящей местности.</DankPyon_GatherIceDesc>
+	<!-- EN: Consume {0} meal. -->
+	<DankPyon_GetSlop>Съесть блюдо: {0}.</DankPyon_GetSlop>
+	<!-- EN: Search for loot -->
+	<DankPyon_GizmoSearch>Поиск добычи</DankPyon_GizmoSearch>
+	<!-- EN: Webknecht gossamer production: -->
+	<DankPyon_Gossamer_Desc>Производство паутины вебкнехта:</DankPyon_Gossamer_Desc>
+	<!-- EN: {0} hide -->
+	<DankPyon_Hide>{0} — шкура</DankPyon_Hide>
+	<!-- EN: These raw hides and pelts were removed from a creature, and with the right skills and tools, could be processed into tanned leather. -->
+	<DankPyon_Hide_Description>Эти необработанные шкуры и шкуры снимали с существ и при наличии соответствующих навыков и инструментов могли быть переработаны в дублённую кожу.</DankPyon_Hide_Description>
+	<!-- EN: Wort or Must to Insert -->
+	<DankPyon_InsertAleOrMustDesc>Сусло или сусло для вставки</DankPyon_InsertAleOrMustDesc>
+	<!-- EN: Insert Hay -->
+	<DankPyon_InsertHay>Вставьте сено</DankPyon_InsertHay>
+	<!-- EN: Insert hay to dry. -->
+	<DankPyon_InsertHayDesc>Положите сено сушиться.</DankPyon_InsertHayDesc>
+	<!-- EN: Insert {0} -->
+	<DankPyon_InsertHayVariable>Вставить {0}</DankPyon_InsertHayVariable>
+	<!-- EN: Insert Meat -->
+	<DankPyon_InsertMeat>Вставить мясо</DankPyon_InsertMeat>
+	<!-- EN: Insert meat to smoke. -->
+	<DankPyon_InsertMeatDesc>Вставьте мясо для копчения.</DankPyon_InsertMeatDesc>
+	<!-- EN: Insert meat to dry. -->
+	<DankPyon_InsertMeatRackDesc>Положите мясо сушиться.</DankPyon_InsertMeatRackDesc>
+	<!-- EN: Insert {0} -->
+	<DankPyon_InsertMeatRackVariable>Вставить {0}</DankPyon_InsertMeatRackVariable>
+	<!-- EN: Insert {0} -->
+	<DankPyon_InsertMeatVariable>Вставить {0}</DankPyon_InsertMeatVariable>
+	<!-- EN: Insert Meat -->
+	<DankPyon_InsertRackMeat>Вставить мясо</DankPyon_InsertRackMeat>
+	<!-- EN: Insert Resource -->
+	<DankPyon_InsertResource>Вставить ресурс</DankPyon_InsertResource>
+	<!-- EN: Insert resource to press. -->
+	<DankPyon_InsertResourceDesc>Вставьте ресурс для нажатия.</DankPyon_InsertResourceDesc>
+	<!-- EN: Insert {0} -->
+	<DankPyon_InsertResourceVariable>Вставить {0}</DankPyon_InsertResourceVariable>
+	<!-- EN: This unfermented apple juice is frozen and will not mature into cider -->
+	<DankPyon_JuiceAppleCurrentlyFrozen>Этот неферментированный яблочный сок заморожен и из него не получится сидр.</DankPyon_JuiceAppleCurrentlyFrozen>
+	<!-- EN: This unfermented apple juice is refrigerated and will not mature into cider as fast as it could (matures in {0}) -->
+	<DankPyon_JuiceAppleCurrentlyRefrigerated>Этот неферментированный яблочный сок охлаждается и не созреет в сидр так быстро, как мог бы (созреет через {0})</DankPyon_JuiceAppleCurrentlyRefrigerated>
+	<!-- EN: Apple juice is maturing -->
+	<DankPyon_JuiceAppleMaturing>Яблочный сок созревает</DankPyon_JuiceAppleMaturing>
+	<!-- EN: This unfermented apple juice is maturing into cider correctly (matures in {0}) -->
+	<DankPyon_JuiceAppleMaturingCorrectly>Этот неферментированный яблочный сок правильно созревает в сидр (созреет через {0})</DankPyon_JuiceAppleMaturingCorrectly>
+	<!-- EN: {0} log -->
+	<DankPyon_Log>{0} — бревно</DankPyon_Log>
+	<!-- EN: Set target food amount -->
+	<DankPyon_MealSlop_CommandSetTargetFuelLevel>Установите целевое количество еды</DankPyon_MealSlop_CommandSetTargetFuelLevel>
+	<!-- EN: Toggle nutrition refueling -->
+	<DankPyon_MealSlop_CommandToggleAllowAutoRefuel>Переключить заправку питанием</DankPyon_MealSlop_CommandToggleAllowAutoRefuel>
+	<!-- EN: Sets whether or not automatic refueling is allowed. -->
+	<DankPyon_MealSlop_CommandToggleAllowAutoRefuelDesc>Устанавливает, разрешена ли автоматическая заправка.</DankPyon_MealSlop_CommandToggleAllowAutoRefuelDesc>
+	<!-- EN: Fueled with Nutrition -->
+	<DankPyon_MealSlop_RefueledWithStat>Питаясь питанием</DankPyon_MealSlop_RefueledWithStat>
+	<!-- EN: A stew pot has spoiled. -->
+	<DankPyon_MealSlop_Spoiled>Кастрюля испортилась.</DankPyon_MealSlop_Spoiled>
+	<!-- EN: Fully melted in -->
+	<DankPyon_Melted>Полностью расплавленный в</DankPyon_Melted>
+	<!-- EN: {1_label} has melted away in storage. -->
+	<DankPyon_MeltedAwayInStorage>{1_label} растаял на складе.</DankPyon_MeltedAwayInStorage>
+	<!-- EN: Terrain must be ice or water -->
+	<DankPyon_MustBeIce>Местность должна быть ледяной или водной.</DankPyon_MustBeIce>
+	<!-- EN: Terrain must be soil -->
+	<DankPyon_MustBeOnSoil>Местность должна быть почвой</DankPyon_MustBeOnSoil>
+	<!-- EN: No food available. -->
+	<DankPyon_NoFood>Нет еды.</DankPyon_NoFood>
+	<!-- EN: No hay found in this map. -->
+	<DankPyon_NoHayFound>На этой карте сена не обнаружено.</DankPyon_NoHayFound>
+	<!-- EN: No meats found in this map. -->
+	<DankPyon_NoMeatsFound>На этой карте не найдено мясо.</DankPyon_NoMeatsFound>
+	<!-- EN: No pressable resources found in this map. -->
+	<DankPyon_NoResourcesFound>На этой карте не найдено ресурсов, пригодных для прессования.</DankPyon_NoResourcesFound>
+	<!-- EN: Plain hide -->
+	<DankPyon_PlainHide>Обычная шкура</DankPyon_PlainHide>
+	<!-- EN: plank -->
+	<DankPyon_Plank>доска</DankPyon_Plank>
+	<!-- EN: Useful for building structures and weapons. It is a good fuel for campfires. -->
+	<DankPyon_Plank_Description>Полезно для создания построек и оружия. Это хорошее топливо для костров.</DankPyon_Plank_Description>
+	<!-- EN: Press is empty right now -->
+	<DankPyon_PressEmpty>Пресс сейчас пуст</DankPyon_PressEmpty>
+	<!-- EN: Press filled with {0} -->
+	<DankPyon_PressFilled>Пресс заполнен: {0}</DankPyon_PressFilled>
+	<!-- EN: Press is working: -->
+	<DankPyon_PressWorking>Пресс работает:</DankPyon_PressWorking>
+	<!-- EN: Remove Dried Meat ({0}) -->
+	<DankPyon_RemoveDriedMeat>Убрать сушёное мясо ({0})</DankPyon_RemoveDriedMeat>
+	<!-- EN: Remove Hay -->
+	<DankPyon_RemoveHay>Удалить сено</DankPyon_RemoveHay>
+	<!-- EN: Remove the hay from the drying rack. This can only be done before you start drying it. -->
+	<DankPyon_RemoveHayDesc>Достаньте сено из сушильной стойки. Это можно сделать только до того, как вы начнете его сушить.</DankPyon_RemoveHayDesc>
+	<!-- EN: Remove Meat -->
+	<DankPyon_RemoveMeat>Удалить мясо</DankPyon_RemoveMeat>
+	<!-- EN: Remove the meat from the smoker. This can only be done before you start smoking it. -->
+	<DankPyon_RemoveMeatDesc>Достаньте мясо из коптильни. Это можно сделать только до того, как вы начнете курить.</DankPyon_RemoveMeatDesc>
+	<!-- EN: Remove the meat from the drying rack. This can only be done before you start drying it. -->
+	<DankPyon_RemoveMeatRackDesc>Снимите мясо с сушильной стойки. Это можно сделать только до того, как вы начнете его сушить.</DankPyon_RemoveMeatRackDesc>
+	<!-- EN: Remove Product ({0}) -->
+	<DankPyon_RemoveProduct>Убрать продукт ({0})</DankPyon_RemoveProduct>
+	<!-- EN: Remove product from the press. -->
+	<DankPyon_RemoveProductDesc>Снимите продукт с пресса.</DankPyon_RemoveProductDesc>
+	<!-- EN: Remove Resource -->
+	<DankPyon_RemoveResource>Удалить ресурс</DankPyon_RemoveResource>
+	<!-- EN: Remove the resource from the press. This can only be done before you start pressing it. -->
+	<DankPyon_RemoveResourceDesc>Удалить ресурс из печати. Это можно сделать только до того, как вы начнете нажимать на нее.</DankPyon_RemoveResourceDesc>
+	<!-- EN: Remove Smoked Meat ({0}) -->
+	<DankPyon_RemoveSmokedMeat>Убрать копчёное мясо ({0})</DankPyon_RemoveSmokedMeat>
+	<!-- EN: Remove Straw ({0}) -->
+	<DankPyon_RemoveStraw>Убрать солому ({0})</DankPyon_RemoveStraw>
+	<!-- EN: Required Schematic -->
+	<DankPyon_RequiredSchematic>Требуемая схема</DankPyon_RequiredSchematic>
+	<!-- EN: A resource has finished processing in the press -->
+	<DankPyon_ResourceFinished>Ресурс завершил обработку в печати</DankPyon_ResourceFinished>
+	<!-- EN: This resource has been improperly defined to work with the press, contact the resource mod's author -->
+	<DankPyon_ResourceImproperlyDefined>Данный ресурс неправильно определен для работы с прессой, свяжитесь с автором мода ресурса.</DankPyon_ResourceImproperlyDefined>
+	<!-- EN: A {0} is pressing. It will be ready in {1} -->
+	<DankPyon_ResourceInProgress>{0} прессуется. Будет готово через {1}</DankPyon_ResourceInProgress>
+	<!-- EN: (filled at {0} of {1}) -->
+	<DankPyon_ResourcePercentage>(заполнено на {0} из {1})</DankPyon_ResourcePercentage>
+	<!-- EN: A resource has finished pressing and is waiting for pickup -->
+	<DankPyon_ResourceReady>Ресурс закончил нажатие и ожидает получения</DankPyon_ResourceReady>
+	<!-- EN: Retrieve {0} Meals -->
+	<DankPyon_RetrieveSlopMeals>Забрать блюда: {0}</DankPyon_RetrieveSlopMeals>
+	<!-- EN: Cancel Job -->
+	<DankPyon_RetrieveSlopMeals_Cancel>Отменить задание</DankPyon_RetrieveSlopMeals_Cancel>
+	<!-- EN: Select hay to be dried -->
+	<DankPyon_SelectHay>Выберите сено для сушки</DankPyon_SelectHay>
+	<!-- EN: Select a type of meat to be smoked -->
+	<DankPyon_SelectMeat>Выберите тип мяса для копчения</DankPyon_SelectMeat>
+	<!-- EN: Select a type of resource to be pressed -->
+	<DankPyon_SelectResource>Выберите тип ресурса для нажатия</DankPyon_SelectResource>
+	<!-- EN: Agriculture Options -->
+	<DankPyon_Settings_Agriculture>Варианты сельского хозяйства</DankPyon_Settings_Agriculture>
+	<!-- EN: Auto-Plow Soil: -->
+	<DankPyon_Settings_AutoPlow>Автоматический плуг почвы:</DankPyon_Settings_AutoPlow>
+	<!-- EN: Enables automatically setting up blueprints for plowing soil after worn out. -->
+	<DankPyon_Settings_AutoPlow_Tooltip>Позволяет автоматически настраивать чертежи для вспашки почвы после износа.</DankPyon_Settings_AutoPlow_Tooltip>
+	<!-- EN: Chemfuel to Tar Animals: -->
+	<DankPyon_Settings_BoomalopeTar>Химическое топливо для смолистых животных:</DankPyon_Settings_BoomalopeTar>
+	<!-- EN: Replace chemfuel with tar from Boomalopes and similar animals. -->
+	<DankPyon_Settings_BoomalopeTar_Tooltip>Замените химтопливо смолой бумалопов и подобных животных.</DankPyon_Settings_BoomalopeTar_Tooltip>
+	<!-- EN: Replaces all chemfuel in recipes and cost lists with tar. -->
+	<DankPyon_Settings_Chemfuel_Replace_Desc>Заменяет все химическое топливо в рецептах и списках стоимости на смолу.</DankPyon_Settings_Chemfuel_Replace_Desc>
+	<!-- EN: Chemfuel Replace: -->
+	<DankPyon_Settings_Chemfuel_Replace_Title>Замена химического топлива:</DankPyon_Settings_Chemfuel_Replace_Title>
+	<!-- EN: Cloth Production Chain: -->
+	<DankPyon_Settings_ClothChain>Цепочка производства ткани:</DankPyon_Settings_ClothChain>
+	<!-- EN: Enables the cloth production chain, where raw materials from plants have to be spun into cloth. -->
+	<DankPyon_Settings_ClothChain_Tooltip>Включает цепочку производства ткани, в которой сырье растений должно быть переработано в ткань.</DankPyon_Settings_ClothChain_Tooltip>
+	<!-- EN: Medieval Component Repair: -->
+	<DankPyon_Settings_ComponentRepair>Ремонт средневековых компонентов:</DankPyon_Settings_ComponentRepair>
+	<!-- EN: Will repair medieval techlevel buildigns with basic components. -->
+	<DankPyon_Settings_ComponentRepair_Tooltip>Отремонтирует средневековые постройки технологического уровня с помощью базовых компонентов.</DankPyon_Settings_ComponentRepair_Tooltip>
+	<!-- EN: Replaces all component in recipes and cost lists with MO's component. This does not change what is used to repair them. -->
+	<DankPyon_Settings_Component_Replace_Desc>Заменяет все компоненты в рецептах и списках стоимости на компоненты Medieval Overhaul. Это не меняет того, что используется для их ремонта.</DankPyon_Settings_Component_Replace_Desc>
+	<!-- EN: Component Replace: -->
+	<DankPyon_Settings_Component_Replace_Title>Замена компонента:</DankPyon_Settings_Component_Replace_Title>
+	<!-- EN: Remove Exostrider Remains: -->
+	<DankPyon_Settings_ExostriderRemains>Удалить останки экзостридера:</DankPyon_Settings_ExostriderRemains>
+	<!-- EN: Remove Biotech's exostrider remains during map creation. -->
+	<DankPyon_Settings_ExostriderRemains_Tooltip>Удалите останки экзострайдера Biotech во время создания карты.</DankPyon_Settings_ExostriderRemains_Tooltip>
+	<!-- EN: Experimental Patches -->
+	<DankPyon_Settings_Experimental>Экспериментальные патчи</DankPyon_Settings_Experimental>
+	<!-- EN: The below patches are completely experimental and dangerous. No support will be given for issues relating to them. -->
+	<DankPyon_Settings_Experimental_Desc>Приведенные ниже патчи являются полностью экспериментальными и опасными. Никакой поддержки по вопросам, касающимся их, не будет.</DankPyon_Settings_Experimental_Desc>
+	<!-- EN: Remove Hornet Nests: -->
+	<DankPyon_Settings_HornetNest>Удалить гнезда шершней:</DankPyon_Settings_HornetNest>
+	<!-- EN: Remove hornet nests during map creation. -->
+	<DankPyon_Settings_HornetNest_Tooltip>Удалите осиные гнезда во время создания карты.</DankPyon_Settings_HornetNest_Tooltip>
+	<!-- EN: Remove Vanilla Junk: -->
+	<DankPyon_Settings_IndustrialJunk>Удалить ванильный мусор:</DankPyon_Settings_IndustrialJunk>
+	<!-- EN: Remove vanilla industrial junk during map creation. -->
+	<DankPyon_Settings_IndustrialJunk_Tooltip>Удалите ванильный промышленный мусор во время создания карты.</DankPyon_Settings_IndustrialJunk_Tooltip>
+	<!-- EN: Leather Production Chain: -->
+	<DankPyon_Settings_LeatherChain>Цепочка производства кожи:</DankPyon_Settings_LeatherChain>
+	<!-- EN: Enables leather production chain, where animals give hides that must be processed into leather. -->
+	<DankPyon_Settings_LeatherChain_Tooltip>Включает цепочку производства кожи, где животные дают шкуры, которые необходимо переработать в кожу.</DankPyon_Settings_LeatherChain_Tooltip>
+	<!-- EN: Map Generation Options -->
+	<DankPyon_Settings_MapGen>Параметры создания карты</DankPyon_Settings_MapGen>
+	<!-- EN: Retexture vanilla meal textures: -->
+	<DankPyon_Settings_MealRetexture>Ретекстур текстур ванильных блюд:</DankPyon_Settings_MealRetexture>
+	<!-- EN: Retextures vanilla meal textures with Medieval Overhaul style graphics. -->
+	<DankPyon_Settings_MealRetexture_Tooltip>Перерисовывает текстуры ванильных блюд в стиле графики Medieval Overhaul.</DankPyon_Settings_MealRetexture_Tooltip>
+	<!-- EN: Metal Production Chain: -->
+	<DankPyon_Settings_MetalChain>Цепочка производства металла:</DankPyon_Settings_MetalChain>
+	<!-- EN: Enables the metal production chain, where raw ores must be smelted into ingots before use. Vanilla mineables will be forced on if this is inactive. -->
+	<DankPyon_Settings_MetalChain_Tooltip>Включает цепочку производства металлов, в которой сырая руда перед использованием должна быть переплавлена в слитки. Если этот параметр неактивен, ванильные ресурсы будут включены принудительно.</DankPyon_Settings_MetalChain_Tooltip>
+	<!-- EN: Miscellaneous Settings -->
+	<DankPyon_Settings_MiscOption>Разные настройки</DankPyon_Settings_MiscOption>
+	<!-- EN: Production Chain Options -->
+	<DankPyon_Settings_ProductionChain>Варианты производственной цепочки</DankPyon_Settings_ProductionChain>
+	<!-- EN: Remove fuel req. from torches: -->
+	<DankPyon_Settings_RefuelableTorch>Удалить потребность в топливе. от факелов:</DankPyon_Settings_RefuelableTorch>
+	<!-- EN: Removes fuel and heat from Vanilla and Medieval Overhaul torches. -->
+	<DankPyon_Settings_RefuelableTorch_Tooltip>Убирает топливо и тепло у факелов из ванильной игры и Medieval Overhaul.</DankPyon_Settings_RefuelableTorch_Tooltip>
+	<!-- EN: Biotech Analyzer Schematics: -->
+	<DankPyon_Settings_SchematicRework>Схема биотехнологического анализатора:</DankPyon_Settings_SchematicRework>
+	<!-- EN: Replace schematics scrolls with Biotech style analyzer. -->
+	<DankPyon_Settings_SchematicRework_Tooltip>Замените прокрутки схем анализатором в стиле биотехнологий.</DankPyon_Settings_SchematicRework_Tooltip>
+	<!-- EN: Faction Settlement Generation -->
+	<DankPyon_Settings_SettlementGeneration>Создание поселений фракций</DankPyon_Settings_SettlementGeneration>
+	<!-- EN: Medieval Nutrient Paste Dispenser: -->
+	<DankPyon_Settings_SlopDispenser>Средневековый дозатор питательной пасты:</DankPyon_Settings_SlopDispenser>
+	<!-- EN: Recommend turning off for industrial playthroughs. -->
+	<DankPyon_Settings_SlopDispenser_Tooltip>Рекомендую отключать для индустриальных прохождений.</DankPyon_Settings_SlopDispenser_Tooltip>
+	<!-- EN: Plowed Soil Fertility: -->
+	<DankPyon_Settings_SoilFertility>Плодородие вспаханной почвы:</DankPyon_Settings_SoilFertility>
+	<!-- EN: Changes the fertility of plowed soil. -->
+	<DankPyon_Settings_SoilFertility_Tooltip>Изменяет плодородие вспаханной почвы.</DankPyon_Settings_SoilFertility_Tooltip>
+	<!-- EN: Plowed Soil Wear: -->
+	<DankPyon_Settings_SoilWear>Износ вспаханной почвы:</DankPyon_Settings_SoilWear>
+	<!-- EN: Wear Out Chance: -->
+	<DankPyon_Settings_SoilWearChance>Шанс износа:</DankPyon_Settings_SoilWearChance>
+	<!-- EN: Chance that the soil be worn out after harvesting plant. -->
+	<DankPyon_Settings_SoilWearChance_Tooltip>Вероятность истощения почвы после сбора урожая.</DankPyon_Settings_SoilWearChance_Tooltip>
+	<!-- EN: Enables plowed soil wearing out and additional options to customize. -->
+	<DankPyon_Settings_SoilWear_Tooltip>Обеспечивает изнашивание вспаханной почвы и дополнительные возможности настройки.</DankPyon_Settings_SoilWear_Tooltip>
+	<!-- EN: Vanilla mineables: -->
+	<DankPyon_Settings_VanillaMine>Ванильные ресурсы:</DankPyon_Settings_VanillaMine>
+	<!-- EN: Restores vanilla mineables. Medieval Overhaul mineables will still be available. -->
+	<DankPyon_Settings_VanillaMine_Tooltip>Восстанавливает ванильные добываемые породы. Добываемые породы Medieval Overhaul по-прежнему будут доступны.</DankPyon_Settings_VanillaMine_Tooltip>
+	<!-- EN: Timber Production Chain: -->
+	<DankPyon_Settings_WoodChain>Цепочка производства древесины:</DankPyon_Settings_WoodChain>
+	<!-- EN: Enables timber production chain, where trees give logs that have to be cut into planks for more use. -->
+	<DankPyon_Settings_WoodChain_Tooltip>Обеспечивает цепочку производства древесины, где деревья дают бревна, которые необходимо распилить на доски для дальнейшего использования.</DankPyon_Settings_WoodChain_Tooltip>
+	<!-- EN: Requires fueled pot. -->
+	<DankPyon_SlopFuel>Требуется заправленный горшок.</DankPyon_SlopFuel>
+	<!-- EN: Starting to go bad due to lack of fuel. -->
+	<DankPyon_SlopRotting>Начинает плохо работать из-за нехватки топлива.</DankPyon_SlopRotting>
+	<!-- EN: Smoked meats have finished cooking in the smoker -->
+	<DankPyon_SmokedMeatFinished>Копчености закончили готовиться в коптильне</DankPyon_SmokedMeatFinished>
+	<!-- EN: A {0} is being smoked. It will be ready in {1} -->
+	<DankPyon_SmokedMeatInProgress>{0} коптится. Будет готово через {1}</DankPyon_SmokedMeatInProgress>
+	<!-- EN: meats have finished smoking and is waiting for pickup -->
+	<DankPyon_SmokedMeatReady>мясо прокоптилось и ждет самовывоза</DankPyon_SmokedMeatReady>
+	<!-- EN: Smoker is empty right now -->
+	<DankPyon_SmokerEmpty>Коптильня сейчас пуста</DankPyon_SmokerEmpty>
+	<!-- EN: Smoker filled with {0} -->
+	<DankPyon_SmokerFilled>Коптильня заполнена: {0}</DankPyon_SmokerFilled>
+	<!-- EN: Smoker is working: -->
+	<DankPyon_SmokerWorking>Коптильня работает:</DankPyon_SmokerWorking>
+	<!-- EN: Bring Wort or Must -->
+	<DankPyon_StartInsertionAleOrMust>Принесите сусло или сусло</DankPyon_StartInsertionAleOrMust>
+	<!-- EN: Bring wort or must to the fermenting barrel to start fermentation -->
+	<DankPyon_StartInsertionAleOrMustDesc>Перенесите сусло или сусло в бочку для брожения, чтобы начать брожение.</DankPyon_StartInsertionAleOrMustDesc>
+	<!-- EN: Bring Hay -->
+	<DankPyon_StartInsertionHay>Принеси сено</DankPyon_StartInsertionHay>
+	<!-- EN: Bring hay to the rack to start drying -->
+	<DankPyon_StartInsertionHayDesc>Принесите сено на стойку, чтобы начать сушить.</DankPyon_StartInsertionHayDesc>
+	<!-- EN: Bring Meat -->
+	<DankPyon_StartInsertionMeat>Принесите мясо</DankPyon_StartInsertionMeat>
+	<!-- EN: Bring meat to the smoker to start smoking -->
+	<DankPyon_StartInsertionMeatDesc>Принесите мясо к коптильне, чтобы начать копчение</DankPyon_StartInsertionMeatDesc>
+	<!-- EN: Bring meat to the drying rack to start drying -->
+	<DankPyon_StartInsertionMeatRackDesc>Поместите мясо на сушилку, чтобы начать сушить.</DankPyon_StartInsertionMeatRackDesc>
+	<!-- EN: Bring Resource -->
+	<DankPyon_StartInsertionResource>Принесите ресурс</DankPyon_StartInsertionResource>
+	<!-- EN: Bring resource to the press to start pressing -->
+	<DankPyon_StartInsertionResourceDesc>Предоставьте ресурс прессе, чтобы начать нажимать</DankPyon_StartInsertionResourceDesc>
+	<!-- EN: Meals Available -->
+	<DankPyon_StewMealAmount>Доступное питание</DankPyon_StewMealAmount>
+	<!-- EN: Nutrition -->
+	<DankPyon_StewPot_Itab>Питание</DankPyon_StewPot_Itab>
+	<!-- EN: Nutrition Stored -->
+	<DankPyon_StewPot_NutritionStored>Пищевая ценность сохранена</DankPyon_StewPot_NutritionStored>
+	<!-- EN: Straw have finished drying in the drying rack -->
+	<DankPyon_StrawFinished>Солома завершила сушку на сушильной стойке</DankPyon_StrawFinished>
+	<!-- EN: A {0} is being dried. It will be ready in {1} -->
+	<DankPyon_StrawInProgress>{0} сушится. Будет готово через {1}</DankPyon_StrawInProgress>
+	<!-- EN: hay have finished drying and is waiting for pickup -->
+	<DankPyon_StrawReady>сено уже высохло и ждет самовывоза</DankPyon_StrawReady>
+	<!-- EN: {0} plank -->
+	<DankPyon_Timber>{0} — доска</DankPyon_Timber>
+	<!-- EN: Yum! -->
+	<DankPyon_TrollSwallLabel>Ням!</DankPyon_TrollSwallLabel>
+	<!-- EN: The ancient troll swallowed one of your pawns! Make sure to kill it in time, to retrieve the pawn alive. -->
+	<DankPyon_TrollSwallowDesc>Древний тролль проглотил одну из твоих пешек! Обязательно убейте его вовремя, чтобы вернуть пешку живой.</DankPyon_TrollSwallowDesc>
+	<!-- EN: Wait until the hay has been brought to the drying rack, or cancel the job. -->
+	<DankPyon_WaitTillJobsEndHay>Подождите, пока сено будет доставлено на сушильную стойку, или отмените задание.</DankPyon_WaitTillJobsEndHay>
+	<!-- EN: Wait until the meat has been brought to the smoker, or cancel the job. -->
+	<DankPyon_WaitTillJobsEndMeat>Подождите, пока мясо будет доставлено коптильне, или отмените задание.</DankPyon_WaitTillJobsEndMeat>
+	<!-- EN: Wait until the meat has been brought to the drying rack, or cancel the job. -->
+	<DankPyon_WaitTillJobsEndMeatRack>Подождите, пока мясо будет перенесено на сушильную решетку, или отмените операцию.</DankPyon_WaitTillJobsEndMeatRack>
+	<!-- EN: Wait until the resource has been brought to the press, or cancel the job. -->
+	<DankPyon_WaitTillJobsEndResource>Подождите, пока ресурс будет доставлен в печать, или отмените задание.</DankPyon_WaitTillJobsEndResource>
+	<!-- EN: Searching progress -->
+	<EEG.ScanningProgress>Поиск прогресса</EEG.ScanningProgress>
+	<!-- EN: Searching for -->
+	<EEG.SearchingFor>Поиск</EEG.SearchingFor>
+	<!-- EN: Current target quest is: {0}  Click to select a different quest. -->
+	<EEG.SelectQuest>Текущий целевой квест: {0}  Нажмите, чтобы выбрать другой квест.</EEG.SelectQuest>
+	<!-- EN: {0} failed to catch anything. -->
+	<ESCP_Tools_Catching_Failed>{0} ничего не поймал.</ESCP_Tools_Catching_Failed>
+	<!-- EN: {0} caught {1}! -->
+	<ESCP_Tools_Catching_Special>{0} поймал {1}!</ESCP_Tools_Catching_Special>
+	<!-- EN: {0} didn't find anything. -->
+	<ESCP_Tools_Crushing_Failed>{0} ничего не нашёл.</ESCP_Tools_Crushing_Failed>
+	<!-- EN: {0} obtained {1}! -->
+	<ESCP_Tools_Crushing_Special>{0} получил {1}!</ESCP_Tools_Crushing_Special>
+	<!-- EN: no fuel allowed -->
+	<ESCP_Tools_FuelExtension_CannotRefuel_AllFuelDisallowed>топливо запрещено</ESCP_Tools_FuelExtension_CannotRefuel_AllFuelDisallowed>
+	<!-- EN: {0} not allowed -->
+	<ESCP_Tools_FuelExtension_CannotRefuel_CurrentFuelDisallowed>{0}: не разрешено</ESCP_Tools_FuelExtension_CannotRefuel_CurrentFuelDisallowed>
+	<!-- EN: Current fuel type: {0} -->
+	<ESCP_Tools_FuelExtension_CurrentFuel>Текущий тип топлива: {0}</ESCP_Tools_FuelExtension_CurrentFuel>
+	<!-- EN: Fuel -->
+	<ESCP_Tools_FuelExtension_TabFuel>Топливо</ESCP_Tools_FuelExtension_TabFuel>
+	<!-- EN: {0} has produced resources! -->
+	<ESCP_Tools_ThingProducer_Message>{0} произвёл ресурсы!</ESCP_Tools_ThingProducer_Message>
+	<!-- EN: progress has paused due to: {0} -->
+	<ESCP_Tools_ThingProducer_Paused>Прогресс приостановлен из-за: {0}</ESCP_Tools_ThingProducer_Paused>
+	<!-- EN: {0} progress until next production -->
+	<ESCP_Tools_ThingProducer_Progress>Прогресс до следующего производства: {0}</ESCP_Tools_ThingProducer_Progress>
+	<!-- EN: no fuel -->
+	<ESCP_Tools_ThingProducer_Reason_fuel>нет топлива</ESCP_Tools_ThingProducer_Reason_fuel>
+	<!-- EN: no power -->
+	<ESCP_Tools_ThingProducer_Reason_power>нет силы</ESCP_Tools_ThingProducer_Reason_power>
+	<!-- EN: being under a roof -->
+	<ESCP_Tools_ThingProducer_Reason_roofed>находиться под крышей</ESCP_Tools_ThingProducer_Reason_roofed>
+	<!-- EN: bad temperature -->
+	<ESCP_Tools_ThingProducer_Reason_temperature>плохая температура</ESCP_Tools_ThingProducer_Reason_temperature>
+	<!-- EN: resting at night -->
+	<ESCP_Tools_ThingProducer_Reason_time>отдыхаю ночью</ESCP_Tools_ThingProducer_Reason_time>
+	<!-- EN: bad weather -->
+	<ESCP_Tools_ThingProducer_Reason_weather>плохая погода</ESCP_Tools_ThingProducer_Reason_weather>
+	<!-- EN: Bring Ingredients -->
+	<IP_BringIngredients>Принесите ингредиенты</IP_BringIngredients>
+	<!-- EN: Bring ingredients to start the process -->
+	<IP_BringIngredientsDesc>Принесите ингредиенты, чтобы начать процесс</IP_BringIngredientsDesc>
+	<!-- EN: Cancel Bringing Ingredients -->
+	<IP_CancelIngredients>Отменить внесение ингредиентов</IP_CancelIngredients>
+	<!-- EN: Cancel Bringing Ingredients to this building -->
+	<IP_CancelIngredientsDesc>Отменить доставку ингредиентов в это здание</IP_CancelIngredientsDesc>
+	<!-- EN: No items of that kind ({0}) found in this map -->
+	<IP_CantFindThing>Предметов такого вида ({0}) на этой карте не найдено</IP_CantFindThing>
+	<!-- EN: Choose Ingredient -->
+	<IP_ChooseIngredient>Выберите ингредиент</IP_ChooseIngredient>
+	<!-- EN: Choose Second Ingredient -->
+	<IP_ChooseIngredientSecond>Выберите второй ингредиент</IP_ChooseIngredientSecond>
+	<!-- EN: Choose Third Ingredient -->
+	<IP_ChooseIngredientThird>Выберите третий ингредиент</IP_ChooseIngredientThird>
+	<!-- EN: Choose Auto Quality -->
+	<IP_ChooseQualityAuto>Выберите автоматическое качество</IP_ChooseQualityAuto>
+	<!-- EN: {0} is filled with {1} -->
+	<IP_FilledWith>{0} заполнен: {1}</IP_FilledWith>
+	<!-- EN: {0}'s 2nd slot is filled with {1} -->
+	<IP_FilledWithSecond>2-й слот в {0} заполнен: {1}</IP_FilledWithSecond>
+	<!-- EN: {0}'s 3rd slot is filled with {1} -->
+	<IP_FilledWithThird>3-й слот в {0} заполнен: {1}</IP_FilledWithThird>
+	<!-- EN: A product has finished processing and is waiting for pickup -->
+	<IP_GenericProductFinished>Товар завершил обработку и ожидает самовывоза</IP_GenericProductFinished>
+	<!-- EN: One of the ingredients has been improperly defined to work with the item processor, contact the mod's author -->
+	<IP_IngredientImproperlyDefined>Один из ингредиентов неправильно определен для работы с процессором предметов, свяжитесь с автором мода.</IP_IngredientImproperlyDefined>
+	<!-- EN: (filled at {0} of {1}) -->
+	<IP_IngredientPercentage>(заполнено на {0} из {1})</IP_IngredientPercentage>
+	<!-- EN: Insert -->
+	<IP_InsertFirstItemDesc>Вставлять</IP_InsertFirstItemDesc>
+	<!-- EN: Insert -->
+	<IP_InsertSecondItemDesc>Вставлять</IP_InsertSecondItemDesc>
+	<!-- EN: Insert -->
+	<IP_InsertThirdItemDesc>Вставлять</IP_InsertThirdItemDesc>
+	<!-- EN: Insert {0} -->
+	<IP_InsertVariable>Вставить {0}</IP_InsertVariable>
+	<!-- EN: Insert {0} in 2nd slot -->
+	<IP_InsertVariableSecond>Вставить {0} во 2-й слот</IP_InsertVariableSecond>
+	<!-- EN: Insert {0} in 3rd slot -->
+	<IP_InsertVariableThird>Вставить {0} в 3-й слот</IP_InsertVariableThird>
+	<!-- EN: {0} is empty -->
+	<IP_IsEmpty>{0} пусто</IP_IsEmpty>
+	<!-- EN: The process in this machine is being interrupted due to inclement weather and will be spoiled soon -->
+	<IP_ItRains>Процесс в этой машине прерван из-за ненастной погоды и скоро будет испорчен.</IP_ItRains>
+	<!-- EN: {0} needs to have an adequate light level to start working -->
+	<IP_LightDestroysWarning>{0} нужен достаточный уровень освещения, чтобы начать работу</IP_LightDestroysWarning>
+	<!-- EN: No combination found for these ingredients -->
+	<IP_NoCombination>Комбинации этих ингредиентов не найдено</IP_NoCombination>
+	<!-- EN: {0} needs to be fueled to start working -->
+	<IP_NoFuelDestroysWarning>{0} нужно топливо, чтобы начать работу</IP_NoFuelDestroysWarning>
+	<!-- EN: No ingredient found on map -->
+	<IP_NoIngredientFound>На карте не найден ингредиент</IP_NoIngredientFound>
+	<!-- EN: The result is spoiling due to a power failure in the item processor -->
+	<IP_NoPowerDestroysInitialWarning>Результат портится из-за сбоя питания в процессоре предмета.</IP_NoPowerDestroysInitialWarning>
+	<!-- EN: The result has spoiled due to a power failure in the item processor -->
+	<IP_NoPowerDestroysMessage>Результат испорчен из-за сбоя питания в процессоре предмета.</IP_NoPowerDestroysMessage>
+	<!-- EN: {0} needs to be powered to start working -->
+	<IP_NoPowerDestroysWarning>{0} нужно питание, чтобы начать работу</IP_NoPowerDestroysWarning>
+	<!-- EN: The process in this machine is being interrupted due to an inadequate level of light and will be spoiled soon -->
+	<IP_OutsideLightRange>Процесс в этой машине прерывается из-за недостаточного уровня освещенности и скоро будет испорчен.</IP_OutsideLightRange>
+	<!-- EN: {0} is processing {1}. {2} will be ready with {3} quality in {4} -->
+	<IP_ProcessingInProgress>{0} обрабатывает {1}. {2} будет готов с качеством {3} через {4}</IP_ProcessingInProgress>
+	<!-- EN: {0} is processing {1}. {2} will be ready in {3} -->
+	<IP_ProcessingInProgressNoQuality>{0} обрабатывает {1}. {2} будет готов через {3}</IP_ProcessingInProgressNoQuality>
+	<!-- EN: {0} is working: -->
+	<IP_ProcessorWorking>{0} работает:</IP_ProcessorWorking>
+	<!-- EN: Waiting for pickup -->
+	<IP_ProductWaiting>Ожидание получения</IP_ProductWaiting>
+	<!-- EN: Auto Quality, product will be extracted at quality level: {0} -->
+	<IP_QualityAutoEstablished>Автокачество — продукт будет извлечён при уровне качества: {0}</IP_QualityAutoEstablished>
+	<!-- EN: Auto Quality: {0} -->
+	<IP_QualityAutoIs>Автокачество: {0}</IP_QualityAutoIs>
+	<!-- EN: Disable Auto Quality -->
+	<IP_QualityAutoNot>Отключить автоматическое качество</IP_QualityAutoNot>
+	<!-- EN: {0} needs to not be raining to start working -->
+	<IP_RainDestroysWarning>{0} нужно отсутствие дождя, чтобы начать работу</IP_RainDestroysWarning>
+	<!-- EN: Remove {0} ({1}) -->
+	<IP_RemoveProduct>Убрать {0} ({1})</IP_RemoveProduct>
+	<!-- EN: Remove {0} from the {1}. The product will be ready at the present quality level ({2}) -->
+	<IP_RemoveProductDesc>Убрать {0} из {1}. Продукт будет готов при текущем уровне качества ({2})</IP_RemoveProductDesc>
+	<!-- EN: Reset Recipes -->
+	<IP_ResetSemiautomatic>Сбросить рецепты</IP_ResetSemiautomatic>
+	<!-- EN: This will reset the building after the current product is finished, so a new input ingredient can be chosen -->
+	<IP_ResetSemiautomaticDesc>Это приведет к сбросу здания после того, как текущий продукт будет готов, и можно будет выбрать новый входной ингредиент.</IP_ResetSemiautomaticDesc>
+	<!-- EN: Set quality for product extraction. When the product reaches this quality, a colonist will automatically retrieve it and carry it to an stockpile if available. If not set, products will be extracted manually, or at Legendary quality. -->
+	<IP_SetAutoQuality>Установите качество для извлечения продукта. Когда продукт достигнет этого качества, колонист автоматически заберет его и отнесет на склад, если таковой имеется. Если не установлено, продукты будут извлекаться вручную или с легендарным качеством.</IP_SetAutoQuality>
+	<!-- EN: The product in this machine has spoiled due to an inadequate level of light -->
+	<IP_SpoiledDueToLight>Продукт в этой машине испортился из-за недостаточного уровня освещенности.</IP_SpoiledDueToLight>
+	<!-- EN: The product in this machine has spoiled due to inclement weather -->
+	<IP_SpoiledDueToRain>Продукт в этой машине испортился из-за ненастной погоды.</IP_SpoiledDueToRain>
+	<!-- EN: The product in this machine has spoiled due to an unsuitable temperature -->
+	<IP_SpoiledDueToWrongTemp>Продукт в этой машине испортился из-за неподходящей температуры.</IP_SpoiledDueToWrongTemp>
+	<!-- EN: . This fermenter needs a temperature between {0} and {1} degrees {2} -->
+	<IP_TempRangeInThisMachine>. Этому ферментёру нужна температура от {0} до {1} градусов {2}</IP_TempRangeInThisMachine>
+	<!-- EN: {0} needs to have an adequate temperature ({1} - {2}) to start working -->
+	<IP_TemperatureDestroysWarning>{0} нужна подходящая температура ({1} - {2}), чтобы начать работу</IP_TemperatureDestroysWarning>
+	<!-- EN: Auto Ingredient Acquiring -->
+	<IP_ToggleAuto>Автоматическое приобретение ингредиентов</IP_ToggleAuto>
+	<!-- EN: If set to active, this building will automatically grab ingredients from adjacent hoppers, and automatically start working again once the product is removed. If not, colonists will haul the ingredients to the building, and it will need to be activated manually once refilled -->
+	<IP_ToggleAutoDesc>Если этот параметр активен, это здание будет автоматически захватывать ингредиенты из соседних бункеров и автоматически возобновлять работу, как только продукт будет удален. В противном случае колонисты доставят ингредиенты в здание, и после пополнения их нужно будет активировать вручную.</IP_ToggleAutoDesc>
+	<!-- EN: The process in this machine is being interrupted due to an unsuitable temperature and will be spoiled soon -->
+	<IP_WrongTemp>Процесс в этой машине прерывается из-за неподходящей температуры и скоро будет испорчен.</IP_WrongTemp>
+	<!-- EN: Enable multi tile melee attacks -->
+	<MO.EnableMultiTileMeleeAttacks>Включить атаки ближнего боя с несколькими плитками</MO.EnableMultiTileMeleeAttacks>
+	<!-- EN: Medieval Overhaul -->
+	<MedievalOverhaul.ModNameShort>Medieval Overhaul</MedievalOverhaul.ModNameShort>
+	<!-- EN: Deep salt water -->
+	<SaltWaterDeep.label>Глубокая соленая вода</SaltWaterDeep.label>
+	<!-- EN: Moderate salt water -->
+	<SaltWaterModerate.label>Умеренно соленая вода</SaltWaterModerate.label>
+	<!-- EN: Shallow salt water -->
+	<SaltWaterShallow.label>Мелкая соленая вода</SaltWaterShallow.label>
+	<!-- EN: Enable the settlement preference Harmony patch -->
+	<StandaloneSettlementPreference_EnableSettlementPreference>Включить патч Harmony для предпочтений поселений</StandaloneSettlementPreference_EnableSettlementPreference>
+	<!-- EN: If enabled, factions that have the settlement preference mod extension will be more likely to settle in specific locations.  This can be toggled at any time, but will obviously require a new world to take effect.  This affects: -->
+	<StandaloneSettlementPreference_EnableSettlementPreferenceTooltip>Если эта опция включена, фракции, имеющие расширение мода предпочтений поселений, с большей вероятностью будут селиться в определенных местах.  Это можно переключить в любой момент, но для вступления в силу, очевидно, потребуется новый мир.  Это влияет на:</StandaloneSettlementPreference_EnableSettlementPreferenceTooltip>
+	<!-- EN: Maximum number of iterations for settlement preference -->
+	<StandaloneSettlementPreference_Iterations>Максимальное количество итераций для предпочтения расчета</StandaloneSettlementPreference_Iterations>
+	<!-- EN: If settlement preference is unable to find a desirable tile within this number of iterations, it will revert control to RimWorld.  Decreasing this may improve world generation times, while increasing it may allow for more desirable settlement locations. -->
+	<StandaloneSettlementPreference_IterationsTooltip>Если предпочтение поселения не сможет найти желаемый тайл за это количество итераций, оно вернет управление RimWorld.  Уменьшение этого значения может улучшить время создания мира, а его увеличение может позволить создать более желательные места для поселений.</StandaloneSettlementPreference_IterationsTooltip>
+	<!-- EN: Enable log messages for settlement preference -->
+	<StandaloneSettlementPreference_Logging>Включить сообщения журнала для предпочтений расчета</StandaloneSettlementPreference_Logging>
+	<!-- EN: Enable additional log messages for settlement preference -->
+	<StandaloneSettlementPreference_LoggingExtended>Включить дополнительные сообщения журнала для предпочтений расчета</StandaloneSettlementPreference_LoggingExtended>
+	<!-- EN: Enables additional log messages for the settlement preference Harmony patch. These will appear during world creation, when factions are settling the world, and can help diagnose any issues that may be occuring.  These messages will quickly fill up the log. It is recommended that only a single faction is enabled at a time when using this. -->
+	<StandaloneSettlementPreference_LoggingExtendedTooltip>Включает дополнительные сообщения журнала для патча Harmony предпочтений поселений. Они появятся во время создания мира, когда фракции заселяют мир, и могут помочь диагностировать любые проблемы, которые могут возникнуть.  Эти сообщения быстро заполнят журнал. При использовании этого параметра рекомендуется одновременно включать только одну фракцию.</StandaloneSettlementPreference_LoggingExtendedTooltip>
+	<!-- EN: Enables a few log messages for the settlement preference Harmony patch. These will appear during world creation, when factions are settling the world, and can help diagnose any issues that may be occuring. -->
+	<StandaloneSettlementPreference_LoggingTooltip>Включает несколько сообщений журнала для патча Harmony предпочтений поселений. Они появятся во время создания мира, когда фракции заселяют мир, и могут помочь диагностировать любые проблемы, которые могут возникнуть.</StandaloneSettlementPreference_LoggingTooltip>
+	<!-- EN: Standalone Settlement Preference -->
+	<StandaloneSettlementPreference_ModName>Отдельное предпочтение поселений</StandaloneSettlementPreference_ModName>
+	<!-- EN: Reset Settings -->
+	<StandaloneSettlementPreference_ResetSettings>Сбросить настройки</StandaloneSettlementPreference_ResetSettings>
+	<!-- EN: Enable roof transparency -->
+	<TT.EnableRoofTransparency>Включить прозрачность крыши</TT.EnableRoofTransparency>
+	<!-- EN: Enable tree transparency -->
+	<TT.EnableTreeTransparency>Включить прозрачность дерева</TT.EnableTreeTransparency>
+	<!-- EN: Make roofs selectable -->
+	<TT.MakeRoofsSelectable>Сделайте крыши доступными для выбора</TT.MakeRoofsSelectable>
+	<!-- EN: Transparent Things tweaks -->
+	<TT.TransparentThings>Настройки прозрачных вещей</TT.TransparentThings>
+</LanguageData>
