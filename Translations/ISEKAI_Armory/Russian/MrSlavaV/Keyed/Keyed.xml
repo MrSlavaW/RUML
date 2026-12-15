@@ -1,0 +1,2565 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Original accent colours -->
+	<IA_AccentOff>Исходные акцентные цвета</IA_AccentOff>
+	<!-- EN: Angled cut -->
+	<IA_AngledCut>Косой срез</IA_AngledCut>
+	<!-- EN: barding -->
+	<IA_AnimalArmor>попона</IA_AnimalArmor>
+	<!-- EN: {0} ({1}) -->
+	<IA_AnimalArmorLabel>{0} ({1})</IA_AnimalArmorLabel>
+	<!-- EN: Body area saved: {0} -->
+	<IA_Animal_AreaSaved>Область тела сохранена: {0}</IA_Animal_AreaSaved>
+	<!-- EN: Body area -->
+	<IA_Animal_BodyArea>Область тела</IA_Animal_BodyArea>
+	<!-- EN: Dev: show and drag the animal's body area (yellow box) and the head that hides the armor (red). Pieces fit the body area. Edit the front, side and back view. -->
+	<IA_Animal_BodyAreaTip>Отладка: показать и перетаскивать область тела животного (жёлтый ящик) и голову, скрывающую броню (красный). Детали подгоняются под область тела. Редактируйте виды спереди, сбоку и сзади.</IA_Animal_BodyAreaTip>
+	<!-- EN: Change the animal -->
+	<IA_Animal_Change>Сменить животное</IA_Animal_Change>
+	<!-- EN: Equip {0} on an animal... -->
+	<IA_Animal_Equip>Надеть {0} на животное…</IA_Animal_Equip>
+	<!-- EN: in use -->
+	<IA_Animal_InUse>используется</IA_Animal_InUse>
+	<!-- EN: The animal is being ridden. -->
+	<IA_Animal_Mounted>На животном сейчас ездят верхом.</IA_Animal_Mounted>
+	<!-- EN: No animal armor saved yet. -->
+	<IA_Animal_NoBlueprints>Броня для животных ещё не сохранена.</IA_Animal_NoBlueprints>
+	<!-- EN: This animal's body cannot wear it. -->
+	<IA_Animal_NoBody>Тело этого животного не может это носить.</IA_Animal_NoBody>
+	<!-- EN: no path -->
+	<IA_Animal_NoPath>нет пути</IA_Animal_NoPath>
+	<!-- EN: You have no tame animals on this map. -->
+	<IA_Animal_NoneOnMap>У вас нет приручённых животных на этой карте.</IA_Animal_NoneOnMap>
+	<!-- EN: This is not armor for animals. -->
+	<IA_Animal_NotAnimalArmor>Это не броня для животных.</IA_Animal_NotAnimalArmor>
+	<!-- EN: Only your own tame animals can wear armor. -->
+	<IA_Animal_NotOwnAnimal>Броню могут носить только ваши приручённые животные.</IA_Animal_NotOwnAnimal>
+	<!-- EN: Take {0} off {1} -->
+	<IA_Animal_Remove>Снять {0} с {1}</IA_Animal_Remove>
+	<!-- EN: Guess again -->
+	<IA_Animal_ResetArea>Предположить заново</IA_Animal_ResetArea>
+	<!-- EN: Save area -->
+	<IA_Animal_SaveArea>Сохранить область</IA_Animal_SaveArea>
+	<!-- EN: armor -->
+	<IA_Armor>броня</IA_Armor>
+	<!-- EN: Backward -->
+	<IA_Backward>Назад</IA_Backward>
+	<!-- EN: Brightness -->
+	<IA_Brightness>Яркость</IA_Brightness>
+	<!-- EN: Base forms -->
+	<IA_Cat_Base>Базовые формы</IA_Cat_Base>
+	<!-- EN: Capes and cloaks -->
+	<IA_Cat_Capes>Накидки и плащи</IA_Cat_Capes>
+	<!-- EN: Clothing -->
+	<IA_Cat_Clothing>Одежда</IA_Cat_Clothing>
+	<!-- EN: Crests and horns -->
+	<IA_Cat_Crests>Гребни и рога</IA_Cat_Crests>
+	<!-- EN: Face -->
+	<IA_Cat_Face>Лицо</IA_Cat_Face>
+	<!-- EN: Fasteners -->
+	<IA_Cat_Fasteners>Крепёж</IA_Cat_Fasteners>
+	<!-- EN: Hats and hoods -->
+	<IA_Cat_Hats>Шляпы и капюшоны</IA_Cat_Hats>
+	<!-- EN: Helmet parts -->
+	<IA_Cat_Helmet>Детали шлема</IA_Cat_Helmet>
+	<!-- EN: Lower body -->
+	<IA_Cat_Legs>Нижняя половина тела</IA_Cat_Legs>
+	<!-- EN: Neck -->
+	<IA_Cat_Neck>Шея</IA_Cat_Neck>
+	<!-- EN: Ornaments -->
+	<IA_Cat_Ornaments>Украшения</IA_Cat_Ornaments>
+	<!-- EN: Plates -->
+	<IA_Cat_Plates>Пластины</IA_Cat_Plates>
+	<!-- EN: Pouches and gear -->
+	<IA_Cat_Pouches>Подсумки и снаряжение</IA_Cat_Pouches>
+	<!-- EN: Shoulders -->
+	<IA_Cat_Shoulders>Плечи</IA_Cat_Shoulders>
+	<!-- EN: Skirts -->
+	<IA_Cat_Skirts>Юбки</IA_Cat_Skirts>
+	<!-- EN: Spikes -->
+	<IA_Cat_Spikes>Шипы</IA_Cat_Spikes>
+	<!-- EN: Straps and belts -->
+	<IA_Cat_Straps>Ремни и пояса</IA_Cat_Straps>
+	<!-- EN: Tech -->
+	<IA_Cat_Tech>Технология</IA_Cat_Tech>
+	<!-- EN: Empty body -->
+	<IA_Clear>Пустое тело</IA_Clear>
+	<!-- EN: Clothing -->
+	<IA_ClothingOnly>Одежда</IA_ClothingOnly>
+	<!-- EN: Covers: {0} -->
+	<IA_CoversLine>Закрывает: {0}</IA_CoversLine>
+	<!-- EN: cut angle -->
+	<IA_CutAngle>угол среза</IA_CutAngle>
+	<!-- EN: cut position -->
+	<IA_CutOffset>положение среза</IA_CutOffset>
+	<!-- EN: Delete -->
+	<IA_Delete>Удалить</IA_Delete>
+	<!-- EN: Armory designer (dev) -->
+	<IA_DesignerTitle>Конструктор оружия (отладка)</IA_DesignerTitle>
+	<!-- EN: Dev mode: dyeing is free. Later it costs dye like the styling station. -->
+	<IA_DyeNote>Режим отладки: окрашивание бесплатно. Позже оно будет стоить краситель, как на станции стилизации.</IA_DyeNote>
+	<!-- EN: The design is empty. -->
+	<IA_EmptyDesign>Конструкция пуста.</IA_EmptyDesign>
+	<!-- EN: auto -->
+	<IA_EyeAuto>авто</IA_EyeAuto>
+	<!-- EN: (auto) -->
+	<IA_EyeAutoOff>(авто)</IA_EyeAutoOff>
+	<!-- EN: off -->
+	<IA_EyeOff>выкл</IA_EyeOff>
+	<!-- EN: on -->
+	<IA_EyeOn>вкл</IA_EyeOn>
+	<!-- EN: Shown in the {0} view? auto = follows the front view, on = always, off = never. Click to switch. -->
+	<IA_EyeTip>Показывать в виде {0}? авто = следует за видом спереди, вкл = всегда, выкл = никогда. Нажмите, чтобы переключить.</IA_EyeTip>
+	<!-- EN: Left side: auto = like the side view, on, off -->
+	<IA_EyeTipLeft>Левая сторона: авто = как боковой вид, вкл, выкл</IA_EyeTipLeft>
+	<!-- EN: Add layer -->
+	<IA_FX_Adv_Add>Добавить слой</IA_FX_Adv_Add>
+	<!-- EN: Layers added: {0}. -->
+	<IA_FX_Adv_AddedLayers>Слои добавлены: {0}.</IA_FX_Adv_AddedLayers>
+	<!-- EN: all parts -->
+	<IA_FX_Adv_AllParts>все детали</IA_FX_Adv_AllParts>
+	<!-- EN: Advanced -->
+	<IA_FX_Adv_Button>Расширенный</IA_FX_Adv_Button>
+	<!-- EN: Advanced: on -->
+	<IA_FX_Adv_ButtonOn>Расширенный: включён</IA_FX_Adv_ButtonOn>
+	<!-- EN: A mix holds 6 layers at most. -->
+	<IA_FX_Adv_Full>Смесь держит не более 6 слоёв.</IA_FX_Adv_Full>
+	<!-- EN: Layer: {0} -->
+	<IA_FX_Adv_LayerTitle>Слой: {0}</IA_FX_Adv_LayerTitle>
+	<!-- EN: Layers -->
+	<IA_FX_Adv_Layers>Слои</IA_FX_Adv_Layers>
+	<!-- EN: {0} +{1} -->
+	<IA_FX_Adv_LibraryMix>{0} +{1}</IA_FX_Adv_LibraryMix>
+	<!-- EN: Look -->
+	<IA_FX_Adv_Look>Образ</IA_FX_Adv_Look>
+	<!-- EN: Layer mix ({0}) -->
+	<IA_FX_Adv_MixName>Смесь слоёв ({0})</IA_FX_Adv_MixName>
+	<!-- EN: The mix is full (6 layers). -->
+	<IA_FX_Adv_NoRoom>Смесь полна (6 слоёв).</IA_FX_Adv_NoRoom>
+	<!-- EN: Add a layer -->
+	<IA_FX_Adv_PickTitle>Добавить слой</IA_FX_Adv_PickTitle>
+	<!-- EN: Layers added: {0}; the rest did not fit (6 at most). -->
+	<IA_FX_Adv_SomeDidNotFit>Слои добавлены: {0}; остальные не влезли (не более 6).</IA_FX_Adv_SomeDidNotFit>
+	<!-- EN: Layer speed -->
+	<IA_FX_Adv_Speed>Скорость слоя</IA_FX_Adv_Speed>
+	<!-- EN: Layer strength -->
+	<IA_FX_Adv_Strength>Сила слоя</IA_FX_Adv_Strength>
+	<!-- EN: Pick an effect part as a new layer on top. -->
+	<IA_FX_Adv_Tip_Add>Выберите часть эффекта как новый слой сверху.</IA_FX_Adv_Tip_Add>
+	<!-- EN: Add this saved effect's layers on top of the current mix. -->
+	<IA_FX_Adv_Tip_AddAsLayers>Добавить слои этого сохранённого эффекта поверх текущей смеси.</IA_FX_Adv_Tip_AddAsLayers>
+	<!-- EN: Build a new effect from the parts of every effect, layer by layer. -->
+	<IA_FX_Adv_Tip_Button>Соберите новый эффект из частей каждого эффекта, слой за слоем.</IA_FX_Adv_Tip_Button>
+	<!-- EN: Delete this layer -->
+	<IA_FX_Adv_Tip_Delete>Удалить этот слой</IA_FX_Adv_Tip_Delete>
+	<!-- EN: Move down -->
+	<IA_FX_Adv_Tip_Down>Вниз</IA_FX_Adv_Tip_Down>
+	<!-- EN: Duplicate this layer -->
+	<IA_FX_Adv_Tip_Duplicate>Дублировать этот слой</IA_FX_Adv_Tip_Duplicate>
+	<!-- EN: Hide this layer -->
+	<IA_FX_Adv_Tip_Hide>Скрыть этот слой</IA_FX_Adv_Tip_Hide>
+	<!-- EN: This mix needs Advanced. To go back, keep one layer at 100 % strength and x1 speed, and show it. -->
+	<IA_FX_Adv_Tip_Locked>Этой смеси нужен расширенный режим. Чтобы вернуться, оставьте один слой при силе 100% и скорости x1 и покажите его.</IA_FX_Adv_Tip_Locked>
+	<!-- EN: Show this layer -->
+	<IA_FX_Adv_Tip_Show>Показать этот слой</IA_FX_Adv_Tip_Show>
+	<!-- EN: Move up -->
+	<IA_FX_Adv_Tip_Up>Вверх</IA_FX_Adv_Tip_Up>
+	<!-- EN: Whole effect -->
+	<IA_FX_Adv_WholeEffect>Весь эффект</IA_FX_Adv_WholeEffect>
+	<!-- EN: Whole mix -->
+	<IA_FX_Adv_WholeMix>Вся смесь</IA_FX_Adv_WholeMix>
+	<!-- EN: Afterglow -->
+	<IA_FX_Afterglow>Послесвечение</IA_FX_Afterglow>
+	<!-- EN: Applied to {0} -->
+	<IA_FX_Applied>Применено к {0}</IA_FX_Applied>
+	<!-- EN: Apply -->
+	<IA_FX_Apply>Применить</IA_FX_Apply>
+	<!-- EN: Could not read this thing's picture. -->
+	<IA_FX_BakeFailed>Не удалось прочитать картинку этого объекта.</IA_FX_BakeFailed>
+	<!-- EN: Breeze -->
+	<IA_FX_Breeze>Лёгкий ветерок</IA_FX_Breeze>
+	<!-- EN: Brush -->
+	<IA_FX_Brush>Кисть</IA_FX_Brush>
+	<!-- EN: Clear paint -->
+	<IA_FX_ClearPaint>Очистить краску</IA_FX_ClearPaint>
+	<!-- EN: Clear paths -->
+	<IA_FX_ClearPaths>Очистить пути</IA_FX_ClearPaths>
+	<!-- EN: Close -->
+	<IA_FX_Close>Закрыть</IA_FX_Close>
+	<!-- EN: Colours -->
+	<IA_FX_Colours>Цвета</IA_FX_Colours>
+	<!-- EN: Daylight -->
+	<IA_FX_Daylight>Дневной свет</IA_FX_Daylight>
+	<!-- EN: Default -->
+	<IA_FX_DefaultColour>По умолчанию</IA_FX_DefaultColour>
+	<!-- EN: Delete -->
+	<IA_FX_Delete>Удалить</IA_FX_Delete>
+	<!-- EN: Delete? -->
+	<IA_FX_DeleteAsk>Удалить?</IA_FX_DeleteAsk>
+	<!-- EN: Deleted {0} -->
+	<IA_FX_Deleted>Удалено {0}</IA_FX_Deleted>
+	<!-- EN: Draw layer -->
+	<IA_FX_DrawLayer>Слой отрисовки</IA_FX_DrawLayer>
+	<!-- EN: Behind -->
+	<IA_FX_Draw_Behind>Сзади</IA_FX_Draw_Behind>
+	<!-- EN: Over -->
+	<IA_FX_Draw_Over>Поверх</IA_FX_Draw_Over>
+	<!-- EN: Top -->
+	<IA_FX_Draw_Top>Сверху</IA_FX_Draw_Top>
+	<!-- EN: Effect area -->
+	<IA_FX_EffectArea>Область эффекта</IA_FX_EffectArea>
+	<!-- EN: Effects -->
+	<IA_FX_Effects>Эффекты</IA_FX_Effects>
+	<!-- EN: Core -->
+	<IA_FX_Ex_core>Ядро</IA_FX_Ex_core>
+	<!-- EN: Edges -->
+	<IA_FX_Ex_edges>Края</IA_FX_Ex_edges>
+	<!-- EN: Twin paths -->
+	<IA_FX_Ex_rails>Двойные пути</IA_FX_Ex_rails>
+	<!-- EN: Spiral path -->
+	<IA_FX_Ex_spiral>Спиральный путь</IA_FX_Ex_spiral>
+	<!-- EN: Tip -->
+	<IA_FX_Ex_tip>Остриё</IA_FX_Ex_tip>
+	<!-- EN: Wind -->
+	<IA_FX_Ex_wind>Ветер</IA_FX_Ex_wind>
+	<!-- EN: Examples -->
+	<IA_FX_Examples>Примеры</IA_FX_Examples>
+	<!-- EN: Glow -->
+	<IA_FX_Glow>Свечение</IA_FX_Glow>
+	<!-- EN: Glow size -->
+	<IA_FX_GlowSize>Размер свечения</IA_FX_GlowSize>
+	<!-- EN: gone -->
+	<IA_FX_Gone>исчезло</IA_FX_Gone>
+	<!-- EN: Ground -->
+	<IA_FX_Ground>Земля</IA_FX_Ground>
+	<!-- EN: {0} (has an effect) -->
+	<IA_FX_HasEffect>{0} (с эффектом)</IA_FX_HasEffect>
+	<!-- EN: has an effect -->
+	<IA_FX_HasOne>с эффектом</IA_FX_HasOne>
+	<!-- EN: Erase: rub out Where and Flow paint. -->
+	<IA_FX_Hint_Erase>Стереть: сотрите краску «Где» и «Поток».</IA_FX_Hint_Erase>
+	<!-- EN: Flow: drag the way the effect should travel; flames, sparks and fog follow it. -->
+	<IA_FX_Hint_Flow>Поток: проведите, куда должен двигаться эффект; пламя, искры и туман следуют за ним.</IA_FX_Hint_Flow>
+	<!-- EN: Move: drag the gold box (middle, corner, knob) or drag to pan. Wheel zooms, double-click resets. -->
+	<IA_FX_Hint_Move>Двигать: перетаскивайте золотой ящик (середина, угол, ручка) или перетаскивайте для панорамы. Колесо увеличивает, двойной щелчок сбрасывает.</IA_FX_Hint_Move>
+	<!-- EN: Path: draw a line from start to end. Charges and other effects run along it; up to 4 paths. -->
+	<IA_FX_Hint_Path>Путь: нарисуйте линию от начала до конца. Заряды и другие эффекты идут вдоль неё; до 4 путей.</IA_FX_Hint_Path>
+	<!-- EN: Where: paint the spots the effect comes from. Nothing painted = the effect picks its own spots. -->
+	<IA_FX_Hint_Where>Где: закрашивайте места, откуда исходит эффект. Ничего не закрашено = эффект сам выберет места.</IA_FX_Hint_Where>
+	<!-- EN: In game -->
+	<IA_FX_InGame>В игре</IA_FX_InGame>
+	<!-- EN: Afterglow -->
+	<IA_FX_Layer_afterglow>Послесвечение</IA_FX_Layer_afterglow>
+	<!-- EN: Glow -->
+	<IA_FX_Layer_glow>Свечение</IA_FX_Layer_glow>
+	<!-- EN: Heat haze -->
+	<IA_FX_Layer_haze>Тепловая дымка</IA_FX_Layer_haze>
+	<!-- EN: Light on it -->
+	<IA_FX_Layer_light>Свет на нём</IA_FX_Layer_light>
+	<!-- EN: Light behind -->
+	<IA_FX_Layer_lightBack>Свет сзади</IA_FX_Layer_lightBack>
+	<!-- EN: Light in front -->
+	<IA_FX_Layer_lightFront>Свет спереди</IA_FX_Layer_lightFront>
+	<!-- EN: Flying sparks -->
+	<IA_FX_Layer_loose>Летящие искры</IA_FX_Layer_loose>
+	<!-- EN: Smoke / mist behind -->
+	<IA_FX_Layer_matterBack>Дым / туман сзади</IA_FX_Layer_matterBack>
+	<!-- EN: Smoke / frost in front -->
+	<IA_FX_Layer_matterFront>Дым / иней спереди</IA_FX_Layer_matterFront>
+	<!-- EN: Layer -->
+	<IA_FX_Layering>Слой</IA_FX_Layering>
+	<!-- EN: Library -->
+	<IA_FX_Library>Библиотека</IA_FX_Library>
+	<!-- EN: Nothing saved yet. -->
+	<IA_FX_LibraryEmpty>Пока ничего не сохранено.</IA_FX_LibraryEmpty>
+	<!-- EN: Light on it -->
+	<IA_FX_LightOn>Свет на нём</IA_FX_LightOn>
+	<!-- EN: This effect is missing. -->
+	<IA_FX_LoadMissing>Этот эффект отсутствует.</IA_FX_LoadMissing>
+	<!-- EN: Loaded {0} -->
+	<IA_FX_Loaded>Загружено {0}</IA_FX_Loaded>
+	<!-- EN: Loaded {0}. Box and paint reset (made on another thing). -->
+	<IA_FX_LoadedOther>Загружено {0}. Ящик и краска сброшены (сделано на другом объекте).</IA_FX_LoadedOther>
+	<!-- EN: Mirror -->
+	<IA_FX_Mirror>Зеркало</IA_FX_Mirror>
+	<!-- EN: Motion -->
+	<IA_FX_Motion>Движение</IA_FX_Motion>
+	<!-- EN: The Effect Forge works in a running game on a map, with developer mode on. -->
+	<IA_FX_NeedMap>Кузница эффектов работает в запущенной игре на карте при включённом режиме отладки.</IA_FX_NeedMap>
+	<!-- EN: New seed -->
+	<IA_FX_NewSeed>Новое зерно</IA_FX_NewSeed>
+	<!-- EN: Night -->
+	<IA_FX_Night>Ночь</IA_FX_Night>
+	<!-- EN: No -->
+	<IA_FX_No>Нет</IA_FX_No>
+	<!-- EN: No effects loaded. -->
+	<IA_FX_NoEffects>Эффекты не загружены.</IA_FX_NoEffects>
+	<!-- EN: This effect's shader is missing. -->
+	<IA_FX_NoShader>Отсутствует шейдер этого эффекта.</IA_FX_NoShader>
+	<!-- EN: Effect shaders not loaded. -->
+	<IA_FX_NoShaders>Шейдеры эффектов не загружены.</IA_FX_NoShaders>
+	<!-- EN: No game loaded. -->
+	<IA_FX_NoWorld>Игра не загружена.</IA_FX_NoWorld>
+	<!-- EN: Select a weapon, item or pawn on the map first. -->
+	<IA_FX_NothingFound>Сначала выберите на карте оружие, изделие или пешку.</IA_FX_NothingFound>
+	<!-- EN: Off -->
+	<IA_FX_Off>Выкл</IA_FX_Off>
+	<!-- EN: On -->
+	<IA_FX_On>Вкл</IA_FX_On>
+	<!-- EN: Over all parts -->
+	<IA_FX_OverAllParts>Поверх всех деталей</IA_FX_OverAllParts>
+	<!-- EN: Paint -->
+	<IA_FX_Paint>Краска</IA_FX_Paint>
+	<!-- EN: Part layer -->
+	<IA_FX_PartLayer>Слой детали</IA_FX_PartLayer>
+	<!-- EN: Parts -->
+	<IA_FX_Parts>Детали</IA_FX_Parts>
+	<!-- EN: Pause -->
+	<IA_FX_Pause>Пауза</IA_FX_Pause>
+	<!-- EN: Held: {0} -->
+	<IA_FX_PickHeld>В руке: {0}</IA_FX_PickHeld>
+	<!-- EN: {0} itself -->
+	<IA_FX_PickPawn>{0} само по себе</IA_FX_PickPawn>
+	<!-- EN: Worn: {0} -->
+	<IA_FX_PickWorn>Надето: {0}</IA_FX_PickWorn>
+	<!-- EN: Play -->
+	<IA_FX_Play>Играть</IA_FX_Play>
+	<!-- EN: The light shows on the map after Apply. -->
+	<IA_FX_RL_AfterApply>Свет появится на карте после нажатия «Применить».</IA_FX_RL_AfterApply>
+	<!-- EN: Brightness -->
+	<IA_FX_RL_Brightness>Яркость</IA_FX_RL_Brightness>
+	<!-- EN: {0} cells -->
+	<IA_FX_RL_Cells>Клеток: {0}</IA_FX_RL_Cells>
+	<!-- EN: Colour -->
+	<IA_FX_RL_Colour>Цвет</IA_FX_RL_Colour>
+	<!-- EN: Costs performance on moving pawns. -->
+	<IA_FX_RL_Costly>Стоит производительности на движущихся пешках.</IA_FX_RL_Costly>
+	<!-- EN: Effect colour -->
+	<IA_FX_RL_EffectColour>Цвет эффекта</IA_FX_RL_EffectColour>
+	<!-- EN: Flicker -->
+	<IA_FX_RL_Flicker>Мерцание</IA_FX_RL_Flicker>
+	<!-- EN: Flicker strength -->
+	<IA_FX_RL_FlickerAmount>Сила мерцания</IA_FX_RL_FlickerAmount>
+	<!-- EN: Turned off in the mod settings. -->
+	<IA_FX_RL_OffInSettings>Выключено в настройках мода.</IA_FX_RL_OffInSettings>
+	<!-- EN: Own colour -->
+	<IA_FX_RL_OwnColour>Собственный цвет</IA_FX_RL_OwnColour>
+	<!-- EN: Range -->
+	<IA_FX_RL_Range>Дальность</IA_FX_RL_Range>
+	<!-- EN: Real light from effects -->
+	<IA_FX_RL_Set_Enabled>Настоящий свет от эффектов</IA_FX_RL_Set_Enabled>
+	<!-- EN: Flickering effect lights -->
+	<IA_FX_RL_Set_Flicker>Мерцающие огни эффектов</IA_FX_RL_Set_Flicker>
+	<!-- EN: Most lit things at once: {0} -->
+	<IA_FX_RL_Set_Max>Освещённых объектов одновременно не более: {0}</IA_FX_RL_Set_Max>
+	<!-- EN: Light moves per second: {0} -->
+	<IA_FX_RL_Set_Moves>Перемещений света в секунду: {0}</IA_FX_RL_Set_Moves>
+	<!-- EN: Every cell a lit pawn walks moves its light, and that costs. Fewer moves per second cost less; the light then follows a little later. -->
+	<IA_FX_RL_Set_Note>Каждая клетка, куда проходит освещённая пешка, двигает её свет, а это стоит производительности. Меньше перемещений в секунду стоит дешевле; свет тогда следует с небольшой задержкой.</IA_FX_RL_Set_Note>
+	<!-- EN: Effects with real light turned on light up the map. Off: no effect gives light. -->
+	<IA_FX_RL_Set_Tip_Enabled>Эффекты с включённым настоящим светом освещают карту. Выключено: ни один эффект не даёт света.</IA_FX_RL_Set_Tip_Enabled>
+	<!-- EN: Lets lit effects flicker or pulse. The graphics card draws it; the game's light stays steady. -->
+	<IA_FX_RL_Set_Tip_Flicker>Позволяет освещённым эффектам мерцать или пульсировать. Это рисует видеокарта; игровой свет остаётся ровным.</IA_FX_RL_Set_Tip_Flicker>
+	<!-- EN: ISEKAI Armory -->
+	<IA_FX_RL_Settings>ISEKAI Armory</IA_FX_RL_Settings>
+	<!-- EN: A real lamp in the game: walls block it, and it counts for darkness, mood and work. -->
+	<IA_FX_RL_Tip>Настоящая лампа в игре: стены её блокируют, и она учитывается для темноты, настроения и работы.</IA_FX_RL_Tip>
+	<!-- EN: The light takes the effect's main colour and follows it when you recolour the effect. -->
+	<IA_FX_RL_Tip_EffectColour>Свет берёт главный цвет эффекта и следует за ним при перекрашивании эффекта.</IA_FX_RL_Tip_EffectColour>
+	<!-- EN: The light flickers or pulses with the effect. The graphics card draws it; the game's light stays steady. -->
+	<IA_FX_RL_Tip_Flicker>Свет мерцает или пульсирует вместе с эффектом. Это рисует видеокарта; игровой свет остаётся ровным.</IA_FX_RL_Tip_Flicker>
+	<!-- EN: How far the light reaches. A bigger range costs more. -->
+	<IA_FX_RL_Tip_Range>Как далеко достигает свет. Большая дальность стоит дороже.</IA_FX_RL_Tip_Range>
+	<!-- EN: Real light -->
+	<IA_FX_RL_Title>Настоящий свет</IA_FX_RL_Title>
+	<!-- EN: Real light makes this effect a real lamp in the game: walls block it, and it lights rooms, work spots and moods.  It costs a lot of performance, most of all on many pawns that walk around.  Turn real light on for this effect? -->
+	<IA_FX_RL_Warn>Настоящий свет делает этот эффект настоящей лампой в игре: стены его блокируют, и он освещает комнаты, рабочие места и настроение.  Это дорого стоит по производительности, особенно на множестве ходящих пешек.  Включить настоящий свет для этого эффекта?</IA_FX_RL_Warn>
+	<!-- EN: Reach -->
+	<IA_FX_Reach>Дальность</IA_FX_Reach>
+	<!-- EN: Remove -->
+	<IA_FX_Remove>Убрать</IA_FX_Remove>
+	<!-- EN: Removed from {0} -->
+	<IA_FX_Removed>Убрано с {0}</IA_FX_Removed>
+	<!-- EN: Reset effect -->
+	<IA_FX_Reset>Сбросить эффект</IA_FX_Reset>
+	<!-- EN: Save -->
+	<IA_FX_Save>Сохранить</IA_FX_Save>
+	<!-- EN: Could not save: {0} -->
+	<IA_FX_SaveFailed>Не удалось сохранить: {0}</IA_FX_SaveFailed>
+	<!-- EN: Saved {0} -->
+	<IA_FX_Saved>Сохранено {0}</IA_FX_Saved>
+	<!-- EN: Scene -->
+	<IA_FX_Scene>Сцена</IA_FX_Scene>
+	<!-- EN: See-through -->
+	<IA_FX_SeeThrough>Прозрачный</IA_FX_SeeThrough>
+	<!-- EN: Shape -->
+	<IA_FX_Shape>Форма</IA_FX_Shape>
+	<!-- EN: Show -->
+	<IA_FX_Show>Показать</IA_FX_Show>
+	<!-- EN: Show paint -->
+	<IA_FX_ShowPaint>Показывать краску</IA_FX_ShowPaint>
+	<!-- EN: Soil -->
+	<IA_FX_Soil>Почва</IA_FX_Soil>
+	<!-- EN: Speed -->
+	<IA_FX_Speed>Скорость</IA_FX_Speed>
+	<!-- EN: Still -->
+	<IA_FX_Still>Покой</IA_FX_Still>
+	<!-- EN: Strength -->
+	<IA_FX_Strength>Сила</IA_FX_Strength>
+	<!-- EN: Sway -->
+	<IA_FX_Sway>Покачивание</IA_FX_Sway>
+	<!-- EN: Swing -->
+	<IA_FX_Swing>Качание</IA_FX_Swing>
+	<!-- EN: Effects -->
+	<IA_FX_Tab>Эффекты</IA_FX_Tab>
+	<!-- EN: Put this effect on {0} in the game. -->
+	<IA_FX_Tip_Apply>Наложить этот эффект на {0} в игре.</IA_FX_Tip_Apply>
+	<!-- EN: The effect sits behind the thing. -->
+	<IA_FX_Tip_Draw_Behind>Эффект находится за объектом.</IA_FX_Tip_Draw_Behind>
+	<!-- EN: The effect sits over the thing. -->
+	<IA_FX_Tip_Draw_Over>Эффект находится поверх объекта.</IA_FX_Tip_Draw_Over>
+	<!-- EN: The effect sits over everything near the thing. -->
+	<IA_FX_Tip_Draw_Top>Эффект находится поверх всего рядом с объектом.</IA_FX_Tip_Draw_Top>
+	<!-- EN: Shows the part this effect follows, its box and the edge of the effect in the game (dashed). -->
+	<IA_FX_Tip_EffectArea>Показывает часть, за которой следует этот эффект, его ящик и край эффекта в игре (пунктир).</IA_FX_Tip_EffectArea>
+	<!-- EN: Example paint, fitted to this thing. -->
+	<IA_FX_Tip_Examples>Пример краски, подогнанной к этому объекту.</IA_FX_Tip_Examples>
+	<!-- EN: The same effect at about the size it has in the game. -->
+	<IA_FX_Tip_InGame>Тот же эффект примерно в игровом размере.</IA_FX_Tip_InGame>
+	<!-- EN: Paint both sides at once. -->
+	<IA_FX_Tip_Mirror>Красить обе стороны одновременно.</IA_FX_Tip_Mirror>
+	<!-- EN: Which part carries the effect. Each part can have its own effect; the whole creature has one that follows every part. -->
+	<IA_FX_Tip_Part>Какая деталь несёт эффект. У каждой детали может быть свой эффект; всё существо имеет один, следующий за каждой деталью.</IA_FX_Tip_Part>
+	<!-- EN: Which parts of this design are drawn over the effect. -->
+	<IA_FX_Tip_PartLayer>Какие детали этой конструкции рисуются поверх эффекта.</IA_FX_Tip_PartLayer>
+	<!-- EN: How far the effect may go from the item before it is cut off. Raise it only as far as the effect needs: the same picture is spread over a bigger space, so Reach 2 is clearly softer and Reach 10 turns blocky. Turn on Effect area to see the edge. -->
+	<IA_FX_Tip_Reach>Как далеко эффект может уйти от изделия, прежде чем обрежется. Поднимайте только настолько, насколько нужен эффекту: та же картинка растягивается на большее пространство, поэтому Дальность 2 заметно мягче, а Дальность 10 становится блочной. Включите «Область эффекта», чтобы увидеть край.</IA_FX_Tip_Reach>
+	<!-- EN: Take the effect off this thing in the game. -->
+	<IA_FX_Tip_Remove>Снять этот эффект с этого объекта в игре.</IA_FX_Tip_Remove>
+	<!-- EN: Save this effect with a still picture. -->
+	<IA_FX_Tip_Save>Сохранить этот эффект с неподвижной картинкой.</IA_FX_Tip_Save>
+	<!-- EN: Effect Forge: put a moving effect on the selected weapon, item, armor or pawn. -->
+	<IA_FX_Tip_Tab>Кузница эффектов: наложить движущийся эффект на выбранное оружие, изделие, броню или пешку.</IA_FX_Tip_Tab>
+	<!-- EN: Side (east) -->
+	<IA_FX_Tip_ViewE>Сбоку (восток)</IA_FX_Tip_ViewE>
+	<!-- EN: Back -->
+	<IA_FX_Tip_ViewN>Сзади</IA_FX_Tip_ViewN>
+	<!-- EN: Front -->
+	<IA_FX_Tip_ViewS>Спереди</IA_FX_Tip_ViewS>
+	<!-- EN: Side (west): the east side mirrored -->
+	<IA_FX_Tip_ViewW>Сбоку (запад): восточная сторона зеркально</IA_FX_Tip_ViewW>
+	<!-- EN: Side (west): this design has its own west look, so box and paint here are separate from the east side -->
+	<IA_FX_Tip_ViewWOwn>Сбоку (запад): у этой конструкции собственный западный образ, поэтому ящик и краска здесь отдельны от восточной стороны</IA_FX_Tip_ViewWOwn>
+	<!-- EN: Effect Forge (dev) -->
+	<IA_FX_Title>Кузница эффектов (отладка)</IA_FX_Title>
+	<!-- EN: Erase -->
+	<IA_FX_Tool_Erase>Стереть</IA_FX_Tool_Erase>
+	<!-- EN: Flow -->
+	<IA_FX_Tool_Flow>Поток</IA_FX_Tool_Flow>
+	<!-- EN: Move -->
+	<IA_FX_Tool_Move>Двигать</IA_FX_Tool_Move>
+	<!-- EN: Path -->
+	<IA_FX_Tool_Path>Путь</IA_FX_Tool_Path>
+	<!-- EN: Where -->
+	<IA_FX_Tool_Where>Где</IA_FX_Tool_Where>
+	<!-- EN: Transparency -->
+	<IA_FX_Transparency>Прозрачность</IA_FX_Transparency>
+	<!-- EN: Under {0} (and the parts above it) -->
+	<IA_FX_UnderPart>Под {0} (и деталями выше него)</IA_FX_UnderPart>
+	<!-- EN: No effect possible on {0}. -->
+	<IA_FX_Unsupported>Эффект на {0} невозможен.</IA_FX_Unsupported>
+	<!-- EN: View -->
+	<IA_FX_View>Вид</IA_FX_View>
+	<!-- EN: Whole -->
+	<IA_FX_Whole>Весь</IA_FX_Whole>
+	<!-- EN: Whole {0} -->
+	<IA_FX_WholeCreature>Весь {0}</IA_FX_WholeCreature>
+	<!-- EN: Yes -->
+	<IA_FX_Yes>Да</IA_FX_Yes>
+	<!-- EN: Fine-tune this view -->
+	<IA_FineTune>Точная настройка этого вида</IA_FineTune>
+	<!-- EN: Flip -->
+	<IA_Flip>Отразить</IA_Flip>
+	<!-- EN: Follows the front view automatically. -->
+	<IA_FollowsFront>Автоматически следует за видом спереди.</IA_FollowsFront>
+	<!-- EN: Armor blueprints this bench can forge -->
+	<IA_ForgePickArmor>Чертежи брони, которые может выковать этот верстак</IA_ForgePickArmor>
+	<!-- EN: No blueprint of this kind here. -->
+	<IA_ForgePickNone>Чертежа такого вида здесь нет.</IA_ForgePickNone>
+	<!-- EN: Outfit blueprints this bench can tailor -->
+	<IA_ForgePickOutfits>Чертежи нарядов, которые может сшить этот верстак</IA_ForgePickOutfits>
+	<!-- EN: Choose a blueprint -->
+	<IA_ForgePickTitle>Выберите чертёж</IA_ForgePickTitle>
+	<!-- EN: Takes {0}; {1} work. -->
+	<IA_ForgeRecipeCost>Требуется {0}; работа {1}.</IA_ForgeRecipeCost>
+	<!-- EN: forge {0} -->
+	<IA_ForgeRecipeLabel>выковать {0}</IA_ForgeRecipeLabel>
+	<!-- EN: {0} work -->
+	<IA_ForgeWork>работа {0}</IA_ForgeWork>
+	<!-- EN: work {0} -->
+	<IA_ForgeWorkFactor>работа {0}</IA_ForgeWorkFactor>
+	<!-- EN: Forward -->
+	<IA_Forward>Вперёд</IA_Forward>
+	<!-- EN: height -->
+	<IA_Height>высота</IA_Height>
+	<!-- EN: helmet -->
+	<IA_Helmet>шлем</IA_Helmet>
+	<!-- EN: size -->
+	<IA_HoleSize>размер</IA_HoleSize>
+	<!-- EN: stretch -->
+	<IA_HoleStretch>растяжение</IA_HoleStretch>
+	<!-- EN: round hole -->
+	<IA_Hole_Circle>круглое отверстие</IA_Hole_Circle>
+	<!-- EN: crescent hole -->
+	<IA_Hole_Crescent>серповидное отверстие</IA_Hole_Crescent>
+	<!-- EN: cross hole -->
+	<IA_Hole_Cross>крестообразное отверстие</IA_Hole_Cross>
+	<!-- EN: diamond hole -->
+	<IA_Hole_Diamond>ромбовидное отверстие</IA_Hole_Diamond>
+	<!-- EN: heart hole -->
+	<IA_Hole_Heart>отверстие-сердце</IA_Hole_Heart>
+	<!-- EN: slot -->
+	<IA_Hole_Slot>щель</IA_Hole_Slot>
+	<!-- EN: square hole -->
+	<IA_Hole_Square>квадратное отверстие</IA_Hole_Square>
+	<!-- EN: star hole -->
+	<IA_Hole_Star>звёздное отверстие</IA_Hole_Star>
+	<!-- EN: triangle hole -->
+	<IA_Hole_Triangle>треугольное отверстие</IA_Hole_Triangle>
+	<!-- EN: Animal armor piece -->
+	<IA_IKind_Animal>Деталь брони животного</IA_IKind_Animal>
+	<!-- EN: A piece for animal armor. It shows in the animal tab of the dev armory. -->
+	<IA_IKind_AnimalDesc>Деталь для брони животных. Показывается во вкладке животных отладочного арсенала.</IA_IKind_AnimalDesc>
+	<!-- EN: Clothing -->
+	<IA_IKind_Clothing>Одежда</IA_IKind_Clothing>
+	<!-- EN: Counts as clothing: it protects like vanilla clothes, as the shipped cloth pieces do. -->
+	<IA_IKind_ClothingTip>Считается одеждой: защищает как ванильная одежда, как поставляемые тканевые детали.</IA_IKind_ClothingTip>
+	<!-- EN: imported part -->
+	<IA_IKind_DefaultLabel>импортированная деталь</IA_IKind_DefaultLabel>
+	<!-- EN: Armor -->
+	<IA_IKind_GroupArmor>Броня</IA_IKind_GroupArmor>
+	<!-- EN: Weapons -->
+	<IA_IKind_GroupWeapons>Оружие</IA_IKind_GroupWeapons>
+	<!-- EN: Headgear piece -->
+	<IA_IKind_Headgear>Деталь головного убора</IA_IKind_Headgear>
+	<!-- EN: A piece for helmets, hats and masks. It shows in the armory with the headgear pieces. -->
+	<IA_IKind_HeadgearDesc>Деталь для шлемов, шляп и масок. Показывается в арсенале вместе с деталями головного убора.</IA_IKind_HeadgearDesc>
+	<!-- EN: Weapons -->
+	<IA_IKind_Kinds>Оружие</IA_IKind_Kinds>
+	<!-- EN: The weapons that offer this part. Leave empty to use the weapons of the part it works like. -->
+	<IA_IKind_KindsTip>Оружие, предлагающее эту деталь. Оставьте пустым, чтобы использовать оружие детали, на которую она похожа.</IA_IKind_KindsTip>
+	<!-- EN: Works like -->
+	<IA_IKind_Like>Работает как</IA_IKind_Like>
+	<!-- EN: The kind of piece it behaves like, for example in the side view and on animals. -->
+	<IA_IKind_LikeTip>Вид детали, на которую она себя ведёт, например в боковом виде и на животных.</IA_IKind_LikeTip>
+	<!-- EN: Look only -->
+	<IA_IKind_LookOnly>Только внешний вид</IA_IKind_LookOnly>
+	<!-- EN: Only for the look: no protection, free at the planning table. -->
+	<IA_IKind_LookOnlyTip>Только для внешнего вида: без защиты, бесплатна за столом планирования.</IA_IKind_LookOnlyTip>
+	<!-- EN: Bone -->
+	<IA_IKind_Mat_Bone>Кость</IA_IKind_Mat_Bone>
+	<!-- EN: Cloth -->
+	<IA_IKind_Mat_Cloth>Ткань</IA_IKind_Mat_Cloth>
+	<!-- EN: Leather -->
+	<IA_IKind_Mat_Leather>Кожа</IA_IKind_Mat_Leather>
+	<!-- EN: Metal -->
+	<IA_IKind_Mat_Metal>Металл</IA_IKind_Mat_Metal>
+	<!-- EN: Stone -->
+	<IA_IKind_Mat_Stone>Камень</IA_IKind_Mat_Stone>
+	<!-- EN: Wood -->
+	<IA_IKind_Mat_Wood>Дерево</IA_IKind_Mat_Wood>
+	<!-- EN: Material -->
+	<IA_IKind_Material>Материал</IA_IKind_Material>
+	<!-- EN: What the part is made of at first. The player can still pick another material in the editor. -->
+	<IA_IKind_MaterialTip>Из чего деталь сделана поначалу. Игрок всё ещё может выбрать другой материал в редакторе.</IA_IKind_MaterialTip>
+	<!-- EN: My -->
+	<IA_IKind_MineAbbr>Мои</IA_IKind_MineAbbr>
+	<!-- EN: Mirror copy -->
+	<IA_IKind_Mirror>Зеркальная копия</IA_IKind_Mirror>
+	<!-- EN: Draws a mirrored copy of the part, like the lower limb of a bow. The copy counts for weight and cost. -->
+	<IA_IKind_MirrorTip>Рисует зеркальную копию детали, как нижнее плечо лука. Копия учитывается в весе и стоимости.</IA_IKind_MirrorTip>
+	<!-- EN: As the part it works like. A plain part does what most shipped parts of its kind do: bow limbs and crossbow arms get a copy below. -->
+	<IA_IKind_MirrorTip_Auto>Как деталь, на которую она похожа. Обычная деталь делает то, что делает большинство поставляемых деталей её вида: плечи лука и плечи арбалета получают копию снизу.</IA_IKind_MirrorTip_Auto>
+	<!-- EN: A copy on the other side of the weapon. Import only one side. -->
+	<IA_IKind_MirrorTip_LeftRight>Копия на другой стороне оружия. Импортируйте только одну сторону.</IA_IKind_MirrorTip_LeftRight>
+	<!-- EN: Only the picture itself. -->
+	<IA_IKind_MirrorTip_None>Только сама картинка.</IA_IKind_MirrorTip_None>
+	<!-- EN: A copy below, flipped upside down. Import only the upper half. -->
+	<IA_IKind_MirrorTip_UpDown>Копия снизу, перевёрнутая вверх ногами. Импортируйте только верхнюю половину.</IA_IKind_MirrorTip_UpDown>
+	<!-- EN: Like the chosen part -->
+	<IA_IKind_Mirror_Auto>Как выбранная деталь</IA_IKind_Mirror_Auto>
+	<!-- EN: Left and right -->
+	<IA_IKind_Mirror_LeftRight>Влево и вправо</IA_IKind_Mirror_LeftRight>
+	<!-- EN: No copy -->
+	<IA_IKind_Mirror_None>Без копии</IA_IKind_Mirror_None>
+	<!-- EN: Up and down -->
+	<IA_IKind_Mirror_UpDown>Вверх и вниз</IA_IKind_Mirror_UpDown>
+	<!-- EN: Model -->
+	<IA_IKind_Model>Модель</IA_IKind_Model>
+	<!-- EN: One of our parts. The new part behaves like it: where it sits, how it fits the body, the back and side views, layers and pairs. Body-fitted models wrap the picture around the body. -->
+	<IA_IKind_ModelTip>Одна из наших деталей. Новая деталь ведёт себя как она: где сидит, как прилегает к телу, виды сзади и сбоку, слои и пары. Модели, прилегающие к телу, оборачивают картинку вокруг тела.</IA_IKind_ModelTip>
+	<!-- EN: My parts -->
+	<IA_IKind_MyParts>Мои детали</IA_IKind_MyParts>
+	<!-- EN: No imported parts here yet. Use + to import a picture. -->
+	<IA_IKind_NoMyParts>Здесь пока нет импортированных деталей. Используйте +, чтобы импортировать картинку.</IA_IKind_NoMyParts>
+	<!-- EN: Outline -->
+	<IA_IKind_Outline>Контур</IA_IKind_Outline>
+	<!-- EN: Our outline -->
+	<IA_IKind_OutlineOurs>Наш контур</IA_IKind_OutlineOurs>
+	<!-- EN: Removes the picture's own dark outline and draws ours. It can be made thinner, thicker or erased, and cuts get it too. -->
+	<IA_IKind_OutlineOursTip>Убирает собственный тёмный контур картинки и рисует наш. Его можно сделать тоньше, толще или стереть, и срезы его тоже получают.</IA_IKind_OutlineOursTip>
+	<!-- EN: Picture outline -->
+	<IA_IKind_OutlinePicture>Контур картинки</IA_IKind_OutlinePicture>
+	<!-- EN: Keeps the outline drawn in the picture. The outline tools do not work on it. -->
+	<IA_IKind_OutlinePictureTip>Сохраняет контур, нарисованный в картинке. Инструменты контура на нём не работают.</IA_IKind_OutlinePictureTip>
+	<!-- EN: Which outline the part gets. -->
+	<IA_IKind_OutlineTip>Какой контур получает деталь.</IA_IKind_OutlineTip>
+	<!-- EN: Pair -->
+	<IA_IKind_Pair>Пара</IA_IKind_Pair>
+	<!-- EN: Like the model -->
+	<IA_IKind_PairAuto>Как модель</IA_IKind_PairAuto>
+	<!-- EN: Single or pair, as the model part. -->
+	<IA_IKind_PairAutoTip>Одиночная или пара, как у модели.</IA_IKind_PairAutoTip>
+	<!-- EN: Placed on both sides, mirrored. -->
+	<IA_IKind_PairTip>Размещается на обеих сторонах зеркально.</IA_IKind_PairTip>
+	<!-- EN: Left and right -->
+	<IA_IKind_Pairing>Левая и правая</IA_IKind_Pairing>
+	<!-- EN: A pair adds a mirrored copy on the other side when the piece is placed. -->
+	<IA_IKind_PairingTip>Пара добавляет зеркальную копию на другую сторону при размещении детали.</IA_IKind_PairingTip>
+	<!-- EN: A part made from an imported picture. -->
+	<IA_IKind_PartDesc>Деталь, сделанная из импортированной картинки.</IA_IKind_PartDesc>
+	<!-- EN: A part made from an imported picture by {0}. -->
+	<IA_IKind_PartDescBy>Деталь, сделанная из импортированной картинки {0}.</IA_IKind_PartDescBy>
+	<!-- EN: Works like -->
+	<IA_IKind_PartLike>Работает как</IA_IKind_PartLike>
+	<!-- EN: A shipped part with the same stats rules: axe, spear or mace head, rifle or shotgun barrel, long or short bow and so on. -->
+	<IA_IKind_PartLikeTip>Поставляемая деталь с теми же правилами характеристик: головка топора, копья или булавы, ствол винтовки или ружья, длинный или короткий лук и так далее.</IA_IKind_PartLikeTip>
+	<!-- EN: Plain part -->
+	<IA_IKind_Plain>Обычная деталь</IA_IKind_Plain>
+	<!-- EN: The basic rules of this part: a plain head strikes like a mace, a plain barrel shoots like a rifle. -->
+	<IA_IKind_PlainTip>Базовые правила этой детали: обычная головка бьёт как булава, обычный ствол стреляет как винтовка.</IA_IKind_PlainTip>
+	<!-- EN: Protection -->
+	<IA_IKind_Protect>Защита</IA_IKind_Protect>
+	<!-- EN: A protective piece counts toward the crafting limit and protects what it covers. A look-only piece is free. -->
+	<IA_IKind_ProtectTip>Защитная деталь учитывается в пределе ремесла и защищает то, что закрывает. Деталь только для внешнего вида бесплатна.</IA_IKind_ProtectTip>
+	<!-- EN: Protective -->
+	<IA_IKind_Protective>Защитная</IA_IKind_Protective>
+	<!-- EN: Protects the body parts it really covers, like the shipped armor pieces. -->
+	<IA_IKind_ProtectiveTip>Защищает те части тела, которые действительно закрывает, как поставляемые детали брони.</IA_IKind_ProtectiveTip>
+	<!-- EN: Part -->
+	<IA_IKind_Role>Деталь</IA_IKind_Role>
+	<!-- EN: What the part is on the weapon. It decides the palette group and how the part fights. -->
+	<IA_IKind_RoleTip>Что деталь делает на оружии. Решает группу палитры и то, как деталь сражается.</IA_IKind_RoleTip>
+	<!-- EN: Single piece -->
+	<IA_IKind_Single>Одиночная деталь</IA_IKind_Single>
+	<!-- EN: Placed once. -->
+	<IA_IKind_SingleTip>Размещается один раз.</IA_IKind_SingleTip>
+	<!-- EN: Tech level -->
+	<IA_IKind_Tech>Технологический уровень</IA_IKind_Tech>
+	<!-- EN: Decides which research the piece needs at the planning table. -->
+	<IA_IKind_TechTip>Решает, какое исследование нужно детали за столом планирования.</IA_IKind_TechTip>
+	<!-- EN: Thickness -->
+	<IA_IKind_Thickness>Толщина</IA_IKind_Thickness>
+	<!-- EN: Weight, hit points and material per covered area. Kept within the range of the shipped pieces. -->
+	<IA_IKind_ThicknessTip>Вес, очки прочности и материал на закрытую площадь. Сохраняется в пределах поставляемых деталей.</IA_IKind_ThicknessTip>
+	<!-- EN: Import a part from a picture (PNG). -->
+	<IA_IKind_Tip_Import>Импортировать деталь из картинки (PNG).</IA_IKind_Tip_Import>
+	<!-- EN: Show only my imported parts. -->
+	<IA_IKind_Tip_Mine>Показывать только мои импортированные детали.</IA_IKind_Tip_Mine>
+	<!-- EN: Show all parts again. -->
+	<IA_IKind_Tip_MineOff>Снова показывать все детали.</IA_IKind_Tip_MineOff>
+	<!-- EN: Workshop: your imported parts, your designs and share files. -->
+	<IA_IKind_Tip_Workshop>Мастерская: ваши импортированные детали, ваши конструкции и файлы для обмена.</IA_IKind_Tip_Workshop>
+	<!-- EN: Armor piece -->
+	<IA_IKind_Torso>Деталь брони</IA_IKind_Torso>
+	<!-- EN: A piece for body armor and clothes. It shows in the armory with the torso pieces. -->
+	<IA_IKind_TorsoDesc>Деталь для доспехов и одежды. Показывается в арсенале вместе с торсовыми деталями.</IA_IKind_TorsoDesc>
+	<!-- EN: Weapon part -->
+	<IA_IKind_Weapon>Деталь оружия</IA_IKind_Weapon>
+	<!-- EN: A part for the weapon workshop: a blade, a head, a barrel, a gem or any other part. -->
+	<IA_IKind_WeaponDesc>Деталь для мастерской оружия: клинок, головка, ствол, самоцвет или любая другая деталь.</IA_IKind_WeaponDesc>
+	<!-- EN: Ws -->
+	<IA_IKind_WorkshopAbbr>Маст</IA_IKind_WorkshopAbbr>
+	<!-- EN: Body area -->
+	<IA_IKind_Zone>Область тела</IA_IKind_Zone>
+	<!-- EN: Where the piece sits. It appears there in the palette and on the body. -->
+	<IA_IKind_ZoneTip>Где находится деталь. Она появляется там в палитре и на теле.</IA_IKind_ZoneTip>
+	<!-- EN: The new model changes this part's name: it is saved as a new part, the old one stays. -->
+	<IA_ImpDraft_AsNew>Новая модель меняет имя этой детали: она сохраняется как новая деталь, старая остаётся.</IA_ImpDraft_AsNew>
+	<!-- EN: Back to editing -->
+	<IA_ImpDraft_Back>Обратно к редактированию</IA_ImpDraft_Back>
+	<!-- EN: Finish the new part first: Finalize, or close the armory to discard it. -->
+	<IA_ImpDraft_Busy>Сначала завершите новую деталь: «Завершить» или закройте арсенал, чтобы отбросить её.</IA_ImpDraft_Busy>
+	<!-- EN: Finish the new part first: Finalize, or close the workshop to discard it. -->
+	<IA_ImpDraft_BusyWeapon>Сначала завершите новую деталь: «Завершить» или закройте мастерскую, чтобы отбросить её.</IA_ImpDraft_BusyWeapon>
+	<!-- EN: Discard the new part? It is not saved yet. -->
+	<IA_ImpDraft_ConfirmDiscard>Отбросить новую деталь? Она ещё не сохранена.</IA_ImpDraft_ConfirmDiscard>
+	<!-- EN: Continue in editor -->
+	<IA_ImpDraft_Continue>Продолжить в редакторе</IA_ImpDraft_Continue>
+	<!-- EN: Opens the part in the editor on a fresh item. Move, cut and fine-tune it there, then press Finalize to save it. -->
+	<IA_ImpDraft_ContinueTip>Открывает деталь в редакторе на свежем изделии. Двигайте, режьте и точно настраивайте её там, затем нажмите «Завершить», чтобы сохранить.</IA_ImpDraft_ContinueTip>
+	<!-- EN: Edit this part: change the picture and settings, then fine-tune it in the editor. -->
+	<IA_ImpDraft_EditTip>Редактировать эту деталь: измените картинку и настройки, затем точно настройте в редакторе.</IA_ImpDraft_EditTip>
+	<!-- EN: the edits were not written ({0}). The part is saved without them; press Save part to try again. -->
+	<IA_ImpDraft_EditsNotWritten>изменения не были записаны ({0}). Деталь сохранена без них; нажмите «Сохранить деталь», чтобы попробовать снова.</IA_ImpDraft_EditsNotWritten>
+	<!-- EN: Finalize -->
+	<IA_ImpDraft_Finalize>Завершить</IA_ImpDraft_Finalize>
+	<!-- EN: Shows the new part's stats and saves it to your parts. -->
+	<IA_ImpDraft_FinalizeTip>Показывает характеристики новой детали и сохраняет её в ваши детали.</IA_ImpDraft_FinalizeTip>
+	<!-- EN: The new part is not on the item. Undo to bring it back. -->
+	<IA_ImpDraft_NotOnItem>Новой детали нет на изделии. Отменить вернёт её.</IA_ImpDraft_NotOnItem>
+	<!-- EN: The new part is not on the weapon. Undo to bring it back. -->
+	<IA_ImpDraft_NotOnWeapon>Новой детали нет на оружии. Отменить вернёт её.</IA_ImpDraft_NotOnWeapon>
+	<!-- EN: Save part -->
+	<IA_ImpDraft_SavePart>Сохранить деталь</IA_ImpDraft_SavePart>
+	<!-- EN: Saves the part with its place, size and cuts. It is placed like this whenever you add it. -->
+	<IA_ImpDraft_SavePartTip>Сохраняет деталь с её местом, размером и срезами. Она будет размещаться так всегда, когда вы её добавляете.</IA_ImpDraft_SavePartTip>
+	<!-- EN: {0} is saved to your parts. -->
+	<IA_ImpDraft_Saved>{0} сохранена в ваши детали.</IA_ImpDraft_Saved>
+	<!-- EN: New part: {0} -->
+	<IA_ImpDraft_Title>Новая деталь: {0}</IA_ImpDraft_Title>
+	<!-- EN: This part is already imported as {0}. -->
+	<IA_ImpWin_AlreadyThere>Эта деталь уже импортирована как {0}.</IA_ImpWin_AlreadyThere>
+	<!-- EN: The gold dot is where the part attaches; the square is the weapon canvas. -->
+	<IA_ImpWin_AnchorHint>Золотая точка — место крепления детали; квадрат — холст оружия.</IA_ImpWin_AnchorHint>
+	<!-- EN: Pick a picture to see the part. -->
+	<IA_ImpWin_BigHint>Выберите картинку, чтобы увидеть деталь.</IA_ImpWin_BigHint>
+	<!-- EN: Browse -->
+	<IA_ImpWin_Browse>Обзор</IA_ImpWin_Browse>
+	<!-- EN: Choose a PNG file with the in-game browser. -->
+	<IA_ImpWin_BrowseTip>Выберите файл PNG внутриигровым браузером.</IA_ImpWin_BrowseTip>
+	<!-- EN: Tracing the picture... -->
+	<IA_ImpWin_Busy>Трассировка картинки…</IA_ImpWin_Busy>
+	<!-- EN: Nothing to choose here. -->
+	<IA_ImpWin_ChoiceNone>Здесь нечего выбирать.</IA_ImpWin_ChoiceNone>
+	<!-- EN: Material colours -->
+	<IA_ImpWin_ColourMaterial>Цвета материала</IA_ImpWin_ColourMaterial>
+	<!-- EN: The shades of the picture become shading. Material, finish and dye colour the part, like shipped parts. -->
+	<IA_ImpWin_ColourMaterialTip>Оттенки картинки становятся затенением. Материал, отделка и цвет красителя окрашивают деталь, как поставляемые детали.</IA_ImpWin_ColourMaterialTip>
+	<!-- EN: Picture colours -->
+	<IA_ImpWin_ColourPicture>Цвета картинки</IA_ImpWin_ColourPicture>
+	<!-- EN: Every colour stays as painted. Material and dye do not change it. -->
+	<IA_ImpWin_ColourPictureTip>Каждый цвет остаётся как нарисован. Материал и краситель его не меняют.</IA_ImpWin_ColourPictureTip>
+	<!-- EN: Detail -->
+	<IA_ImpWin_Detail>Детализация</IA_ImpWin_Detail>
+	<!-- EN: lowest -->
+	<IA_ImpWin_DetailLevel_0>самая низкая</IA_ImpWin_DetailLevel_0>
+	<!-- EN: low -->
+	<IA_ImpWin_DetailLevel_1>низкая</IA_ImpWin_DetailLevel_1>
+	<!-- EN: medium -->
+	<IA_ImpWin_DetailLevel_2>средняя</IA_ImpWin_DetailLevel_2>
+	<!-- EN: high -->
+	<IA_ImpWin_DetailLevel_3>высокая</IA_ImpWin_DetailLevel_3>
+	<!-- EN: highest -->
+	<IA_ImpWin_DetailLevel_4>самая высокая</IA_ImpWin_DetailLevel_4>
+	<!-- EN: How closely the shapes follow the picture. Higher looks closer but is heavier to draw. -->
+	<IA_ImpWin_DetailTip>Насколько близко формы следуют за картинкой. Выше выглядит ближе, но тяжелее для отрисовки.</IA_ImpWin_DetailTip>
+	<!-- EN: Details -->
+	<IA_ImpWin_Details>Детали</IA_ImpWin_Details>
+	<!-- EN: The {0} picture gives no shapes. -->
+	<IA_ImpWin_EmptyView>Картинка {0} не даёт форм.</IA_ImpWin_EmptyView>
+	<!-- EN: Could not read the picture: {0} -->
+	<IA_ImpWin_ErrDecode>Не удалось прочитать картинку: {0}</IA_ImpWin_ErrDecode>
+	<!-- EN: The file is empty. -->
+	<IA_ImpWin_ErrEmptyFile>Файл пуст.</IA_ImpWin_ErrEmptyFile>
+	<!-- EN: The file was not found. -->
+	<IA_ImpWin_ErrMissing>Файл не найден.</IA_ImpWin_ErrMissing>
+	<!-- EN: The preview could not be drawn. -->
+	<IA_ImpWin_ErrPreview>Предпросмотр не удалось нарисовать.</IA_ImpWin_ErrPreview>
+	<!-- EN: The finished part could not be previewed: {0} -->
+	<IA_ImpWin_ErrPreviewBuild>Готовую деталь не удалось показать в предпросмотре: {0}</IA_ImpWin_ErrPreviewBuild>
+	<!-- EN: Could not read the file: {0} -->
+	<IA_ImpWin_ErrRead>Не удалось прочитать файл: {0}</IA_ImpWin_ErrRead>
+	<!-- EN: The file is larger than {0} MB. -->
+	<IA_ImpWin_ErrTooBig>Файл больше, чем {0} МБ.</IA_ImpWin_ErrTooBig>
+	<!-- EN: Tracing failed. The log has the details. -->
+	<IA_ImpWin_ErrTrace>Трассировка не удалась. Подробнее в журнале.</IA_ImpWin_ErrTrace>
+	<!-- EN: Could not trace the picture: {0} -->
+	<IA_ImpWin_ErrTraceOne>Не удалось трассировать картинку: {0}</IA_ImpWin_ErrTraceOne>
+	<!-- EN: Armor -->
+	<IA_ImpWin_Group_Armor>Броня</IA_ImpWin_Group_Armor>
+	<!-- EN: Other -->
+	<IA_ImpWin_Group_Other>Прочее</IA_ImpWin_Group_Other>
+	<!-- EN: Weapons -->
+	<IA_ImpWin_Group_Weapons>Оружие</IA_ImpWin_Group_Weapons>
+	<!-- EN: Imported {0}. -->
+	<IA_ImpWin_Imported>Импортировано {0}.</IA_ImpWin_Imported>
+	<!-- EN: Look -->
+	<IA_ImpWin_Look>Внешний вид</IA_ImpWin_Look>
+	<!-- EN: This part was made as {0}, which is not available now. Choose what it is. -->
+	<IA_ImpWin_MissingKind>Эта деталь была создана как {0}, что сейчас недоступно. Выберите, что это.</IA_ImpWin_MissingKind>
+	<!-- EN: Shown from the side the way the model part is. -->
+	<IA_ImpWin_ModeTip_Auto>Показывается сбоку так же, как деталь модели.</IA_ImpWin_ModeTip_Auto>
+	<!-- EN: Nothing is drawn in this view. -->
+	<IA_ImpWin_ModeTip_Hidden>В этом виде ничего не рисуется.</IA_ImpWin_ModeTip_Hidden>
+	<!-- EN: This view uses its own picture. -->
+	<IA_ImpWin_ModeTip_Own>Этот вид использует собственную картинку.</IA_ImpWin_ModeTip_Own>
+	<!-- EN: This view uses the front picture (mirrored for the back). -->
+	<IA_ImpWin_ModeTip_SameAsFront>Этот вид использует переднюю картинку (зеркально для вида сзади).</IA_ImpWin_ModeTip_SameAsFront>
+	<!-- EN: Like model -->
+	<IA_ImpWin_Mode_Auto>Как модель</IA_ImpWin_Mode_Auto>
+	<!-- EN: Hidden -->
+	<IA_ImpWin_Mode_Hidden>Скрыто</IA_ImpWin_Mode_Hidden>
+	<!-- EN: Own picture -->
+	<IA_ImpWin_Mode_Own>Собственная картинка</IA_ImpWin_Mode_Own>
+	<!-- EN: Same as front -->
+	<IA_ImpWin_Mode_SameAsFront>Та же, что спереди</IA_ImpWin_Mode_SameAsFront>
+	<!-- EN: Name -->
+	<IA_ImpWin_Name>Имя</IA_ImpWin_Name>
+	<!-- EN: Name of the part -->
+	<IA_ImpWin_NamePlaceholder>Имя детали</IA_ImpWin_NamePlaceholder>
+	<!-- EN: Pick a front picture. -->
+	<IA_ImpWin_NeedFront>Выберите переднюю картинку.</IA_ImpWin_NeedFront>
+	<!-- EN: Choose what the part is. -->
+	<IA_ImpWin_NeedKind>Выберите, что такое деталь.</IA_ImpWin_NeedKind>
+	<!-- EN: Give the part a name. -->
+	<IA_ImpWin_NeedName>Дайте детали имя.</IA_ImpWin_NeedName>
+	<!-- EN: Pick a picture. -->
+	<IA_ImpWin_NeedPicture>Выберите картинку.</IA_ImpWin_NeedPicture>
+	<!-- EN: Pick a picture for {0}, or set it to Same as front or Hidden. -->
+	<IA_ImpWin_NeedPictureFor>Выберите картинку для {0} или установите «Как спереди» или «Скрыто».</IA_ImpWin_NeedPictureFor>
+	<!-- EN: Nothing else to set for this kind. -->
+	<IA_ImpWin_NoDetails>Больше нечего настраивать для этого вида.</IA_ImpWin_NoDetails>
+	<!-- EN: Nothing can be imported right now. -->
+	<IA_ImpWin_NoKinds>Сейчас ничего нельзя импортировать.</IA_ImpWin_NoKinds>
+	<!-- EN: No picture yet -->
+	<IA_ImpWin_NoPicture>Картинки пока нет</IA_ImpWin_NoPicture>
+	<!-- EN: Not drawn in this view by default. It can be shown in the editor. -->
+	<IA_ImpWin_NotDrawnHere>По умолчанию в этом виде не рисуется. Можно показать в редакторе.</IA_ImpWin_NotDrawnHere>
+	<!-- EN: Pick... -->
+	<IA_ImpWin_Pick>Выбрать…</IA_ImpWin_Pick>
+	<!-- EN: Choose a PNG file. Opens the system file window where it works, else the in-game browser. From the front slot you can pick the back and side pictures too: their file names decide where they go (back, north, side, east, west). -->
+	<IA_ImpWin_PickTip>Выберите файл PNG. Открывает системное файловое окно, где оно работает, иначе внутриигровой браузер. Из слота спереди можно выбрать также картинки сзади и сбоку: их имена файлов решают, куда они пойдут (back, north, side, east, west).</IA_ImpWin_PickTip>
+	<!-- EN: Choose a picture: {0} -->
+	<IA_ImpWin_PickTitle>Выберите картинку: {0}</IA_ImpWin_PickTitle>
+	<!-- EN: Pictures -->
+	<IA_ImpWin_Pictures>Картинки</IA_ImpWin_Pictures>
+	<!-- EN: PNG files with a transparent background work best. The picture is traced into shapes, so materials, dye and cuts work on it like on any part. -->
+	<IA_ImpWin_PicturesHint>Лучше всего подходят файлы PNG с прозрачным фоном. Картинка трассируется в формы, поэтому материалы, краситель и срезы работают на ней как на любой детали.</IA_ImpWin_PicturesHint>
+	<!-- EN: Ready. The part shows in the palette right after the import. -->
+	<IA_ImpWin_ReadyHint>Готово. Деталь появится в палитре сразу после импорта.</IA_ImpWin_ReadyHint>
+	<!-- EN: A changed picture or setting makes a new part. The old one stays until you delete it in the Workshop. -->
+	<IA_ImpWin_ReimportHint>Изменённая картинка или настройка создаёт новую деталь. Старая останется, пока вы не удалите её в мастерской.</IA_ImpWin_ReimportHint>
+	<!-- EN: Renamed to {0}. -->
+	<IA_ImpWin_Renamed>Переименовано в {0}.</IA_ImpWin_Renamed>
+	<!-- EN: Import -->
+	<IA_ImpWin_Save>Импортировать</IA_ImpWin_Save>
+	<!-- EN: Import failed: {0} -->
+	<IA_ImpWin_SaveFailed>Импорт не удался: {0}</IA_ImpWin_SaveFailed>
+	<!-- EN: Save -->
+	<IA_ImpWin_SaveReimport>Сохранить</IA_ImpWin_SaveReimport>
+	<!-- EN: {0} layers, {1} points -->
+	<IA_ImpWin_ShapeInfo>Слоёв: {0}, точек: {1}</IA_ImpWin_ShapeInfo>
+	<!-- EN: Size -->
+	<IA_ImpWin_Size>Размер</IA_ImpWin_Size>
+	<!-- EN: Size compared with a shipped part of this kind (1.00 = the same). -->
+	<IA_ImpWin_SizeTip>Размер по сравнению с поставляемой деталью этого вида (1.00 = тот же).</IA_ImpWin_SizeTip>
+	<!-- EN: Import part -->
+	<IA_ImpWin_Title>Импорт детали</IA_ImpWin_Title>
+	<!-- EN: Re-import {0} -->
+	<IA_ImpWin_TitleReimport>Повторный импорт {0}</IA_ImpWin_TitleReimport>
+	<!-- EN: Nothing changed. -->
+	<IA_ImpWin_Unchanged>Ничего не изменилось.</IA_ImpWin_Unchanged>
+	<!-- EN: Click to see this view large. -->
+	<IA_ImpWin_ViewTip>Нажмите, чтобы увидеть этот вид крупно.</IA_ImpWin_ViewTip>
+	<!-- EN: Back -->
+	<IA_ImpWin_View_back>Сзади</IA_ImpWin_View_back>
+	<!-- EN: Front -->
+	<IA_ImpWin_View_front>Спереди</IA_ImpWin_View_front>
+	<!-- EN: Side -->
+	<IA_ImpWin_View_side>Сбоку</IA_ImpWin_View_side>
+	<!-- EN: Picture -->
+	<IA_ImpWin_View_single>Картинка</IA_ImpWin_View_single>
+	<!-- EN: The picture gives no shapes. Is it fully transparent? -->
+	<IA_ImpWin_WarnEmpty>Картинка не даёт форм. Она полностью прозрачна?</IA_ImpWin_WarnEmpty>
+	<!-- EN: Very detailed: it was simplified to stay fast. A lower detail may look cleaner. -->
+	<IA_ImpWin_WarnHeavy>Очень детализировано: упрощено, чтобы оставаться быстрым. Более низкая детализация может выглядеть чище.</IA_ImpWin_WarnHeavy>
+	<!-- EN: No transparent background: the whole rectangle becomes the part. -->
+	<IA_ImpWin_WarnNoAlpha>Нет прозрачного фона: весь прямоугольник становится деталью.</IA_ImpWin_WarnNoAlpha>
+	<!-- EN: Very small picture: the part may look blocky. -->
+	<IA_ImpWin_WarnSmall>Очень маленькая картинка: деталь может выглядеть блочной.</IA_ImpWin_WarnSmall>
+	<!-- EN: What is it? -->
+	<IA_ImpWin_WhatIsIt>Что это?</IA_ImpWin_WhatIsIt>
+	<!-- EN: Tracing... -->
+	<IA_ImpWin_Working>Трассировка…</IA_ImpWin_Working>
+	<!-- EN: arm -->
+	<IA_Job_Arm>рука</IA_Job_Arm>
+	<!-- EN: eyes -->
+	<IA_Job_Eyes>глаза</IA_Job_Eyes>
+	<!-- EN: face -->
+	<IA_Job_Face>лицо</IA_Job_Face>
+	<!-- EN: hand -->
+	<IA_Job_Hand>кисть</IA_Job_Hand>
+	<!-- EN: top of the head -->
+	<IA_Job_HeadTop>верх головы</IA_Job_HeadTop>
+	<!-- EN: leg -->
+	<IA_Job_Leg>нога</IA_Job_Leg>
+	<!-- EN: neck -->
+	<IA_Job_Neck>шея</IA_Job_Neck>
+	<!-- EN: shoulder -->
+	<IA_Job_Shoulder>плечо</IA_Job_Shoulder>
+	<!-- EN: torso -->
+	<IA_Job_Torso>торс</IA_Job_Torso>
+	<!-- EN: Worn as: {0} -->
+	<IA_LayerLine>Носится как: {0}</IA_LayerLine>
+	<!-- EN: Which apparel layer the finished item uses. Clothing goes on the skin; armor over it. Items on the same layer cannot be worn together where they cover the same body parts. -->
+	<IA_LayerTip>Какой слой одежды использует готовое изделие. Одежда идёт на кожу; броня поверх неё. Изделия на одном слое нельзя носить вместе там, где они закрывают одни и те же части тела.</IA_LayerTip>
+	<!-- EN: vest (middle layer) -->
+	<IA_Layer_Middle>жилет (средний слой)</IA_Layer_Middle>
+	<!-- EN: armor (middle and outer layer) -->
+	<IA_Layer_MiddleShell>броня (средний и внешний слой)</IA_Layer_MiddleShell>
+	<!-- EN: coat (outer layer) -->
+	<IA_Layer_Shell>пальто (внешний слой)</IA_Layer_Shell>
+	<!-- EN: clothing (on the skin) -->
+	<IA_Layer_Skin>одежда (на кожу)</IA_Layer_Skin>
+	<!-- EN: Look only: no protection. -->
+	<IA_LookOnly>Только внешний вид: без защиты.</IA_LookOnly>
+	<!-- EN: Include lower body -->
+	<IA_LowerBody>Включая нижнюю половину тела</IA_LowerBody>
+	<!-- EN: Continues the base piece's look down over the lower body, following the body's shape, and protects the legs. Adds weight. -->
+	<IA_LowerBodyTip>Продолжает образ базовой детали вниз по нижней половине тела, повторяя форму тела, и защищает ноги. Добавляет вес.</IA_LowerBodyTip>
+	<!-- EN: Made for: {0} -->
+	<IA_MadeForLine>Сделано для: {0}</IA_MadeForLine>
+	<!-- EN: Material and dye apply to all selected pieces. Drag on the preview moves them together; the layer buttons move them in the draw order. -->
+	<IA_ManyHint>Материал и краситель применяются ко всем выбранным деталям. Перетаскивание на предпросмотре двигает их вместе; кнопки слоёв двигают их в порядке отрисовки.</IA_ManyHint>
+	<!-- EN: {0} pieces selected -->
+	<IA_ManySelected>Выбрано деталей: {0}</IA_ManySelected>
+	<!-- EN: Mirror copy -->
+	<IA_MirrorCopy>Зеркальная копия</IA_MirrorCopy>
+	<!-- EN: Open a map first. -->
+	<IA_NoMap>Сначала откройте карту.</IA_NoMap>
+	<!-- EN: No pieces yet. Add some from the library. -->
+	<IA_NoPieces>Деталей пока нет. Добавьте из библиотеки.</IA_NoPieces>
+	<!-- EN: No free spot to drop the item. -->
+	<IA_NoRoom>Нет свободного места, куда бросить изделие.</IA_NoRoom>
+	<!-- EN: nothing -->
+	<IA_Nothing>ничего</IA_Nothing>
+	<!-- EN: The part name "{0}" is not valid. -->
+	<IA_PartImport_BadId>Имя детали «{0}» недействительно.</IA_PartImport_BadId>
+	<!-- EN: The view "{0}" is not known. -->
+	<IA_PartImport_BadView>Вид «{0}» неизвестен.</IA_PartImport_BadView>
+	<!-- EN: The part could not be made: {0} -->
+	<IA_PartImport_BuildFailed>Деталь не удалось создать: {0}</IA_PartImport_BuildFailed>
+	<!-- EN: Imported part -->
+	<IA_PartImport_DefaultLabel>Импортированная деталь</IA_PartImport_DefaultLabel>
+	<!-- EN: The part files could not be deleted: {0} -->
+	<IA_PartImport_DeleteFailed>Файлы детали не удалось удалить: {0}</IA_PartImport_DeleteFailed>
+	<!-- EN: Something went wrong: {0} -->
+	<IA_PartImport_Failed>Что-то пошло не так: {0}</IA_PartImport_Failed>
+	<!-- EN: {0} needs the part type "{1}". It is kept and shows up once the mod that brings it is on. -->
+	<IA_PartImport_KeptForLater>{0} нужен тип детали «{1}». Она сохранена и появится, когда мод, который её приносит, включён.</IA_PartImport_KeptForLater>
+	<!-- EN: needs {0} -->
+	<IA_PartImport_NeedsKind>нужно {0}</IA_PartImport_NeedsKind>
+	<!-- EN: The parts folder in RimWorld's Config folder cannot be used. -->
+	<IA_PartImport_NoFolder>Папку деталей в папке Config RimWorld нельзя использовать.</IA_PartImport_NoFolder>
+	<!-- EN: The part type "{0}" is not available. The mod that brings it may be off. -->
+	<IA_PartImport_NoKind>Тип детали «{0}» недоступен. Мод, который её приносит, может быть выключен.</IA_PartImport_NoKind>
+	<!-- EN: Give the part a name. -->
+	<IA_PartImport_NoLabel>Дайте детали имя.</IA_PartImport_NoLabel>
+	<!-- EN: Pick a picture for every view that uses its own picture. -->
+	<IA_PartImport_NoPicture>Выберите картинку для каждого вида, использующего собственную картинку.</IA_PartImport_NoPicture>
+	<!-- EN: This part is not among your parts any more. -->
+	<IA_PartImport_NotFound>Этой детали больше нет среди ваших деталей.</IA_PartImport_NotFound>
+	<!-- EN: This cannot be done right now. Try again. -->
+	<IA_PartImport_NotNow>Сейчас это сделать нельзя. Попробуйте снова.</IA_PartImport_NotNow>
+	<!-- EN: The picture is not a PNG file. -->
+	<IA_PartImport_NotPng>Картинка не является файлом PNG.</IA_PartImport_NotPng>
+	<!-- EN: The picture {0} of this part is missing. -->
+	<IA_PartImport_PictureMissing>Отсутствует картинка {0} этой детали.</IA_PartImport_PictureMissing>
+	<!-- EN: The picture is too big (at most {0} MB). -->
+	<IA_PartImport_PngTooBig>Картинка слишком большая (не более {0} МБ).</IA_PartImport_PngTooBig>
+	<!-- EN: The game does not accept this part: {0} -->
+	<IA_PartImport_Rejected>Игра не принимает эту деталь: {0}</IA_PartImport_Rejected>
+	<!-- EN: The game is still loading. Try again in a moment. -->
+	<IA_PartImport_StillLoading>Игра всё ещё загружается. Попробуйте через момент.</IA_PartImport_StillLoading>
+	<!-- EN: The part has too many shape points. Lower the detail or use a simpler picture. -->
+	<IA_PartImport_TooHeavy>У детали слишком много точек формы. Уменьшите детализацию или используйте более простую картинку.</IA_PartImport_TooHeavy>
+	<!-- EN: The part could not be saved: {0} -->
+	<IA_PartImport_WriteFailed>Деталь не удалось сохранить: {0}</IA_PartImport_WriteFailed>
+	<!-- EN: Armory folder -->
+	<IA_Picker_ArmoryFolder>Папка арсенала</IA_Picker_ArmoryFolder>
+	<!-- EN: A file window is already open. -->
+	<IA_Picker_Busy>Файловое окно уже открыто.</IA_Picker_Busy>
+	<!-- EN: Only the first {0} are shown. -->
+	<IA_Picker_Cut>Показаны только первые {0}.</IA_Picker_Cut>
+	<!-- EN: Desktop -->
+	<IA_Picker_Desktop>Рабочий стол</IA_Picker_Desktop>
+	<!-- EN: Documents -->
+	<IA_Picker_Documents>Документы</IA_Picker_Documents>
+	<!-- EN: Downloads -->
+	<IA_Picker_Downloads>Загрузки</IA_Picker_Downloads>
+	<!-- EN: Drives -->
+	<IA_Picker_Drives>Диски</IA_Picker_Drives>
+	<!-- EN: Nothing to choose here. -->
+	<IA_Picker_Empty>Здесь нечего выбирать.</IA_Picker_Empty>
+	<!-- EN: No PNG pictures here. -->
+	<IA_Picker_EmptyPictures>Здесь нет картинок PNG.</IA_Picker_EmptyPictures>
+	<!-- EN: Workshop exports -->
+	<IA_Picker_Exports>Экспорт мастерской</IA_Picker_Exports>
+	<!-- EN: Could not read this folder: {0} -->
+	<IA_Picker_Failed>Не удалось прочитать эту папку: {0}</IA_Picker_Failed>
+	<!-- EN: File size: {0} -->
+	<IA_Picker_FileSize>Размер файла: {0}</IA_Picker_FileSize>
+	<!-- EN: Files -->
+	<IA_Picker_Files>Файлы</IA_Picker_Files>
+	<!-- EN: Folders -->
+	<IA_Picker_Folders>Папки</IA_Picker_Folders>
+	<!-- EN: Go -->
+	<IA_Picker_Go>Перейти</IA_Picker_Go>
+	<!-- EN: Click files to choose several, Shift-click for a range. -->
+	<IA_Picker_HintMulti>Нажимайте файлы, чтобы выбрать несколько, Shift+щелчок для диапазона.</IA_Picker_HintMulti>
+	<!-- EN: Click a file to choose it, double-click to open it at once. -->
+	<IA_Picker_HintSingle>Нажмите файл, чтобы выбрать его, двойной щелчок откроет сразу.</IA_Picker_HintSingle>
+	<!-- EN: Home -->
+	<IA_Picker_Home>Дом</IA_Picker_Home>
+	<!-- EN: Workshop inbox -->
+	<IA_Picker_Inbox>Входящие мастерской</IA_Picker_Inbox>
+	<!-- EN: {0} KB -->
+	<IA_Picker_KB>{0} КБ</IA_Picker_KB>
+	<!-- EN: {0} MB -->
+	<IA_Picker_MB>{0} МБ</IA_Picker_MB>
+	<!-- EN: No access to this folder. -->
+	<IA_Picker_NoAccess>Нет доступа к этой папке.</IA_Picker_NoAccess>
+	<!-- EN: This folder does not exist. -->
+	<IA_Picker_NotFound>Такой папки не существует.</IA_Picker_NotFound>
+	<!-- EN: Open -->
+	<IA_Picker_Open>Открыть</IA_Picker_Open>
+	<!-- EN: Imported parts -->
+	<IA_Picker_PartsFolder>Импортированные детали</IA_Picker_PartsFolder>
+	<!-- EN: PNG pictures -->
+	<IA_Picker_PictureFiles>Картинки PNG</IA_Picker_PictureFiles>
+	<!-- EN: Picture: {0} x {1} pixels -->
+	<IA_Picker_PictureSize>Картинка: {0} x {1} пикселей</IA_Picker_PictureSize>
+	<!-- EN: Pictures -->
+	<IA_Picker_Pictures>Картинки</IA_Picker_Pictures>
+	<!-- EN: Places -->
+	<IA_Picker_Places>Места</IA_Picker_Places>
+	<!-- EN: Reading the folder... -->
+	<IA_Picker_Reading>Чтение папки…</IA_Picker_Reading>
+	<!-- EN: Refresh -->
+	<IA_Picker_Refresh>Обновить</IA_Picker_Refresh>
+	<!-- EN: Select all -->
+	<IA_Picker_SelectAll>Выбрать все</IA_Picker_SelectAll>
+	<!-- EN: Select none -->
+	<IA_Picker_SelectNone>Снять выбор</IA_Picker_SelectNone>
+	<!-- EN: {0} files chosen -->
+	<IA_Picker_Selected>Выбрано файлов: {0}</IA_Picker_Selected>
+	<!-- EN: Open the folder or file in the field (Enter). -->
+	<IA_Picker_Tip_Go>Открыть папку или файл в поле (Enter).</IA_Picker_Tip_Go>
+	<!-- EN: Use the chosen files (Enter). -->
+	<IA_Picker_Tip_Open>Использовать выбранные файлы (Enter).</IA_Picker_Tip_Open>
+	<!-- EN: Type or paste a folder or a file, then press Enter. -->
+	<IA_Picker_Tip_Path>Введите или вставьте папку или файл, затем нажмите Enter.</IA_Picker_Tip_Path>
+	<!-- EN: Read this folder again (F5). -->
+	<IA_Picker_Tip_Refresh>Прочитать эту папку снова (F5).</IA_Picker_Tip_Refresh>
+	<!-- EN: Go to the folder above (Backspace). -->
+	<IA_Picker_Tip_Up>Перейти в папку выше (Backspace).</IA_Picker_Tip_Up>
+	<!-- EN: No file window to be seen? Pick the file inside the game instead. -->
+	<IA_Picker_Tip_UseBrowser>Не видно файлового окна? Выберите файл вместо этого внутри игры.</IA_Picker_Tip_UseBrowser>
+	<!-- EN: Choose a file -->
+	<IA_Picker_TitleDefault>Выберите файл</IA_Picker_TitleDefault>
+	<!-- EN: Too large for a preview. -->
+	<IA_Picker_TooLarge>Слишком большая для предпросмотра.</IA_Picker_TooLarge>
+	<!-- EN: Not found: {0} -->
+	<IA_Picker_TypedNotFound>Не найдено: {0}</IA_Picker_TypedNotFound>
+	<!-- EN: This picture cannot be read. -->
+	<IA_Picker_Unreadable>Эту картинку нельзя прочитать.</IA_Picker_Unreadable>
+	<!-- EN: Up -->
+	<IA_Picker_Up>Вверх</IA_Picker_Up>
+	<!-- EN: Use the in-game browser -->
+	<IA_Picker_UseBrowser>Использовать внутриигровой браузер</IA_Picker_UseBrowser>
+	<!-- EN: Choose the file in the file window that opened. -->
+	<IA_Picker_WaitNative>Выберите файл в открывшемся файловом окне.</IA_Picker_WaitNative>
+	<!-- EN: Not a file of the right type: {0} -->
+	<IA_Picker_WrongType>Файл не того типа: {0}</IA_Picker_WrongType>
+	<!-- EN: {0} ({1}) -->
+	<IA_PieceLine>{0} ({1})</IA_PieceLine>
+	<!-- EN: Pieces: -->
+	<IA_PiecesHeader>Детали:</IA_PiecesHeader>
+	<!-- EN: Placement in the {0} view: -->
+	<IA_PlacementHeader>Размещение в виде {0}:</IA_PlacementHeader>
+	<!-- EN: Pieces {0} / {1} · Crafting {2} -->
+	<IA_Plan_Counter>Детали {0} / {1} · Ремесло {2}</IA_Plan_Counter>
+	<!-- EN: Protective pieces count toward the limit; each half of a pair is one piece. Ornaments, decorations and look-only copies are free.  {0}'s Crafting {1} allows {2} pieces on torso armor and {3} on headgear (Crafting 20: {4} and {5}). -->
+	<IA_Plan_CounterTip>Защитные детали учитываются в пределе; каждая половина пары — одна деталь. Украшения, декорации и копии только для внешнего вида бесплатны.  Ремесло {1} у {0} допускает {2} деталей на торсовую броню и {3} на головной убор (Ремесло 20: {4} и {5}).</IA_Plan_CounterTip>
+	<!-- EN: needs research -->
+	<IA_Plan_EraLocked>нужно исследование</IA_Plan_EraLocked>
+	<!-- EN: in use -->
+	<IA_Plan_InUse>используется</IA_Plan_InUse>
+	<!-- EN: incapable of Crafting -->
+	<IA_Plan_Incapable>не способен к Ремеслу</IA_Plan_Incapable>
+	<!-- EN: Remove a piece, or drag this one onto a piece to swap it. -->
+	<IA_Plan_LimitSwapHint>Уберите деталь или перетащите эту на деталь, чтобы заменить её.</IA_Plan_LimitSwapHint>
+	<!-- EN: Needs research: {0} -->
+	<IA_Plan_NeedsResearch>Требуется исследование: {0}</IA_Plan_NeedsResearch>
+	<!-- EN: no path -->
+	<IA_Plan_NoPath>нет пути</IA_Plan_NoPath>
+	<!-- EN: Plan armor -->
+	<IA_Plan_Option>Спланировать броню</IA_Plan_Option>
+	<!-- EN: up to {0} pieces, headgear {1} -->
+	<IA_Plan_OptionLimits>до {0} деталей, головной убор {1}</IA_Plan_OptionLimits>
+	<!-- EN: Piece limit reached: {0} / {1} (Crafting {2}) -->
+	<IA_Plan_PillLimit>Достигнут предел деталей: {0} / {1} (Ремесло {2})</IA_Plan_PillLimit>
+	<!-- EN: One piece left: added on one side only -->
+	<IA_Plan_PillOneSide>Осталась одна деталь: добавлена только на одну сторону</IA_Plan_PillOneSide>
+	<!-- EN: Too many pieces: {0} / {1} (Crafting {2}). Remove pieces first. -->
+	<IA_Plan_SaveOver>Слишком много деталей: {0} / {1} (Ремесло {2}). Сначала уберите детали.</IA_Plan_SaveOver>
+	<!-- EN: left / right -->
+	<IA_PosX>влево / вправо</IA_PosX>
+	<!-- EN: up / down -->
+	<IA_PosY>вверх / вниз</IA_PosY>
+	<!-- EN: Produce now (dev: free) -->
+	<IA_ProduceDev>Произвести сейчас (отладка: бесплатно)</IA_ProduceDev>
+	<!-- EN: {0} was produced for free (dev mode). -->
+	<IA_Produced>{0} произведено бесплатно (режим отладки).</IA_Produced>
+	<!-- EN: Protects: {0} (on the side where it sits). -->
+	<IA_ProtectsJob>Защищает: {0} (со стороны, где находится).</IA_ProtectsJob>
+	<!-- EN: Protects the body parts it really covers. -->
+	<IA_ProtectsZone>Защищает те части тела, которые действительно закрывает.</IA_ProtectsZone>
+	<!-- EN: Back to automatic -->
+	<IA_ResetView>Обратно к автоматическому</IA_ResetView>
+	<!-- EN: Select all -->
+	<IA_SelectAll>Выбрать все</IA_SelectAll>
+	<!-- EN: Select none -->
+	<IA_SelectNone>Снять выбор</IA_SelectNone>
+	<!-- EN: move left / right -->
+	<IA_ShiftX>двигать влево / вправо</IA_ShiftX>
+	<!-- EN: move up / down -->
+	<IA_ShiftY>двигать вверх / вниз</IA_ShiftY>
+	<!-- EN: Animal -->
+	<IA_SlotAnimal>Животное</IA_SlotAnimal>
+	<!-- EN: Headgear -->
+	<IA_SlotHelmet>Головной убор</IA_SlotHelmet>
+	<!-- EN: Torso -->
+	<IA_SlotTorso>Торс</IA_SlotTorso>
+	<!-- EN: Armor: sharp {0}, blunt {1}, heat {2} -->
+	<IA_StatArmor>Броня: колющая {0}, тупая {1}, тепловая {2}</IA_StatArmor>
+	<!-- EN: Covers: {0} -->
+	<IA_StatCovers>Закрывает: {0}</IA_StatCovers>
+	<!-- EN: From the design: {0} -->
+	<IA_StatFromDesign>Из конструкции: {0}</IA_StatFromDesign>
+	<!-- EN: From its parts: {0} -->
+	<IA_StatFromWeaponDesign>Из его деталей: {0}</IA_StatFromWeaponDesign>
+	<!-- EN: Hit points: {0}, value: {1} -->
+	<IA_StatHp>Очки прочности: {0}, стоимость: {1}</IA_StatHp>
+	<!-- EN: Insulation: cold {0}, heat {1} -->
+	<IA_StatInsulation>Теплоизоляция: холод {0}, тепло {1}</IA_StatInsulation>
+	<!-- EN: Weight: {0} kg (move speed {1}) -->
+	<IA_StatMass>Вес: {0} кг (скорость движения {1})</IA_StatMass>
+	<!-- EN: Ornaments: social impact +{0} -->
+	<IA_StatSocial>Украшения: социальное воздействие +{0}</IA_StatSocial>
+	<!-- EN: {0} {1} -->
+	<IA_StuffLabel>{0} {1}</IA_StuffLabel>
+	<!-- EN: tailor {0} -->
+	<IA_TailorRecipeLabel>сшить {0}</IA_TailorRecipeLabel>
+	<!-- EN: All -->
+	<IA_TierAll>Все</IA_TierAll>
+	<!-- EN: To back -->
+	<IA_ToBack>На задний план</IA_ToBack>
+	<!-- EN: To front -->
+	<IA_ToFront>На передний план</IA_ToFront>
+	<!-- EN: trim bottom -->
+	<IA_TrimBottom>обрезать снизу</IA_TrimBottom>
+	<!-- EN: trim left -->
+	<IA_TrimLeft>обрезать слева</IA_TrimLeft>
+	<!-- EN: trim right -->
+	<IA_TrimRight>обрезать справа</IA_TrimRight>
+	<!-- EN: trim top -->
+	<IA_TrimTop>обрезать сверху</IA_TrimTop>
+	<!-- EN: turn -->
+	<IA_Turn>поворот</IA_Turn>
+	<!-- EN: Adjust here -->
+	<IA_UI_AdjustHere>Настроить здесь</IA_UI_AdjustHere>
+	<!-- EN: Adjusted here -->
+	<IA_UI_Adjusted>Настроено здесь</IA_UI_Adjusted>
+	<!-- EN: All -->
+	<IA_UI_AllViewsAbbr>Все</IA_UI_AllViewsAbbr>
+	<!-- EN: Blueprints -->
+	<IA_UI_AnimalBlueprints>Чертежи</IA_UI_AnimalBlueprints>
+	<!-- EN: Look blueprints -->
+	<IA_UI_Armory>Чертежи образов</IA_UI_Armory>
+	<!-- EN: Bases -->
+	<IA_UI_Bases>Основы</IA_UI_Bases>
+	<!-- EN: Beard -->
+	<IA_UI_Beard>Борода</IA_UI_Beard>
+	<!-- EN: Brush size -->
+	<IA_UI_BrushSize>Размер кисти</IA_UI_BrushSize>
+	<!-- EN: Cl -->
+	<IA_UI_ClothAbbr>Од</IA_UI_ClothAbbr>
+	<!-- EN: Compare with worn gear -->
+	<IA_UI_Compare>Сравнить с надетым снаряжением</IA_UI_Compare>
+	<!-- EN: {0} wears nothing in this item's place. -->
+	<IA_UI_CompareNothing>{0} ничего не носит на месте этого изделия.</IA_UI_CompareNothing>
+	<!-- EN: Compared with what {0} wears there: {1} -->
+	<IA_UI_CompareWith>По сравнению с тем, что {0} носит там: {1}</IA_UI_CompareWith>
+	<!-- EN: Close the armory? The changes since your last save will be lost. -->
+	<IA_UI_ConfirmCloseUnsaved>Закрыть арсенал? Изменения после последнего сохранения будут потеряны.</IA_UI_ConfirmCloseUnsaved>
+	<!-- EN: Delete the blueprint "{0}"? This cannot be undone. -->
+	<IA_UI_ConfirmDeleteBlueprint>Удалить чертёж «{0}»? Это нельзя отменить.</IA_UI_ConfirmDeleteBlueprint>
+	<!-- EN: Holes -->
+	<IA_UI_CutHoles>Отверстия</IA_UI_CutHoles>
+	<!-- EN: This piece is cut on the stage in another view. -->
+	<IA_UI_CutNoStage>Эта деталь разрезается на сцене в другом виде.</IA_UI_CutNoStage>
+	<!-- EN: Slice -->
+	<IA_UI_CutSlice>Срез</IA_UI_CutSlice>
+	<!-- EN: Trim -->
+	<IA_UI_CutTrim>Обрезка</IA_UI_CutTrim>
+	<!-- EN: Delete -->
+	<IA_UI_DeleteBlueprint>Удалить</IA_UI_DeleteBlueprint>
+	<!-- EN: Edge line -->
+	<IA_UI_EdgeLine>Линия края</IA_UI_EdgeLine>
+	<!-- EN: Empty -->
+	<IA_UI_Empty>Пусто</IA_UI_Empty>
+	<!-- EN: Drag pieces onto the body. -->
+	<IA_UI_EmptyStage>Перетащите детали на тело.</IA_UI_EmptyStage>
+	<!-- EN: Eraser -->
+	<IA_UI_Eraser>Ластик</IA_UI_Eraser>
+	<!-- EN: Undo the eraser marks -->
+	<IA_UI_EraserClear>Отменить метки ластика</IA_UI_EraserClear>
+	<!-- EN: Erase -->
+	<IA_UI_EraserErase>Стереть</IA_UI_EraserErase>
+	<!-- EN: Restore -->
+	<IA_UI_EraserRestore>Восстановить</IA_UI_EraserRestore>
+	<!-- EN: Eraser size -->
+	<IA_UI_EraserSize>Размер ластика</IA_UI_EraserSize>
+	<!-- EN: Exact values -->
+	<IA_UI_Exact>Точные значения</IA_UI_Exact>
+	<!-- EN: Face shadow -->
+	<IA_UI_FaceShadow>Тень на лице</IA_UI_FaceShadow>
+	<!-- EN: Full -->
+	<IA_UI_FaceShadow_Full>Полная</IA_UI_FaceShadow_Full>
+	<!-- EN: Half -->
+	<IA_UI_FaceShadow_Half>Половина</IA_UI_FaceShadow_Half>
+	<!-- EN: Off -->
+	<IA_UI_FaceShadow_Off>Выкл</IA_UI_FaceShadow_Off>
+	<!-- EN: Favourite -->
+	<IA_UI_Favourite>Избранное</IA_UI_Favourite>
+	<!-- EN: Folder: {0} -->
+	<IA_UI_Folder>Папка: {0}</IA_UI_Folder>
+	<!-- EN: Follow front -->
+	<IA_UI_Follow>Следовать за передним видом</IA_UI_Follow>
+	<!-- EN: Follows front -->
+	<IA_UI_Follows>Следует за передним видом</IA_UI_Follows>
+	<!-- EN: Follows side -->
+	<IA_UI_FollowsSide>Следует за боковым видом</IA_UI_FollowsSide>
+	<!-- EN: Forge: {0} · {1} -->
+	<IA_UI_ForgeCost>Ковка: {0} · {1}</IA_UI_ForgeCost>
+	<!-- EN: Full look -->
+	<IA_UI_FullLook>Полный образ</IA_UI_FullLook>
+	<!-- EN: Full looks -->
+	<IA_UI_FullLooks>Полные образы</IA_UI_FullLooks>
+	<!-- EN: Px -->
+	<IA_UI_GamePixelsAbbr>Пкс</IA_UI_GamePixelsAbbr>
+	<!-- EN: Hair -->
+	<IA_UI_Hair>Волосы</IA_UI_Hair>
+	<!-- EN: Headgear only -->
+	<IA_UI_HeadOnly>Только головной убор</IA_UI_HeadOnly>
+	<!-- EN: Hole {0} -->
+	<IA_UI_HoleN>Отверстие {0}</IA_UI_HoleN>
+	<!-- EN: {0}: {1} -->
+	<IA_UI_ItemLine>{0}: {1}</IA_UI_ItemLine>
+	<!-- EN: Cmd -->
+	<IA_UI_Key_Cmd>Cmd</IA_UI_Key_Cmd>
+	<!-- EN: Ctrl -->
+	<IA_UI_Key_Ctrl>Ctrl</IA_UI_Key_Ctrl>
+	<!-- EN: Del -->
+	<IA_UI_Key_Del>Del</IA_UI_Key_Del>
+	<!-- EN: Esc -->
+	<IA_UI_Key_Esc>Esc</IA_UI_Key_Esc>
+	<!-- EN: PageDown -->
+	<IA_UI_Key_PageDown>PageDown</IA_UI_Key_PageDown>
+	<!-- EN: PageUp -->
+	<IA_UI_Key_PageUp>PageUp</IA_UI_Key_PageUp>
+	<!-- EN: Shift -->
+	<IA_UI_Key_Shift>Shift</IA_UI_Key_Shift>
+	<!-- EN: Armor -->
+	<IA_UI_KindArmor>Броня</IA_UI_KindArmor>
+	<!-- EN: Outfits -->
+	<IA_UI_KindOutfit>Наряды</IA_UI_KindOutfit>
+	<!-- EN: All views on -->
+	<IA_UI_LayerAllOn>Все виды включены</IA_UI_LayerAllOn>
+	<!-- EN: Left side -->
+	<IA_UI_Left>Левая сторона</IA_UI_Left>
+	<!-- EN: Placement follows the side view -->
+	<IA_UI_LeftHint>Размещение следует за боковым видом</IA_UI_LeftHint>
+	<!-- EN: Link -->
+	<IA_UI_Link>Связать</IA_UI_Link>
+	<!-- EN: Looks only -->
+	<IA_UI_LookOnly>Только внешний вид</IA_UI_LookOnly>
+	<!-- EN: Looks only - {0} view -->
+	<IA_UI_LookOnlyIn>Только внешний вид — вид {0}</IA_UI_LookOnlyIn>
+	<!-- EN: Blueprints -->
+	<IA_UI_Looks>Чертежи</IA_UI_Looks>
+	<!-- EN: Loot -->
+	<IA_UI_Loot>Добыча</IA_UI_Loot>
+	<!-- EN: Loot: off -->
+	<IA_UI_LootOff>Добыча: выключено</IA_UI_LootOff>
+	<!-- EN: Loot: on -->
+	<IA_UI_LootOn>Добыча: включено</IA_UI_LootOn>
+	<!-- EN: Lower body -->
+	<IA_UI_LowerBody>Нижняя половина тела</IA_UI_LowerBody>
+	<!-- EN: Snap -->
+	<IA_UI_MagnetAbbr>Прил</IA_UI_MagnetAbbr>
+	<!-- EN: Main -->
+	<IA_UI_Main>Главное</IA_UI_Main>
+	<!-- EN: My blueprints -->
+	<IA_UI_MyBlueprints>Мои чертежи</IA_UI_MyBlueprints>
+	<!-- EN: New folder... -->
+	<IA_UI_NewFolder>Новая папка…</IA_UI_NewFolder>
+	<!-- EN: Name of the new folder -->
+	<IA_UI_NewFolderTitle>Имя новой папки</IA_UI_NewFolderTitle>
+	<!-- EN: Nothing saved yet. Press Save in the workshop to keep a design here. -->
+	<IA_UI_NoBlueprints>Пока ничего не сохранено. Нажмите «Сохранить» в мастерской, чтобы сохранить здесь конструкцию.</IA_UI_NoBlueprints>
+	<!-- EN: No folder -->
+	<IA_UI_NoFolder>Без папки</IA_UI_NoFolder>
+	<!-- EN: Nothing found. -->
+	<IA_UI_NoTiles>Ничего не найдено.</IA_UI_NoTiles>
+	<!-- EN: Not drawn in the {0} view -->
+	<IA_UI_NotInView>Не рисуется в виде {0}</IA_UI_NotInView>
+	<!-- EN: Front order -->
+	<IA_UI_OrderFront>Порядок спереди</IA_UI_OrderFront>
+	<!-- EN: Own order -->
+	<IA_UI_OrderOwn>Собственный порядок</IA_UI_OrderOwn>
+	<!-- EN: Side order -->
+	<IA_UI_OrderSide>Порядок сбоку</IA_UI_OrderSide>
+	<!-- EN: Thickness -->
+	<IA_UI_OutlineThickness>Толщина</IA_UI_OutlineThickness>
+	<!-- EN: Pick a look. -->
+	<IA_UI_PickLook>Выберите образ.</IA_UI_PickLook>
+	<!-- EN: Pieces -->
+	<IA_UI_Pieces>Детали</IA_UI_Pieces>
+	<!-- EN: Side view follows the front -->
+	<IA_UI_PillFollow>Боковой вид следует за передним</IA_UI_PillFollow>
+	<!-- EN: Own layer order for this view -->
+	<IA_UI_PillOwnOrder>Собственный порядок слоёв для этого вида</IA_UI_PillOwnOrder>
+	<!-- EN: Pairs land on both sides -->
+	<IA_UI_PillPair>Парные детали ложатся на обе стороны</IA_UI_PillPair>
+	<!-- EN: Shown on the back -->
+	<IA_UI_PillShownBack>Показан сзади</IA_UI_PillShownBack>
+	<!-- EN: Shown on the front -->
+	<IA_UI_PillShownFront>Показан спереди</IA_UI_PillShownFront>
+	<!-- EN: Shown on the left side -->
+	<IA_UI_PillShownLeft>Показан на левой стороне</IA_UI_PillShownLeft>
+	<!-- EN: Shown on the side -->
+	<IA_UI_PillShownSide>Показан сбоку</IA_UI_PillShownSide>
+	<!-- EN: Snaps near its spot. Alt = free -->
+	<IA_UI_PillSnap>Прилипает у своего места. Alt = свободно</IA_UI_PillSnap>
+	<!-- EN: Could not save the blueprint ({0}) -->
+	<IA_UI_Pill_BlueprintFailed>Не удалось сохранить чертёж ({0})</IA_UI_Pill_BlueprintFailed>
+	<!-- EN: Blueprint saved: {0} -->
+	<IA_UI_Pill_BlueprintSaved>Чертёж сохранён: {0}</IA_UI_Pill_BlueprintSaved>
+	<!-- EN: Blueprint updated: {0} -->
+	<IA_UI_Pill_BlueprintUpdated>Чертёж обновлён: {0}</IA_UI_Pill_BlueprintUpdated>
+	<!-- EN: {0} piece(s) of this blueprint were not found (their mod is not loaded). Saving it again leaves them out for good. -->
+	<IA_UI_Pill_MissingPieces>Деталей этого чертежа не найдено: {0} (их мод не загружен). Повторное сохранение навсегда исключит их.</IA_UI_Pill_MissingPieces>
+	<!-- EN: Mid -->
+	<IA_UI_PivotCentreAbbr>Сер</IA_UI_PivotCentreAbbr>
+	<!-- EN: 1st -->
+	<IA_UI_PivotFirstAbbr>1-я</IA_UI_PivotFirstAbbr>
+	<!-- EN: Fine -->
+	<IA_UI_PreciseAbbr>Точ</IA_UI_PreciseAbbr>
+	<!-- EN: Preview on -->
+	<IA_UI_PreviewOn>Предпросмотр включён</IA_UI_PreviewOn>
+	<!-- EN: Ready-made -->
+	<IA_UI_ReadyMade>Готовые</IA_UI_ReadyMade>
+	<!-- EN: Redo -->
+	<IA_UI_Redo>Повторить</IA_UI_Redo>
+	<!-- EN: Remove other side -->
+	<IA_UI_RemoveOtherSide>Удалить другую сторону</IA_UI_RemoveOtherSide>
+	<!-- EN: Right side -->
+	<IA_UI_Right>Правая сторона</IA_UI_Right>
+	<!-- EN: Hair -->
+	<IA_UI_SampleHairAbbr>Волосы</IA_UI_SampleHairAbbr>
+	<!-- EN: Save -->
+	<IA_UI_SaveBlueprint>Сохранить</IA_UI_SaveBlueprint>
+	<!-- EN: All -->
+	<IA_UI_SelectAllAbbr>Все</IA_UI_SelectAllAbbr>
+	<!-- EN: None -->
+	<IA_UI_SelectNoneAbbr>Нет</IA_UI_SelectNoneAbbr>
+	<!-- EN: Slice away -->
+	<IA_UI_SliceAway>Отрезать срезом</IA_UI_SliceAway>
+	<!-- EN: Lasso -->
+	<IA_UI_SliceLasso>Лассо</IA_UI_SliceLasso>
+	<!-- EN: Line -->
+	<IA_UI_SliceLine>Линия</IA_UI_SliceLine>
+	<!-- EN: Slice {0} -->
+	<IA_UI_SliceN>Срез {0}</IA_UI_SliceN>
+	<!-- EN: Sort: {0} -->
+	<IA_UI_Sort>Сортировка: {0}</IA_UI_Sort>
+	<!-- EN: Era -->
+	<IA_UI_SortEra>Эпоха</IA_UI_SortEra>
+	<!-- EN: Name -->
+	<IA_UI_SortName>Имя</IA_UI_SortName>
+	<!-- EN: Newest -->
+	<IA_UI_SortNewest>Сначала новые</IA_UI_SortNewest>
+	<!-- EN: My blueprint -->
+	<IA_UI_SourceMine>Мой чертёж</IA_UI_SourceMine>
+	<!-- EN: Ready-made -->
+	<IA_UI_SourceReady>Готовый</IA_UI_SourceReady>
+	<!-- EN: Click a piece to select it (Shift adds more). Drag to move, corners to resize, edges to stretch, the knob to turn (Shift: 15° steps). Mouse wheel resizes, Shift + wheel turns, arrow keys nudge. Double-click the body to show its pieces. Ctrl + wheel zooms, middle drag moves the view. -->
+	<IA_UI_StageHint>Нажмите деталь, чтобы выбрать её (Shift добавляет). Перетаскивайте для перемещения, углы для размера, края для растяжения, ручку для поворота (Shift: шаги по 15°). Колесо мыши меняет размер, Shift + колесо поворачивает, клавиши-стрелки сдвигают. Двойной щелчок по телу покажет его детали. Ctrl + колесо увеличивает, средняя кнопка мыши двигает вид.</IA_UI_StageHint>
+	<!-- EN: Bl -->
+	<IA_UI_StatAbbr_Blunt>Туп</IA_UI_StatAbbr_Blunt>
+	<!-- EN: Co -->
+	<IA_UI_StatAbbr_Cold>Хол</IA_UI_StatAbbr_Cold>
+	<!-- EN: He -->
+	<IA_UI_StatAbbr_Heat>Теп</IA_UI_StatAbbr_Heat>
+	<!-- EN: Ht -->
+	<IA_UI_StatAbbr_HeatIns>Теп</IA_UI_StatAbbr_HeatIns>
+	<!-- EN: HP -->
+	<IA_UI_StatAbbr_HitPoints>ОЗ</IA_UI_StatAbbr_HitPoints>
+	<!-- EN: Mv -->
+	<IA_UI_StatAbbr_MoveSpeed>Ск</IA_UI_StatAbbr_MoveSpeed>
+	<!-- EN: Sh -->
+	<IA_UI_StatAbbr_Sharp>Кол</IA_UI_StatAbbr_Sharp>
+	<!-- EN: So -->
+	<IA_UI_StatAbbr_Social>Соц</IA_UI_StatAbbr_Social>
+	<!-- EN: kg -->
+	<IA_UI_StatAbbr_Weight>кг</IA_UI_StatAbbr_Weight>
+	<!-- EN: Swap -->
+	<IA_UI_SwapAbbr>Зам</IA_UI_SwapAbbr>
+	<!-- EN: {0} ({1}) -->
+	<IA_UI_TipKey>{0} ({1})</IA_UI_TipKey>
+	<!-- EN: All views: the layer buttons move the piece in every view -->
+	<IA_UI_Tip_AllViews>Все виды: кнопки слоёв двигают деталь во всех видах</IA_UI_Tip_AllViews>
+	<!-- EN: Already a pair; unlink first -->
+	<IA_UI_Tip_AlreadyPair>Уже пара; сначала разъедините</IA_UI_Tip_AlreadyPair>
+	<!-- EN: Your saved animal armors. Loading one shows it on the animal it was made for. -->
+	<IA_UI_Tip_AnimalBlueprints>Ваша сохранённая броня для животных. Загрузка покажет её на животном, для которого она сделана.</IA_UI_Tip_AnimalBlueprints>
+	<!-- EN: Like the side view -->
+	<IA_UI_Tip_AutoLeft>Как боковой вид</IA_UI_Tip_AutoLeft>
+	<!-- EN: Holds the beard: the beard is hidden. -->
+	<IA_UI_Tip_BeardHold>Удерживает бороду: борода скрывается.</IA_UI_Tip_BeardHold>
+	<!-- EN: Auto: hidden when a piece covers the mouth or chin. -->
+	<IA_UI_Tip_BeardRow>Авто: скрывается, когда деталь закрывает рот или подбородок.</IA_UI_Tip_BeardRow>
+	<!-- EN: Double-click: use it -->
+	<IA_UI_Tip_Card>Двойной щелчок: использовать</IA_UI_Tip_Card>
+	<!-- EN: Close -->
+	<IA_UI_Tip_CloseMenu>Закрыть</IA_UI_Tip_CloseMenu>
+	<!-- EN: Colour -->
+	<IA_UI_Tip_Colour>Цвет</IA_UI_Tip_Colour>
+	<!-- EN: Shows how this item differs from what {0} wears in its place (green = better, red = worse). -->
+	<IA_UI_Tip_Compare>Показывает, чем это изделие отличается от того, что {0} носит на его месте (зелёный = лучше, красный = хуже).</IA_UI_Tip_Compare>
+	<!-- EN: Duplicate -->
+	<IA_UI_Tip_Copy>Дублировать</IA_UI_Tip_Copy>
+	<!-- EN: Cut: trim, slice, holes -->
+	<IA_UI_Tip_Cut>Срез: обрезка, срез, отверстия</IA_UI_Tip_Cut>
+	<!-- EN: Pick a brush and drag over the piece to cut holes through it (what is below shows through). A click cuts one hole. Drag a hole's dot to move it, Shift + wheel turns it. -->
+	<IA_UI_Tip_CutHoles>Выберите кисть и проведите по детали, чтобы вырезать в ней отверстия (видно то, что ниже). Щелчок вырезает одно отверстие. Перетаскивайте точку отверстия, чтобы двигать его, Shift + колесо поворачивает его.</IA_UI_Tip_CutHoles>
+	<!-- EN: Select a part of the piece on the stage, then slice it away. Close Cut to move the piece again. -->
+	<IA_UI_Tip_CutSlice>Выберите часть детали на сцене, затем отрежьте её срезом. Закройте раздел «Срез», чтобы снова двигать деталь.</IA_UI_Tip_CutSlice>
+	<!-- EN: Drag the edge bars on the piece to trim it. -->
+	<IA_UI_Tip_CutTrim>Перетаскивайте краевые планки на детали, чтобы обрезать её.</IA_UI_Tip_CutTrim>
+	<!-- EN: Delete -->
+	<IA_UI_Tip_Delete>Удалить</IA_UI_Tip_Delete>
+	<!-- EN: Delete this blueprint file (asks first) -->
+	<IA_UI_Tip_DeleteBlueprint>Удалить этот файл чертежа (сперва спросит)</IA_UI_Tip_DeleteBlueprint>
+	<!-- EN: The cut edge gets the piece's outline. -->
+	<IA_UI_Tip_EdgeLine>Край среза получает контур детали.</IA_UI_Tip_EdgeLine>
+	<!-- EN: Empty this item (Undo brings it back) -->
+	<IA_UI_Tip_Empty>Очистить это изделие (Отменить вернёт)</IA_UI_Tip_Empty>
+	<!-- EN: Start with an empty torso and headgear (Undo brings the old ones back) -->
+	<IA_UI_Tip_EmptyOutfit>Начать с пустого торса и головного убора (Отменить вернёт старые)</IA_UI_Tip_EmptyOutfit>
+	<!-- EN: Era: {0} (click to choose) -->
+	<IA_UI_Tip_Era>Эпоха: {0} (нажмите, чтобы выбрать)</IA_UI_Tip_Era>
+	<!-- EN: Brush over the piece to remove its outline there. -->
+	<IA_UI_Tip_Eraser>Проведите кистью по детали, чтобы убрать там её контур.</IA_UI_Tip_Eraser>
+	<!-- EN: Brush over the piece to bring its outline back there. -->
+	<IA_UI_Tip_EraserRestore>Проведите кистью по детали, чтобы вернуть там её контур.</IA_UI_Tip_EraserRestore>
+	<!-- EN: Darkens the face under the headgear edge, fading downward. Full is darker than Half. -->
+	<IA_UI_Tip_FaceShadow>Затемняет лицо под краем головного убора, ослабевая книзу. Полная темнее половинной.</IA_UI_Tip_FaceShadow>
+	<!-- EN: Star it: starred blueprints come first -->
+	<IA_UI_Tip_Favourite>Отметить звездой: отмеченные чертежи идут первыми</IA_UI_Tip_Favourite>
+	<!-- EN: Show only starred blueprints -->
+	<IA_UI_Tip_FavouritesOnly>Показывать только отмеченные чертежи</IA_UI_Tip_FavouritesOnly>
+	<!-- EN: Put this blueprint into one of your folders -->
+	<IA_UI_Tip_Folder>Поместить этот чертёж в одну из ваших папок</IA_UI_Tip_Folder>
+	<!-- EN: What a forge or tailor bill of this item takes: every piece in its own material and amount, the work by piece, size, cuts and how hard each material is to work. -->
+	<IA_UI_Tip_ForgeCost>Что требует заказ на ковку или пошив этого изделия: каждая деталь в своём материале и количестве, работа по деталям, размеру, срезам и тому, насколько трудно обрабатывается каждый материал.</IA_UI_Tip_ForgeCost>
+	<!-- EN: Ready-made torso and headgear that belong together -->
+	<IA_UI_Tip_FullLooks>Готовые торс и головной убор, которые принадлежат друг другу</IA_UI_Tip_FullLooks>
+	<!-- EN: Game pixels: show the item exactly as sharp as the game draws it, with a pixel grid when you zoom in. -->
+	<IA_UI_Tip_GamePixels>Игровые пиксели: показывать изделие ровно таким чётким, каким его рисует игра, с пиксельной сеткой при увеличении.</IA_UI_Tip_GamePixels>
+	<!-- EN: Holds the hair: hair under and above this piece is cut away. -->
+	<IA_UI_Tip_HairHold>Удерживает волосы: волосы под этой деталью и над ней срезаются.</IA_UI_Tip_HairHold>
+	<!-- EN: Auto: hair is cut under the pieces that hold it; a closed helmet hides it. Shown: all hair, never cut. Hidden: no hair. -->
+	<IA_UI_Tip_HairRow>Авто: волосы срезаются под деталями, которые их удерживают; закрытый шлем их скрывает. Показаны: все волосы, никогда не срезаются. Скрыты: волос нет.</IA_UI_Tip_HairRow>
+	<!-- EN: Use only the headgear of this look; the torso stays -->
+	<IA_UI_Tip_HeadOnly>Использовать только головной убор этого образа; торс останется</IA_UI_Tip_HeadOnly>
+	<!-- EN: Armor: plates, mail and other protective gear -->
+	<IA_UI_Tip_KindArmor>Броня: пластины, кольчуга и другое защитное снаряжение</IA_UI_Tip_KindArmor>
+	<!-- EN: Outfits: clothes only -->
+	<IA_UI_Tip_KindOutfit>Наряды: только одежда</IA_UI_Tip_KindOutfit>
+	<!-- EN: Turn in all views (Shift: 15° steps) -->
+	<IA_UI_Tip_KnobAll>Поворачивать во всех видах (Shift: шаги по 15°)</IA_UI_Tip_KnobAll>
+	<!-- EN: Turn in this view only (Shift: 15° steps) -->
+	<IA_UI_Tip_KnobThis>Поворачивать только в этом виде (Shift: шаги по 15°)</IA_UI_Tip_KnobThis>
+	<!-- EN: Layer order -->
+	<IA_UI_Tip_Layer>Порядок слоёв</IA_UI_Tip_Layer>
+	<!-- EN: Link two pieces of the same kind as a mirrored pair (the second follows the first) -->
+	<IA_UI_Tip_Link>Связать две детали одного вида как зеркальную пару (вторая следует за первой)</IA_UI_Tip_Link>
+	<!-- EN: Copy for looks only (this view, no stats) -->
+	<IA_UI_Tip_LookOnlyCopy>Копия только для образов (этот вид, без характеристик)</IA_UI_Tip_LookOnlyCopy>
+	<!-- EN: Look blueprints: your saved blueprints and the ready-made looks. Your design stays until you use one. -->
+	<IA_UI_Tip_Looks>Чертежи образов: ваши сохранённые чертежи и готовые образы. Ваша конструкция останется, пока вы не выберете один.</IA_UI_Tip_Looks>
+	<!-- EN: May appear as loot in the world (quest rewards, stashes, ruins). Off by default. -->
+	<IA_UI_Tip_Loot>Может появляться как добыча в мире (награды за задания, тайники, руины). По умолчанию выключено.</IA_UI_Tip_Loot>
+	<!-- EN: Snap to spots. Hold Alt to place freely -->
+	<IA_UI_Tip_Magnet>Прилипать к местам. Удерживайте Alt для свободного размещения</IA_UI_Tip_Magnet>
+	<!-- EN: Material -->
+	<IA_UI_Tip_Material>Материал</IA_UI_Tip_Material>
+	<!-- EN: Mirror and pairs -->
+	<IA_UI_Tip_Mirror>Зеркало и пары</IA_UI_Tip_Mirror>
+	<!-- EN: The other side is not drawn in a side view -->
+	<IA_UI_Tip_NoMirrorSide>Другая сторона не рисуется в боковом виде</IA_UI_Tip_NoMirrorSide>
+	<!-- EN: This piece has no settings. -->
+	<IA_UI_Tip_NoShape>У этой детали нет настроек.</IA_UI_Tip_NoShape>
+	<!-- EN: No other piece fits this spot. -->
+	<IA_UI_Tip_NoSwap>Ни одна другая деталь не подходит сюда.</IA_UI_Tip_NoSwap>
+	<!-- EN: Layer order like the {0} view. Reorder here to give this view its own. -->
+	<IA_UI_Tip_OrderFollows>Порядок слоёв как в виде {0}. Измените порядок здесь, чтобы дать этому виду собственный.</IA_UI_Tip_OrderFollows>
+	<!-- EN: This view has its own layer order (the {0} view does not change it). -->
+	<IA_UI_Tip_OrderOwn>У этого вида собственный порядок слоёв (вид {0} его не меняет).</IA_UI_Tip_OrderOwn>
+	<!-- EN: Follow again -->
+	<IA_UI_Tip_OrderReset>Снова следовать</IA_UI_Tip_OrderReset>
+	<!-- EN: Outline: thickness and eraser -->
+	<IA_UI_Tip_Outline>Контур: толщина и ластик</IA_UI_Tip_Outline>
+	<!-- EN: Linked pair: both sides change together (the side view is set per side) -->
+	<IA_UI_Tip_Pair>Связанная пара: обе стороны меняются вместе (боковой вид задаётся для каждой стороны отдельно)</IA_UI_Tip_Pair>
+	<!-- EN: Precise: every move, turn and resize goes 4 times slower and nothing snaps. Hold Ctrl for the same during one drag. Arrow keys move by one game pixel (Shift: 5). -->
+	<IA_UI_Tip_Precise>Точный режим: каждое перемещение, поворот и изменение размера идут в 4 раза медленнее, ничего не прилипает. Удерживайте Ctrl для того же при одном перетаскивании. Клавиши-стрелки двигают на игровой пиксель (Shift: 5).</IA_UI_Tip_Precise>
+	<!-- EN: Show or hide the hair in the editor: the pawn's own hair, or a sample hair on the standard bodies. The headgear cuts or hides it the same way as in the game. Only the preview changes. -->
+	<IA_UI_Tip_PreviewHair>Показать или скрыть волосы в редакторе: собственные волосы пешки или образцовые волосы на стандартных телах. Головной убор срезает или скрывает их так же, как в игре. Меняется только предпросмотр.</IA_UI_Tip_PreviewHair>
+	<!-- EN: Remove the mirrored half and keep this side -->
+	<IA_UI_Tip_RemoveOtherSide>Удалить зеркальную половину и оставить эту сторону</IA_UI_Tip_RemoveOtherSide>
+	<!-- EN: Rename -->
+	<IA_UI_Tip_Rename>Переименовать</IA_UI_Tip_Rename>
+	<!-- EN: Drag to change the layer order -->
+	<IA_UI_Tip_Reorder>Перетаскивайте, чтобы изменить порядок слоёв</IA_UI_Tip_Reorder>
+	<!-- EN: Save this {0} as a blueprint. It shows in Blueprints under My blueprints. -->
+	<IA_UI_Tip_SaveBlueprint>Сохранить этот {0} как чертёж. Он появится в чертежах в разделе «Мои чертежи».</IA_UI_Tip_SaveBlueprint>
+	<!-- EN: Save as a new blueprint (a copy) -->
+	<IA_UI_Tip_SaveBlueprintNew>Сохранить как новый чертёж (копию)</IA_UI_Tip_SaveBlueprintNew>
+	<!-- EN: Save the changes to the blueprint "{0}" -->
+	<IA_UI_Tip_SaveBlueprintUpdate>Сохранить изменения в чертёж «{0}»</IA_UI_Tip_SaveBlueprintUpdate>
+	<!-- EN: The blueprint folder in RimWorld's Config folder was not found, so blueprints cannot be saved. -->
+	<IA_UI_Tip_SaveNoFolder>Папка чертежей в папке Config RimWorld не найдена, поэтому чертежи нельзя сохранить.</IA_UI_Tip_SaveNoFolder>
+	<!-- EN: Add pieces first, then save. -->
+	<IA_UI_Tip_SaveNothing>Сначала добавьте детали, потом сохраняйте.</IA_UI_Tip_SaveNothing>
+	<!-- EN: Search -->
+	<IA_UI_Tip_Search>Поиск</IA_UI_Tip_Search>
+	<!-- EN: Close search -->
+	<IA_UI_Tip_SearchClose>Закрыть поиск</IA_UI_Tip_SearchClose>
+	<!-- EN: Shape settings -->
+	<IA_UI_Tip_Shape>Настройки формы</IA_UI_Tip_Shape>
+	<!-- EN: Size and position -->
+	<IA_UI_Tip_Size>Размер и положение</IA_UI_Tip_Size>
+	<!-- EN: Draw around the part you want to cut off. -->
+	<IA_UI_Tip_SliceLasso>Обведите часть, которую хотите отрезать.</IA_UI_Tip_SliceLasso>
+	<!-- EN: Drag a line across the piece. The half away from its middle is selected; click the other half to switch. -->
+	<IA_UI_Tip_SliceLine>Проведите линию поперёк детали. Выбирается половина дальше от её середины; нажмите другую половину, чтобы переключить.</IA_UI_Tip_SliceLine>
+	<!-- EN: Armor for one of your tame animals. Select the animal before opening the armory, or pick one here. -->
+	<IA_UI_Tip_SlotAnimal>Броня для одного из ваших приручённых животных. Выберите животное перед открытием арсенала или выберите здесь.</IA_UI_Tip_SlotAnimal>
+	<!-- EN: {0} blueprints: yours and the ready-made ones -->
+	<IA_UI_Tip_SlotBlueprints>Чертежи {0}: ваши и готовые</IA_UI_Tip_SlotBlueprints>
+	<!-- EN: How your blueprints are ordered (starred ones always first) -->
+	<IA_UI_Tip_Sort>Как упорядочены ваши чертежи (отмеченные всегда первыми)</IA_UI_Tip_Sort>
+	<!-- EN: Swap for another piece -->
+	<IA_UI_Tip_Swap>Заменить другой деталью</IA_UI_Tip_Swap>
+	<!-- EN: Use only the torso of this look; the headgear stays -->
+	<IA_UI_Tip_TorsoOnly>Использовать только торс этого образа; головной убор останется</IA_UI_Tip_TorsoOnly>
+	<!-- EN: Turns the piece in every view the same way (the back mirrored) -->
+	<IA_UI_Tip_TurnAll>Поворачивает деталь одинаково во всех видах (сзади зеркально)</IA_UI_Tip_TurnAll>
+	<!-- EN: Several selected pieces turn together with one knob. Mid: around the middle of the selection. 1st: around the piece you selected first. -->
+	<IA_UI_Tip_TurnAround>Несколько выбранных деталей поворачиваются вместе одной ручкой. Середина: вокруг центра выбора. 1-я: вокруг детали, выбранной первой.</IA_UI_Tip_TurnAround>
+	<!-- EN: Take back this piece's turns in every view -->
+	<IA_UI_Tip_TurnReset>Отменить повороты этой детали во всех видах</IA_UI_Tip_TurnReset>
+	<!-- EN: Turning pieces. All: every view turns the same way (the back mirrored). One: only the view you see turns, the other views stay as they are. -->
+	<IA_UI_Tip_TurnScope>Поворот деталей. Все: каждый вид поворачивается одинаково (сзади зеркально). Один: поворачивается только видимый вид, остальные остаются как есть.</IA_UI_Tip_TurnScope>
+	<!-- EN: Turns the piece only in this view; the other views stay as they are -->
+	<IA_UI_Tip_TurnThis>Поворачивает деталь только в этом виде; остальные виды остаются как есть</IA_UI_Tip_TurnThis>
+	<!-- EN: Make both sides independent pieces -->
+	<IA_UI_Tip_Unlink>Сделать обе стороны независимыми деталями</IA_UI_Tip_Unlink>
+	<!-- EN: Load it into the workshop's {0}; the other item stays. Undo brings back the old design. -->
+	<IA_UI_Tip_UseBlueprint>Загрузить его в {0} мастерской; другое изделие останется. Отменить вернёт прежнюю конструкцию.</IA_UI_Tip_UseBlueprint>
+	<!-- EN: Put this look on the pawn. Undo brings back the old design. -->
+	<IA_UI_Tip_UseLook>Надеть этот образ на пешку. Отменить вернёт прежнюю конструкцию.</IA_UI_Tip_UseLook>
+	<!-- EN: Front, sides and back -->
+	<IA_UI_Tip_Views>Спереди, сбоку и сзади</IA_UI_Tip_Views>
+	<!-- EN: Back to the workshop, nothing changed (Esc) -->
+	<IA_UI_Tip_Workshop>Обратно в мастерскую, ничего не изменено (Esc)</IA_UI_Tip_Workshop>
+	<!-- EN: Fit: back to 100 %. Middle drag (or right drag on empty space) moves the view. -->
+	<IA_UI_Tip_ZoomFit>Вписать: обратно к 100%. Средняя кнопка мыши (или правая на пустом месте) двигает вид.</IA_UI_Tip_ZoomFit>
+	<!-- EN: Zoom in (Ctrl + mouse wheel) -->
+	<IA_UI_Tip_ZoomIn>Приблизить (Ctrl + колесо мыши)</IA_UI_Tip_ZoomIn>
+	<!-- EN: Zoom out (Ctrl + mouse wheel) -->
+	<IA_UI_Tip_ZoomOut>Отдалить (Ctrl + колесо мыши)</IA_UI_Tip_ZoomOut>
+	<!-- EN: Blueprint loaded -->
+	<IA_UI_Toast_BlueprintLoaded>Чертёж загружен</IA_UI_Toast_BlueprintLoaded>
+	<!-- EN: Emptied -->
+	<IA_UI_Toast_Emptied>Очищено</IA_UI_Toast_Emptied>
+	<!-- EN: Look loaded -->
+	<IA_UI_Toast_LookLoaded>Образ загружен</IA_UI_Toast_LookLoaded>
+	<!-- EN: Order reset -->
+	<IA_UI_Toast_OrderReset>Порядок сброшен</IA_UI_Toast_OrderReset>
+	<!-- EN: Removed -->
+	<IA_UI_Toast_Removed>Удалено</IA_UI_Toast_Removed>
+	<!-- EN: Swapped -->
+	<IA_UI_Toast_Swapped>Заменено</IA_UI_Toast_Swapped>
+	<!-- EN: Window too small. Lower the UI scale. -->
+	<IA_UI_TooSmall>Окно слишком маленькое. Уменьшите масштаб интерфейса.</IA_UI_TooSmall>
+	<!-- EN: Be -->
+	<IA_UI_ToolAbbr_Beard>Бор</IA_UI_ToolAbbr_Beard>
+	<!-- EN: Co -->
+	<IA_UI_ToolAbbr_Colour>Цв</IA_UI_ToolAbbr_Colour>
+	<!-- EN: Cu -->
+	<IA_UI_ToolAbbr_Cut>Сре</IA_UI_ToolAbbr_Cut>
+	<!-- EN: Ha -->
+	<IA_UI_ToolAbbr_Hair>Волос</IA_UI_ToolAbbr_Hair>
+	<!-- EN: La -->
+	<IA_UI_ToolAbbr_Layer>Сло</IA_UI_ToolAbbr_Layer>
+	<!-- EN: Ma -->
+	<IA_UI_ToolAbbr_Material>Мат</IA_UI_ToolAbbr_Material>
+	<!-- EN: Mi -->
+	<IA_UI_ToolAbbr_Mirror>Зер</IA_UI_ToolAbbr_Mirror>
+	<!-- EN: Ol -->
+	<IA_UI_ToolAbbr_Outline>Кон</IA_UI_ToolAbbr_Outline>
+	<!-- EN: Sh -->
+	<IA_UI_ToolAbbr_Shape>Фор</IA_UI_ToolAbbr_Shape>
+	<!-- EN: Si -->
+	<IA_UI_ToolAbbr_Size>Раз</IA_UI_ToolAbbr_Size>
+	<!-- EN: Sw -->
+	<IA_UI_ToolAbbr_Swap>Зам</IA_UI_ToolAbbr_Swap>
+	<!-- EN: Vi -->
+	<IA_UI_ToolAbbr_Views>Вид</IA_UI_ToolAbbr_Views>
+	<!-- EN: Colour -->
+	<IA_UI_Tool_Colour>Цвет</IA_UI_Tool_Colour>
+	<!-- EN: Cut -->
+	<IA_UI_Tool_Cut>Срез</IA_UI_Tool_Cut>
+	<!-- EN: Layer -->
+	<IA_UI_Tool_Layer>Слой</IA_UI_Tool_Layer>
+	<!-- EN: Material -->
+	<IA_UI_Tool_Material>Материал</IA_UI_Tool_Material>
+	<!-- EN: Mirror -->
+	<IA_UI_Tool_Mirror>Зеркало</IA_UI_Tool_Mirror>
+	<!-- EN: Outline -->
+	<IA_UI_Tool_Outline>Контур</IA_UI_Tool_Outline>
+	<!-- EN: Shape -->
+	<IA_UI_Tool_Shape>Форма</IA_UI_Tool_Shape>
+	<!-- EN: Size -->
+	<IA_UI_Tool_Size>Размер</IA_UI_Tool_Size>
+	<!-- EN: Swap -->
+	<IA_UI_Tool_Swap>Заменить</IA_UI_Tool_Swap>
+	<!-- EN: Views -->
+	<IA_UI_Tool_Views>Виды</IA_UI_Tool_Views>
+	<!-- EN: Torso only -->
+	<IA_UI_TorsoOnly>Только торс</IA_UI_TorsoOnly>
+	<!-- EN: Trim -->
+	<IA_UI_Trim>Обрезка</IA_UI_Trim>
+	<!-- EN: All views -->
+	<IA_UI_TurnAll>Все виды</IA_UI_TurnAll>
+	<!-- EN: All -->
+	<IA_UI_TurnScopeAllAbbr>Все</IA_UI_TurnScopeAllAbbr>
+	<!-- EN: One -->
+	<IA_UI_TurnScopeOneAbbr>Один</IA_UI_TurnScopeOneAbbr>
+	<!-- EN: This view -->
+	<IA_UI_TurnThis>Этот вид</IA_UI_TurnThis>
+	<!-- EN: Turn: this view only -->
+	<IA_UI_TurnThisOn>Поворот: только этот вид</IA_UI_TurnThisOn>
+	<!-- EN: Undo -->
+	<IA_UI_Undo>Отменить</IA_UI_Undo>
+	<!-- EN: Unlink -->
+	<IA_UI_Unlink>Разъединить</IA_UI_Unlink>
+	<!-- EN: Use this blueprint -->
+	<IA_UI_UseBlueprint>Использовать этот чертёж</IA_UI_UseBlueprint>
+	<!-- EN: Use this look -->
+	<IA_UI_UseLook>Использовать этот образ</IA_UI_UseLook>
+	<!-- EN: Workshop -->
+	<IA_UI_Workshop>Мастерская</IA_UI_Workshop>
+	<!-- EN: Worn as -->
+	<IA_UI_WornAs>Носится как</IA_UI_WornAs>
+	<!-- EN: Extras (spikes, ornaments, tech and straps) -->
+	<IA_UI_ZoneTipHead_Extras>Дополнительно (шипы, украшения, технологии и ремни)</IA_UI_ZoneTipHead_Extras>
+	<!-- EN: Neck (aventails) -->
+	<IA_UI_ZoneTipHead_Neck>Шея (бармицы)</IA_UI_ZoneTipHead_Neck>
+	<!-- EN: All pieces -->
+	<IA_UI_ZoneTip_All>Все детали</IA_UI_ZoneTip_All>
+	<!-- EN: Back (capes and back pieces) -->
+	<IA_UI_ZoneTip_Back>Спина (накидки и детали спины)</IA_UI_ZoneTip_Back>
+	<!-- EN: Body (base forms and clothing) -->
+	<IA_UI_ZoneTip_Body>Тело (базовые формы и одежда)</IA_UI_ZoneTip_Body>
+	<!-- EN: Chest (plates) -->
+	<IA_UI_ZoneTip_Chest>Грудь (пластины)</IA_UI_ZoneTip_Chest>
+	<!-- EN: Crown (crests, horns and plumes) -->
+	<IA_UI_ZoneTip_Crown>Темя (гребни, рога и плюмажи)</IA_UI_ZoneTip_Crown>
+	<!-- EN: Extras (spikes, ornaments and tech) -->
+	<IA_UI_ZoneTip_Extras>Дополнительно (шипы, украшения и технологии)</IA_UI_ZoneTip_Extras>
+	<!-- EN: Face (visors, masks and guards) -->
+	<IA_UI_ZoneTip_Face>Лицо (забрала, маски и защита лица)</IA_UI_ZoneTip_Face>
+	<!-- EN: Head (base forms, helmets and hats) -->
+	<IA_UI_ZoneTip_Head>Голова (базовые формы, шлемы и шляпы)</IA_UI_ZoneTip_Head>
+	<!-- EN: Lower body (skirts, faulds, hip plates) -->
+	<IA_UI_ZoneTip_Legs>Нижняя половина тела (юбки, набедренники, бедренные пластины)</IA_UI_ZoneTip_Legs>
+	<!-- EN: Neck (gorgets and collars) -->
+	<IA_UI_ZoneTip_Neck>Шея (горжеты и воротники)</IA_UI_ZoneTip_Neck>
+	<!-- EN: Shoulders (pauldrons and spaulders) -->
+	<IA_UI_ZoneTip_Shoulders>Плечи (наплечники и наручи)</IA_UI_ZoneTip_Shoulders>
+	<!-- EN: Waist (straps, belts, fasteners and pouches) -->
+	<IA_UI_ZoneTip_Waist>Пояс (ремни, пояса, крепёж и подсумки)</IA_UI_ZoneTip_Waist>
+	<!-- EN: All -->
+	<IA_UI_Zone_All>Все</IA_UI_Zone_All>
+	<!-- EN: Back -->
+	<IA_UI_Zone_Back>Спина</IA_UI_Zone_Back>
+	<!-- EN: Body -->
+	<IA_UI_Zone_Body>Тело</IA_UI_Zone_Body>
+	<!-- EN: Chest -->
+	<IA_UI_Zone_Chest>Грудь</IA_UI_Zone_Chest>
+	<!-- EN: Crown -->
+	<IA_UI_Zone_Crown>Темя</IA_UI_Zone_Crown>
+	<!-- EN: Extras -->
+	<IA_UI_Zone_Extras>Дополнительно</IA_UI_Zone_Extras>
+	<!-- EN: Face -->
+	<IA_UI_Zone_Face>Лицо</IA_UI_Zone_Face>
+	<!-- EN: Head -->
+	<IA_UI_Zone_Head>Голова</IA_UI_Zone_Head>
+	<!-- EN: Lower body -->
+	<IA_UI_Zone_Legs>Нижняя половина тела</IA_UI_Zone_Legs>
+	<!-- EN: Neck -->
+	<IA_UI_Zone_Neck>Шея</IA_UI_Zone_Neck>
+	<!-- EN: Shoulders -->
+	<IA_UI_Zone_Shoulders>Плечи</IA_UI_Zone_Shoulders>
+	<!-- EN: Waist -->
+	<IA_UI_Zone_Waist>Пояс</IA_UI_Zone_Waist>
+	<!-- EN: Material colour -->
+	<IA_Undye>Цвет материала</IA_Undye>
+	<!-- EN: Auto -->
+	<IA_ViewAuto>Авто</IA_ViewAuto>
+	<!-- EN: Back -->
+	<IA_ViewBack>Сзади</IA_ViewBack>
+	<!-- EN: Front -->
+	<IA_ViewFront>Спереди</IA_ViewFront>
+	<!-- EN: Hidden -->
+	<IA_ViewHidden>Скрыт</IA_ViewHidden>
+	<!-- EN: Left side -->
+	<IA_ViewLeft>Левая сторона</IA_ViewLeft>
+	<!-- EN: Shown -->
+	<IA_ViewShown>Показан</IA_ViewShown>
+	<!-- EN: Side -->
+	<IA_ViewSide>Сбоку</IA_ViewSide>
+	<!-- EN: blunt -->
+	<IA_WAttack_Blunt>тупой</IA_WAttack_Blunt>
+	<!-- EN: cut -->
+	<IA_WAttack_Cut>режущий</IA_WAttack_Cut>
+	<!-- EN: poke -->
+	<IA_WAttack_Poke>тычок</IA_WAttack_Poke>
+	<!-- EN: stab -->
+	<IA_WAttack_Stab>колющий</IA_WAttack_Stab>
+	<!-- EN: Weapon blueprints this bench can make -->
+	<IA_WForgePickWhat>Чертежи оружия, которые может изготовить этот верстак</IA_WForgePickWhat>
+	<!-- EN: make {0} -->
+	<IA_WForgeRecipeLabel>изготовить {0}</IA_WForgeRecipeLabel>
+	<!-- EN: Axes -->
+	<IA_WKind_Axe>Топоры</IA_WKind_Axe>
+	<!-- EN: Bows -->
+	<IA_WKind_Bow>Луки</IA_WKind_Bow>
+	<!-- EN: Chimera (any part) -->
+	<IA_WKind_Chimera>Химера (любая деталь)</IA_WKind_Chimera>
+	<!-- EN: Crossbows -->
+	<IA_WKind_Crossbow>Арбалеты</IA_WKind_Crossbow>
+	<!-- EN: Daggers -->
+	<IA_WKind_Dagger>Кинжалы</IA_WKind_Dagger>
+	<!-- EN: Guns -->
+	<IA_WKind_Gun>Ружья</IA_WKind_Gun>
+	<!-- EN: Maces and hammers -->
+	<IA_WKind_MaceHammer>Булавы и молоты</IA_WKind_MaceHammer>
+	<!-- EN: Spears and polearms -->
+	<IA_WKind_SpearPolearm>Копья и древковое оружие</IA_WKind_SpearPolearm>
+	<!-- EN: Staffs -->
+	<IA_WKind_Staff>Посохи</IA_WKind_Staff>
+	<!-- EN: Swords -->
+	<IA_WKind_Sword>Мечи</IA_WKind_Sword>
+	<!-- EN: Wands -->
+	<IA_WKind_Wand>Палочки</IA_WKind_Wand>
+	<!-- EN: Parts {0} / {1} · Crafting {2} -->
+	<IA_WPlan_Counter>Детали {0} / {1} · Ремесло {2}</IA_WPlan_Counter>
+	<!-- EN: Working parts count toward the limit; each half of a linked pair is one part, a part's own mirror copy belongs to it. Gems, runes, glows, decorations and look-only copies are free.  {0}'s Crafting {1} allows {2} parts (Crafting 20: {3}). -->
+	<IA_WPlan_CounterTip>Рабочие детали учитываются в пределе; каждая половина связанной пары — одна деталь, собственная зеркальная копия детали принадлежит ей. Самоцветы, руны, свечения, декорации и копии только для внешнего вида бесплатны.  Ремесло {1} у {0} допускает {2} деталей (Ремесло 20: {3}).</IA_WPlan_CounterTip>
+	<!-- EN: Plan weapons -->
+	<IA_WPlan_Option>Спланировать оружие</IA_WPlan_Option>
+	<!-- EN: up to {0} parts -->
+	<IA_WPlan_OptionLimit>до {0} деталей</IA_WPlan_OptionLimit>
+	<!-- EN: Part limit reached: {0} / {1} (Crafting {2}) -->
+	<IA_WPlan_PillLimit>Достигнут предел деталей: {0} / {1} (Ремесло {2})</IA_WPlan_PillLimit>
+	<!-- EN: Too many parts: {0} / {1} (Crafting {2}). Remove parts first. -->
+	<IA_WPlan_SaveOver>Слишком много деталей: {0} / {1} (Ремесло {2}). Сначала уберите детали.</IA_WPlan_SaveOver>
+	<!-- EN: Barrels -->
+	<IA_WRole_Barrel>Стволы</IA_WRole_Barrel>
+	<!-- EN: Bayonets -->
+	<IA_WRole_Bayonet>Штыки</IA_WRole_Bayonet>
+	<!-- EN: Blades -->
+	<IA_WRole_Blade>Клинки</IA_WRole_Blade>
+	<!-- EN: Blade additions -->
+	<IA_WRole_BladeAddition>Дополнения клинка</IA_WRole_BladeAddition>
+	<!-- EN: Risers -->
+	<IA_WRole_BowGrip>Основания лука</IA_WRole_BowGrip>
+	<!-- EN: Bow limbs -->
+	<IA_WRole_BowLimb>Плечи лука</IA_WRole_BowLimb>
+	<!-- EN: Butt caps -->
+	<IA_WRole_ButtCap>Тычковые крышки</IA_WRole_ButtCap>
+	<!-- EN: Collars -->
+	<IA_WRole_Collar>Воротнички</IA_WRole_Collar>
+	<!-- EN: Prods -->
+	<IA_WRole_CrossbowProd>Плечи арбалета</IA_WRole_CrossbowProd>
+	<!-- EN: Crossbow stocks -->
+	<IA_WRole_CrossbowStock>Ложа арбалета</IA_WRole_CrossbowStock>
+	<!-- EN: Decorations -->
+	<IA_WRole_Decoration>Декорации</IA_WRole_Decoration>
+	<!-- EN: Gems -->
+	<IA_WRole_Gem>Самоцветы</IA_WRole_Gem>
+	<!-- EN: Gem settings -->
+	<IA_WRole_GemSetting>Оправы самоцветов</IA_WRole_GemSetting>
+	<!-- EN: Glows -->
+	<IA_WRole_Glow>Свечения</IA_WRole_Glow>
+	<!-- EN: Grips -->
+	<IA_WRole_Grip>Рукояти</IA_WRole_Grip>
+	<!-- EN: Guards -->
+	<IA_WRole_Guard>Гарды</IA_WRole_Guard>
+	<!-- EN: Gun bodies -->
+	<IA_WRole_GunBody>Корпуса ружей</IA_WRole_GunBody>
+	<!-- EN: Gun grips -->
+	<IA_WRole_GunGrip>Рукояти ружей</IA_WRole_GunGrip>
+	<!-- EN: Handguards -->
+	<IA_WRole_Handguard>Цевья</IA_WRole_Handguard>
+	<!-- EN: Heads -->
+	<IA_WRole_Head>Головки</IA_WRole_Head>
+	<!-- EN: Magazines -->
+	<IA_WRole_Magazine>Магазины</IA_WRole_Magazine>
+	<!-- EN: Mana crystals -->
+	<IA_WRole_ManaCrystal>Кристаллы маны</IA_WRole_ManaCrystal>
+	<!-- EN: Muzzle devices -->
+	<IA_WRole_Muzzle>Дульные устройства</IA_WRole_Muzzle>
+	<!-- EN: Pommels -->
+	<IA_WRole_Pommel>Навершия</IA_WRole_Pommel>
+	<!-- EN: Runes -->
+	<IA_WRole_Rune>Руны</IA_WRole_Rune>
+	<!-- EN: Hafts -->
+	<IA_WRole_Shaft>Древки</IA_WRole_Shaft>
+	<!-- EN: Sights -->
+	<IA_WRole_Sight>Прицелы</IA_WRole_Sight>
+	<!-- EN: Spikes -->
+	<IA_WRole_Spike>Шипы</IA_WRole_Spike>
+	<!-- EN: Stocks -->
+	<IA_WRole_Stock>Приклады</IA_WRole_Stock>
+	<!-- EN: Strings -->
+	<IA_WRole_String>Тетивы</IA_WRole_String>
+	<!-- EN: Add file... -->
+	<IA_WS_AddFile>Добавить файл…</IA_WS_AddFile>
+	<!-- EN: ISEKAI Armory {0} -->
+	<IA_WS_ArmoryVersion>ISEKAI Armory {0}</IA_WS_ArmoryVersion>
+	<!-- EN: Author -->
+	<IA_WS_Author>Автор</IA_WS_Author>
+	<!-- EN: your name -->
+	<IA_WS_AuthorHint>ваше имя</IA_WS_AuthorHint>
+	<!-- EN: the game is saving or loading; try again in a moment -->
+	<IA_WS_Busy>игра сохраняется или загружается; попробуйте через момент</IA_WS_Busy>
+	<!-- EN: by {0} -->
+	<IA_WS_By>от {0}</IA_WS_By>
+	<!-- EN: Delete the part "{0}"? Its files are removed. It stays in this game until the next restart. -->
+	<IA_WS_ConfirmDeletePart>Удалить деталь «{0}»? Её файлы будут удалены. Она останется в этой игре до следующего перезапуска.</IA_WS_ConfirmDeletePart>
+	<!-- EN: Delete the part "{0}"? {1} saved designs use it. After the next restart they load without this part. -->
+	<IA_WS_ConfirmDeletePartUsed>Удалить деталь «{0}»? Её используют сохранённые конструкции: {1}. После следующего перезапуска они загрузятся без этой детали.</IA_WS_ConfirmDeletePartUsed>
+	<!-- EN: Remove the file "{0}" from this folder? -->
+	<IA_WS_ConfirmRemoveFile>Убрать файл «{0}» из этой папки?</IA_WS_ConfirmRemoveFile>
+	<!-- EN: {0} part(s) in this file differ from your copies (new pictures, settings or edits). Use the file's version? Your designs then show the new version. -->
+	<IA_WS_ConfirmUpdateParts>{0} детал(ей) в этом файле отличаются от ваших копий (новые картинки, настройки или правки). Использовать версию файла? Ваши конструкции тогда покажут новую версию.</IA_WS_ConfirmUpdateParts>
+	<!-- EN: Added {0} file(s) to the inbox. -->
+	<IA_WS_Copied>Добавлено файлов во входящие: {0}.</IA_WS_Copied>
+	<!-- EN: Delete -->
+	<IA_WS_Delete>Удалить</IA_WS_Delete>
+	<!-- EN: Could not delete the part: {0} -->
+	<IA_WS_DeleteFailed>Не удалось удалить деталь: {0}</IA_WS_DeleteFailed>
+	<!-- EN: Part deleted. -->
+	<IA_WS_Deleted>Деталь удалена.</IA_WS_Deleted>
+	<!-- EN: Export a design to share it. Every imported part it uses goes into the same file. -->
+	<IA_WS_DesignsHint>Экспортируйте конструкцию, чтобы поделиться ею. Каждая импортированная деталь, которую она использует, войдёт в тот же файл.</IA_WS_DesignsHint>
+	<!-- EN: its name is not valid -->
+	<IA_WS_ErrBadId>его имя недействительно</IA_WS_ErrBadId>
+	<!-- EN: it is damaged ({0}) -->
+	<IA_WS_ErrBroken>он повреждён ({0})</IA_WS_ErrBroken>
+	<!-- EN: the file is missing -->
+	<IA_WS_ErrMissing>файл отсутствует</IA_WS_ErrMissing>
+	<!-- EN: it was made by a newer ISEKAI Armory (format {0}) -->
+	<IA_WS_ErrNewer>он создан более новым ISEKAI Armory (формат {0})</IA_WS_ErrNewer>
+	<!-- EN: the design could not be read -->
+	<IA_WS_ErrNoDesign>конструкцию не удалось прочитать</IA_WS_ErrNoDesign>
+	<!-- EN: the part's picture files are missing -->
+	<IA_WS_ErrNoFiles>отсутствуют файлы картинок детали</IA_WS_ErrNoFiles>
+	<!-- EN: the Config folder cannot be used -->
+	<IA_WS_ErrNoFolder>папку Config нельзя использовать</IA_WS_ErrNoFolder>
+	<!-- EN: the part was not found -->
+	<IA_WS_ErrNoPart>деталь не найдена</IA_WS_ErrNoPart>
+	<!-- EN: it is not an ISEKAI Armory share file -->
+	<IA_WS_ErrNotShare>это не файл для обмена ISEKAI Armory</IA_WS_ErrNotShare>
+	<!-- EN: the file is too big -->
+	<IA_WS_ErrTooBig>файл слишком большой</IA_WS_ErrTooBig>
+	<!-- EN: it holds too many parts -->
+	<IA_WS_ErrTooManyParts>в нём слишком много деталей</IA_WS_ErrTooManyParts>
+	<!-- EN: Export -->
+	<IA_WS_Export>Экспорт</IA_WS_Export>
+	<!-- EN: Export failed: {0} -->
+	<IA_WS_ExportFailed>Экспорт не удался: {0}</IA_WS_ExportFailed>
+	<!-- EN: Saved {0} in the Exports folder. -->
+	<IA_WS_Exported>Сохранено {0} в папке Exports.</IA_WS_Exported>
+	<!-- EN: This file cannot be used: {0} -->
+	<IA_WS_FileBroken>Этот файл нельзя использовать: {0}</IA_WS_FileBroken>
+	<!-- EN: The folder could not be opened. -->
+	<IA_WS_FolderFailed>Папку не удалось открыть.</IA_WS_FolderFailed>
+	<!-- EN: Other -->
+	<IA_WS_GroupOther>Прочее</IA_WS_GroupOther>
+	<!-- EN: Waiting for a mod -->
+	<IA_WS_GroupWaiting>Ожидание мода</IA_WS_GroupWaiting>
+	<!-- EN: Import part... -->
+	<IA_WS_ImportPart>Импортировать деталь…</IA_WS_ImportPart>
+	<!-- EN: No share files here. -->
+	<IA_WS_InboxEmpty>Здесь нет файлов для обмена.</IA_WS_InboxEmpty>
+	<!-- EN: Install -->
+	<IA_WS_Install>Установить</IA_WS_Install>
+	<!-- EN: Keep mine -->
+	<IA_WS_KeepMine>Оставить мою</IA_WS_KeepMine>
+	<!-- EN: needs {0} -->
+	<IA_WS_KindMissing>нужно {0}</IA_WS_KindMissing>
+	<!-- EN: Animal armor blueprints -->
+	<IA_WS_Kind_Animal>Чертежи брони животных</IA_WS_Kind_Animal>
+	<!-- EN: Design: {0} -->
+	<IA_WS_Kind_Design>Конструкция: {0}</IA_WS_Kind_Design>
+	<!-- EN: Headgear blueprints -->
+	<IA_WS_Kind_Headgear>Чертежи головных уборов</IA_WS_Kind_Headgear>
+	<!-- EN: Part -->
+	<IA_WS_Kind_Part>Деталь</IA_WS_Kind_Part>
+	<!-- EN: Armor blueprints -->
+	<IA_WS_Kind_Torso>Чертежи брони</IA_WS_Kind_Torso>
+	<!-- EN: Weapon blueprints -->
+	<IA_WS_Kind_Weapon>Чертежи оружия</IA_WS_Kind_Weapon>
+	<!-- EN: made {0} -->
+	<IA_WS_Made>сделано {0}</IA_WS_Made>
+	<!-- EN: active -->
+	<IA_WS_ModActive>активен</IA_WS_ModActive>
+	<!-- EN: not active -->
+	<IA_WS_ModMissing>не активен</IA_WS_ModMissing>
+	<!-- EN: Needs mods -->
+	<IA_WS_ModsHeader>Нужны моды</IA_WS_ModsHeader>
+	<!-- EN: No saved designs yet. Save a blueprint in the armory or the weapon workshop first. -->
+	<IA_WS_NoDesigns>Сохранённых конструкций пока нет. Сначала сохраните чертёж в арсенале или мастерской оружия.</IA_WS_NoDesigns>
+	<!-- EN: Nothing matches the search. -->
+	<IA_WS_NoMatch>Ничего не соответствует поиску.</IA_WS_NoMatch>
+	<!-- EN: No imported parts yet. Use Import part here or in the armor and weapon palettes. -->
+	<IA_WS_NoParts>Импортированных деталей пока нет. Используйте «Импортировать деталь» здесь или в палитрах брони и оружия.</IA_WS_NoParts>
+	<!-- EN: {0} was not added: {1} -->
+	<IA_WS_NotShareFile>{0} не добавлено: {1}</IA_WS_NotShareFile>
+	<!-- EN: The online workshop comes later. For now, share by hand: export a part or design, send the file, and put files you get into the inbox. -->
+	<IA_WS_OnlineLater>Онлайн-мастерская появится позже. Пока делитесь вручную: экспортируйте деталь или конструкцию, отправьте файл и помещайте полученные файлы во входящие.</IA_WS_OnlineLater>
+	<!-- EN: Open folder -->
+	<IA_WS_OpenFolder>Открыть папку</IA_WS_OpenFolder>
+	<!-- EN: {0} imported parts -->
+	<IA_WS_OwnParts>Импортированных деталей: {0}</IA_WS_OwnParts>
+	<!-- EN: 1 imported part -->
+	<IA_WS_OwnPartsOne>1 импортированная деталь</IA_WS_OwnPartsOne>
+	<!-- EN: already here -->
+	<IA_WS_PartInstalled>уже здесь</IA_WS_PartInstalled>
+	<!-- EN: new -->
+	<IA_WS_PartNew>новая</IA_WS_PartNew>
+	<!-- EN: Parts -->
+	<IA_WS_PartsHeader>Детали</IA_WS_PartsHeader>
+	<!-- EN: Pick a share file on the left to see what is in it. -->
+	<IA_WS_PickFile>Выберите слева файл для обмена, чтобы увидеть, что в нём.</IA_WS_PickFile>
+	<!-- EN: Choose share files -->
+	<IA_WS_PickTitle>Выберите файлы для обмена</IA_WS_PickTitle>
+	<!-- EN: Refresh -->
+	<IA_WS_Refresh>Обновить</IA_WS_Refresh>
+	<!-- EN: Re-import -->
+	<IA_WS_Reimport>Повторно импортировать</IA_WS_Reimport>
+	<!-- EN: The import window could not open. -->
+	<IA_WS_ReimportFailed>Окно импорта не удалось открыть.</IA_WS_ReimportFailed>
+	<!-- EN: Remove -->
+	<IA_WS_Remove>Убрать</IA_WS_Remove>
+	<!-- EN: Could not remove the file: {0} -->
+	<IA_WS_RemoveFailed>Не удалось убрать файл: {0}</IA_WS_RemoveFailed>
+	<!-- EN: File removed. -->
+	<IA_WS_Removed>Файл убран.</IA_WS_Removed>
+	<!-- EN: Rename -->
+	<IA_WS_Rename>Переименовать</IA_WS_Rename>
+	<!-- EN: Could not rename the part: {0} -->
+	<IA_WS_RenameFailed>Не удалось переименовать деталь: {0}</IA_WS_RenameFailed>
+	<!-- EN: New name of the part -->
+	<IA_WS_RenameTitle>Новое имя детали</IA_WS_RenameTitle>
+	<!-- EN: Part renamed. -->
+	<IA_WS_Renamed>Деталь переименована.</IA_WS_Renamed>
+	<!-- EN: Design added: {0} -->
+	<IA_WS_ReportDesignAdded>Конструкция добавлена: {0}</IA_WS_ReportDesignAdded>
+	<!-- EN: The design could not be added. -->
+	<IA_WS_ReportDesignFailed>Конструкцию не удалось добавить.</IA_WS_ReportDesignFailed>
+	<!-- EN: The design needs "{0}", which is not active. -->
+	<IA_WS_ReportDesignKindMissing>Конструкции нужно «{0}», что не активно.</IA_WS_ReportDesignKindMissing>
+	<!-- EN: {0} cannot be used right now (some only work in developer mode). -->
+	<IA_WS_ReportDesignKindOff>{0} сейчас нельзя использовать (некоторые работают только в режиме отладки).</IA_WS_ReportDesignKindOff>
+	<!-- EN: The design was not added because it needs things this game does not have: {0}. Activate the missing mods and install the file again. -->
+	<IA_WS_ReportDesignNeeds>Конструкция не добавлена, потому что ей нужно то, чего нет в этой игре: {0}. Активируйте недостающие моды и установите файл снова.</IA_WS_ReportDesignNeeds>
+	<!-- EN: The file could not be installed: {0} -->
+	<IA_WS_ReportFailed>Файл не удалось установить: {0}</IA_WS_ReportFailed>
+	<!-- EN: Mods this file needs that are not active: {0} -->
+	<IA_WS_ReportModsMissing>Моды, нужные этому файлу, но не активные: {0}</IA_WS_ReportModsMissing>
+	<!-- EN: {0} needs "{1}", which is not active. The part is kept and shows up once that mod is active. -->
+	<IA_WS_ReportNeedsKind>{0} нужно «{1}», что не активно. Деталь сохранена и появится, когда этот мод активен.</IA_WS_ReportNeedsKind>
+	<!-- EN: Nothing new was added. -->
+	<IA_WS_ReportNothing>Нового ничего не добавлено.</IA_WS_ReportNothing>
+	<!-- EN: {0} was not added: {1} -->
+	<IA_WS_ReportPartFailed>{0} не добавлено: {1}</IA_WS_ReportPartFailed>
+	<!-- EN: Installed in part. Open the file in the inbox to see what is missing. -->
+	<IA_WS_ReportPartly>Установлено частично. Откройте файл во входящих, чтобы увидеть, чего не хватает.</IA_WS_ReportPartly>
+	<!-- EN: Parts added: {0} -->
+	<IA_WS_ReportPartsAdded>Детали добавлены: {0}</IA_WS_ReportPartsAdded>
+	<!-- EN: Parts already here: {0} -->
+	<IA_WS_ReportPartsKept>Детали уже здесь: {0}</IA_WS_ReportPartsKept>
+	<!-- EN: Parts updated: {0} -->
+	<IA_WS_ReportPartsUpdated>Детали обновлены: {0}</IA_WS_ReportPartsUpdated>
+	<!-- EN: Result -->
+	<IA_WS_ResultHeader>Результат</IA_WS_ResultHeader>
+	<!-- EN: search -->
+	<IA_WS_Search>поиск</IA_WS_Search>
+	<!-- EN: My exports -->
+	<IA_WS_Source_Exports>Мои экспорты</IA_WS_Source_Exports>
+	<!-- EN: Inbox -->
+	<IA_WS_Source_Inbox>Входящие</IA_WS_Source_Inbox>
+	<!-- EN: My designs -->
+	<IA_WS_Tab_Designs>Мои конструкции</IA_WS_Tab_Designs>
+	<!-- EN: Inbox -->
+	<IA_WS_Tab_Inbox>Входящие</IA_WS_Tab_Inbox>
+	<!-- EN: Online -->
+	<IA_WS_Tab_Online>Онлайн</IA_WS_Tab_Online>
+	<!-- EN: My parts -->
+	<IA_WS_Tab_Parts>Мои детали</IA_WS_Tab_Parts>
+	<!-- EN: Pick share files (.iashare) and copy them into the inbox. -->
+	<IA_WS_Tip_AddFile>Выберите файлы для обмена (.iashare) и скопируйте их во входящие.</IA_WS_Tip_AddFile>
+	<!-- EN: Your name. It is written into the share files you export. -->
+	<IA_WS_Tip_Author>Ваше имя. Оно записывается в файлы для обмена, которые вы экспортируете.</IA_WS_Tip_Author>
+	<!-- EN: Save this design and every imported part it uses as one share file in the Exports folder. -->
+	<IA_WS_Tip_ExportDesign>Сохранить эту конструкцию и каждую импортированную деталь, которую она использует, одним файлом для обмена в папке Exports.</IA_WS_Tip_ExportDesign>
+	<!-- EN: Save this part as a share file in the Exports folder. -->
+	<IA_WS_Tip_ExportPart>Сохранить эту деталь как файл для обмена в папке Exports.</IA_WS_Tip_ExportPart>
+	<!-- EN: Turn a PNG picture into a new part. -->
+	<IA_WS_Tip_ImportPart>Превратить картинку PNG в новую деталь.</IA_WS_Tip_ImportPart>
+	<!-- EN: Add the parts and the design from this file to your game. Parts you already have are kept. -->
+	<IA_WS_Tip_Install>Добавить детали и конструкцию из этого файла в вашу игру. Уже имеющиеся у вас детали сохранятся.</IA_WS_Tip_Install>
+	<!-- EN: Open the inbox folder. Share files you put there show up here. -->
+	<IA_WS_Tip_OpenInbox>Открыть папку входящих. Помещённые туда файлы для обмена появятся здесь.</IA_WS_Tip_OpenInbox>
+	<!-- EN: Open the folder where your imported parts are kept. -->
+	<IA_WS_Tip_OpenPartsFolder>Открыть папку, где хранятся ваши импортированные детали.</IA_WS_Tip_OpenPartsFolder>
+	<!-- EN: Open this part in the import window to change it. A changed part is saved as a new part; this one stays until you delete it. -->
+	<IA_WS_Tip_Reimport>Открыть эту деталь в окне импорта, чтобы изменить её. Изменённая деталь сохраняется как новая; эта останется, пока вы её не удалите.</IA_WS_Tip_Reimport>
+	<!-- EN: Workshop -->
+	<IA_WS_Title>Мастерская</IA_WS_Title>
+	<!-- EN: Use the file's version -->
+	<IA_WS_UpdateParts>Использовать версию файла</IA_WS_UpdateParts>
+	<!-- EN: Used by {0} saved designs -->
+	<IA_WS_UsedBy>Используется сохранёнными конструкциями: {0}</IA_WS_UsedBy>
+	<!-- EN: Not used by a saved design -->
+	<IA_WS_UsedByNone>Не используется сохранённой конструкцией</IA_WS_UsedByNone>
+	<!-- EN: Used by 1 saved design -->
+	<IA_WS_UsedByOne>Используется 1 сохранённой конструкцией</IA_WS_UsedByOne>
+	<!-- EN: {0} ({1}): {2} every {3} s, pierces {4} -->
+	<IA_W_AttackLine>{0} ({1}): {2} каждые {3} с, пробивает {4}</IA_W_AttackLine>
+	<!-- EN: Spell: {0} -->
+	<IA_W_BoundSpellCell>Заклинание: {0}</IA_W_BoundSpellCell>
+	<!-- EN: Accent -->
+	<IA_W_ColourAccent>Акцент</IA_W_ColourAccent>
+	<!-- EN: Colour -->
+	<IA_W_ColourDye>Цвет</IA_W_ColourDye>
+	<!-- EN: Material colour -->
+	<IA_W_ColourNone>Цвет материала</IA_W_ColourNone>
+	<!-- EN: Angle -->
+	<IA_W_CutAngle>Угол</IA_W_CutAngle>
+	<!-- EN: Bottom -->
+	<IA_W_CutBottom>Снизу</IA_W_CutBottom>
+	<!-- EN: Remove all cuts -->
+	<IA_W_CutClear>Убрать все срезы</IA_W_CutClear>
+	<!-- EN: Holes -->
+	<IA_W_CutHoles>Отверстия</IA_W_CutHoles>
+	<!-- EN: Pick a shape, then click on the part. -->
+	<IA_W_CutHolesHint>Выберите форму, затем нажмите на деталь.</IA_W_CutHolesHint>
+	<!-- EN: Pick a shape, then click on the part to punch it. Drag holes to move them, Shift+wheel turns them. -->
+	<IA_W_CutHolesTip>Выберите форму, затем нажмите на деталь, чтобы пробить её. Перетаскивайте отверстия, чтобы двигать их, Shift+колесо поворачивает их.</IA_W_CutHolesTip>
+	<!-- EN: Left -->
+	<IA_W_CutLeft>Слева</IA_W_CutLeft>
+	<!-- EN: Where -->
+	<IA_W_CutOffset>Где</IA_W_CutOffset>
+	<!-- EN: Right -->
+	<IA_W_CutRight>Справа</IA_W_CutRight>
+	<!-- EN: Slice -->
+	<IA_W_CutSlice>Срез</IA_W_CutSlice>
+	<!-- EN: Drag a line across the part: the side away from its middle is cut off. -->
+	<IA_W_CutSliceTip>Проведите линию поперёк детали: сторона дальше от её середины отрезается.</IA_W_CutSliceTip>
+	<!-- EN: Top -->
+	<IA_W_CutTop>Сверху</IA_W_CutTop>
+	<!-- EN: Trim -->
+	<IA_W_CutTrim>Обрезка</IA_W_CutTrim>
+	<!-- EN: Drag the gold bars on the part to trim its sides. -->
+	<IA_W_CutTrimTip>Перетаскивайте золотые планки на детали, чтобы обрезать её стороны.</IA_W_CutTrimTip>
+	<!-- EN: Part removed. -->
+	<IA_W_Deleted>Деталь удалена.</IA_W_Deleted>
+	<!-- EN: Empty -->
+	<IA_W_Empty>Пусто</IA_W_Empty>
+	<!-- EN: Start an empty weapon of the shown kind. -->
+	<IA_W_EmptyTip>Начать пустое оружие показанного вида.</IA_W_EmptyTip>
+	<!-- EN: All eras -->
+	<IA_W_EraAll>Все эпохи</IA_W_EraAll>
+	<!-- EN: Forge by hand -->
+	<IA_W_ForgeByHand>Ковать вручную</IA_W_ForgeByHand>
+	<!-- EN: Middle: drag to bend -->
+	<IA_W_ForgeHintBend>Середина: перетаскивайте, чтобы изогнуть</IA_W_ForgeHintBend>
+	<!-- EN: Double-click a mark: remove it -->
+	<IA_W_ForgeHintRemove>Двойной щелчок по метке: убрать её</IA_W_ForgeHintRemove>
+	<!-- EN: Shift: one edge only -->
+	<IA_W_ForgeHintShift>Shift: только один край</IA_W_ForgeHintShift>
+	<!-- EN: Edge: drag out or in -->
+	<IA_W_ForgeHintWidth>Край: перетаскивайте наружу или внутрь</IA_W_ForgeHintWidth>
+	<!-- EN: Straighten -->
+	<IA_W_ForgeStraighten>Выпрямить</IA_W_ForgeStraighten>
+	<!-- EN: Shape this part on the weapon: drag its middle to bend it, drag its edges to make it wider or thinner -->
+	<IA_W_ForgeTip>Формируйте эту деталь на оружии: перетаскивайте её середину, чтобы изогнуть, перетаскивайте края, чтобы сделать шире или тоньше</IA_W_ForgeTip>
+	<!-- EN: Px -->
+	<IA_W_GamePixelsAbbr>Пкс</IA_W_GamePixelsAbbr>
+	<!-- EN: Game pixels off -->
+	<IA_W_GamePixelsOff>Игровые пиксели выключены</IA_W_GamePixelsOff>
+	<!-- EN: Game pixels: real in-game resolution -->
+	<IA_W_GamePixelsOn>Игровые пиксели: настоящее внутриигровое разрешение</IA_W_GamePixelsOn>
+	<!-- EN: Game pixels: the weapon at its real in-game resolution, with a pixel grid from 2x zoom -->
+	<IA_W_GamePixelsTip>Игровые пиксели: оружие в его настоящем внутриигровом разрешении, с пиксельной сеткой от увеличения 2x</IA_W_GamePixelsTip>
+	<!-- EN: Hand marks -->
+	<IA_W_HandMarks>Метки рук</IA_W_HandMarks>
+	<!-- EN: Hand marks off -->
+	<IA_W_HandMarksOff>Метки рук выключены</IA_W_HandMarksOff>
+	<!-- EN: Hand marks on: drag 1 and 2 to move the hands -->
+	<IA_W_HandMarksOn>Метки рук включены: перетаскивайте 1 и 2, чтобы двигать руки</IA_W_HandMarksOn>
+	<!-- EN: In hand, as the game draws a carried weapon -->
+	<IA_W_HandPreview>В руке, как игра рисует носимое оружие</IA_W_HandPreview>
+	<!-- EN: {0} accuracy -->
+	<IA_W_HandsAccuracy>точность {0}</IA_W_HandsAccuracy>
+	<!-- EN: {0} aim time -->
+	<IA_W_HandsAim>время прицеливания {0}</IA_W_HandsAim>
+	<!-- EN: Changes against it: -->
+	<IA_W_HandsChanges>Изменения относительно него:</IA_W_HandsChanges>
+	<!-- EN: {0} damage -->
+	<IA_W_HandsDamage>урон {0}</IA_W_HandsDamage>
+	<!-- EN: {0} dodge -->
+	<IA_W_HandsDodge>уклонение {0}</IA_W_HandsDodge>
+	<!-- EN: {0} (always) -->
+	<IA_W_HandsLineAlways>{0} (всегда)</IA_W_HandsLineAlways>
+	<!-- EN: {0}: {1} -->
+	<IA_W_HandsLineEffect>{0}: {1}</IA_W_HandsLineEffect>
+	<!-- EN: {0} (recommended) -->
+	<IA_W_HandsLineRecommended>{0} (рекомендуется)</IA_W_HandsLineRecommended>
+	<!-- EN: Bows and crossbows are always held in both hands. -->
+	<IA_W_HandsLocked>Луки и арбалеты всегда держатся в обеих руках.</IA_W_HandsLocked>
+	<!-- EN: One hand -->
+	<IA_W_HandsOne>Одна рука</IA_W_HandsOne>
+	<!-- EN: 1H -->
+	<IA_W_HandsOneAbbr>1Р</IA_W_HandsOneAbbr>
+	<!-- EN: Recommended for this weapon. -->
+	<IA_W_HandsRecommended>Рекомендуется для этого оружия.</IA_W_HandsRecommended>
+	<!-- EN: Recommended: {0}. -->
+	<IA_W_HandsRecommendedIs>Рекомендуется: {0}.</IA_W_HandsRecommendedIs>
+	<!-- EN: Hands back on the automatic spots -->
+	<IA_W_HandsReset>Руки вернулись на автоматические места</IA_W_HandsReset>
+	<!-- EN: Held in one hand -->
+	<IA_W_HandsSetOne>Держится в одной руке</IA_W_HandsSetOne>
+	<!-- EN: Held in both hands -->
+	<IA_W_HandsSetTwo>Держится в обеих руках</IA_W_HandsSetTwo>
+	<!-- EN: Hands -->
+	<IA_W_HandsStat>Руки</IA_W_HandsStat>
+	<!-- EN: How many hands the wielder uses. A weapon held in one hand leaves the other hand free for a shield or a second weapon. -->
+	<IA_W_HandsStatDesc>Сколько рук использует владелец. Оружие в одной руке оставляет другую руку свободной для щита или второго оружия.</IA_W_HandsStatDesc>
+	<!-- EN: {0} swing time -->
+	<IA_W_HandsSwing>время взмаха {0}</IA_W_HandsSwing>
+	<!-- EN: Two hands -->
+	<IA_W_HandsTwo>Две руки</IA_W_HandsTwo>
+	<!-- EN: 2H -->
+	<IA_W_HandsTwoAbbr>2Р</IA_W_HandsTwoAbbr>
+	<!-- EN: {0} hit points -->
+	<IA_W_HitPointsLine>{0} очков прочности</IA_W_HitPointsLine>
+	<!-- EN: All weapons -->
+	<IA_W_KindAll>Все виды оружия</IA_W_KindAll>
+	<!-- EN: To the back -->
+	<IA_W_LayerBack>На задний план</IA_W_LayerBack>
+	<!-- EN: Back -->
+	<IA_W_LayerBackward>Назад</IA_W_LayerBackward>
+	<!-- EN: Forward -->
+	<IA_W_LayerForward>Вперёд</IA_W_LayerForward>
+	<!-- EN: To the front -->
+	<IA_W_LayerFront>На передний план</IA_W_LayerFront>
+	<!-- EN: Looks only: drawn, no stats -->
+	<IA_W_LookOnly>Только внешний вид: рисуется, без характеристик</IA_W_LookOnly>
+	<!-- EN: Look-only copy: drawn, no stats -->
+	<IA_W_LookOnlyMade>Копия только для внешнего вида: рисуется, без характеристик</IA_W_LookOnlyMade>
+	<!-- EN: Weapon loaded. -->
+	<IA_W_LookUsed>Оружие загружено.</IA_W_LookUsed>
+	<!-- EN: Looks -->
+	<IA_W_Looks>Образы</IA_W_Looks>
+	<!-- EN: Back to the weapon looks. This weapon stays as it is. -->
+	<IA_W_LooksTip>Обратно к образам оружия. Это оружие останется как есть.</IA_W_LooksTip>
+	<!-- EN: Weapon looks -->
+	<IA_W_LooksTitle>Образы оружия</IA_W_LooksTitle>
+	<!-- EN: Pot -->
+	<IA_W_MagicAbbr_0>Пот</IA_W_MagicAbbr_0>
+	<!-- EN: Mag -->
+	<IA_W_MagicAbbr_1>Маг</IA_W_MagicAbbr_1>
+	<!-- EN: Rch -->
+	<IA_W_MagicAbbr_2>Дал</IA_W_MagicAbbr_2>
+	<!-- EN: Cst -->
+	<IA_W_MagicAbbr_3>Сто</IA_W_MagicAbbr_3>
+	<!-- EN: Cd -->
+	<IA_W_MagicAbbr_4>КД</IA_W_MagicAbbr_4>
+	<!-- EN: Res -->
+	<IA_W_MagicAbbr_5>Соп</IA_W_MagicAbbr_5>
+	<!-- EN: Reg -->
+	<IA_W_MagicAbbr_6>Рег</IA_W_MagicAbbr_6>
+	<!-- EN: Mc -->
+	<IA_W_MagicAbbr_7>Мн</IA_W_MagicAbbr_7>
+	<!-- EN: Magnet off: parts stay where dropped -->
+	<IA_W_MagnetOff>Магнит выключен: детали остаются, где брошены</IA_W_MagnetOff>
+	<!-- EN: Magnet on: parts snap to their spot -->
+	<IA_W_MagnetOn>Магнит включён: детали прилипают к своему месту</IA_W_MagnetOn>
+	<!-- EN: {0} kg -->
+	<IA_W_MassLine>{0} кг</IA_W_MassLine>
+	<!-- EN: Parts merged into one shape. -->
+	<IA_W_Merged>Детали объединены в одну форму.</IA_W_Merged>
+	<!-- EN: Left / right -->
+	<IA_W_MirrorLeftRight>Влево / вправо</IA_W_MirrorLeftRight>
+	<!-- EN: None -->
+	<IA_W_MirrorNone>Нет</IA_W_MirrorNone>
+	<!-- EN: Mirror copy -->
+	<IA_W_MirrorTitle>Зеркальная копия</IA_W_MirrorTitle>
+	<!-- EN: Up / down -->
+	<IA_W_MirrorUpDown>Вверх / вниз</IA_W_MirrorUpDown>
+	<!-- EN: Mana Odyssey -->
+	<IA_W_ModFlag_ManaOdyssey>Mana Odyssey</IA_W_ModFlag_ManaOdyssey>
+	<!-- EN: No attack part: add a blade, head, barrel or limb. -->
+	<IA_W_NoAttack>Нет атакующей детали: добавьте клинок, головку, ствол или плечо.</IA_W_NoAttack>
+	<!-- EN: Nothing saved yet. Press Save in the weapon workshop to keep a weapon here. -->
+	<IA_W_NoBlueprints>Пока ничего не сохранено. Нажмите «Сохранить» в мастерской оружия, чтобы сохранить здесь оружие.</IA_W_NoBlueprints>
+	<!-- EN: No parts match. -->
+	<IA_W_NoParts>Нет подходящих деталей.</IA_W_NoParts>
+	<!-- EN: Off -->
+	<IA_W_Off>Выкл</IA_W_Off>
+	<!-- EN: On -->
+	<IA_W_On>Вкл</IA_W_On>
+	<!-- EN: Pair left / right -->
+	<IA_W_PairLeftRight>Пара слева / справа</IA_W_PairLeftRight>
+	<!-- EN: Linked -->
+	<IA_W_PairLinked>Связана</IA_W_PairLinked>
+	<!-- EN: Linked pair -->
+	<IA_W_PairTitle>Связанная пара</IA_W_PairTitle>
+	<!-- EN: Pair up / down -->
+	<IA_W_PairUpDown>Пара вверх / вниз</IA_W_PairUpDown>
+	<!-- EN: Close (Esc) -->
+	<IA_W_PanelClose>Закрыть (Esc)</IA_W_PanelClose>
+	<!-- EN: Parts ({0}) -->
+	<IA_W_Parts>Детали ({0})</IA_W_Parts>
+	<!-- EN: Several parts turn around the middle of the selection -->
+	<IA_W_PivotCentre>Несколько деталей поворачиваются вокруг середины выбора</IA_W_PivotCentre>
+	<!-- EN: Mid -->
+	<IA_W_PivotCentreAbbr>Сер</IA_W_PivotCentreAbbr>
+	<!-- EN: Several parts turn around the part selected first -->
+	<IA_W_PivotFirst>Несколько деталей поворачиваются вокруг детали, выбранной первой</IA_W_PivotFirst>
+	<!-- EN: 1st -->
+	<IA_W_PivotFirstAbbr>1-я</IA_W_PivotFirstAbbr>
+	<!-- EN: Turning several parts: around the middle of the selection, or around the part selected first -->
+	<IA_W_PivotTip>Поворот нескольких деталей: вокруг середины выбора или вокруг детали, выбранной первой</IA_W_PivotTip>
+	<!-- EN: Placement: -->
+	<IA_W_PlacementHeader>Размещение:</IA_W_PlacementHeader>
+	<!-- EN: Fine -->
+	<IA_W_PreciseAbbr>Точ</IA_W_PreciseAbbr>
+	<!-- EN: Precise off -->
+	<IA_W_PreciseOff>Точный режим выключен</IA_W_PreciseOff>
+	<!-- EN: Precise on: slow drags, no snapping -->
+	<IA_W_PreciseOn>Точный режим включён: медленные перетаскивания, без прилипания</IA_W_PreciseOn>
+	<!-- EN: Precise: every drag, turn and resize goes 4x slower, without snapping. Hold Ctrl for the same while dragging -->
+	<IA_W_PreciseTip>Точный режим: каждое перетаскивание, поворот и изменение размера идут в 4 раза медленнее, без прилипания. Удерживайте Ctrl для того же при перетаскивании</IA_W_PreciseTip>
+	<!-- EN: Produce now (dev: free) -->
+	<IA_W_Produce>Произвести сейчас (отладка: бесплатно)</IA_W_Produce>
+	<!-- EN: Add parts first. -->
+	<IA_W_ProduceEmpty>Сначала добавьте детали.</IA_W_ProduceEmpty>
+	<!-- EN: Makes this weapon on the ground next to a colonist. -->
+	<IA_W_ProduceTip>Создаёт это оружие на земле рядом с колонистом.</IA_W_ProduceTip>
+	<!-- EN: {0} was made. -->
+	<IA_W_Produced>{0} создано.</IA_W_Produced>
+	<!-- EN: range {0}, aim {1} s, damage {2}, accuracy {3} -->
+	<IA_W_RangedLine>дальность {0}, прицеливание {1} с, урон {2}, точность {3}</IA_W_RangedLine>
+	<!-- EN: Redo (Ctrl+Y) -->
+	<IA_W_RedoTip>Повторить (Ctrl+Y)</IA_W_RedoTip>
+	<!-- EN: Reset hands -->
+	<IA_W_ResetHands>Сбросить руки</IA_W_ResetHands>
+	<!-- EN: Add a part first. -->
+	<IA_W_SaveNothing>Сначала добавьте деталь.</IA_W_SaveNothing>
+	<!-- EN: Bend -->
+	<IA_W_SculptBend>Изгиб</IA_W_SculptBend>
+	<!-- EN: Curve -->
+	<IA_W_SculptCurve>Изгиб</IA_W_SculptCurve>
+	<!-- EN: Depth -->
+	<IA_W_SculptDepth>Глубина</IA_W_SculptDepth>
+	<!-- EN: Edge -->
+	<IA_W_SculptEdge>Лезвие</IA_W_SculptEdge>
+	<!-- EN: Jagged -->
+	<IA_W_SculptEdge_Jagged>Рваное</IA_W_SculptEdge_Jagged>
+	<!-- EN: Plain -->
+	<IA_W_SculptEdge_None>Обычное</IA_W_SculptEdge_None>
+	<!-- EN: Serrated -->
+	<IA_W_SculptEdge_Serrated>Зазубренное</IA_W_SculptEdge_Serrated>
+	<!-- EN: Wavy -->
+	<IA_W_SculptEdge_Wavy>Волнистое</IA_W_SculptEdge_Wavy>
+	<!-- EN: Flange size -->
+	<IA_W_SculptFlangeDepth>Размер фланца</IA_W_SculptFlangeDepth>
+	<!-- EN: Sharpness -->
+	<IA_W_SculptFlangeSharp>Острота</IA_W_SculptFlangeSharp>
+	<!-- EN: Flanges -->
+	<IA_W_SculptFlanges>Фланцы</IA_W_SculptFlanges>
+	<!-- EN: Hook -->
+	<IA_W_SculptHook>Крюк</IA_W_SculptHook>
+	<!-- EN: Curved -->
+	<IA_W_SculptP_Curved>Изогнутая</IA_W_SculptP_Curved>
+	<!-- EN: Curved the other way -->
+	<IA_W_SculptP_CurvedBack>Изогнутая в другую сторону</IA_W_SculptP_CurvedBack>
+	<!-- EN: As drawn -->
+	<IA_W_SculptP_Even>Как нарисовано</IA_W_SculptP_Even>
+	<!-- EN: 4 flanges -->
+	<IA_W_SculptP_Flanges4>4 фланца</IA_W_SculptP_Flanges4>
+	<!-- EN: 6 flanges -->
+	<IA_W_SculptP_Flanges6>6 фланцев</IA_W_SculptP_Flanges6>
+	<!-- EN: Narrow tip -->
+	<IA_W_SculptP_NarrowTip>Узкое остриё</IA_W_SculptP_NarrowTip>
+	<!-- EN: No flanges -->
+	<IA_W_SculptP_NoFlanges>Без фланцев</IA_W_SculptP_NoFlanges>
+	<!-- EN: S-curve -->
+	<IA_W_SculptP_SCurve>S-кривая</IA_W_SculptP_SCurve>
+	<!-- EN: S-curve the other way -->
+	<IA_W_SculptP_SCurveBack>S-кривая в другую сторону</IA_W_SculptP_SCurveBack>
+	<!-- EN: Slim -->
+	<IA_W_SculptP_Slim>Стройная</IA_W_SculptP_Slim>
+	<!-- EN: 8 spikes -->
+	<IA_W_SculptP_Spikes8>8 шипов</IA_W_SculptP_Spikes8>
+	<!-- EN: Straight -->
+	<IA_W_SculptP_Straight>Прямая</IA_W_SculptP_Straight>
+	<!-- EN: Wide base -->
+	<IA_W_SculptP_WideBase>Широкое основание</IA_W_SculptP_WideBase>
+	<!-- EN: Wide tip -->
+	<IA_W_SculptP_WideTip>Широкое остриё</IA_W_SculptP_WideTip>
+	<!-- EN: Back to the drawn shape -->
+	<IA_W_SculptReset>Обратно к нарисованной форме</IA_W_SculptReset>
+	<!-- EN: S-curve -->
+	<IA_W_SculptS>S-кривая</IA_W_SculptS>
+	<!-- EN: Both -->
+	<IA_W_SculptSides_Both>Обе стороны</IA_W_SculptSides_Both>
+	<!-- EN: Left -->
+	<IA_W_SculptSides_Left>Слева</IA_W_SculptSides_Left>
+	<!-- EN: Right -->
+	<IA_W_SculptSides_Right>Справа</IA_W_SculptSides_Right>
+	<!-- EN: Teeth -->
+	<IA_W_SculptTeeth>Зубья</IA_W_SculptTeeth>
+	<!-- EN: Tip -->
+	<IA_W_SculptTip>Остриё</IA_W_SculptTip>
+	<!-- EN: Clipped -->
+	<IA_W_SculptTip_Clipped>Срезанное</IA_W_SculptTip_Clipped>
+	<!-- EN: Hooked -->
+	<IA_W_SculptTip_Hooked>Крюкообразное</IA_W_SculptTip_Hooked>
+	<!-- EN: As drawn -->
+	<IA_W_SculptTip_Keep>Как нарисовано</IA_W_SculptTip_Keep>
+	<!-- EN: Point -->
+	<IA_W_SculptTip_Point>Острое</IA_W_SculptTip_Point>
+	<!-- EN: Round -->
+	<IA_W_SculptTip_Round>Круглое</IA_W_SculptTip_Round>
+	<!-- EN: Square -->
+	<IA_W_SculptTip_Square>Квадратное</IA_W_SculptTip_Square>
+	<!-- EN: Width -->
+	<IA_W_SculptWidth>Ширина</IA_W_SculptWidth>
+	<!-- EN: Width at root -->
+	<IA_W_SculptWidthRoot>Ширина у основания</IA_W_SculptWidthRoot>
+	<!-- EN: Width at tip -->
+	<IA_W_SculptWidthTip>Ширина у острия</IA_W_SculptWidthTip>
+	<!-- EN: Clear the search -->
+	<IA_W_SearchClear>Очистить поиск</IA_W_SearchClear>
+	<!-- EN: Length -->
+	<IA_W_SizeLength>Длина</IA_W_SizeLength>
+	<!-- EN: Size -->
+	<IA_W_SizeReset>Размер</IA_W_SizeReset>
+	<!-- EN: Turn -->
+	<IA_W_SizeTurn>Повернуть</IA_W_SizeTurn>
+	<!-- EN: Width -->
+	<IA_W_SizeWidth>Ширина</IA_W_SizeWidth>
+	<!-- EN: Add parts from the left. -->
+	<IA_W_StackEmpty>Добавляйте детали слева.</IA_W_StackEmpty>
+	<!-- EN: Click or drag parts from the left onto the weapon. -->
+	<IA_W_StageEmpty>Нажимайте или перетаскивайте детали слева на оружие.</IA_W_StageEmpty>
+	<!-- EN: Click a part to select it, Shift adds. Drag to move, wheel to resize, Shift+wheel to turn, arrows to nudge. M: magnet. -->
+	<IA_W_StageTip>Нажмите деталь, чтобы выбрать её, Shift добавляет. Перетаскивайте для перемещения, колесо для размера, Shift+колесо для поворота, стрелки для сдвига. M: магнит.</IA_W_StageTip>
+	<!-- EN: Acc -->
+	<IA_W_StatAbbr_Accuracy>Тчн</IA_W_StatAbbr_Accuracy>
+	<!-- EN: Dmg -->
+	<IA_W_StatAbbr_Damage>Урн</IA_W_StatAbbr_Damage>
+	<!-- EN: Rng -->
+	<IA_W_StatAbbr_Range>Дал</IA_W_StatAbbr_Range>
+	<!-- EN: Aim -->
+	<IA_W_StatAbbr_Warmup>Цел</IA_W_StatAbbr_Warmup>
+	<!-- EN: Click a part on the weapon to edit it -->
+	<IA_W_StripHint>Нажмите деталь на оружии, чтобы отредактировать её</IA_W_StripHint>
+	<!-- EN: Weapons -->
+	<IA_W_Tab>Оружие</IA_W_Tab>
+	<!-- EN: With this crystal the weapon casts {0}: {1} charges, one comes back every {2} hours, reloaded with {3}. Anyone who holds it can cast it, mage or not. Strength: {4}. -->
+	<IA_W_Tip_BoundSpell>С этим кристаллом оружие колдует {0}: зарядов {1}, один возвращается каждые {2} часов, перезарядка {3}. Любой держащий его может колдовать, маг или нет. Сила: {4}.</IA_W_Tip_BoundSpell>
+	<!-- EN: Weapon looks: ready-made weapons and your weapon blueprints -->
+	<IA_W_Tip_GalleryTab>Образы оружия: готовое оружие и ваши чертежи оружия</IA_W_Tip_GalleryTab>
+	<!-- EN: Show where the hands hold the weapon. Drag a mark to move it. -->
+	<IA_W_Tip_HandMarks>Показать, где руки держат оружие. Перетаскивайте метку, чтобы двигать её.</IA_W_Tip_HandMarks>
+	<!-- EN: Show a pawn holding this weapon at game size -->
+	<IA_W_Tip_HandPreview>Показать пешку, держащую это оружие в игровом размере</IA_W_Tip_HandPreview>
+	<!-- EN: How the weapon is held. Switch it above the picture. -->
+	<IA_W_Tip_HandsLine>Как держится оружие. Переключайте над картинкой.</IA_W_Tip_HandsLine>
+	<!-- EN: Held in one hand. The other hand stays free for a shield or a second weapon, and the wielder dodges a little better. -->
+	<IA_W_Tip_HandsOne>Держится в одной руке. Другая рука остаётся свободной для щита или второго оружия, а владелец чуть лучше уклоняется.</IA_W_Tip_HandsOne>
+	<!-- EN: Held in both hands. Strikes hit harder; heavy weapons also swing faster, light ones a little slower. Guns aim steadier and faster. The wielder dodges a little less. -->
+	<IA_W_Tip_HandsTwo>Держится в обеих руках. Удары бьют сильнее; тяжёлое оружие также взмахивает быстрее, лёгкое чуть медленнее. Ружья целятся ровнее и быстрее. Владелец чуть хуже уклоняется.</IA_W_Tip_HandsTwo>
+	<!-- EN: {0}: ready-made and your blueprints -->
+	<IA_W_Tip_Kind>{0}: готовые и ваши чертежи</IA_W_Tip_Kind>
+	<!-- EN: Every weapon: ready-made and your blueprints -->
+	<IA_W_Tip_KindAll>Каждое оружие: готовые и ваши чертежи</IA_W_Tip_KindAll>
+	<!-- EN: Link two parts of the same kind as a mirrored pair (the second follows the first) -->
+	<IA_W_Tip_Link>Связать две детали одного вида как зеркальную пару (вторая следует за первой)</IA_W_Tip_Link>
+	<!-- EN: {0}: {1} for the mage who holds it (Mana Odyssey) -->
+	<IA_W_Tip_MagicStat>{0}: {1} для мага, держащего его (Mana Odyssey)</IA_W_Tip_MagicStat>
+	<!-- EN: Merge: the selected parts become one shape with one outline (each keeps its colour) -->
+	<IA_W_Tip_Merge>Объединить: выбранные детали становятся одной формой с одним контуром (каждая сохраняет свой цвет)</IA_W_Tip_Merge>
+	<!-- EN: Mana Odyssey's crystals. A weapon with one casts the crystal's spell: anyone who holds it can cast it, mage or not, a few times, and reloads it with crystals of that kind. -->
+	<IA_W_Tip_ModFlag_ManaOdyssey>Кристаллы Mana Odyssey. Оружие с таким кристаллом колдует его заклинание: любой держащий его может колдовать, маг или нет, несколько раз, и перезаряжается кристаллами этого вида.</IA_W_Tip_ModFlag_ManaOdyssey>
+	<!-- EN: Outline: thickness and the outline eraser brush -->
+	<IA_W_Tip_Outline>Контур: толщина и кисть-ластик контура</IA_W_Tip_Outline>
+	<!-- EN: Adds a second part on the other side. Change one half and the other follows mirrored. -->
+	<IA_W_Tip_PairMake>Добавляет вторую деталь на другую сторону. Измените одну половину — другая последует зеркально.</IA_W_Tip_PairMake>
+	<!-- EN: Only for single parts without a mirror copy -->
+	<IA_W_Tip_PairNo>Только для одиночных деталей без зеркальной копии</IA_W_Tip_PairNo>
+	<!-- EN: Remove the other half and keep this one -->
+	<IA_W_Tip_RemoveOtherSide>Удалить другую половину и оставить эту</IA_W_Tip_RemoveOtherSide>
+	<!-- EN: Put the hands back on the automatic spots. -->
+	<IA_W_Tip_ResetHands>Вернуть руки на автоматические места.</IA_W_Tip_ResetHands>
+	<!-- EN: Save this weapon as a blueprint. It shows in Weapon looks under My blueprints. -->
+	<IA_W_Tip_Save>Сохранить это оружие как чертёж. Оно появится в образах оружия в разделе «Мои чертежи».</IA_W_Tip_Save>
+	<!-- EN: Sculpt: curve, width, edge, tip and flanges, picked from pictures -->
+	<IA_W_Tip_Sculpt>Скульптура: изгиб, ширина, лезвие, остриё и фланцы, выбираемые по картинкам</IA_W_Tip_Sculpt>
+	<!-- EN: Open the weapon workshop. Close it to come back here. -->
+	<IA_W_Tip_Tab>Открыть мастерскую оружия. Закройте её, чтобы вернуться сюда.</IA_W_Tip_Tab>
+	<!-- EN: Turn back to how the part is drawn -->
+	<IA_W_Tip_TurnReset>Повернуть обратно, как нарисована деталь</IA_W_Tip_TurnReset>
+	<!-- EN: Make both halves single parts -->
+	<IA_W_Tip_Unlink>Сделать обе половины одиночными деталями</IA_W_Tip_Unlink>
+	<!-- EN: Merged. Click to take the merge apart -->
+	<IA_W_Tip_Unmerge>Объединено. Нажмите, чтобы разобрать объединение</IA_W_Tip_Unmerge>
+	<!-- EN: Open this weapon in the workshop. Undo brings back the old one. -->
+	<IA_W_Tip_UseLook>Открыть это оружие в мастерской. Отменить вернёт прежнее.</IA_W_Tip_UseLook>
+	<!-- EN: The size of the whole weapon in the game, in a pawn's hand and on the ground. The parts stay as they are. Turn on the pawn preview at the top of the stage to see the real size. Daggers, wands and revolvers start smaller. -->
+	<IA_W_Tip_WeaponSize>Размер всего оружия в игре, в руке пешки и на земле. Детали остаются как есть. Включите предпросмотр пешки вверху сцены, чтобы увидеть настоящий размер. Кинжалы, палочки и револьверы начинают меньшими.</IA_W_Tip_WeaponSize>
+	<!-- EN: Back to this kind's size -->
+	<IA_W_Tip_WeaponSizeReset>Обратно к размеру этого вида</IA_W_Tip_WeaponSizeReset>
+	<!-- EN: Weapon workshop -->
+	<IA_W_Title>Мастерская оружия</IA_W_Title>
+	<!-- EN: The window is too small for the weapon workshop. -->
+	<IA_W_TooSmall>Окно слишком маленькое для мастерской оружия.</IA_W_TooSmall>
+	<!-- EN: Me -->
+	<IA_W_ToolAbbr_Merge>Объ</IA_W_ToolAbbr_Merge>
+	<!-- EN: Ol -->
+	<IA_W_ToolAbbr_Outline>Кон</IA_W_ToolAbbr_Outline>
+	<!-- EN: Sc -->
+	<IA_W_ToolAbbr_Sculpt>Ску</IA_W_ToolAbbr_Sculpt>
+	<!-- EN: Colour -->
+	<IA_W_ToolColour>Цвет</IA_W_ToolColour>
+	<!-- EN: Copy (Ctrl+D) -->
+	<IA_W_ToolCopy>Копировать (Ctrl+D)</IA_W_ToolCopy>
+	<!-- EN: Cut -->
+	<IA_W_ToolCut>Срез</IA_W_ToolCut>
+	<!-- EN: Remove (Delete) -->
+	<IA_W_ToolDelete>Удалить (Delete)</IA_W_ToolDelete>
+	<!-- EN: Flip -->
+	<IA_W_ToolFlip>Отразить</IA_W_ToolFlip>
+	<!-- EN: Layer -->
+	<IA_W_ToolLayer>Слой</IA_W_ToolLayer>
+	<!-- EN: Copy for looks only, no stats (Ctrl+Shift+D) -->
+	<IA_W_ToolLookOnly>Копия только для внешнего вида, без характеристик (Ctrl+Shift+D)</IA_W_ToolLookOnly>
+	<!-- EN: Material -->
+	<IA_W_ToolMaterial>Материал</IA_W_ToolMaterial>
+	<!-- EN: Merge into one shape (two or more parts) -->
+	<IA_W_ToolMerge>Объединить в одну форму (две детали и больше)</IA_W_ToolMerge>
+	<!-- EN: Mirror copy -->
+	<IA_W_ToolMirror>Зеркальная копия</IA_W_ToolMirror>
+	<!-- EN: Outline -->
+	<IA_W_ToolOutline>Контур</IA_W_ToolOutline>
+	<!-- EN: Sculpt -->
+	<IA_W_ToolSculpt>Скульптура</IA_W_ToolSculpt>
+	<!-- EN: Size and turn -->
+	<IA_W_ToolSize>Размер и поворот</IA_W_ToolSize>
+	<!-- EN: Swap -->
+	<IA_W_ToolSwap>Заменить</IA_W_ToolSwap>
+	<!-- EN: Unmerge -->
+	<IA_W_ToolUnmerge>Разъединить</IA_W_ToolUnmerge>
+	<!-- EN: Upright -->
+	<IA_W_TurnReset>Вертикально</IA_W_TurnReset>
+	<!-- EN: Undo (Ctrl+Z) -->
+	<IA_W_UndoTip>Отменить (Ctrl+Z)</IA_W_UndoTip>
+	<!-- EN: {0} silver -->
+	<IA_W_ValueLine>{0} серебра</IA_W_ValueLine>
+	<!-- EN: Weapon size -->
+	<IA_W_WeaponSize>Размер оружия</IA_W_WeaponSize>
+	<!-- EN: Fires like: {0} -->
+	<IA_WeaponFiresLike>Стреляет как: {0}</IA_WeaponFiresLike>
+	<!-- EN: Parts: -->
+	<IA_WeaponPartsHeader>Детали:</IA_WeaponPartsHeader>
+	<!-- EN: forged weapon -->
+	<IA_WeaponUnnamed>кованое оружие</IA_WeaponUnnamed>
+	<!-- EN: {0}: {1} -->
+	<IA_WearerOffset>{0}: {1}</IA_WearerOffset>
+	<!-- EN: width -->
+	<IA_Width>ширина</IA_Width>
+	<!-- EN: {0} by body zone -->
+	<IA_ZoneArmor>{0} по зонам тела</IA_ZoneArmor>
+	<!-- EN: The {0} armor of each body zone this item covers. Each zone takes the pieces that really cover it there. -->
+	<IA_ZoneArmorDesc>Броня {0} каждой зоны тела, которую закрывает это изделие. Каждая зона берёт детали, которые действительно её там закрывают.</IA_ZoneArmorDesc>
+	<!-- EN: arms -->
+	<IA_ZoneBoth_Arms>руки</IA_ZoneBoth_Arms>
+	<!-- EN: hands -->
+	<IA_ZoneBoth_Hands>кисти</IA_ZoneBoth_Hands>
+	<!-- EN: legs -->
+	<IA_ZoneBoth_Legs>ноги</IA_ZoneBoth_Legs>
+	<!-- EN: shoulders -->
+	<IA_ZoneBoth_Shoulders>плечи</IA_ZoneBoth_Shoulders>
+	<!-- EN: left arm -->
+	<IA_Zone_ArmLeft>левая рука</IA_Zone_ArmLeft>
+	<!-- EN: right arm -->
+	<IA_Zone_ArmRight>правая рука</IA_Zone_ArmRight>
+	<!-- EN: eyes -->
+	<IA_Zone_Eyes>глаза</IA_Zone_Eyes>
+	<!-- EN: face -->
+	<IA_Zone_Face>лицо</IA_Zone_Face>
+	<!-- EN: left hand -->
+	<IA_Zone_HandLeft>левая кисть</IA_Zone_HandLeft>
+	<!-- EN: right hand -->
+	<IA_Zone_HandRight>правая кисть</IA_Zone_HandRight>
+	<!-- EN: top of the head -->
+	<IA_Zone_HeadTop>верх головы</IA_Zone_HeadTop>
+	<!-- EN: left leg -->
+	<IA_Zone_LegLeft>левая нога</IA_Zone_LegLeft>
+	<!-- EN: right leg -->
+	<IA_Zone_LegRight>правая нога</IA_Zone_LegRight>
+	<!-- EN: neck -->
+	<IA_Zone_Neck>шея</IA_Zone_Neck>
+	<!-- EN: left shoulder -->
+	<IA_Zone_ShoulderLeft>левое плечо</IA_Zone_ShoulderLeft>
+	<!-- EN: right shoulder -->
+	<IA_Zone_ShoulderRight>правое плечо</IA_Zone_ShoulderRight>
+	<!-- EN: torso -->
+	<IA_Zone_Torso>торс</IA_Zone_Torso>
+</LanguageData>
