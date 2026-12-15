@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.4.4] - 2026-12-15
+
+### Fixed
+- Auditor no longer counts backing-field injection paths (`<...>k__BackingField...gizmoLabel`) as missing translations: they cannot be expressed as DefInjected XML element names (angle brackets are illegal in tag names), their visible text is the referenced def's own label (translated separately), and they previously produced malformed template files on export.
+
 ## [2.4.3] - 2026-12-15
 
 ### Fixed

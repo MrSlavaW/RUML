@@ -275,6 +275,12 @@ namespace RUML
                             if (!reportsByPack.TryGetValue(currentDef.modContentPack, out rep)) return;
                             if (fieldInfo != null && fieldInfo.Name == "debugLabel") return;
                             if (suggestedPath != null && suggestedPath.EndsWith(".debugLabel")) return;
+                            // Backing-field paths (<CompPropsVehicleTurrets>k__BackingField...gizmoLabel)
+                            // cannot be expressed as DefInjected XML element names (< > are illegal
+                            // in tag names) — their visible text comes from the turret's own def
+                            // label, which is translated separately. Counting them produced
+                            // phantom missing strings (and malformed template files on export).
+                            if (suggestedPath != null && suggestedPath.Contains("k__BackingField")) return;
 
                             ThingDef td = currentDef as ThingDef;
                             if (td != null)
