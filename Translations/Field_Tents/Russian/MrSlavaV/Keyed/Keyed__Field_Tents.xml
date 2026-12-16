@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Always show interior -->
+	<FieldTentAlwaysShowInteriorLabel>Always show interior</FieldTentAlwaysShowInteriorLabel>
+	<!-- EN: Always show interior is enabled: hover-only and center opacity do not close the canopy until this option is disabled. -->
+	<FieldTentAlwaysShowInteriorNote>Always show interior is enabled: hover-only and center opacity do not close the canopy until this option is disabled.</FieldTentAlwaysShowInteriorNote>
+	<!-- EN: Keep every tent's interior revealed, even when empty and not hovered. This overrides hover-only mode and temporarily uses a transparent center. Your saved center-opacity preference is kept for other modes. The functional roof and shelter remain active. Default: disabled. -->
+	<FieldTentAlwaysShowInteriorTooltip>Keep every tent's interior revealed, even when empty and not hovered. This overrides hover-only mode and temporarily uses a transparent center. Your saved center-opacity preference is kept for other modes. The functional roof and shelter remain active. Default: disabled.</FieldTentAlwaysShowInteriorTooltip>
+	<!-- EN: {0} is blocking this tent. Move it first; objects will not be automatically deconstructed to make room. -->
+	<FieldTentBlockedRelocation>{0} is blocking this tent. Move it first; objects will not be automatically deconstructed to make room.</FieldTentBlockedRelocation>
+	<!-- EN: Packed furniture and supplies: {0} Packed flooring (construction materials): {1} -->
+	<FieldTentCargoMassExplanation>Packed furniture and supplies: {0} Packed flooring (construction materials): {1}</FieldTentCargoMassExplanation>
+	<!-- EN: Set the center opacity for all tents when their interiors are revealed. Corners remain visible using the original tent artwork. 0% is transparent; 100% is opaque. Default: 0%. This setting applies to existing and new tents across all saves. -->
+	<FieldTentCenterOpacityDescription>Set the center opacity for all tents when their interiors are revealed. Corners remain visible using the original tent artwork. 0% is transparent; 100% is opaque. Default: 0%. This setting applies to existing and new tents across all saves.</FieldTentCenterOpacityDescription>
+	<!-- EN: Center opacity: {0} -->
+	<FieldTentCenterOpacityLabel>Center opacity: {0}</FieldTentCenterOpacityLabel>
+	<!-- EN: Prevent casual prisoner exits -->
+	<FieldTentContainPrisonersLabel>Prevent casual prisoner exits</FieldTentContainPrisonersLabel>
+	<!-- EN: Colony prisoners in player-owned tents cannot casually walk outside. Wardens can still carry or escort them, player-directed caravan transport and prisoner release remain possible, and genuine prison breaks are allowed. All movement must still respect the tent entrance. This is not an unbreakable prison or a replacement for prison beds and wardens. Default: disabled. -->
+	<FieldTentContainPrisonersTooltip>Colony prisoners in player-owned tents cannot casually walk outside. Wardens can still carry or escort them, player-directed caravan transport and prisoner release remain possible, and genuine prison breaks are allowed. All movement must still respect the tent entrance. This is not an unbreakable prison or a replacement for prison beds and wardens. Default: disabled.</FieldTentContainPrisonersTooltip>
+	<!-- EN: Cannot place {0}: {1} -->
+	<FieldTentCopyBlocked>Cannot place {0}: {1}</FieldTentCopyBlocked>
+	<!-- EN: Place a new tent with the same fabric, furniture materials, styles and flooring layout. Rotate to turn the whole layout. Colonists must supply the normal materials and construction work; painted colors add normal dye jobs after construction. Copies only finished, player-owned buildings fully inside the tent and buildable flooring. Pawns, loose items, stored supplies, quality, bed ownership and bills are not copied. The original tent and its contents are left untouched. Placement refuses conflicting objects, existing construction orders and different constructed floors at the destination. No-cost sleeping spots are placed immediately, as in normal construction. -->
+	<FieldTentCopyContentsDescription>Place a new tent with the same fabric, furniture materials, styles and flooring layout. Rotate to turn the whole layout. Colonists must supply the normal materials and construction work; painted colors add normal dye jobs after construction. Copies only finished, player-owned buildings fully inside the tent and buildable flooring. Pawns, loose items, stored supplies, quality, bed ownership and bills are not copied. The original tent and its contents are left untouched. Placement refuses conflicting objects, existing construction orders and different constructed floors at the destination. No-cost sleeping spots are placed immediately, as in normal construction.</FieldTentCopyContentsDescription>
+	<!-- EN: Build copy with contents -->
+	<FieldTentCopyContentsLabel>Build copy with contents</FieldTentCopyContentsLabel>
+	<!-- EN: The copied layout could not be placed. Its new construction orders have been removed; check the error log. -->
+	<FieldTentCopyFailed>The copied layout could not be placed. Its new construction orders have been removed; check the error log.</FieldTentCopyFailed>
+	<!-- EN: The copied floor would conflict with existing flooring, paint or a floor order. Clear the destination first. -->
+	<FieldTentCopyFloorConflict>The copied floor would conflict with existing flooring, paint or a floor order. Clear the destination first.</FieldTentCopyFloorConflict>
+	<!-- EN: Cannot copy this layout safely: {0} and {1} have incompatible construction footprints. -->
+	<FieldTentCopyIncompatible>Cannot copy this layout safely: {0} and {1} have incompatible construction footprints.</FieldTentCopyIncompatible>
+	<!-- EN: Layout materials (maximum, including paint) -->
+	<FieldTentCopyMaterials>Layout materials (maximum, including paint)</FieldTentCopyMaterials>
+	<!-- EN: The destination is occupied by {0}. Move it first; copying will not destroy existing objects. -->
+	<FieldTentCopyProtectedObject>The destination is occupied by {0}. Move it first; copying will not destroy existing objects.</FieldTentCopyProtectedObject>
+	<!-- EN: Cannot copy this layout: {0} is not currently available for normal construction. -->
+	<FieldTentCopyUnavailable>Cannot copy this layout: {0} is not currently available for normal construction.</FieldTentCopyUnavailable>
+	<!-- EN: Unpack the remaining contents and floors before copying this tent's layout. -->
+	<FieldTentCopyUnpackFirst>Unpack the remaining contents and floors before copying this tent's layout.</FieldTentCopyUnpackFirst>
+	<!-- EN: Place this tent layout on the map where it was copied. -->
+	<FieldTentCopyWrongMap>Place this tent layout on the map where it was copied.</FieldTentCopyWrongMap>
+	<!-- EN: Shelter exposed to outside air -->
+	<FieldTentExposed>Shelter exposed to outside air</FieldTentExposed>
+	<!-- EN: {0} opens into this tent. -->
+	<FieldTentFlapFrom>{0} opens into this tent.</FieldTentFlapFrom>
+	<!-- EN: Entrance opens into {0}. -->
+	<FieldTentFlapInto>Entrance opens into {0}.</FieldTentFlapInto>
+	<!-- EN: {0} packed floor tiles cannot be laid yet: {1} -->
+	<FieldTentFloorBlocked>{0} packed floor tiles cannot be laid yet: {1}</FieldTentFloorBlocked>
+	<!-- EN: a floor or bridge is already there. -->
+	<FieldTentFloorExisting>a floor or bridge is already there.</FieldTentFloorExisting>
+	<!-- EN: other flooring is planned there. -->
+	<FieldTentFloorPlanned>other flooring is planned there.</FieldTentFloorPlanned>
+	<!-- EN: Reveal interior only on hover -->
+	<FieldTentHoverOnlyRoofLabel>Reveal interior only on hover</FieldTentHoverOnlyRoofLabel>
+	<!-- EN: When enabled, the canopy's center fades to the chosen opacity while your mouse is over the tent's usable floor. Pawns inside do not reveal the interior. When disabled, hovering or having a pawn inside reveals it. -->
+	<FieldTentHoverOnlyRoofTooltip>When enabled, the canopy's center fades to the chosen opacity while your mouse is over the tent's usable floor. Pawns inside do not reveal the interior. When disabled, hovering or having a pawn inside reveals it.</FieldTentHoverOnlyRoofTooltip>
+	<!-- EN: Indoor shelter: {0} -->
+	<FieldTentIndoorTemperature>Indoor shelter: {0}</FieldTentIndoorTemperature>
+	<!-- EN: {0} tent-effect compatibility was disabled for this session: {1}. Other tent features remain active. -->
+	<FieldTentOptionalCompatWarning>{0} tent-effect compatibility was disabled for this session: {1}. Other tent features remain active.</FieldTentOptionalCompatWarning>
+	<!-- EN: Packed floors: {0} tiles -->
+	<FieldTentPackedFloors>Packed floors: {0} tiles</FieldTentPackedFloors>
+	<!-- EN: and {0} more -->
+	<FieldTentPackedMore>and {0} more</FieldTentPackedMore>
+	<!-- EN: Packed contents ({0} objects): {1} -->
+	<FieldTentPackedSummary>Packed contents ({0} objects): {1}</FieldTentPackedSummary>
+	<!-- EN: Waiting to unpack {0} objects. Automatic retries are enabled. -->
+	<FieldTentPackedWaiting>Waiting to unpack {0} objects. Automatic retries are enabled.</FieldTentPackedWaiting>
+	<!-- EN: Another field tent occupies this space. -->
+	<FieldTentPlacementBlocked>Another field tent occupies this space.</FieldTentPlacementBlocked>
+	<!-- EN: Give this tent a name that stays visible when it is uninstalled and packed, carried or reinstalled. Leave the name empty to restore the default label. -->
+	<FieldTentRenameDescription>Give this tent a name that stays visible when it is uninstalled and packed, carried or reinstalled. Leave the name empty to restore the default label.</FieldTentRenameDescription>
+	<!-- EN: Rename tent -->
+	<FieldTentRenameLabel>Rename tent</FieldTentRenameLabel>
+	<!-- EN: This changes roof visibility only. The functional canopy, indoor temperature and shelter protection remain active. Changes apply immediately. -->
+	<FieldTentRoofVisibilityNote>This changes roof visibility only. The functional canopy, indoor temperature and shelter protection remain active. Changes apply immediately.</FieldTentRoofVisibilityNote>
+	<!-- EN: Cannot unpack {0}: {1} -->
+	<FieldTentUnpackBlocked>Cannot unpack {0}: {1}</FieldTentUnpackBlocked>
+	<!-- EN: Retry restoring the packed floors, furniture and supplies to their saved positions. Wild grass can be cleared, but trees, crops, existing floors and objects are protected. Clear the obstruction shown in the inspection text if something cannot be placed. -->
+	<FieldTentUnpackDescription>Retry restoring the packed floors, furniture and supplies to their saved positions. Wild grass can be cleared, but trees, crops, existing floors and objects are protected. Clear the obstruction shown in the inspection text if something cannot be placed.</FieldTentUnpackDescription>
+	<!-- EN: there is no free item space at the destination. -->
+	<FieldTentUnpackItemSpace>there is no free item space at the destination.</FieldTentUnpackItemSpace>
+	<!-- EN: Unpack contents -->
+	<FieldTentUnpackLabel>Unpack contents</FieldTentUnpackLabel>
+	<!-- EN: Packed layout data is incomplete. The stored contents have not been discarded. -->
+	<FieldTentUnpackLayoutMissing>Packed layout data is incomplete. The stored contents have not been discarded.</FieldTentUnpackLayoutMissing>
+	<!-- EN: the destination is occupied by {0}. -->
+	<FieldTentUnpackOccupied>the destination is occupied by {0}.</FieldTentUnpackOccupied>
+	<!-- EN: the saved position would be outside the map. -->
+	<FieldTentUnpackOutOfBounds>the saved position would be outside the map.</FieldTentUnpackOutOfBounds>
+	<!-- EN: {0} must move out of the way. -->
+	<FieldTentUnpackPawn>{0} must move out of the way.</FieldTentUnpackPawn>
+	<!-- EN: clear {0} at the destination first. -->
+	<FieldTentUnpackPlant>clear {0} at the destination first.</FieldTentUnpackPlant>
+	<!-- EN: Could not restore {0}. Check the error log. -->
+	<FieldTentUnpackSpawnFailed>Could not restore {0}. Check the error log.</FieldTentUnpackSpawnFailed>
+	<!-- EN: the terrain cannot support it. -->
+	<FieldTentUnpackTerrain>the terrain cannot support it.</FieldTentUnpackTerrain>
+	<!-- EN: Field Tents -->
+	<FieldTentsSettingsCategory>Field Tents</FieldTentsSettingsCategory>
+</LanguageData>

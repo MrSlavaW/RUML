@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: An arcane workbench equipped for crafting of magical equipment using gemstones.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_ArcaneCraftingBench.description>An arcane workbench equipped for crafting of магического снаряжения using драгоценных камней.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_ArcaneCraftingBench.description>
+	<!-- EN: arcane crafting bench -->
+	<RF_ArcaneCraftingBench.label>магический верстак</RF_ArcaneCraftingBench.label>
+	<!-- EN: Energy reserves -->
+	<RF_BombardPylon.comps.CompRefuelable.fuelGizmoLabel>энергия reserves</RF_BombardPylon.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until energy exhaustion -->
+	<RF_BombardPylon.comps.CompRefuelable.fuelLabel>Shots until энергия exhaustion</RF_BombardPylon.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Cannot fire: Insufficient energy -->
+	<RF_BombardPylon.comps.CompRefuelable.outOfFuelMessage>Невозможно стрелять: недостаточно энергии</RF_BombardPylon.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A gemstone pylon, magically charged to provide short and medium range combat support in an area. Requires a fresh supply of onyx after extended deployment.  The magical energy the crystal shell is barely contained and will explode upon imminent destruction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_BombardPylon.description>A драгоценный камень pylon, заряженный магией to provide short and medium range combat support in an area. Requires a fresh supply of onyx after extended deployment.  The магической энергии the crystal shell is barely contained and will explode upon imminent destruction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_BombardPylon.description>
+	<!-- EN: bombard pylon -->
+	<RF_BombardPylon.label>бомбардировочный пилон</RF_BombardPylon.label>
+	<!-- EN: The core of a defence pylon that unleashes magical bolts.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_BombardPylonTurret_Invisible.description>The core of a defence pylon that unleashes магический bolts.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_BombardPylonTurret_Invisible.description>
+	<!-- EN: Bombard pylon turret -->
+	<RF_BombardPylonTurret_Invisible.label>Bombard pylon turret</RF_BombardPylonTurret_Invisible.label>
+	<!-- EN: Bombard pylon turret -->
+	<RF_BombardPylonTurret_Invisible.verbs.Verb_LaunchProjectile.label>Bombard pylon turret</RF_BombardPylonTurret_Invisible.verbs.Verb_LaunchProjectile.label>
+	<!-- EN: Infused with magic and put in a bowl, these small crystals lower the surrounding temperature to create a cooler environment.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_ColdCrystalBowl.description>Infused with magic and put in a bowl, these small crystals ослабленный the surrounding temperature to create a cooler environment.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_ColdCrystalBowl.description>
+	<!-- EN: cold crystal bowl -->
+	<RF_ColdCrystalBowl.label>чаша с холодными кристаллами</RF_ColdCrystalBowl.label>
+	<!-- EN: A carefully crafted, magical sapphire sphere set on a small base. Can be placed on top of tables to light up a room.  People who prefer darklight work best with this light source.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_DarkstoneLamp.description>Тщательно изготовленный, магический сапфировый sphere set on a small base. Can be placed on top of tables to light up a room.  People who prefer darklight work best with this light source.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_DarkstoneLamp.description>
+	<!-- EN: darkstone lamp -->
+	<RF_DarkstoneLamp.label>лампа из тёмного камня</RF_DarkstoneLamp.label>
+	<!-- EN: A beautiful, magically charged sapphire within a carefully crafted pedestal which lights up an area.  People who prefer to work in darklight are happy with this light source.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_DarkstonePedestal.description>Красивый, заряженный магией сапфировый within a carefully crafted pedestal which lights up an area.  People who prefer to work in darklight are happy with this light source.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_DarkstonePedestal.description>
+	<!-- EN: darkstone pedestal -->
+	<RF_DarkstonePedestal.label>пьедестал из тёмного камня</RF_DarkstonePedestal.label>
+	<!-- EN: Magical gemstone blades attached to shaft, capable of cutting through armored enemies with ease.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_EmeraldBattleAxe.description>магический драгоценный камень клинокs attached to shaft, capable of cutting through armored enemies with ease.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_EmeraldBattleAxe.description>
+	<!-- EN: emerald battle axe -->
+	<RF_EmeraldBattleAxe.label>изумрудный боевой топор</RF_EmeraldBattleAxe.label>
+	<!-- EN: blade -->
+	<RF_EmeraldBattleAxe.tools.blade.label>клинок</RF_EmeraldBattleAxe.tools.blade.label>
+	<!-- EN: handle -->
+	<RF_EmeraldBattleAxe.tools.handle.label>handle</RF_EmeraldBattleAxe.tools.handle.label>
+	<!-- EN: Lovingly carved to perfection, this bow and its arrows are imbued with magical energies and can allow the user to take down enemies from a great distance.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_EmeraldBow.description>Lovingly carved to perfection, this bow and its arrows are imbued with магический energies and can allow the user to take down enemies from a great distance.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_EmeraldBow.description>
+	<!-- EN: emerald bow -->
+	<RF_EmeraldBow.label>изумрудный bow</RF_EmeraldBow.label>
+	<!-- EN: limb -->
+	<RF_EmeraldBow.tools.limb.label>limb</RF_EmeraldBow.tools.limb.label>
+	<!-- EN: emerald bow -->
+	<RF_EmeraldBow.verbs.Verb_Shoot.label>изумрудный bow</RF_EmeraldBow.verbs.Verb_Shoot.label>
+	<!-- EN: Exotic dagger with a razor-sharp edge, enchanted with magic to increase its lethality.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_EmeraldDagger.description>Exotic dagger with a razor-sharp лезвие, зачарованный with magic to increase its lethality.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_EmeraldDagger.description>
+	<!-- EN: emerald dagger -->
+	<RF_EmeraldDagger.label>изумрудный dagger</RF_EmeraldDagger.label>
+	<!-- EN: edge -->
+	<RF_EmeraldDagger.tools.edge.label>лезвие</RF_EmeraldDagger.tools.edge.label>
+	<!-- EN: handle -->
+	<RF_EmeraldDagger.tools.handle.label>handle</RF_EmeraldDagger.tools.handle.label>
+	<!-- EN: head -->
+	<RF_EmeraldDagger.tools.head.label>head</RF_EmeraldDagger.tools.head.label>
+	<!-- EN: emerald fire -->
+	<RF_EmeraldFire.label>изумрудный огонь</RF_EmeraldFire.label>
+	<!-- EN: Regal looking polearm with large gemstone blades, capable of stopping all but the largest adversaries.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_EmeraldHalberd.description>Regal looking polearm with large драгоценный камень клинокs, capable of stopping all but the largest adversaries.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_EmeraldHalberd.description>
+	<!-- EN: emerald halberd -->
+	<RF_EmeraldHalberd.label>изумрудный halberd</RF_EmeraldHalberd.label>
+	<!-- EN: point -->
+	<RF_EmeraldHalberd.tools.point-0.label>point</RF_EmeraldHalberd.tools.point-0.label>
+	<!-- EN: point -->
+	<RF_EmeraldHalberd.tools.point-1.label>point</RF_EmeraldHalberd.tools.point-1.label>
+	<!-- EN: shaft -->
+	<RF_EmeraldHalberd.tools.shaft.label>shaft</RF_EmeraldHalberd.tools.shaft.label>
+	<!-- EN: A razor sharp blade with a deadly purpose, a choice weapon for those who strive for a balance between elegance and power.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_EmeraldLongsword.description>A razor sharp клинок with a deadly purpose, a choлёд оружие for those who strive for a balance between elegance and power.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_EmeraldLongsword.description>
+	<!-- EN: emerald longsword -->
+	<RF_EmeraldLongsword.label>изумрудный longsword</RF_EmeraldLongsword.label>
+	<!-- EN: edge -->
+	<RF_EmeraldLongsword.tools.edge.label>лезвие</RF_EmeraldLongsword.tools.edge.label>
+	<!-- EN: handle -->
+	<RF_EmeraldLongsword.tools.handle.label>handle</RF_EmeraldLongsword.tools.handle.label>
+	<!-- EN: point -->
+	<RF_EmeraldLongsword.tools.point.label>point</RF_EmeraldLongsword.tools.point.label>
+	<!-- EN: An alluring glow gives away the fact that this is a magical ring. This ring allow its wearer to release destructive bolts of energy around their target.  Shields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster.  Does not drop on down or death.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_EmeraldRing.description>An alluring glow gives away the fact that this is a магический ring. This ring allow its wearer to release destructive bolts of энергия around their цель.  Shields cannot be used along with this оружие as they interfere with the flow of магический energies around the caster.  Does not drop on down or death.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_EmeraldRing.description>
+	<!-- EN: enchanted emerald ring -->
+	<RF_EmeraldRing.label>зачарованный изумрудный ring</RF_EmeraldRing.label>
+	<!-- EN: band -->
+	<RF_EmeraldRing.tools.band.label>полоса</RF_EmeraldRing.tools.band.label>
+	<!-- EN: enchanted emerald ring -->
+	<RF_EmeraldRing.verbs.Verb_LaunchProjectile.label>зачарованный изумрудный ring</RF_EmeraldRing.verbs.Verb_LaunchProjectile.label>
+	<!-- EN: Regal looking polearm with a gemstone tip, capable of puncturing through armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_EmeraldSpear.description>Regal looking polearm with a драгоценный камень tip, capable of puncturing through armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_EmeraldSpear.description>
+	<!-- EN: emerald spear -->
+	<RF_EmeraldSpear.label>изумрудный spear</RF_EmeraldSpear.label>
+	<!-- EN: point -->
+	<RF_EmeraldSpear.tools.point.label>point</RF_EmeraldSpear.tools.point.label>
+	<!-- EN: shaft -->
+	<RF_EmeraldSpear.tools.shaft.label>shaft</RF_EmeraldSpear.tools.shaft.label>
+	<!-- EN: Beautiful as it is deadly, this staff is charged with magical energy and can be used to launch a barrage of magic bolts upon enemies.  Shields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_EmeraldStaff.description>Beautiful as it is deadly, this staff is charged with магической энергии and can be used to launch a barrage of магический зарядs upon enemies.  Shields cannot be used along with this оружие as they interfere with the flow of магический energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_EmeraldStaff.description>
+	<!-- EN: emerald staff -->
+	<RF_EmeraldStaff.label>изумрудный staff</RF_EmeraldStaff.label>
+	<!-- EN: limb -->
+	<RF_EmeraldStaff.tools.limb.label>limb</RF_EmeraldStaff.tools.limb.label>
+	<!-- EN: emerald staff -->
+	<RF_EmeraldStaff.verbs.Verb_Shoot.label>изумрудный staff</RF_EmeraldStaff.verbs.Verb_Shoot.label>
+	<!-- EN: Beautiful as it is deadly, this wand is charged with magical energy and is a choice weapon for its remarkable effectiveness in duels.  Shields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_EmeraldWand.description>Beautiful as it is deadly, this wand is charged with магической энергии and is a choлёд оружие for its remarkable effectiveness in duels.  Shields cannot be used along with this оружие as they interfere with the flow of магический energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_EmeraldWand.description>
+	<!-- EN: emerald wand -->
+	<RF_EmeraldWand.label>изумрудный wand</RF_EmeraldWand.label>
+	<!-- EN: limb -->
+	<RF_EmeraldWand.tools.limb.label>limb</RF_EmeraldWand.tools.limb.label>
+	<!-- EN: emerald wand -->
+	<RF_EmeraldWand.verbs.Verb_Shoot.label>изумрудный wand</RF_EmeraldWand.verbs.Verb_Shoot.label>
+	<!-- EN: Hunk of magical gemstone attached to a pole, capable pulverising armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_EmeraldWarHammer.description>Hunk of магический драгоценный камень attached to a pole, capable pulverising armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_EmeraldWarHammer.description>
+	<!-- EN: emerald war hammer -->
+	<RF_EmeraldWarHammer.label>изумрудный war hammer</RF_EmeraldWarHammer.label>
+	<!-- EN: handle -->
+	<RF_EmeraldWarHammer.tools.handle.label>handle</RF_EmeraldWarHammer.tools.handle.label>
+	<!-- EN: head -->
+	<RF_EmeraldWarHammer.tools.head.label>head</RF_EmeraldWarHammer.tools.head.label>
+	<!-- EN: A beautifully crafted magic crystal that radiates energy into its surroundings. Increases nearby temperature and may explode on damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_FlamePylon.description>A beautifully crafted magic crystal that radiates энергия into its surroundings. Increases nearby temperature and may explode on damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_FlamePylon.description>
+	<!-- EN: flame pylon -->
+	<RF_FlamePylon.label>огненный пилон</RF_FlamePylon.label>
+	<!-- EN: A beautifully crafted magic crystal that drains energy from its surroundings. Lowers nearby temperature and may explode on damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_FrostPylon.description>A beautifully crafted magic crystal that истощениеs энергия from its surroundings. Lowers nearby temperature and may explode on damage.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_FrostPylon.description>
+	<!-- EN: frost pylon -->
+	<RF_FrostPylon.label>frost pylon</RF_FrostPylon.label>
+	<!-- EN: A carefully crafted, magical citrine sphere set on a small base. Can be placed on top of tables to light up a room.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_GlowstoneLamp.description>Тщательно изготовленный, магический цитриновый sphere set on a small base. Can be placed on top of tables to light up a room.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_GlowstoneLamp.description>
+	<!-- EN: glowstone lamp -->
+	<RF_GlowstoneLamp.label>glowstone lamp</RF_GlowstoneLamp.label>
+	<!-- EN: A beautiful, magically charged citrine within a carefully crafted pedestal which lights up an area.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_GlowstonePedestal.description>Красивый, заряженный магией цитриновый within a carefully crafted pedestal which lights up an area.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_GlowstonePedestal.description>
+	<!-- EN: glowstone pedestal -->
+	<RF_GlowstonePedestal.label>glowstone pedestal</RF_GlowstonePedestal.label>
+	<!-- EN: Infused with magic and put in a bowl, these small crystals increases the surrounding temperature to create a warmer environment.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_HotCrystalBowl.description>Infused with magic and put in a bowl, these small crystals increases the surrounding temperature to create a warmer environment.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_HotCrystalBowl.description>
+	<!-- EN: hot crystal bowl -->
+	<RF_HotCrystalBowl.label>hot crystal bowl</RF_HotCrystalBowl.label>
+	<!-- EN: Energy reserves -->
+	<RF_LancePylon.comps.CompRefuelable.fuelGizmoLabel>энергия reserves</RF_LancePylon.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until energy exhaustion -->
+	<RF_LancePylon.comps.CompRefuelable.fuelLabel>Shots until энергия exhaustion</RF_LancePylon.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Cannot fire: Insufficient energy -->
+	<RF_LancePylon.comps.CompRefuelable.outOfFuelMessage>Невозможно стрелять: недостаточно энергии</RF_LancePylon.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A gemstone pylon, magically charged to provide medium to long range combat support in an area. Requires a fresh supply of onyx after extended deployment.  The magical energy the crystal shell is barely contained and will explode upon imminent destruction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_LancePylon.description>A драгоценный камень pylon, заряженный магией to provide medium to long range combat support in an area. Requires a fresh supply of onyx after extended deployment.  The магической энергии the crystal shell is barely contained and will explode upon imminent destruction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_LancePylon.description>
+	<!-- EN: lance pylon -->
+	<RF_LancePylon.label>lance pylon</RF_LancePylon.label>
+	<!-- EN: The core of a defence pylon that unleashes magical bolts.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_LancePylonTurret_Invisible.description>The core of a defence pylon that unleashes магический bolts.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_LancePylonTurret_Invisible.description>
+	<!-- EN: Lance pylon turret -->
+	<RF_LancePylonTurret_Invisible.label>Lance pylon turret</RF_LancePylonTurret_Invisible.label>
+	<!-- EN: Lance pylon turret -->
+	<RF_LancePylonTurret_Invisible.verbs.Verb_Shoot.label>Lance pylon turret</RF_LancePylonTurret_Invisible.verbs.Verb_Shoot.label>
+	<!-- EN: aquamarine shards -->
+	<RF_RubbleShardsRF_Aquamarine.label>аквамариновый осколки</RF_RubbleShardsRF_Aquamarine.label>
+	<!-- EN: carnelian shards -->
+	<RF_RubbleShardsRF_Carnelian.label>сердоликовый осколки</RF_RubbleShardsRF_Carnelian.label>
+	<!-- EN: citrine shards -->
+	<RF_RubbleShardsRF_Citrine.label>цитриновый осколки</RF_RubbleShardsRF_Citrine.label>
+	<!-- EN: diamond shards -->
+	<RF_RubbleShardsRF_Diamond.label>алмазный осколки</RF_RubbleShardsRF_Diamond.label>
+	<!-- EN: emerald shards -->
+	<RF_RubbleShardsRF_Emerald.label>изумрудный осколки</RF_RubbleShardsRF_Emerald.label>
+	<!-- EN: ruby shards -->
+	<RF_RubbleShardsRF_Ruby.label>рубиновый осколки</RF_RubbleShardsRF_Ruby.label>
+	<!-- EN: sapphire shards -->
+	<RF_RubbleShardsRF_Sapphire.label>сапфировый осколки</RF_RubbleShardsRF_Sapphire.label>
+	<!-- EN: Magical gemstone blades attached to shaft, capable of cutting through armored enemies with ease.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_RubyBattleAxe.description>магический драгоценный камень клинокs attached to shaft, capable of cutting through armored enemies with ease.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_RubyBattleAxe.description>
+	<!-- EN: ruby battle axe -->
+	<RF_RubyBattleAxe.label>рубиновый боевой топор</RF_RubyBattleAxe.label>
+	<!-- EN: blade -->
+	<RF_RubyBattleAxe.tools.blade.label>клинок</RF_RubyBattleAxe.tools.blade.label>
+	<!-- EN: handle -->
+	<RF_RubyBattleAxe.tools.handle.label>handle</RF_RubyBattleAxe.tools.handle.label>
+	<!-- EN: Lovingly carved to perfection, this bow and its arrows are imbued with magical energies and can allow the user to take down enemies from a great distance.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_RubyBow.description>Lovingly carved to perfection, this bow and its arrows are imbued with магический energies and can allow the user to take down enemies from a great distance.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_RubyBow.description>
+	<!-- EN: ruby bow -->
+	<RF_RubyBow.label>рубиновый bow</RF_RubyBow.label>
+	<!-- EN: limb -->
+	<RF_RubyBow.tools.limb.label>limb</RF_RubyBow.tools.limb.label>
+	<!-- EN: ruby bow -->
+	<RF_RubyBow.verbs.Verb_Shoot.label>рубиновый bow</RF_RubyBow.verbs.Verb_Shoot.label>
+	<!-- EN: Exotic dagger with a razor-sharp edge, enchanted with magic to increase its lethality.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_RubyDagger.description>Exotic dagger with a razor-sharp лезвие, зачарованный with magic to increase its lethality.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_RubyDagger.description>
+	<!-- EN: ruby dagger -->
+	<RF_RubyDagger.label>рубиновый dagger</RF_RubyDagger.label>
+	<!-- EN: edge -->
+	<RF_RubyDagger.tools.edge.label>лезвие</RF_RubyDagger.tools.edge.label>
+	<!-- EN: handle -->
+	<RF_RubyDagger.tools.handle.label>handle</RF_RubyDagger.tools.handle.label>
+	<!-- EN: head -->
+	<RF_RubyDagger.tools.head.label>head</RF_RubyDagger.tools.head.label>
+	<!-- EN: ruby fire -->
+	<RF_RubyFire.label>рубиновый огонь</RF_RubyFire.label>
+	<!-- EN: Regal looking polearm with large gemstone blades, capable of stopping all but the largest adversaries.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_RubyHalberd.description>Regal looking polearm with large драгоценный камень клинокs, capable of stopping all but the largest adversaries.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_RubyHalberd.description>
+	<!-- EN: ruby halberd -->
+	<RF_RubyHalberd.label>рубиновый halberd</RF_RubyHalberd.label>
+	<!-- EN: point -->
+	<RF_RubyHalberd.tools.point-0.label>point</RF_RubyHalberd.tools.point-0.label>
+	<!-- EN: point -->
+	<RF_RubyHalberd.tools.point-1.label>point</RF_RubyHalberd.tools.point-1.label>
+	<!-- EN: shaft -->
+	<RF_RubyHalberd.tools.shaft.label>shaft</RF_RubyHalberd.tools.shaft.label>
+	<!-- EN: A razor sharp blade with a deadly purpose, a choice weapon for those who strive for a balance between elegance and power.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_RubyLongsword.description>A razor sharp клинок with a deadly purpose, a choлёд оружие for those who strive for a balance between elegance and power.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_RubyLongsword.description>
+	<!-- EN: ruby longsword -->
+	<RF_RubyLongsword.label>рубиновый longsword</RF_RubyLongsword.label>
+	<!-- EN: edge -->
+	<RF_RubyLongsword.tools.edge.label>лезвие</RF_RubyLongsword.tools.edge.label>
+	<!-- EN: handle -->
+	<RF_RubyLongsword.tools.handle.label>handle</RF_RubyLongsword.tools.handle.label>
+	<!-- EN: point -->
+	<RF_RubyLongsword.tools.point.label>point</RF_RubyLongsword.tools.point.label>
+	<!-- EN: An alluring glow gives away the fact that this is a magical ring. This ring allow its wearer to release destructive bolts of energy around their target.  Shields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster.  Does not drop on down or death.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_RubyRing.description>An alluring glow gives away the fact that this is a магический ring. This ring allow its wearer to release destructive bolts of энергия around their цель.  Shields cannot be used along with this оружие as they interfere with the flow of магический energies around the caster.  Does not drop on down or death.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_RubyRing.description>
+	<!-- EN: enchanted ruby ring -->
+	<RF_RubyRing.label>зачарованный рубиновый ring</RF_RubyRing.label>
+	<!-- EN: band -->
+	<RF_RubyRing.tools.band.label>полоса</RF_RubyRing.tools.band.label>
+	<!-- EN: enchanted ruby ring -->
+	<RF_RubyRing.verbs.Verb_LaunchProjectile.label>зачарованный рубиновый ring</RF_RubyRing.verbs.Verb_LaunchProjectile.label>
+	<!-- EN: Regal looking polearm with a gemstone tip, capable of puncturing through armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_RubySpear.description>Regal looking polearm with a драгоценный камень tip, capable of puncturing through armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_RubySpear.description>
+	<!-- EN: ruby spear -->
+	<RF_RubySpear.label>рубиновый spear</RF_RubySpear.label>
+	<!-- EN: point -->
+	<RF_RubySpear.tools.point.label>point</RF_RubySpear.tools.point.label>
+	<!-- EN: shaft -->
+	<RF_RubySpear.tools.shaft.label>shaft</RF_RubySpear.tools.shaft.label>
+	<!-- EN: Beautiful as it is deadly, this staff is charged with magical energy and can be used to launch a barrage of magic bolts upon enemies.  Shields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_RubyStaff.description>Beautiful as it is deadly, this staff is charged with магической энергии and can be used to launch a barrage of магический зарядs upon enemies.  Shields cannot be used along with this оружие as they interfere with the flow of магический energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_RubyStaff.description>
+	<!-- EN: ruby staff -->
+	<RF_RubyStaff.label>рубиновый staff</RF_RubyStaff.label>
+	<!-- EN: limb -->
+	<RF_RubyStaff.tools.limb.label>limb</RF_RubyStaff.tools.limb.label>
+	<!-- EN: ruby staff -->
+	<RF_RubyStaff.verbs.Verb_Shoot.label>рубиновый staff</RF_RubyStaff.verbs.Verb_Shoot.label>
+	<!-- EN: Beautiful as it is deadly, this wand is charged with magical energy and is a choice weapon for its remarkable effectiveness in duels.  Shields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_RubyWand.description>Beautiful as it is deadly, this wand is charged with магической энергии and is a choлёд оружие for its remarkable effectiveness in duels.  Shields cannot be used along with this оружие as they interfere with the flow of магический energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_RubyWand.description>
+	<!-- EN: ruby wand -->
+	<RF_RubyWand.label>рубиновый wand</RF_RubyWand.label>
+	<!-- EN: limb -->
+	<RF_RubyWand.tools.limb.label>limb</RF_RubyWand.tools.limb.label>
+	<!-- EN: ruby wand -->
+	<RF_RubyWand.verbs.Verb_Shoot.label>рубиновый wand</RF_RubyWand.verbs.Verb_Shoot.label>
+	<!-- EN: Hunk of magical gemstone attached to a pole, capable pulverising armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_RubyWarHammer.description>Hunk of магический драгоценный камень attached to a pole, capable pulverising armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_RubyWarHammer.description>
+	<!-- EN: ruby war hammer -->
+	<RF_RubyWarHammer.label>рубиновый war hammer</RF_RubyWarHammer.label>
+	<!-- EN: handle -->
+	<RF_RubyWarHammer.tools.handle.label>handle</RF_RubyWarHammer.tools.handle.label>
+	<!-- EN: head -->
+	<RF_RubyWarHammer.tools.head.label>head</RF_RubyWarHammer.tools.head.label>
+	<!-- EN: Magical gemstone blades attached to shaft, capable of cutting through armored enemies with ease.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SapphireBattleAxe.description>магический драгоценный камень клинокs attached to shaft, capable of cutting through armored enemies with ease.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SapphireBattleAxe.description>
+	<!-- EN: sapphire battle axe -->
+	<RF_SapphireBattleAxe.label>сапфировый боевой топор</RF_SapphireBattleAxe.label>
+	<!-- EN: blade -->
+	<RF_SapphireBattleAxe.tools.blade.label>клинок</RF_SapphireBattleAxe.tools.blade.label>
+	<!-- EN: handle -->
+	<RF_SapphireBattleAxe.tools.handle.label>handle</RF_SapphireBattleAxe.tools.handle.label>
+	<!-- EN: Lovingly carved to perfection, this bow and its arrows are imbued with magical energies and can allow the user to take down enemies from a great distance.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SapphireBow.description>Lovingly carved to perfection, this bow and its arrows are imbued with магический energies and can allow the user to take down enemies from a great distance.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SapphireBow.description>
+	<!-- EN: sapphire bow -->
+	<RF_SapphireBow.label>сапфировый bow</RF_SapphireBow.label>
+	<!-- EN: limb -->
+	<RF_SapphireBow.tools.limb.label>limb</RF_SapphireBow.tools.limb.label>
+	<!-- EN: sapphire bow -->
+	<RF_SapphireBow.verbs.Verb_Shoot.label>сапфировый bow</RF_SapphireBow.verbs.Verb_Shoot.label>
+	<!-- EN: Exotic dagger with a razor-sharp edge, enchanted with magic to increase its lethality.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SapphireDagger.description>Exotic dagger with a razor-sharp лезвие, зачарованный with magic to increase its lethality.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SapphireDagger.description>
+	<!-- EN: sapphire dagger -->
+	<RF_SapphireDagger.label>сапфировый dagger</RF_SapphireDagger.label>
+	<!-- EN: edge -->
+	<RF_SapphireDagger.tools.edge.label>лезвие</RF_SapphireDagger.tools.edge.label>
+	<!-- EN: handle -->
+	<RF_SapphireDagger.tools.handle.label>handle</RF_SapphireDagger.tools.handle.label>
+	<!-- EN: head -->
+	<RF_SapphireDagger.tools.head.label>head</RF_SapphireDagger.tools.head.label>
+	<!-- EN: sapphire fire -->
+	<RF_SapphireFire.label>сапфировый огонь</RF_SapphireFire.label>
+	<!-- EN: Regal looking polearm with large gemstone blades, capable of stopping all but the largest adversaries.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SapphireHalberd.description>Regal looking polearm with large драгоценный камень клинокs, capable of stopping all but the largest adversaries.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SapphireHalberd.description>
+	<!-- EN: sapphire halberd -->
+	<RF_SapphireHalberd.label>сапфировый halberd</RF_SapphireHalberd.label>
+	<!-- EN: point -->
+	<RF_SapphireHalberd.tools.point-0.label>point</RF_SapphireHalberd.tools.point-0.label>
+	<!-- EN: point -->
+	<RF_SapphireHalberd.tools.point-1.label>point</RF_SapphireHalberd.tools.point-1.label>
+	<!-- EN: shaft -->
+	<RF_SapphireHalberd.tools.shaft.label>shaft</RF_SapphireHalberd.tools.shaft.label>
+	<!-- EN: A razor sharp blade with a deadly purpose, a choice weapon for those who strive for a balance between elegance and power.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SapphireLongsword.description>A razor sharp клинок with a deadly purpose, a choлёд оружие for those who strive for a balance between elegance and power.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SapphireLongsword.description>
+	<!-- EN: sapphire longsword -->
+	<RF_SapphireLongsword.label>сапфировый longsword</RF_SapphireLongsword.label>
+	<!-- EN: edge -->
+	<RF_SapphireLongsword.tools.edge.label>лезвие</RF_SapphireLongsword.tools.edge.label>
+	<!-- EN: handle -->
+	<RF_SapphireLongsword.tools.handle.label>handle</RF_SapphireLongsword.tools.handle.label>
+	<!-- EN: point -->
+	<RF_SapphireLongsword.tools.point.label>point</RF_SapphireLongsword.tools.point.label>
+	<!-- EN: An alluring glow gives away the fact that this is a magical ring. This ring allow its wearer to release destructive bolts of energy around their target.  Shields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster.  Does not drop on down or death.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SapphireRing.description>An alluring glow gives away the fact that this is a магический ring. This ring allow its wearer to release destructive bolts of энергия around their цель.  Shields cannot be used along with this оружие as they interfere with the flow of магический energies around the caster.  Does not drop on down or death.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SapphireRing.description>
+	<!-- EN: enchanted sapphire ring -->
+	<RF_SapphireRing.label>зачарованный сапфировый ring</RF_SapphireRing.label>
+	<!-- EN: band -->
+	<RF_SapphireRing.tools.band.label>полоса</RF_SapphireRing.tools.band.label>
+	<!-- EN: enchanted sapphire ring -->
+	<RF_SapphireRing.verbs.Verb_LaunchProjectile.label>зачарованный сапфировый ring</RF_SapphireRing.verbs.Verb_LaunchProjectile.label>
+	<!-- EN: Regal looking polearm with a gemstone tip, capable of puncturing through armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SapphireSpear.description>Regal looking polearm with a драгоценный камень tip, capable of puncturing through armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SapphireSpear.description>
+	<!-- EN: sapphire spear -->
+	<RF_SapphireSpear.label>сапфировый spear</RF_SapphireSpear.label>
+	<!-- EN: point -->
+	<RF_SapphireSpear.tools.point.label>point</RF_SapphireSpear.tools.point.label>
+	<!-- EN: shaft -->
+	<RF_SapphireSpear.tools.shaft.label>shaft</RF_SapphireSpear.tools.shaft.label>
+	<!-- EN: Beautiful as it is deadly, this staff is charged with magical energy and can be used to launch a barrage of magic bolts upon enemies.  Shields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SapphireStaff.description>Beautiful as it is deadly, this staff is charged with магической энергии and can be used to launch a barrage of магический зарядs upon enemies.  Shields cannot be used along with this оружие as they interfere with the flow of магический energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SapphireStaff.description>
+	<!-- EN: sapphire staff -->
+	<RF_SapphireStaff.label>сапфировый staff</RF_SapphireStaff.label>
+	<!-- EN: limb -->
+	<RF_SapphireStaff.tools.limb.label>limb</RF_SapphireStaff.tools.limb.label>
+	<!-- EN: sapphire staff -->
+	<RF_SapphireStaff.verbs.Verb_Shoot.label>сапфировый staff</RF_SapphireStaff.verbs.Verb_Shoot.label>
+	<!-- EN: Beautiful as it is deadly, this wand is charged with magical energy and is a choice weapon for its remarkable effectiveness in duels.  Shields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SapphireWand.description>Beautiful as it is deadly, this wand is charged with магической энергии and is a choлёд оружие for its remarkable effectiveness in duels.  Shields cannot be used along with this оружие as they interfere with the flow of магический energies around the caster.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SapphireWand.description>
+	<!-- EN: sapphire wand -->
+	<RF_SapphireWand.label>сапфировый wand</RF_SapphireWand.label>
+	<!-- EN: limb -->
+	<RF_SapphireWand.tools.limb.label>limb</RF_SapphireWand.tools.limb.label>
+	<!-- EN: sapphire wand -->
+	<RF_SapphireWand.verbs.Verb_Shoot.label>сапфировый wand</RF_SapphireWand.verbs.Verb_Shoot.label>
+	<!-- EN: Hunk of magical gemstone attached to a pole, capable pulverising armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SapphireWarHammer.description>Hunk of магический драгоценный камень attached to a pole, capable pulverising armored enemies.  Usable with shields.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SapphireWarHammer.description>
+	<!-- EN: sapphire war hammer -->
+	<RF_SapphireWarHammer.label>сапфировый war hammer</RF_SapphireWarHammer.label>
+	<!-- EN: handle -->
+	<RF_SapphireWarHammer.tools.handle.label>handle</RF_SapphireWarHammer.tools.handle.label>
+	<!-- EN: head -->
+	<RF_SapphireWarHammer.tools.head.label>head</RF_SapphireWarHammer.tools.head.label>
+	<!-- EN: Energy reserves -->
+	<RF_SprayPylon.comps.CompRefuelable.fuelGizmoLabel>энергия reserves</RF_SprayPylon.comps.CompRefuelable.fuelGizmoLabel>
+	<!-- EN: Shots until energy exhaustion -->
+	<RF_SprayPylon.comps.CompRefuelable.fuelLabel>Shots until энергия exhaustion</RF_SprayPylon.comps.CompRefuelable.fuelLabel>
+	<!-- EN: Cannot fire: Insufficient energy -->
+	<RF_SprayPylon.comps.CompRefuelable.outOfFuelMessage>Невозможно стрелять: недостаточно энергии</RF_SprayPylon.comps.CompRefuelable.outOfFuelMessage>
+	<!-- EN: A gemstone pylon, magically charged to provide short and medium range combat support in an area. Requires a fresh supply of onyx after extended deployment.  The magical energy the crystal shell is barely contained and will explode upon imminent destruction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SprayPylon.description>A драгоценный камень pylon, заряженный магией to provide short and medium range combat support in an area. Requires a fresh supply of onyx after extended deployment.  The магической энергии the crystal shell is barely contained and will explode upon imminent destruction.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SprayPylon.description>
+	<!-- EN: spray pylon -->
+	<RF_SprayPylon.label>spray pylon</RF_SprayPylon.label>
+	<!-- EN: The core of a defence pylon that unleashes magical bolts.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SprayPylonTurret_Invisible.description>The core of a defence pylon that unleashes магический bolts.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SprayPylonTurret_Invisible.description>
+	<!-- EN: Spray pylon turret -->
+	<RF_SprayPylonTurret_Invisible.label>Spray pylon turret</RF_SprayPylonTurret_Invisible.label>
+	<!-- EN: Spray pylon turret -->
+	<RF_SprayPylonTurret_Invisible.verbs.Verb_Shoot.label>Spray pylon turret</RF_SprayPylonTurret_Invisible.verbs.Verb_Shoot.label>
+	<!-- EN: Recovering energy for the next release period -->
+	<RF_SunstonePedestal.comps.CompScheduleTickNormal.offMessage>Recovering энергия for the next release period</RF_SunstonePedestal.comps.CompScheduleTickNormal.offMessage>
+	<!-- EN: A beautiful, magically charged diamond within a carefully crafted pedestal which lights up an area brightly enough to grow crops. The exordinary energy expenditure means that the gemstone within will only release its energy during the day.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_SunstonePedestal.description>Красивый, заряженный магией алмазный within a carefully crafted pedestal which lights up an area brightly enough to grow crops. The exordinary энергия expenditure means that the драгоценный камень within will only release its энергия during the day.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_SunstonePedestal.description>
+	<!-- EN: sunstone pedestal -->
+	<RF_SunstonePedestal.label>sunstone pedestal</RF_SunstonePedestal.label>
+	<!-- EN: A small, magically charged sapphire sphere mounted on a wall. It lights up a small area, providing light in its surroundings.  People who prefer darklight work best with this light source.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_VE_DarkstoneWallLamp.description>Небольшой, заряженный магией сапфировый sphere mounted on a wall. It lights up a small area, providing light in its surroundings.  People who prefer darklight work best with this light source.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_VE_DarkstoneWallLamp.description>
+	<!-- EN: darkstone wall lamp -->
+	<RF_VE_DarkstoneWallLamp.label>настенная лампа из тёмного камня</RF_VE_DarkstoneWallLamp.label>
+	<!-- EN: A small, magically charged citrine sphere mounted on a wall. It lights up a small area, providing light in its surroundings.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_VE_GlowstoneWallLamp.description>Небольшой, заряженный магией цитриновый sphere mounted on a wall. It lights up a small area, providing light in its surroundings.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_VE_GlowstoneWallLamp.description>
+	<!-- EN: glowstone wall lamp -->
+	<RF_VE_GlowstoneWallLamp.label>glowstone wall lamp</RF_VE_GlowstoneWallLamp.label>
+	<!-- EN: Recovering energy for the next release period -->
+	<RF_VE_SunstoneWallLamp.comps.CompScheduleTickNormal.offMessage>Recovering энергия for the next release period</RF_VE_SunstoneWallLamp.comps.CompScheduleTickNormal.offMessage>
+	<!-- EN: A small, magically charged diamond sphere mounted on a wall. It lights up a small area brightly enough to grow crops. The exordinary energy expenditure means that the gemstone within will only release its energy during the day.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt; -->
+	<RF_VE_SunstoneWallLamp.description>Небольшой, заряженный магией алмазный sphere mounted on a wall. It lights up a small area brightly enough to grow crops. The exordinary энергия expenditure means that the драгоценный камень within will only release its энергия during the day.  &lt;i&gt;&lt;color=#66E0E4FF&gt;RimFantasy - Medieval Overhaul Edition&lt;/color&gt;&lt;/i&gt;</RF_VE_SunstoneWallLamp.description>
+	<!-- EN: sunstone wall lamp -->
+	<RF_VE_SunstoneWallLamp.label>sunstone wall lamp</RF_VE_SunstoneWallLamp.label>
+</LanguageData>

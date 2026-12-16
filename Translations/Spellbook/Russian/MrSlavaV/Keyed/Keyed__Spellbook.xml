@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Add to Spellbook -->
+	<MRK.Spellbook.AddToSpellbook>Add to Spellbook</MRK.Spellbook.AddToSpellbook>
+	<!-- EN: The spellbook is empty. Right-click any ability gizmo and choose "Add to Spellbook" to fold it in. -->
+	<MRK.Spellbook.Empty>The spellbook is empty. Right-click any ability gizmo and choose "Add to Spellbook" to fold it in.</MRK.Spellbook.Empty>
+	<!-- EN: Manage Spellbook... -->
+	<MRK.Spellbook.Manage>Manage Spellbook...</MRK.Spellbook.Manage>
+	<!-- EN: Open the spellbook, which holds {0} folded abilities. Right-click to clear all. -->
+	<MRK.Spellbook.OpenDesc>Open the spellbook, which holds {0} folded abilities. Right-click to clear all.</MRK.Spellbook.OpenDesc>
+	<!-- EN: Spellbook -->
+	<MRK.Spellbook.OpenLabel>Spellbook</MRK.Spellbook.OpenLabel>
+	<!-- EN: Remove all from Spellbook -->
+	<MRK.Spellbook.RemoveAll>Remove all from Spellbook</MRK.Spellbook.RemoveAll>
+	<!-- EN: Remove from Spellbook -->
+	<MRK.Spellbook.RemoveFromSpellbook>Remove from Spellbook</MRK.Spellbook.RemoveFromSpellbook>
+	<!-- EN: {0}'s Spellbook -->
+	<MRK.Spellbook.WindowTitle>{0}'s Spellbook</MRK.Spellbook.WindowTitle>
+	<!-- EN: Add -->
+	<MRK_SpellBook_Add>Add</MRK_SpellBook_Add>
+	<!-- EN: Available -->
+	<MRK_SpellBook_AddTab>Available</MRK_SpellBook_AddTab>
+	<!-- EN: Abilities / psycasts -->
+	<MRK_SpellBook_AutoAbility>Abilities / psycasts</MRK_SpellBook_AutoAbility>
+	<!-- EN: Action commands -->
+	<MRK_SpellBook_AutoAction>Action commands</MRK_SpellBook_AutoAction>
+	<!-- EN: Other commands -->
+	<MRK_SpellBook_AutoOther>Other commands</MRK_SpellBook_AutoOther>
+	<!-- EN: Targeting commands -->
+	<MRK_SpellBook_AutoTarget>Targeting commands</MRK_SpellBook_AutoTarget>
+	<!-- EN: Toggle commands -->
+	<MRK_SpellBook_AutoToggle>Toggle commands</MRK_SpellBook_AutoToggle>
+	<!-- EN: Weapons / attack commands -->
+	<MRK_SpellBook_AutoVerb>Weapons / attack commands</MRK_SpellBook_AutoVerb>
+	<!-- EN: Available {0} -->
+	<MRK_SpellBook_AvailableCount>Available {0}</MRK_SpellBook_AvailableCount>
+	<!-- EN: Clear all commands -->
+	<MRK_SpellBook_ClearBook>Clear all commands</MRK_SpellBook_ClearBook>
+	<!-- EN: Clear custom rules -->
+	<MRK_SpellBook_ClearCustom>Clear custom rules</MRK_SpellBook_ClearCustom>
+	<!-- EN: Collapse group -->
+	<MRK_SpellBook_CollapseGroup>Collapse group</MRK_SpellBook_CollapseGroup>
+	<!-- EN: {0} items -->
+	<MRK_SpellBook_Count>{0} items</MRK_SpellBook_Count>
+	<!-- EN: Custom -->
+	<MRK_SpellBook_CustomRule>Custom</MRK_SpellBook_CustomRule>
+	<!-- EN: Auto-stored -->
+	<MRK_SpellBook_DefaultRule>Auto-stored</MRK_SpellBook_DefaultRule>
+	<!-- EN: Delete -->
+	<MRK_SpellBook_DeleteGroup>Delete</MRK_SpellBook_DeleteGroup>
+	<!-- EN: Delete group "{0}"? Its commands will move to Ungrouped. -->
+	<MRK_SpellBook_DeleteGroupConfirm>Delete group "{0}"? Its commands will move to Ungrouped.</MRK_SpellBook_DeleteGroupConfirm>
+	<!-- EN: Delete this group and move its commands to Ungrouped -->
+	<MRK_SpellBook_DeleteGroupDesc>Delete this group and move its commands to Ungrouped</MRK_SpellBook_DeleteGroupDesc>
+	<!-- EN: Organize commands into a collapsible secondary menu for a cleaner interface. -->
+	<MRK_SpellBook_Desc>Organize commands into a collapsible secondary menu for a cleaner interface.</MRK_SpellBook_Desc>
+	<!-- EN: Click to add to spellbook -->
+	<MRK_SpellBook_EditAddHint>Click to add to spellbook</MRK_SpellBook_EditAddHint>
+	<!-- EN: {0}: {1} -->
+	<MRK_SpellBook_EditGizmoHint>{0}: {1}</MRK_SpellBook_EditGizmoHint>
+	<!-- EN: Edit -->
+	<MRK_SpellBook_EditMode>Edit</MRK_SpellBook_EditMode>
+	<!-- EN: Turn on to add or remove commands by clicking -->
+	<MRK_SpellBook_EditModeDesc>Turn on to add or remove commands by clicking</MRK_SpellBook_EditModeDesc>
+	<!-- EN: Click to remove from spellbook -->
+	<MRK_SpellBook_EditRemoveHint>Click to remove from spellbook</MRK_SpellBook_EditRemoveHint>
+	<!-- EN: No more commands available to add -->
+	<MRK_SpellBook_EmptyAvailable>No more commands available to add</MRK_SpellBook_EmptyAvailable>
+	<!-- EN: Drag commands here -->
+	<MRK_SpellBook_EmptyGroupDropHint>Drag commands here</MRK_SpellBook_EmptyGroupDropHint>
+	<!-- EN: No matching commands -->
+	<MRK_SpellBook_EmptySearch>No matching commands</MRK_SpellBook_EmptySearch>
+	<!-- EN: No commands stored yet -->
+	<MRK_SpellBook_EmptyStored>No commands stored yet</MRK_SpellBook_EmptyStored>
+	<!-- EN: Expand group -->
+	<MRK_SpellBook_ExpandGroup>Expand group</MRK_SpellBook_ExpandGroup>
+	<!-- EN: Pin to the left of the Gizmo bar -->
+	<MRK_SpellBook_GizmoPositionLeft>Pin to the left of the Gizmo bar</MRK_SpellBook_GizmoPositionLeft>
+	<!-- EN: The spellbook icon is always sorted before other Gizmo icons. -->
+	<MRK_SpellBook_GizmoPositionLeftDesc>The spellbook icon is always sorted before other Gizmo icons.</MRK_SpellBook_GizmoPositionLeftDesc>
+	<!-- EN: Follow stored commands -->
+	<MRK_SpellBook_GizmoPositionNearStored>Follow stored commands</MRK_SpellBook_GizmoPositionNearStored>
+	<!-- EN: Default behavior: the spellbook icon stays near the original position of the stored commands. -->
+	<MRK_SpellBook_GizmoPositionNearStoredDesc>Default behavior: the spellbook icon stays near the original position of the stored commands.</MRK_SpellBook_GizmoPositionNearStoredDesc>
+	<!-- EN: Pin to the right of the Gizmo bar -->
+	<MRK_SpellBook_GizmoPositionRight>Pin to the right of the Gizmo bar</MRK_SpellBook_GizmoPositionRight>
+	<!-- EN: The spellbook icon is always sorted after other Gizmo icons. -->
+	<MRK_SpellBook_GizmoPositionRightDesc>The spellbook icon is always sorted after other Gizmo icons.</MRK_SpellBook_GizmoPositionRightDesc>
+	<!-- EN: {0} items -->
+	<MRK_SpellBook_GroupCount>{0} items</MRK_SpellBook_GroupCount>
+	<!-- EN: Group name cannot be empty -->
+	<MRK_SpellBook_GroupNameInvalid>Group name cannot be empty</MRK_SpellBook_GroupNameInvalid>
+	<!-- EN: Enter a group name -->
+	<MRK_SpellBook_GroupNamePrompt>Enter a group name</MRK_SpellBook_GroupNamePrompt>
+	<!-- EN: Use the same groups for everyone -->
+	<MRK_SpellBook_GroupScopeShared>Use the same groups for everyone</MRK_SpellBook_GroupScopeShared>
+	<!-- EN: When enabled, every object shares one group set. When disabled, each object has its own groups, collapsed state, and sort order. -->
+	<MRK_SpellBook_GroupScopeSharedDesc>When enabled, every object shares one group set. When disabled, each object has its own groups, collapsed state, and sort order.</MRK_SpellBook_GroupScopeSharedDesc>
+	<!-- EN: unbound -->
+	<MRK_SpellBook_HotkeyUnbound>unbound</MRK_SpellBook_HotkeyUnbound>
+	<!-- EN: Import legacy owner settings into this save -->
+	<MRK_SpellBook_ImportLegacyOwnerSettings>Import legacy owner settings into this save</MRK_SpellBook_ImportLegacyOwnerSettings>
+	<!-- EN: Legacy owner settings have no save identity and are no longer applied automatically. Import groups, collapse states and sorting while the original save is loaded. Legacy records are kept; owners already customized in this save are left unchanged. Save the game after importing to preserve its identity. -->
+	<MRK_SpellBook_ImportLegacyOwnerSettingsDesc>Legacy owner settings have no save identity and are no longer applied automatically. Import groups, collapse states and sorting while the original save is loaded. Legacy records are kept; owners already customized in this save are left unchanged. Save the game after importing to preserve its identity.</MRK_SpellBook_ImportLegacyOwnerSettingsDesc>
+	<!-- EN: Legacy owner settings imported. Save the game to keep using this save's settings next time. -->
+	<MRK_SpellBook_ImportLegacyOwnerSettingsDone>Legacy owner settings imported. Save the game to keep using this save's settings next time.</MRK_SpellBook_ImportLegacyOwnerSettingsDone>
+	<!-- EN: Spellbook -->
+	<MRK_SpellBook_Label>Spellbook</MRK_SpellBook_Label>
+	<!-- EN: Move to: {0} -->
+	<MRK_SpellBook_MoveToGroup>Move to: {0}</MRK_SpellBook_MoveToGroup>
+	<!-- EN: New group... -->
+	<MRK_SpellBook_NewGroup>New group...</MRK_SpellBook_NewGroup>
+	<!-- EN: Create an empty group. Drag commands into it, or move them there from the right-click menu -->
+	<MRK_SpellBook_NewGroupDesc>Create an empty group. Drag commands into it, or move them there from the right-click menu</MRK_SpellBook_NewGroupDesc>
+	<!-- EN: Animals -->
+	<MRK_SpellBook_ObjectAnimals>Animals</MRK_SpellBook_ObjectAnimals>
+	<!-- EN: Buildings -->
+	<MRK_SpellBook_ObjectBuildings>Buildings</MRK_SpellBook_ObjectBuildings>
+	<!-- EN: People -->
+	<MRK_SpellBook_ObjectHumanlike>People</MRK_SpellBook_ObjectHumanlike>
+	<!-- EN: Items -->
+	<MRK_SpellBook_ObjectItems>Items</MRK_SpellBook_ObjectItems>
+	<!-- EN: Mechanoids -->
+	<MRK_SpellBook_ObjectMechs>Mechanoids</MRK_SpellBook_ObjectMechs>
+	<!-- EN: Other objects -->
+	<MRK_SpellBook_ObjectOther>Other objects</MRK_SpellBook_ObjectOther>
+	<!-- EN: Configure keyboard bindings... -->
+	<MRK_SpellBook_OpenHotkeyConfigure>Configure keyboard bindings...</MRK_SpellBook_OpenHotkeyConfigure>
+	<!-- EN: Open spellbook: {0} -->
+	<MRK_SpellBook_OpenHotkeyCurrent>Open spellbook: {0}</MRK_SpellBook_OpenHotkeyCurrent>
+	<!-- EN: Close -->
+	<MRK_SpellBook_ReleaseModeClose>Close</MRK_SpellBook_ReleaseModeClose>
+	<!-- EN: Close the spellbook after casting a command. -->
+	<MRK_SpellBook_ReleaseModeCloseDesc>Close the spellbook after casting a command.</MRK_SpellBook_ReleaseModeCloseDesc>
+	<!-- EN: Off -->
+	<MRK_SpellBook_ReleaseModeCloseShort>Off</MRK_SpellBook_ReleaseModeCloseShort>
+	<!-- EN: Click to cycle: Close / Toggle / Locked. -->
+	<MRK_SpellBook_ReleaseModeCycle>Click to cycle: Close / Toggle / Locked.</MRK_SpellBook_ReleaseModeCycle>
+	<!-- EN: Locked -->
+	<MRK_SpellBook_ReleaseModeLocked>Locked</MRK_SpellBook_ReleaseModeLocked>
+	<!-- EN: Keep the spellbook open after casting a command. -->
+	<MRK_SpellBook_ReleaseModeLockedDesc>Keep the spellbook open after casting a command.</MRK_SpellBook_ReleaseModeLockedDesc>
+	<!-- EN: Lock -->
+	<MRK_SpellBook_ReleaseModeLockedShort>Lock</MRK_SpellBook_ReleaseModeLockedShort>
+	<!-- EN: After-cast behavior: {0} {1} {2} -->
+	<MRK_SpellBook_ReleaseModeTip>After-cast behavior: {0} {1} {2}</MRK_SpellBook_ReleaseModeTip>
+	<!-- EN: Toggle -->
+	<MRK_SpellBook_ReleaseModeToggle>Toggle</MRK_SpellBook_ReleaseModeToggle>
+	<!-- EN: Close the spellbook after casting, then reopen it after targeting finishes. -->
+	<MRK_SpellBook_ReleaseModeToggleDesc>Close the spellbook after casting, then reopen it after targeting finishes.</MRK_SpellBook_ReleaseModeToggleDesc>
+	<!-- EN: Re -->
+	<MRK_SpellBook_ReleaseModeToggleShort>Re</MRK_SpellBook_ReleaseModeToggleShort>
+	<!-- EN: Remember the window position -->
+	<MRK_SpellBook_RememberWindowPosition>Remember the window position</MRK_SpellBook_RememberWindowPosition>
+	<!-- EN: Remove -->
+	<MRK_SpellBook_Remove>Remove</MRK_SpellBook_Remove>
+	<!-- EN: Rename -->
+	<MRK_SpellBook_RenameGroup>Rename</MRK_SpellBook_RenameGroup>
+	<!-- EN: Rename this group -->
+	<MRK_SpellBook_RenameGroupDesc>Rename this group</MRK_SpellBook_RenameGroupDesc>
+	<!-- EN: Enter a new group name -->
+	<MRK_SpellBook_RenameGroupPrompt>Enter a new group name</MRK_SpellBook_RenameGroupPrompt>
+	<!-- EN: Restore defaults -->
+	<MRK_SpellBook_ResetDefaults>Restore defaults</MRK_SpellBook_ResetDefaults>
+	<!-- EN: Reset window size -->
+	<MRK_SpellBook_ResetWindowSize>Reset window size</MRK_SpellBook_ResetWindowSize>
+	<!-- EN: Drag to resize the spellbook window -->
+	<MRK_SpellBook_ResizeWindow>Drag to resize the spellbook window</MRK_SpellBook_ResizeWindow>
+	<!-- EN: Search -->
+	<MRK_SpellBook_SearchPlaceholder>Search</MRK_SpellBook_SearchPlaceholder>
+	<!-- EN: Bulk actions -->
+	<MRK_SpellBook_SettingsActions>Bulk actions</MRK_SpellBook_SettingsActions>
+	<!-- EN: Auto-stored command types -->
+	<MRK_SpellBook_SettingsAutoTypes>Auto-stored command types</MRK_SpellBook_SettingsAutoTypes>
+	<!-- EN: Choose which object types can use the spellbook and which command types are stored automatically. Custom rules are saved separately. -->
+	<MRK_SpellBook_SettingsDesc>Choose which object types can use the spellbook and which command types are stored automatically. Custom rules are saved separately.</MRK_SpellBook_SettingsDesc>
+	<!-- EN: Icon position -->
+	<MRK_SpellBook_SettingsGizmoPosition>Icon position</MRK_SpellBook_SettingsGizmoPosition>
+	<!-- EN: Grouping -->
+	<MRK_SpellBook_SettingsGroups>Grouping</MRK_SpellBook_SettingsGroups>
+	<!-- EN: Hotkeys -->
+	<MRK_SpellBook_SettingsHotkeys>Hotkeys</MRK_SpellBook_SettingsHotkeys>
+	<!-- EN: Enabled objects -->
+	<MRK_SpellBook_SettingsObjects>Enabled objects</MRK_SpellBook_SettingsObjects>
+	<!-- EN: Spellbook window -->
+	<MRK_SpellBook_SettingsWindow>Spellbook window</MRK_SpellBook_SettingsWindow>
+	<!-- EN: Label A-Z -->
+	<MRK_SpellBook_SortLabelAsc>Label A-Z</MRK_SpellBook_SortLabelAsc>
+	<!-- EN: A-Z -->
+	<MRK_SpellBook_SortLabelAscShort>A-Z</MRK_SpellBook_SortLabelAscShort>
+	<!-- EN: Label Z-A -->
+	<MRK_SpellBook_SortLabelDesc>Label Z-A</MRK_SpellBook_SortLabelDesc>
+	<!-- EN: Z-A -->
+	<MRK_SpellBook_SortLabelDescShort>Z-A</MRK_SpellBook_SortLabelDescShort>
+	<!-- EN: Current order: {0}. Click to toggle A-Z / Z-A -->
+	<MRK_SpellBook_SortModeDesc>Current order: {0}. Click to toggle A-Z / Z-A</MRK_SpellBook_SortModeDesc>
+	<!-- EN: Stored {0} -->
+	<MRK_SpellBook_StoredCount>Stored {0}</MRK_SpellBook_StoredCount>
+	<!-- EN: Stored -->
+	<MRK_SpellBook_StoredTab>Stored</MRK_SpellBook_StoredTab>
+	<!-- EN: {0}: {1} stored, {2} available -->
+	<MRK_SpellBook_SwitchBookOption>{0}: {1} stored, {2} available</MRK_SpellBook_SwitchBookOption>
+	<!-- EN: Current selection -->
+	<MRK_SpellBook_Unassigned>Current selection</MRK_SpellBook_Unassigned>
+	<!-- EN: Ungrouped -->
+	<MRK_SpellBook_Ungrouped>Ungrouped</MRK_SpellBook_Ungrouped>
+	<!-- EN: {0} stored · {1} available -->
+	<MRK_SpellBook_WindowSubtitle>{0} stored · {1} available</MRK_SpellBook_WindowSubtitle>
+	<!-- EN: Spellbook -->
+	<MRK_SpellBook_WindowTitle>Spellbook</MRK_SpellBook_WindowTitle>
+	<!-- EN: {0}'s spellbook -->
+	<MRK_SpellBook_WindowTitleFor>{0}'s spellbook</MRK_SpellBook_WindowTitleFor>
+</LanguageData>

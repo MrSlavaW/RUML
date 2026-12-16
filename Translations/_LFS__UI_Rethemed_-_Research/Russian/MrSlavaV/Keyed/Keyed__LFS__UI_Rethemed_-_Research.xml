@@ -1,0 +1,779 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Click to show only this age. Shift-click adds it. -->
+	<UIRethemedResearch_AgeClick>Нажмите, чтобы показывать только эту эпоху. Shift+нажатие добавляет её.</UIRethemedResearch_AgeClick>
+	<!-- EN: Click to show every age again. -->
+	<UIRethemedResearch_AgeClickOnly>Нажмите, чтобы снова показывать все эпохи.</UIRethemedResearch_AgeClickOnly>
+	<!-- EN: Click to show only this age. Shift-click takes it away. -->
+	<UIRethemedResearch_AgeClickPicked>Нажмите, чтобы показывать только эту эпоху. Shift+нажатие убирает её.</UIRethemedResearch_AgeClickPicked>
+	<!-- EN: None of this age's research is on the tree. -->
+	<UIRethemedResearch_AgeNone>Исследований этой эпохи на дереве нет.</UIRethemedResearch_AgeNone>
+	<!-- EN: {0} / {1} researched. -->
+	<UIRethemedResearch_AgeTip>Исследовано: {0} / {1}.</UIRethemedResearch_AgeTip>
+	<!-- EN: All ages -->
+	<UIRethemedResearch_AllAges>Все эпохи</UIRethemedResearch_AllAges>
+	<!-- EN: Showing the research of every tech level. Pick an age beside it to show only that one. -->
+	<UIRethemedResearch_AllAgesOnTip>Показываются исследования всех технологических уровней. Выберите рядом эпоху, чтобы показывать только её.</UIRethemedResearch_AllAgesOnTip>
+	<!-- EN: Show the research of every tech level. -->
+	<UIRethemedResearch_AllAgesTip>Показывать исследования всех технологических уровней.</UIRethemedResearch_AllAgesTip>
+	<!-- EN: Anomaly -->
+	<UIRethemedResearch_Anomaly>Аномалия</UIRethemedResearch_Anomaly>
+	<!-- EN: Back -->
+	<UIRethemedResearch_Back>Назад</UIRethemedResearch_Back>
+	<!-- EN: Go to the project selected before this one. Mouse button 4 does the same. -->
+	<UIRethemedResearch_BackTip>Перейти к проекту, выбранному перед этим. Кнопка мыши 4 делает то же самое.</UIRethemedResearch_BackTip>
+	<!-- EN: Requirements from other branches -->
+	<UIRethemedResearch_Bridges>Требования из других ветвей</UIRethemedResearch_Bridges>
+	<!-- EN: Showing a faded copy of each requirement from another branch beside what needs it. Click to hide them. -->
+	<UIRethemedResearch_BridgesOnTip>Показываются бледные копии требований из других ветвей. Нажмите, чтобы скрыть их.</UIRethemedResearch_BridgesOnTip>
+	<!-- EN: Show a faded copy of each requirement from another branch beside the project that needs it. Clicking a copy goes to the real one. -->
+	<UIRethemedResearch_BridgesTip>Показывать рядом с проектом бледную копию каждого требования из другой ветви. Нажатие на копию открывает настоящий проект.</UIRethemedResearch_BridgesTip>
+	<!-- EN: Laying out the research tree... -->
+	<UIRethemedResearch_Building>Построение дерева исследований...</UIRethemedResearch_Building>
+	<!-- EN: This project can't be started right now. -->
+	<UIRethemedResearch_CannotStart>Сейчас нельзя начать этот проект.</UIRethemedResearch_CannotStart>
+	<!-- EN: Costs more -->
+	<UIRethemedResearch_Card_Cost>Требует больше ресурсов</UIRethemedResearch_Card_Cost>
+	<!-- EN: Group -->
+	<UIRethemedResearch_Card_Group>Группа</UIRethemedResearch_Card_Group>
+	<!-- EN: Shift click to queue it and {0} before it -->
+	<UIRethemedResearch_Card_HintChain>Shift+щелчок добавляет в очередь и ставит перед ним {0}</UIRethemedResearch_Card_HintChain>
+	<!-- EN: Click for its details -->
+	<UIRethemedResearch_Card_HintClick>Нажмите для подробностей</UIRethemedResearch_Card_HintClick>
+	<!-- EN: Shift click to queue it -->
+	<UIRethemedResearch_Card_HintQueue>Shift+щелчок добавляет в очередь</UIRethemedResearch_Card_HintQueue>
+	<!-- EN: Also needs -->
+	<UIRethemedResearch_Card_InTheWay>Также требуется</UIRethemedResearch_Card_InTheWay>
+	<!-- EN: Leads to -->
+	<UIRethemedResearch_Card_LeadsTo>Ведёт к</UIRethemedResearch_Card_LeadsTo>
+	<!-- EN: {0} to research first -->
+	<UIRethemedResearch_Card_Locked>Сначала нужно исследовать: {0}</UIRethemedResearch_Card_Locked>
+	<!-- EN: +{0} more -->
+	<UIRethemedResearch_Card_More>+ ещё {0}</UIRethemedResearch_Card_More>
+	<!-- EN: Needs first -->
+	<UIRethemedResearch_Card_NeedsFirst>Сначала требуется</UIRethemedResearch_Card_NeedsFirst>
+	<!-- EN: Progress from -->
+	<UIRethemedResearch_Card_ProgressFrom>Прогресс от</UIRethemedResearch_Card_ProgressFrom>
+	<!-- EN: Number {0} in the queue -->
+	<UIRethemedResearch_Card_Queued>Номер {0} в очереди</UIRethemedResearch_Card_Queued>
+	<!-- EN: Ready to research -->
+	<UIRethemedResearch_Card_Ready>Готово к исследованию</UIRethemedResearch_Card_Ready>
+	<!-- EN: Being researched -->
+	<UIRethemedResearch_Card_Researching>Исследуется</UIRethemedResearch_Card_Researching>
+	<!-- EN: Being researched, {0} left -->
+	<UIRethemedResearch_Card_ResearchingLeft>Исследуется, осталось: {0}</UIRethemedResearch_Card_ResearchingLeft>
+	<!-- EN: Unlocks -->
+	<UIRethemedResearch_Card_Unlocks>Открывает</UIRethemedResearch_Card_Unlocks>
+	<!-- EN: Categories -->
+	<UIRethemedResearch_Categories>Категории</UIRethemedResearch_Categories>
+	<!-- EN: Starred categories are quick buttons on the title bar. Right-click a project to add it to one of yours. -->
+	<UIRethemedResearch_CategoriesHint>Категории со звездой становятся быстрыми кнопками в заголовке. Щёлкните правой кнопкой по проекту, чтобы добавить его в свою категорию.</UIRethemedResearch_CategoriesHint>
+	<!-- EN: Manage categories -->
+	<UIRethemedResearch_CategoriesManage>Управление категориями</UIRethemedResearch_CategoriesManage>
+	<!-- EN: Quick buttons, and your own -->
+	<UIRethemedResearch_CategoriesManageNote>Быстрые кнопки и ваши категории</UIRethemedResearch_CategoriesManageNote>
+	<!-- EN: None of your own yet -->
+	<UIRethemedResearch_CategoriesNoneOwn>Своих категорий пока нет</UIRethemedResearch_CategoriesNoneOwn>
+	<!-- EN: Right-click a project to add it to one -->
+	<UIRethemedResearch_CategoriesNoneOwnNote>Щёлкните правой кнопкой по проекту, чтобы добавить его в категорию.</UIRethemedResearch_CategoriesNoneOwnNote>
+	<!-- EN: Your categories -->
+	<UIRethemedResearch_CategoriesOwn>Ваши категории</UIRethemedResearch_CategoriesOwn>
+	<!-- EN: Categories -->
+	<UIRethemedResearch_CategoriesReady>Категории</UIRethemedResearch_CategoriesReady>
+	<!-- EN: Research by what it's for, across every tab: weapons, power, medicine and more, and categories of your own. Pick one to go to its next project to research. -->
+	<UIRethemedResearch_CategoriesTip>Исследования по назначению на всех вкладках: оружие, энергия, медицина и другое, а также созданные вами категории. Выберите категорию, чтобы перейти к следующему проекту.</UIRethemedResearch_CategoriesTip>
+	<!-- EN: Add to a category -->
+	<UIRethemedResearch_CategoryAddTo>Добавить в категорию</UIRethemedResearch_CategoryAddTo>
+	<!-- EN: Your own categories -->
+	<UIRethemedResearch_CategoryAddToNote>Ваши категории</UIRethemedResearch_CategoryAddToNote>
+	<!-- EN: All {0} researched. -->
+	<UIRethemedResearch_CategoryAllDone>Исследовано всё: {0}.</UIRethemedResearch_CategoryAllDone>
+	<!-- EN: Click to go to the next, and again for the one after. -->
+	<UIRethemedResearch_CategoryClick>Нажмите, чтобы перейти к следующему, и ещё раз — к последующему.</UIRethemedResearch_CategoryClick>
+	<!-- EN: Edit the category -->
+	<UIRethemedResearch_CategoryEdit>Изменить категорию</UIRethemedResearch_CategoryEdit>
+	<!-- EN: Nothing in it yet. Right-click a project on the tree to add it. -->
+	<UIRethemedResearch_CategoryEmpty>Пока ничего нет. Щёлкните правой кнопкой по проекту на дереве, чтобы добавить его.</UIRethemedResearch_CategoryEmpty>
+	<!-- EN: Its icon -->
+	<UIRethemedResearch_CategoryIcon>Её значок</UIRethemedResearch_CategoryIcon>
+	<!-- EN: Pick the icon for its quick button and menu line. -->
+	<UIRethemedResearch_CategoryIconTip>Выберите значок для быстрой кнопки и строки меню.</UIRethemedResearch_CategoryIconTip>
+	<!-- EN: {0} of {1} still to research, across every tab. -->
+	<UIRethemedResearch_CategoryLeft>Осталось исследовать: {0} из {1} на всех вкладках.</UIRethemedResearch_CategoryLeft>
+	<!-- EN: Name the category... -->
+	<UIRethemedResearch_CategoryNameHint>Назовите категорию...</UIRethemedResearch_CategoryNameHint>
+	<!-- EN: New category -->
+	<UIRethemedResearch_CategoryNew>Новая категория</UIRethemedResearch_CategoryNew>
+	<!-- EN: My category -->
+	<UIRethemedResearch_CategoryNewName>Моя категория</UIRethemedResearch_CategoryNewName>
+	<!-- EN: A list of research of your own, with the project selected in it to begin with. Add more from a project's right-click menu. Your categories are kept in the mod's settings, so they're the same in every save. -->
+	<UIRethemedResearch_CategoryNewTip>Список выбранных вами исследований; изначально в нём будет выбранный проект. Добавляйте другие проекты через их меню правой кнопки. Ваши категории хранятся в настройках мода и одинаковы во всех сохранениях.</UIRethemedResearch_CategoryNewTip>
+	<!-- EN: With {0} in it -->
+	<UIRethemedResearch_CategoryNewWith>С проектом {0}</UIRethemedResearch_CategoryNewWith>
+	<!-- EN: None on the tree. -->
+	<UIRethemedResearch_CategoryNone>На дереве ничего нет.</UIRethemedResearch_CategoryNone>
+	<!-- EN: Research in it -->
+	<UIRethemedResearch_CategoryProjects>Исследования в ней</UIRethemedResearch_CategoryProjects>
+	<!-- EN: Remove the category -->
+	<UIRethemedResearch_CategoryRemove>Удалить категорию</UIRethemedResearch_CategoryRemove>
+	<!-- EN: Remove the category {0}? Its research stays on the tree. Only the category goes. -->
+	<UIRethemedResearch_CategoryRemoveConfirm>Удалить категорию {0}? Исследования останутся на дереве. Будет удалена только категория.</UIRethemedResearch_CategoryRemoveConfirm>
+	<!-- EN: Make it a quick button on the title bar -->
+	<UIRethemedResearch_CategoryStar>Добавить в быстрые кнопки заголовка</UIRethemedResearch_CategoryStar>
+	<!-- EN: Take it out of the category -->
+	<UIRethemedResearch_CategoryTakeOut>Убрать из категории</UIRethemedResearch_CategoryTakeOut>
+	<!-- EN: Category -->
+	<UIRethemedResearch_CategoryUnnamed>Категория</UIRethemedResearch_CategoryUnnamed>
+	<!-- EN: Take its quick button off the title bar -->
+	<UIRethemedResearch_CategoryUnstar>Убрать быструю кнопку из заголовка</UIRethemedResearch_CategoryUnstar>
+	<!-- EN: Clear the queue -->
+	<UIRethemedResearch_Clear>Очистить очередь</UIRethemedResearch_Clear>
+	<!-- EN: Take all {0} queued projects out of the queue? What's being researched carries on. -->
+	<UIRethemedResearch_ClearConfirm>Убрать все проекты ({0}) из очереди? Текущее исследование продолжается.</UIRethemedResearch_ClearConfirm>
+	<!-- EN: Takes all {0} projects out of the queue. What's being researched carries on. -->
+	<UIRethemedResearch_ClearTip>Убирает все проекты ({0}) из очереди. Текущее исследование продолжается.</UIRethemedResearch_ClearTip>
+	<!-- EN: Click to show what's needed on the tree. -->
+	<UIRethemedResearch_ClickForNeeds>Нажмите, чтобы увидеть требования на дереве.</UIRethemedResearch_ClickForNeeds>
+	<!-- EN: Click for its info card. -->
+	<UIRethemedResearch_ClickInfoCard>Нажмите, чтобы открыть карточку сведений.</UIRethemedResearch_ClickInfoCard>
+	<!-- EN: What's being researched in this line, then its queue. It runs at the same time as the others. -->
+	<UIRethemedResearch_ColumnLineTip>Исследование в этой линии и её очередь. Она выполняется одновременно с остальными.</UIRethemedResearch_ColumnLineTip>
+	<!-- EN: The Research tab's questions -->
+	<UIRethemedResearch_ConfirmPart>Вопросы вкладки исследований</UIRethemedResearch_ConfirmPart>
+	<!-- EN: Costs more -->
+	<UIRethemedResearch_CostsMore>Стоит дороже</UIRethemedResearch_CostsMore>
+	<!-- EN: Details -->
+	<UIRethemedResearch_Details>Подробности</UIRethemedResearch_Details>
+	<!-- EN: Finish now -->
+	<UIRethemedResearch_Dev_Finish>Завершить сейчас</UIRethemedResearch_Dev_Finish>
+	<!-- EN: Dev mode: finishes this project at once. -->
+	<UIRethemedResearch_Dev_FinishTip>Режим разработчика: немедленно завершает проект.</UIRethemedResearch_Dev_FinishTip>
+	<!-- EN: Apply techprint -->
+	<UIRethemedResearch_Dev_Techprint>Применить техпринт</UIRethemedResearch_Dev_Techprint>
+	<!-- EN: Dev mode: applies one techprint to this project. -->
+	<UIRethemedResearch_Dev_TechprintTip>Режим разработчика: применяет к проекту один техпринт.</UIRethemedResearch_Dev_TechprintTip>
+	<!-- EN: {0} of {1} researched. -->
+	<UIRethemedResearch_Finished_AgeTip>Исследовано: {0} из {1}.</UIRethemedResearch_Finished_AgeTip>
+	<!-- EN: Research finished: {0} -->
+	<UIRethemedResearch_Finished_Letter>Исследование завершено: {0}</UIRethemedResearch_Finished_Letter>
+	<!-- EN: Show on the tree -->
+	<UIRethemedResearch_Finished_Show>Показать на дереве</UIRethemedResearch_Finished_Show>
+	<!-- EN: Research finished -->
+	<UIRethemedResearch_Finished_Title>Исследование завершено</UIRethemedResearch_Finished_Title>
+	<!-- EN: Unlocked -->
+	<UIRethemedResearch_Finished_Unlocked>Открыто</UIRethemedResearch_Finished_Unlocked>
+	<!-- EN: Forward -->
+	<UIRethemedResearch_Forward>Вперёд</UIRethemedResearch_Forward>
+	<!-- EN: Go to the next project in what you've selected. Mouse button 5 does the same. -->
+	<UIRethemedResearch_ForwardTip>Перейти к следующему проекту среди выбранных. Кнопка мыши 5 делает то же самое.</UIRethemedResearch_ForwardTip>
+	<!-- EN: Group of research -->
+	<UIRethemedResearch_Group>Группа исследований</UIRethemedResearch_Group>
+	<!-- EN: Done -->
+	<UIRethemedResearch_GroupDone>Готово</UIRethemedResearch_GroupDone>
+	<!-- EN: Edit the group -->
+	<UIRethemedResearch_GroupEdit>Изменить группу</UIRethemedResearch_GroupEdit>
+	<!-- EN: No research yet -->
+	<UIRethemedResearch_GroupEmpty>Исследований пока нет</UIRethemedResearch_GroupEmpty>
+	<!-- EN: Name the group... -->
+	<UIRethemedResearch_GroupNameHint>Назовите группу...</UIRethemedResearch_GroupNameHint>
+	<!-- EN: New tab group -->
+	<UIRethemedResearch_GroupNew>Новая группа вкладок</UIRethemedResearch_GroupNew>
+	<!-- EN: New tab group -->
+	<UIRethemedResearch_GroupNewName>Новая группа вкладок</UIRethemedResearch_GroupNewName>
+	<!-- EN: Pick research tabs to see as one tree. Groups are kept in the mod's settings, so they're the same in every save. -->
+	<UIRethemedResearch_GroupNewTip>Выберите вкладки исследований, чтобы показывать их одним деревом. Группы хранятся в настройках мода и одинаковы во всех сохранениях.</UIRethemedResearch_GroupNewTip>
+	<!-- EN: Remove the group -->
+	<UIRethemedResearch_GroupRemove>Удалить группу</UIRethemedResearch_GroupRemove>
+	<!-- EN: Remove the tab group {0}? Its tabs stay. Only the group goes. -->
+	<UIRethemedResearch_GroupRemoveConfirm>Удалить группу вкладок {0}? Её вкладки останутся. Будет удалена только группа.</UIRethemedResearch_GroupRemoveConfirm>
+	<!-- EN: Research tabs in it -->
+	<UIRethemedResearch_GroupTabs>Вкладки исследований в ней</UIRethemedResearch_GroupTabs>
+	<!-- EN: Tab group -->
+	<UIRethemedResearch_GroupUnnamed>Группа вкладок</UIRethemedResearch_GroupUnnamed>
+	<!-- EN: Click to go to its next project -->
+	<UIRethemedResearch_Group_Hint>Нажмите, чтобы перейти к следующему проекту</UIRethemedResearch_Group_Hint>
+	<!-- EN: Group in {0} -->
+	<UIRethemedResearch_Group_In>Группа в {0}</UIRethemedResearch_Group_In>
+	<!-- EN: Projects -->
+	<UIRethemedResearch_Group_Projects>Проекты</UIRethemedResearch_Group_Projects>
+	<!-- EN: Showing the help card. Click to hide it. -->
+	<UIRethemedResearch_HelpOnTip>Показывать карточку справки. Нажмите, чтобы скрыть её.</UIRethemedResearch_HelpOnTip>
+	<!-- EN: Show a card in the top left with the clicks, keys, colours and shapes. -->
+	<UIRethemedResearch_HelpTip>Показывать карточку в левом верхнем углу с действиями мыши, клавишами, цветами и формами.</UIRethemedResearch_HelpTip>
+	<!-- EN: Alt click -->
+	<UIRethemedResearch_Help_Alt>Alt+нажатие</UIRethemedResearch_Help_Alt>
+	<!-- EN: Queue it first and start it -->
+	<UIRethemedResearch_Help_AltDoes>Добавить проект первым в очередь и начать его</UIRethemedResearch_Help_AltDoes>
+	<!-- EN: Mouse 4 and 5 -->
+	<UIRethemedResearch_Help_BackForward>Кнопки мыши 4 и 5</UIRethemedResearch_Help_BackForward>
+	<!-- EN: Back and forward -->
+	<UIRethemedResearch_Help_BackForwardDoes>Назад и вперёд</UIRethemedResearch_Help_BackForwardDoes>
+	<!-- EN: Click -->
+	<UIRethemedResearch_Help_Click>Нажатие</UIRethemedResearch_Help_Click>
+	<!-- EN: Select it -->
+	<UIRethemedResearch_Help_ClickDoes>Выбрать проект</UIRethemedResearch_Help_ClickDoes>
+	<!-- EN: Colours -->
+	<UIRethemedResearch_Help_Colours>Цвета</UIRethemedResearch_Help_Colours>
+	<!-- EN: Ctrl click -->
+	<UIRethemedResearch_Help_Ctrl>Ctrl+нажатие</UIRethemedResearch_Help_Ctrl>
+	<!-- EN: Research it now -->
+	<UIRethemedResearch_Help_CtrlDoes>Исследовать сейчас</UIRethemedResearch_Help_CtrlDoes>
+	<!-- EN: Ctrl right click -->
+	<UIRethemedResearch_Help_CtrlRight>Ctrl+нажатие правой кнопкой</UIRethemedResearch_Help_CtrlRight>
+	<!-- EN: Take it out of the queue -->
+	<UIRethemedResearch_Help_CtrlRightDoes>Убрать проект из очереди</UIRethemedResearch_Help_CtrlRightDoes>
+	<!-- EN: Double or Shift click -->
+	<UIRethemedResearch_Help_Double>Двойное нажатие или Shift+нажатие</UIRethemedResearch_Help_Double>
+	<!-- EN: Queue it and what it needs -->
+	<UIRethemedResearch_Help_DoubleDoes>Добавить проект и необходимые ему исследования в очередь</UIRethemedResearch_Help_DoubleDoes>
+	<!-- EN: Drag, WASD, wheel -->
+	<UIRethemedResearch_Help_Drag>Перетаскивание, WASD, колесо</UIRethemedResearch_Help_Drag>
+	<!-- EN: Move and zoom -->
+	<UIRethemedResearch_Help_DragDoes>Перемещение и масштабирование</UIRethemedResearch_Help_DragDoes>
+	<!-- EN: Ctrl F -->
+	<UIRethemedResearch_Help_Find>Ctrl+F</UIRethemedResearch_Help_Find>
+	<!-- EN: Search -->
+	<UIRethemedResearch_Help_FindDoes>Поиск</UIRethemedResearch_Help_FindDoes>
+	<!-- EN: Hide -->
+	<UIRethemedResearch_Help_Hide>Скрыть</UIRethemedResearch_Help_Hide>
+	<!-- EN: Hide this card. The help button on the title bar brings it back. -->
+	<UIRethemedResearch_Help_HideTip>Скрыть эту карточку. Кнопка справки в строке заголовка вернёт её.</UIRethemedResearch_Help_HideTip>
+	<!-- EN: Home -->
+	<UIRethemedResearch_Help_Home>Home</UIRethemedResearch_Help_Home>
+	<!-- EN: See everything -->
+	<UIRethemedResearch_Help_HomeDoes>Показать всё</UIRethemedResearch_Help_HomeDoes>
+	<!-- EN: Drag in the queue -->
+	<UIRethemedResearch_Help_QueueDrag>Перетащить в очереди</UIRethemedResearch_Help_QueueDrag>
+	<!-- EN: Change its order -->
+	<UIRethemedResearch_Help_QueueDragDoes>Изменить порядок</UIRethemedResearch_Help_QueueDragDoes>
+	<!-- EN: Right click -->
+	<UIRethemedResearch_Help_Right>Нажатие правой кнопкой</UIRethemedResearch_Help_Right>
+	<!-- EN: More options -->
+	<UIRethemedResearch_Help_RightDoes>Другие варианты</UIRethemedResearch_Help_RightDoes>
+	<!-- EN: Right click empty, or {0} -->
+	<UIRethemedResearch_Help_RightEmpty>Правая кнопка по пустому месту или {0}</UIRethemedResearch_Help_RightEmpty>
+	<!-- EN: Quick wheel -->
+	<UIRethemedResearch_Help_RightEmptyDoes>Быстрое колесо</UIRethemedResearch_Help_RightEmptyDoes>
+	<!-- EN: Right click a tab -->
+	<UIRethemedResearch_Help_RightTab>Щёлкнуть правой кнопкой по вкладке</UIRethemedResearch_Help_RightTab>
+	<!-- EN: Colour, group or hide it -->
+	<UIRethemedResearch_Help_RightTabDoes>Изменить цвет, сгруппировать или скрыть</UIRethemedResearch_Help_RightTabDoes>
+	<!-- EN: Click a tech level -->
+	<UIRethemedResearch_Help_SectionCard>Нажать на уровень технологий</UIRethemedResearch_Help_SectionCard>
+	<!-- EN: Go to its next project -->
+	<UIRethemedResearch_Help_SectionCardDoes>Перейти к следующему проекту</UIRethemedResearch_Help_SectionCardDoes>
+	<!-- EN: On another tab -->
+	<UIRethemedResearch_Help_ShapeCopy>На другой вкладке</UIRethemedResearch_Help_ShapeCopy>
+	<!-- EN: A dashed copy of a project from another tab. Click it to go there. -->
+	<UIRethemedResearch_Help_ShapeCopyTip>Пунктирная копия проекта с другой вкладки. Нажмите, чтобы перейти туда.</UIRethemedResearch_Help_ShapeCopyTip>
+	<!-- EN: Needed elsewhere -->
+	<UIRethemedResearch_Help_ShapeElsewhere>Требуется в другом месте</UIRethemedResearch_Help_ShapeElsewhere>
+	<!-- EN: How many projects on other tabs need it. Click it for the list. -->
+	<UIRethemedResearch_Help_ShapeElsewhereTip>Сколько проектов на других вкладках требуют его. Нажмите, чтобы открыть список.</UIRethemedResearch_Help_ShapeElsewhereTip>
+	<!-- EN: What it needs -->
+	<UIRethemedResearch_Help_ShapeNeeds>Что требуется</UIRethemedResearch_Help_ShapeNeeds>
+	<!-- EN: A mark for what it waits on, such as techprints or a bench. Its card says more. -->
+	<UIRethemedResearch_Help_ShapeNeedsTip>Отметка о том, чего проект ожидает, например техпечатей или стола. Подробности указаны на карточке.</UIRethemedResearch_Help_ShapeNeedsTip>
+	<!-- EN: Offered -->
+	<UIRethemedResearch_Help_ShapeOffer>Предложено</UIRethemedResearch_Help_ShapeOffer>
+	<!-- EN: What a mod that picks the research is offering. -->
+	<UIRethemedResearch_Help_ShapeOfferTip>Что предлагает мод, выбирающий это исследование.</UIRethemedResearch_Help_ShapeOfferTip>
+	<!-- EN: Progress -->
+	<UIRethemedResearch_Help_ShapeProgress>Прогресс</UIRethemedResearch_Help_ShapeProgress>
+	<!-- EN: How far along its research is. -->
+	<UIRethemedResearch_Help_ShapeProgressTip>Насколько продвинулось исследование.</UIRethemedResearch_Help_ShapeProgressTip>
+	<!-- EN: Queue place -->
+	<UIRethemedResearch_Help_ShapeQueue>Место в очереди</UIRethemedResearch_Help_ShapeQueue>
+	<!-- EN: Its place in the queue. -->
+	<UIRethemedResearch_Help_ShapeQueueTip>Его место в очереди.</UIRethemedResearch_Help_ShapeQueueTip>
+	<!-- EN: Selected -->
+	<UIRethemedResearch_Help_ShapeSelected>Выбран</UIRethemedResearch_Help_ShapeSelected>
+	<!-- EN: The project you picked. -->
+	<UIRethemedResearch_Help_ShapeSelectedTip>Выбранный вами проект.</UIRethemedResearch_Help_ShapeSelectedTip>
+	<!-- EN: Shapes -->
+	<UIRethemedResearch_Help_Shapes>Формы</UIRethemedResearch_Help_Shapes>
+	<!-- EN: Help -->
+	<UIRethemedResearch_Help_Title>Справка</UIRethemedResearch_Help_Title>
+	<!-- EN: Last researched -->
+	<UIRethemedResearch_LastResearched>Последнее исследование</UIRethemedResearch_LastResearched>
+	<!-- EN: Nothing finished yet. Research finished from now on shows here. -->
+	<UIRethemedResearch_LastResearchedNone>Пока ничего не завершено. Завершённые исследования будут появляться здесь.</UIRethemedResearch_LastResearchedNone>
+	<!-- EN: {0} was finished last. Click to go to it, and again for the one before. -->
+	<UIRethemedResearch_LastResearchedTip>Последним завершено: {0}. Нажмите, чтобы перейти к нему, и ещё раз — к предыдущему.</UIRethemedResearch_LastResearchedTip>
+	<!-- EN: Leads to -->
+	<UIRethemedResearch_LeadsTo>Ведёт к</UIRethemedResearch_LeadsTo>
+	<!-- EN: Research -->
+	<UIRethemedResearch_LineMain>Исследования</UIRethemedResearch_LineMain>
+	<!-- EN: Nothing being researched. -->
+	<UIRethemedResearch_LineNothing>Исследования не ведутся.</UIRethemedResearch_LineNothing>
+	<!-- EN: {0} queued. -->
+	<UIRethemedResearch_LineQueued>В очереди: {0}.</UIRethemedResearch_LineQueued>
+	<!-- EN: Researching {0}. -->
+	<UIRethemedResearch_LineResearching>Исследуется: {0}.</UIRethemedResearch_LineResearching>
+	<!-- EN: Click to show its queue. -->
+	<UIRethemedResearch_LineShowHint>Нажмите, чтобы показать очередь.</UIRethemedResearch_LineShowHint>
+	<!-- EN: Add to your places -->
+	<UIRethemedResearch_Menu_AddPlace>Добавить в избранное</UIRethemedResearch_Menu_AddPlace>
+	<!-- EN: Alt-click: starts it and what it needs -->
+	<UIRethemedResearch_Menu_AltClick>Alt+щелчок: начать его и необходимые исследования</UIRethemedResearch_Menu_AltClick>
+	<!-- EN: Ctrl-click: clears its queue first -->
+	<UIRethemedResearch_Menu_CtrlClick>Ctrl+щелчок: сначала очистить его очередь</UIRethemedResearch_Menu_CtrlClick>
+	<!-- EN: Ctrl+right-click -->
+	<UIRethemedResearch_Menu_CtrlRightClick>Ctrl+щелчок правой кнопкой</UIRethemedResearch_Menu_CtrlRightClick>
+	<!-- EN: Put at the front of the queue -->
+	<UIRethemedResearch_Menu_First>Поставить в начало очереди</UIRethemedResearch_Menu_First>
+	<!-- EN: Open info card -->
+	<UIRethemedResearch_Menu_InfoCard>Открыть карточку сведений</UIRethemedResearch_Menu_InfoCard>
+	<!-- EN: Research now -->
+	<UIRethemedResearch_Menu_Now>Исследовать сейчас</UIRethemedResearch_Menu_Now>
+	<!-- EN: In the Go to menu on the title bar -->
+	<UIRethemedResearch_Menu_PlaceNote>В меню перехода в заголовке</UIRethemedResearch_Menu_PlaceNote>
+	<!-- EN: Shift-click, with {0} before it -->
+	<UIRethemedResearch_Menu_QueueChain>Shift+щелчок, перед ним: {0}</UIRethemedResearch_Menu_QueueChain>
+	<!-- EN: Remove from your places -->
+	<UIRethemedResearch_Menu_RemovePlace>Убрать из избранного</UIRethemedResearch_Menu_RemovePlace>
+	<!-- EN: Shift-click -->
+	<UIRethemedResearch_Menu_ShiftClick>Shift+щелчок</UIRethemedResearch_Menu_ShiftClick>
+	<!-- EN: Start now -->
+	<UIRethemedResearch_Menu_Start>Начать сейчас</UIRethemedResearch_Menu_Start>
+	<!-- EN: UI Rethemed - Research -->
+	<UIRethemedResearch_ModName>UI Rethemed — Исследование</UIRethemedResearch_ModName>
+	<!-- EN: Built -->
+	<UIRethemedResearch_Need_BenchBuilt>Построен</UIRethemedResearch_Need_BenchBuilt>
+	<!-- EN: Not built yet -->
+	<UIRethemedResearch_Need_BenchMissing>Ещё не построен</UIRethemedResearch_Need_BenchMissing>
+	<!-- EN: Researched -->
+	<UIRethemedResearch_Need_Done>Исследовано</UIRethemedResearch_Need_Done>
+	<!-- EN: Inspected -->
+	<UIRethemedResearch_Need_Inspected>Осмотрено</UIRethemedResearch_Need_Inspected>
+	<!-- EN: A grav engine inspected -->
+	<UIRethemedResearch_Need_Inspection>Гравидвигатель осмотрен</UIRethemedResearch_Need_Inspection>
+	<!-- EN: {0} research only makes progress with this -->
+	<UIRethemedResearch_Need_LineNote>Только {0} позволяет продвигаться в исследовании</UIRethemedResearch_Need_LineNote>
+	<!-- EN: A mechanitor -->
+	<UIRethemedResearch_Need_Mechanitor>Механитор</UIRethemedResearch_Need_Mechanitor>
+	<!-- EN: None in the colony yet -->
+	<UIRethemedResearch_Need_MechanitorMissing>В колонии ещё нет механитора</UIRethemedResearch_Need_MechanitorMissing>
+	<!-- EN: In the colony -->
+	<UIRethemedResearch_Need_MechanitorThere>В колонии</UIRethemedResearch_Need_MechanitorThere>
+	<!-- EN: Not researched yet -->
+	<UIRethemedResearch_Need_NotDone>Ещё не исследовано</UIRethemedResearch_Need_NotDone>
+	<!-- EN: Not inspected yet -->
+	<UIRethemedResearch_Need_NotInspected>Ещё не осмотрено</UIRethemedResearch_Need_NotInspected>
+	<!-- EN: Not studied yet -->
+	<UIRethemedResearch_Need_NotStudied>Ещё не изучено</UIRethemedResearch_Need_NotStudied>
+	<!-- EN: Studied -->
+	<UIRethemedResearch_Need_Studied>Изучено</UIRethemedResearch_Need_Studied>
+	<!-- EN: Techprints -->
+	<UIRethemedResearch_Need_TechprintsLabel>Техпечати</UIRethemedResearch_Need_TechprintsLabel>
+	<!-- EN: Being researched -->
+	<UIRethemedResearch_Need_Underway>Исследуется</UIRethemedResearch_Need_Underway>
+	<!-- EN: Needing {0}, elsewhere -->
+	<UIRethemedResearch_NeededElsewhere>Требуется {0} в другом месте</UIRethemedResearch_NeededElsewhere>
+	<!-- EN: Click for a list to go to one. -->
+	<UIRethemedResearch_NeededElsewhereClick>Нажмите, чтобы открыть список и перейти к одному из них.</UIRethemedResearch_NeededElsewhereClick>
+	<!-- EN: Needs -->
+	<UIRethemedResearch_Needs>Требуется</UIRethemedResearch_Needs>
+	<!-- EN: Needs a research bench that isn't built yet. -->
+	<UIRethemedResearch_NeedsBench>Требуется ещё не построенный исследовательский стол.</UIRethemedResearch_NeedsBench>
+	<!-- EN: Needs {0} first. -->
+	<UIRethemedResearch_NeedsProject>Сначала требуется {0}.</UIRethemedResearch_NeedsProject>
+	<!-- EN: Not discovered yet -->
+	<UIRethemedResearch_NotDiscovered>Ещё не открыто</UIRethemedResearch_NotDiscovered>
+	<!-- EN: Nothing being researched -->
+	<UIRethemedResearch_NothingResearching>Исследования не ведутся</UIRethemedResearch_NothingResearching>
+	<!-- EN: Click a project on the tree. -->
+	<UIRethemedResearch_NothingSelected>Нажмите на проект в дереве.</UIRethemedResearch_NothingSelected>
+	<!-- EN: Being researched -->
+	<UIRethemedResearch_NowResearching>Исследуется</UIRethemedResearch_NowResearching>
+	<!-- EN: On {0} -->
+	<UIRethemedResearch_OnTab>На {0}</UIRethemedResearch_OnTab>
+	<!-- EN: Overview -->
+	<UIRethemedResearch_Overview>Обзор</UIRethemedResearch_Overview>
+	<!-- EN: Go to -->
+	<UIRethemedResearch_Places>Перейти к</UIRethemedResearch_Places>
+	<!-- EN: Jump to a tech level's research, what's ready to start, or a place of your own. -->
+	<UIRethemedResearch_PlacesTip>Перейти к исследованиям уровня технологий, готовому проекту или созданному вами месту.</UIRethemedResearch_PlacesTip>
+	<!-- EN: Add {0} to your places -->
+	<UIRethemedResearch_Places_Add>Добавить {0} в ваши места</UIRethemedResearch_Places_Add>
+	<!-- EN: Add the selected project -->
+	<UIRethemedResearch_Places_AddNone>Добавить выбранный проект</UIRethemedResearch_Places_AddNone>
+	<!-- EN: Select a project first. -->
+	<UIRethemedResearch_Places_AddNoneTip>Сначала выберите проект.</UIRethemedResearch_Places_AddNoneTip>
+	<!-- EN: You have {0} places. Remove one first. -->
+	<UIRethemedResearch_Places_Full>У вас {0} мест. Сначала удалите одно.</UIRethemedResearch_Places_Full>
+	<!-- EN: {0} / {1} researched, {2} ready -->
+	<UIRethemedResearch_Places_LevelNote>Исследовано: {0} / {1}, готово: {2}</UIRethemedResearch_Places_LevelNote>
+	<!-- EN: Research -->
+	<UIRethemedResearch_Places_Levels>Исследования</UIRethemedResearch_Places_Levels>
+	<!-- EN: No places yet -->
+	<UIRethemedResearch_Places_None>Мест пока нет</UIRethemedResearch_Places_None>
+	<!-- EN: Select a project, then add it here -->
+	<UIRethemedResearch_Places_NoneNote>Сначала выберите проект, затем добавьте его сюда</UIRethemedResearch_Places_NoneNote>
+	<!-- EN: Remove {0} from your places -->
+	<UIRethemedResearch_Places_Remove>Удалить {0} из ваших мест</UIRethemedResearch_Places_Remove>
+	<!-- EN: Your places -->
+	<UIRethemedResearch_Places_Saved>Ваши места</UIRethemedResearch_Places_Saved>
+	<!-- EN: Queue -->
+	<UIRethemedResearch_Queue>Очередь</UIRethemedResearch_Queue>
+	<!-- EN: Shift-click a project on the tree to queue it. -->
+	<UIRethemedResearch_QueueEmpty>Удерживайте Shift и нажмите проект на дереве, чтобы добавить его в очередь.</UIRethemedResearch_QueueEmpty>
+	<!-- EN: Whole queue -->
+	<UIRethemedResearch_QueueTime>Вся очередь</UIRethemedResearch_QueueTime>
+	<!-- EN: Time left for all {0} projects, from how fast research has gone over the last day, and a little longer to be safe. -->
+	<UIRethemedResearch_QueueTimeTip>Время до завершения всех проектов ({0}) по скорости исследований за последний день, с небольшим запасом.</UIRethemedResearch_QueueTimeTip>
+	<!-- EN: Working out how fast research goes. It shows once there's been some research to go on. -->
+	<UIRethemedResearch_QueueTimeUnknown>Определяется скорость исследований. Значение появится после начала исследования.</UIRethemedResearch_QueueTimeUnknown>
+	<!-- EN: Shift-click on the tree queues a project and everything it still needs. -->
+	<UIRethemedResearch_QueueTip>Shift+щелчок по дереву добавляет проект и все недостающие требования в очередь.</UIRethemedResearch_QueueTip>
+	<!-- EN: Queued #{0} -->
+	<UIRethemedResearch_QueuedAt>В очереди №{0}</UIRethemedResearch_QueuedAt>
+	<!-- EN: Ready to research -->
+	<UIRethemedResearch_Ready>Готово к исследованию</UIRethemedResearch_Ready>
+	<!-- EN: Nothing can be started right now. -->
+	<UIRethemedResearch_ReadyNone>Сейчас ничего нельзя начать.</UIRethemedResearch_ReadyNone>
+	<!-- EN: {0} can be started now -->
+	<UIRethemedResearch_ReadyNote>{0} можно начать сейчас</UIRethemedResearch_ReadyNote>
+	<!-- EN: {0} projects can be started now. Click to go to the next, and again for the one after. -->
+	<UIRethemedResearch_ReadyTip>Сейчас можно начать {0} проектов. Нажмите, чтобы перейти к следующему, и ещё раз — к следующему после него.</UIRethemedResearch_ReadyTip>
+	<!-- EN: Research {0} now? This takes {1} other projects out of the queue. What's being researched now carries on after it. -->
+	<UIRethemedResearch_ResearchNowConfirm>Исследовать {0} сейчас? Это уберёт из очереди ещё {1} проектов. Текущее исследование продолжится после этого.</UIRethemedResearch_ResearchNowConfirm>
+	<!-- EN: Show the whole tree -->
+	<UIRethemedResearch_ResetView>Показать всё дерево</UIRethemedResearch_ResetView>
+	<!-- EN: Zooms out to fit all of it. The Home key does the same. -->
+	<UIRethemedResearch_ResetViewTip>Уменьшить масштаб, чтобы вместить всё дерево. Клавиша Home делает то же самое.</UIRethemedResearch_ResetViewTip>
+	<!-- EN: Rings -->
+	<UIRethemedResearch_Rings>Кольца</UIRethemedResearch_Rings>
+	<!-- EN: Show the research as rings round the middle, a band of rings for each tech level. -->
+	<UIRethemedResearch_RingsTip>Показывать исследования кольцами вокруг центра: по кольцу для каждого технологического уровня.</UIRethemedResearch_RingsTip>
+	<!-- EN: {0} found -->
+	<UIRethemedResearch_SearchFound>Найдено: {0}</UIRethemedResearch_SearchFound>
+	<!-- EN: Search research, what it unlocks, @mod... -->
+	<UIRethemedResearch_SearchHint>Поиск исследований, открываемого ими, @мода...</UIRethemedResearch_SearchHint>
+	<!-- EN: {0} projects -->
+	<UIRethemedResearch_SearchModCount>Проектов: {0}</UIRethemedResearch_SearchModCount>
+	<!-- EN: No mod with research has that name. -->
+	<UIRethemedResearch_SearchNoMod>Нет мода с исследованиями с таким названием.</UIRethemedResearch_SearchNoMod>
+	<!-- EN: Nothing found. -->
+	<UIRethemedResearch_SearchNothing>Ничего не найдено.</UIRethemedResearch_SearchNothing>
+	<!-- EN: Found in its description -->
+	<UIRethemedResearch_SearchWhyText>Найдено в описании</UIRethemedResearch_SearchWhyText>
+	<!-- EN: Unlocks {0} -->
+	<UIRethemedResearch_SearchWhyUnlocks>Открывает: {0}</UIRethemedResearch_SearchWhyUnlocks>
+	<!-- EN: Everything in {0} is researched. -->
+	<UIRethemedResearch_SectionAllDone>Всё в разделе {0} исследовано.</UIRethemedResearch_SectionAllDone>
+	<!-- EN: Click to go to its next project to research, and again for the one after. -->
+	<UIRethemedResearch_SectionCardTip>Нажмите, чтобы перейти к следующему проекту уровня, и ещё раз — к следующему после него.</UIRethemedResearch_SectionCardTip>
+	<!-- EN: Complete -->
+	<UIRethemedResearch_SectionComplete>Завершено</UIRethemedResearch_SectionComplete>
+	<!-- EN: {0} / {1} researched -->
+	<UIRethemedResearch_SectionCount>Исследовано: {0} / {1}</UIRethemedResearch_SectionCount>
+	<!-- EN: Age blocks -->
+	<UIRethemedResearch_Settings_AgeBlocks>Блоки эпох</UIRethemedResearch_Settings_AgeBlocks>
+	<!-- EN: Colour each age's part of the tree and the rings. Off, the background is plain. -->
+	<UIRethemedResearch_Settings_AgeBlocksTip>Раскрашивать части дерева и колец для каждой эпохи. Если выключено, фон будет однотонным.</UIRethemedResearch_Settings_AgeBlocksTip>
+	<!-- EN: Age cards -->
+	<UIRethemedResearch_Settings_AgeCards>Карточки эпох</UIRethemedResearch_Settings_AgeCards>
+	<!-- EN: Show a card for each age with its name and how much is researched. Clicking one goes to its next project. -->
+	<UIRethemedResearch_Settings_AgeCardsTip>Показывать карточку каждой эпохи с её названием и объёмом исследований. Нажатие открывает следующий проект эпохи.</UIRethemedResearch_Settings_AgeCardsTip>
+	<!-- EN: Patterns -->
+	<UIRethemedResearch_Settings_AgePatterns>Узоры</UIRethemedResearch_Settings_AgePatterns>
+	<!-- EN: Give each age's block its pattern. Off, each block is its plain colour. -->
+	<UIRethemedResearch_Settings_AgePatternsTip>Задать узор блоку каждой эпохи. Если выключено, каждый блок будет однотонным.</UIRethemedResearch_Settings_AgePatternsTip>
+	<!-- EN: Band colour -->
+	<UIRethemedResearch_Settings_BandColour>Цвет полосы</UIRethemedResearch_Settings_BandColour>
+	<!-- EN: How strongly each tech level's band on the rings is washed in its colour. Stronger, the tech levels read apart at a glance. -->
+	<UIRethemedResearch_Settings_BandColourTip>Насколько сильно окрашивать полосу каждого технологического уровня на кольцах. Яркий цвет помогает сразу различать уровни.</UIRethemedResearch_Settings_BandColourTip>
+	<!-- EN: Bubble size -->
+	<UIRethemedResearch_Settings_BubbleSize>Размер пузырьков</UIRethemedResearch_Settings_BubbleSize>
+	<!-- EN: How big each project's bubble is on the rings. Bigger, their pictures read from further out. -->
+	<UIRethemedResearch_Settings_BubbleSizeTip>Размер пузырька проекта на кольцах. Чем больше, тем дальше читаются его изображения.</UIRethemedResearch_Settings_BubbleSizeTip>
+	<!-- EN: Celebration -->
+	<UIRethemedResearch_Settings_Celebration>Празднование</UIRethemedResearch_Settings_Celebration>
+	<!-- EN: The card bursts with light and sparks as it opens. It stops with Core's animations. -->
+	<UIRethemedResearch_Settings_CelebrationTip>При открытии карточка озаряется светом и искрами. Отключается вместе с анимациями Core.</UIRethemedResearch_Settings_CelebrationTip>
+	<!-- EN: Comets on live lines -->
+	<UIRethemedResearch_Settings_Comets>Кометы на активных линиях</UIRethemedResearch_Settings_Comets>
+	<!-- EN: Lines into what's being researched and along the queue carry comets. The path of the project under the mouse always does. -->
+	<UIRethemedResearch_Settings_CometsTip>Линии текущего исследования и очереди сопровождают кометы. Путь проекта под курсором отображается всегда.</UIRethemedResearch_Settings_CometsTip>
+	<!-- EN: Only your era -->
+	<UIRethemedResearch_Settings_EraOnly>Только ваша эра</UIRethemedResearch_Settings_EraOnly>
+	<!-- EN: Hides research above your colony's era. The next era shows when you research its emergence. -->
+	<UIRethemedResearch_Settings_EraOnlyTip>Скрывает исследования выше эры вашей колонии. Следующая эра появится после исследования её зарождения.</UIRethemedResearch_Settings_EraOnlyTip>
+	<!-- EN: Opening eye -->
+	<UIRethemedResearch_Settings_Eye>Открывающийся глаз</UIRethemedResearch_Settings_Eye>
+	<!-- EN: A mechanical eye opens over the rings as the window opens and each time the tab changes. -->
+	<UIRethemedResearch_Settings_EyeTip>При открытии окна и смене вкладки над кольцами открывается механический глаз.</UIRethemedResearch_Settings_EyeTip>
+	<!-- EN: When research finishes -->
+	<UIRethemedResearch_Settings_FinishedCard>После завершения исследования</UIRethemedResearch_Settings_FinishedCard>
+	<!-- EN: A card -->
+	<UIRethemedResearch_Settings_Finished_Card>Карточка</UIRethemedResearch_Settings_Finished_Card>
+	<!-- EN: A card pops up with everything just unlocked, in place of the game's pop-up. -->
+	<UIRethemedResearch_Settings_Finished_CardTip>Вместо игрового уведомления открывается карточка со всем открытым.</UIRethemedResearch_Settings_Finished_CardTip>
+	<!-- EN: The game's pop-up -->
+	<UIRethemedResearch_Settings_Finished_Game>Игровое уведомление</UIRethemedResearch_Settings_Finished_Game>
+	<!-- EN: Keeps the game's own pop-up. -->
+	<UIRethemedResearch_Settings_Finished_GameTip>Оставляет стандартное игровое уведомление.</UIRethemedResearch_Settings_Finished_GameTip>
+	<!-- EN: A letter -->
+	<UIRethemedResearch_Settings_Finished_Letter>Письмо</UIRethemedResearch_Settings_Finished_Letter>
+	<!-- EN: A letter arrives instead, and opening it shows the card. -->
+	<UIRethemedResearch_Settings_Finished_LetterTip>Вместо этого приходит письмо; при открытии оно показывает карточку.</UIRethemedResearch_Settings_Finished_LetterTip>
+	<!-- EN: Help card -->
+	<UIRethemedResearch_Settings_Help>Карточка справки</UIRethemedResearch_Settings_Help>
+	<!-- EN: Hide unknown research completely -->
+	<UIRethemedResearch_Settings_HiddenGone>Полностью скрывать неизвестные исследования</UIRethemedResearch_Settings_HiddenGone>
+	<!-- EN: {0} steps ahead, the rest hidden -->
+	<UIRethemedResearch_Settings_HiddenGoneSummary>Шагов вперёд: {0}, остальные скрыты</UIRethemedResearch_Settings_HiddenGoneSummary>
+	<!-- EN: Research out of reach isn't shown at all, so the rings start small and grow as you go. -->
+	<UIRethemedResearch_Settings_HiddenGoneTip>Недоступные исследования совсем не показываются: кольца начинаются маленькими и растут по мере продвижения.</UIRethemedResearch_Settings_HiddenGoneTip>
+	<!-- EN: Hidden mode -->
+	<UIRethemedResearch_Settings_HiddenMode>Скрытый режим</UIRethemedResearch_Settings_HiddenMode>
+	<!-- EN: Research too many steps past what you've researched shows as unknown, so you only see what's near. It can't be queued or found until it comes into reach. What's queued or being researched always shows. -->
+	<UIRethemedResearch_Settings_HiddenModeTip>Исследования, отстоящие слишком далеко от уже изученных, показываются как неизвестные. Их нельзя поставить в очередь или найти, пока они не приблизятся. Поставленные в очередь и текущие исследования видны всегда.</UIRethemedResearch_Settings_HiddenModeTip>
+	<!-- EN: Off -->
+	<UIRethemedResearch_Settings_HiddenOff>Выкл.</UIRethemedResearch_Settings_HiddenOff>
+	<!-- EN: Steps ahead -->
+	<UIRethemedResearch_Settings_HiddenSteps>Шагов вперёд</UIRethemedResearch_Settings_HiddenSteps>
+	<!-- EN: How far ahead you can see. What can be started now is 1 step. What needs one more project first is 2, and so on. -->
+	<UIRethemedResearch_Settings_HiddenStepsTip>Насколько далеко вперёд можно видеть. Доступное сейчас — 1 шаг. Требующее ещё одного проекта — 2, и так далее.</UIRethemedResearch_Settings_HiddenStepsTip>
+	<!-- EN: {0} steps ahead -->
+	<UIRethemedResearch_Settings_HiddenSummary>Шагов вперёд: {0}</UIRethemedResearch_Settings_HiddenSummary>
+	<!-- EN: Hide finished tabs -->
+	<UIRethemedResearch_Settings_HideFinishedTabs>Скрывать завершённые вкладки</UIRethemedResearch_Settings_HideFinishedTabs>
+	<!-- EN: A tab leaves the row once nothing on it is left to research. The tabs button still lists it. -->
+	<UIRethemedResearch_Settings_HideFinishedTabsTip>Вкладка исчезает из ряда, когда на ней больше нечего исследовать. Кнопка вкладок по-прежнему показывает её.</UIRethemedResearch_Settings_HideFinishedTabsTip>
+	<!-- EN: Hide research -->
+	<UIRethemedResearch_Settings_HidingCard>Скрытие исследований</UIRethemedResearch_Settings_HidingCard>
+	<!-- EN: Lively buttons -->
+	<UIRethemedResearch_Settings_LivelyButtons>Живые кнопки</UIRethemedResearch_Settings_LivelyButtons>
+	<!-- EN: The details' buttons glow and shine softly on hover. Research breathes while it can start. They stop with Core's animations. -->
+	<UIRethemedResearch_Settings_LivelyButtonsTip>Кнопки деталей мягко светятся при наведении. Исследование оживает, пока его можно начать. Отключается вместе с анимациями Core.</UIRethemedResearch_Settings_LivelyButtonsTip>
+	<!-- EN: Words on foundations and emergence -->
+	<UIRethemedResearch_Settings_LookWords>Подписи на основаниях и зарождении</UIRethemedResearch_Settings_LookWords>
+	<!-- EN: Writes "Foundations" and "Emergence" round Node Research's foundations and emergence, and on their tags on the tree. Off, they stand out by their size, shape and effects alone. -->
+	<UIRethemedResearch_Settings_LookWordsTip>Показывает слова «Основания» и «Зарождение» вокруг оснований и зарождения Node Research и на их метках дерева. При отключении они выделяются только размером, формой и эффектами.</UIRethemedResearch_Settings_LookWordsTip>
+	<!-- EN: Pause while the tab is open -->
+	<UIRethemedResearch_Settings_Pause>Пауза при открытой вкладке</UIRethemedResearch_Settings_Pause>
+	<!-- EN: The game pauses while the Research tab is open, and carries on at its speed when it closes. Never in Multiplayer. -->
+	<UIRethemedResearch_Settings_PauseTip>Игра приостанавливается во время открытия вкладки Research и продолжается с прежней скоростью после закрытия. Не работает в мультиплеере.</UIRethemedResearch_Settings_PauseTip>
+	<!-- EN: Lines into place -->
+	<UIRethemedResearch_Settings_QueueArrivals>Линии к месту</UIRethemedResearch_Settings_QueueArrivals>
+	<!-- EN: A line runs from a project into its place in the column as it's queued or started, and it pops in there. It stops with Core's animations. -->
+	<UIRethemedResearch_Settings_QueueArrivalsTip>При постановке проекта в очередь или начале исследования линия тянется от него к месту в колонке и появляется там. Она прекращается вместе с анимациями Core.</UIRethemedResearch_Settings_QueueArrivalsTip>
+	<!-- EN: Queue -->
+	<UIRethemedResearch_Settings_QueueCard>Очередь</UIRethemedResearch_Settings_QueueCard>
+	<!-- EN: Side column -->
+	<UIRethemedResearch_Settings_Queue_Column>Боковая колонка</UIRethemedResearch_Settings_Queue_Column>
+	<!-- EN: Bubbles down the right. Hover to see names and costs. -->
+	<UIRethemedResearch_Settings_Queue_ColumnTip>Карточки выстраиваются справа вниз. Наведите курсор, чтобы увидеть названия и стоимость.</UIRethemedResearch_Settings_Queue_ColumnTip>
+	<!-- EN: Top bar -->
+	<UIRethemedResearch_Settings_Queue_Row>Верхняя панель</UIRethemedResearch_Settings_Queue_Row>
+	<!-- EN: Cards along the top, with how long the queue has left. -->
+	<UIRethemedResearch_Settings_Queue_RowTip>Карточки расположены вверху и показывают, сколько времени осталось в очереди.</UIRethemedResearch_Settings_Queue_RowTip>
+	<!-- EN: Synced with Node Research's queue. -->
+	<UIRethemedResearch_Settings_Queue_Synced>Синхронизировано с очередью Node Research.</UIRethemedResearch_Settings_Queue_Synced>
+	<!-- EN: Research tab -->
+	<UIRethemedResearch_Settings_ResearchTab>Вкладка исследований</UIRethemedResearch_Settings_ResearchTab>
+	<!-- EN: Show the research tree in place of the game's Research tab. Turn this off for the game's own window. -->
+	<UIRethemedResearch_Settings_ResearchTabTip>Показывать дерево исследований вместо стандартной вкладки Research. Отключите, чтобы использовать стандартное окно.</UIRethemedResearch_Settings_ResearchTabTip>
+	<!-- EN: Rings instead of the tree -->
+	<UIRethemedResearch_Settings_Rings>Кольца вместо дерева</UIRethemedResearch_Settings_Rings>
+	<!-- EN: Research tab -->
+	<UIRethemedResearch_Settings_TabName>Вкладка исследований</UIRethemedResearch_Settings_TabName>
+	<!-- EN: Tabs -->
+	<UIRethemedResearch_Settings_Tabs>Вкладки</UIRethemedResearch_Settings_Tabs>
+	<!-- EN: Turn off to put all your research on one page. -->
+	<UIRethemedResearch_Settings_TabsTip>Отключите, чтобы разместить все исследования на одной странице.</UIRethemedResearch_Settings_TabsTip>
+	<!-- EN: Tree -->
+	<UIRethemedResearch_Settings_Tree>Дерево</UIRethemedResearch_Settings_Tree>
+	<!-- EN: Tree -->
+	<UIRethemedResearch_Settings_TreeCard>Дерево</UIRethemedResearch_Settings_TreeCard>
+	<!-- EN: Quick wheel on right-click -->
+	<UIRethemedResearch_Settings_Wheel>Быстрое колесо по правой кнопке</UIRethemedResearch_Settings_Wheel>
+	<!-- EN: A right click on empty space in the tree or the rings opens the quick wheel round the mouse. Its key (Tab, set in the game's keyboard settings) opens it either way. -->
+	<UIRethemedResearch_Settings_WheelTip>Правая кнопка по пустому месту дерева или колец открывает быстрое колесо вокруг указателя. Его клавиша (Tab, задаётся в настройках клавиатуры игры) открывает его в любом случае.</UIRethemedResearch_Settings_WheelTip>
+	<!-- EN: Window -->
+	<UIRethemedResearch_Settings_WindowCard>Окно</UIRethemedResearch_Settings_WindowCard>
+	<!-- EN: Star it as a quick button on the tab row -->
+	<UIRethemedResearch_Star>Добавить в быстрые кнопки строки вкладок</UIRethemedResearch_Star>
+	<!-- EN: Research -->
+	<UIRethemedResearch_Start>Исследовать</UIRethemedResearch_Start>
+	<!-- EN: Research first -->
+	<UIRethemedResearch_Status_Locked>Сначала исследуйте</UIRethemedResearch_Status_Locked>
+	<!-- EN: Needs other research done first. -->
+	<UIRethemedResearch_Status_LockedTip>Сначала нужно завершить другие исследования.</UIRethemedResearch_Status_LockedTip>
+	<!-- EN: Needs a bench -->
+	<UIRethemedResearch_Status_NeedsBench>Требуется исследовательский стол</UIRethemedResearch_Status_NeedsBench>
+	<!-- EN: Its research is done, but it needs a research bench or a facility beside one that isn't built. -->
+	<UIRethemedResearch_Status_NeedsBenchTip>Исследование завершено, но нужен исследовательский стол или построенный рядом с ним объект.</UIRethemedResearch_Status_NeedsBenchTip>
+	<!-- EN: Needs something else -->
+	<UIRethemedResearch_Status_NeedsOther>Требуется другое</UIRethemedResearch_Status_NeedsOther>
+	<!-- EN: Its research is done, but it needs something else first: a thing studied, a mechanitor, a grav engine inspected, or a mod's requirement. -->
+	<UIRethemedResearch_Status_NeedsOtherTip>Исследование завершено, но сначала нужно выполнить другое условие: изучить объект, иметь механитора, осмотреть гравитационный двигатель или выполнить требование мода.</UIRethemedResearch_Status_NeedsOtherTip>
+	<!-- EN: Needs techprints -->
+	<UIRethemedResearch_Status_NeedsTechprints>Требуются техпечати</UIRethemedResearch_Status_NeedsTechprints>
+	<!-- EN: Its research is done, but it needs techprints applied first. -->
+	<UIRethemedResearch_Status_NeedsTechprintsTip>Исследование завершено, но сначала нужно применить техпечати.</UIRethemedResearch_Status_NeedsTechprintsTip>
+	<!-- EN: Queued -->
+	<UIRethemedResearch_Status_Queued>В очереди</UIRethemedResearch_Status_Queued>
+	<!-- EN: In the queue, with its place in it. -->
+	<UIRethemedResearch_Status_QueuedTip>В очереди с указанным местом.</UIRethemedResearch_Status_QueuedTip>
+	<!-- EN: Ready to research -->
+	<UIRethemedResearch_Status_Ready>Готово к исследованию</UIRethemedResearch_Status_Ready>
+	<!-- EN: Can be started now. -->
+	<UIRethemedResearch_Status_ReadyTip>Можно начать сейчас.</UIRethemedResearch_Status_ReadyTip>
+	<!-- EN: Researched -->
+	<UIRethemedResearch_Status_Researched>Исследовано</UIRethemedResearch_Status_Researched>
+	<!-- EN: Done. -->
+	<UIRethemedResearch_Status_ResearchedTip>Готово.</UIRethemedResearch_Status_ResearchedTip>
+	<!-- EN: Being researched -->
+	<UIRethemedResearch_Status_Researching>Исследуется</UIRethemedResearch_Status_Researching>
+	<!-- EN: Being researched now. Its ring or bar shows how far along it is. -->
+	<UIRethemedResearch_Status_ResearchingTip>Исследуется сейчас. Кольцо или полоса показывают прогресс.</UIRethemedResearch_Status_ResearchingTip>
+	<!-- EN: Unknown -->
+	<UIRethemedResearch_Status_Unknown>Неизвестно</UIRethemedResearch_Status_Unknown>
+	<!-- EN: Not discovered yet, or past what hidden mode shows. -->
+	<UIRethemedResearch_Status_UnknownTip>Ещё не открыто или находится за пределами скрытого режима.</UIRethemedResearch_Status_UnknownTip>
+	<!-- EN: Stop research -->
+	<UIRethemedResearch_Stop>Остановить исследование</UIRethemedResearch_Stop>
+	<!-- EN: Playing behind this tab's research. Click to turn it off; while it's off, it isn't drawn at all. It's also in this mod's settings and Core's, under Effects. -->
+	<UIRethemedResearch_TabEffectOnTip>Эффект исследования за этой вкладкой. Нажмите, чтобы отключить; тогда он совсем не рисуется. Настройка также есть в настройках мода и Core, в разделе эффектов.</UIRethemedResearch_TabEffectOnTip>
+	<!-- EN: Off. Click to play it behind this tab's research again. -->
+	<UIRethemedResearch_TabEffectTip>Отключено. Нажмите, чтобы снова включить эффект за этой вкладкой.</UIRethemedResearch_TabEffectTip>
+	<!-- EN: Click to take it off the row. -->
+	<UIRethemedResearch_TabHideTip>Нажмите, чтобы убрать из строки.</UIRethemedResearch_TabHideTip>
+	<!-- EN: Puts it in this group. It shows in the group's tab, not on its own. -->
+	<UIRethemedResearch_TabMenu_AddGroupTip>Поместить во эту группу. Вкладка будет показываться в группе, а не отдельно.</UIRethemedResearch_TabMenu_AddGroupTip>
+	<!-- EN: Colour... -->
+	<UIRethemedResearch_TabMenu_Colour>Цвет...</UIRethemedResearch_TabMenu_Colour>
+	<!-- EN: Pick a colour for this tab to wear. -->
+	<UIRethemedResearch_TabMenu_ColourTip>Выбрать цвет этой вкладки.</UIRethemedResearch_TabMenu_ColourTip>
+	<!-- EN: Tab colour -->
+	<UIRethemedResearch_TabMenu_ColourTitle>Цвет вкладки</UIRethemedResearch_TabMenu_ColourTitle>
+	<!-- EN: Edit group... -->
+	<UIRethemedResearch_TabMenu_EditGroup>Изменить группу...</UIRethemedResearch_TabMenu_EditGroup>
+	<!-- EN: Its name and the tabs in it. -->
+	<UIRethemedResearch_TabMenu_EditGroupTip>Изменить её имя и вкладки в ней.</UIRethemedResearch_TabMenu_EditGroupTip>
+	<!-- EN: Add to group -->
+	<UIRethemedResearch_TabMenu_Group>Добавить в группу</UIRethemedResearch_TabMenu_Group>
+	<!-- EN: Hidden tabs -->
+	<UIRethemedResearch_TabMenu_Hidden>Скрытые вкладки</UIRethemedResearch_TabMenu_Hidden>
+	<!-- EN: Hide -->
+	<UIRethemedResearch_TabMenu_Hide>Скрыть</UIRethemedResearch_TabMenu_Hide>
+	<!-- EN: Takes it off the row. The tabs button on the title bar still lists it. -->
+	<UIRethemedResearch_TabMenu_HideTip>Убрать из строки. Кнопка вкладок в заголовке по-прежнему показывает её.</UIRethemedResearch_TabMenu_HideTip>
+	<!-- EN: In this group. Click to take it out. -->
+	<UIRethemedResearch_TabMenu_InGroupTip>В этой группе. Нажмите, чтобы убрать.</UIRethemedResearch_TabMenu_InGroupTip>
+	<!-- EN: Move left -->
+	<UIRethemedResearch_TabMenu_Left>Переместить влево</UIRethemedResearch_TabMenu_Left>
+	<!-- EN: Moves it one place left on the row. -->
+	<UIRethemedResearch_TabMenu_LeftTip>Переместить на одну позицию влево.</UIRethemedResearch_TabMenu_LeftTip>
+	<!-- EN: Shows this tab on its own. -->
+	<UIRethemedResearch_TabMenu_MemberTip>Показывать эту вкладку отдельно.</UIRethemedResearch_TabMenu_MemberTip>
+	<!-- EN: Its tabs -->
+	<UIRethemedResearch_TabMenu_Members>Её вкладки</UIRethemedResearch_TabMenu_Members>
+	<!-- EN: New group -->
+	<UIRethemedResearch_TabMenu_NewGroup>Новая группа</UIRethemedResearch_TabMenu_NewGroup>
+	<!-- EN: Starts a group with this tab in it. -->
+	<UIRethemedResearch_TabMenu_NewGroupTip>Создать группу с этой вкладкой.</UIRethemedResearch_TabMenu_NewGroupTip>
+	<!-- EN: Ungroup -->
+	<UIRethemedResearch_TabMenu_RemoveGroup>Разгруппировать</UIRethemedResearch_TabMenu_RemoveGroup>
+	<!-- EN: Takes the group away. Its tabs go back on the row. -->
+	<UIRethemedResearch_TabMenu_RemoveGroupTip>Убрать группу. Её вкладки вернутся в строку.</UIRethemedResearch_TabMenu_RemoveGroupTip>
+	<!-- EN: Rename... -->
+	<UIRethemedResearch_TabMenu_Rename>Переименовать...</UIRethemedResearch_TabMenu_Rename>
+	<!-- EN: Give this tab a name of your own. -->
+	<UIRethemedResearch_TabMenu_RenameTip>Задать этой вкладке собственное имя.</UIRethemedResearch_TabMenu_RenameTip>
+	<!-- EN: Move right -->
+	<UIRethemedResearch_TabMenu_Right>Переместить вправо</UIRethemedResearch_TabMenu_Right>
+	<!-- EN: Moves it one place right on the row. -->
+	<UIRethemedResearch_TabMenu_RightTip>Переместить на одну позицию вправо.</UIRethemedResearch_TabMenu_RightTip>
+	<!-- EN: Star -->
+	<UIRethemedResearch_TabMenu_Star>Отметить звездой</UIRethemedResearch_TabMenu_Star>
+	<!-- EN: Starred tabs stay on the row. While any is starred, only they show. -->
+	<UIRethemedResearch_TabMenu_StarTip>Отмеченные вкладки остаются в строке. Пока отмечена хотя бы одна, показываются только они.</UIRethemedResearch_TabMenu_StarTip>
+	<!-- EN: Puts it back on the row. -->
+	<UIRethemedResearch_TabMenu_UnhideTip>Вернуть в строку.</UIRethemedResearch_TabMenu_UnhideTip>
+	<!-- EN: Unstar -->
+	<UIRethemedResearch_TabMenu_Unstar>Снять звезду</UIRethemedResearch_TabMenu_Unstar>
+	<!-- EN: Rename tab -->
+	<UIRethemedResearch_TabName>Переименовать вкладку</UIRethemedResearch_TabName>
+	<!-- EN: Reset name -->
+	<UIRethemedResearch_TabNameReset>Сбросить имя</UIRethemedResearch_TabNameReset>
+	<!-- EN: Nothing to reset. -->
+	<UIRethemedResearch_TabNameResetNone>Нечего сбрасывать.</UIRethemedResearch_TabNameResetNone>
+	<!-- EN: Goes back to {0}. -->
+	<UIRethemedResearch_TabNameResetTip>Вернуть имя {0}.</UIRethemedResearch_TabNameResetTip>
+	<!-- EN: Previous tabs -->
+	<UIRethemedResearch_TabPageBack>Предыдущие вкладки</UIRethemedResearch_TabPageBack>
+	<!-- EN: Next tabs -->
+	<UIRethemedResearch_TabPageNext>Следующие вкладки</UIRethemedResearch_TabPageNext>
+	<!-- EN: Tab pages -->
+	<UIRethemedResearch_TabPages>Страницы вкладок</UIRethemedResearch_TabPages>
+	<!-- EN: Page {0} of {1}. The mouse wheel over the tabs turns the page too. -->
+	<UIRethemedResearch_TabPagesTip>Страница {0} из {1}. Колесо мыши над вкладками также перелистывает страницы.</UIRethemedResearch_TabPagesTip>
+	<!-- EN: The Research tab -->
+	<UIRethemedResearch_TabPart>Вкладка исследования</UIRethemedResearch_TabPart>
+	<!-- EN: Hidden. Click to put it back on the row. -->
+	<UIRethemedResearch_TabShowTip>Скрыта. Нажмите, чтобы вернуть в строку.</UIRethemedResearch_TabShowTip>
+	<!-- EN: {0} projects -->
+	<UIRethemedResearch_TabTip>Проектов: {0}</UIRethemedResearch_TabTip>
+	<!-- EN: Holds {0}. -->
+	<UIRethemedResearch_TabTipGroup>Содержит: {0}.</UIRethemedResearch_TabTipGroup>
+	<!-- EN: Right click for its colour, group and more. -->
+	<UIRethemedResearch_TabTipMenu>Щёлкните правой кнопкой, чтобы изменить цвет, группу и другое.</UIRethemedResearch_TabTipMenu>
+	<!-- EN: Research tabs -->
+	<UIRethemedResearch_TabsWindow>Вкладки исследований</UIRethemedResearch_TabsWindow>
+	<!-- EN: Every research tab and tab group. Show one, star it, hide it, or put tabs together to see as one tree. -->
+	<UIRethemedResearch_TabsWindowTip>Все вкладки исследований и группы вкладок. Показывайте, отмечайте звездой, скрывайте вкладки или объединяйте их в одно дерево.</UIRethemedResearch_TabsWindowTip>
+	<!-- EN: Tab groups -->
+	<UIRethemedResearch_TabsWindow_Groups>Группы вкладок</UIRethemedResearch_TabsWindow_Groups>
+	<!-- EN: Right click a tab for its colour, name and more. While anything is starred, the row shows only what's starred. -->
+	<UIRethemedResearch_TabsWindow_Hint>Щёлкните правой кнопкой по вкладке, чтобы изменить её цвет, имя и другое. Пока отмечено что-либо, строка показывает только отмеченное.</UIRethemedResearch_TabsWindow_Hint>
+	<!-- EN: Tabs -->
+	<UIRethemedResearch_TabsWindow_Tabs>Вкладки</UIRethemedResearch_TabsWindow_Tabs>
+	<!-- EN: Techprints applied: {0} -->
+	<UIRethemedResearch_Techprints>Применено техпринтов: {0}</UIRethemedResearch_Techprints>
+	<!-- EN: Techprints from -->
+	<UIRethemedResearch_TechprintsFrom>Техпринты от</UIRethemedResearch_TechprintsFrom>
+	<!-- EN: Research -->
+	<UIRethemedResearch_Title>Исследование</UIRethemedResearch_Title>
+	<!-- EN: Tree -->
+	<UIRethemedResearch_Tree>Дерево</UIRethemedResearch_Tree>
+	<!-- EN: Show the research as a tree, each tech level after the one before. -->
+	<UIRethemedResearch_TreeTip>Показывать исследования деревом, где каждый технологический уровень следует за предыдущим.</UIRethemedResearch_TreeTip>
+	<!-- EN: Build menu: {0} -->
+	<UIRethemedResearch_Unlock_BuildMenu>Меню строительства: {0}</UIRethemedResearch_Unlock_BuildMenu>
+	<!-- EN: Costs: {0} -->
+	<UIRethemedResearch_Unlock_Costs>Стоимость: {0}</UIRethemedResearch_Unlock_Costs>
+	<!-- EN: Made at: {0} -->
+	<UIRethemedResearch_Unlock_MadeAt>Производится на: {0}</UIRethemedResearch_Unlock_MadeAt>
+	<!-- EN: Needs: {0} -->
+	<UIRethemedResearch_Unlock_Needs>Требуется: {0}</UIRethemedResearch_Unlock_Needs>
+	<!-- EN: Unlocked with -->
+	<UIRethemedResearch_UnlockedWith>Открывается с помощью</UIRethemedResearch_UnlockedWith>
+	<!-- EN: Unlocks -->
+	<UIRethemedResearch_Unlocks>Открывает</UIRethemedResearch_Unlocks>
+	<!-- EN: Take out of the queue -->
+	<UIRethemedResearch_Unqueue>Убрать из очереди</UIRethemedResearch_Unqueue>
+	<!-- EN: Take its star off -->
+	<UIRethemedResearch_Unstar>Убрать звезду</UIRethemedResearch_Unstar>
+	<!-- EN: Pick how the research is shown: as a tree, as rings, or in another research window from your mods. -->
+	<UIRethemedResearch_ViewPickTip>Выберите способ отображения исследований: деревом, кольцами или в другом окне исследований из ваших модов.</UIRethemedResearch_ViewPickTip>
+	<!-- EN: View: {0} -->
+	<UIRethemedResearch_ViewShown>Вид: {0}</UIRethemedResearch_ViewShown>
+	<!-- EN: The view switch on other mods' research windows -->
+	<UIRethemedResearch_ViewSwitchPart>Переключатель вида в окнах исследований других модов</UIRethemedResearch_ViewSwitchPart>
+	<!-- EN: Open {0} in place of this window. The Research button opens it from then on, until you switch back. -->
+	<UIRethemedResearch_ViewTip>Открыть {0} вместо этого окна. Кнопка исследований будет открывать его, пока вы не переключитесь обратно.</UIRethemedResearch_ViewTip>
+	<!-- EN: Every category -->
+	<UIRethemedResearch_WheelCategoriesNote>Все категории</UIRethemedResearch_WheelCategoriesNote>
+	<!-- EN: The Research tab's quick wheel -->
+	<UIRethemedResearch_WheelPart>Быстрое колесо вкладки исследований</UIRethemedResearch_WheelPart>
+	<!-- EN: Tech levels and your places -->
+	<UIRethemedResearch_WheelPlacesNote>Уровни технологий и ваши места</UIRethemedResearch_WheelPlacesNote>
+	<!-- EN: Search -->
+	<UIRethemedResearch_WheelSearch>Поиск</UIRethemedResearch_WheelSearch>
+	<!-- EN: Starts typing in the search. -->
+	<UIRethemedResearch_WheelSearchTip>Начать ввод поискового запроса.</UIRethemedResearch_WheelSearchTip>
+</LanguageData>

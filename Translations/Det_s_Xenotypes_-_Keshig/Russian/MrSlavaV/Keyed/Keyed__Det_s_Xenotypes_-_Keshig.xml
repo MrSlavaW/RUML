@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Cancel Bringing Must -->
+	<DV_CancelBringingGoreMust>Отменить доставку муста</DV_CancelBringingGoreMust>
+	<!-- EN: Cancel bringing gore must to the gorewine must. -->
+	<DV_CancelBringingGoreMustDesc>Отменить добавление сусла из горцев в сусло для вина из горцев.</DV_CancelBringingGoreMustDesc>
+	<!-- EN: Must to Insert -->
+	<DV_InsertBloodmustDesc>вставлять</DV_InsertBloodmustDesc>
+	<!-- EN: Bring Must -->
+	<DV_StartInsertionGoreMust>Обязательно принести</DV_StartInsertionGoreMust>
+	<!-- EN: Bring gore must to the gorewine drum to start fermentation process -->
+	<DV_StartInsertionGoreMustDesc>Принесите сусло из крови в бочку для вина из крови, чтобы начать процесс брожения</DV_StartInsertionGoreMustDesc>
+	<!-- EN: {0} growls and scolds you in some unknown language and disconnects. -->
+	<KeshigFactionGreetingHostile>{0} рычит и ругается на каком-то незнакомом языке, а затем отключается.</KeshigFactionGreetingHostile>
+	<!-- EN: Breathing heavily, muttering some swears in an unknown language, {0} commands that you will make a gesture of camaraderie, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed. Until then, {0_pronoun} is unwilling to talk.  Taking a swig of {0_possessive} drink, {0_pronoun} disconnects. -->
+	<KeshigFactionGreetingHostileAppreciative>Тяжело дыша и бормоча ругательства на незнакомом языке, \\{0} приказывает вам сделать жест дружбы, например, принести подарки в одно из поселений \\{0_possessive} или освободить пленных фракции \\{0_possessive} невредимыми. До тех пор \\{0_pronoun} не желает разговаривать.  Сделав глоток \\{0_possessive} напитка, \\{0_pronoun} прерывает связь.</KeshigFactionGreetingHostileAppreciative>
+	<!-- EN: Chanting cheerfully, {0} greets {NEGOTIATOR_labelShort} with a slurred voice, and asks what {LEADER_pronoun} can do to aid you. -->
+	<KeshigFactionGreetingWarm>Весело напевая, \\{0} приветствует \\{NEGOTIATOR_labelShort} невнятным голосом и спрашивает, чем \\{LEADER_pronoun} может помочь.</KeshigFactionGreetingWarm>
+	<!-- EN: {0} roars a salute to {NEGOTIATOR_labelShort} and asks what you need taken care of. -->
+	<KeshigFactionGreetingWary>\\{0} громко приветствует \\{NEGOTIATOR_labelShort} и спрашивает, что вам нужно.</KeshigFactionGreetingWary>
+	<!-- EN: {0} accepts the request for keshig units, and says they'll arrive immediately. -->
+	<KeshigMilitaryAidSent>{0} принимает запрос на отряды кешиг и сообщает, что они прибудут незамедлительно.</KeshigMilitaryAidSent>
+</LanguageData>

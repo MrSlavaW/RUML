@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: Home area -->
+	<WX_AutoHome>Домашняя область</WX_AutoHome>
+	<!-- EN: Buildings inside the home area. -->
+	<WX_AutoHomeTip>Постройки внутри домашней области.</WX_AutoHomeTip>
+	<!-- EN: Off -->
+	<WX_AutoOff>Выкл.</WX_AutoOff>
+	<!-- EN: Nothing is restored automatically. -->
+	<WX_AutoOffTip>Ничего не восстанавливается автоматически.</WX_AutoOffTip>
+	<!-- EN: Automatic restoration -->
+	<WX_AutoRestore>Автоматическое восстановление</WX_AutoRestore>
+	<!-- EN: Colonists who clean restore colony buildings, floors and bridges weathered past the threshold by themselves. No mark is shown on them, and up to 60 wait at a time on a map. To leave one out, take it out of the area or leave it out of weathering. Soot is not included. Needs the order above. -->
+	<WX_AutoRestoreTip>Уборщики сами восстанавливают постройки, полы и мосты колонии, если их обветривание превысило порог. Отметка на них не отображается; одновременно на карте могут ожидать до 60 объектов. Чтобы исключить объект, уберите его из зоны или из области обветривания. Копоть не учитывается. Требуется включённый приказ выше.</WX_AutoRestoreTip>
+	<!-- EN: Restoration threshold -->
+	<WX_AutoThreshold>Порог восстановления</WX_AutoThreshold>
+	<!-- EN: A building is restored once its heaviest mark (moss, ivy, stains, rust or sand dust) reaches this amount. Soot is not counted. -->
+	<WX_AutoThresholdTip>Постройка восстанавливается, когда самый сильный её след (мох, плющ, пятна, ржавчина или песчаная пыль) достигает этого значения. Копоть не учитывается.</WX_AutoThresholdTip>
+	<!-- EN: Restore zone -->
+	<WX_AutoZone>Зона восстановления</WX_AutoZone>
+	<!-- EN: Buildings inside the restore zone. Its two tools appear in the Zone tab. -->
+	<WX_AutoZoneTip>Постройки внутри зоны восстановления. Два инструмента зоны находятся на вкладке зон.</WX_AutoZoneTip>
+	<!-- EN: Automatic disk cache limit -->
+	<WX_CacheAuto>Автоматический лимит дискового кэша</WX_CacheAuto>
+	<!-- EN: Sets the disk cache limit by the free space on the drive: 128 MB with less than 10 GB free, 512 MB with less than 50 GB, 1 GB above that. -->
+	<WX_CacheAutoTip>Определяет лимит дискового кэша по свободному месту на диске: 128 МБ при свободном месте менее 10 ГБ, 512 МБ при менее 50 ГБ, 1 ГБ при большем объёме.</WX_CacheAutoTip>
+	<!-- EN: Disk cache limit (MB) -->
+	<WX_CacheLimit>Лимит дискового кэша (МБ)</WX_CacheLimit>
+	<!-- EN: How much disk space the saved weathering textures of furniture and other things may take. Past it, the textures used longest ago are deleted and made again when needed; those the current game uses are never deleted. {0} to {1} MB. Floors and walls are not counted. -->
+	<WX_CacheLimitTip>Сколько места на диске могут занимать сохранённые текстуры обветривания мебели и других объектов. После достижения лимита дольше всего не использовавшиеся текстуры удаляются и создаются заново при необходимости; текстуры, используемые текущей игрой, никогда не удаляются. От {0} до {1} МБ. Полы и стены не учитываются.</WX_CacheLimitTip>
+	<!-- EN: {0} MB (automatic) -->
+	<WX_CacheMb>{0} МБ (автоматически)</WX_CacheMb>
+	<!-- EN: {0} MB is used -->
+	<WX_CacheMbUsed>Используется: {0} МБ</WX_CacheMbUsed>
+	<!-- EN: Weathering cap -->
+	<WX_Cap>Предел обветривания</WX_Cap>
+	<!-- EN: The most weathering anything can reach. Indoors things weather more slowly: stains and rust at a quarter of the speed, moss and ivy only on soil. A roof with no walls around it counts as outdoors; only moss and ivy grow a little slower there. Ruins weather the same everywhere. 0% keeps everything clean. -->
+	<WX_CapTip>Максимальный уровень обветривания. В помещениях предметы обветриваются медленнее: пятна и ржавчина — в четыре раза медленнее, а мох и плющ растут только на почве. Крыша без окружающих стен считается улицей; там мох и плющ растут лишь немного медленнее. Руины обветриваются одинаково везде. 0% оставляет всё чистым.</WX_CapTip>
+	<!-- EN: Amount -->
+	<WX_ColumnAmount>Количество</WX_ColumnAmount>
+	<!-- EN: How much of a thing the marks cover. 100% is the normal amount. -->
+	<WX_ColumnAmountTip>Насколько сильно следы покрывают предмет. 100% — обычное количество.</WX_ColumnAmountTip>
+	<!-- EN: Density -->
+	<WX_ColumnDensity>Плотность</WX_ColumnDensity>
+	<!-- EN: How strongly the marks cover what lies under them. Lower it to make them fainter. -->
+	<WX_ColumnDensityTip>Насколько сильно следы покрывают находящуюся под ними поверхность. Уменьшите значение, чтобы сделать их менее заметными.</WX_ColumnDensityTip>
+	<!-- EN: Saturation -->
+	<WX_ColumnVivid>Насыщенность</WX_ColumnVivid>
+	<!-- EN: How vivid the colour of the marks is. At 0% they are grey. -->
+	<WX_ColumnVividTip>Насколько ярким является цвет следов. При 0% они серые.</WX_ColumnVividTip>
+	<!-- EN: {0} days -->
+	<WX_Days>{0} дн.</WX_Days>
+	<!-- EN: Time to full weathering -->
+	<WX_DaysToFull>Время до полного обветривания</WX_DaysToFull>
+	<!-- EN: How old a building must be to reach its most weathering. -->
+	<WX_DaysToFullTip>Возраст, которого должно достичь здание для максимального обветривания.</WX_DaysToFullTip>
+	<!-- EN: {0} days ({1} years) -->
+	<WX_DaysYears>{0} дн. ({1} лет)</WX_DaysYears>
+	<!-- EN: Map cache: {0} MB -->
+	<WX_DebugCache>Кэш карт: {0} МБ</WX_DebugCache>
+	<!-- EN: Clear map cache -->
+	<WX_DebugClearCache>Очистить кэш карты</WX_DebugClearCache>
+	<!-- EN: Deletes the stored outline maps and builds them again. Weathering on furniture reappears over a few seconds. -->
+	<WX_DebugClearCacheTip>Удаляет сохранённые карты контуров и строит их заново. Обветривание мебели появляется снова в течение нескольких секунд.</WX_DebugClearCacheTip>
+	<!-- EN: Copy information -->
+	<WX_DebugCopy>Копировать информацию</WX_DebugCopy>
+	<!-- EN: Copies the information above to the clipboard. Please include it in bug reports. -->
+	<WX_DebugCopyTip>Копирует приведённую выше информацию в буфер обмена. Приложите её к отчёту об ошибке.</WX_DebugCopyTip>
+	<!-- EN: Outline maps: {0} ready, {1} in progress, {2} failed -->
+	<WX_DebugMaps>Карты контуров: готово — {0}, в работе — {1}, с ошибкой — {2}</WX_DebugMaps>
+	<!-- EN: Missing -->
+	<WX_DebugMissing>Отсутствует</WX_DebugMissing>
+	<!-- EN: OK -->
+	<WX_DebugOk>ОК</WX_DebugOk>
+	<!-- EN: Redraw everything -->
+	<WX_DebugRedraw>Перерисовать всё</WX_DebugRedraw>
+	<!-- EN: Works out all weathering again and redraws it. -->
+	<WX_DebugRedrawTip>Заново рассчитывает всё обветривание и перерисовывает его.</WX_DebugRedrawTip>
+	<!-- EN: Shader: {0} -->
+	<WX_DebugShader>Шейдер: {0}</WX_DebugShader>
+	<!-- EN: Use these when weathering looks wrong. Nothing here changes your save. -->
+	<WX_DebugToolsNote>Используйте эти инструменты, если обветривание выглядит неправильно. Они не изменяют сохранение.</WX_DebugToolsNote>
+	<!-- EN: Version: {0} -->
+	<WX_DebugVersion>Версия: {0}</WX_DebugVersion>
+	<!-- EN: Sand dust -->
+	<WX_Dust>Песчаная пыль</WX_Dust>
+	<!-- EN: Sand dust texture -->
+	<WX_DustStyle>Текстура песчаной пыли</WX_DustStyle>
+	<!-- EN: Grainy -->
+	<WX_DustStyleGrainy>Зернистая</WX_DustStyleGrainy>
+	<!-- EN: Fine, distinct grains. Rougher and drier. -->
+	<WX_DustStyleGrainyTip>Мелкие различимые зёрна. Выглядит грубее и суше.</WX_DustStyleGrainyTip>
+	<!-- EN: Soft -->
+	<WX_DustStyleSoft>Мягкая</WX_DustStyleSoft>
+	<!-- EN: The grains blend into a soft mottle. Closer to the game's own art. -->
+	<WX_DustStyleSoftTip>Зернистость сливается в мягкую рябь. Ближе к оригинальной графике игры.</WX_DustStyleSoftTip>
+	<!-- EN: How sand dust on furniture, doors and turrets is drawn. Walls and floors are not affected. -->
+	<WX_DustStyleTip>Способ отображения песчаной пыли на мебели, дверях и турелях. Стены и полы не затрагиваются.</WX_DustStyleTip>
+	<!-- EN: In hot, dry places sand dust settles where moss would grow elsewhere. More of it after a sandstorm. -->
+	<WX_DustTip>В жарких сухих местах песчаная пыль оседает там, где в других местах рос бы мох. После песчаной бури её становится больше.</WX_DustTip>
+	<!-- EN: Weathered buildings are less beautiful -->
+	<WX_EffectBeauty>Обветренные постройки менее красивы</WX_EffectBeauty>
+	<!-- EN: The strongest of a building's moss, stains and rust takes up to half of its beauty and up to 3 points more at 100% strength. Walls take half of that. Rooms count it when their stats are next worked out. Restart to apply. -->
+	<WX_EffectBeautyTip>Самый сильный из следов мха, пятен и ржавчины отнимает до половины красоты постройки и ещё до 3 очков при силе 100%. Для стен эффект вдвое слабее. Комнаты учитывают его при следующем пересчёте параметров. Требуется перезапуск.</WX_EffectBeautyTip>
+	<!-- EN: Rusty workbenches work slower -->
+	<WX_EffectBench>Ржавые рабочие места работают медленнее</WX_EffectBench>
+	<!-- EN: A workbench loses work speed with its rust: at full rust and 100% strength, 25%. Restoring its appearance brings the speed back. Restart to apply. -->
+	<WX_EffectBenchTip>Скорость работы места снижается вместе с ржавчиной: при полной ржавчине и силе 100% — на 25%. Восстановление внешнего вида возвращает скорость. Требуется перезапуск.</WX_EffectBenchTip>
+	<!-- EN: Stained and mossy buildings are less clean -->
+	<WX_EffectClean>Постройки с пятнами и мхом менее чистые</WX_EffectClean>
+	<!-- EN: A building's stains and moss lower its cleanliness by up to 2 at 100% strength (walls by up to 1), which counts toward the room's cleanliness. Restart to apply. -->
+	<WX_EffectCleanTip>Пятна и мох снижают чистоту постройки максимум на 2 при силе 100% (для стен — максимум на 1), что учитывается в чистоте комнаты. Требуется перезапуск.</WX_EffectCleanTip>
+	<!-- EN: Rusty doors open slower -->
+	<WX_EffectDoor>Ржавые двери открываются медленнее</WX_EffectDoor>
+	<!-- EN: A door loses opening speed with its rust: at full rust and 100% strength, 40%. Restoring its appearance brings the speed back. Lowers performance. Restart to apply. -->
+	<WX_EffectDoorTip>Скорость открытия двери снижается вместе с ржавчиной: при полной ржавчине и силе 100% — на 40%. Восстановление внешнего вида возвращает скорость. Снижает производительность. Требуется перезапуск.</WX_EffectDoorTip>
+	<!-- EN: Lowers performance. Takes effect after restarting the game. -->
+	<WX_EffectDoorWarning>Снижает производительность. Начинает действовать после перезапуска игры.</WX_EffectDoorWarning>
+	<!-- EN: Weathering -->
+	<WX_EffectLine>Обветривание</WX_EffectLine>
+	<!-- EN: Strength -->
+	<WX_EffectStrength>Сила</WX_EffectStrength>
+	<!-- EN: How strong the effect above is. 100% is the value in its description. Counts at once. -->
+	<WX_EffectStrengthTip>Сила указанного выше эффекта. 100% — значение из его описания. Применяется сразу.</WX_EffectStrengthTip>
+	<!-- EN: Off, Weathering only draws and changes nothing in the game. Each effect below changes one of the game's stats for weathered buildings. Switching one on or off takes effect after restarting the game; its strength counts at once. -->
+	<WX_EffectsNote>Выкл.: обветривание только отображается и ничего не меняет в игре. Каждый эффект ниже изменяет один из игровых параметров обветренных построек. Включение или отключение начинает действовать после перезапуска игры; сила эффекта применяется сразу.</WX_EffectsNote>
+	<!-- EN: Draw weathering -->
+	<WX_Enabled>Отображать обветривание</WX_Enabled>
+	<!-- EN: Off: nothing is drawn. Your game is not changed either way. -->
+	<WX_EnabledTip>Выкл.: ничего не отображается. Игра в любом случае не изменяется.</WX_EnabledTip>
+	<!-- EN: Turn all on -->
+	<WX_ExcludeClear>Включить всё</WX_ExcludeClear>
+	<!-- EN: {0} turned off -->
+	<WX_ExcludeCount>Отключено: {0}</WX_ExcludeCount>
+	<!-- EN: Back to defaults -->
+	<WX_ExcludeDefaults>Вернуть значения по умолчанию</WX_ExcludeDefaults>
+	<!-- EN: Turns off the buildings that are off by default, and turns every other building and floor on. -->
+	<WX_ExcludeDefaultsTip>Отключает постройки, выключенные по умолчанию, и включает все остальные постройки и полы.</WX_ExcludeDefaultsTip>
+	<!-- EN: Floor -->
+	<WX_ExcludeFloor>Пол</WX_ExcludeFloor>
+	<!-- EN: A kind of floor. Turned off, no weathering is drawn on this floor. Buildings standing on it keep theirs. -->
+	<WX_ExcludeFloorTip>Тип пола. После отключения обветривание на этом полу не отображается. Стоящие на нём постройки сохраняют своё обветривание.</WX_ExcludeFloorTip>
+	<!-- EN: Turns weathering off, or back on, for every building and floor of this mod (with a search: those it finds). -->
+	<WX_ExcludeGroupHint>Отключает или снова включает обветривание для всех построек и полов этого мода (при поиске — найденных объектов).</WX_ExcludeGroupHint>
+	<!-- EN: Each line is a mod. A green tick: weathering is drawn. A red cross: it is not. Click a mod's mark to turn all of its buildings off or on; click the line to open it and choose buildings one by one. On a building's line, pick how its moss and ivy lie. Floors come after the buildings. It counts at once. -->
+	<WX_ExcludeHow>Каждая строка — мод. Зелёная галочка: обветривание отображается. Красный крест: не отображается. Нажмите на значок мода, чтобы включить или отключить все его постройки; нажмите на строку, чтобы открыть выбор отдельных построек и полов. В строке постройки выберите, как располагаются мох и плющ. Полы идут после построек. Изменения применяются сразу.</WX_ExcludeHow>
+	<!-- EN: Changed, but not in this game (mod not loaded) -->
+	<WX_ExcludeMissing>Изменено, но отсутствует в этой игре (мод не загружен)</WX_ExcludeMissing>
+	<!-- EN: No mod named -->
+	<WX_ExcludeNoMod>Мод не найден</WX_ExcludeNoMod>
+	<!-- EN: Weathering is drawn on every building and floor that is ticked. Turn off a building or floor whose weathering looks wrong, such as one from another mod. -->
+	<WX_ExcludeNote>Обветривание отображается на каждой отмеченной постройке и полу. Отключите постройку или пол, если их обветривание выглядит неправильно, например у объекта из другого мода.</WX_ExcludeNote>
+	<!-- EN: Nothing matches. -->
+	<WX_ExcludeNothing>Ничего не найдено.</WX_ExcludeNothing>
+	<!-- EN: Only those changed -->
+	<WX_ExcludeOnlyChosen>Только изменённые</WX_ExcludeOnlyChosen>
+	<!-- EN: Choose buildings and floors -->
+	<WX_ExcludeOpen>Выбрать постройки и полы</WX_ExcludeOpen>
+	<!-- EN: Opens the list of mods whose buildings and floors Weathering draws on. Turn off a whole mod, or open it and turn off single buildings and floors; it counts at once. The list is kept in the mod's settings, not in your save, and "Reset to defaults" leaves it alone. -->
+	<WX_ExcludeOpenTip>Открывает список модов, на постройках и полах которых отображается обветривание. Можно отключить мод целиком или открыть его и отключить отдельные объекты; изменения применяются сразу. Список хранится в настройках мода, а не в сохранении; «Сбросить настройки» его не меняет.</WX_ExcludeOpenTip>
+	<!-- EN: Off by default -->
+	<WX_ExcludePreset>По умолчанию выключено</WX_ExcludePreset>
+	<!-- EN: Off by default: in the world of the game this would not weather (it lives, something tends it, or it has only just appeared). Click the line to turn weathering on for it. -->
+	<WX_ExcludePresetTip>По умолчанию выключено: в мире игры этот объект не должен бы обветриваться (он живой, за ним ухаживают или он появился совсем недавно). Нажмите на строку, чтобы включить для него обветривание.</WX_ExcludePresetTip>
+	<!-- EN: Search -->
+	<WX_ExcludeSearch>Поиск</WX_ExcludeSearch>
+	<!-- EN: Buildings and floors that weather -->
+	<WX_ExcludeTitle>Обветривающиеся постройки и полы</WX_ExcludeTitle>
+	<!-- EN: Weathering on things that are not buildings. Still being tried out: the look may change. These cannot be restored; moving one starts it afresh. -->
+	<WX_ExperimentalNote>Обветривание объектов, не являющихся постройками. Функция ещё испытывается, внешний вид может измениться. Такие объекты нельзя восстановить; перемещение запускает обветривание заново.</WX_ExperimentalNote>
+	<!-- EN: Still being tried out. How these work may change. -->
+	<WX_ExperimentalPlayNote>Функция ещё испытывается. Принцип работы может измениться.</WX_ExperimentalPlayNote>
+	<!-- EN: Floor weathering (others) -->
+	<WX_FloorOthers>Обветривание пола (чужое)</WX_FloorOthers>
+	<!-- EN: Draws the weathering that spreads from the walls of ruins and other factions onto the floor around them. -->
+	<WX_FloorOthersTip>Отображает обветривание, которое распространяется от стен руин и других фракций на окружающий пол.</WX_FloorOthersTip>
+	<!-- EN: Floor weathering (player-owned) -->
+	<WX_FloorOwned>Обветривание пола (принадлежит игроку)</WX_FloorOwned>
+	<!-- EN: Draws the weathering that spreads from player-owned walls onto the floor around them. A floor weathers from the day it was laid, so a new floor starts clean. Floors can be restored with Restore Appearance.  Bridges weather regardless of this setting and can be restored directly. -->
+	<WX_FloorOwnedTip>Отображает обветривание, которое распространяется от стен игрока на окружающий пол. Пол начинает обветриваться со дня укладки, поэтому новый пол чист. Полы можно восстановить с помощью команды «Восстановить внешний вид». Мосты обветриваются независимо от этой настройки и восстанавливаются напрямую.</WX_FloorOwnedTip>
+	<!-- EN: Starting buildings count as new -->
+	<WX_FreshStart>Начальные постройки считаются новыми</WX_FreshStart>
+	<!-- EN: Buildings you already own when a game starts, such as a scenario's gravship or base, count as built on the first day instead of fully weathered. From then on they weather like anything you build. Buildings you claim after the game has started are not included. Overrides a scenario's "player building weathering". -->
+	<WX_FreshStartTip>Постройки, которыми вы уже владеете в начале игры, например гравикорабль или база из сценария, считаются построенными в первый день, а не полностью обветренными. После этого они обветриваются как обычные постройки. Постройки, захваченные после начала игры, не учитываются. Переопределяет настройку сценария «Постройка с обветриванием игроком».</WX_FreshStartTip>
+	<!-- EN: Hide furniture weathering when zoomed out -->
+	<WX_HideFar>Скрывать обветривание мебели при отдалении</WX_HideFar>
+	<!-- EN: from zoom {0} -->
+	<WX_HideFarFrom>начиная с масштаба {0}</WX_HideFarFrom>
+	<!-- EN: never -->
+	<WX_HideFarNever>никогда</WX_HideFarNever>
+	<!-- EN: From this zoom outward the weathering of furniture, equipment, doors and turrets is not drawn; walls, floors and bridges keep theirs. Seen from far away those marks are a few pixels wide, but every kind of furniture costs a draw call in every map section, which lowers the frame rate in large bases. The game's furthest zoom is 60; camera mods go further. All the way right: never hidden. -->
+	<WX_HideFarTip>Начиная с этого масштаба обветривание мебели, снаряжения, дверей и турелей не отображается; стены, полы и мосты сохраняют его. Вдали эти следы занимают несколько пикселей, но каждый предмет мебели требует отдельного вызова отрисовки в каждом секторе карты, что снижает частоту кадров на больших базах. Максимальное удаление в игре — 60; моды камеры могут отдалять ещё сильнее. Крайнее правое положение: никогда не скрывать.</WX_HideFarTip>
+	<!-- EN: Indoor weathering speed -->
+	<WX_IndoorSpeed>Скорость обветривания в помещении</WX_IndoorSpeed>
+	<!-- EN: How fast things weather indoors (where the game shows Indoors), on top of the overall speed. 100% is the normal speed (already slower than outdoors), 0% stops weathering indoors. Soot is not affected. -->
+	<WX_IndoorSpeedTip>Скорость обветривания предметов в помещении (где игра показывает «В помещении») поверх общей скорости. 100% — обычная скорость (уже ниже уличной), 0% отключает обветривание в помещении. Копоть не затрагивается.</WX_IndoorSpeedTip>
+	<!-- EN: Ivy -->
+	<WX_Ivy>Плющ</WX_Ivy>
+	<!-- EN: Grows where moss grows. It starts along the edges and spreads over the top as it grows. Its colour shifts a little with the climate. -->
+	<WX_IvyTip>Растёт там же, где и мох. Начинается по краям и по мере роста распространяется поверхностью. Его цвет немного меняется в зависимости от климата.</WX_IvyTip>
+	<!-- EN: Fabric -->
+	<WX_KindFabric>Ткань</WX_KindFabric>
+	<!-- EN: Cloth, wool and other textiles. -->
+	<WX_KindFabricTip>Ткань, шерсть и другие текстильные материалы.</WX_KindFabricTip>
+	<!-- EN: Leather -->
+	<WX_KindLeather>Кожа</WX_KindLeather>
+	<!-- EN: Every kind of leather. -->
+	<WX_KindLeatherTip>Любые виды кожи.</WX_KindLeatherTip>
+	<!-- EN: Other metal -->
+	<WX_KindMetal>Другой металл</WX_KindMetal>
+	<!-- EN: Gold, silver, plasteel, uranium and the like. -->
+	<WX_KindMetalTip>Золото, серебро, пласталь, уран и подобные материалы.</WX_KindMetalTip>
+	<!-- EN: Metal that rusts -->
+	<WX_KindRustingMetal>Ржавеющий металл</WX_KindRustingMetal>
+	<!-- EN: Steel, and what other mods say rusts. -->
+	<WX_KindRustingMetalTip>Сталь и материалы, которые другие моды считают ржавеющими.</WX_KindRustingMetalTip>
+	<!-- EN: Stone -->
+	<WX_KindStone>Камень</WX_KindStone>
+	<!-- EN: Stone blocks and jade. -->
+	<WX_KindStoneTip>Каменные блоки и нефрит.</WX_KindStoneTip>
+	<!-- EN: Wood -->
+	<WX_KindWood>Дерево</WX_KindWood>
+	<!-- EN: Things made of wood. -->
+	<WX_KindWoodTip>Предметы из дерева.</WX_KindWoodTip>
+	<!-- EN: Inside too -->
+	<WX_LookInside>Также внутри</WX_LookInside>
+	<!-- EN: As moss and ivy grow on this building they spread over the inside of its picture. -->
+	<WX_LookInsideTip>По мере роста мха и плюща на этой постройке они распространяются на внутреннюю часть её изображения.</WX_LookInsideTip>
+	<!-- EN: Outline only -->
+	<WX_LookOutline>Только контур</WX_LookOutline>
+	<!-- EN: Moss and ivy stay along the outline of this building. For buildings where marks on the inside look wrong, such as water or fire. Sand dust is not affected. -->
+	<WX_LookOutlineTip>Мох и плющ остаются вдоль контура этой постройки. Подходит для построек, где следы внутри выглядят неправильно, например для воды или огня. Песчаная пыль не затрагивается.</WX_LookOutlineTip>
+	<!-- EN: Desiccated corpses -->
+	<WX_LooseBones>Высохшие трупы</WX_LooseBones>
+	<!-- EN: Corpses that have dried to bones get moss, stains and sand dust, drawn over their clothes. Stripping or moving a corpse starts it afresh. -->
+	<WX_LooseBonesTip>Высохшие до костей трупы покрываются мхом, пятнами и песчаной пылью; следы отображаются поверх одежды. Снятие одежды или перемещение трупа запускает обветривание заново.</WX_LooseBonesTip>
+	<!-- EN: Stone chunks and slag chunks -->
+	<WX_LooseChunks>Куски камня и шлака</WX_LooseChunks>
+	<!-- EN: Chunks lying on the map weather where they lie. Stone chunks get moss, stains and sand dust; slag also rusts. A chunk that is hauled starts afresh. -->
+	<WX_LooseChunksTip>Лежащие на карте куски обветриваются на месте. На кусках камня появляются мох, пятна и песчаная пыль; шлак также ржавеет. После перемещения кусок начинает обветриваться заново.</WX_LooseChunksTip>
+	<!-- EN: Mark style -->
+	<WX_MarkStyle>Стиль следов</WX_MarkStyle>
+	<!-- EN: Outline -->
+	<WX_MarkStyleA>Контур</WX_MarkStyleA>
+	<!-- EN: Marks follow the outline. The original look. -->
+	<WX_MarkStyleATip>Следы идут по контуру. Оригинальный вид.</WX_MarkStyleATip>
+	<!-- EN: Surface -->
+	<WX_MarkStyleB>Поверхность</WX_MarkStyleB>
+	<!-- EN: Marks gather in the seams and spread over the surfaces. Dirt runs down from upper edges, and soot settles as a soft film. -->
+	<WX_MarkStyleBTip>Следы скапливаются в швах и распространяются по поверхностям. Грязь стекает с верхних краёв, а копоть оседает мягкой плёнкой.</WX_MarkStyleBTip>
+	<!-- EN: How stains, rust and soot on furniture, doors and turrets are drawn. Walls and floors are not affected. -->
+	<WX_MarkStyleTip>Способ отображения пятен, ржавчины и копоти на мебели, дверях и турелях. Стены и полы не затрагиваются.</WX_MarkStyleTip>
+	<!-- EN: A thing follows its main material; one built without a choice of material follows what goes into it. 100% is the plain speed. -->
+	<WX_MaterialsNote>Предмет использует основной материал; предмет без явно выбранного материала использует материал своих компонентов. 100% — обычная скорость.</WX_MaterialsNote>
+	<!-- EN: 100% is the plain speed. Above it the marks come faster, to the same end. Below it they come to that much less. -->
+	<WX_MaterialsNoteTip>100% — обычная скорость. При большем значении следы появляются быстрее, достигая того же предела. При меньшем — с указанной долей обычной скорости.</WX_MaterialsNoteTip>
+	<!-- EN: Reset materials to defaults -->
+	<WX_MaterialsReset>Сбросить материалы к значениям по умолчанию</WX_MaterialsReset>
+	<!-- EN: Moss -->
+	<WX_Moss>Мох</WX_Moss>
+	<!-- EN: Grows on the outer edges of walls in wet, mild places. -->
+	<WX_MossTip>Растёт по внешним краям стен во влажных и умеренных местах.</WX_MossTip>
+	<!-- EN: Outdoor weathering speed -->
+	<WX_OutdoorSpeed>Скорость обветривания на улице</WX_OutdoorSpeed>
+	<!-- EN: How fast things weather outdoors (no roof, or a roof with no walls around it), on top of the overall speed. 100% is the normal speed, 0% stops weathering outdoors. Soot is not affected. -->
+	<WX_OutdoorSpeedTip>Скорость обветривания предметов на улице (без крыши или под крышей без окружающих стен) поверх общей скорости. 100% — обычная скорость, 0% отключает обветривание на улице. Копоть не затрагивается.</WX_OutdoorSpeedTip>
+	<!-- EN: Indoors -->
+	<WX_PlaceIndoor>В помещении</WX_PlaceIndoor>
+	<!-- EN: Surfaces under a roof in a place the game shows as Indoors. -->
+	<WX_PlaceIndoorTip>Поверхности под крышей в месте, которое игра считает помещением.</WX_PlaceIndoorTip>
+	<!-- EN: Outdoors -->
+	<WX_PlaceOutdoor>На улице</WX_PlaceOutdoor>
+	<!-- EN: Surfaces with no roof above them, or under a roof with no walls around it. -->
+	<WX_PlaceOutdoorTip>Поверхности без крыши или под крышей без окружающих стен.</WX_PlaceOutdoorTip>
+	<!-- EN: Player-owned -->
+	<WX_PlacePlayer>Принадлежит игроку</WX_PlacePlayer>
+	<!-- EN: Buildings of your colony, and bridges on your own maps. Off: only ruins and other factions' buildings weather. -->
+	<WX_PlacePlayerTip>Постройки вашей колонии и мосты на ваших картах. Выкл.: обветриваются только руины и постройки других фракций.</WX_PlacePlayerTip>
+	<!-- EN: Space -->
+	<WX_PlaceSpace>В космосе</WX_PlaceSpace>
+	<!-- EN: Maps without air: orbit, asteroids, space stations. Off: nothing weathers on those maps. -->
+	<WX_PlaceSpaceTip>Карты без воздуха: орбита, астероиды, космические станции. Выкл.: на таких картах ничего не обветривается.</WX_PlaceSpaceTip>
+	<!-- EN: Underground -->
+	<WX_PlaceUnderground>Под землёй</WX_PlaceUnderground>
+	<!-- EN: Underground maps: caves, ancient stockpiles, insect lairs. Those maps are indoors throughout, so Indoors has to be on as well. -->
+	<WX_PlaceUndergroundTip>Подземные карты: пещеры, древние склады, логова насекомых. Такие карты полностью считаются помещениями, поэтому «В помещении» тоже должно быть включено.</WX_PlaceUndergroundTip>
+	<!-- EN: Weathering applies to -->
+	<WX_Places>Обветривание действует на</WX_Places>
+	<!-- EN: A surface weathers only if every switch that applies to it is on: Outdoors or Indoors as the game tells them apart, Space or Underground by the map it is on, and Player-owned by who owns the building. With only Outdoors on, nothing weathers indoors, in space or underground. -->
+	<WX_PlacesTip>Поверхность обветривается только если включены все применимые переключатели: улица или помещение — по обозначению игры, космос или подземелье — по карте, принадлежность игроку — по владельцу постройки. Если включить только улицу, в помещениях, космосе и подземельях ничего не обветривается.</WX_PlacesTip>
+	<!-- EN: Preload weathering textures -->
+	<WX_Preload>Предзагружать текстуры обветривания</WX_Preload>
+	<!-- EN: Prepares every weathering texture of a map on the loading screen when the map is loaded or made. Loading takes longer, and every mark is in place when play begins. Off: loading is shorter, and the marks appear over the first seconds of play, starting with what is in view. Applies from the next load. -->
+	<WX_PreloadTip>Подготавливает все текстуры обветривания карты на экране загрузки при загрузке или создании карты. Загрузка длится дольше, зато в начале игры все следы уже на месте. Выкл.: загрузка короче, следы появляются в первые секунды игры, начиная с видимых. Действует со следующей загрузки.</WX_PreloadTip>
+	<!-- EN: Preparing weathering -->
+	<WX_Preparing>Подготовка обветривания</WX_Preparing>
+	<!-- EN: Reset to defaults -->
+	<WX_Reset>Сбросить настройки</WX_Reset>
+	<!-- EN: Reset weathering on this map -->
+	<WX_ResetMap>Сбросить обветривание на этой карте</WX_ResetMap>
+	<!-- EN: Everything -->
+	<WX_ResetMapAll>Всё</WX_ResetMapAll>
+	<!-- EN: Resets the weathering of every building on the current map, including ruins and other factions' buildings. -->
+	<WX_ResetMapAllTip>Сбрасывает обветривание всех зданий на текущей карте, включая руины и здания других фракций.</WX_ResetMapAllTip>
+	<!-- EN: Reset the weathering of every building on this map, including ruins and other factions' buildings?  This cannot be undone. -->
+	<WX_ResetMapConfirmAll>Сбросить обветривание всех зданий на этой карте, включая руины и здания других фракций? Отменить действие нельзя.</WX_ResetMapConfirmAll>
+	<!-- EN: Reset the weathering of all player-owned buildings on this map?  This cannot be undone. -->
+	<WX_ResetMapConfirmOwned>Сбросить обветривание всех принадлежащих игроку зданий на этой карте? Отменить действие нельзя.</WX_ResetMapConfirmOwned>
+	<!-- EN: Weathering reset: {0} buildings and cells. -->
+	<WX_ResetMapDone>Обветривание сброшено: зданий и клеток — {0}.</WX_ResetMapDone>
+	<!-- EN: Resetting weathering is only available while a map is open. -->
+	<WX_ResetMapNoMap>Сброс обветривания доступен только при открытой карте.</WX_ResetMapNoMap>
+	<!-- EN: Removes all weathering on the current map. Weathering then starts over as usual. This cannot be undone. -->
+	<WX_ResetMapNote>Удаляет всё обветривание на текущей карте. После этого обветривание начинается заново как обычно. Отменить действие нельзя.</WX_ResetMapNote>
+	<!-- EN: Player-owned only -->
+	<WX_ResetMapOwned>Только принадлежащее игроку</WX_ResetMapOwned>
+	<!-- EN: Resets the weathering of your colony's buildings on the current map. -->
+	<WX_ResetMapOwnedTip>Сбрасывает обветривание зданий вашей колонии на текущей карте.</WX_ResetMapOwnedTip>
+	<!-- EN: Restore appearance -->
+	<WX_RestoreAppearance>Восстановить внешний вид</WX_RestoreAppearance>
+	<!-- EN: Have colonists who clean take the moss, stains, rust and dust off weathered buildings. Only buildings, floors and bridges that show weathering can be marked. The floor around a restored wall is cleared with it, and so is what stands under a restored bridge. Weathering grows back with time. -->
+	<WX_RestoreAppearanceDesc>Уборщики снимают мох, пятна, ржавчину и пыль с обветренных построек. Отмечать можно только постройки, полы и мосты с отображаемым обветриванием. Пол вокруг восстановленной стены очищается вместе с ней, как и объект под восстановленным мостом. Со временем обветривание возвращается.</WX_RestoreAppearanceDesc>
+	<!-- EN: Restore Appearance button on selected buildings -->
+	<WX_RestoreGizmo>Кнопка «Восстановить внешний вид» у выбранных построек</WX_RestoreGizmo>
+	<!-- EN: Shows the Restore Appearance order as a button on a selected building that shows weathering, like Deconstruct. With several selected, one click marks them all. Off: the order is only in the Orders tab. Needs the order above. -->
+	<WX_RestoreGizmoTip>Показывает приказ «Восстановить внешний вид» кнопкой на выбранной постройке с обветриванием, как кнопку разборки. При выборе нескольких построек один щелчок отмечает их все. Выкл.: приказ доступен только на вкладке приказов. Требуется включённый приказ выше.</WX_RestoreGizmoTip>
+	<!-- EN: Nothing here shows weathering. -->
+	<WX_RestoreNothing>Здесь нет видимого обветривания.</WX_RestoreNothing>
+	<!-- EN: Restore Appearance order -->
+	<WX_RestoreOrder>Приказ «Восстановить внешний вид»</WX_RestoreOrder>
+	<!-- EN: Adds the Restore Appearance order to the Orders tab. Colonists who clean take the weathering off the buildings, floors and bridges you mark; it grows back with time. Off: the order is hidden and no one works on it. What was restored stays restored. -->
+	<WX_RestoreOrderTip>Добавляет приказ «Восстановить внешний вид» на вкладку приказов. Уборщики снимают обветривание с отмеченных построек, полов и мостов; со временем оно возвращается. Выкл.: приказ скрыт, никто не выполняет эту работу. Уже восстановленные объекты остаются восстановленными.</WX_RestoreOrderTip>
+	<!-- EN: Clear restore zone -->
+	<WX_RestoreZoneClear>Очистить зону восстановления</WX_RestoreZoneClear>
+	<!-- EN: Removes a restore zone. Buildings and floors here are no longer restored automatically; Restore Appearance orders you placed yourself stay. -->
+	<WX_RestoreZoneClearDesc>Удаляет зону восстановления. Постройки и полы в ней больше не восстанавливаются автоматически; установленные вами приказы «Восстановить внешний вид» сохраняются.</WX_RestoreZoneClearDesc>
+	<!-- EN: Expand restore zone -->
+	<WX_RestoreZoneExpand>Расширить зону восстановления</WX_RestoreZoneExpand>
+	<!-- EN: Colonists who clean restore the colony buildings, floors and bridges in the restore zone by themselves once those have weathered past the threshold in the mod settings. -->
+	<WX_RestoreZoneExpandDesc>Уборщики сами восстанавливают постройки, полы и мосты колонии в зоне восстановления, когда их обветривание превышает порог из настроек мода.</WX_RestoreZoneExpandDesc>
+	<!-- EN: Tell RimTalk how weathered rooms are -->
+	<WX_RimTalk>Сообщать RimTalk о состоянии комнат</WX_RimTalk>
+	<!-- EN: With RimTalk active, a short phrase about the weathering of a colonist's room (moss-covered, rust-streaked and so on) is added to what RimTalk knows of their surroundings, so they may mention it. Does nothing without RimTalk. Restart to apply. -->
+	<WX_RimTalkTip>При включённом RimTalk краткая фраза об обветривании комнаты колониста (покрыта мхом, испещрена ржавчиной и т. п.) добавляется к сведениям RimTalk о его окружении, и колонист может это упомянуть. Без RimTalk ничего не происходит. Требуется перезапуск.</WX_RimTalkTip>
+	<!-- EN: Rust -->
+	<WX_Rust>Ржавчина</WX_Rust>
+	<!-- EN: On things made of steel. More of it after rain. -->
+	<WX_RustTip>Появляется на предметах из стали. После дождя её становится больше.</WX_RustTip>
+	<!-- EN: Buildings owned at the start are {0} weathered. -->
+	<WX_ScenStartWeathering>Постройки, которыми вы владеете в начале, обветрены на {0}.</WX_ScenStartWeathering>
+	<!-- EN: How weathered the buildings you own at the start of the game are. 100% is fully weathered, the same as without this part. 0% is newly built. They weather on from there. The mod option "Starting buildings count as new" overrides this with 0%. -->
+	<WX_ScenStartWeatheringTip>Степень обветривания построек, которыми вы владеете в начале игры. 100% — полное обветривание, как без этой настройки. 0% — состояние новой постройки. Дальше они продолжают обветриваться. Настройка мода «Начальные постройки считаются новыми» заменяет это значение на 0%.</WX_ScenStartWeatheringTip>
+	<!-- EN: Information -->
+	<WX_SectionDebugInfo>Информация</WX_SectionDebugInfo>
+	<!-- EN: Tools -->
+	<WX_SectionDebugTools>Инструменты</WX_SectionDebugTools>
+	<!-- EN: Gameplay effect: doors (costs frame rate) -->
+	<WX_SectionEffectDoor>Игровой эффект: двери (снижает частоту кадров)</WX_SectionEffectDoor>
+	<!-- EN: Gameplay effects -->
+	<WX_SectionEffects>Игровые эффекты</WX_SectionEffects>
+	<!-- EN: Buildings that weather -->
+	<WX_SectionExclude>Обветривающиеся постройки</WX_SectionExclude>
+	<!-- EN: Experimental -->
+	<WX_SectionExperimental>Экспериментальное</WX_SectionExperimental>
+	<!-- EN: Experimental gameplay features -->
+	<WX_SectionExperimentalPlay>Экспериментальные игровые функции</WX_SectionExperimentalPlay>
+	<!-- EN: Other factions -->
+	<WX_SectionFactions>Другие фракции</WX_SectionFactions>
+	<!-- EN: General -->
+	<WX_SectionGeneral>Общие</WX_SectionGeneral>
+	<!-- EN: Loading -->
+	<WX_SectionLoading>Загрузка</WX_SectionLoading>
+	<!-- EN: Appearance -->
+	<WX_SectionLook>Внешний вид</WX_SectionLook>
+	<!-- EN: Marks -->
+	<WX_SectionMarks>Следы</WX_SectionMarks>
+	<!-- EN: By material -->
+	<WX_SectionMaterials>По материалу</WX_SectionMaterials>
+	<!-- EN: Other mods -->
+	<WX_SectionMods>Другие моды</WX_SectionMods>
+	<!-- EN: Orders -->
+	<WX_SectionOrders>Приказы</WX_SectionOrders>
+	<!-- EN: Conditions -->
+	<WX_SectionPlaces>Условия</WX_SectionPlaces>
+	<!-- EN: Trials -->
+	<WX_SectionTrials>Испытания</WX_SectionTrials>
+	<!-- EN: Weathering -->
+	<WX_SettingsTitle>Обветривание</WX_SettingsTitle>
+	<!-- EN: Oldest settlement -->
+	<WX_SettlementMax>Самое старое поселение</WX_SettlementMax>
+	<!-- EN: The other end of the range. Each settlement keeps its own age: it comes from the map, not from a die roll. -->
+	<WX_SettlementMaxTip>Верхняя граница диапазона. Каждое поселение сохраняет собственный возраст: он берётся с карты, а не определяется броском кубика.</WX_SettlementMaxTip>
+	<!-- EN: Youngest settlement -->
+	<WX_SettlementMin>Самое молодое поселение</WX_SettlementMin>
+	<!-- EN: How old the buildings of another faction's settlement are when you first see its map. Each settlement gets an age between this and the oldest. Their weathering stops at low caps, so only ages under about 15 days look different. -->
+	<WX_SettlementMinTip>Возраст зданий поселения другой фракции при первом открытии его карты. Каждому поселению назначается возраст от этого значения до самого старого. Обветривание ограничено низкими пределами, поэтому заметно различаются только здания младше примерно 15 дней.</WX_SettlementMinTip>
+	<!-- EN: Soft marks (trial) -->
+	<WX_SoftMarks>Мягкие следы (пробная функция)</WX_SoftMarks>
+	<!-- EN: Draws stains, rust, soot and moss with softer edges and tones, closer to the game's own art. Sand dust and ivy are not affected. A trial that may change. -->
+	<WX_SoftMarksTip>Рисует пятна, ржавчину, копоть и мох с более мягкими краями и оттенками, ближе к собственной графике игры. Песчаная пыль и плющ не затрагиваются. Пробная функция, которая может измениться.</WX_SoftMarksTip>
+	<!-- EN: Soot -->
+	<WX_Soot>Копоть</WX_Soot>
+	<!-- EN: Around torches, campfires and stoves, and where a fire has burned. It does not ask who owns a building. -->
+	<WX_SootTip>Появляется вокруг факелов, костров и печей, а также там, где горел огонь. Ей безразлично, кому принадлежит здание.</WX_SootTip>
+	<!-- EN: Stains -->
+	<WX_Stain>Пятна</WX_Stain>
+	<!-- EN: Dark marks along the edges of old walls. -->
+	<WX_StainTip>Тёмные следы по краям старых стен.</WX_StainTip>
+	<!-- EN: Advanced -->
+	<WX_TabAdvanced>Расширенные</WX_TabAdvanced>
+	<!-- EN: Effects -->
+	<WX_TabEffects>Эффекты</WX_TabEffects>
+	<!-- EN: General -->
+	<WX_TabGeneral>Общие</WX_TabGeneral>
+	<!-- EN: Restoration -->
+	<WX_TabRestore>Восстановление</WX_TabRestore>
+	<!-- EN: Weathering -->
+	<WX_TabWeathering>Обветривание</WX_TabWeathering>
+	<!-- EN: Still being tried out. These may change or be removed in a later version. -->
+	<WX_TrialsNote>Функция всё ещё проходит испытания. В будущей версии эти параметры могут измениться или исчезнуть.</WX_TrialsNote>
+	<!-- EN: Update every -->
+	<WX_UpdateDays>Обновлять каждые</WX_UpdateDays>
+	<!-- EN: Weathering grows only at these moments. Fire and damage clear it at once; it comes back at the next update. -->
+	<WX_UpdateDaysTip>Обветривание усиливается только в эти моменты. Огонь и повреждения сразу его стирают; при следующем обновлении оно появляется снова.</WX_UpdateDaysTip>
+	<!-- EN: Workbenches in use weather less -->
+	<WX_UseUpkeep>Используемые рабочие места обветриваются медленнее</WX_UseUpkeep>
+	<!-- EN: While a colonist works at a workbench, its weathering goes back. A bench used often stays clean; one used seldom weathers more slowly. Mechanoids do not count. A bench that came with the map follows this once it has been restored. Shows from the next update. -->
+	<WX_UseUpkeepTip>Пока колонист работает за рабочим местом, его обветривание уменьшается. Часто используемое место остаётся чистым, редко используемое обветривается медленнее. Механоиды не учитываются. Рабочее место, появившееся вместе с картой, начинает работать так после восстановления. Отображается со следующего обновления.</WX_UseUpkeepTip>
+</LanguageData>

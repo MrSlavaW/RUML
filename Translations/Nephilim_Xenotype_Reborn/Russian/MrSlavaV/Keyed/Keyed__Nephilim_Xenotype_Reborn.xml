@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- EN: {0_labelShort} does not have enough grace. -->
+	<AbilityDisabledNoGrace>У {0_labelShort} недостаточно Благодати.</AbilityDisabledNoGrace>
+	<!-- EN: {0_labelShort} is not capable of using grace. -->
+	<AbilityDisabledNoGraceGene>{0_labelShort} не способен использовать Благодать.</AbilityDisabledNoGraceGene>
+	<!-- EN: Grace cost -->
+	<AbilityGraceCost>Стоимость Благодати</AbilityGraceCost>
+	<!-- EN: Base grace gain -->
+	<AbilityGraceGain>Базовое получение Благодати</AbilityGraceGain>
+	<!-- EN: Low grace -->
+	<AlertLowGrace>Мало Благодати</AlertLowGrace>
+	<!-- EN: A colonist has low grace. -->
+	<AlertLowGraceDesc>У колониста мало Благодати.</AlertLowGraceDesc>
+	<!-- EN: This determines whether {PAWN_nameDef} will automatically ingest grace packs when {PAWN_possessive} grace is below {MIN}.  Automatic ingestion is currently {ONOFF}. -->
+	<AutoTakeGraceDesc>Определяет, будет ли {PAWN_nameDef} автоматически употреблять наборы Благодати, когда запас Благодати {PAWN_possessive} ниже {MIN}. Автоматическое употребление сейчас {ONOFF}.</AutoTakeGraceDesc>
+	<!-- EN: Consume grace below -->
+	<ConsumeGraceBelow>Употреблять Благодать ниже</ConsumeGraceBelow>
+	<!-- EN: grace -->
+	<Grace>Благодать</Grace>
+	<!-- EN: Grace is the energy angelic beings use both to survive and use their abilities. -->
+	<GraceDesc>Благодать — энергия, которую ангельские существа используют для выживания и применения своих способностей.</GraceDesc>
+	<!-- EN: Never consume grace. -->
+	<NeverConsumeGrace>Никогда не употреблять Благодать.</NeverConsumeGrace>
+	<!-- EN: Grace packs disabled by food restriction. -->
+	<NotAllowedGrace>Употребление наборов Благодати запрещено ограничением питания.</NotAllowedGrace>
+</LanguageData>
